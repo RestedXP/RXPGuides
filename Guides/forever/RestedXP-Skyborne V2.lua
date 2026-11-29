@@ -5472,12 +5472,12 @@ step << Alliance
     >>Kill |cRXP_ENEMY_Al'Aketh Assassins::254626|r.
     *|cRXP_WARN_Be careful: |cRXP_ENEMY_Al'Aketh Assassins|r use|r |T132357:0|t[Slam] |cRXP_WARN_to knock you down and|r |T136189:0|t[Sinister Strike] |cRXP_WARN_alongside their melee attacks|r.
     .complete 98512,1 --10/10 Al'Aketh Assassin slain
-    .mob Al'Aketh Assassin::254626
+    .mob Al'Aketh Assassin::254626s
 step << Alliance
     #label secluded house
     .goto 2521,56.13,60.26
     >>Follow the Arrow
-    -- *|cRXP_WARN_Be careful while Resurrection Sickness is active|r.
+    *|cRXP_WARN_Wait if Resurrection Sickness is still active|r.
     .complete 92643,1 --1/1 Find the secluded house in Shen'dar Highlands
 step << Alliance
     .goto 2521,56.05,58.79
@@ -5836,7 +5836,7 @@ step
     *Loot them for |T4622283:0|t[|cRXP_LOOT_Bloody Heirlooms|r]. << Horde
     .complete 94487,1 --10/10 Bloody Heirloom
     .complete 92834,1 << Alliance --10/10 Al'Aketh Windstone Charm
-    .complete 93165,1 << Alliance --10/10 Al'Aketh Cultist's Ear
+    .complete 93165,1 << Alliance --5/5 Al'Aketh Cultist's Ear
     .mob Al'Aketh Footsoldier::252665
     .mob Al'Aketh Stormchaser::252664
 step
@@ -5989,7 +5989,7 @@ step << Horde
     .goto 2521,65.63,35.57,40,0
     >>Kill |cRXP_ENEMY_Al'Aketh Footsoldiers::252665|r and |cRXP_ENEMY_Al'Aketh Stormchasers::252664|r.
     *Loot them for the |T133856:0|t[|cRXP_LOOT_Al'Aketh Cultist's Ears|r].
-    .complete 93165,1 --10/10 Al'Aketh Cultist's Ear
+    .complete 93165,1 --5/5 Al'Aketh Cultist's Ear
     .mob Al'Aketh Footsoldier::252665
     .mob Al'Aketh Stormchaser::252664
 step << Alliance
@@ -6483,14 +6483,17 @@ step << Alliance
     .goto 2521,69.6,51.64,10,0
     .goto 2521,70.04,51.63,10,0
     .goto 2521,71.24,51.04,10,0
-    .goto 2521,74.17,52.57,290 >>Go around the plateau and take the windstream to |cRXP_FRIENDLY_Elaadrin Evengale|r
+    .goto 2521,74.17,52.57,200 >>Go around the plateau and take the windstream to |cRXP_FRIENDLY_Elaadrin Evengale|r
     *|cRXP_WARN_If the windstream is not active, wait for it to appear|r
 step << Alliance
     .subzoneskip 16630,1
     #completewith next
-    .gossipoption 137230 >>Talk to |cRXP_FRIENDLY_Elaadrin Evengale|r to begin the event.
+    .goto 2521/2991,106.100,3007.100,0
+    .goto 2521/2991,106.100,3007.100,30
+    >>|cRXP_WARN_Another player may have already started the event. If it is in progress, skip this step|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Elaadrin Evengale|r to begin the event if it has not started.
+    .gossipoption 137230
     .timer 117,RP
-    *|cRXP_WARN_Another player may have already started it|r
     .target Elaadrin Evengale
 step << Alliance
     .goto 2521,74.16,52.54,25,0
@@ -6552,21 +6555,25 @@ step << Alliance
     .turnin 93089 >>Turn in What Comes Next
     .accept 94946 >>Accept The Magical City of Dalaran
     .target Elaadrin Evengale
+--Discovery
+-- step << Alliance
+--     .goto 2521,66.63,79.94
+--     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Elaadrin Evengale|r.
+--     .accept 92709 >>Accept A Grand Adventure
+--     .timer 70, Talk RP
+--     .target Elaadrin Evengale
+-- step << Alliance
+--     *Return |cRXP_FRIENDLY_Elaadrin Evengale|r early enough to reach her before the timer ends.
+--     .complete 92709,1 --1/1 Listen to Elaadrin
+--     .mob skyhopper
 step << Alliance
-    .goto 2521,66.63,79.94
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Elaadrin Evengale|r.
-    .accept 92709 >>Accept A Grand Adventure
-    .timer 70, Talk RP
-    .target Elaadrin Evengale
-step << Alliance
-    *Return |cRXP_FRIENDLY_Elaadrin Evengale|r early enough to reach her before the timer ends.
-    .complete 92709,1 --1/1 Listen to Elaadrin
-    .mob skyhopper
-step << Alliance
+    .isQuestComplete 92709
     .goto 2521,66.63,79.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Elaadrin Evengale|r.
     .turnin 92709 >>Turn in A Grand Adventure
     .target Elaadrin Evengale
+
+
 --UNUSED likely train in sw/og because of portal from quest before takes you near zeppelin
 
 -- step << Warrior
@@ -6698,7 +6705,6 @@ step << Alliance
     -- .goto 2521,65.44,80.46,15,0
     -- .goto 2521,65.25,81.64,25,0
     *|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
-    -- .turnin -94946 >>Turn in The Magical City of Dalaran
     .accept 94947 >>Accept Welcome to Azeroth
     .skipgossipid 137530
     .target Denaaris Stargale::259084
@@ -6710,11 +6716,18 @@ step << Alliance
     .zone 1424 >>Take the Zeppelin to Dalaran City
 step << Alliance
     #requires Magical City of Dalaran
+    .isQuestComplete 94946
     .goto 1416/0,438.93,448.88
     >>|cRXP_WARN_Do not jump off the zeppelin early, as you may be pushed off the platform|r.
     *|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
     .target Denaaris Stargale::259084
-    -- .turnin -94946 >>Turn in The Magical City of Dalaran
+    .turnin 94946 >>Turn in The Magical City of Dalaran
+step << Alliance
+    #requires Magical City of Dalaran
+    .goto 1416/0,438.93,448.88
+    >>|cRXP_WARN_Do not jump off the zeppelin early, as you may be pushed off the platform|r.
+    *|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
+    .target Denaaris Stargale::259084
     .accept 94947 >>Accept Welcome to Azeroth
 step << Alliance Druid
     .goto 1416/0,385.700,385.400
