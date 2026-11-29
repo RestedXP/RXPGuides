@@ -108,7 +108,7 @@ function addon.targeting:Setup()
     self:RegisterEvent("NAME_PLATE_UNIT_ADDED")
 
     -- If enabled, increase nameplate scanning distance to max allowed
-    if addon.settings.profile.enableMaxNameplateDistance then
+    if addon.settings.profile.enableMaxNameplateDistance and not InCombatLockdown() then
         if addon.gameVersion > 40000 then
             SetCVar("nameplateMaxDistance", "100")
         else
@@ -156,7 +156,6 @@ function addon.targeting:Setup()
     end
 
     if addon.rares then
-        self:LoadRares()
         self:RegisterEvent("ZONE_CHANGED_NEW_AREA")
     end
 end
@@ -400,6 +399,7 @@ function addon.targeting:UpdateFollowTarget()
 end
 
 function addon.targeting:PLAYER_ENTERING_WORLD()
+    self:LoadRares()
     C_Timer.After(mrand(3), function() addon.targeting:UpdateFollowTarget() end)
 end
 
@@ -1279,8 +1279,10 @@ end
 function addon.targeting:ZONE_CHANGED_NEW_AREA() self:LoadRares() end
 
 function addon.targeting:LoadRares()
-    if not addon.settings.profile.scanForRares or not addon.settings.profile.showTargetingOnProximity or
-        not addon.settings.profile.enableTargetFrame or not addon.rares then return end
+    local profile = addon.settings.profile
+    if not addon.rares or not profile.showTargetingOnProximity then return end
+
+    if not profile.enableTargetAutomation or not profile.enableTargetFrame or not profile.scanForRares then return end
 
     -- Reset found rares
     for name, data in pairs(proxmityPolling.scannedTargets) do

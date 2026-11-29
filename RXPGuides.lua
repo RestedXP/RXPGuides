@@ -1830,8 +1830,6 @@ function addon:PLAYER_ENTERING_WORLD(_, isInitialLogin)
     end
 
     addon.ui.v2.configurator:Open(true)
-
-    addon.targeting:Setup()
 end
 --addon:LoadGuideTable(addon.defaultGroupHC, addon.defaultGuideHC)
 function addon:PLAYER_LEAVING_WORLD() addon.isHidden = true end
