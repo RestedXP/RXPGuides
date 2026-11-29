@@ -371,6 +371,7 @@ function addon.GetQuestLog(QL, LT, guide, silent, stopGuide, stopStep)
 end
 
 local function SetItemTooltip(tooltip, tooltipInfo)
+    if not addon.settings.profile.showGuideItemTooltips then return end
     if tooltip:IsForbidden() or _G.GameTooltip:IsForbidden() then return end
 
     local id
@@ -386,7 +387,7 @@ local function SetItemTooltip(tooltip, tooltipInfo)
 
     if guideList and #guideList > 0 then
         local activeGuides = {}
-        local prefix = L"Item used in guide:\n"
+        local prefix = L("Item used in guide:\n")
         for _, entry in ipairs(guideList) do
             local step = entry.step
             local guide = entry.guide
