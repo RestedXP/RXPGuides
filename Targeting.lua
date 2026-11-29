@@ -73,8 +73,14 @@ function addon.targeting:ConfigureTargetButton(button, targetName, kind, index, 
 end
 
 function addon.targeting:Setup()
-    if not addon.settings.profile.enableTargetMacro then DeleteMacro(self.macroName) end
-    if not addon.settings.profile.createFollowMacro then DeleteMacro(self.followMacroName) end
+    if not InCombatLockdown() then
+        if not addon.settings.profile.enableTargetMacro and GetMacroInfo(self.macroName) then
+            DeleteMacro(self.macroName)
+        end
+        if not addon.settings.profile.createFollowMacro and GetMacroInfo(self.followMacroName) then
+            DeleteMacro(self.followMacroName)
+        end
+    end
 
     self:CreateTargetFrame()
 
@@ -276,11 +282,7 @@ function addon.targeting:UpdateFollowMacro()
 
     pendingLeaderUpdate = nil
 
-    if not addon.settings.profile.createFollowMacro then
-        DeleteMacro(self.followMacroName)
-
-        return
-    end
+    if not addon.settings.profile.createFollowMacro then return end
 
     if IsInRaid() then
         if GetMacroInfo(self.followMacroName) then
