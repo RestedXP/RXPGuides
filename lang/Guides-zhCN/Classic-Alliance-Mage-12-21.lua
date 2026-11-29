@@ -938,7 +938,7 @@ step
     >>跑向哨兵岭
     .goto Westfall,56.33,47.52
 .target 格里安·斯托曼
->>与|cRXP_FRIENDLY_格里安·斯托曼|r交谈
+>>与|cRXP_FRIENDLY_格里安·斯托曼|r 对话
     .accept 65 >>接受任务 迪菲亚兄弟会
 step
     #completewith next
@@ -953,7 +953,7 @@ step
 step
     #requires WFFP
     .goto Redridge Mountains,30.97,47.27
->>与|cRXP_FRIENDLY_弗纳·奥斯古|r交谈
+>>与|cRXP_FRIENDLY_弗纳·奥斯古|r 对话
     .turnin 119 >>交任务 回复弗纳
 .target Verner Osgood
     .accept 122 >>接受任务 雏龙的鳞片
@@ -966,7 +966,7 @@ step
 .target 所罗门镇长
     .accept 143 >>接受任务 送往西部荒野的信
 .target 拜里弗·科纳彻尔
->>与|cRXP_FRIENDLY_拜里弗·科纳彻尔|r交谈
+>>与|cRXP_FRIENDLY_拜里弗·科纳彻尔|r 对话
     .accept 91 >>接受任务所罗门的律法
 step
     >>进入旅馆的顶楼

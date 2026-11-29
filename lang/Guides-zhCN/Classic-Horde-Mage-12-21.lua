@@ -697,7 +697,7 @@ step
 step
     .goto The Barrens,35.3,27.9
 >>与 |cRXP_FRIENDLY_希雷斯·碎石|r 对话
-    .turnin 1061 >> 交任务  石爪之灵
+    .turnin 1061 >> 交任务石爪之灵
 .target 希雷斯·碎石
     .accept 1062 >> 接受任务地精侵略者
 .target 玛卡巴·扁蹄
@@ -776,7 +776,7 @@ step
 step
     .goto Stonetalon Mountains,58.989,62.599
 >>与 |cRXP_FRIENDLY_菲兹克斯|r 对话
-    .turnin 1483 >> 交任务  菲兹克斯
+    .turnin 1483 >> 交任务菲兹克斯
 .target 菲兹克斯
     .accept 1093 >> 接受任务超级收割机6000
 step
@@ -914,7 +914,7 @@ step
     .goto The Barrens,52.0,31.6
 .target 曼科里克
 >>与 |cRXP_FRIENDLY_曼科里克|r 对话
-    .turnin 899 >>交任务  复仇的怒火
+    .turnin 899 >>交任务复仇的怒火
 step
     >>塔顶
     .goto The Barrens,51.60,30.90
@@ -928,7 +928,7 @@ step
 >>与 |cRXP_FRIENDLY_药剂师赫布瑞姆|r 对话
     .turnin 848 >>交任务  菌类孢子
 .target 药剂师赫布瑞姆
-    .accept 853 >>接受任务药剂师扎玛
+    .accept 853 >>接受任务 药剂师扎玛
 step
     .goto The Barrens,51.5,30.3
     .fly Camp Taurajo >>飞往陶拉祖营地
@@ -939,7 +939,7 @@ step
 step
     .goto The Barrens,44.6,59.2
 >>与 |cRXP_FRIENDLY_碎牙|r 对话
-    .turnin 878 >>交任务  野猪人的内战
+    .turnin 878 >>交任务野猪人的内战
 .target 碎牙
     .accept 5052 >>接受任务 阿迦玛甘的血岩碎片
     .turnin 5052 >>交任务  阿迦玛甘的血岩碎片
@@ -956,7 +956,7 @@ step
     .isOnQuest 883
 .target 乔恩·星眼
 >>与 |cRXP_FRIENDLY_乔恩·星眼|r 对话
-    .turnin 883 >>交任务  拉克塔曼尼
+    .turnin 883 >>交任务拉克塔曼尼
 step
     .goto The Barrens,44.8,59.1
 >>与 |cRXP_FRIENDLY_乔恩·星眼|r 对话

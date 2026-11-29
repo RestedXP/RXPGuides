@@ -231,7 +231,7 @@ step
 step
     .goto Elwynn Forest,43.771,65.803
 .target 旅店老板法雷
->>与|cRXP_FRIENDLY_旅店老板法雷|r交谈
+>>与|cRXP_FRIENDLY_旅店老板法雷|r 对话
     .turnin 2158 >> 交任务 休息和放松
     .home >> 将你的炉石设置为闪金镇
 step

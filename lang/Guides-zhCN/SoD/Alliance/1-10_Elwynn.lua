@@ -1027,7 +1027,7 @@ step << Warlock
 step << Warlock
     .goto Elwynn Forest,44.397,65.989
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞琳娜·达克哈特|r 对话
-    .vendor 6374 >> |cRXP_BUY_如果钱够，从她那里购买一本|r |T133738:0|t[魔典：血契(等级 1)] |cRXP_BUY_如果钱不够，可以今后再来买|r
+    .vendor 6374 >> |cRXP_BUY_如果钱够，就从她那里购买一本|r |T133738:0|t[魔典：血契(等级 1)] |cRXP_BUY_如果钱不够，可以今后再来买|r
     .target 塞琳娜·达克哈特
     .money <0.0100
     .itemcount 16321,<1 --Grimoire of Blood Pact (Rank 1)
@@ -2690,7 +2690,7 @@ step << Warlock
     #label SoulSiphon
     .goto Elwynn Forest,44.0,66.2
     >>|cRXP_WARN_前往闪金镇旅店的地下室|r
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|T134419:0|t与|cRXP_FRIENDLY_达米安·凯恩|r交谈。完成对话，用灵魂碎片换取|T134419:0|t|T134419:0|t[灵魂虹吸符文]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_达米安·凯恩|r 对话。完成对话，用灵魂碎片换取|T134419:0|t[灵魂虹吸符文]
     .collect 205022,1
     .train 403920,1
     .itemcount 205020,1 --Pure Soul Shard (1)
@@ -2830,7 +2830,7 @@ step << Warrior
     #season 2
     #completewith RoDSW
     .goto Stormwind City,69.690,51.023
-    .gossipoption 109027 >>与|cRXP_FRIENDLY_维科里亚·伍兹|r交谈，上交|T134169:0|t|T134455:0|t[|cRXP_LOOT_被砍下的鱼人的头|r]，获得|T134455:0|t|T134455:0|t[怪物猎手的第二个符文碎片]
+    .gossipoption 109027 >>与|cRXP_FRIENDLY_维科里亚·伍兹|r 对话，上交|T134169:0|t[|cRXP_LOOT_被砍下的鱼人的头|r]，获得|T134455:0|t[怪物猎手的第二个符文碎片]
     .collect 204689,1 -- Monster Hunter's Second Rune Fragment (1)
     .itemcount 204477,1 -- Severed Murloc Head (1)
     .target Viktoria Woods
@@ -2840,7 +2840,7 @@ step << Warrior
     #label GnollHead
     #completewith RoDSW
     .goto Stormwind City,69.690,51.023
-    .gossipoption 109026 >>与|cRXP_FRIENDLY_维多利亚·伍兹|r交谈，上交|T134163:0|t|T134455:0|t[|cRXP_LOOT_被砍下的豺狼人的头|r]，获得|T134455:0|t|T134455:0|t[怪物猎手的第三个符文碎片]
+    .gossipoption 109026 >>与|cRXP_FRIENDLY_维多利亚·伍兹|r 对话，上交|T134163:0|t[|cRXP_LOOT_被砍下的豺狼人的头|r]，获得|T134455:0|t[怪物猎手的第三个符文碎片]
     .collect 204690,1 -- Monster Hunter's Third Rune Fragment (1)
     .itemcount 204478,1 -- Severed Gnoll Head (1)
     .target Viktoria Woods

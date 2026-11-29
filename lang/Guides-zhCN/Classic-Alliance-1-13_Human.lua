@@ -1141,7 +1141,7 @@ step
 step << Rogue
     #season 2
     .goto Elwynn Forest,49.983,52.012
-    >>与北郡山谷城墙南边的|cRXP_FRIENDLY_卡蒂|r交谈
+    >>与北郡山谷城墙南边的|cRXP_FRIENDLY_卡蒂|r 对话
     >>他会给你 |T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_毁伤符文|r]
     .collect 203990,1 -- Rune of Mutilation (1)
     .skipgossip
@@ -1319,7 +1319,7 @@ step << Warlock
 step << Warlock
     .goto Elwynn Forest,44.397,65.989
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞琳娜·达克哈特|r 对话
-    .vendor 6374 >> |cRXP_BUY_如果钱够，从她那里购买一本|r |T133738:0|t[魔典：血契(等级 1)] |cRXP_BUY_如果钱不够，可以今后再来买|r
+    .vendor 6374 >> |cRXP_BUY_如果钱够，就从她那里购买一本|r |T133738:0|t[魔典：血契(等级 1)] |cRXP_BUY_如果钱不够，可以今后再来买|r
     .target 塞琳娜·达克哈特
     .money <0.0100
     .itemcount 16321,<1 --Grimoire of Blood Pact (Rank 1)
@@ -5479,7 +5479,7 @@ step << Warlock
     #optional
     #completewith TroggT
     .goto Loch Modan,27.33,56.70,0
-    +刷 |cRXP_ENEMY_穴居人|r 直到你拥有价值42银39铜的商人垃圾
+    +刷 |cRXP_ENEMY_穴居人|r 直到你拥有价值42银39铜的垃圾卖店
     .money >0.4239
 step << Warlock
     #xprate <1.5

@@ -16,7 +16,7 @@ RXPGuides.RegisterGuide([[
 step << !Human Mage
     #season 2
     #completewith next
-    +在探索赛季中，作为法师你不应该在自己种族以外的新手区域开始游戏，因为你将无法在这里获得你的第一个符文（|T133816:0|t[刻印手套 - 冰枪术]）
+    +在探索赛季中，法师不应在种族初始区域之外开始游戏，因为你将无法在此处获得第一个符文（|T133816:0|t|T133816:0|t[铭刻手套 - 冰枪术]）
 step
     #completewith next
     +你已选择进阶指南。这是专为游戏中升级最快的职业（联盟法师）量身定制的最速指南。因此，本指南中会使用大量小众机制，并包含极高难度的 AoE 拉怪操作。在学习过程中请保持耐心与毅力！祝你好运！
@@ -49,7 +49,7 @@ step
     .goto 1429/0,-188.20,-8868.89,10,0
     .goto 1429/0,-180.56,-8862.87,5,0
     >>从楼梯跳到栏杆上
-    .goto 1429/0,-188.20,-8851.76,10 >>去找楼上的 |cRXP_FRIENDLY_凯尔登|r
+    .goto 1429/0,-188.20,-8851.76,10 >>前往楼上的 |cRXP_FRIENDLY_凯尔登|r
 step
     .goto 1429/0,-188.20,-8851.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯尔登|r 对话
@@ -186,7 +186,7 @@ step
     .goto 1429/0,-188.20,-8868.89,10,0
     .goto 1429/0,-180.56,-8862.87,5,0
     >>从楼梯跳到栏杆上
-    .goto 1429/0,-188.20,-8851.76,10 >>去找楼上的 |cRXP_FRIENDLY_凯尔登|r
+    .goto 1429/0,-188.20,-8851.76,10 >>前往楼上的 |cRXP_FRIENDLY_凯尔登|r
 step
     #season 0
     .goto 1429/0,-188.20,-8851.76
@@ -221,7 +221,7 @@ step
     .goto 1429/0,-288.51,-9068.87,0
     .goto 1429/0,-388.47,-9001.28,0
     >>击杀|cRXP_ENEMY_迪菲亚暴徒|r。拾取他们的|T134939:0|t|cRXP_LOOT_[法术笔记：NNGABIIHGQSU]|r
-    >>|cRXP_WARN_注意：你无法在此处学习|r |T133816:0|t[铭刻手套 - 冰枪术] |cRXP_WARN_，因为你只能在种族出生区域获得|r |T133736:0|t[理解入门] |cRXP_WARN_|r << !Human
+    >>|cRXP_WARN_注意：你无法在此处学习|r |T133816:0|t|T133736:0|t[铭刻手套 - 冰枪术] |cRXP_WARN_，因为你只能在种族出生区域获得|r |T133736:0|t|T133736:0|t[理解入门] |cRXP_WARN_|r << !Human
     .collect 203751,1,77620,1 -- Spell Notes: CALE ENCI (1)
     .mob 迪菲亚暴徒
     .train 401760,1
@@ -267,7 +267,7 @@ step
     .goto 1429/0,-388.47,-9001.28,50,0
     .goto 1429/0,-333.97,-9028.59,50,0
     >>击杀|cRXP_ENEMY_迪菲亚暴徒|r。拾取他们的|T134939:0|t|cRXP_LOOT_[法术笔记：NNGABIIHGQSU]|r
-    >>|cRXP_WARN_注意：你无法在此处学习|r |T133816:0|t[铭刻手套 - 冰枪术] |cRXP_WARN_，因为你只能在种族出生区域获得|r |T133736:0|t[理解入门] |cRXP_WARN_|r << !Human
+    >>|cRXP_WARN_注意：你无法在此处学习|r |T133816:0|t|T133736:0|t[铭刻手套 - 冰枪术] |cRXP_WARN_，因为你只能在种族出生区域获得|r |T133736:0|t|T133736:0|t[理解入门] |cRXP_WARN_|r << !Human
     .collect 203751,1,77620,1 -- Spell Notes: CALE ENCI (1)
     .mob 迪菲亚暴徒
     .train 401760,1
@@ -1036,10 +1036,10 @@ step
     .goto 1453/0,514.05,-8608.26,15,0
     .goto 1453/0,507.6,-8541.66,15,0
     .goto 1453/0,683.43,-8397.08,12,0
-    .goto 1453/0,685.18,-8387.13,12 >>前往 |cRXP_FRIENDLY_格瑞曼德|r
+    .goto 1453/0,685.18,-8387.13,12 >>前往|cRXP_FRIENDLY_格瑞曼德|r
 step
     .goto 1453/0,685.18,-8387.13
-    >>与 |cRXP_FRIENDLY_格瑞曼德|r 对话
+    >>与|cRXP_FRIENDLY_格瑞曼德|r 对话
     .turnin 1097 >> 交任务 艾尔默的任务
     .accept 353 >> 接受任务 雷矛的包裹
     .target 格瑞曼德·艾尔默
@@ -1091,7 +1091,7 @@ step
     .goto 1455/0,-1152.31,-4821.12,10 >>前去找 |cRXP_FRIENDLY_格莱斯|r
 step
     .goto 1455/0,-1152.39,-4820.914
-    >>与 |cRXP_FRIENDLY_格莱斯|r 对话
+    >>与|cRXP_FRIENDLY_格莱斯|r 对话
     .fp Ironforge >> 获取铁炉堡的飞行路径
     .target 格莱斯·瑟登
 step
@@ -1449,7 +1449,7 @@ RXPGuides.RegisterGuide([[
 step << !Gnome Mage
     #season 2
     #completewith next
-    +在探索赛季中，作为法师你不应该在自己种族以外的新手区域开始游戏，因为你将无法在这里获得你的第一个符文（|T133816:0|t[刻印手套 - 冰枪术]）
+    +在探索赛季中，法师不应在种族初始区域之外开始游戏，因为你将无法在此处获得第一个符文（|T133816:0|t|T133816:0|t[铭刻手套 - 冰枪术]）
 step
     #completewith next
     +你已选择进阶指南。这是专为游戏中升级最快的职业（联盟法师）量身定制的最速指南。因此，本指南中会使用大量小众机制，并包含极高难度的 AoE 拉怪操作。在学习过程中请保持耐心与毅力！祝你好运！
@@ -1540,7 +1540,7 @@ step
     #season 2
     .goto 1426/0,485.48,-6259.21
     >>Open the |cRXP_PICK_Rockjaw Footlocker|r on the ground. Loot it for the |T134939:0|t|cRXP_LOOT_[Spell Notes: CALE ENCI]|r
-    >>|cRXP_WARN_注意：你无法在此处学习|r |T133816:0|t[铭刻手套 - 冰枪术] |cRXP_WARN_，因为你只能在种族出生区域获得|r |T133736:0|t[理解入门] |cRXP_WARN_|r << !Gnome
+    >>|cRXP_WARN_注意：你无法在此处学习|r |T133816:0|t|T133736:0|t[铭刻手套 - 冰枪术] |cRXP_WARN_，因为你只能在种族出生区域获得|r |T133736:0|t|T133736:0|t[理解入门] |cRXP_WARN_|r << !Gnome
     .collect 203751,1,77667,1 -- Spell Notes: CALE ENCI (1)
     .train 401760,1
 step << Gnome
@@ -1960,7 +1960,7 @@ step
 	.goto 1426/0,-615.60,-5674.38,40,0
 	.goto 1426/0,-641.21,-5660.59,40,0
 	.goto 1426/0,-730.84,-5624.15,40,0
-    .xp 5+2690 >> 刷怪达到 2690+/2800 经验
+    .xp 5+2690 >> 刷怪达到2690+/2800经验
     .mob 黑熊幼崽
     .mob 峭壁野猪
 step
@@ -2152,7 +2152,7 @@ step
     >>|cRXP_WARN_小心，因为 |cRXP_ENEMY_峭壁野猪|r 会施放 |r|T132337:0|t[冲锋]|cRXP_WARN_（自身瞬发：提高移动速度，持续3秒，并在击中时造成25-70点近战伤害。仅可在远处施放）|r
     .complete 384,1 --Crag Boar Rib (6)
     .disablecheckbox
-    .goto 1426/0,-201.51,-6015.520,20 >>去找 |cRXP_FRIENDLY_海格纳|r
+    .goto 1426/0,-201.51,-6015.520,20 >>前往 |cRXP_FRIENDLY_海格纳|r
     .mob 峭壁野猪
     .mob 雪豹幼崽
     .xp >7-1000,1
@@ -2162,7 +2162,7 @@ step
     .goto 1426/0,-197.47,-5920.63,45,0
     >>击杀沿途的 |cRXP_ENEMY_峭壁野猪|r 和 |cRXP_ENEMY_雪豹幼崽|r
     >>|cRXP_WARN_小心，因为 |cRXP_ENEMY_峭壁野猪|r 会施放 |r|T132337:0|t[冲锋]|cRXP_WARN_（自身瞬发：提高移动速度，持续3秒，并在击中时造成25-70点近战伤害。仅可在远处施放）|r
-    .goto 1426/0,-201.51,-6015.520,20 >>去找 |cRXP_FRIENDLY_海格纳|r
+    .goto 1426/0,-201.51,-6015.520,20 >>前往 |cRXP_FRIENDLY_海格纳|r
     .mob 峭壁野猪
     .mob 雪豹幼崽
     .xp >7-1000,1
@@ -2170,7 +2170,7 @@ step
 step
     #completewith next
     .goto 1426/0,-197.47,-5920.63,45,0
-    .goto 1426/0,-201.51,-6015.520,20 >>去找 |cRXP_FRIENDLY_海格纳|r
+    .goto 1426/0,-201.51,-6015.520,20 >>前往 |cRXP_FRIENDLY_海格纳|r
     .xp <7-1000,1
 step
     #label Ammo
@@ -2941,7 +2941,7 @@ step
     .goto 1455/0,-1152.31,-4821.12,10 >>前去找 |cRXP_FRIENDLY_格莱斯|r
 step
     .goto 1455/0,-1152.39,-4820.914
-    >>与 |cRXP_FRIENDLY_格莱斯|r 对话
+    >>与|cRXP_FRIENDLY_格莱斯|r 对话
     .turnin 6388 >>交任务 格莱斯·瑟登
 --   .accept 6392 >>Accept Return to Brock
 -- .fly Thelsamar >> Fly to Thelsamar
@@ -3074,7 +3074,7 @@ step
     >>透过墙壁与 |cRXP_FRIENDLY_萨莫尔|r对话
     >>|cRXP_WARN_注意：要实现此操作，请在选项菜单的“游戏功能 -> 控制”中绑定“与目标互动”按键|r
     >>|cRXP_WARN_如果船只刚刚抵达，跳过此步骤|r
-    .vendor 1457 >> |cRXP_BUY_从他那里购买|r |T134831:0|t[治疗药水] |cRXP_BUY_(如果有)|r
+    .vendor 1457 >> |cRXP_BUY_购买|r |T134831:0|t[治疗药水] |cRXP_BUY_从他那里(如果有)|r
     .target 萨莫尔·菲斯蒂沃斯
     .money <0.03
 step
@@ -3092,7 +3092,7 @@ step
     .goto 1437/0,-715.87,-3697.48
     >>隔墙与 |cRXP_FRIENDLY_德温|r 对话
     >>|cRXP_WARN_如果船只刚刚抵达，跳过此步骤|r
-    .vendor 1453 >> |cRXP_BUY_从他那里购买|r |T134831:0|t[治疗药水] |cRXP_BUY_(如果有)|r
+    .vendor 1453 >> |cRXP_BUY_购买|r |T134831:0|t[治疗药水] |cRXP_BUY_从他那里(如果有)|r
     .target 德温·晨光
     .money <0.03
 step
@@ -3103,7 +3103,7 @@ step
 step
     #completewith next
     #requires DarkshoreBoat
-    +|cRXP_WARN_开始狂按|r |T132794:0|t[造水术 等级2] |cRXP_WARN_以制造尽可能多的水|r
+    +|cRXP_WARN_开始狂按|r |T132794:0|t|T132794:0|t[造水术 等级2] |cRXP_WARN_以制造尽可能多的水|r
 step
     #label Darkshore
     .goto 1437/0,-565.34,-3724.77
@@ -3433,7 +3433,7 @@ step
     #label Bones
     .goto 1439/1,558.78,6111.57
     >>拾取 |cRXP_LOOT_搁浅的海洋生物|r
-    >>|cRXP_WARN_小心附近的|cRXP_ENEMY_灰雾海岸行者|r拥有|r |T132307:0|t[移动速度提升]
+    >>|cRXP_WARN_小心附近的|cRXP_ENEMY_灰雾海岸行者|r拥有|r |T132307:0|t|T132307:0|t[移动速度提升]
     >>|cRXP_WARN_该操作有 5 秒施法时间|r
     .complete 3524,1 --Sea Creature Bones (1)
 step
@@ -3542,12 +3542,12 @@ step
     +|cRXP_WARN_开始狂按|r |T132794:0|t|T132794:0|t[造水术 等级2] |cRXP_WARN_在乘坐飞行前尽可能多地造水|r
 step << Gnome
     .goto 1455/0,-1152.39,-4820.914
-    >>与 |cRXP_FRIENDLY_格莱斯|r 对话
+    >>与|cRXP_FRIENDLY_格莱斯|r 对话
     .accept 6392 >>接受任务 向格雷姆罗克回复
     .target 格莱斯·瑟登
 step
     .goto 1455/0,-1152.39,-4820.914
-    >>与 |cRXP_FRIENDLY_格莱斯|r 对话
+    >>与|cRXP_FRIENDLY_格莱斯|r 对话
     .fly Thelsamar >> 飞往塞尔萨玛
     .target 格莱斯·瑟登
 ]])
@@ -3630,7 +3630,7 @@ step
     >>透过墙壁与 |cRXP_FRIENDLY_萨莫尔|r对话
     >>|cRXP_WARN_注意：要实现此操作，请在选项菜单的“游戏功能 -> 控制”中绑定“与目标互动”按键|r
     >>|cRXP_WARN_如果船只刚刚抵达，跳过此步骤|r
-    .vendor 1457 >> |cRXP_BUY_从他那里购买|r |T134831:0|t[治疗药水] |cRXP_BUY_(如果有)|r
+    .vendor 1457 >> |cRXP_BUY_购买|r |T134831:0|t[治疗药水] |cRXP_BUY_从他那里(如果有)|r
     .target 萨莫尔·菲斯蒂沃斯
     .money <0.03
 step
@@ -3648,7 +3648,7 @@ step
     .goto 1437/0,-715.87,-3697.48
     >>隔墙与 |cRXP_FRIENDLY_德温|r 对话
     >>|cRXP_WARN_如果船只刚刚抵达，跳过此步骤|r
-    .vendor 1453 >> |cRXP_BUY_从他那里购买|r |T134831:0|t[治疗药水] |cRXP_BUY_(如果有)|r
+    .vendor 1453 >> |cRXP_BUY_购买|r |T134831:0|t[治疗药水] |cRXP_BUY_从他那里(如果有)|r
     .target 德温·晨光
     .money <0.03
 step
@@ -3659,7 +3659,7 @@ step
 step
     #completewith next
     #requires DarkshoreBoat
-    +|cRXP_WARN_开始狂按|r |T132794:0|t[造水术 等级2] |cRXP_WARN_以制造尽可能多的水|r
+    +|cRXP_WARN_开始狂按|r |T132794:0|t|T132794:0|t[造水术 等级2] |cRXP_WARN_以制造尽可能多的水|r
 step
     #label Darkshore
     .goto 1437/0,-565.34,-3724.77
@@ -3886,7 +3886,7 @@ step
     #label Bones
     .goto 1439/1,558.78,6111.57
     >>拾取 |cRXP_LOOT_搁浅的海洋生物|r
-    >>|cRXP_WARN_小心附近的|cRXP_ENEMY_灰雾海岸行者|r拥有|r |T132307:0|t[移动速度提升]
+    >>|cRXP_WARN_小心附近的|cRXP_ENEMY_灰雾海岸行者|r拥有|r |T132307:0|t|T132307:0|t[移动速度提升]
     >>|cRXP_WARN_该操作有 5 秒施法时间|r
     .complete 3524,1 --Sea Creature Bones (1)
 step
@@ -4110,12 +4110,12 @@ step
     +|cRXP_WARN_开始狂按|r |T132794:0|t|T132794:0|t[造水术 等级2] |cRXP_WARN_在乘坐飞行前尽可能多地造水|r
 step << Gnome
     .goto 1455/0,-1152.39,-4820.914
-    >>与 |cRXP_FRIENDLY_格莱斯|r 对话
+    >>与|cRXP_FRIENDLY_格莱斯|r 对话
     .accept 6392 >>接受任务 向格雷姆罗克回复
     .target 格莱斯·瑟登
 step
     .goto 1455/0,-1152.39,-4820.914
-    >>与 |cRXP_FRIENDLY_格莱斯|r 对话
+    >>与|cRXP_FRIENDLY_格莱斯|r 对话
     .fly Thelsamar >> 飞往塞尔萨玛
     .target 格莱斯·瑟登
 ]])
@@ -4672,7 +4672,7 @@ step << Gnome
     .use 17117
 step
     >>与|cRXP_FRIENDLY_蒙提|r 对话
-    >>等剧情结束 << Gnome
+    >>|cRXP_WARN_等待剧情演出完成|r << Gnome
     .turnin 6661 >> 交任务 捕捉矿道老鼠 << Gnome
     .timer 13,捕捉矿道老鼠剧情表演 << Gnome
     .accept 6662 >> 接受任务 我的兄弟，尼普希
@@ -4775,7 +4775,7 @@ step
 step
     .goto 1453/0,822.16,-8865.60
     >>进入建筑
-    >>与 |cRXP_FRIENDLY_艾代尔|r 对话
+    >>与|cRXP_FRIENDLY_艾代尔|r 对话
     .vendor 1316 >> |cRXP_BUY_从他那里购买非智力|r |T134943:0|t|T134943:0|t[卷轴] |cRXP_BUY_（如果有货）|r
     .money <0.0090
     .target 艾代尔·吉尔罗
@@ -5065,7 +5065,7 @@ step
     .mob 森林陆行鸟雏鸟
 step
     #completewith Bash
-    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
     .complete 1002,1 --Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
 step
@@ -5385,7 +5385,7 @@ step
 step
     #label Talisman
     .goto 1439/1,-480.05,6888.84
-    >>等剧情结束
+    >>|cRXP_WARN_等待剧情演出完成|r
     >>击杀|cRXP_ENEMY_萨巴克希斯|r
     >>拾取掉落地上的|cRXP_PICK_萨布拉克斯的恶魔之袋|r，从中获得|cRXP_LOOT_堕落护符|r
     >>|cRXP_WARN_该操作有 5 秒施法时间|r
@@ -5636,17 +5636,17 @@ step
     .goto 1453/0,612.45,-8806.18,12,0
     .goto 1453/0,528.43,-8850.28,20,0
     .goto 1453/0,532.20,-8863.72,15,0
-    .goto 1453/0,490.12,-8835.67,10 >>朝|cRXP_FRIENDLY_杜加尔|r 走去
+    .goto 1453/0,490.12,-8835.67,10 >>朝|cRXP_FRIENDLY_杜加尔|r走去
 step << Human
     .goto 1453/0,490.12,-8835.67
-    >>与|cRXP_FRIENDLY_杜加尔|r交谈
+    >>与|cRXP_FRIENDLY_杜加尔|r 交谈
     .turnin 6261 >> 交任务 杜加尔·朗德瑞克
     .accept 6285 >> 接受任务 返回西部荒野
     .target 杜加尔·朗德瑞克
 step
     #completewith next << Human
     .goto 1453/0,490.12,-8835.67
-    >>与|cRXP_FRIENDLY_杜加尔|r交谈
+    >>与|cRXP_FRIENDLY_杜加尔|r 交谈
     .fp Stormwind City >> 获取暴风城的飞行路径 << Gnome
     .fly Westfall >> 飞往西部荒野 << Human
     .target 杜加尔·朗德瑞克
@@ -6208,7 +6208,7 @@ step
 step
     .goto 1453/0,822.16,-8865.60
     >>进入建筑
-    >>与 |cRXP_FRIENDLY_艾代尔|r 对话
+    >>与|cRXP_FRIENDLY_艾代尔|r 对话
     .vendor 1316 >> |cRXP_BUY_从他那里购买非智力|r |T134943:0|t|T134943:0|t[卷轴] |cRXP_BUY_（如果有货）|r
     .target 艾代尔·吉尔罗
 step
@@ -6390,7 +6390,7 @@ step
     .isOnQuest 5321
 step
     #completewith Glaive1
-    >>AOE |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
+    >>AOE击杀|cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
     >>|cRXP_ENEMY_月夜猛虎之嗣|r与|cRXP_ENEMY_灰鬃蓟熊|r及|cRXP_ENEMY_巨型森林行者|r共享刷新点
    .complete 986,1 --Fine Moonstalker Pelt (5)
    .mob 月夜雄虎
@@ -6475,7 +6475,7 @@ step
    .isOnQuest 950
 step
     #completewith Remtravel1
-    >>AOE |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
+    >>AOE击杀|cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
     >>|cRXP_ENEMY_月夜猛虎之嗣|r与|cRXP_ENEMY_灰鬃蓟熊|r及|cRXP_ENEMY_巨型森林行者|r共享刷新点
     .complete 986,1 --Fine Moonstalker Pelt (5)
     .mob 月夜雄虎
@@ -6514,7 +6514,7 @@ step
     .isOnQuest 950
 step
     #completewith SeaC
-    >>AOE |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
+    >>AOE击杀|cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
     >>|cRXP_ENEMY_月夜猛虎之嗣|r与|cRXP_ENEMY_灰鬃蓟熊|r及|cRXP_ENEMY_巨型森林行者|r共享刷新点
     .complete 986,1 --Fine Moonstalker Pelt (5)
     .mob 月夜雄虎
@@ -6617,7 +6617,7 @@ step
     .isOnQuest 950
 step
     #completewith SeaCreatureGiga
-    >>AOE |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
+    >>AOE击杀|cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
     >>|cRXP_ENEMY_月夜猛虎之嗣|r与|cRXP_ENEMY_灰鬃蓟熊|r及|cRXP_ENEMY_巨型森林行者|r共享刷新点
     .complete 986,1 --Fine Moonstalker Pelt (5)
     .mob 月夜雄虎
@@ -6697,7 +6697,7 @@ step
     .accept 4733 >>接受任务 搁浅的海洋生物
 step
     #completewith Remtravel3
-    >>AOE |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
+    >>AOE击杀|cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
     >>|cRXP_ENEMY_月夜猛虎之嗣|r与|cRXP_ENEMY_灰鬃蓟熊|r及|cRXP_ENEMY_巨型森林行者|r共享刷新点
     .complete 986,1 --Fine Moonstalker Pelt (5)
     .mob 月夜雄虎
@@ -6735,7 +6735,7 @@ step
     .mob Gravelflint Bonesnapper
 step
     #completewith Glaive2
-    >>AOE |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
+    >>AOE击杀|cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
     >>|cRXP_ENEMY_月夜猛虎之嗣|r与|cRXP_ENEMY_灰鬃蓟熊|r及|cRXP_ENEMY_巨型森林行者|r共享刷新点
     .complete 986,1 --Fine Moonstalker Pelt (5)
     .mob 月夜雄虎
@@ -6802,7 +6802,7 @@ step
     .target 瑟瑞露尼
 step
     #completewith Onu3
-    >>AOE |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
+    >>AOE击杀|cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
     >>|cRXP_ENEMY_月夜猛虎之嗣|r与|cRXP_ENEMY_灰鬃蓟熊|r及|cRXP_ENEMY_巨型森林行者|r共享刷新点
     .complete 986,1 --Fine Moonstalker Pelt (5)
     .mob 月夜雄虎
@@ -6839,7 +6839,7 @@ step
     .isOnQuest 5321
 step
     #completewith 525
-    >>AOE |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
+    >>AOE击杀|cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的|cRXP_LOOT_优质月夜猛虎毛皮|r
     >>|cRXP_ENEMY_月夜猛虎之嗣|r与|cRXP_ENEMY_灰鬃蓟熊|r及|cRXP_ENEMY_巨型森林行者|r共享刷新点
     .complete 986,1 --Fine Moonstalker Pelt (5)
     .mob 月夜雄虎
@@ -7026,7 +7026,7 @@ step
 step
     #completewith next
     #requires BoarM
-    +|cRXP_WARN_开始狂按|r |T132794:0|t[造水术 等级2] |cRXP_WARN_以制造尽可能多的水|r
+    +|cRXP_WARN_开始狂按|r |T132794:0|t|T132794:0|t[造水术 等级2] |cRXP_WARN_以制造尽可能多的水|r
 step
     #label Teldrassil
     .goto 1438/1,1018.75,8564.77,100 >> 乘船前往泰达希尔
@@ -7102,7 +7102,7 @@ step
     >>|T132917:0|t[轻羽毛]
     >>|T132911:0|t|T132911:0|t[毛料]
     >>|T133970:0|t[狼肋排]
-    >>|T134431:0|t|T134431:0|t[神秘的化石]
+    >>|T134431:0|t[神秘的化石]
     .target 牛顿·伯恩赛德
 step
     #completewith next
@@ -7188,7 +7188,7 @@ step
 step
     .goto 1453/0,822.16,-8865.60
     >>进入建筑
-    >>与 |cRXP_FRIENDLY_艾代尔|r 对话
+    >>与|cRXP_FRIENDLY_艾代尔|r 对话
     .vendor 1316 >> |cRXP_BUY_从他那里购买非智力|r |T134943:0|t|T134943:0|t[卷轴] |cRXP_BUY_（如果有货）|r
     >>|cRXP_WARN_不要让你的钱低于18银31铜|r
     .money <0.1831
@@ -7197,7 +7197,7 @@ step
     #label Adair
     .goto 1453/0,822.16,-8865.60
     >>进入建筑
-    >>与 |cRXP_FRIENDLY_艾代尔|r 对话
+    >>与|cRXP_FRIENDLY_艾代尔|r 对话
     .vendor 1316 >> |cRXP_BUY_从他那里购买非智力|r |T134943:0|t|T134943:0|t[卷轴] |cRXP_BUY_（如果有货）|r
     >>|cRXP_WARN_不要让你的钱低于 26银31铜|r
     .money <0.2631
@@ -7205,7 +7205,7 @@ step
 step
     #completewith next
     .goto 1453/0,872.30,-8803.220,5,0
-    .goto 1453/0,872.70,-8682.39,20 >>沿着墙边跑上去，而不是绕过去
+    .goto 1453/0,872.70,-8682.39,20 >>沿着墙边往上跑，而不是绕过
 step
     .goto 1453/0,766.64,-8623.23
     >>与 |cRXP_FRIENDLY_克里斯托弗修士|r 对话
@@ -7234,7 +7234,7 @@ step
     .goto 1453/0,405.03,-8486.89,20,0
     .goto 1453/0,442.94,-8427.47,20,0
     .goto 1453/0,435.41,-8381.66,20,0
-    .goto 1453/0,383.66,-8345.63,12 >>前往 |cRXP_FRIENDLY_米尔顿|r
+    .goto 1453/0,383.66,-8345.63,12 >>前往|cRXP_FRIENDLY_米尔顿|r
 step
     .goto 1453/0,383.66,-8345.63
     >>与 |cRXP_FRIENDLY_米尔顿|r 对话
@@ -7301,7 +7301,7 @@ step
 step
     #requires FarleyHome
     .goto 1429/0,-186.46,-8874.91
-    >>与 |cRXP_FRIENDLY_帕克斯顿修士|r 对话
+    >>与 |cRXP_FRIENDLY_帕克斯顿|r 对话
     .turnin 344 >> 交任务 帕克斯顿修士
     .accept 345 >> 接受任务 墨水短缺
     .target Brother Paxton
@@ -7937,13 +7937,13 @@ step
     .goto 1429/0,-186.46,-8874.91,10 >>前去找 |cRXP_FRIENDLY_帕克斯顿修士|r
 step
     .goto 1429/0,-186.46,-8874.91
-    >>与 |cRXP_FRIENDLY_帕克斯顿修士|r 对话
+    >>与 |cRXP_FRIENDLY_帕克斯顿|r 对话
     .turnin 347 >> 交任务 瑞斯班矿石
     .accept 346 >> 接受任务 克里斯托弗的书
     .target Brother Paxton
 step
     #completewith CharysEnd
-    .cast 3561 >> 施放 |T135763:0|t[传送：暴风城]
+    .cast 3561 >> 施放|T135763:0|t[传送：暴风城]
     .zoneskip Stormwind City
 step
     #completewith CharysEnd
@@ -8017,13 +8017,13 @@ step
     #label AdairX
     .goto 1453/0,822.16,-8865.60
     >>进入建筑
-    >>与 |cRXP_FRIENDLY_艾代尔|r 对话
+    >>与|cRXP_FRIENDLY_艾代尔|r 对话
     .vendor 1316 >> |cRXP_BUY_从他那里购买非智力|r |T134943:0|t|T134943:0|t[卷轴] |cRXP_BUY_（如果有货）|r
     .target 艾代尔·吉尔罗
 step
     #completewith next
     .goto 1453/0,872.30,-8803.220,5,0
-    .goto 1453/0,872.70,-8682.39,20 >>沿着墙边跑上去，而不是绕过去
+    .goto 1453/0,872.70,-8682.39,20 >>沿着墙边往上跑，而不是绕过
 step
     .goto 1453/0,766.64,-8623.23
     >>与 |cRXP_FRIENDLY_克里斯托弗修士|r 对话
@@ -8062,16 +8062,16 @@ step
     >>|T132917:0|t[轻羽毛]
     >>|T132911:0|t|T132911:0|t[毛料]
     >>|T133970:0|t[狼肋排]
-    >>|T133277:0|t[阿祖拉的铭文饰品]
+    >>|T133277:0|t|T133277:0|t[阿祖拉的铭文饰品]
     >>|T133849:0|t|T133849:0|t[暴风城特产调料]
     >>|T133629:0|t[斯温的货物]
-    >>|T132761:0|t[一箱马掌]
+    >>|T132761:0|t|T132761:0|t[一箱马掌]
     .target 拜雷·石衣
 step
     #label BankDeposit
     .goto 1455/0,-997.66,-4886.49
     .bankwithdraw 4654 >> 从你的银行中取出以下物品：
-    >>|T134431:0|t|T134431:0|t[神秘的化石]
+    >>|T134431:0|t[神秘的化石]
     .target 拜雷·石衣
 step
     .goto 1455/0,-915.2,-4606.38
@@ -8094,7 +8094,7 @@ step
     #completewith next
     #label FlyMene
     .goto 1455/0,-1152.39,-4820.914
-    >>与 |cRXP_FRIENDLY_格莱斯|r 对话
+    >>与|cRXP_FRIENDLY_格莱斯|r 对话
     .fly Menethil >> 飞往米奈希尔港，湿地
     .target 格莱斯·瑟登
 step

@@ -532,7 +532,7 @@ step << Priest
     .train 425215,1
 step << Priest
     .train 425215 >> |cRXP_WARN_使用|r |T136222:0|t|T237566:0|t[|cRXP_FRIENDLY_虔诚勇士的回忆|r] |cRXP_WARN_来训练|r |T237566:0|t|T237566:0|t[扭曲信仰]
-    >>|cRXP_WARN_你必须在圣洁区域（如北郡修道院、暴风城大教堂、安威玛尔的光线祭坛、洛克莫丹或铁炉堡的神秘结界）输入/kneel以获得|r |T135934:0|t|T136057:0|t|T136057:0|t|T136057:0|t[冥想] |cRXP_WARN_buff|r
+    >>|cRXP_WARN_你必须在圣洁区域（如北郡修道院、暴风城大教堂、安威玛尔的光线祭坛、洛克莫丹或铁炉堡的神秘结界）输入/kneel以获得|r |T135934:0|t|T136057:0|t|T136057:0|t|T136057:0|t[冥想] |cRXP_WARN_增益效果|r
     .use 205905
     .itemcount 205905,1
 ]])
@@ -595,7 +595,7 @@ step << Priest
     .mob 霜鬃先知
     .train 402852,1
 step << Priest
-    .train 402852 >> |cRXP_WARN_使用|r |T135975:0|t|T237570:0|t|cRXP_FRIENDLY_遭渎城堡的预言|r |cRXP_WARN_来训练|r |T237570:0|t|T237570:0|t裂魂魔
+    .train 402852 >> |cRXP_WARN_使用|r |T135975:0|t|cRXP_FRIENDLY_遭渎城堡的预言|r |cRXP_WARN_来训练|r |T237570:0|t[裂魂魔]
     >>|cRXP_WARN_你必须在圣洁区域（如北郡修道院、暴风城大教堂、安威玛尔的光明祭坛、洛克莫丹或铁炉堡的神秘结界）输入/kneel，以获得2层|r |T135934:0|t|T136057:0|t|T136057:0|t|T136057:0|t[冥想] |cRXP_WARN_增益效果|r
     .use 205947
     .itemcount 205947,1
@@ -644,7 +644,7 @@ step << Priest
     .mob Shadow Sprite
     .train 402852,1
 step << Priest
-    .train 402852 >> |cRXP_WARN_使用|r |T135975:0|t|T237570:0|t|cRXP_FRIENDLY_遭渎城堡的预言|r |cRXP_WARN_来训练|r |T237570:0|t|T237570:0|t裂魂魔
+    .train 402852 >> |cRXP_WARN_使用|r |T135975:0|t|cRXP_FRIENDLY_遭渎城堡的预言|r |cRXP_WARN_来训练|r |T237570:0|t[裂魂魔]
     >>|cRXP_WARN_你必须在圣洁区域（如一座月亮井、北郡修道院、暴风城大教堂、安威玛尔的光线祭坛、洛克莫丹或铁炉堡的神秘结界）输入/下跪以获得2层|r |T135934:0|t|T136057:0|t[冥想] |cRXP_WARN_buff|r
     .use 205947
     .itemcount 205947,1
@@ -796,7 +796,7 @@ step << Troll
     .itemcount 205932,1
 step << Undead
     >>你现在必须获得两个|T237569:0|t|T136077:0|t[冥想] buff
-    >>你必须在以下地点之一的祭坛前|cRXP_WARN_/kneel|r，然后与出现的灵魂交谈：森金村或十字路口
+    >>你必须在以下地点之一的祭坛前|cRXP_WARN_/kneel|r，然后与出现的灵魂对话：森金村或十字路口
     .emote KNEEL,208309
     .goto The Barrens,51.5,29.5,0
     .goto The Barrens,50.7,32.7,0
@@ -835,7 +835,7 @@ step << Troll
     .itemcount 205932,1
 step << Undead
     >>你现在必须获得两个|T237569:0|t|T136077:0|t[冥想] buff
-    >>你必须在以下地点之一的祭坛前|cRXP_WARN_/kneel|r，然后与出现的灵魂交谈：森金村或十字路口
+    >>你必须在以下地点之一的祭坛前|cRXP_WARN_/kneel|r，然后与出现的灵魂对话：森金村或十字路口
     .emote KNEEL,208309
     .goto Durotar,55.32,72.66,0
     .goto The Barrens,51.5,29.5,0

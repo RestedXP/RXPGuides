@@ -462,7 +462,7 @@ step
 step << Human
     .goto Loch Modan,34.8,48.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与里面的 |cRXP_FRIENDLY_雅尼·铁心|r 对话
-    .vendor >> |cRXP_BUY_商人垃圾物品，购买最多四个|r |T133634:0|t[棕色小袋] |cRXP_BUY_如果你还需要|r
+    .vendor >> |cRXP_BUY_垃圾卖店，购买最多四个|r |T133634:0|t[棕色小袋] |cRXP_BUY_如果你还需要|r
     .target 雅尼·铁心
 step << Dwarf/Gnome
     #label ThelsaHS
@@ -602,7 +602,7 @@ step << Dwarf Paladin
     .goto Ironforge,24.2,6.8,12 >>前往 |cRXP_FRIENDLY_布兰度尔·铁锤|r
 step << Dwarf Paladin
     .goto Ironforge,23.131,6.143
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_布兰度尔·铁锤|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_布兰度尔·铁锤|r 对话
     .accept 2999 >>接受任务圣洁之书
     .trainer >> 训练你的职业技能
     .target 布兰度尔·铁锤
@@ -1026,7 +1026,7 @@ step << Dwarf Paladin/Dwarf Hunter
 step << !Human
     .goto Loch Modan,34.8,48.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与里面的 |cRXP_FRIENDLY_雅尼·铁心|r 对话
-    .vendor >> |cRXP_BUY_商人垃圾物品，购买最多四个|r |T133634:0|t[棕色小袋] |cRXP_BUY_如果你还需要|r
+    .vendor >> |cRXP_BUY_垃圾卖店，购买最多四个|r |T133634:0|t[棕色小袋] |cRXP_BUY_如果你还需要|r
     .target 雅尼·铁心
 ]])
 

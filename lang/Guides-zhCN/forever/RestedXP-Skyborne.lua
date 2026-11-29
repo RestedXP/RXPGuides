@@ -9,8 +9,8 @@ RXPGuides.RegisterGuide([[
 #displayname 1-9级 天裔 << Horde
 #group RestedXP 无限指南 (联盟) << Alliance
 #group RestedXP 无限指南 (部落) << Horde
-#subgroup Speedrun 指南 1-20 << Alliance
-#subgroup Speedrun 指南 1-22 << Horde
+#subgroup 速通指南 1-20级 << Alliance
+#subgroup 速通指南 1-22级 << Horde
 #next 9-13级 泽风岛
 #defaultfor Skyborne
 
@@ -78,7 +78,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_埃拉特雷尔·轻羽::251368|r 对话。
     *|cRXP_WARN_不要使用 |r|T132845:0|t[Walk on Air] |cRXP_WARN_，因为我们很快会需要它|r。
     .turnin 92462 >>交任务 虫灾调查
-    .accept 92463 >>接受任务 卷云蝇女王
+    .accept 92463 >>接受任务 卷云蝇后
     .target Elatrell Featherlight::251368
 step << Warrior
     .money <0.0010
@@ -145,11 +145,11 @@ step << Skyborne
     .target Rorian the Dayseeker::251361
     .accept 92464 >>接受任务 元素动荡
     .accept 92481 >>接受任务 奥术学徒 << Mage
-    .accept 92483 >>接受任务 安于暗影 << Rogue
+    .accept 92483 >>接受任务 隐于暗影 << Rogue
     .accept 92482 >>接受任务 猎人之道 << Hunter
     .accept 92484 >>接受任务 拥抱元素 << Shaman
     .accept 92532 >>接受任务 战士之路 << Warrior
-    .accept 92485 >>接受任务 自然的学员 << Druid
+    .accept 92485 >>接受任务 自然学徒 << Druid
 --Split so players can complete this later if they used Walk on Air early
 step << Skyborne
     .isQuestComplete 92474 --Falling With Style
@@ -164,15 +164,15 @@ step << !Skyborne
     .target Rorian the Dayseeker::251361
     .accept 92464 >>接受任务 元素动荡
     .accept 92481 >>接受任务 奥术学徒 << Alliance Mage
-    .accept 92483 >>接受任务 安于暗影 << Rogue
+    .accept 92483 >>接受任务 隐于暗影 << Rogue
     .accept 92482 >>接受任务 猎人之道 << Hunter
     .accept 92484 >>接受任务 拥抱元素 << Horde Shaman
     .accept 92532 >>接受任务 战士之路 << Warrior
-    .accept 92485 >>接受任务 自然的学员 << Druid
+    .accept 92485 >>接受任务 自然学徒 << Druid
 step << Druid
     .goto 2521,41.653,23.337
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_锡顿·银风::251373|r 对话。
-    .turnin 92485 >>交任务 自然的学员
+    .turnin 92485 >>交任务 自然学徒
     .target Xyton Silverwind::251373
 step << Druid
     .money <0.0010
@@ -206,7 +206,7 @@ step << Horde Shaman
     .xp <1,1
     .goto 2521,42.79,23.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塑风者波罗::251374|r 对话。
-    .train 8017 >>学习 |T136086:0|t[石化武器]
+    .train 8017 >>影袭 |T136086:0|t[石化武器]
     .target Windshaper Boro::251374
     .skipgossipid 136811
 step << Hunter
@@ -249,7 +249,7 @@ step << Horde !Warrior !Rogue/Alliance !Warrior !Rogue !Hunter
 step
     .goto 2521,43.37,23.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_收藏家达莉亚::251363|r 对话。
-    .accept 93552 >>接受任务 采集风之石
+    .accept 93552 >>接受任务 采集风石
     .target Dalia the Collector::251363
 step
     #completewith next
@@ -270,7 +270,7 @@ step << Alliance Hunter/Horde Rogue/Horde Warrior
 step << Alliance
     .goto 2521,43.33,24.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_法罗恩·秋风::251371|r 对话。
-    .accept 92597 >>接受任务 读取魔网
+    .accept 92597 >>接受任务 阅读魔网
     .target Falorne Fallwind::251371
 
 -- ============================================================================
@@ -339,7 +339,7 @@ step << Horde Shaman
 step << Horde Shaman
     #completewith next
     .subzoneskip 16622,1 -- Thendal Grove
-    .hs >>炉石回到森达尔村
+    .hs >>炉石回到申达尔村
     .cooldown item,6948,>0 --Hearthstone
 step << Horde Shaman
     .goto 2521,42.788,23.566
@@ -509,7 +509,7 @@ step << Alliance/!Shaman
     .target Yala Windwatcher::249363
 step << Alliance/!Shaman
     #completewith next
-    .hs >>炉石回到森达尔村
+    .hs >>炉石回到申达尔村
     .cooldown item,6948,>0 --Hearthstone
 step << !Shaman
     #completewith next
@@ -518,7 +518,7 @@ step << !Shaman
     .goto 2521,43.89,22.27,40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_收藏家达莉亚::251363|r 对话。
     *|cRXP_WARN_选择采矿、草药学或剥皮中的一项|r。
-    .turnin 93552 >>交任务 采集风之石
+    .turnin 93552 >>交任务 采集风石
     .target Dalia the Collector::251363
 step << !Shaman
     #completewith Harvesting Windstones2
@@ -529,12 +529,12 @@ step
     .goto 2521,43.37,23.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_收藏家达莉亚::251363|r 对话。
     *|cRXP_WARN_选择采矿、草药学或剥皮中的一项|r。
-    .turnin 93552 >>交任务 采集风之石
+    .turnin 93552 >>交任务 采集风石
     .target Dalia the Collector::251363
 step << Rogue
     .goto 2521,43.74,24.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_阿克利·暮刃::251389|r 对话。
-    .turnin 92483 >>交任务 暗影中的家园
+    .turnin 92483 >>交任务 隐于暗影
     .target Akeri Duskblade::251389
 step << Warrior
     .money <0.02
@@ -557,27 +557,27 @@ step << Warrior
 step
     .goto 2521,43.44,24.80
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_埃拉特雷尔·轻羽::251368|r 对话。
-    .turnin 92463,3 >>交任务 卷云蝇女王
+    .turnin 92463,3 >>交任务 卷云蝇后
     .target Elatrell Featherlight::251368
 step << Alliance
     .goto 2521,43.33,24.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_法罗恩·秋风::251371|r 对话。
-    .turnin 92597 >>交任务 读取魔网
+    .turnin 92597 >>交任务 阅读魔网
     .target Falorne Fallwind::251371
 step
     #completewith Turn in Return to Rorian
     .itemcount 247840,1 -- Mining for Dummies
-    .train 2575 >>|cRXP_WARN_在前往任务发布者的途中使用|r |T4625105:0|t[采矿傻瓜教程]。
+    .train 2575 >>|cRXP_WARN_在前去找任务NPC的途中使用|r |T4625105:0|t[采矿傻瓜教程]。
     .use 247840 -- Mining for Dummies
 step
     #completewith Turn in Return to Rorian
     .itemcount 247841,1 -- Wild Harvest
-    .train 2366 >>|cRXP_WARN_在前往任务发布者的途中使用|r |T4624731:0|t[荒野采摘]。
+    .train 2366 >>|cRXP_WARN_在前去找任务NPC的途中使用|r |T4624731:0|t[荒野采摘]。
     .use 247841 -- Wild Harvest
 step
     #completewith Turn in Return to Rorian
     .itemcount 247846,1 -- Pelt Collecting for Beginners
-    .train 8613 >>|cRXP_WARN_在前往任务发布者的途中使用|r |T4624731:0|t[兽皮收集入门]。
+    .train 8613 >>|cRXP_WARN_在前去找任务NPC的途中使用|r |T4624731:0|t[兽皮收集入门]。
     .use 247846 -- Pelt Collecting for Beginners
 step << Warrior
     .money <0.02
@@ -1085,7 +1085,7 @@ step << Mage
     .xp <6,1
     .goto 2521,45.1,45.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多莉·明语::251379|r 对话。
-    .train 143 >>学习 |T135812:0|t[火球术 (等级 2)]
+    .train 143 >>学习 |T135812:0|t[火球术（等级 2）]
     .train 2136 >>学习 |T135807:0|t[火焰冲击]
     -- .train 1296017 >>Train |T8188276:0|t[Comprehend Scroll]
     --  Comprehend Scroll early can be good,if you get scrolls and don't go polymorphed
@@ -1100,7 +1100,7 @@ step << Alliance
     .goto 2521,45.04,46.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拉西里尔·日矛::251903|r 对话。
     .complete 93461,1 --1/1 Speak with Rathiril Sunlance
-    .accept 92596 >>接受任务 高阶教团
+    .accept 92596 >>接受任务 高阶会
     .target Rathiril Sunlance::251903
 step << Alliance
     .goto 2521,45.04,46.49
@@ -1116,7 +1116,7 @@ step << Alliance
 step << Alliance
     .goto 2521,44.98,46.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拉西里尔·日矛::251903|r 对话。
-    .turnin 92596 >>交任务 高阶教团
+    .turnin 92596 >>交任务 高阶会
     .accept 94413 >>接受任务 魔法挑衅
     .target Rathiril Sunlance::251903
 step << Alliance Rogue
@@ -1125,7 +1125,7 @@ step << Alliance Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭 (等级 2)]
+    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
     .train 1776 >>学习 |T132155:0|t[凿击]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1134,7 +1134,7 @@ step << Alliance Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >> 学习 |T136189:0|t[影袭 (等级 2)]
+    .train 1757 >> 学习 |T136189:0|t[影袭（等级 2）]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 -- step << Mage
@@ -1239,7 +1239,7 @@ step << Horde Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭 (等级 2)]
+    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
     .train 1776 >>学习 |T132155:0|t[凿击]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1248,7 +1248,7 @@ step << Horde Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >> 学习 |T136189:0|t[影袭 (等级 2)]
+    .train 1757 >> 学习 |T136189:0|t[影袭（等级 2）]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 
@@ -1333,7 +1333,7 @@ step << Mage
     .xp <6,1
     .goto 2521,45.1,45.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多莉·明语::251379|r 对话。
-    .train 143 >>学习 |T135812:0|t[火球术 (等级 2)]
+    .train 143 >>学习 |T135812:0|t[火球术（等级 2）]
     .train 2136 >>学习 |T135807:0|t[火焰冲击]
     -- .train 1296017 >>Train |T8188276:0|t[Comprehend Scroll]
     --  Comprehend Scroll early can be good,if you get scrolls and don't go polymorphed
@@ -1493,7 +1493,7 @@ step << Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭 (等级 2)]
+    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
     .train 1776 >>学习 |T132155:0|t[凿击]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1504,7 +1504,7 @@ step << Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭 (等级 2)]
+    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 step
@@ -1711,7 +1711,7 @@ step << Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭 (等级 2)]
+    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
     .train 1776 >>学习 |T132155:0|t[凿击]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1854,7 +1854,7 @@ step << Mage
     .xp <6,1
     .goto 2521,45.1,45.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多莉·明语::251379|r 对话。
-    .train 143 >>学习 |T135812:0|t[火球术 (等级 2)]
+    .train 143 >>学习 |T135812:0|t[火球术（等级 2）]
     .train 2136 >>学习 |T135807:0|t[火焰冲击]
     .train 1296017 >>学习 |T8188276:0|t[理解卷轴]
     .skipgossipid 136807,1
@@ -2307,7 +2307,7 @@ step
     .isQuestComplete 97968 --Camping 101: Herbalism
     .isQuestComplete 92516 --Hippogryph Harassment
     .goto 2521,43.0,43.6
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Halassa Fernbreeze::257021|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈拉萨·蕨风::257021|r 对话。
     .turnin 97968 >>交任务 露营基础：草药学
     .target Halassa Fernbreeze::257021
 step
@@ -2636,7 +2636,7 @@ step
     .cooldown spell,1259416,>0,1 -- Walk on Air
     .goto 2521,45.374,53.512,25,0
     .goto 2521,46.880,56.242
-    .cast 1259416 >>从山上跳下，使用 |T132845:0|t[踏空而行] 飞向任务发布者。
+    .cast 1259416 >>从山上跳下，使用 |T132845:0|t[踏空而行] 飞向任务NPC。
     .usespell 1259416
 step
     .goto 2521,45.412,53.485,20,0
@@ -3131,7 +3131,7 @@ step
     .isQuestComplete 97968 --Camping 101: Herbalism
     .isQuestComplete 92550 -- Havoc in the Highlands
     .goto 2521,43.0,43.6
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Halassa Fernbreeze::257021|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈拉萨·蕨风::257021|r 对话。
     .turnin 97968 >>交任务 露营基础：草药学
     .target Halassa Fernbreeze::257021
 step
@@ -3241,8 +3241,8 @@ RXPGuides.RegisterGuide([[
 #displayname 9-12级 天裔 << Horde
 #group RestedXP 无限指南 (联盟) << Alliance
 #group RestedXP 无限指南 (部落) << Horde
-#subgroup Speedrun 指南 1-20 << Alliance
-#subgroup Speedrun 指南 1-22 << Horde
+#subgroup 速通指南 1-20级 << Alliance
+#subgroup 速通指南 1-22级 << Horde
 #next 13-15级 西部荒野 << Alliance !Hunter
 #next 14-16级 黑海岸 << Alliance Hunter
 #next 12-14级 银松森林 << Horde !Hunter
@@ -3351,7 +3351,7 @@ step
     .isNotOnQuest 93317 -- Crab Season
     .showwhiledead
     .goto 2521,54.99,68.14
-    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Spirit 治疗者::6491|r 对话。
+    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_灵魂医者::6491|r 对话。
     .skipgossipid 96031
     .skipgossipid 98031
     .target Spirit Healer::6491
@@ -3593,7 +3593,7 @@ step << Alliance
     .cooldown spell,1259416,>0,1 -- Walk on Air
     .goto 2521,66.47,76.68,10,0
     .goto 2521,66.63,79.94
-    .cast 1259416 >>从树上跳下并使用 |T132845:0|t[踏空而行] 飞向任务发布者。
+    .cast 1259416 >>从树上跳下并使用 |T132845:0|t[踏空而行] 飞向任务NPC。
     *|cRXP_WARN_如果时机把握准确，你可以在半空中取消飞行，从而落入建筑内|r
     .usespell 1259416
     .macro Cancel Walk on Air,132845 >>取消踏空而行
@@ -4253,7 +4253,7 @@ step << Alliance
 step << Alliance
     .goto 2521,47.51,78.44
     >>跟随 |cRXP_FRIENDLY_阿米莉亚·风野::252800|r。等待剧情演出。
-    *当阿梅莉亚停止时，如果你有营火且附近没有营火，就放置一个。开始烹饪以升级技能。
+    *当阿米莉亚停止时，如果你有营火且附近没有营火，就放置一个。开始烹饪以升级技能。
     .complete 92693,2 --1/1 Follow Aamelia and make your final stand
     .use 279981 -- Basic Campfire Kit
 step << Alliance
@@ -4540,7 +4540,7 @@ step << Hunter
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.82
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在房子里与 |cRXP_FRIENDLY_法尔凡·半风::271465|r 对话。
-    >>|cRXP_BUY_购买并装备|r |T7810733:0|t[泽风弓]
+    >>|cRXP_BUY_购买并装备一把|r |T7810733:0|t[泽风弓]
     .collect 277110,1 --Collect Zephrali Bow
     .vendor 271465 >>出售垃圾，需要时修理
     *别卖 |T133970:0|t[多汁狼肉]、|T132832:0|t[小蛋] 或 |T133972:0|t[陆行鸟肉]。 << Alliance
@@ -4674,7 +4674,7 @@ step << Horde Hunter
 step << Horde Hunter
     #optional
     #completewith next
-    +|cRXP_WARN_右键点击其单位框架并点击解散，解散你的|cRXP_ENEMY_风歌爬行者::254588|r，否则你将无法驯服|r |cRXP_ENEMY_暴躁的狂风踏行者::251707|r
+    +|cRXP_WARN_右键点击其单位框架并点击解散，解散你的|cRXP_ENEMY_风歌爬行者::254588|r，否则你将无法驯服|r |cRXP_ENEMY_暴躁的疾风陆行鸟::251707|r
     *|cRXP_WARN_小心；它被解散时会攻击你|r。
 step << Horde Hunter
     #loop
@@ -4864,7 +4864,7 @@ step << Alliance Hunter
 step << Alliance Hunter
     #optional
     #completewith next
-    +|cRXP_WARN_解散你的|cRXP_ENEMY_风歌爬行者::254588|r，右键点击其单位框架并点击解散，否则你将无法驯服|r |cRXP_ENEMY_暴躁的狂风踏行者::251707|r
+    +|cRXP_WARN_解散你的|cRXP_ENEMY_风歌爬行者::254588|r，右键点击其单位框架并点击解散，否则你将无法驯服|r |cRXP_ENEMY_暴躁的疾风陆行鸟::251707|r
     *|cRXP_WARN_小心；它被解散时会攻击你|r。
 step << Alliance Hunter
     #loop
@@ -5070,7 +5070,7 @@ step << Horde Druid
     .cooldown spell,1259416,>0,1 -- Walk on Air
     .goto 2521,69.01,65.86,20,0
     .goto 2521,69.84,61.73
-    .cast 1259416 >>从山上跳下，使用 |T132845:0|t[踏空而行] 飞向任务发布者。
+    .cast 1259416 >>从山上跳下，使用 |T132845:0|t[踏空而行] 飞向任务NPC。
     .usespell 1259416
 step << Horde Druid
     .goto 2521,69.782,61.609
@@ -5091,7 +5091,7 @@ step << Horde Druid
 step << Horde
     .goto 2521,59.528,66.902,30,0 << Druid
     .goto 2521,56.81,61.11
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_芬达尔·风石::273017|r交谈。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_芬达尔·风石::273017|r 对话。
     *|cRXP_WARN_如果附近有龙卷风，接触它可获得40%移动速度加成，持续5分钟。造成伤害会移除该效果|r。
     .accept 98512 >>接受任务 奥拉凯斯刺客
     .target Fendaal Windstone::273017
@@ -5154,7 +5154,7 @@ step << Horde Druid
     .goto 2521,57.299,63.465,15,0
     .goto 2521,60.250,62.742,20,0
     .goto 2521,69.803,61.660
-    .cast 1259416 >>从|cRXP_WARN_较低的那座山（不是你所在的这座）|r跳下，使用 |T132845:0|t[踏空而行] 飞向任务发布者。
+    .cast 1259416 >>从|cRXP_WARN_较低的那座山（不是你所在的这座）|r跳下，使用 |T132845:0|t[踏空而行] 飞向任务NPC。
     .usespell 1259416
 step << Horde Druid
     .goto 2521,69.803,61.660
@@ -5328,7 +5328,7 @@ step << Alliance Druid
     .cooldown spell,1259416,>0,1 -- Walk on Air
     .goto 2521,69.01,65.86,20,0
     .goto 2521,69.84,61.73
-    .cast 1259416 >>从山上跳下，使用 |T132845:0|t[踏空而行] 飞向任务发布者。
+    .cast 1259416 >>从山上跳下，使用 |T132845:0|t[踏空而行] 飞向任务NPC。
     .usespell 1259416
 step << Alliance Druid
     .goto 2521,69.782,61.609
@@ -5424,7 +5424,7 @@ step << Alliance
     .turnin 92880,1 >>交任务 返回瓦拉纳尔 << Warrior/Paladin
     .turnin 92880,2 >>交任务 返回瓦拉纳尔 << Rogue -- Quickblade's Dagger
     .turnin 92880,3 >>交任务 返回瓦拉纳尔 << Hunter/Mage/Druid/Priest/Warlock
-    .accept 92881 >>接受任务 大长老的请求
+    .accept 92881 >>接受任务 大长者的请求
     .target Valennia Stormfist::252383
 step << Alliance
     #completewith Return to Valanaar
@@ -6402,7 +6402,7 @@ step << Horde
     .goto 2521,63.989,75.090
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_洛瑟鲁姆·星风::252359|r 对话。
     .target Lotheluum Starbreeze::252359
-    .turnin 94491 >>交任务 巢穴的命运
+    .turnin 94491 >>交任务 兽穴的命运
 step << Horde
     #optional
     .isQuestComplete 94896
@@ -6855,7 +6855,7 @@ step << Horde
     .macro Abandon 101,130722 >>放弃任务 101
 step << Alliance
     #completewith Magical City of Dalaran
-    >>放弃任何剩余的 "露营基础" 任务。
+    >>放弃所有剩余的“露营基础”任务。
     *点击主动物品框架中的宏来立即放弃全部。
     .abandon 97970 >>放弃任务 露营基础：采矿
     .abandon 97971 >>放弃任务 露营基础：剥皮
@@ -6934,7 +6934,7 @@ step << Alliance
     .accept 94947 >>接受任务 欢迎来到艾泽拉斯
 step << Alliance Druid
     .goto 1416/0,455.400,444.700
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Alfina Nightgaze|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_阿尔菲娜·夜视|r 对话。
     .accept 94912 >>接受任务 自然之子
     .target Alfina Nightgaze
 step << Alliance
@@ -7036,7 +7036,7 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在堡垒里与 |cRXP_FRIENDLY_伯瓦尔·弗塔根公爵::1748|r 对话。
     .target Highlord Bolvar Fordragon::1748
     .turnin 94947 >>交任务 欢迎来到艾泽拉斯
-    .accept 93963 >>接受任务 探索联盟
+    .accept 93963 >>接受任务 联盟之旅
     .accept 98021 >>接受任务 前往哨兵岭 << !Hunter
 
 
