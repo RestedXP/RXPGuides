@@ -247,24 +247,26 @@ local function GetFlightTime(index)
     flightInfo.timer = nil
 end
 
--- add flight path times to taxi map tooltips:
-_G.hooksecurefunc("TaxiNodeOnButtonEnter", function(button)
-    if not (addon.settings.profile and addon.settings.profile.showFlightTimers) then return end
-
-    local index = button:GetID()
-    if TaxiNodeGetType(index) == "REACHABLE" then
-        local time = GetFlightTime(index)
-        if time and not _G.GameTooltip:IsForbidden() then
-            _G.GameTooltip:AddLine(format("%s %d:%02d", addon.icons.clock, time / 60, time % 60), 1, 1, 1)
-            _G.GameTooltip:Show()
-        end
-        --
-        -- print(index,format("%.02f, %.02f",TaxiGetDestX(index,1)*100,TaxiGetDestY(index,1)*100))
-    end
-end)
-
 flightInfo.startFlight = 0
-_G.hooksecurefunc("TakeTaxiNode", function(index)
-    if flightInfo.activeIndex ~= index then GetFlightTime(index) end
-    flightInfo.startFlight = GetTime()
-end)
+
+function addon:SetupFlightHooks()
+    _G.hooksecurefunc("TakeTaxiNode", function(index)
+        if flightInfo.activeIndex ~= index then GetFlightTime(index) end
+        flightInfo.startFlight = GetTime()
+    end)
+
+    if type(_G.TaxiNodeOnButtonEnter) ~= "function" then return end
+
+    _G.hooksecurefunc("TaxiNodeOnButtonEnter", function(button)
+        if not (addon.settings.profile and addon.settings.profile.showFlightTimers) then return end
+
+        local index = button:GetID()
+        if TaxiNodeGetType(index) == "REACHABLE" then
+            local time = GetFlightTime(index)
+            if time and not _G.GameTooltip:IsForbidden() then
+                _G.GameTooltip:AddLine(format("%s %d:%02d", addon.icons.clock, time / 60, time % 60), 1, 1, 1)
+                _G.GameTooltip:Show()
+            end
+        end
+    end)
+end
