@@ -3827,7 +3827,7 @@ function addon.ui.v2:RegisterRXPV2ActiveStepItem()
             for elementIndex = 1, #elements do
                 element = elements[elementIndex]
 
-                if watchOnly or element.text or element.rawtext or element.tooltipText then
+                if element and (watchOnly or element.text or element.rawtext or element.tooltipText) then
                     visibleCount = visibleCount + 1
                     row = rows[visibleCount]
 
