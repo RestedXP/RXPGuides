@@ -16,13 +16,13 @@ function addon.ui.v2.configurator.IsSupportedClient()
 end
 
 function addon.ui.v2.configurator:Setup()
-    if not self.IsSupportedClient() then return end
-
     L = addon.locale.Get
+    self:RegisterRXPV2GuideConfiguratorOption()
+
+    if not self.IsSupportedClient() then return end
 
     self:RegisterRXPV2GuideConfiguratorCard()
     self:RegisterRXPV2GuideConfigurator()
-    self:RegisterRXPV2GuideConfiguratorOption()
     self:RegisterRXPV2GuideConfiguratorOptionPadding()
     self:RegisterRXPV2GuideConfiguratorHeading()
 end

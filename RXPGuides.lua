@@ -1593,6 +1593,7 @@ function addon:OnInitialize()
     self:SetupFlightHooks()
     addon:CreateActiveItemFrame()
     addon.comms:Setup()
+    addon.orphans:Setup()
     addon.targeting:Setup()
     if addon.talents then addon.talents:Setup() end
     if addon.settings.profile.enableTracker then

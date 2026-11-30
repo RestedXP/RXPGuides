@@ -586,7 +586,7 @@ function addon.settings:CreateAceOptionsPanel()
     end
 
     local optionsWidth = 1.08
-    local settingsCache = {invertedOrphans = {}}
+    local settingsCache = {}
 
     local optionsTable = {
         type = "group",
@@ -1584,7 +1584,7 @@ function addon.settings:CreateAceOptionsPanel()
                         end
                     },
                     abandonOrphanedQuests = {
-                        name = L("Cleanup Orphaned Quests"), -- TODO locale
+                        name = L("Cleanup Orphaned Quests"),
                         desc = L("Cleanup obsolete or leftover quests"),
                         order = 10.1,
                         type = "execute",
@@ -1592,23 +1592,9 @@ function addon.settings:CreateAceOptionsPanel()
                         hidden = function()
                             return addon.player.hardcore
                         end,
-                        func = function()
-                            addon.AbandonOrphanedQuests(settingsCache.invertedOrphans)
-                            wipe(settingsCache.invertedOrphans)
-                        end,
-                        confirm = function()
-                            local result = L("Abandon the following quests?")
-
-                            for _, d in ipairs(settingsCache.invertedOrphans) do
-                                result =
-                                    fmt("%s\n%s (level %d)", result,
-                                        d.questLogTitleText, d.level)
-                            end
-
-                            return result
-                        end,
+                        func = function() addon.orphans:ShowCleanup() end,
                         disabled = function()
-                            return #settingsCache.invertedOrphans == 0
+                            return not settingsCache.hasOrphanedQuests
                         end
                     },
                     orphanedQuestBox = {
@@ -1618,17 +1604,13 @@ function addon.settings:CreateAceOptionsPanel()
                             return addon.player.hardcore
                         end,
                         name = function()
-                            -- TODO prevent double call on settings frame load, optimization
-                            -- Explicity not using addon.orphanedList to reduce chance of outdated results
                             local result = ""
-                            local invertedOrphans = addon.GetOrphanedQuests()
-                            for _, d in ipairs(invertedOrphans) do
-                                result =
-                                    fmt("%s\n%s (level %d)", result,
-                                        d.questLogTitleText, d.level)
+                            local orphans = addon.orphans:GetQuests()
+                            for _, quest in ipairs(orphans) do
+                                result = fmt("%s\n%s (level %d)", result, quest.questLogTitleText, quest.level)
                             end
 
-                            settingsCache.invertedOrphans = invertedOrphans
+                            settingsCache.hasOrphanedQuests = #orphans > 0
 
                             return result
                         end,

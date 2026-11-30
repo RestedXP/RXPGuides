@@ -837,6 +837,27 @@ function addon.comms:PrettyPrintTime(s)
     return formattedString
 end
 
+function addon.comms:ShowConfirmation(title, prompt, confirmText, onConfirm)
+    if self.confirmation then self.confirmation:Hide() end
+
+    local popup = AceGUI:Create("RXPV2Popup")
+    self.confirmation = popup
+    popup:SetWidth(480)
+    popup:SetHeight(220)
+    popup:SetTitle(title)
+    popup:SetMessage(prompt)
+    popup:SetButton(1, confirmText, function()
+        popup:Hide()
+        onConfirm()
+    end)
+    popup:SetButton(2, _G.CANCEL, function() popup:Hide() end)
+    popup:SetCallback("OnClose", function(this)
+        self.confirmation = nil
+        this:Release()
+    end)
+    popup:Show()
+end
+
 function addon.comms:ConfirmChoice(lookup, prompt, confirmCallback, payload)
 
     StaticPopupDialogs[lookup] = {

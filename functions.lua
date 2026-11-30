@@ -405,19 +405,19 @@ local IsQuestTurnedIn = function(id,accountWide)
 end
 --QT = IsQuestTurnedIn
 
-function addon.IsQuestComplete(id)
+function addon.IsQuestComplete(id, questLogIndex)
     if not id then return end
 
     if C_QuestLog.IsComplete then
         return C_QuestLog.IsComplete(id)
-    else
-        addon.ExpandQuestHeaders()
-        for i = 1, GetNumQuests() do
-            local _, _, _, _, _,
-                  isComplete, _, questID = GetQuestLogTitle(i);
-            if questID == id then
-                return isComplete
-            end
+    end
+
+    if not GetQuestLogTitle then return end
+    if not questLogIndex then addon.ExpandQuestHeaders() end
+    for index = questLogIndex or 1, questLogIndex or GetNumQuests() do
+        local _, _, _, _, _, isComplete, _, questID = GetQuestLogTitle(index)
+        if questID == id then
+            return isComplete
         end
     end
 end
@@ -528,6 +528,37 @@ function addon.Round(number, precision)
     return integer + math.floor((number - integer) * precision + 0.5)/precision
 end
 
+-- A quest callback can return true or false to stop the scan.
+function addon.ScanGuideQuests(guide, onQuest, firstStep, lastStep)
+    local step, questID, tag, result
+
+    for index = firstStep or 1, math.min(lastStep or #guide.steps, #guide.steps) do
+        step = guide.steps[index]
+        if step then
+            questID = tonumber(step.qremove)
+            if questID then
+                result = onQuest("abandon", questID)
+                if result ~= nil then return result, index end
+            end
+
+            if step.elements then
+                for _, element in ipairs(step.elements) do
+                    tag = element.tag
+                    if tag == "accept" or tag == "acceptmultiple" or tag == "acceptmap" or tag == "daily"
+                        or tag == "turnin" or tag == "turninmultiple" or tag == "dailyturnin"
+                        or tag == "complete" or tag == "abandon"
+                    then
+                        for _, id in ipairs(element.ids or {tag == "acceptmap" and element.id or element.questId}) do
+                            result = onQuest(tag, id, element)
+                            if result ~= nil then return result, index end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+
 function addon.ClearQuestCache()
     local questObjectivesCache = RXPCData.questObjectivesCache
     local guide = addon.currentGuide
@@ -538,21 +569,13 @@ function addon.ClearQuestCache()
 
     if not guideQuests then
         guideQuests = {}
-        local id
-
-        for _, step in pairs(guide.steps) do
-            for _, element in pairs(step.elements or {}) do
-                if element.tag == "complete" then
-                    id = element.questId
-
-                    guideQuests[id] = bit.bor(guideQuests[id] or 0,0x1)
-                elseif element.tag == "accept" then
-                    id = element.questId
-
-                    guideQuests[id] = bit.bor(guideQuests[id] or 0,0x2)
-                end
+        addon.ScanGuideQuests(guide, function(tag, id)
+            if tag == "complete" then
+                guideQuests[id] = bit.bor(guideQuests[id] or 0, 0x1)
+            elseif tag == "accept" then
+                guideQuests[id] = bit.bor(guideQuests[id] or 0, 0x2)
             end
-        end
+        end)
 
         guide.questCacheIndex = guideQuests
     end
@@ -3974,19 +3997,19 @@ function addon.functions.next(skip, guide, arg1)
             if (not addon.stepLogic.SeasonCheck(nextGuide)) or
                 (nextGuide.hardcore and not (addon.settings.profile.hardcore) or
                     nextGuide.softcore and addon.settings.profile.hardcore) then
-                return addon.functions.next(nil, nextGuide)
+                return addon.functions.next(skip, nextGuide)
             else
                 if skip ~= false then
                     addon:LoadGuide(nextGuide)
                     return true
                 else
-                    return group,next
+                    return group, next, nextGuide
                 end
             end
         elseif guideSkip then
             --Used in case it doesn't find a valid guide after the name substition
             --Name substitution is deprecated, list multiple guides instead
-            return addon.functions.next(nil, guideSkip)
+            return addon.functions.next(skip, guideSkip)
         end
     end
 end
