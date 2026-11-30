@@ -5577,7 +5577,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) Dracthyr Einführung
+#name a) Dracthyr-Einführung
 #displayname |cFF1EFF001|r - Die verbotene Insel
 #next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -6868,7 +6868,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) Pandaren Intro
+#name a) Pandaren-Einführung
 #displayname Die Wandernde Insel |cRXP_ENEMY_(Alternative)|r
 #next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -7316,7 +7316,7 @@ step
     #title |cFFFCDC00Rez beim Geistheiler|r
     .goto 378,53.12,30.86,50 >>|cRXP_WARN_Sterbt und erscheint beim Geistheiler wieder|r.
     *Ziehen as many |cRXP_ENEMY_monsters|r as possible
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
     .emote SIT,54130
     .emote SIT,57797
 	.target Geistheiler
@@ -9624,7 +9624,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) EarthenDwarf Intro
+#name a) Irdene-Zwergen-Einführung
 #displayname |cFF1EFF001|r - Halle des Erwachens
 #next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -10887,7 +10887,7 @@ step
     .goto 468,28.56,72.18,40,0
     .goto 468,32.29,74.47,40,0
     .goto 468,46.59,42.58,25 >>Sterbt und respawnt beim Geistheiler.
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
     .emote SIT,16521
     .macro Sit, >>Sitzen
     .mob Blut Elf Späher
@@ -11822,7 +11822,7 @@ step
     .isQuestComplete 9527 --All That Remains
     #completewith Turn in Tree's Company1
     .goto 97,47.87,56.19,15 >>Sterbt durch die |cRXP_ENEMY_Owlbeasts|r.
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
     .macro Sit, >>Sitzen
 step
     .isQuestComplete 9527 --All That Remains
@@ -15072,8 +15072,8 @@ step
 step
     .xp >10,1
     #completewith Forced to Watch from Afar
-    .subzone 131 >>Sterbt und respawnt beim Friedhof.
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
+    .subzone 131 >>Sterbt und respawnt am Friedhof.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
     .emote SIT,1135
     .emote SIT,1134
     .macro Sit, >>Sitzen
@@ -17145,8 +17145,8 @@ step
     .xp >10,1
     #completewith Fine Linen Goods 1
     #label Bushtail2
-    .subzone 88 >>Sterbt und respawnt beim Friedhof.
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
+    .subzone 88 >>Sterbt und respawnt am Friedhof.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
     .macro Sit, >>Sitzen
 step
     .xp >10,1
@@ -17406,8 +17406,8 @@ step
     .goto 37,69.43,85.37,20,0
     .goto 37,76.78,85.77
     >>Tötet |cRXP_ENEMY_Terrapis|r; move on if it isn't there.
-    .subzone 88 >>Sterbt und respawnt beim Friedhof.
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
+    .subzone 88 >>Sterbt und respawnt am Friedhof.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
     .macro Sit, >>Sitzen
     .mob Terrapis
     .unitscan Terrapis
@@ -18385,8 +18385,8 @@ step
     .xp >10,1
     #completewith Teldrassil: The Refusal of the Aspects
     .goto 57,64.13,56.45
-    .subzone 186 >>Sterbt und respawnt beim Friedhof.
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
+    .subzone 186 >>Sterbt und respawnt am Friedhof.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
     .macro Sit, >>Sitzen
     .emote SIT,2008
     .emote SIT,2007
@@ -18657,8 +18657,8 @@ step
     .goto 59,15.93,55.43,20,0
     .goto 59,30.97,78.72,10,0
     .goto 59,33.82,52.08,10,0
-    .subzone 186 >>Sterbt und respawnt beim Friedhof.
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
+    .subzone 186 >>Sterbt und respawnt am Friedhof.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
     .macro Sit, >>Sitzen
     .subzoneskip 258,1
     .emote SIT,2005
@@ -18792,8 +18792,8 @@ step
 step
     .xp >10,1
     #completewith Turn in Ferocitas the Dream Eater
-    .subzone 186 >>Sterbt und respawnt beim Friedhof.
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
+    .subzone 186 >>Sterbt und respawnt am Friedhof.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
     .macro Sit, >>Sitzen
 step
     .xp >10,1
@@ -19239,7 +19239,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name ab) Worgen Intro
+#name ab) Worgen-Einführung
 #displayname Gilneas |cRXP_ENEMY_(Alternative)|r
 #next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
 
@@ -20492,8 +20492,8 @@ step
     #label Two By Sea
     #completewith Save the Children!
     .subzoneskip 4792
-    *|cRXP_WARN_Benutzt im Kampf das Sitzmakro, um schneller zu sterben|r.
-    .subzone 4793 >>Sterbt und respawnt beim Friedhof.
+    *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
+    .subzone 4793 >>Sterbt und respawnt am Friedhof.
     .macro Sit, >>Sitzen
     .emote SIT,16537
     .emote SIT,16518
@@ -22455,7 +22455,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) DarkIronDwarf-Einführung
+#name a) Dunkeleisenzwerge-Einführung
 #displayname |cFF1EFF001|r - Die Schattenschmiede
 #next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
 
@@ -22512,7 +22512,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) KulTiran-Einführung
+#name a) Kul-Tiraner-Einführung
 #displayname |cFF1EFF001|r - Boralus
 #next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
 
@@ -22574,7 +22574,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) LightforgedDraenei-Einführung
+#name a) Lichtgeschmiedete-Draenei-Einführung
 #displayname |cFF1EFF001|r - Die Vindikaar
 #next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
 
@@ -22633,7 +22633,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) Mechagnom Intro
+#name a) Mechagnome-Einführung
 #displayname |cFF1EFF001|r - Stadt Mechagon
 #next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
 
@@ -22682,7 +22682,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) VoidElf-Einführung
+#name a) Leerenelfen-Einführung
 #displayname |cFF1EFF001|r - Der Telogrusriss
 #next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
 
@@ -28258,7 +28258,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name ab) Goblin Intro
+#name ab) Goblin-Einführung
 #displayname Kezan & Die Verlorenen Inseln |cRXP_ENEMY_(Alternative)|r
 #next b1) BfA Intro
 
@@ -29941,7 +29941,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) HighmountainTauren
+#name a) Hochbergtauren
 #displayname |cFF1EFF001|r - Hochbergtauren
 #next b1) BfA Intro
 
@@ -29994,7 +29994,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) Nachtgeborener Intro
+#name a) Nachtgeborenen-Einführung
 #displayname |cFF1EFF001|r - Die Nachtfestung
 #next b1) BfA Intro
 
@@ -30047,7 +30047,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) Zandalari-Troll Einführung
+#name a) Zandalaritrolle-Einführung
 #displayname |cFF1EFF001|r - Dazar'alor
 #next b1) BfA Intro
 
@@ -30100,7 +30100,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) Mag'har Orc Einführung
+#name a) Mag'har-Orc-Einführung
 #displayname |cFF1EFF001|r - Orgrimmar
 #next b1) BfA Intro
 
@@ -30142,7 +30142,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP Geschwindigkeit Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
-#name a) Vulpera Intro
+#name a) Vulpera-Einführung
 #displayname |cFF1EFF001|r - Orgrimmar
 #next b1) BfA Intro
 
@@ -30696,7 +30696,7 @@ RXPGuides.RegisterGuide([[
 << Dracthyr
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Dracthyr Einführung
+    #include RestedXP Geschwindigkeit Leveling\a) Dracthyr-Einführung
 ]])
 --Pandaren: The Wandering Isle
 RXPGuides.RegisterGuide([[
@@ -30712,7 +30712,7 @@ RXPGuides.RegisterGuide([[
 << Pandaren !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Pandaren Intro
+    #include RestedXP Geschwindigkeit Leveling\a) Pandaren-Einführung
 ]])
 --Haranir: Harandar
 RXPGuides.RegisterGuide([[
@@ -30744,7 +30744,7 @@ RXPGuides.RegisterGuide([[
 << EarthenDwarf
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) EarthenDwarf Intro
+    #include RestedXP Geschwindigkeit Leveling\a) Irdene-Zwergen-Einführung
 ]])
 --Arathi Highlands Returning Player
 RXPGuides.RegisterGuide([[
@@ -30937,7 +30937,7 @@ RXPGuides.RegisterGuide([[
 << Alliance Worgen !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Worgen Intro
+    #include RestedXP Geschwindigkeit Leveling\ab) Worgen-Einführung
 ]])
 --DarkIronDwarf: Shadowforge City
 RXPGuides.RegisterGuide([[
@@ -30952,7 +30952,7 @@ RXPGuides.RegisterGuide([[
 << Alliance DarkIronDwarf !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) DarkIronDwarf-Einführung
+    #include RestedXP Geschwindigkeit Leveling\a) Dunkeleisenzwerge-Einführung
 ]])
 --KulTiran: Boralus
 RXPGuides.RegisterGuide([[
@@ -30967,7 +30967,7 @@ RXPGuides.RegisterGuide([[
 << Alliance KulTiran !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) KulTiran-Einführung
+    #include RestedXP Geschwindigkeit Leveling\a) Kul-Tiraner-Einführung
 ]])
 --LightforgedDraenei: The Vindicaar
 RXPGuides.RegisterGuide([[
@@ -30982,7 +30982,7 @@ RXPGuides.RegisterGuide([[
 << Alliance LightforgedDraenei !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) LightforgedDraenei-Einführung
+    #include RestedXP Geschwindigkeit Leveling\a) Lichtgeschmiedete-Draenei-Einführung
 ]])
 --Mechagnome: Mechagon City
 RXPGuides.RegisterGuide([[
@@ -30997,7 +30997,7 @@ RXPGuides.RegisterGuide([[
 << Alliance Mechagnome !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Mechagnom Intro
+    #include RestedXP Geschwindigkeit Leveling\a) Mechagnome-Einführung
 ]])
 --VoidElf: Telogrus Rift
 RXPGuides.RegisterGuide([[
@@ -31012,7 +31012,7 @@ RXPGuides.RegisterGuide([[
 << Alliance VoidElf !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) VoidElf-Einführung
+    #include RestedXP Geschwindigkeit Leveling\a) Leerenelfen-Einführung
 ]])
 
 -- ====================================
@@ -31187,7 +31187,7 @@ RXPGuides.RegisterGuide([[
 << Horde Goblin !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Goblin Intro
+    #include RestedXP Geschwindigkeit Leveling\ab) Goblin-Einführung
 ]])
 --HighmountainTauren: Highmountain
 RXPGuides.RegisterGuide([[
@@ -31202,7 +31202,7 @@ RXPGuides.RegisterGuide([[
 << Horde HighmountainTauren !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) HighmountainTauren
+    #include RestedXP Geschwindigkeit Leveling\a) Hochbergtauren
 ]])
 --Nightborne: The Nighthold
 RXPGuides.RegisterGuide([[
@@ -31217,7 +31217,7 @@ RXPGuides.RegisterGuide([[
 << Horde Nightborne !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Nachtgeborener Intro
+    #include RestedXP Geschwindigkeit Leveling\a) Nachtgeborenen-Einführung
 ]])
 --ZandalariTroll: Dazar'alor
 RXPGuides.RegisterGuide([[
@@ -31232,7 +31232,7 @@ RXPGuides.RegisterGuide([[
 << Horde ZandalariTroll !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Zandalari-Troll Einführung
+    #include RestedXP Geschwindigkeit Leveling\a) Zandalaritrolle-Einführung
 ]])
 --MagharOrc: Orgrimmar
 RXPGuides.RegisterGuide([[
@@ -31247,7 +31247,7 @@ RXPGuides.RegisterGuide([[
 << Horde MagharOrc !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Mag'har Orc Einführung
+    #include RestedXP Geschwindigkeit Leveling\a) Mag'har-Orc-Einführung
 ]])
 --Vulpera: Orgrimmar
 RXPGuides.RegisterGuide([[
@@ -31262,7 +31262,7 @@ RXPGuides.RegisterGuide([[
 << Horde Vulpera !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Vulpera Intro
+    #include RestedXP Geschwindigkeit Leveling\a) Vulpera-Einführung
 ]])
 --Legion Intro
 RXPGuides.RegisterGuide([[
