@@ -1695,8 +1695,7 @@ function addon.UpdateQuestCompletionData(self)
         end
         if obj.type == "item" then
             icon = addon.icons.collect
-        elseif obj.type == "monster" and
-            (addon.v2:IsEnabled() or t:find(questMonster) or obj.questie) then
+        elseif obj.type == "monster" and (t:find(questMonster) or obj.questie) then
             icon = addon.icons.combat
         end
         if element.rawtext then
@@ -1774,6 +1773,9 @@ function addon.UpdateQuestCompletionData(self)
                 element.icon = icon
                 element.tooltip = nil
             end
+        elseif addon.v2:IsEnabled() then
+            element.icon = icon
+            element.tooltip = nil
         end
     else
         element.icon = icon
