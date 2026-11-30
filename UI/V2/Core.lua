@@ -3596,6 +3596,13 @@ function addon.ui.v2:RegisterRXPV2ActiveStepItem()
     local function updateElementRowText(row, element, resetPending)
         row.rxpQuestLink = nil
 
+        local icon = ""
+        if element.tag and (element.text or element.rawtext or element.tooltipText) then
+            icon = element.icon or addon.icons[element.tag] or ""
+        end
+        row.icon:SetText(icon)
+        row.icon:SetShown(icon ~= "")
+
         if element.text and element.text ~= " " then
             local questAction
 
@@ -3614,9 +3621,8 @@ function addon.ui.v2:RegisterRXPV2ActiveStepItem()
             end
         elseif element.tooltipText and element.tooltipText ~= "" then
             local text = element.tooltipText
-            local icon = element.icon or addon.icons[element.tag]
 
-            if icon and text:sub(1, #icon) == icon then text = text:sub(#icon + 1) end
+            if icon ~= "" and text:sub(1, #icon) == icon then text = text:sub(#icon + 1) end
 
             row.text:SetText(addon.ReplaceNpcIds(L(text)))
         elseif element.rawtext and element.rawtext ~= "" then
@@ -3850,13 +3856,6 @@ function addon.ui.v2:RegisterRXPV2ActiveStepItem()
 
                         row.text:SetTextColor(unpack(textColor))
                         row.text:SetFont(theme.font, addon.v2:GetGuideFontSize(), "")
-
-                        if element.tag and (element.text or element.rawtext or element.tooltipText) then
-                            row.icon:SetText(element.icon or addon.icons[element.tag] or "")
-                            row.icon:Show()
-                        else
-                            row.icon:Hide()
-                        end
 
                         row.button:SetShown(not element.textOnly)
                         row:Show()
