@@ -3795,15 +3795,12 @@ function addon.ui.v2:RegisterRXPV2ActiveStepItem()
         end,
 
         ["SetTitle"] = function(this, title)
-            if title == "" then
-                this.titletext:SetText("")
-                this.titletext:SetAlpha(0)
-                this.title:SetSize(10, 16)
-            else
-                this.titletext:SetAlpha(1)
-                this.title:SetAlpha(1)
-                this.titletext:SetText(title)
+            this.titletext:SetText(title)
+            if title and title ~= "" then
                 this.title:SetSize(this.titletext:GetStringWidth() + 10, 16)
+                this.title:Show()
+            else
+                this.title:Hide()
             end
         end,
 

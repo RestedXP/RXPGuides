@@ -3332,7 +3332,7 @@ function addon.v2:PlayerActiveStepItemNeedsUpdate(stepItem, step, questId)
 end
 
 function addon.v2:UpdatePlayerActiveStepItem(stepItem, step)
-    stepItem:SetTitle(step.title or fmt(L("Step %d"), step.index))
+    stepItem:SetTitle(step.title or (step.sticky and "" or fmt(L("Step %d"), step.index)))
 
     local elementCount = stepItem:SetElements(step)
 
