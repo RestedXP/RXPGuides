@@ -1816,6 +1816,7 @@ local function calculate(itemLink, scanData)
     scanData.ratio = 10.0 -- Empty slot value
     scanData.comparisons = addon.itemUpgrades:CompareItemWeight(itemLink) or {}
 
+    local budgetCost = math.max(1, scanData.lowestPrice - (itemData.sellPrice or 0))
     local ratio, rwpc, weightIncrease
     local highestRWPC, highestRatio, highestWeightIncrease = -1, 0, 0
     -- TODO account for multi-slot comparisons, show both
@@ -1824,11 +1825,11 @@ local function calculate(itemLink, scanData)
         ratio = compareData.Ratio
         weightIncrease = compareData.WeightIncrease
         if ratio then
-            rwpc = (scanData.totalWeight * ratio) / scanData.lowestPrice
+            rwpc = (scanData.totalWeight * ratio) / budgetCost
         else -- Treat an empty slot as 1:1 upgrade weight
             weightIncrease = IsWeaponSlot(itemData.itemEquipLoc) and compareData.WeightIncrease or scanData.totalWeight
             ratio = weightIncrease
-            rwpc = weightIncrease / scanData.lowestPrice
+            rwpc = weightIncrease / budgetCost
         end
 
         if rwpc > highestRWPC then highestRWPC = rwpc end
