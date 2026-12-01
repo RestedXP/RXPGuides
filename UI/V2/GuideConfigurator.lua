@@ -370,6 +370,7 @@ function addon.ui.v2.configurator:RegisterRXPV2GuideConfigurator()
             local frame = this.frame
             addon.ui.v2:ApplyFrameBackdrop(frame, theme.edge, theme.backgroundColors.common,
                                            theme.borderColors.commonEdge)
+            this.topLeftIcon:SetTexture(addon.ui.v2:GetTexture("rxp-icon-logo"), nil, nil, addon.v2:GetTextureFilter())
 
             local background = frame.rxpBackground
 
@@ -481,7 +482,6 @@ function addon.ui.v2.configurator:RegisterRXPV2GuideConfigurator()
         titletext:SetText(addon.title or addonName)
 
         local topLeftIcon = frame:CreateTexture(nil, "OVERLAY")
-        topLeftIcon:SetTexture(addon.ui.v2:GetTexture("rxp-icon-logo"), nil, nil, "TRILINEAR")
         topLeftIcon:SetSize(40, 40)
         topLeftIcon:SetPoint("TOPLEFT", frame, -12, 12)
 
@@ -678,6 +678,11 @@ function addon.ui.v2.configurator:RegisterRXPV2GuideConfiguratorOption()
         end,
 
         ["SetLabel"] = function(this, label) this.text:SetText(label) end,
+
+        ["GetLabelWidth"] = function(this)
+            if this.text.GetUnboundedStringWidth then return this.text:GetUnboundedStringWidth() end
+            return this.text:GetStringWidth()
+        end,
 
         ["SetTooltip"] = function(this, text)
             this.tooltip.rxpTooltipText = text or nil

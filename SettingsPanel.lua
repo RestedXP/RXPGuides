@@ -1592,29 +1592,7 @@ function addon.settings:CreateAceOptionsPanel()
                         hidden = function()
                             return addon.player.hardcore
                         end,
-                        func = function() addon.orphans:ShowCleanup() end,
-                        disabled = function()
-                            return not settingsCache.hasOrphanedQuests
-                        end
-                    },
-                    orphanedQuestBox = {
-                        order = 10.2,
-                        type = 'description',
-                        hidden = function()
-                            return addon.player.hardcore
-                        end,
-                        name = function()
-                            local result = ""
-                            local orphans = addon.orphans:GetQuests()
-                            for _, quest in ipairs(orphans) do
-                                result = fmt("%s\n%s (level %d)", result, quest.questLogTitleText, quest.level)
-                            end
-
-                            settingsCache.hasOrphanedQuests = #orphans > 0
-
-                            return result
-                        end,
-                        width = optionsWidth
+                        func = function() addon.orphans:ShowCleanup() end
                     }
                 }
             },

@@ -529,10 +529,11 @@ function addon.Round(number, precision)
 end
 
 -- A quest callback can return true or false to stop the scan.
-function addon.ScanGuideQuests(guide, onQuest, firstStep, lastStep)
+function addon.ScanGuideQuests(guide, onQuest, firstStep, lastStep, checkpoint)
     local step, questID, tag, result
 
     for index = firstStep or 1, math.min(lastStep or #guide.steps, #guide.steps) do
+        if checkpoint then checkpoint() end
         step = guide.steps[index]
         if step then
             questID = tonumber(step.qremove)
@@ -3999,19 +4000,19 @@ function addon.functions.next(skip, guide, arg1)
             if (not addon.stepLogic.SeasonCheck(nextGuide)) or
                 (nextGuide.hardcore and not (addon.settings.profile.hardcore) or
                     nextGuide.softcore and addon.settings.profile.hardcore) then
-                return addon.functions.next(skip, nextGuide)
+                return addon.functions.next(nil, nextGuide)
             else
                 if skip ~= false then
                     addon:LoadGuide(nextGuide)
                     return true
                 else
-                    return group, next, nextGuide
+                    return group,next
                 end
             end
         elseif guideSkip then
             --Used in case it doesn't find a valid guide after the name substition
             --Name substitution is deprecated, list multiple guides instead
-            return addon.functions.next(skip, guideSkip)
+            return addon.functions.next(nil, guideSkip)
         end
     end
 end

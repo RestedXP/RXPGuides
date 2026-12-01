@@ -2115,6 +2115,13 @@ function addon.ui.v2.Button_OnLeave(button)
     if not _G.GameTooltip:IsForbidden() and _G.GameTooltip:IsOwned(button) then _G.GameTooltip:Hide() end
 end
 
+function addon.ui.v2.Hyperlink_OnEnter(frame, link)
+    if frame:IsForbidden() or _G.GameTooltip:IsForbidden() then return end
+
+    _G.GameTooltip:SetOwner(frame, "ANCHOR_CURSOR")
+    _G.GameTooltip:SetHyperlink(link)
+end
+
 function addon.ui.v2:RegisterRXPV2GuideWindow()
     local Type, Version = "RXPV2GuideWindow", 10
     if not AceGUI or (AceGUI:GetWidgetVersion(Type) or 0) >= Version then return end
@@ -2349,7 +2356,7 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
             this.closebutton:SetShown(theme.version ~= 1)
             this.classIcon:SetTexture(addon.GetV1Texture(addon.player.class))
 
-            this.iconLogo:SetTexture(theme.guideWindow.logo, nil, nil, theme.version == 2 and "TRILINEAR" or nil)
+            this.iconLogo:SetTexture(theme.guideWindow.logo, nil, nil, addon.v2:GetTextureFilter())
             this.settingsButton:SetNormalTexture(theme.guideWindow.settingsIcon)
             this.settingsButton:SetPushedTexture(theme.guideWindow.settingsIcon)
             this.settingsButton:SetHighlightTexture(theme.guideWindow.settingsIcon, "ADD")
@@ -2428,7 +2435,7 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
         settingsButton:SetPoint("RIGHT", guideNameFrame, "RIGHT", -16, 0)
         settingsButton:SetSize(21, 21)
 
-        iconLogo:SetTexture(theme.guideWindow.logo, nil, nil, theme.version == 2 and "TRILINEAR" or nil)
+        iconLogo:SetTexture(theme.guideWindow.logo, nil, nil, addon.v2:GetTextureFilter())
         settingsButton:SetNormalTexture(theme.guideWindow.settingsIcon)
         settingsButton:SetPushedTexture(theme.guideWindow.settingsIcon)
         settingsButton:SetHighlightTexture(theme.guideWindow.settingsIcon, "ADD")
@@ -2862,6 +2869,8 @@ function addon.ui.v2:RegisterRXPV2ScrollFrame()
         ["UpdateTheme"] = updateTheme,
 
         ["GetContentTopPadding"] = function(this) return this.contentTopPadding end,
+
+        ["GetContentHeight"] = function(this) return this.content:GetHeight() end,
 
         ["SetContentTopPadding"] = function(this, padding)
             this.contentTopPadding = padding or 0
@@ -3589,13 +3598,6 @@ function addon.ui.v2:RegisterRXPV2ActiveStepItem()
 
     local function elementTextOnHyperlinkClick(_, link, text, button) _G.SetItemRef(link, text, button) end
 
-    local function elementTextOnHyperlinkEnter(row, link)
-        if row:IsForbidden() or _G.GameTooltip:IsForbidden() then return end
-
-        _G.GameTooltip:SetOwner(row, "ANCHOR_CURSOR")
-        _G.GameTooltip:SetHyperlink(link)
-    end
-
     local function updateElementRowText(row, element, resetPending)
         row.rxpQuestLink = nil
 
@@ -3641,7 +3643,7 @@ function addon.ui.v2:RegisterRXPV2ActiveStepItem()
         local row = CreateFrame("Frame", nil, this.content)
         row:SetHyperlinksEnabled(true)
         row:SetScript("OnHyperlinkClick", elementTextOnHyperlinkClick)
-        row:SetScript("OnHyperlinkEnter", elementTextOnHyperlinkEnter)
+        row:SetScript("OnHyperlinkEnter", addon.ui.v2.Hyperlink_OnEnter)
         row:SetScript("OnHyperlinkLeave", addon.ActiveStepElementOnLeave)
 
         local button = CreateFrame("CheckButton", nil, row, BackdropTemplateMixin and "BackdropTemplate")
@@ -3737,7 +3739,7 @@ function addon.ui.v2:RegisterRXPV2ActiveStepItem()
         rowHoverFrame:SetScript("OnEnter", function(this)
             local row = this.row
             if row.rxpQuestLink then
-                elementTextOnHyperlinkEnter(row, row.rxpQuestLink)
+                addon.ui.v2.Hyperlink_OnEnter(row, row.rxpQuestLink)
             elseif row.element.tag == "link" and not row:IsForbidden() and not _G.GameTooltip:IsForbidden() then
                 row.linkHighlight:Show()
 

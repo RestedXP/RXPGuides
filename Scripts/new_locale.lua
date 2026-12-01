@@ -630,6 +630,7 @@ L["Level professions along with the guide\nGuides that support this feature:\n"]
 L["Quest Cleanup"] = ""
 L["Cleanup obsolete or leftover quests"] = ""
 L["Abandon the following quests?"] = ""
+L["Quest cleanup is unavailable for this guide."] = ""
 L["Enable Targeting"] = ""
 L["Create Active Targets frame"] = ""
 L["Maximize Nameplate Distance"] = ""

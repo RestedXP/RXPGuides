@@ -92,6 +92,7 @@ function addon:UpdateTheme(skipMenu, skipGuideReload)
     if self.activeItemWindow then self.activeItemWindow:UpdateTheme() end
     self.UpdateItemFrame()
     self.targeting:UpdateTheme()
+    self.orphans:UpdateTheme()
     if self.tracker then self.tracker:UpdateTheme() end
 
     if not skipMenu then
@@ -1619,7 +1620,7 @@ function addon.BetaVersionCheck()
     end
 end
 
-function addon.ProcessGuideTable(guide)
+function addon.ProcessGuideTable(guide, checkpoint)
     if not guide then return end
     local currentGuide = {}
 
@@ -1676,6 +1677,7 @@ function addon.ProcessGuideTable(guide)
         local firstLabel = true
         local secondLabel = true
         for n, step in ipairs(guide.steps) do
+            if checkpoint then checkpoint() end
             local isShown = addon.IsStepShown(step,currentGuide)
             if isShown and startAt and (step.label == startAt or startAt == step.stepId) then
                 firstLabel = startAt
