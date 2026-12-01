@@ -573,6 +573,7 @@ step
     #completewith RatchetEnter
     .goto 1413/1,-3851.27,-526.53,100,0
     >>Kill |cRXP_ENEMY_Zhevra Runners|r. Loot them for their |cRXP_LOOT_Hooves|r
+    >>|cRXP_WARN_Ensure you kill the lower level |cRXP_ENEMY_Zhevra's|r near the river|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
     .isOnQuest 872
@@ -2194,9 +2195,11 @@ RXPGuides.RegisterGuide([[
 #next 18-21 The Barrens
 
 step
+    #optional
     #sticky
     #completewith EnterRoL
     .subzone 16611 >> Now you should be looking for a group to Ruins of Lordaeron
+    .isQuestAvailable 447
 step
     #completewith next
     .zone Durotar >> Leave Orgrimmar
@@ -2450,6 +2453,12 @@ step
     .mob Vile Fin Lakestalker
     .mob Vile Fin Oracle
     .isQuestTurnedIn 447
+step
+    #optional
+    #sticky
+    #completewith EnterRoL
+    .subzone 16611 >> Now you should be looking for a group to Ruins of Lordaeron
+    .isQuestComplete 451
 step
     #completewith EnterRoL
     .zone Undercity >>Travel to Undercity
@@ -4400,7 +4409,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Turak|r
-    .turnin 98362 >>Turn in Thunder Bluff
+    .turnin 98362 >>Turn in To Thunder Bluff
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05

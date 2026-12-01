@@ -335,7 +335,7 @@ step
     .goto 1438/1,926.08,10773.42,25 >> Enter the Shadowthread Cave
 step
     .goto 1438/1,912.33,10935.30
-    >>Kill |cRXP_ENEMY_Githyiss the Vile|r loot it for it's |T134298:0|t[|cRXP_LOOT_Fang|r]
+    >>Kill |cRXP_ENEMY_Githyiss the Vile|r loot it for its |T134298:0|t[|cRXP_LOOT_Fang|r]
     >>Loot a |cRXP_LOOT_Webwood Egg|r on the ground at the back of the Cave
     .collect 277190,1 --Fang of Githyiss (x1)
     .complete 917,1 --Collect Webwood Egg (x1)
@@ -760,7 +760,7 @@ step
 step
     .goto 1438/1,351.23,9806.54
     >>Open |cRXP_PICK_Tallonkai's Dresser|r. Loot it for the |cRXP_LOOT_Emerald Dreamcatcher|r
-    >>|cRXP_WARN_Try to finish|r looting the |cRXP_LOOT_Owl Feathers|r on the owls next to the furlbogs
+    >>|cRXP_WARN_Try to finish|r looting the |cRXP_LOOT_Owl Feathers|r on the owls next to the Furbolgs
     .complete 488,2 --Collect Strigid Owl Feather (x3)
     .disablecheckbox
     .complete 2438,1 --Collect Emerald Dreamcatcher (x1)

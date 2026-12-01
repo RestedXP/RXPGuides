@@ -419,7 +419,7 @@ step
 step
     .goto Western Plaguelands,47.8,50.8
 	>>Click on the diary inside the barn
-    .turnin 5058 >> Turn in Mrs. Dalson Diary
+    .turnin 5058 >> Turn in Mrs. Dalson's Diary
 step
 	#completewith DalsonsT
     .goto Western Plaguelands,46.9,51.5,0

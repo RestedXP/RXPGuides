@@ -76,7 +76,7 @@ step << Paladin Cata
 step
     #completewith next
     .goto 1454,59.59,50.63,40,0
-    .goto 1454,65.39,49.14,40 >> Travel to the the Valley of Honor
+    .goto 1454,65.39,49.14,40 >> Travel to the Valley of Honor
 step << !Goblin
     .goto 1454,66.433,49.292
     >>Click the |cRXP_PICK_Warchief's Command Board|r
