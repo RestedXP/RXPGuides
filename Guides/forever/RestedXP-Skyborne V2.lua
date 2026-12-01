@@ -5,15 +5,14 @@ RXPGuides.RegisterGuide([[
 #disabledungeons
 #version 1
 #name 1-9 Zephras Isle V2
-#displayname 1-9 Skyborne V2 << Alliance
-#displayname 1-9 Skyborne V2 << Horde
+#displayname 1-9 Skyborne << Alliance
+#displayname 1-9 Skyborne << Horde
 #group RestedXP Forever Guide (A) << Alliance
 #group RestedXP Forever Guide (H) << Horde
 #subgroup Speedrun Guide 1-20 << Alliance
 #subgroup Speedrun Guide 1-22 << Horde
 #next 9-13 Zephras Isle V2
 #defaultfor Skyborne
-#internal
 
 step
     .goto 2521,42.82,23.41
@@ -2040,7 +2039,7 @@ step
 --     .usespell 1259416
 step
     .goto 2521/2991,1716.200,3380.100,25,0
-    .goto 2521/2991,1703.900,3310.000,25,0
+    -- .goto 2521/2991,1703.900,3310.000,25,0
     .goto 2521,45.67,45.50
     *Jump onto the corner of the wooden plank or simply enter the house from the side.
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Constable Aonda::251523|r.
@@ -2953,8 +2952,8 @@ RXPGuides.RegisterGuide([[
 #disabledungeons
 #version 1
 #name 9-13 Zephras Isle V2
-#displayname 9-13 Skyborne V2 << Alliance
-#displayname 9-12 Skyborne V2 << Horde
+#displayname 9-13 Skyborne << Alliance
+#displayname 9-12 Skyborne << Horde
 #group RestedXP Forever Guide (A) << Alliance
 #group RestedXP Forever Guide (H) << Horde
 #subgroup Speedrun Guide 1-20 << Alliance
@@ -2964,7 +2963,6 @@ RXPGuides.RegisterGuide([[
 #next 12-14 Silverpine Forest << Horde !Hunter
 #next 12-17 The Barrens << Horde Hunter
 #defaultfor Skyborne
-#internal
 
 step
     #optional
