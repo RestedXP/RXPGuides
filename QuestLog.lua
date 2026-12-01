@@ -224,12 +224,12 @@ local PopupAbandonButton
 addon.orphans = {questIDs = {}}
 
 function addon.orphans:Scan(work, onComplete)
-    local guide, step, level = addon.currentGuide, addon.GetGuideProgress(), addon.player.level
+    local guide, step, level = addon.currentGuide, addon.GetGuideProgress(), UnitLevel("player")
     local frameStart
     local scan = coroutine.create(function()
         return work(self, function()
             if debugprofilestop() - frameStart >= 2 then coroutine.yield() end
-        end)
+        end, guide, step, level)
     end)
     self.scan = scan
 
@@ -237,7 +237,7 @@ function addon.orphans:Scan(work, onComplete)
     resume = function()
         if self.scan ~= scan then return end
         if InCombatLockdown() or guide ~= addon.currentGuide or step ~= addon.GetGuideProgress()
-            or level ~= addon.player.level
+            or level ~= UnitLevel("player")
         then
             self.scan = nil
             return
@@ -352,7 +352,6 @@ function addon.orphans:GetRouteQuests(guide, currentStep, checkpoint)
         return
     end
 
-    self.routeGuide, self.routeStep = guide, currentStep
     return routeQuests
 end
 
@@ -367,15 +366,16 @@ function addon.orphans:IsOrphaned(questID)
         and self:CanCleanup()
         and self.routeGuide == addon.currentGuide
         and self.routeStep == addon.GetGuideProgress()
+        and self.routeLevel == UnitLevel("player")
 end
 
-function addon.orphans:GetQuests(checkpoint)
+function addon.orphans:GetQuests(checkpoint, guide, step, playerLevel)
     local orphans = {}
     wipe(self.questIDs)
 
     if not self:CanCleanup() then return orphans end
 
-    local routeQuests = self:GetRouteQuests(addon.currentGuide, addon.GetGuideProgress(), checkpoint)
+    local routeQuests = self:GetRouteQuests(guide, step, checkpoint)
     if not routeQuests then return end
 
     local title, level, isHeader, questID
@@ -399,6 +399,7 @@ function addon.orphans:GetQuests(checkpoint)
         end
     end
 
+    self.routeGuide, self.routeStep, self.routeLevel = guide, step, playerLevel
     return orphans
 end
 
@@ -456,15 +457,15 @@ function addon.orphans:WarnBeforeAbandon()
     if addon.IsSecretValue(questID) or type(questID) ~= "number" or questID <= 0 then return end
 
     popup:Hide()
-    self:Scan(function(this, checkpoint)
-        return this:ScanRouteQuests(guide, function(tag, id, element)
+    self:Scan(function(this, checkpoint, scanGuide, step)
+        return this:ScanRouteQuests(scanGuide, function(tag, id, element)
             if id ~= questID then return end
 
             if tag ~= "complete" and not tag:find("turnin", 1, true) then return false end
             if not element.skipIfMissing and (tag ~= "complete" or not element.textOnly) then
                 return true
             end
-        end, checkpoint, addon.GetGuideProgress())
+        end, checkpoint, step)
     end, function(useGuide, useIndex)
         if useGuide then
             prompt = prompt .. "\n\n" .. format(
