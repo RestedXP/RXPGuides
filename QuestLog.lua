@@ -681,11 +681,11 @@ end
 function addon.orphans:UpdateTheme()
     if not self.button then return end
 
-    local logoPath = addon.ui.v2:GetTexture("rxp-icon-logo")
     local filter = addon.v2:GetTextureFilter()
     if self.button.logo then
-        self.button.logo:SetTexture(logoPath, nil, nil, filter)
+        self.button.logo:SetTexture(addon.ui.v2:GetTexture("rxp-icon-logo"), nil, nil, filter)
     else
+        local logoPath = addon.v2:GetTheme().guideWindow.logo
         self.button:GetNormalTexture():SetTexture(logoPath, nil, nil, filter)
         self.button:GetDisabledTexture():SetTexture(logoPath, nil, nil, filter)
     end
@@ -719,23 +719,22 @@ function addon.orphans:SetupCleanupButton()
     self.button = CreateFrame("Button", "RXPQuestLogCleanupButton", parent,
                               parent ~= _G.QuestMapFrame and "UIPanelButtonTemplate" or nil)
     if parent == _G.QuestMapFrame then
-        self.button:SetSize(28, 28)
+        self.button:SetSize(30, 30)
         self.button:RegisterForClicks("LeftButtonUp")
-        local logoPath = addon.ui.v2:GetTexture("rxp-icon-logo")
-        self.button:SetNormalTexture(logoPath)
-        self.button:SetDisabledTexture(logoPath)
+
+        local logo = self.button:CreateTexture(nil, "ARTWORK")
+        logo:SetAllPoints(self.button)
+        self.button:SetNormalTexture(logo)
+
+        local disabledLogo = self.button:CreateTexture(nil, "ARTWORK")
+        disabledLogo:SetAllPoints(self.button)
+        disabledLogo:SetDesaturated(true)
+        self.button:SetDisabledTexture(disabledLogo)
         self.button:SetHighlightTexture(addon.ui.v2:GetTexture("configurator-option-hover"), "BLEND")
-        for _, logo in ipairs({self.button:GetNormalTexture(), self.button:GetDisabledTexture()}) do
-            if logo.SetSnapToPixelGrid and logo.SetTexelSnappingBias then
-                logo:SetSnapToPixelGrid(false)
-                logo:SetTexelSnappingBias(0)
-            end
-        end
-        self.button:GetDisabledTexture():SetDesaturated(true)
 
         self.button.rxpTooltipText = L("Cleanup Orphaned Quests")
+        self.button.rxpTooltipDescription = L("Cleanup obsolete or leftover quests")
         self.button:SetScript("OnEnter", addon.ui.v2.Button_OnEnter)
-        self.button:SetScript("OnLeave", addon.ui.v2.Button_OnLeave)
     else
         self.button:SetSize(200, 22)
         self.button:SetText(L("Cleanup Orphaned Quests"))
@@ -758,8 +757,8 @@ function addon.orphans:SetupCleanupButton()
             GameTooltip:AddLine(L("Cleanup obsolete or leftover quests"), nil, nil, nil, true)
             GameTooltip:Show()
         end)
-        self.button:SetScript("OnLeave", addon.ui.v2.Button_OnLeave)
     end
+    self.button:SetScript("OnLeave", addon.ui.v2.Button_OnLeave)
     self.button:SetScript("OnClick", function() self:ShowCleanup() end)
 
     self:UpdateTheme()
