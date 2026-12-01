@@ -25,6 +25,8 @@ function addon.ui.v2:Initialize()
     self:RegisterRXPV2LevelSplitsColumn()
     self:RegisterRXPV2LevelSplitsRow()
     self:RegisterRXPV2Button()
+    self:RegisterRXPV2SectionHeading()
+    self:RegisterRXPV2OptionRow()
     self:RegisterRXPV2CommsEditBox()
     self:RegisterRXPV2LinkBox()
     self:RegisterRXPV2Popup()
@@ -698,6 +700,436 @@ function addon.ui.v2:RegisterRXPV2Button()
     end
 
     AceGUI:RegisterWidgetType(Type, Constructor, Version)
+end
+
+function addon.ui.v2:RegisterRXPV2SectionHeading()
+    local Type = "RXPV2SectionHeading"
+    AceGUI:RegisterWidgetType(Type, function()
+        local frame = CreateFrame("Frame", nil, UIParent)
+        local label = frame:CreateFontString(nil, "ARTWORK")
+        label:SetPoint("CENTER")
+
+        local left = frame:CreateTexture(nil, "BACKGROUND")
+        left:SetHeight(1)
+        left:SetPoint("LEFT", 3, 0)
+        left:SetPoint("RIGHT", label, "LEFT", -5, 0)
+
+        local right = frame:CreateTexture(nil, "BACKGROUND")
+        right:SetHeight(1)
+        right:SetPoint("LEFT", label, "RIGHT", 5, 0)
+        right:SetPoint("RIGHT", -3, 0)
+
+        return AceGUI:RegisterAsWidget({
+            type = Type,
+            frame = frame,
+            OnAcquire = function(this)
+                this:SetHeight(18)
+                this:UpdateSubTheme()
+                label:SetText("")
+            end,
+            SetText = function(_, value) label:SetText(value) end,
+            UpdateTheme = updateTheme,
+            UpdateSubTheme = function()
+                local theme = addon.v2:GetTheme()
+                label:SetFont(theme.font, addon.v2:GetGuideFontSize(), "")
+                label:SetTextColor(unpack(theme.textColor.title))
+                left:SetColorTexture(unpack(theme.borderColors.commonEdge))
+                right:SetColorTexture(unpack(theme.borderColors.commonEdge))
+            end
+        })
+    end, 1)
+end
+
+function addon.ui.v2:RegisterRXPV2OptionRow()
+    local Type, Version = "RXPV2OptionRow", 1
+    if not AceGUI or (AceGUI:GetWidgetVersion(Type) or 0) >= Version then return end
+
+    local methods = {
+        ["OnAcquire"] = function(this)
+            this:SetWidth(180)
+            this:SetHeight(34)
+            this:UpdateSubTheme()
+
+            this.values = nil
+            this.settingkey = nil
+            this.callback = nil
+            this.choiceCallback = nil
+            this.toggleCallback = nil
+            this.toggleArgument = nil
+            this.getValue = nil
+            this.setValue = nil
+            this.checked = false
+            this.updateMouseInput()
+
+            this.checkbg:Show()
+            this:SetImage()
+            this:SetLabel(nil)
+
+            this:SetTooltip()
+            this:SetRecommended(false)
+        end,
+
+        ["SetValue"] = function(this, value)
+            -- Not initialized
+            if not this.values then return end
+
+            if this.setValue then
+                this.setValue(this.values, value)
+            else
+                this.values[this.settingkey] = value
+            end
+
+            this:SetChecked(this:GetValue())
+        end,
+
+        ["SetChecked"] = function(this, checked)
+            this.checked = checked
+
+            this.check:SetShown(checked)
+            for _, texture in ipairs(this.checkedFill) do texture:SetShown(checked) end
+            this.checkbg.configuratorBackground:SetShown(not checked)
+            this.checkbg.rxpBorder:SetShown(not checked)
+        end,
+
+        ["GetValue"] = function(this)
+            if this.getValue then return this.getValue(this.values) end
+
+            if this.values then return this.values[this.settingkey] end
+            return this.checked
+        end,
+
+        ["GetChecked"] = function(this) return this.checked end,
+
+        ["ToggleChecked"] = function(this)
+            this:SetValue(not this:GetValue())
+
+            if this.callback then return this.callback(this.settingkey, this:GetValue()) end
+        end,
+
+        ["SetSetting"] = function(this, values, settingkey, callback, getValue, setValue)
+            this.choiceCallback = nil
+            this.toggleCallback = nil
+            this.toggleArgument = nil
+            this.checkbg:Show()
+
+            this.values = values
+            this.settingkey = settingkey
+            this.callback = callback
+            this.getValue = getValue
+            this.setValue = setValue
+
+            this:SetChecked(this:GetValue())
+            this.updateMouseInput()
+        end,
+
+        ["SetToggle"] = function(this, callback, argument)
+            this.values = nil
+            this.settingkey = nil
+            this.callback = nil
+            this.choiceCallback = nil
+            this.toggleCallback = callback
+            this.toggleArgument = argument
+            this.getValue = nil
+            this.setValue = nil
+            this.checkbg:Show()
+            this:SetChecked(false)
+            this.updateMouseInput()
+        end,
+
+        ["SetChoice"] = function(this, callback, tooltip)
+            this.toggleCallback = nil
+            this.toggleArgument = nil
+            this.choiceCallback = callback
+            this.checkbg:Hide()
+            this.updateMouseInput()
+
+            this:SetTooltip(tooltip)
+
+            this.text:ClearAllPoints()
+
+            if this.image:GetTexture() then
+                this.text:SetPoint("LEFT", this.image, "RIGHT", 7, 0)
+            else
+                this.text:SetPoint("LEFT", this.frame, "LEFT", 5, 0)
+            end
+
+            if this.tooltip.rxpTooltipText then
+                this.text:SetPoint("RIGHT", this.tooltip, "LEFT", -3, 0)
+            else
+                this.text:SetPoint("RIGHT", this.frame, "RIGHT", -5, 0)
+            end
+        end,
+
+        ["SetLabel"] = function(this, label) this.text:SetText(label) end,
+
+        ["GetLabelWidth"] = function(this)
+            if this.text.GetUnboundedStringWidth then return this.text:GetUnboundedStringWidth() end
+            return this.text:GetStringWidth()
+        end,
+
+        ["SetTooltip"] = function(this, text)
+            this.tooltip.rxpTooltipText = text or nil
+
+            if this.tooltip.rxpTooltipText then
+                this.tooltip:Show()
+                this.text:SetPoint("RIGHT", this.tooltip, "LEFT", -3, 0)
+            else
+                this.tooltip:Hide()
+                this.text:SetPoint("RIGHT", this.checkbg, "LEFT", -5, 0)
+            end
+        end,
+
+        ["SetRecommended"] = function(this, recommended)
+            if recommended then
+                this.recommendation:SetText(L("Recommended"))
+                this.recommendation:Show()
+            else
+                this.recommendation:Hide()
+            end
+        end,
+
+        ["SetImage"] = function(this, path, ...)
+            local image = this.image
+
+            image:SetTexture(path)
+            image:SetShown(path ~= nil)
+
+            local leftOffset = path and image:GetWidth() / 2 + 2 or 0
+            local background = this.frame.configuratorBackground
+            background:ClearAllPoints()
+            background:SetPoint("TOPLEFT", this.frame, "TOPLEFT", leftOffset, 0)
+            background:SetPoint("BOTTOMRIGHT", this.frame, "BOTTOMRIGHT")
+
+            local border = this.frame.rxpBorder
+            local top, bottom, left = unpack(border.textures)
+            top:ClearAllPoints()
+            top:SetPoint("TOPLEFT", border, "TOPLEFT", leftOffset, 0)
+            top:SetPoint("TOPRIGHT", border, "TOPRIGHT")
+            bottom:ClearAllPoints()
+            bottom:SetPoint("BOTTOMLEFT", border, "BOTTOMLEFT", leftOffset, 0)
+            bottom:SetPoint("BOTTOMRIGHT", border, "BOTTOMRIGHT")
+            left:ClearAllPoints()
+            left:SetPoint("TOPLEFT", border, "TOPLEFT", leftOffset, 0)
+            left:SetPoint("BOTTOMLEFT", border, "BOTTOMLEFT", leftOffset, 0)
+
+            this.highlight:ClearAllPoints()
+            this.highlight:SetPoint("TOPLEFT", this.frame, "TOPLEFT", leftOffset, 0)
+            this.highlight:SetPoint("BOTTOMRIGHT", this.frame, "BOTTOMRIGHT")
+
+            this.text:ClearAllPoints()
+
+            if path then
+                this.text:SetPoint("LEFT", image, "RIGHT", 7, 0)
+            else
+                this.text:SetPoint("LEFT", this.frame, "LEFT", 5, 0)
+            end
+
+            this.text:SetPoint("RIGHT", this.tooltip, "LEFT", -3, 0)
+
+            if image:GetTexture() then
+                local n = select("#", ...)
+
+                if n == 4 or n == 8 then
+                    image:SetTexCoord(...)
+                else
+                    image:SetTexCoord(0, 1, 0, 1)
+                end
+            end
+        end,
+
+        ["UpdateTheme"] = updateTheme,
+
+        ["UpdateSubTheme"] = function(this)
+            local theme = addon.v2:GetTheme()
+            local textColor = theme.textColor.common
+            if not addon.v2:IsEnabled() and addon.activeTheme then
+                textColor = addon.activeTheme.textColor
+            end
+
+            for _, frame in ipairs({this.frame, this.checkbg}) do
+                addon.ui.v2:ApplyFrameBackdrop(frame, theme.edge, theme.backgroundColors.common,
+                                               theme.borderColors.commonEdge)
+
+                frame.rxpBackground:Hide()
+                if not frame.configuratorBackground then
+                    frame.configuratorBackground = frame:CreateTexture(nil, "BACKGROUND")
+                    frame.configuratorBackground:SetAllPoints()
+                end
+                frame.configuratorBackground:SetColorTexture(unpack(theme.backgroundColors.common))
+            end
+
+            local _, size, flags = this.text:GetFont()
+            this.text:SetFont(theme.font, size, flags)
+            this.text:SetTextColor(unpack(textColor))
+            this.recommendation:SetFont(theme.font, addon.v2:GetGuideFontSize(), "")
+            this.recommendation:SetTextColor(unpack(theme.textColor.title))
+
+            this.frame.configuratorBackground:SetColorTexture(unpack(theme.backgroundColors.activeStepCheckbox))
+            this.checkbg.configuratorBackground:SetColorTexture(unpack(theme.backgroundColors.activeStepCheckbox))
+
+            local r, g, b, a = this.text:GetTextColor()
+            this.checkShort:SetColorTexture(r, g, b, a)
+            this.checkLong:SetColorTexture(r, g, b, a)
+            for _, texture in ipairs(this.checkedFill) do
+                texture:SetVertexColor(unpack(theme.backgroundColors.activeStepCheckboxChecked))
+            end
+        end
+    }
+
+    local function Constructor()
+        local frame = CreateFrame("Button", nil, UIParent, BackdropTemplateMixin and "BackdropTemplate")
+
+        frame:EnableMouse(true)
+        frame:SetScript("OnEnter", function(this) this.obj:Fire("OnEnter") end)
+        frame:SetScript("OnLeave", function(this) this.obj:Fire("OnLeave") end)
+        frame:SetScript("OnMouseDown", function() AceGUI:ClearFocus() end)
+        frame:SetScript("OnMouseUp", function(this, button)
+            if button ~= "LeftButton" then return end
+
+            local widget = this.obj
+            if widget.choiceCallback then
+                widget.choiceCallback()
+
+                return
+            end
+
+            if widget.toggleCallback then
+                widget.toggleCallback(widget.toggleArgument)
+
+                return
+            end
+
+            if not widget.values then return end
+
+            widget:ToggleChecked()
+
+            widget:Fire("OnValueChanged", widget:GetValue())
+        end)
+
+        local image = frame:CreateTexture(nil, "OVERLAY")
+        image:SetSize(40, 40)
+        image:SetPoint("LEFT", frame, "LEFT", 2, 0)
+
+        local theme = addon.v2:GetTheme()
+        local text = frame:CreateFontString(nil, "OVERLAY")
+        text:SetFont(theme.font, addon.v2:GetGuideFontSize(), "")
+        text:SetJustifyH("LEFT")
+        text:SetHeight(16)
+        text:SetPoint("LEFT", image, "RIGHT", 7, 0)
+
+        local recommendation = frame:CreateFontString(nil, "OVERLAY")
+        recommendation:SetFont(theme.font, addon.v2:GetGuideFontSize(), "")
+        recommendation:SetTextColor(0.05, 0.75, 1)
+        recommendation:SetPoint("BOTTOMLEFT", text, "TOPLEFT", 0, 2)
+        recommendation:SetHeight(12)
+
+        recommendation:Hide()
+
+        local tooltip = CreateFrame("Frame", nil, frame)
+        tooltip:SetSize(18, 18)
+        tooltip:SetPoint("LEFT", text, "RIGHT", 0, 0)
+
+        tooltip:EnableMouse(true)
+        tooltip:SetScript("OnEnter", addon.ui.v2.Button_OnEnter)
+        tooltip:SetScript("OnLeave", addon.ui.v2.Button_OnLeave)
+
+        local tooltipIcon = tooltip:CreateTexture(nil, "OVERLAY")
+        tooltipIcon:SetSize(14, 14)
+        tooltipIcon:SetPoint("CENTER")
+        tooltipIcon:SetTexture(addon.ui.v2:GetTexture("setting-help-icon"))
+
+        tooltip:Hide()
+
+        local checkbg = CreateFrame("Frame", nil, frame, BackdropTemplateMixin and "BackdropTemplate")
+        checkbg:SetPoint("RIGHT", -11, 0)
+        checkbg:SetSize(17, 17)
+
+        tooltip:ClearAllPoints()
+        tooltip:SetPoint("RIGHT", checkbg, "LEFT", -5, 0)
+
+        local check = CreateFrame("Frame", nil, checkbg)
+        check:SetAllPoints()
+
+        local checkShort = check:CreateTexture(nil, "OVERLAY")
+        checkShort:SetSize(3, 1)
+        checkShort:SetPoint("CENTER", -2, -1)
+        checkShort:SetRotation(-math.pi / 4)
+
+        local checkLong = check:CreateTexture(nil, "OVERLAY")
+        checkLong:SetSize(6, 1)
+        checkLong:SetPoint("CENTER", 1, 1)
+        checkLong:SetRotation(math.pi / 4)
+
+        local checkedFill = {}
+        local function createCheckedFill()
+            local texture = checkbg:CreateTexture(nil, "ARTWORK")
+            texture:SetTexture("Interface/Buttons/WHITE8X8")
+            texture:Hide()
+            checkedFill[#checkedFill + 1] = texture
+            return texture
+        end
+
+        local centerHorizontal = createCheckedFill()
+        centerHorizontal:SetPoint("TOPLEFT", checkbg, "TOPLEFT", 3, 0)
+        centerHorizontal:SetPoint("BOTTOMRIGHT", checkbg, "BOTTOMRIGHT", -3, 0)
+
+        local centerVertical = createCheckedFill()
+        centerVertical:SetPoint("TOPLEFT", checkbg, "TOPLEFT", 0, -3)
+        centerVertical:SetPoint("BOTTOMRIGHT", checkbg, "BOTTOMRIGHT", 0, 3)
+
+        local corner, mask
+        for _, point in ipairs({"TOPLEFT", "TOPRIGHT", "BOTTOMLEFT", "BOTTOMRIGHT"}) do
+            corner = createCheckedFill()
+            corner:SetSize(6, 6)
+            corner:SetPoint(point, checkbg, point)
+
+            mask = checkbg:CreateMaskTexture()
+            mask:SetTexture("Interface/CHARACTERFRAME/TempPortraitAlphaMask")
+            mask:SetAllPoints(corner)
+            corner:AddMaskTexture(mask)
+        end
+
+        local highlight = frame:CreateTexture(nil, "HIGHLIGHT")
+        highlight:SetTexture(addon.ui.v2:GetTexture("configurator-option-hover"))
+        highlight:SetAllPoints(frame)
+
+        local pushedHighlight = frame:CreateTexture(nil, "HIGHLIGHT")
+        pushedHighlight:SetTexture(addon.ui.v2:GetTexture("configurator-option-press"))
+        pushedHighlight:SetAllPoints(highlight)
+        pushedHighlight:SetAlpha(1)
+        frame:SetPushedTexture(pushedHighlight)
+
+        local widget = {
+            checkbg = checkbg,
+            check = check,
+            checkedFill = checkedFill,
+            text = text,
+            recommendation = recommendation,
+            tooltip = tooltip,
+            highlight = highlight,
+            pushedHighlight = pushedHighlight,
+            image = image,
+            checkShort = checkShort,
+            checkLong = checkLong,
+            frame = frame,
+            type = Type
+        }
+        widget.updateMouseInput = function()
+            frame:EnableMouse(widget.values ~= nil or widget.choiceCallback ~= nil or widget.toggleCallback ~= nil)
+        end
+
+        for method, func in pairs(methods) do widget[method] = func end
+        widget:UpdateTheme()
+        image:SetParent(frame.rxpBorder)
+        image:SetDrawLayer("OVERLAY")
+        recommendation:SetParent(frame.rxpBorder)
+        recommendation:SetDrawLayer("OVERLAY")
+
+        return AceGUI:RegisterAsWidget(widget)
+    end
+
+    AceGUI:RegisterWidgetType(Type, Constructor, Version)
+
 end
 
 function addon.ui.v2:RegisterRXPV2CommsEditBox()
