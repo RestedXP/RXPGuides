@@ -2095,6 +2095,9 @@ function addon.ui.v2.Button_OnEnter(button)
     _G.GameTooltip:SetOwner(button, "ANCHOR_TOP")
     _G.GameTooltip:ClearLines()
     _G.GameTooltip:AddLine(button.rxpTooltipText, 1, 1, 1)
+    if button.rxpTooltipDescription then
+        _G.GameTooltip:AddLine(button.rxpTooltipDescription, nil, nil, nil, true)
+    end
     _G.GameTooltip:Show()
 end
 
