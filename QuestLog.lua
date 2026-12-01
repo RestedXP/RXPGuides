@@ -292,7 +292,7 @@ function addon.orphans:ScanRouteQuests(guide, onQuest, checkpoint, firstStep, st
     local seen = {}
     local matched, stepIndex
 
-    while guide and guide.steps and not seen[guide.key or guide] do
+    while guide and guide.steps do
         seen[guide.key or guide] = true
         if stopGuideKey and not addon.stepLogic.SeasonCheck(guide) then return end
 
@@ -307,8 +307,7 @@ function addon.orphans:ScanRouteQuests(guide, onQuest, checkpoint, firstStep, st
         if not guide.next or guide.next == "" then return end
 
         guide = self:GetLinkedGuide(guide, seen, checkpoint)
-        if not guide or not guide.steps then return false end
-        if seen[guide.key or guide] then return end
+        if not guide or not guide.steps or seen[guide.key or guide] then return false end
 
         guide = addon.ProcessGuideTable(guide, checkpoint)
         firstStep = 1
