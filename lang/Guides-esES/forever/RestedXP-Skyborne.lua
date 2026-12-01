@@ -12,7 +12,7 @@ RXPGuides.RegisterGuide([[
 #subgroup Guía de subida rápida de nivel (Speedrun) 1-20 << Alliance
 #subgroup Guía de subida rápida de nivel (Speedrun) 1-22 << Horde
 #next 9-13 Isla de Zephras
-#defaultfor Skyborne
+#internal
 
 step
     .goto 2521,42.82,23.41
@@ -3247,7 +3247,7 @@ RXPGuides.RegisterGuide([[
 #next 14-16 Costa Oscura << Alliance Hunter
 #next 12-14 Bosque de Argénteos << Horde !Hunter
 #next 12-17 Los Baldíos << Horde Hunter
-#defaultfor Skyborne
+#internal
 
 step
     #optional

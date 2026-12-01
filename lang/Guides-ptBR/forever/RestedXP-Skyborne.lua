@@ -12,7 +12,7 @@ RXPGuides.RegisterGuide([[
 #subgroup Guia Speedrun 1-20 << Alliance
 #subgroup Guia Speedrun 1-22 << Horde
 #next 9-13 Ilha de Zefras
-#defaultfor Skyborne
+#internal
 
 step
     .goto 2521,42.82,23.41
@@ -3247,7 +3247,7 @@ RXPGuides.RegisterGuide([[
 #next 14-16 Costa Negra << Alliance Hunter
 #next 12-14 Floresta de Pinhaprata << Horde !Hunter
 #next 12-17 Sertões << Horde Hunter
-#defaultfor Skyborne
+#internal
 
 step
     #optional

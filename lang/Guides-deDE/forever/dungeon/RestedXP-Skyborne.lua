@@ -15,9 +15,9 @@ RXPGuides.RegisterGuide([[
 
 step << Horde
     .enabledungeon RFC
-    #include RestedXP Forever Route (H)\1-9 Insel Zephras
+    #include RestedXP Forever Route (H)\1-9 Die Insel Zephras V2
 step << Alliance
-    #include RestedXP Forever Route (A)\1-9 Zephras Isle
+    #include RestedXP Forever Route (A)\1-9 Die Insel Zephras V2
 ]])
 
 RXPGuides.RegisterGuide([[
@@ -37,8 +37,8 @@ RXPGuides.RegisterGuide([[
 
 step << Horde
     .enabledungeon RFC
-    #include RestedXP Forever Route (H)\9-13 Zephras Isle
+    #include RestedXP Forever Route (H)\9-13 Zephras Isle V2
 step << Alliance
-    #include RestedXP Forever Route (A)\9-13 Zephras Isle
+    #include RestedXP Forever Route (A)\9-13 Zephras Isle V2
 ]])
 

@@ -5,15 +5,14 @@ RXPGuides.RegisterGuide([[
 #disabledungeons
 #version 1
 #name 1-9 Zephras Isle V2
-#displayname 1-9 Skyborne V2 << Alliance
-#displayname 1-9 Skyborne V2 << Horde
+#displayname 1-9 Skyborne << Alliance
+#displayname 1-9 Skyborne << Horde
 #group Guia RestedXP Forever (A) << Alliance
 #group Guia RestedXP Forever (H) << Horde
 #subgroup Guia Speedrun 1-20 << Alliance
 #subgroup Guia Speedrun 1-22 << Horde
 #next Nível 9-13 Zephras Isle V2
 #defaultfor Skyborne
-#internal
 
 step
     .goto 2521,42.82,23.41
@@ -2953,8 +2952,8 @@ RXPGuides.RegisterGuide([[
 #disabledungeons
 #version 1
 #name Nível 9-13 Zephras Isle V2
-#displayname 9-13 Skyborne V2 << Alliance
-#displayname 9-12 Skyborne V2 << Horde
+#displayname 9-13 Skyborne << Alliance
+#displayname 9-12 Skyborne << Horde
 #group Guia RestedXP Forever (A) << Alliance
 #group Guia RestedXP Forever (H) << Horde
 #subgroup Guia Speedrun 1-20 << Alliance
@@ -2964,7 +2963,6 @@ RXPGuides.RegisterGuide([[
 #next 12-14 Floresta de Pinhaprata << Horde !Hunter
 #next 12-17 Sertões << Horde Hunter
 #defaultfor Skyborne
-#internal
 
 step
     #optional

@@ -12,7 +12,7 @@ RXPGuides.RegisterGuide([[
 #subgroup Schnellste Route 1-20 << Alliance
 #subgroup Schnellste Route 1-22 << Horde
 #next 9-13 Zephras Isle
-#defaultfor Skyborne
+#internal
 
 step
     .goto 2521,42.82,23.41
@@ -3247,7 +3247,7 @@ RXPGuides.RegisterGuide([[
 #next 14-16 Dunkelküste << Alliance Hunter
 #next 12-14 Silberwald << Horde !Hunter
 #next 12-17 Das Brachland << Horde Hunter
-#defaultfor Skyborne
+#internal
 
 step
     #optional

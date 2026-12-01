@@ -12,7 +12,7 @@ RXPGuides.RegisterGuide([[
 #subgroup 速通指南 1-20级 << Alliance
 #subgroup 速通指南 1-22级 << Horde
 #next 9-13级 泽风岛
-#defaultfor Skyborne
+#internal
 
 step
     .goto 2521,42.82,23.41
@@ -3247,7 +3247,7 @@ RXPGuides.RegisterGuide([[
 #next 14-16级 黑海岸 << Alliance Hunter
 #next 12-14级 银松森林 << Horde !Hunter
 #next 12-17级 贫瘠之地 << Horde Hunter
-#defaultfor Skyborne
+#internal
 
 step
     #optional

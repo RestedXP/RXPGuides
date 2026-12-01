@@ -5,15 +5,14 @@ RXPGuides.RegisterGuide([[
 #disabledungeons
 #version 1
 #name 1-9级 泽风岛 v2
-#displayname 1-9级 天裔 v2 << Alliance
-#displayname 1-9级 天裔 v2 << Horde
+#displayname 1-9级 天裔 << Alliance
+#displayname 1-9级 天裔 << Horde
 #group RestedXP 无限指南 (联盟) << Alliance
 #group RestedXP 无限指南 (部落) << Horde
 #subgroup 速通指南 1-20级 << Alliance
 #subgroup 速通指南 1-22级 << Horde
 #next 9-13级 泽风岛 v2
 #defaultfor Skyborne
-#internal
 
 step
     .goto 2521,42.82,23.41
@@ -2953,8 +2952,8 @@ RXPGuides.RegisterGuide([[
 #disabledungeons
 #version 1
 #name 9-13级 泽风岛 v2
-#displayname 9-13级 天裔 V2 << Alliance
-#displayname 9-12级 天裔 V2 << Horde
+#displayname 9-13级 天裔 << Alliance
+#displayname 9-12级 天裔 << Horde
 #group RestedXP 无限指南 (联盟) << Alliance
 #group RestedXP 无限指南 (部落) << Horde
 #subgroup 速通指南 1-20级 << Alliance
@@ -2964,7 +2963,6 @@ RXPGuides.RegisterGuide([[
 #next 12-14级 银松森林 << Horde !Hunter
 #next 12-17级 贫瘠之地 << Horde Hunter
 #defaultfor Skyborne
-#internal
 
 step
     #optional
