@@ -3049,6 +3049,433 @@ step
     .turnin 92832 >>Turn in Lorewalking: The Hash'ey
     .target Li Li Stormstout::253727
 ]])
+
+--wrapper for jaina titan tyr
+
+--Jaina
+RXPGuides.RegisterGuide([[
+#retail
+#version 1
+#group RestedXP Miscellaneous
+#subgroup Lorewalking
+#name af) Jaina
+#displayname Jaina
+#internal
+
+step
+    .chromieon
+    .goto 84,56.27,17.32 << Alliance
+    .goto 85,40.84,80.17 << Horde
+    #arrowtext Talk to\n|cRXP_FRIENDLY_Chromie|r
+    +|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r in Stormwind and ask her to return you to the present timeline. << Alliance
+    +|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r in Orgrimmar and ask her to return you to the present timeline. << Horde
+    .skipgossipid 51903
+    .target Chromie
+step
+    #arrowtext Talk to\n|cRXP_FRIENDLY_Li Li Stormstout|r
+    .goto 84,64.30,16.20,-1 << Alliance
+    .goto 85,54.30,56.60,-1 << Horde
+    .goto 2393,58.70,70.80,-1
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r.
+    .accept 95421 >>Accept Lorewalking: A Bright Young Mage
+    .skipgossipid 124311
+    .choose 7967426
+    .timer 47,RP
+    .target Li Li Stormstout::253727
+step
+    .goto 84,64.30,16.20,-1 << Alliance
+    .goto 85,54.30,56.60,-1 << Horde
+    .goto 2393,58.70,70.80,-1
+    >>|cRXP_WARN_Wait for the Roleplay|r.
+    .complete 95421,1 --|1/1 Listen to Li Li to learn about Jaina's beginnings in Dalaran
+step
+    .goto 84,64.30,16.20,-1 << Alliance
+    .goto 85,54.30,56.60,-1 << Horde
+    .goto 2393,58.70,70.80,-1
+    .gossipoption 138976 >>Talk to |cRXP_FRIENDLY_Li Li Stormstout|r.
+    .timer 20,RP
+step
+    .enterScenario 3350 >>Wait to be teleported to Mount Hyjal.
+step
+    .isInScenario 3350
+    .goto 2716,89.48,40.66
+    .gossipoption 139466 >>Talk to |cRXP_FRIENDLY_Thrall|r.
+    .timer 60,RP
+    .target Thrall
+step
+    .isInScenario 3350
+    #loop
+    .goto 2716,87.08,38.82,30,0
+    .goto 2716,86.74,35.55,30,0
+    .goto 2716,85.08,41.2,30,0
+    .goto 2716,86.96,41.37,30,0
+    >>Use |TInterface/Icons/spell_frost_frozenorb:0|t[Frozen Orb] and |TInterface/Icons/spell_fire_bluecano:0|t[Crystalline Dust] on groups in front of you, |TInterface/Icons/spell_frost_frostbolt02:0|t[Frostbolt] on single enemies, and |TInterface/Icons/spell_arcane_blink:0|t[Blink] to move ahead.
+    >>Kill |cRXP_ENEMY_Demons|r
+    *|cRXP_WARN_Quest credit updates once Thrall finishes talking|r.
+    .scenario 16840,1 --Fight at Mount Hyjal
+    .mob Dreadguard
+    .mob Felfire Imp
+step
+    .isInScenario 3350
+    .goto 2716,77.28,30.48
+    >>Use |TInterface/Icons/spell_frost_frostbolt02:0|t[Frostbolt] on |cRXP_ENEMY_Archimonde|r until he summons a |cRXP_ENEMY_Hellfire Deathcaller|r, then kill it first using |TInterface/Icons/spell_frost_frozenorb:0|t[Frozen Orb], |TInterface/Icons/spell_fire_bluecano:0|t[Crystalline Dust], and |TInterface/Icons/spell_frost_frostbolt02:0|t[Frostbolt]. Face the |cRXP_ENEMY_Hellfire Deathcaller|r before casting.
+    >>Kill |cRXP_ENEMY_Archimonde|r
+    *Move out of the green pool or use |TInterface/Icons/spell_arcane_blink:0|t[Blink] to escape. |cRXP_WARN_It kills you instantly|r.
+    .complete 95421,2 --|1/1 Learn about Jaina's first defense of Azeroth
+    .mob Hellfire Deathcaller
+step
+    #completewith next
+    #label JainaAdvocationsForPeace
+    >>|cRXP_WARN_Wait for the Roleplay|r.
+    .complete 95421,3 --|1/1 Learn about Jaina's many advocations for peace
+step
+    #completewith JainaAdvocationsForPeace
+    .gossipoption 138978 >>Talk to |cRXP_FRIENDLY_Li Li Stormstout|r.
+    .timer 60,RP
+    .target Li Li Stormstout
+step
+    #requires JainaAdvocationsForPeace
+    >>|cRXP_WARN_Wait for the Roleplay|r.
+    .complete 95421,3 --|1/1 Learn about Jaina's many advocations for peace
+step
+    .isOnQuest 95421 --Lorewalking: A Bright Young Mage
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r.
+    .turnin 95421 >>Turn in Lorewalking: A Bright Young Mage
+    .accept 95422 >>Accept Lorewalking: Tides of War
+    .target Li Li Stormstout
+step
+    .gossipoption 138979 >>Talk to |cRXP_FRIENDLY_Li Li Stormstout|r.
+step
+    .cast 1242675 --Ask a Question >>Use |T2056011:0|t[Ask a Question].
+    .macro Ask a Question,2056011 >>/cast spell:1242675
+step
+    .gossipoption 138979 >>Talk to |cRXP_FRIENDLY_Li Li Stormstout|r.
+
+step
+    .isInScenario 3352
+    .goto 2717,43.59,39.68
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Archmage Tervosh|r.
+    .scenario 16846,4
+    .skipgossipid 139117
+    .target Archmage Tervosh
+
+step
+    .isInScenario 3352
+    .goto 2717,36.69,26.01
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thalen Songweaverh|r.
+    .scenario 16846,1
+    .skipgossipid 139119
+    .mob Thalen Songweaver
+step
+    .isInScenario 3352
+    .goto 2717,40.9,27.85
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Rhonin|r.
+    .scenario 16846,5
+    .skipgossipid 139120
+    .mob Rhonin
+step
+    .isInScenario 3352
+    .goto 2717,47.2,30.31
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_7th Legion Captain|r.
+    .scenario 16846,6
+    .skipgossipid 139121
+    .mob 7th Legion Captain
+step
+    .isInScenario 3352
+    .goto 2717,35.94,35.13
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Kalecgos|r.
+    .scenario 16846,3
+    .skipgossipid 139122
+    .mob Kalecgos
+step
+    .isInScenario 3352
+    .goto 2717,27.49,44.38
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thoder Windermere|r.
+    .scenario 16846,2
+    .skipgossipid 139118
+    .mob Thoder Windermere
+step
+    .goto 2717,26.9,43.83
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Portal|r
+    .scenario 16848,2
+step
+    .isOnQuest 95422 --Lorewalking: Tides of War
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about the bombing of Theramore and its aftermath.
+    >>Play through Jaina's Resolution to follow the events in Dalaran.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about the aftermath of the purge and the Legion's return.
+    .turnin 95422 >>Turn in Lorewalking: Tides of War
+    .accept 95423 >>Accept Lorewalking: Daughter of the Sea
+    .target Li Li Stormstout
+step
+    .isOnQuest 95423 --Lorewalking: Daughter of the Sea
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about Jaina's history with Kul Tiras and her return.
+    >>Complete Nowhere to Hide and Nowhere to Run, following the scenario objectives to reunite Jaina with her mother.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about Jaina's renewed trust in the Horde and her rescue of Baine.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r when you are ready to finish the story.
+    .turnin 95423 >>Turn in Lorewalking: Daughter of the Sea
+    .target Li Li Stormstout
+]])
+--Titans
+RXPGuides.RegisterGuide([[
+#retail
+#version 1
+#group RestedXP Miscellaneous
+#subgroup Lorewalking
+#name ag) Titans
+#displayname Titans
+#internal
+
+step
+    .chromieon
+    .goto 84,56.27,17.32 << Alliance
+    .goto 85,40.84,80.17 << Horde
+    #arrowtext Talk to\n|cRXP_FRIENDLY_Chromie|r
+    +|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r in Stormwind and ask her to return you to the present timeline. << Alliance
+    +|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r in Orgrimmar and ask her to return you to the present timeline. << Horde
+    .skipgossipid 51903
+    .target Chromie
+step
+    #arrowtext Talk to\n|cRXP_FRIENDLY_Li Li Stormstout|r
+    .goto 84,64.30,16.20,-1 << Alliance
+    .goto 85,54.30,56.60,-1 << Horde
+    .goto 2393,58.70,70.80,-1
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r and choose the Titans story.
+    .accept 95461 >>Accept Lorewalking: Mysteries of the Earthen
+    .skipgossipid 124311
+    .choose 7967427
+    .timer 54,RP
+    .target Li Li Stormstout::253727
+step
+    .goto 84,64.30,16.20,-1 << Alliance
+    .goto 85,54.30,56.60,-1 << Horde
+    .goto 2393,58.70,70.80,-1
+    >>|cRXP_WARN_Wait for the Roleplay|r.
+    .complete 95461,1 --|1/1 Listen to Li Li to learn about the
+step
+    .goto 84,64.30,16.20,-1 << Alliance
+    .goto 85,54.30,56.60,-1 << Horde
+    .goto 2393,58.70,70.80,-1
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li|r.
+    .complete 95461,2 --|1/1 Talk to Li Li to learn about Uldaman
+    .skipgossipid 139010 --Tell me about Uldaman
+    .target Li Li
+step
+    .goto 84,64.30,16.20,-1 << Alliance
+    .goto 85,54.30,56.60,-1 << Horde
+    .goto 2393,58.70,70.80,-1
+    .enterScenario 3344 >>Wait for the roleplay. You will be teleported to Uldaman shortly.
+step
+    .isInScenario 3344
+    #hidewindow
+    .countdown 3 >>1
+step
+    #completewith
+    +|cRXP_WARN_The arrow cannot be displayed inside this dungeon|r.
+step
+    #completewith next
+    #label Archaedas
+    .isInScenario 3344
+    >>Kill |cRXP_ENEMY_Archaedas|r.
+    .complete 95461,3 --|1/1 Defeat Archaedas in Uldaman
+    .mob Archaedas
+step
+    #completewith Archaedas
+    .isInScenario 3344
+    .cast 10340 >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Altar|r |cRXP_WARN_in the center of the room|r.
+    .timer 20,RP
+step
+    #requires Archaedas
+    .isInScenario 3344
+    >>Kill |cRXP_ENEMY_Archaedas|r.
+    .complete 95461,3 --|1/1 Defeat Archaedas in Uldaman
+    .mob Archaedas
+step
+    .isInScenario 3344
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Disc of Norgannon|r |cRXP_WARN_inside Hall of Crafters|r 
+    .accept 2278 >>Accept The Platinum Discs
+    .timer 14,RP
+step
+    .isInScenario 3344
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Lore Keeper of Norgannon|r |cRXP_WARN_after a short roleplay|r.
+    .complete 2278,1 --Learn the lore of the stone watcher
+    .skipgossipid 28753
+    .skipgossipid 139022
+    .target Lore Keeper of Norgannon
+step
+    .isInScenario 3344
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Disc of Norgannon|r
+    .turnin 2278 >>Turn in The Platinum Discs.
+    .complete 95461,4 --|Learn about the Lore Keeper and Discs of Norgannon
+step
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li|r.
+    .complete 95461,5 --|1/1 Talk to Li Li to learn about Ulduar
+    .timer 30,RP
+    .skipgossipid 139039
+    .target Li Li
+step
+    .enterScenario 3354 >>You will be teleported to the Halls of Stone shortly.
+step
+    .isInScenario 3354
+    #hidewindow
+    .countdown 3 >>1
+step
+    .isInScenario 3354
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brann Bronzebeard|r.
+    .scenario 16841,1 --Talk to Brann Bronzebeard
+    .skipgossipid 37476
+    .target Brann Bronzebeard
+step
+    .isInScenario 3354
+    *Follow |cRXP_FRIENDLY_Brann Bronzebeard|r and kill the |cRXP_ENEMY_Lightning Constructs|r and |cRXP_ENEMY_Raging Constructs|r along the way.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brann Bronzebeard|r.
+    .scenario 16841,2 --Talk to Brann Bronzebeard
+    .timer 222,RP
+    .skipgossipid 36142
+    .target Brann Bronzebeard
+    .mob Lightning Construct
+    .mob Raging Construct
+step
+    >>Kill the incoming |cRXP_ENEMY_Dark Rune Protectors|r, |cRXP_ENEMY_Dark Rune Stormcallers|r, and |cRXP_ENEMY_Iron Golem Custodians|r to protect |cRXP_FRIENDLY_Brann Bronzebeard|r.
+    .scenario 16841,3 --Defeat the incoming waves of enemies
+    .timer 260,RP
+    .mob Dark Rune Protector
+    .mob Dark Rune Stormcaller
+    .mob Iron Golem Custodian
+step
+    .isInScenario 3354
+    >>|cRXP_WARN_Wait for the Roleplay|r.
+    .complete 95461,6 --|1/1 Complete the Tribunal of Ages in the Halls of Stone
+    .skipgossipid 36142
+    .target Brann Bronzebeard
+    .mob Lightning Construct
+    .mob Raging Construct
+step
+    #completewith next
+    #label Curse of Flesh
+    >>|cRXP_WARN_Wait for the Roleplay|r.
+    .complete 95461,7 --|1/1 Talk to Li Li to learn about the Curse of Flesh
+step
+    #completewith Curse of Flesh
+    .gossipoption 139058 >>Talk to |cRXP_FRIENDLY_Li Li|r.
+    .timer 70,RP
+    .target Li Li
+step
+    #requires Curse of Flesh
+    >>|cRXP_WARN_Wait for the Roleplay|r.
+    .complete 95461,7 --|1/1 Talk to Li Li to learn about the Curse of Flesh
+step
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Chest|r
+step
+    .isOnQuest 95461 --Lorewalking: Mysteries of the Earthen
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about the titans and Uldaman.
+    >>Kill |cRXP_ENEMY_Archaedas|r in Uldaman. Speak with the |cRXP_FRIENDLY_Lore Keeper|r about the Discs of Norgannon.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about Ulduar. Complete the Tribunal of Ages encounter in the Halls of Stone.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about the Curse of Flesh, then listen to |cRXP_FRIENDLY_Archaedas's Archive|r.
+    .turnin 95461 >>Turn in Lorewalking: Mysteries of the Earthen
+    .accept 95462 >>Accept Lorewalking: Secrets of Ulduar
+    .target Li Li Stormstout
+step
+    .isOnQuest 95462 --Lorewalking: Secrets of Ulduar
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about Ulduar.
+    >>Kill the |cRXP_ENEMY_Assembly of Iron|r.
+    >>Help |cRXP_FRIENDLY_Brann Bronzebeard|r in the Archivum. Complete The Platinum Discs, Archivum Data Disc, and Algalon.
+    >>Complete All Is Well That Ends Well. Bring Reply-Code Alpha to |cRXP_FRIENDLY_Rhonin|r in Dalaran and listen to his speech.
+    .turnin 95462 >>Turn in Lorewalking: Secrets of Ulduar
+    .accept 95567 >>Accept Lorewalking: The Pantheon
+    .target Li Li Stormstout
+step
+    .isOnQuest 95567 --Lorewalking: The Pantheon
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about the Pantheon, then about Sargeras and Aggramar.
+    >>Complete The War Unending to help |cRXP_FRIENDLY_Sargeras|r and |cRXP_FRIENDLY_Aggramar|r fight the Void.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about Sargeras's departure and his crusade.
+    >>Complete The Fate Inevitable to help the Pantheon confront |cRXP_ENEMY_Sargeras|r.
+    .turnin 95567 >>Turn in Lorewalking: The Pantheon
+    .accept 95465 >>Accept Lorewalking: The Revival
+    .target Li Li Stormstout
+step
+    .isOnQuest 95465 --Lorewalking: The Revival
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about Aggramar's spirit, the Dark Pantheon, and Antorus.
+    >>Kill |cRXP_ENEMY_Aggramar|r and |cRXP_ENEMY_Argus|r in Antorus, the Burning Throne.
+    .turnin 95465 >>Turn in Lorewalking: The Revival
+    .target Li Li Stormstout
+]])
+--Tyr
+RXPGuides.RegisterGuide([[
+#retail
+#version 1
+#group RestedXP Miscellaneous
+#subgroup Lorewalking
+#name ah) Tyr
+#displayname Tyr
+#internal
+
+step
+    .chromieon
+    .goto 84,56.27,17.32 << Alliance
+    .goto 85,40.84,80.17 << Horde
+    #arrowtext Talk to\n|cRXP_FRIENDLY_Chromie|r
+    +|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r in Stormwind and ask her to return you to the present timeline. << Alliance
+    +|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r in Orgrimmar and ask her to return you to the present timeline. << Horde
+    .skipgossipid 51903
+    .target Chromie
+step
+    #arrowtext Talk to\n|cRXP_FRIENDLY_Li Li Stormstout|r
+    .goto 84,64.30,16.20,-1 << Alliance
+    .goto 85,54.30,56.60,-1 << Horde
+    .goto 2393,58.70,70.80,-1
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r and choose the Tyr story.
+    .accept 95441 >>Accept Lorewalking: The Silver Scale
+    .skipgossipid 124311
+    .choose 7967428
+    .timer 55,RP
+    .target Li Li Stormstout::253727
+    .target Li Li Stormstout
+
+step
+139010: Tell me about Uldaman.
+step
+    .isOnQuest 95441 --Lorewalking: The Silver Scale
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about Tyr and the Aspects.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Alexstrasza|r about Tyr's Silver Scale.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on |cRXP_FRIENDLY_Mishi|r to travel to Tyrhold.
+    >>Complete The Gift of Silver through The Silver Purpose. Use the Silver Scale at Tyrhold, view the Aspects' memories, and help |cRXP_FRIENDLY_Koranos|r activate the forge.
+    .turnin 95441 >>Turn in Lorewalking: The Silver Scale
+    .accept 95442 >>Accept Lorewalking: The Silver Hand
+    .target Li Li Stormstout
+step
+    .isOnQuest 95442 --Lorewalking: The Silver Hand
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about the Silver Hand.
+    >>Complete The Brother's Trail and The Silver Hand. Find |cRXP_FRIENDLY_Galford|r and the Spark of Tyr, then recover Tyr's hammer.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r if you want to use the offered scenario skip.
+    .turnin 95442 >>Turn in Lorewalking: The Silver Hand
+    .accept 95443 >>Accept Lorewalking: Tyr's Fall
+    .target Li Li Stormstout
+step
+    .isOnQuest 95443 --Lorewalking: Tyr's Fall
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about Tyr's fall and the Silver Scale.
+    >>Complete Silver Mettle through A Sliver of Silver. Follow |cRXP_FRIENDLY_Koranos|r to Tyr's tomb, witness Tyr's memories, and attempt to activate Tyr.
+    .turnin 95443 >>Turn in Lorewalking: Tyr's Fall
+    .accept 95444 >>Accept Lorewalking: Locating Tyr's Memories
+    .target Li Li Stormstout
+step
+    .isOnQuest 95444 --Lorewalking: Locating Tyr's Memories
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r about Travard's next steps.
+    >>Complete We Have the Technology through Dislocated Disc Located. Work with |cRXP_FRIENDLY_Chromie|r, |cRXP_FRIENDLY_Eternus|r, and |cRXP_FRIENDLY_Travard|r to locate the Disc of Tyr.
+    >>Wait for the characters to finish leaving.
+    .turnin 95444 >>Turn in Lorewalking: Locating Tyr's Memories
+    .accept 95445 >>Accept Lorewalking: Tyr's Restoration
+    .target Li Li Stormstout
+step
+    .isOnQuest 95445 --Lorewalking: Tyr's Restoration
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Eternus|r about the Nighthold.
+    >>Complete Infiltrating the Nighthold to retrieve the Disc of Tyr. Use Li Li's offered scenario skip if desired.
+    >>Complete Disc Delivery through Logotyrapy to restore Tyr and hear his response.
+    >>Listen to |cRXP_FRIENDLY_Koranos|r and |cRXP_FRIENDLY_Tyr|r. Read the Letter from Valunei, then listen to |cRXP_FRIENDLY_Tyr|r and |cRXP_FRIENDLY_Travard|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Li Li Stormstout|r when you are ready to leave.
+    .turnin 95445 >>Turn in Lorewalking: Tyr's Restoration
+    .target Li Li Stormstout
+]])
+
 --War Within Recap
 RXPGuides.RegisterGuide([[
 #retail
