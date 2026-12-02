@@ -978,7 +978,7 @@ step
 -- ============================================================================
 
 step
-    #completewith SkybornePart1End
+    #completewith SkybornePart1PreEnd
     #hidewindow
     +Possible Tornado Spawn Location
     #icon |TInterface/Icons/Spell_Nature_Cyclone:0|t
@@ -2111,19 +2111,20 @@ step
 step
     #label VulgarasHeadA
     .itemcount 255663,<1 --Windstones
-    .goto 2521/2991,1821.700,3268.300,20,0
-    .goto 2521/2991,1810.800,3220.500,20,0
+    --.goto 2521/2991,1821.700,3268.300,20,0
+    --.goto 2521/2991,1810.800,3220.500,20,0
     .goto 2521,42.75,52.68
     >>Kill |cRXP_ENEMY_Vulgara::254589|r |cRXP_WARN_(level 8 elite)|r on the mountain. Loot it for |T4218759:0|t[|cRXP_LOOT_Vulgara's Head|r].
     *|cRXP_WARN_Kill it solo, find a group, or skip the quest|r.
     *|cRXP_WARN_Do not use|r |T132845:0|t[Walk on Air] |cRXP_WARN_during this step. You will need it shortly afterward|r.
+    *|cRXP_WARN_Use|r |T1029587:0|t[Skysight] |cRXP_WARN_if you have to get some distance.|r
     .complete 93318,1 --1/1 Vulgara's Head
     .mob Vulgara::254589
 step
     #label VulgarasHeadA
     .itemcount 255663,1 --Windstones
-    .goto 2521/2991,1821.700,3268.300,20,0
-    .goto 2521/2991,1810.800,3220.500,20,0
+    --.goto 2521/2991,1821.700,3268.300,20,0
+    --.goto 2521/2991,1810.800,3220.500,20,0
     .goto 2521,42.75,52.68
     >>Kill |cRXP_ENEMY_Vulgara::254589|r |cRXP_WARN_(level 8 elite)|r on the mountain. Loot it for |T4218759:0|t[|cRXP_LOOT_Vulgara's Head|r].
     *|cRXP_WARN_Use your Windstones to help solo it, find a group, or skip the quest|r.
@@ -2201,7 +2202,7 @@ step
     *|cRXP_WARN_Be careful: |cRXP_ENEMY_Living Lightning|r use an ability similar to Thunder Clap that deals three times their melee damage in a single hit|r.
     .complete 92550,2 --4/4 Living Lightning slain
     .mob Living Lightning::251662
-step
+step << Alliance
     .isOnQuest 93926 --The Western Watch
     .isQuestNotComplete 93926 --The Western Watch
     #completewith next
@@ -2737,6 +2738,7 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .train 2550,3 -- Cooking Trained
     .itemcount 6889,1 -- Small Egg
+    .itemcount 2678,1 -- Mild Spices
     .goto 2521,43.86,43.85
     +Use the |T132834:0|t[Herb Baked Egg] macro below to craft as many as possible.
     *|cRXP_WARN_Skip this step if you mailed yourself buff food|r.
@@ -2752,6 +2754,7 @@ step
     .train 2550,3 -- Cooking Trained
     .itemcount 6888,<1 -- Herb Baked Egg
     .itemcount 6889,1 -- Small Egg
+    .itemcount 2678,1 -- Mild Spices
     .goto 2521,43.86,43.85
     +Use the |T132834:0|t[Herb Baked Egg] macro below to craft 1 for the experience buff.
     *|cRXP_WARN_Skip this step if you mailed yourself buff food|r.
@@ -2765,6 +2768,7 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .train 2550,3 -- Cooking Trained
     .itemcount 6889,>3 -- Small Egg
+    .itemcount 2678,1 -- Mild Spices
     .goto 2521,43.86,43.85
     +Use the |T132834:0|t[Herb Baked Egg] macro below to craft every Small Egg beyond the 3 reserved for Restocking the Larders.
     *|cRXP_WARN_Skip this step if you mailed yourself buff food|r.
@@ -2906,6 +2910,7 @@ step << Hunter
     .skipgossipid 136808
     .target Elayaa Easewind::254084
 step
+    #label SkybornePart1PreEnd
     .goto 2521,45.24,45.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Danarii Bellowveil::252172|r.
     .turnin 92551 >>Turn in Stolen Supplies
@@ -3483,12 +3488,13 @@ step << Horde
     .cast 1259416 >>Jump off the tower and use |T132845:0|t[Walk on Air] to fly towards the waypoint locations.
     .usespell 1259416
     .macro Cancel Walk on Air,132845 >>/cancelaura Walk on Air
--- step << Horde Hunter
---     .goto 2521,63.027,77.807
---     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Antelariaa Cloudgaze::252390|r.
---     >>|cRXP_BUY_Buy|r 600 |T132382:0|t[Rough Arrows]
---     .collect 2512,600 --Rough Arrow (600)
---     .target Antelariaa Cloudgaze::252390
+step << Horde Hunter
+    .goto 2521,63.027,77.807
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Antelariaa Cloudgaze::252390|r.
+    >>|cRXP_BUY_Buy|r 400 |T132382:0|t[Rough Arrows] and 1000 |T132382:0|t[Sharp Arrows]
+    .collect 2512,400 --Rough Arrow (400)
+    .collect 2515,1000 --Sharp Arrow (1000)
+    .target Antelariaa Cloudgaze::252390
 step << Horde
     .goto 2521,61.491,76.893,15,0
     .goto 2521,59.349,77.930,45,0
