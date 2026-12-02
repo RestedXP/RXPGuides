@@ -92,7 +92,6 @@ function addon:UpdateTheme(skipMenu, skipGuideReload)
     if self.activeItemWindow then self.activeItemWindow:UpdateTheme() end
     self.UpdateItemFrame()
     self.targeting:UpdateTheme()
-    self.orphans:UpdateTheme()
     if self.tracker then self.tracker:UpdateTheme() end
 
     if not skipMenu then

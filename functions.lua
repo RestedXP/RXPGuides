@@ -528,38 +528,6 @@ function addon.Round(number, precision)
     return integer + math.floor((number - integer) * precision + 0.5)/precision
 end
 
--- A quest callback can return true or false to stop the scan.
-function addon.ScanGuideQuests(guide, onQuest, firstStep, lastStep, checkpoint)
-    local step, questID, tag, result
-
-    for index = firstStep or 1, math.min(lastStep or #guide.steps, #guide.steps) do
-        if checkpoint then checkpoint() end
-        step = guide.steps[index]
-        if step then
-            questID = tonumber(step.qremove)
-            if questID then
-                result = onQuest("abandon", questID)
-                if result ~= nil then return result, index end
-            end
-
-            if step.elements then
-                for _, element in ipairs(step.elements) do
-                    tag = element.tag
-                    if tag == "accept" or tag == "acceptmultiple" or tag == "acceptmap" or tag == "daily"
-                        or tag == "turnin" or tag == "turninmultiple" or tag == "dailyturnin"
-                        or tag == "complete" or tag == "abandon"
-                    then
-                        for _, id in ipairs(element.ids or {tag == "acceptmap" and element.id or element.questId}) do
-                            result = onQuest(tag, id, element)
-                            if result ~= nil then return result, index end
-                        end
-                    end
-                end
-            end
-        end
-    end
-end
-
 function addon.ClearQuestCache()
     local questObjectivesCache = RXPCData.questObjectivesCache
     local guide = addon.currentGuide
@@ -3908,113 +3876,32 @@ end
 
 function addon.functions.next(skip, guide, arg1)
     local element
-    --local step
     if type(skip) == "string" then
-        element = {next = arg1, textOnly = true}
-        return element
+        return {next = arg1, textOnly = true}
     elseif type(skip) == "number" then
         return
     elseif type(skip) == "table" and skip.step and skip.element.next then
-        if not skip.step.active then
-            return
-        end
+        if not skip.step.active then return end
         element = skip.element
-        --step = skip.step
     end
 
-    local next
+    local links
     if type(guide) == "table" then
-        next = guide.next
+        links = guide.next
     elseif type(guide) == "string" then
-        next = element and element.next or guide
+        links = element and element.next or guide
         guide = addon.currentGuide
     else
         guide = addon.currentGuide
-        next = element and element.next or guide.next
+        links = element and element.next or (guide and guide.next)
     end
-    --print(guide,next)
 
-    if next then
-        local group
-        if guide then
-            group = guide.group
-        else
-            group = ""
-        end
-        local guideSkip
-        local nextGuide
-        --Different guides can be separated by a semicolon when using #next
-        local n = next
-        for guideName in string.gmatch(n,"%s*([^;]+)%s*") do
-            next = guideName:gsub("^%s*(.+)\\%s*", function(grp)
-                group = grp
-                return ""
-            end)
-            next = next:gsub("^(%d)-(%d%d?)", addon.affix)
-            --print(1,next,guideSkip)
-            guideSkip = addon.GetGuideTable(group, next)
-            if not guideSkip then
-                parentGroup = addon.condenseGroups[group]
-                if parentGroup then
-                    for currentGroup, displayName in pairs(addon.condenseGroups) do
-                        if displayName == parentGroup then
-                            guideSkip = addon.GetGuideTable(currentGroup, next)
-                            if guideSkip then
-                                group = currentGroup
-                                break
-                            end
-                        end
-                    end
-                end
-            end
-            --Iterates through every guide until it finds a valid one
-            --It uses the last one listed in case none of them are valid
-            if guideSkip and addon.IsGuideActive(guideSkip) then
-                nextGuide = guideSkip
-                break
-            end
-        end
-        --print(guideSkip)
-        if addon.game ~= "CLASSIC" then
-            local faction = next:match("Aldor") or next:match("Scryer")
-            if not addon.stepLogic.AldorScryerCheck(faction) then
-                if faction == "Aldor" then
-                    next = next:gsub("Scryer", "Aldor")
-                elseif faction == "Scryer" then
-                    next = next:gsub("Aldor", "Scryer")
-                end
-            end
-        else
-            local era = "(Era)"
-            local som = "(SoM)"
+    local nextGuide, group, name = addon.ResolveNextGuide(guide, links)
+    if not nextGuide then return end
+    if skip == false then return group, name end
 
-            if addon.settings.profile.season == 1 then
-                next = next:gsub(era, som)
-            else
-                next = next:gsub(som, era)
-            end
-        end
-
-        nextGuide = nextGuide or addon.GetGuideTable(group, next)
-        if nextGuide then
-            if (not addon.stepLogic.SeasonCheck(nextGuide)) or
-                (nextGuide.hardcore and not (addon.settings.profile.hardcore) or
-                    nextGuide.softcore and addon.settings.profile.hardcore) then
-                return addon.functions.next(nil, nextGuide)
-            else
-                if skip ~= false then
-                    addon:LoadGuide(nextGuide)
-                    return true
-                else
-                    return group,next
-                end
-            end
-        elseif guideSkip then
-            --Used in case it doesn't find a valid guide after the name substition
-            --Name substitution is deprecated, list multiple guides instead
-            return addon.functions.next(nil, guideSkip)
-        end
-    end
+    addon:LoadGuide(nextGuide)
+    return true
 end
 
 function addon.functions.train(self, ...)
