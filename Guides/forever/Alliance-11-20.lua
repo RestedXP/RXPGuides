@@ -113,7 +113,7 @@ step
     .target Gryan Stoutmantle
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .accept 12 >> Accept The People's Militia
-    .turnin 98021 >>Turn in Journey to Sentinel Hill << Skyborne
+    .turnin -98021 >>Turn in Journey to Sentinel Hill << Skyborne
 step << skip
     .goto 1436/0,1041.97,-10511.13
     .target Captain Danuvin
@@ -1164,7 +1164,7 @@ step << Druid NightElf
     .goto 1439/1,472.12,6438.51--c:1439,37.703,43.393
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
     .accept 4811 >> Accept The Red Crystal
-    .target Sentinel Glynda Nal'Shea   
+    .target Sentinel Glynda Nal'Shea
 step << Druid NightElf
     #optional
     #completewith Lunaclaw
