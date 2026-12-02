@@ -565,7 +565,7 @@ function addon.orphans:GetQuests(checkpoint, route)
         return
     end
 
-    local title, level, isHeader, questID, category
+    local title, level, isHeader, questID, category, questLink
     local categoryIndex = 0
 
     for index = 1, GetNumQuests() do
@@ -578,10 +578,16 @@ function addon.orphans:GetQuests(checkpoint, route)
             and questID
             and questID > 0
         then
+            questLink = format(
+                "|cffffff00|Hquest:%d|h[%s]|h|r",
+                questID,
+                not addon.IsSecretValue(title) and title or questID
+            )
+
             if routeQuests[questID] then
-                addon.comms.PrettyDebug("Orphans: %d kept (route)", questID)
+                addon.comms.PrettyDebug("Orphans: %s (%d) kept (route)", questLink, questID)
             elseif addon.IsQuestComplete(questID, index) then
-                addon.comms.PrettyDebug("Orphans: %d kept (complete)", questID)
+                addon.comms.PrettyDebug("Orphans: %s (%d) kept (complete)", questLink, questID)
             else
                 orphans[#orphans + 1] = {
                     questLogTitleText = title,
@@ -595,8 +601,6 @@ function addon.orphans:GetQuests(checkpoint, route)
             end
         end
     end
-
-    addon.comms.PrettyDebug("Orphans: %s, step %d, found %d", route.guide.name, route.step, #orphans)
 
     self.route = route
     return orphans
