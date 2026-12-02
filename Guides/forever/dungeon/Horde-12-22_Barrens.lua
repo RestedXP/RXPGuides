@@ -2150,6 +2150,9 @@ step
     .mob Searing Blade Warlock
     .isOnQuest 5725
 step
+    #completewith OrgTurnins
+    .zone Orgrimmar >>Exit Ragefire Chasm
+step
     .goto 1454/1,-4376.29,1802.43--c:Orgrimmar,49.6,50.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Neeru Fireblade|r
     .turnin 5761 >>Turn in Slaying the Beast
@@ -2176,6 +2179,7 @@ step
     .target Neeru Fireblade
     .isQuestTurnedIn 5728
 step
+    #label OrgTurnins
     .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thrall|r
     .turnin 5730 >> Turn in Hidden Enemies
@@ -2323,13 +2327,14 @@ step
     .target Theodore Griffs::11835
     .isQuestTurnedIn 451
 step
-    .goto 1458/0,415.400,1389.900,50,0
-    .goto 1458/0,373.500,1362.200,50,0
-    .goto 1458/0,341.400,1434.800,50,0
-    .goto 1458/0,369.400,1467.800,50,0
-    .goto 1458/0,427.900,1413.700,50,0
-    .goto 1458/0,438.100,1352.900,50,0
-    .goto 1458/0,396.100,1308.800,50,0
+    #completewith UCPickups
+    .goto 1458/0,374.41,1464.82,10,0
+    .goto 1458/0,429.48,1409.26,10,0
+    .goto 1458/0,438.40,1376.62,10,0
+    .goto 1458/0,429.39,1340.83,10,0
+    .goto 1458/0,402.81,1315.17,10,0
+    .goto 1458/0,365.30,1304.410,10 >>Enter the Royal Quarter
+step
     .goto 1458/0,316.000,1304.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Morbin Lightbane::266484|r
     .accept 92421 >>Accept Light's Justice
@@ -3872,7 +3877,7 @@ step << Warlock
 step
     .goto 1413/1,-2589.67,-424.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Helbrim|r
-    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_Starts a 45-minute timed quest|r
+    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_starts a 45-minute timed quest|r
     .accept 853 >> Accept Apothecary Zamah
     .target Apothecary Helbrim
     .isQuestTurnedIn 848
@@ -4119,7 +4124,6 @@ step
     .target Innkeeper Pala
     .bindlocation 1638
     .isQuestAvailable 6442
-    .dungeon !WC
 step << Hunter
     #completewith HunterTraining2
     .goto 1456/1,-123.26,-1394.49,60 >> Travel to the Hunter Rise
@@ -4491,7 +4495,7 @@ step << Hunter
     .collect 2515,1600,493,1 << Hunter --Sharp Arrow (1600)
     .target Kuna Thunderhorn
 step
-    #completewith next
+    #completewith Leaders
     .goto 1456/1,26.1,-1196.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Tal|r
     .fly Crossroads >>Fly to Crossroads
