@@ -4867,6 +4867,27 @@ step
     .accept 1221 >> Accept Blueleaf Tubers
     .target Mebok Mizzyrix
 step
+    #label RatchetPickups
+    >>Loot the |cRXP_LOOT_Snufflenose Command Stick|r, |cRXP_LOOT_Snufflenose Owner's Manual|r and |cRXP_LOOT_Crate With Holes|r next to |cRXP_FRIENDLY_Mebok|r
+    .collect 6684,1,1221,1 -- Snufflenose Command Stick
+    .goto 1413/1,-3694.20,-928.32--c:The Barrens,62.340,37.607
+    .collect 5897,1,1221,1 -- Snufflenose Owner's Manual
+    .goto 1413/1,-3693.39,-929.40
+    .collect 5880,1,1221,1 -- Crate With Holes
+    .goto 1413/1,-3692.48,-929.200
+    .isOnQuest 1221
+step
+    .goto The Barrens,62.639,37.421,-1
+    .goto The Barrens,62.680,37.395,-1
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Fuzruckle|r or |cRXP_FRIENDLY_Zikkel|r
+    .bankdeposit 6684,5897,5880 >> Deposit the following items into your bank:
+    >>|T135474:0|t[Snufflenose Command Stick]
+    >>|T133735:0|t[Snufflenose Owner's Manual]
+    >>|T132765:0|t[Crate With Holes]
+    .target Fuzruckle
+    .target Zikkel
+    .isOnQuest 1221
+step
     .goto 1413/1,-3770.20,-928.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bigglefuzz|r
     .turnin 959 >> Turn in Trouble at the Docks
