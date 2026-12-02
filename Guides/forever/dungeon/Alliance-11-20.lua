@@ -2843,7 +2843,7 @@ step
     .goto 1458/0,170.700,1804.700,20 >>Travel to the Ruins of Lordaeron in Undercity. Enter the dungeon
     >>|cRXP_WARN_Be careful of high level |cRXP_ENEMY_Lions|r, |cRXP_ENEMY_Bears|r, |cRXP_ENEMY_Spiders|r or |cRXP_ENEMY_Murlocs|r as you run over|r
     >>|cRXP_WARN_As soon as you enter Undercity you will be automatically PVP flagged, becoming attackable by|r |cRXP_ENEMY_Horde|r
-    .link https://www.youtube.com/watch?v=jxmG6_JPFMc >> |cRXP_WARN_Click here for a video guide on how to enter the Ruins of Lordaeon dungeon|r
+    .link https://www.youtube.com/watch?v=jxmG6_JPFMc >> |cRXP_WARN_Click here for a video guide on how to enter the Ruins of Lordaeron dungeon|r
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Captain Truman|r
     .accept 95250 >> Accept Abominable Creatures

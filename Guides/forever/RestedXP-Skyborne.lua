@@ -12,7 +12,7 @@ RXPGuides.RegisterGuide([[
 #subgroup Speedrun Guide 1-20 << Alliance
 #subgroup Speedrun Guide 1-22 << Horde
 #next 9-13 Zephras Isle
-#defaultfor Skyborne
+#internal
 
 step
     .goto 2521,42.82,23.41
@@ -3239,7 +3239,7 @@ RXPGuides.RegisterGuide([[
 #next 14-16 Darkshore << Alliance Hunter
 #next 12-14 Silverpine Forest << Horde !Hunter
 #next 12-17 The Barrens << Horde Hunter
-#defaultfor Skyborne
+#internal
 
 step
     #optional
@@ -3980,7 +3980,7 @@ step
     #optional
     #completewith WhatIsMyPurposeA
     >>Kill |cRXP_ENEMY_Ornery Galestriders::251707|r. Loot them for |T2066012:0|t[|cRXP_LOOT_Lowlands Galestrider Tenderloins|r].
-    *|cRXP_WARN_Be careful: |cRXP_ENEMY_Ornery Galestriders|r use |T132156:0|t[Dust Cloud] to reduce your chance to hit.
+    *|cRXP_WARN_Be careful: |cRXP_ENEMY_Ornery Galestriders|r use|r |T132156:0|t[Dust Cloud] |cRXP_WARN_to reduce your chance to hit.|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4022,7 +4022,7 @@ step
     #optional
     #completewith next
     >>Kill |cRXP_ENEMY_Ornery Galestriders::251707|r. Loot them for |T2066012:0|t[|cRXP_LOOT_Lowlands Galestrider Tenderloins|r].
-        *|cRXP_WARN_Be careful: |cRXP_ENEMY_Ornery Galestriders|r use |T132156:0|t[Dust Cloud] to reduce your chance to hit.
+    *|cRXP_WARN_Be careful: |cRXP_ENEMY_Ornery Galestriders|r use|r |T132156:0|t[Dust Cloud] |cRXP_WARN_to reduce your chance to hit.|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4037,7 +4037,7 @@ step
 step
     #label GalestriderTenderloinA
     >>Kill |cRXP_ENEMY_Ornery Galestriders::251707|r. Loot them for |T2066012:0|t[|cRXP_LOOT_Lowlands Galestrider Tenderloins|r].
-    *|cRXP_WARN_Be careful: |cRXP_ENEMY_Ornery Galestriders|r use |T132156:0|t[Dust Cloud] to reduce your chance to hit.
+    *|cRXP_WARN_Be careful: |cRXP_ENEMY_Ornery Galestriders|r use|r |T132156:0|t[Dust Cloud] |cRXP_WARN_to reduce your chance to hit.|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step

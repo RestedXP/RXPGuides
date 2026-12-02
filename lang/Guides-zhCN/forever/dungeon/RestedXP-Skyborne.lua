@@ -15,9 +15,9 @@ RXPGuides.RegisterGuide([[
 
 step << Horde
     .enabledungeon RFC
-    #include RestedXP无限服指南（部落）\1-9级 泽风岛
+    #include RestedXP 无限指南 (部落)\1-9级 泽风岛 v2
 step << Alliance
-    #include RestedXP无限服指南（联盟）\1-9级 泽风岛
+    #include RestedXP 无限指南 (联盟)\1-9级 泽风岛 v2
 ]])
 
 RXPGuides.RegisterGuide([[
@@ -37,8 +37,8 @@ RXPGuides.RegisterGuide([[
 
 step << Horde
     .enabledungeon RFC
-    #include RestedXP无限服指南（部落）\9-13级 泽风岛
+    #include RestedXP 无限指南 (部落)\9-13级 泽风岛 v2
 step << Alliance
-    #include RestedXP无限服指南（联盟）\9-13级 泽风岛
+    #include RestedXP 无限指南 (联盟)\9-13级 泽风岛 v2
 ]])
 

@@ -371,8 +371,8 @@ step
     .goto Western Plaguelands,47.796,50.671
     >>|cRXP_WARN_Enter the Dalson's Tears Barn|r
     >>Click |cRXP_PICK_Mrs. Dalson's Diary|r on the ground
-    .accept 5058 >> Accept Mrs. Dalson Diary
-    .turnin 5058 >> Turn in Mrs. Dalson Diary
+    .accept 5058 >> Accept Mrs. Dalson's Diary
+    .turnin 5058 >> Turn in Mrs. Dalson's Diary
 step
     .goto Western Plaguelands,47.86,49.88,25,0
     .goto Western Plaguelands,48.48,51.56,25,0
