@@ -4695,11 +4695,12 @@ step << Warlock
 step << Priest/Warlock
     .goto Orgrimmar,44.16,48.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Talk to|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Buy a|r |T135466:0|t[Pestilent Wand] |cRXP_BUY_from her|r
-    .collect 5347,1,6544,1 --Collect Pestilent Wand (1)
+    .collect 5347,1 --Collect Pestilent Wand (1)
     .money <1.5713
     .itemStat 18,QUALITY,<7
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<26.9
     .target Katis
+    .zoneskip Orgrimmar,1
 step << Hunter
     .goto Orgrimmar,66.05,18.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Ormak|r
@@ -4766,20 +4767,25 @@ step
     #ah
     .goto Orgrimmar,55.59,62.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thathung|r
-    >>|cRXP_BUY_Buy the|r |T134332:0|t[Shredder Operating Manual Pages] |cRXP_BUY_from the Auction House if they're available|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_BUY_Buy the remaining|r |T134332:0|t[Shredder Operating Manual Pages] |cRXP_BUY_from the Auction House if they're available|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_WARN_Comebine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r]
+    >>|cRXP_WARN_Skip this step if you cannot obtain them all|r
 	.target Auctioneer Thathung
-	.collect 16645,1,6504,1 -- Page 1
-    .collect 16646,1,6504,1 -- Page 2
-    .collect 16647,1,6504,1 -- Page 3
-    .collect 16648,1,6504,1 -- Page 4
-    .collect 16649,1,6504,1 -- Page 5
-    .collect 16650,1,6504,1 -- Page 6
-    .collect 16651,1,6504,1 -- Page 7
-    .collect 16652,1,6504,1 -- Page 8
-    .collect 16653,1,6504,1 -- Page 9
-    .collect 16654,1,6504,1 -- Page 10
-    .collect 16655,1,6504,1 -- Page 11
-    .collect 16656,1,6504,1 -- Page 12
+    .collect 16642,1,6504,1 --Shredder Operating Manual - Chapter 1
+    .collect 16643,1,6504,1 --Shredder Operating Manual - Chapter 2
+    .collect 16644,1,6504,1 --Shredder Operating Manual - Chapter 3
+	--.collect 16645,1,6504,1 -- Page 1
+    --.collect 16646,1,6504,1 -- Page 2
+    --.collect 16647,1,6504,1 -- Page 3
+    --.collect 16648,1,6504,1 -- Page 4
+    --.collect 16649,1,6504,1 -- Page 5
+    --.collect 16650,1,6504,1 -- Page 6
+    --.collect 16651,1,6504,1 -- Page 7
+    --.collect 16652,1,6504,1 -- Page 8
+    --.collect 16653,1,6504,1 -- Page 9
+    --.collect 16654,1,6504,1 -- Page 10
+    --.collect 16655,1,6504,1 -- Page 11
+    --.collect 16656,1,6504,1 -- Page 12
 step
     #completewith next
     .goto Orgrimmar,26.22,61.58,80,0
@@ -4959,7 +4965,7 @@ step
     .goto Ashenvale,68.34,75.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Torek|r to start the escort
     >>|cRXP_FRIENDLY_Torek|r |cRXP_WARN_has a 5 minute respawn time|r
-    .accept 6544 >> Accept Torek's Assault
+    .accept 6544,1 >> Accept Torek's Assault
     .target Torek
 step
     .goto Ashenvale,66.08,74.50,60,0
@@ -4973,6 +4979,7 @@ step
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step
     .goto Ashenvale,59.73,62.81,80,0
     .goto Ashenvale,62.99,44.16,50 >> Travel toward the western entrance point into Night Run
@@ -5293,6 +5300,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Ertog|r
     .turnin 6544 >> Turn in Torek's Assault
     .target Ertog Ragetusk
+    .isQuestComplete 6544
 step
     .goto Ashenvale,73.78,61.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Senani|r
