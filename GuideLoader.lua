@@ -974,7 +974,7 @@ function addon.SelectDefaultGuide()
     end
 end
 
-function addon.ResolveNextGuide(guide, links, checkpoint)
+function addon.ResolveNextGuide(guide, links)
     local seen = {}
     local group, name, guideSkip, nextGuide
     local condensedGroup, key, faction
@@ -986,10 +986,6 @@ function addon.ResolveNextGuide(guide, links, checkpoint)
         guideSkip, nextGuide = nil, nil
 
         for guideName in string.gmatch(links, "%s*([^;]+)%s*") do
-            if checkpoint then
-                checkpoint()
-            end
-
             name = guideName:gsub("^%s*(.+)\\%s*", function(groupName)
                 group = groupName
                 return ""

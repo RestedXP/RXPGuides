@@ -260,6 +260,7 @@ function addon.orphans:IsCurrentRoute(route)
         and route.step == addon.GetGuideProgress()
         and route.level == UnitLevel("player")
         and route.hardcore == addon.settings.profile.hardcore
+        and route.enableXpStepSkipping == addon.settings.profile.enableXpStepSkipping
         and route.autoSkip == (not (addon.isHidden or addon.settings.profile.disableAutoSkip))
 end
 
@@ -269,6 +270,7 @@ function addon.orphans:Scan(work, onComplete)
         step = addon.GetGuideProgress(),
         level = UnitLevel("player"),
         hardcore = addon.settings.profile.hardcore,
+        enableXpStepSkipping = addon.settings.profile.enableXpStepSkipping,
         autoSkip = not (addon.isHidden or addon.settings.profile.disableAutoSkip)
     }
 
@@ -325,7 +327,9 @@ function addon.orphans:ScanRouteQuests(guide, onQuest, checkpoint, firstStep, st
 
         repeat
             if link then
-                current = addon.ResolveNextGuide(current, link, checkpoint)
+                checkpoint()
+                current = addon.ResolveNextGuide(current, link)
+                checkpoint()
                 current = addon:FetchGuide(current)
                 if not current or not current.steps then
                     unresolved = unresolved or route.required
