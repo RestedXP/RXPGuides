@@ -947,7 +947,7 @@ function addon.orphans:ShowCleanupWindow(orphans)
     self.window = window
     if addon.game == "FOREVER" and _G.QuestMapFrame and _G.QuestMapFrame:IsShown() then
         window.frame:ClearAllPoints()
-        window.frame:SetPoint("LEFT", _G.QuestMapFrame, "RIGHT", 20, 0)
+        window.frame:SetPoint("BOTTOMLEFT", _G.QuestMapFrame, "BOTTOMRIGHT", 20, 0)
     end
     window:Show()
 end
