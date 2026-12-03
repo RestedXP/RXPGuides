@@ -846,6 +846,9 @@ function addon.comms:ShowConfirmation(title, prompt, confirmText, onConfirm, opt
     popup:SetHeight(220)
     popup:SetTitle(title)
     popup:SetMessage(prompt)
+    if options and options.autoHeight then
+        popup:SetHeight(math.max(126, math.ceil(popup.message:GetStringHeight()) + 70))
+    end
     popup:SetButton(1, confirmText, function()
         popup:Hide()
         onConfirm()
