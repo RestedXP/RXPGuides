@@ -837,12 +837,12 @@ function addon.comms:PrettyPrintTime(s)
     return formattedString
 end
 
-function addon.comms:ShowConfirmation(title, prompt, confirmText, onConfirm)
+function addon.comms:ShowConfirmation(title, prompt, confirmText, onConfirm, options)
     if self.confirmation then self.confirmation:Hide() end
 
     local popup = AceGUI:Create("RXPV2Popup")
     self.confirmation = popup
-    popup:SetWidth(480)
+    popup:SetWidth(options and options.width or 480)
     popup:SetHeight(220)
     popup:SetTitle(title)
     popup:SetMessage(prompt)
@@ -855,6 +855,12 @@ function addon.comms:ShowConfirmation(title, prompt, confirmText, onConfirm)
         self.confirmation = nil
         this:Release()
     end)
+
+    if options and options.anchor then
+        popup.frame:ClearAllPoints()
+        popup.frame:SetPoint("TOP", options.anchor, "TOP")
+    end
+
     popup:Show()
 end
 
