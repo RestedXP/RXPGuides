@@ -413,8 +413,13 @@ function addon.IsQuestComplete(id, questLogIndex)
     end
 
     if not GetQuestLogTitle then return end
-    if not questLogIndex then addon.ExpandQuestHeaders() end
-    for index = questLogIndex or 1, questLogIndex or GetNumQuests() do
+    if questLogIndex then
+        local _, _, _, _, _, isComplete, _, questID = GetQuestLogTitle(questLogIndex)
+        if questID == id then return isComplete end
+    end
+
+    addon.ExpandQuestHeaders()
+    for index = 1, GetNumQuests() do
         local _, _, _, _, _, isComplete, _, questID = GetQuestLogTitle(index)
         if questID == id then
             return isComplete
