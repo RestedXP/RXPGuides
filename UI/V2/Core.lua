@@ -3532,9 +3532,12 @@ function addon.ui.v2:RegisterRXPV2ActiveStepItem()
             textWidth = min(row.text:GetStringWidth(), textAvailable)
             textHeight = row.text:GetStringHeight()
 
-            rowHeight = max(16, abs(textTop) + math.ceil(textHeight * 1.05) + 1)
+            rowHeight = 0
+            if hasButton or hasIcon or textHeight > 0 then
+                rowHeight = max(16, abs(textTop) + math.ceil(textHeight * 1.05) + 1)
+            end
 
-            row:SetHeight(rowHeight)
+            row:SetHeight(max(1, rowHeight))
 
             row.hoverFrame:ClearAllPoints()
             row.hoverFrame:SetPoint("TOPLEFT", row, "TOPLEFT", textLeft, textTop)
