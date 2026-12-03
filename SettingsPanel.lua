@@ -1209,6 +1209,17 @@ function addon.settings:CreateAceOptionsPanel()
                 name = L("Guide Routing"),
                 order = 3,
                 args = {
+                    abandonOrphanedQuests = {
+                        name = L("Cleanup Orphaned Quests"),
+                        desc = L("Cleanup obsolete or leftover quests"),
+                        order = 0.1,
+                        type = "execute",
+                        width = optionsWidth * 1.5,
+                        hidden = function()
+                            return addon.player.hardcore
+                        end,
+                        func = function() addon.orphans:ShowCleanup() end
+                    },
                     experienceHeader = {
                         name = _G.POWER_TYPE_EXPERIENCE,
                         type = "header",
@@ -1573,26 +1584,6 @@ function addon.settings:CreateAceOptionsPanel()
                             addon.ReloadGuide()
                             addon.RXPFrame.GenerateMenuTable()
                         end,
-                    },
-                    questCleanupHeader = {
-                        name = L("Quest Cleanup"),
-                        type = "header",
-                        width = "full",
-                        order = 10.0,
-                        hidden = function()
-                            return addon.player.hardcore
-                        end
-                    },
-                    abandonOrphanedQuests = {
-                        name = L("Cleanup Orphaned Quests"),
-                        desc = L("Cleanup obsolete or leftover quests"),
-                        order = 10.1,
-                        type = "execute",
-                        width = optionsWidth,
-                        hidden = function()
-                            return addon.player.hardcore
-                        end,
-                        func = function() addon.orphans:ShowCleanup() end
                     }
                 }
             },
