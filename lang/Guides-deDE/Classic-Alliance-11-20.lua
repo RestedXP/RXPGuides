@@ -2197,7 +2197,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Farmt die |cRXP_ENEMY_Furlbogs|r im Camp. |cRXP_WARN_Dies ist ein Hyperspawn-Gebiet|r – das bedeutet, dass das Spiel Respawns erzwingt, wenn genügend Mobs tot sind. Dies macht es zu einem |cRXP_WARN_ÄUSSERST effizienten Farmspot|r für dieses Level (XP/Std. ist mit Questen vergleichbar)
+    >>Farmt die |cRXP_ENEMY_Furbolgs|r im Camp. |cRXP_WARN_Dies ist ein Hyperspawn-Gebiet|r – das bedeutet, dass das Spiel Respawns erzwingt, wenn genügend Mobs tot sind. Dies macht es zu einem |cRXP_WARN_ÄUSSERST effizienten Farmspot|r für dieses Level (XP/Std. ist mit Questen vergleichbar)
     >>|cRXP_WARN_Das Abschließen dieses Grinds wird euch ermöglichen, später ganz Dunkelküste durch zu questen, ohne gegen höherstufige Mobs kämpfen zu müssen|r
     >>Passt auf, da die |cRXP_ENEMY_Pfadfinder der Schwarzfelle|r |T132152:0|t[Hauen] nutzen und die kann euch bis zu 3 Mal gleichzeitig treffen
     >>|cRXP_ENEMY_Windsprecher der Schwarzfelle|r wirken |T136022:0|t[Windstoß] - einen Nahkampf-Stun, |cRXP_WARN_bewegt euch aus der Nahkampfreichweite, wenn sie ihn wirken|r, um nicht betäubt zu werden

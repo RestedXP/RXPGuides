@@ -113,7 +113,7 @@ step
     .target Gryan Stoutmantle
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .accept 12 >> Accept The People's Militia
-    .turnin 98021 >>Turn in Journey to Sentinel Hill << Skyborne
+    .turnin -98021 >>Turn in Journey to Sentinel Hill << Skyborne
 step << skip
     .goto 1436/0,1041.97,-10511.13
     .target Captain Danuvin
@@ -1164,7 +1164,7 @@ step << Druid NightElf
     .goto 1439/1,472.12,6438.51--c:1439,37.703,43.393
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
     .accept 4811 >> Accept The Red Crystal
-    .target Sentinel Glynda Nal'Shea   
+    .target Sentinel Glynda Nal'Shea
 step << Druid NightElf
     #optional
     #completewith Lunaclaw
@@ -3347,6 +3347,10 @@ step << Hunter/Druid
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob Moonstalker
     .isOnQuest 1002
+step << Hunter
+    .goto 1439/1,-537.23,7543.01--c:1439,53.113,18.099
+    >>Click the |cRXP_PICK_Beached Sea Turtle|r
+    .accept 4727 >> Accept Beached Sea Turtle
 step << Hunter/Druid
     #optional
     #completewith Tower1
@@ -3658,6 +3662,7 @@ step
     .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4725 >> Turn in Beached Sea Turtle
+    .turnin 4727 >> Turn in Beached Sea Turtle << Hunter
     .target Gwennyth Bly'Leggonde
 
 
@@ -4164,6 +4169,7 @@ step
     .turnin 4731 >> Turn in Beached Sea Turtle
     .turnin 4732 >> Turn in Beached Sea Turtle << Hunter
     .turnin 4733 >> Turn in Beached Sea Creature << Hunter
+    .accept 87760 >> Accept Holy Diver << Hunter
     .target Gwennyth Bly'Leggonde
 step
     #optional
@@ -4495,7 +4501,7 @@ step
     >>|cRXP_WARN_This quest is VERY difficult|r
     .target The Threshwackonator 4100
     .isOnQuest 2078 << Warrior/Paladin/Rogue/Shaman
-step
+step << !Hunter
     #label Turtle4727
     .goto 1439/1,-537.23,7543.01--c:1439,53.113,18.099
     >>Click the |cRXP_PICK_Beached Sea Turtle|r
@@ -4537,6 +4543,10 @@ step
     #label DeleteGyromast
     #optional
     .destroy 7442 >> Delete |T134459:0|t[Gyromast's Key] from your bags, as it's no longer needed
+step << Hunter
+    .goto Darkshore,48.5,12.3
+    >>Swim out into the Sea and look for the |cRXP_ENEMY_Stormscale Beastmistress|r. Kill her and loot for her |T134924:0|t[|cRXP_LOOT_Rod of Deep Dominion|r]
+    .complete 87760,1 --Rod of Deep Dominion (1)
 step << !NightElf/!Dwarf Hunter/!Human Hunter/!Druid
     #completewith BeachedCloak
     #map Darkshore
@@ -4748,12 +4758,19 @@ step << NightElf/Dwarf Hunter/Human Hunter/Skyborne Hunter
     #completewith next
     .hs >> Hearth to Auberdine
     .cooldown item,6948,>0,1
-step
+step << !Hunter
     #label BeachedCloak
     .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
     .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4727 >> Turn in Beached Sea Turtle
+    .target Gwennyth Bly'Leggonde
+step << Hunter
+    #label BeachedCloak
+    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
+    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    .turnin 87760 >> Turn in Holy Diver
     .target Gwennyth Bly'Leggonde
 step
     #requires DeleteGyromast
@@ -6315,7 +6332,7 @@ step
     .goto 1439/1,190.40,4766.29--c:1439,42.004,81.688
     >>Escort |cRXP_FRIENDLY_Volcor|r
     >>After crossing the 3rd torch after exiting the cave, a |cRXP_ENEMY_Furlbog|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
-    >>Halfway to the road, a |cRXP_ENEMY_Furlbogs|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
+    >>Halfway to the road, a |cRXP_ENEMY_Furbolgs|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
     .complete 994,1 --Help Volcor to the road (1)
     .isQuestTurnedIn 993
 step

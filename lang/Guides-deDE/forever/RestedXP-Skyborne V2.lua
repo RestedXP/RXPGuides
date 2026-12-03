@@ -5,15 +5,14 @@ RXPGuides.RegisterGuide([[
 #disabledungeons
 #version 1
 #name 1-9 Die Insel Zephras V2
-#displayname 1-9 Skyborne V2 << Alliance
-#displayname 1-9 Skyborne V2 << Horde
+#displayname 1-9 Skyborne << Alliance
+#displayname 1-9 Skyborne << Horde
 #group RestedXP Forever Route (A) << Alliance
 #group RestedXP Forever Route (H) << Horde
 #subgroup Schnellste Route 1-20 << Alliance
 #subgroup Schnellste Route 1-22 << Horde
 #next 9-13 Zephras Isle V2
 #defaultfor Skyborne
-#internal
 
 step
     .goto 2521,42.82,23.41
@@ -2953,8 +2952,8 @@ RXPGuides.RegisterGuide([[
 #disabledungeons
 #version 1
 #name 9-13 Zephras Isle V2
-#displayname 9-13 Skyborne V2 << Alliance
-#displayname 9-12 Skyborne V2 << Horde
+#displayname 9-13 Skyborne << Alliance
+#displayname 9-12 Skyborne << Horde
 #group RestedXP Forever Route (A) << Alliance
 #group RestedXP Forever Route (H) << Horde
 #subgroup Schnellste Route 1-20 << Alliance
@@ -2964,7 +2963,6 @@ RXPGuides.RegisterGuide([[
 #next 12-14 Silberwald << Horde !Hunter
 #next 12-17 Das Brachland << Horde Hunter
 #defaultfor Skyborne
-#internal
 
 step
     #optional

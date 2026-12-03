@@ -12,7 +12,7 @@ RXPGuides.RegisterGuide([[
 #subgroup Guide Speedrun 1-20 << Alliance
 #subgroup Guide Speedrun 1-22 << Horde
 #next 9-13 Île de Zéphras
-#defaultfor Skyborne
+#internal
 
 step
     .goto 2521,42.82,23.41
@@ -3247,7 +3247,7 @@ RXPGuides.RegisterGuide([[
 #next 14-16 Sombrivage << Alliance Hunter
 #next 12-14 Forêt des Pins argentés << Horde !Hunter
 #next 12-17 Les Tarides << Horde Hunter
-#defaultfor Skyborne
+#internal
 
 step
     #optional

@@ -5613,7 +5613,8 @@ function addon.functions.skipgossip(self, text, ...)
     local currentMap = C_Map.GetBestMapForUnit("player")
     local args = element.args or {}
     local nArgs = #args
-    if nArgs == 0 and addon.arrowFrame:IsShown() and addon.arrowFrame.element.zone ~= currentMap then
+    if nArgs == 0 and addon.arrowFrame:IsShown() and addon.arrowFrame.element and
+       addon.arrowFrame.element.zone ~= currentMap then
         return
     end
     local event = text
@@ -5630,7 +5631,9 @@ function addon.functions.skipgossip(self, text, ...)
         local trainerId,name = addon.SelectGossipType("trainer",true)
         local npcId = addon.GetNpcId()
 
-        if id ~= npcId and trainerId and (GossipGetNumOptions() >= 2 and name and strupper(name):find(strupper(localizedClass))) then
+        name = not addon.IsSecretValue(name) and name and strupper(name) or nil
+
+        if id ~= npcId and trainerId and GossipGetNumOptions() >= 2 and name and name:find(strupper(localizedClass)) then
             --Ignores respec/dualspec prompt
             return
         elseif nArgs == 0 or not id then
