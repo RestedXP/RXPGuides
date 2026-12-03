@@ -215,11 +215,9 @@ end
 
 local SetAbandonQuest = C_QuestLog.SetAbandonQuest or _G.SetAbandonQuest
 local AbandonQuest = C_QuestLog.AbandonQuest or _G.AbandonQuest
-local GetAbandonQuest = C_QuestLog.GetAbandonQuest or _G.GetAbandonQuestName
 local GetQuestDifficulty = C_PlayerInfo and C_PlayerInfo.GetContentDifficultyQuestForPlayer
 local GetDifficultyColor = _G.GetDifficultyColor
 local GetQuestDifficultyColor = _G.GetQuestDifficultyColor
-local PopupAbandonButton
 
 function addon.ScanGuideQuests(guide, onQuest, firstStep, lastStep, checkpoint)
     local step, questID, tag, result
@@ -711,96 +709,6 @@ function addon.orphans:AbandonQuest(questID, index)
     AbandonQuest()
 end
 
-function addon.orphans:WarnBeforeAbandon()
-    local guide = addon.currentGuide
-    if not guide or not guide.key or guide.empty or InCombatLockdown() then
-        return
-    end
-
-    local popup = _G.StaticPopup_FindVisible("ABANDON_QUEST_WITH_ITEMS")
-        or _G.StaticPopup_FindVisible("ABANDON_QUEST")
-    if not popup then
-        return
-    end
-
-    local message = popup.GetTextFontString and popup:GetTextFontString() or popup.text
-    local prompt = message and message:GetText()
-    if type(prompt) ~= "string" or addon.IsSecretValue(prompt) then
-        return
-    end
-
-    local questID = GetAbandonQuest()
-    if addon.IsSecretValue(questID) then
-        return
-    end
-
-    if type(questID) == "string" then
-        local title, selectedID
-        if C_QuestLog.GetSelectedQuest and C_QuestLog.GetTitleForQuestID then
-            selectedID = C_QuestLog.GetSelectedQuest()
-            if addon.IsSecretValue(selectedID) or not selectedID or selectedID <= 0 then
-                return
-            end
-
-            title = C_QuestLog.GetTitleForQuestID(selectedID)
-        elseif _G.GetQuestLogSelection then
-            local index = _G.GetQuestLogSelection()
-            if not index or index <= 0 then
-                return
-            end
-
-            title, _, _, _, _, _, _, selectedID = GetQuestLogTitle(index)
-        end
-
-        if addon.IsSecretValue(title) or title ~= questID then
-            return
-        end
-        questID = selectedID
-    end
-
-    if addon.IsSecretValue(questID) or type(questID) ~= "number" or questID <= 0 then
-        return
-    end
-
-    popup:Hide()
-    self:ConfirmAbandonQuest(questID, prompt)
-end
-
-function addon.orphans:ConfirmAbandonQuest(questID, prompt)
-    if InCombatLockdown() then return end
-
-    self:Scan(function(this, checkpoint, route)
-        return this:ScanRouteQuests(route.guide, function(tag, id, element, questStep)
-            if id == questID and this:ProtectsQuest(tag, id, element, questStep) then return true end
-        end, checkpoint, route.step)
-    end, function(this, useGuide, useIndex, route)
-        local message = prompt
-
-        if useGuide then
-            message = prompt .. "\n\n" .. format(
-                "%s %s - %s",
-                addon.icons.error,
-                (addon.GetGuideName(useGuide) or useGuide.name):gsub("|", "||"),
-                format(L("Step %d"), useIndex)
-            )
-        end
-
-        addon.comms:ShowConfirmation(
-            _G.ABANDON_QUEST_ABBREV,
-            message,
-            _G.ABANDON_QUEST_ABBREV,
-            function()
-                if not this:IsCurrentRoute(route) then
-                    this:ConfirmAbandonQuest(questID, prompt)
-                    return
-                end
-
-                this:AbandonQuest(questID)
-            end
-        )
-    end)
-end
-
 function addon.orphans:AbandonQuests(selectedQuests)
     if self.scan or InCombatLockdown() or not next(selectedQuests) then return end
 
@@ -875,8 +783,30 @@ function addon.orphans:ShowCleanupWindow(orphans)
         abandon:SetText(_G.ABANDON_QUEST_ABBREV)
         abandon:SetFullWidth(true)
         abandon:SetCallback("OnClick", function()
-            window:Hide()
-            self:AbandonQuests(selectedQuests)
+            if not next(selectedQuests) then return end
+
+            local questsToAbandon = CopyTable(selectedQuests)
+            local questNames = {}
+            for _, quest in ipairs(orphans) do
+                if questsToAbandon[quest.questID] then
+                    local questName = quest.questLogTitleText or _G.UNKNOWN
+                    if quest.level then
+                        questName = format("%s (%s %d)", questName, _G.LEVEL, quest.level)
+                    end
+                    questNames[#questNames + 1] = "- " .. questName
+                end
+            end
+
+            addon.comms:ShowConfirmation(
+                format("RestedXP %s", L("Cleanup Orphaned Quests")),
+                L("Abandon the following quests?") .. "\n\n" .. table.concat(questNames, "\n"),
+                L("Confirm"),
+                function()
+                    window:Hide()
+                    self:AbandonQuests(questsToAbandon)
+                end,
+                {width = 360, anchor = _G.StaticPopup1, autoHeight = true}
+            )
         end)
 
         list = AceGUI:Create("RXPV2ScrollFrame")
@@ -1015,6 +945,10 @@ function addon.orphans:ShowCleanupWindow(orphans)
     end
 
     self.window = window
+    if addon.game == "FOREVER" and _G.QuestMapFrame and _G.QuestMapFrame:IsShown() then
+        window.frame:ClearAllPoints()
+        window.frame:SetPoint("LEFT", _G.QuestMapFrame, "RIGHT", 20, 0)
+    end
     window:Show()
 end
 
@@ -1082,17 +1016,6 @@ function addon.orphans:SetupCleanupButton()
         parent, abandon = self:GetQuestLogParentAndAbandon()
     end
     if not parent or self.button then return end
-
-    if GetAbandonQuest and _G.StaticPopup_FindVisible then
-        abandon:HookScript("OnClick", function() self:WarnBeforeAbandon() end)
-
-        PopupAbandonButton = _G.QuestLogPopupDetailFrame and _G.QuestLogPopupDetailFrame.AbandonButton
-        if PopupAbandonButton then
-            PopupAbandonButton:HookScript("OnClick", function()
-                self:WarnBeforeAbandon()
-            end)
-        end
-    end
 
     self.button = CreateFrame("Button", "RXPQuestLogCleanupButton", parent,
                               parent ~= _G.QuestMapFrame and "UIPanelButtonTemplate" or nil)
