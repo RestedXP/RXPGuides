@@ -2544,10 +2544,14 @@ function addon.itemUpgrades.AH.forever.CreateTab(ah, attachment)
     if tabLibrary then
         tabLibrary:CreateTab(addon.name, ahSession.displayFrame, addon.name, ahSession.scanStatus.baseTitle)
     else
+        local previousTab = attachment.Tabs[#attachment.Tabs]
+
         local tabButton = CreateFrame("Button", nil, attachment, "AuctionHouseFrameDisplayModeTabTemplate")
         tabButton:SetText(addon.name)
         PanelTemplates_TabResize(tabButton, 20, nil, 70)
-        tabButton:SetPoint("TOPLEFT", attachment.Tabs[#attachment.Tabs], "TOPRIGHT", -14, 0)
+        tabButton:SetPoint("TOPLEFT", previousTab, "TOPRIGHT", 3, 0)
+        PanelTemplates_DeselectTab(tabButton)
+
         tabButton:SetScript("OnClick", function(this)
             attachment:SetDisplayMode({})
             attachment.displayMode = nil
@@ -2556,6 +2560,7 @@ function addon.itemUpgrades.AH.forever.CreateTab(ah, attachment)
             attachment:SetTitle(ahSession.scanStatus.baseTitle)
             ahSession.displayFrame:Show()
         end)
+
         hooksecurefunc(attachment, "SetDisplayMode", function(_, mode)
             if mode and #mode > 0 then
                 PanelTemplates_DeselectTab(tabButton)
