@@ -249,6 +249,7 @@ def GetWorldCoords(map,x,y):
         print('error: ',map,x,y)
 
 
+
 print(FindWorldCoords(41/100,46.13/100,1411))
 
 print(GetWorldCoords("Durotar",41,46.13))
@@ -308,7 +309,13 @@ def update_file_contents(file_path):
                         # Convert coordinates
                         old_coords = f'{zone_name},{x_coord},{y_coord}'
                         new_coords = GetWorldCoords(zone_name, x_val, y_val)
-                        line = cmd_part + new_coords + suffix + "--c:" + old_coords + line_break
+                        post = line_break
+                        if not new_coords:
+                            print(f"Conversion failed for: {old_coords} in file {file_path}")
+                            new_coords = old_coords  # Fallback to old coordinates
+                        else:
+                            post = "--c:" + old_coords + line_break
+                        line = cmd_part + new_coords + suffix + post
                     except ValueError:
                         pass  # Not a valid number, skip conversion
 
