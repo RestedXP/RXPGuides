@@ -308,7 +308,9 @@ function addon.orphans:Scan(work, onComplete)
     C_Timer.After(0, resume)
 end
 
-function addon.orphans:ScanRouteQuests(guide, onQuest, checkpoint, firstStep, stopGuideKey, stopStep)
+function addon.orphans:ScanRouteQuests(
+    guide, onQuest, checkpoint, firstStep, stopGuideKey, stopStep, onStep
+)
     if not guide or not guide.steps then return false end
 
     local routes = {
@@ -372,7 +374,7 @@ function addon.orphans:ScanRouteQuests(guide, onQuest, checkpoint, firstStep, st
                     local objectiveQuestID = addon.GetQuestId(questID, current, true)
 
                     if objectiveQuestID ~= questID then
-                        if onQuest(tag, questID, element, step) then
+                        if onQuest(tag, questID, element, step, current, route.required) then
                             return true
                         end
 
@@ -386,7 +388,7 @@ function addon.orphans:ScanRouteQuests(guide, onQuest, checkpoint, firstStep, st
                     )
                 end
 
-                return onQuest(tag, questID, element, step)
+                return onQuest(tag, questID, element, step, current, route.required)
             end
 
             local atStopGuide = stopGuideKey and current.key == stopGuideKey
@@ -421,6 +423,10 @@ function addon.orphans:ScanRouteQuests(guide, onQuest, checkpoint, firstStep, st
 
                     if addon.ScanGuideQuests(current, scanQuest, index, index) then
                         return current, index
+                    end
+
+                    if onStep then
+                        onStep(current, step, index, route.required)
                     end
                 end
             end
@@ -481,7 +487,16 @@ function addon.orphans:ProtectsQuest(tag, questID, element, step)
     return true
 end
 
-function addon.orphans:GetRouteQuests(guide, currentStep, checkpoint)
+function addon.orphans:GetRouteQuests(guide, currentStep, checkpoint, report)
+    if type(guide) ~= "table" or not guide.key
+        or type(guide.steps) ~= "table" or #guide.steps == 0
+        or type(currentStep) ~= "number" or currentStep < 1 or currentStep % 1 ~= 0
+        or type(checkpoint) ~= "function"
+        or (report ~= nil and type(report) ~= "table")
+    then
+        return
+    end
+
     local startGuide = guide
 
     if not guide.standalone then
@@ -506,13 +521,68 @@ function addon.orphans:GetRouteQuests(guide, currentStep, checkpoint)
     local matchedGuide
 
     while not matchedGuide do
-        matchedGuide = self:ScanRouteQuests(startGuide, function(tag, questID)
-            if tag == "abandon" or tag:find("turnin", 1, true) then
-                routeQuests[questID] = nil
-            elseif tag == "accept" or tag == "acceptmultiple" or tag == "acceptmap" or tag == "daily" then
-                routeQuests[questID] = true
+        if report then
+            report.questLog, report.accepted, report.missingAccepts = {}, {}, {}
+            report.questCount, report.maximumSize, report.maximumStep = 0, 0, 0
+            report.errorStep, report.stopStep, report.lastQuestAccepted = nil, nil, nil
+        end
+
+        matchedGuide = self:ScanRouteQuests(
+            startGuide,
+            function(tag, questID, element, _, current, required)
+                if tag == "abandon" or tag:find("turnin", 1, true) then
+                    routeQuests[questID] = nil
+                    if report and required and not report.stopStep and not report.errorStep then
+                        if element and not report.accepted[questID]
+                            and not report.missingAccepts[questID]
+                            and not element.skipIfMissing
+                        then
+                            report.missingAccepts[questID] = format(
+                                "%s/%s/%s",
+                                tostring(questID),
+                                (tostring(element.text or questID):gsub("^[Tt]urn in", "")),
+                                current.name or ""
+                            )
+                        end
+                        if report.questLog[questID] then
+                            report.questCount = report.questCount - 1
+                        end
+                        report.questLog[questID] = nil
+                    end
+                elseif tag == "accept" or tag == "acceptmultiple"
+                    or tag == "acceptmap" or tag == "daily"
+                then
+                    routeQuests[questID] = true
+                    if report and required and not report.stopStep and not report.errorStep then
+                        if not report.questLog[questID] then
+                            report.questCount = report.questCount + 1
+                        end
+                        report.questLog[questID] = tostring(element.text or questID):gsub("^Accept ", "")
+                        report.accepted[questID] = true
+                        report.missingAccepts[questID] = nil
+                        report.lastQuestAccepted = report.questLog[questID]
+                    end
+                end
+            end,
+            checkpoint,
+            1,
+            guide.key,
+            currentStep,
+            report and function(_, step, index, required)
+                if not required or report.stopStep or report.errorStep then return end
+
+                if report.questCount > report.maximumSize then
+                    report.maximumSize = report.questCount
+                    report.maximumStep = step.index or index
+                end
+
+                if step.stop then
+                    report.stopStep = step.index or index
+                elseif maxQuests and report.questCount > maxQuests then
+                    report.errorStep = step.index or index
+                end
             end
-        end, checkpoint, 1, guide.key, currentStep)
+        )
 
         if matchedGuide == false then
             return
@@ -1117,4 +1187,48 @@ function addon.orphans:Setup()
     end)
 
     self:SetupCleanupButton()
+end
+
+function addon.GetQuestLog()
+    if addon.orphans.scan then return end
+
+    local report
+    addon.orphans:Scan(function(this, checkpoint, route)
+        if not route.guide or not route.guide.steps then return end
+        report = {}
+        return this:GetRouteQuests(route.guide, route.step, checkpoint, report)
+    end, function(_, routeQuests)
+        if not routeQuests or not report then return end
+
+        print("\n\nGuide: " .. addon.currentGuide.name)
+        for questID, questName in pairs(report.questLog) do
+            print(format("%s (%s)", questName, tostring(questID)))
+        end
+
+        print("QuestLog length: " .. report.questCount)
+        print(format(
+            "QuestLog maximum size: %d - step %d",
+            report.maximumSize,
+            report.maximumStep
+        ))
+
+        if report.stopStep then
+            print(format("Stopped at step %d", report.stopStep))
+        elseif report.errorStep then
+            print(format(
+                "Error at step %d: Quest log length greater than %d",
+                report.errorStep,
+                maxQuests
+            ))
+            print("Last Quest Accepted: " .. tostring(report.lastQuestAccepted))
+        end
+
+        local prefix = "\n\nQuests missing an accept step:\n"
+        for _, missingAccept in pairs(report.missingAccepts) do
+            if not missingAccept:find("A Donation of") then
+                print(prefix .. missingAccept)
+                prefix = ""
+            end
+        end
+    end)
 end
