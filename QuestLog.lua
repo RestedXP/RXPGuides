@@ -358,7 +358,7 @@ function addon.orphans:ScanRouteQuests(guide, onQuest, checkpoint, firstStep, st
                 if addon.currentGuide and current.key and current.key == addon.currentGuide.key then
                     current = addon.currentGuide
                 else
-                    current = addon.ProcessGuideTable(current, checkpoint)
+                    current = addon.ProcessGuideTable(current)
                 end
             end
 
@@ -491,7 +491,7 @@ function addon.orphans:GetRouteQuests(guide, currentStep, checkpoint)
             startGuide = addon:FetchGuide(list.defaultGroup_, list.defaultGuide_)
 
             if startGuide and startGuide.steps and startGuide.key ~= guide.key then
-                startGuide = addon.ProcessGuideTable(startGuide, checkpoint)
+                startGuide = addon.ProcessGuideTable(startGuide)
             else
                 startGuide = guide
             end

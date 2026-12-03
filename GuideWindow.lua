@@ -1619,7 +1619,7 @@ function addon.BetaVersionCheck()
     end
 end
 
-function addon.ProcessGuideTable(guide, checkpoint)
+function addon.ProcessGuideTable(guide)
     if not guide then return end
     local currentGuide = {}
 
@@ -1676,7 +1676,6 @@ function addon.ProcessGuideTable(guide, checkpoint)
         local firstLabel = true
         local secondLabel = true
         for n, step in ipairs(guide.steps) do
-            if checkpoint then checkpoint() end
             local isShown = addon.IsStepShown(step,currentGuide)
             if isShown and startAt and (step.label == startAt or startAt == step.stepId) then
                 firstLabel = startAt
