@@ -31,22 +31,24 @@ step
     >>Obtain the |T132617:0|t[|cRXP_LOOT_Bracers of Valor|r]. This is a Bind-on-Equip drop in |cFFfa9602Blackrock Spire|r << Warrior
     >>|cRXP_WARN_Alternatively buy them from the Auction House << !sod
     >>|cRXP_WARN_Alternatively buy them from the Auction House or from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
-    .collect 16714,1,8905,1 << Alliance Druid --Wildheart Bracers (x1)
-    .collect 16681,1,8906,1 << Alliance Hunter --Beaststalker's Bindings (x1)
-    .collect 16683,1,8907,1 << Alliance Mage --Magister's Bindings (x1)
-    .collect 16722,1,8908,1 << Alliance Paladin --Lightforge Bracers (x1)
-    .collect 16697,1,8909,1 << Alliance Priest --Devout Bracers (x1)
-    .collect 16710,1,8910,1 << Alliance Rogue --Shadowcraft Bracers (x1)
-    .collect 16703,1,8911,1 << Alliance Warlock --Dreadmist Bracers (x1)
-    .collect 16735,1,8912,1 << Alliance Warrior --Bracers of Valor (x1)
-    .collect 16714,1,8913,1 << Horde Druid --Wildheart Bracers (x1)
-    .collect 16681,1,8914,1 << Horde Hunter --Beaststalker's Bindings (x1)
-    .collect 16683,1,8915,1 << Horde Mage --Magister's Bindings (x1)
-    .collect 16697,1,8916,1 << Horde Priest --Devout Bracers (x1)
-    .collect 16710,1,8917,1 << Horde Rogue --Shadowcraft Bracers (x1)
-    .collect 16671,1,8918,1 << Horde Shaman --Bindings of Elements (x1)
-    .collect 16703,1,8919,1 << Horde Warlock --Dreadmist Bracers (x1)
-    .collect 16735,1,8920,1 << Horde Warrior --Bracers of Valor (x1)
+    .collect 16714,1,84147,1 << Alliance Druid --Wildheart Bracers (x1)
+    .collect 16681,1,84148,1 << Alliance Hunter --Beaststalker's Bindings (x1)
+    .collect 16683,1,84149,1 << Alliance Mage --Magister's Bindings (x1)
+    .collect 16722,1,84150,1 << Alliance Paladin --Lightforge Bracers (x1)
+    .collect 16697,1,84151,1 << Alliance Priest --Devout Bracers (x1)
+    .collect 16710,1,84152,1 << Alliance Rogue --Shadowcraft Bracers (x1)
+    .collect 16703,1,84153,1 << Alliance Warlock --Dreadmist Bracers (x1)
+    .collect 16735,1,84154,1 << Alliance Warrior --Bracers of Valor (x1)
+    .collect 16671,1,97447,1 << Alliance Shaman --Bindings of Elements (x1)
+    .collect 16714,1,84155,1 << Horde Druid --Wildheart Bracers (x1)
+    .collect 16681,1,84156,1 << Horde Hunter --Beaststalker's Bindings (x1)
+    .collect 16683,1,84157,1 << Horde Mage --Magister's Bindings (x1)
+    .collect 16697,1,84158,1 << Horde Priest --Devout Bracers (x1)
+    .collect 16710,1,84159,1 << Horde Rogue --Shadowcraft Bracers (x1)
+    .collect 16671,1,84160,1 << Horde Shaman --Bindings of Elements (x1)
+    .collect 16703,1,84161,1 << Horde Warlock --Dreadmist Bracers (x1)
+    .collect 16735,1,84162,1 << Horde Warrior --Bracers of Valor (x1)
+    .collect 16722,1,97411,1 << Horde Paladin --Lightforge Bracers (x1)
     .equip 9,16714 << Druid
     .equip 9,16681 << Hunter
     .equip 9,16683 << Mage
@@ -62,14 +64,15 @@ step << Alliance
 step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
-    .accept 8905 >>Accept An Earnest Proposition << Druid
-    .accept 8906 >>Accept An Earnest Proposition << Hunter
-    .accept 8907 >>Accept An Earnest Proposition << Mage
-    .accept 8908 >>Accept An Earnest Proposition << Paladin
-    .accept 8909 >>Accept An Earnest Proposition << Priest
-    .accept 8910 >>Accept An Earnest Proposition << Rogue
-    .accept 8911 >>Accept An Earnest Proposition << Warlock
-    .accept 8912 >>Accept An Earnest Proposition << Warrior
+    .accept 84147 >>Accept An Earnest Proposition << Druid
+    .accept 84148 >>Accept An Earnest Proposition << Hunter
+    .accept 84149 >>Accept An Earnest Proposition << Mage
+    .accept 84150 >>Accept An Earnest Proposition << Paladin
+    .accept 84151 >>Accept An Earnest Proposition << Priest
+    .accept 84152 >>Accept An Earnest Proposition << Rogue
+    .accept 84153 >>Accept An Earnest Proposition << Warlock
+    .accept 84154 >>Accept An Earnest Proposition << Warrior
+    .accept 97447 >>Accept An Earnest Proposition << Shaman
     .target Deliana
 step << Alliance
     #completewith next
@@ -85,14 +88,15 @@ step << Alliance
     .goto 1452/1,-4004.41,8092.66,50,0--c:Winterspring,51.94,9.31
     .goto 1452/1,-3983.11,7996.57,50,0--c:Winterspring,51.64,11.34
     >>Kill all types of |cRXP_ENEMY_Shardtooth Bears|r and |cRXP_ENEMY_Frostsabers|r. Loot them for their |cRXP_LOOT_Winterspring Blood Samples|r
-    .complete 8905,1 << Druid --Winterspring Blood Sample (x15)
-    .complete 8906,1 << Hunter --Winterspring Blood Sample (x15)
-    .complete 8907,1 << Mage --Winterspring Blood Sample (x15)
-    .complete 8908,1 << Paladin --Winterspring Blood Sample (x15)
-    .complete 8909,1 << Priest --Winterspring Blood Sample (x15)
-    .complete 8910,1 << Rogue --Winterspring Blood Sample (x15)
-    .complete 8911,1 << Warlock --Winterspring Blood Sample (x15)
-    .complete 8912,1 << Warrior --Winterspring Blood Sample (x15)
+    .complete 84147,1 << Druid --Winterspring Blood Sample (x15)
+    .complete 84148,1 << Hunter --Winterspring Blood Sample (x15)
+    .complete 84149,1 << Mage --Winterspring Blood Sample (x15)
+    .complete 84150,1 << Paladin --Winterspring Blood Sample (x15)
+    .complete 84151,1 << Priest --Winterspring Blood Sample (x15)
+    .complete 84152,1 << Rogue --Winterspring Blood Sample (x15)
+    .complete 84153,1 << Warlock --Winterspring Blood Sample (x15)
+    .complete 84154,1 << Warrior --Winterspring Blood Sample (x15)
+    .complete 97447,1 << Shaman --Winterspring Blood Sample (x15)
     .mob Frostsaber Cub
     .mob Frostsaber
     .mob Frostsaber Stalker
@@ -116,22 +120,25 @@ step << Alliance
     >>|cRXP_WARN_You will need 20 gold and|r |T132606:0|t[|cRXP_LOOT_Shadowcraft Bracers|r] |cRXP_WARN_to turn in this quest|r << Rogue
     >>|cRXP_WARN_You will need 20 gold and|r |T132612:0|t[|cRXP_LOOT_Dreadmist Bracers|r] |cRXP_WARN_to turn in this quest|r << Warlock
     >>|cRXP_WARN_You will need 20 gold and|r |T132617:0|t[|cRXP_LOOT_Bracers of Valor|r] |cRXP_WARN_to turn in this quest|r << Warrior
-    .collect 16714,1,8905,1 << Druid --Wildheart Bracers (x1)
-    .collect 16681,1,8906,1 << Hunter --Beaststalker's Bindings (x1)
-    .collect 16683,1,8907,1 << Mage --Magister's Bindings (x1)
-    .collect 16722,1,8908,1 << Paladin --Lightforge Bracers (x1)
-    .collect 16697,1,8909,1 << Priest --Devout Bracers (x1)
-    .collect 16710,1,8910,1 << Rogue --Shadowcraft Bracers (x1)
-    .collect 16703,1,8911,1 << Warlock --Dreadmist Bracers (x1)
-    .collect 16735,1,8912,1 << Warrior --Bracers of Valor (x1)
-    .turnin 8905 >>Turn in An Earnest Proposition << Druid
-    .turnin 8906 >>Turn in An Earnest Proposition << Hunter
-    .turnin 8907 >>Turn in An Earnest Proposition << Mage
-    .turnin 8908 >>Turn in An Earnest Proposition << Paladin
-    .turnin 8909 >>Turn in An Earnest Proposition << Priest
-    .turnin 8910 >>Turn in An Earnest Proposition << Rogue
-    .turnin 8911 >>Turn in An Earnest Proposition << Warlock
-    .turnin 8912 >>Turn in An Earnest Proposition << Warrior
+    >>|cRXP_WARN_You will need 20 gold and|r |T132601:0|t[|cRXP_LOOT_Bindings of Elements|r] |cRXP_WARN_to turn in this quest|r << Shaman
+    .collect 16714,1,84147,1 << Druid --Wildheart Bracers (x1)
+    .collect 16681,1,84148,1 << Hunter --Beaststalker's Bindings (x1)
+    .collect 16683,1,84149,1 << Mage --Magister's Bindings (x1)
+    .collect 16722,1,84150,1 << Paladin --Lightforge Bracers (x1)
+    .collect 16697,1,84151,1 << Priest --Devout Bracers (x1)
+    .collect 16710,1,84152,1 << Rogue --Shadowcraft Bracers (x1)
+    .collect 16703,1,84153,1 << Warlock --Dreadmist Bracers (x1)
+    .collect 16735,1,84154,1 << Warrior --Bracers of Valor (x1)
+    .collect 16671,1,97447,1 << Shaman --Bindings of Elements (x1)
+    .turnin 84147 >>Turn in An Earnest Proposition << Druid
+    .turnin 84148 >>Turn in An Earnest Proposition << Hunter
+    .turnin 84149 >>Turn in An Earnest Proposition << Mage
+    .turnin 84150 >>Turn in An Earnest Proposition << Paladin
+    .turnin 84151 >>Turn in An Earnest Proposition << Priest
+    .turnin 84152 >>Turn in An Earnest Proposition << Rogue
+    .turnin 84153 >>Turn in An Earnest Proposition << Warlock
+    .turnin 84154 >>Turn in An Earnest Proposition << Warrior
+    .turnin 97447 >>Turn in An Earnest Proposition << Shaman
     .accept 8922 >>Accept A Supernatural Device
     .target Deliana
 step << Horde
@@ -140,14 +147,15 @@ step << Horde
 step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
-    .accept 8913 >>Accept An Earnest Proposition << Druid
-    .accept 8914 >>Accept An Earnest Proposition << Hunter
-    .accept 8915 >>Accept An Earnest Proposition << Mage
-    .accept 8916 >>Accept An Earnest Proposition << Priest
-    .accept 8917 >>Accept An Earnest Proposition << Rogue
-    .accept 8918 >>Accept An Earnest Proposition << Shaman
-    .accept 8919 >>Accept An Earnest Proposition << Warlock
-    .accept 8920 >>Accept An Earnest Proposition << Warrior
+    .accept 84155 >>Accept An Earnest Proposition << Druid
+    .accept 84156 >>Accept An Earnest Proposition << Hunter
+    .accept 84157 >>Accept An Earnest Proposition << Mage
+    .accept 84158 >>Accept An Earnest Proposition << Priest
+    .accept 84159 >>Accept An Earnest Proposition << Rogue
+    .accept 84160 >>Accept An Earnest Proposition << Shaman
+    .accept 84161 >>Accept An Earnest Proposition << Warlock
+    .accept 84162 >>Accept An Earnest Proposition << Warrior
+    .accept 97411 >>Accept An Earnest Proposition << Paladin
     .target Mokvar
 step << Horde
     #completewith next
@@ -169,14 +177,15 @@ step << Horde
     .goto 1451/1,956.07,-7821.31,90,0--c:Silithus,45.40,80.20
     .goto 1451/1,489.30,-7398.31,90,0--c:Silithus,58.80,61.99
     >>Kill all types of |cRXP_ENEMY_Spiders|r and |cRXP_ENEMY_Scorpids|r. Loot them for their |cRXP_LOOT_Silithus Venom Samples|r
-    .complete 8913,1 << Druid --Silithus Venom Sample (x15)
-    .complete 8914,1 << Hunter --Silithus Venom Sample (x15)
-    .complete 8915,1 << Mage --Silithus Venom Sample (x15)
-    .complete 8916,1 << Priest --Silithus Venom Sample (x15)
-    .complete 8917,1 << Rogue --Silithus Venom Sample (x15)
-    .complete 8918,1 << Shaman --Silithus Venom Sample (x15)
-    .complete 8919,1 << Warlock --Silithus Venom Sample (x15)
-    .complete 8920,1 << Warrior --Silithus Venom Sample (x15)
+    .complete 84155,1 << Druid --Silithus Venom Sample (x15)
+    .complete 84156,1 << Hunter --Silithus Venom Sample (x15)
+    .complete 84157,1 << Mage --Silithus Venom Sample (x15)
+    .complete 84158,1 << Priest --Silithus Venom Sample (x15)
+    .complete 84159,1 << Rogue --Silithus Venom Sample (x15)
+    .complete 84160,1 << Shaman --Silithus Venom Sample (x15)
+    .complete 84161,1 << Warlock --Silithus Venom Sample (x15)
+    .complete 84162,1 << Warrior --Silithus Venom Sample (x15)
+    .complete 97411,1 << Paladin --Silithus Venom Sample (x15)
     .mob Sand Skitterer
     .mob Stonelash Pincer
     .mob Stonelash Scorpid
@@ -196,22 +205,25 @@ step << Horde
     >>|cRXP_WARN_You will need 20 gold and|r |T132601:0|t[|cRXP_LOOT_Bindings of Elements|r] |cRXP_WARN_to turn in this quest|r << Shaman
     >>|cRXP_WARN_You will need 20 gold and|r |T132612:0|t[|cRXP_LOOT_Dreadmist Bracers|r] |cRXP_WARN_to turn in this quest|r << Warlock
     >>|cRXP_WARN_You will need 20 gold and|r |T132617:0|t[|cRXP_LOOT_Bracers of Valor|r] |cRXP_WARN_to turn in this quest|r << Warrior
-    .collect 16714,1,8913,1 << Druid --Wildheart Bracers (x1)
-    .collect 16681,1,8914,1 << Hunter --Beaststalker's Bindings (x1)
-    .collect 16683,1,8915,1 << Mage --Magister's Bindings (x1)
-    .collect 16697,1,8916,1 << Priest --Devout Bracers (x1)
-    .collect 16710,1,8917,1 << Rogue --Shadowcraft Bracers (x1)
-    .collect 16671,1,8918,1 << Shaman --Bindings of Elements (x1)
-    .collect 16703,1,8919,1 << Warlock --Dreadmist Bracers (x1)
-    .collect 16735,1,8920,1 << Warrior --Bracers of Valor (x1)
-    .turnin 8913 >>Turn in An Earnest Proposition << Druid
-    .turnin 8914 >>Turn in An Earnest Proposition << Hunter
-    .turnin 8915 >>Turn in An Earnest Proposition << Mage
-    .turnin 8916 >>Turn in An Earnest Proposition << Priest
-    .turnin 8917 >>Turn in An Earnest Proposition << Rogue
-    .turnin 8918 >>Turn in An Earnest Proposition << Shaman
-    .turnin 8919 >>Turn in An Earnest Proposition << Warlock
-    .turnin 8920 >>Turn in An Earnest Proposition << Warrior
+    >>|cRXP_WARN_You will need 20 gold and|r |T132613:0|t[|cRXP_LOOT_Lightforge Bracers|r] |cRXP_WARN_to turn in this quest|r << Paladin
+    .collect 16714,1,84155,1 << Druid --Wildheart Bracers (x1)
+    .collect 16681,1,84156,1 << Hunter --Beaststalker's Bindings (x1)
+    .collect 16683,1,84157,1 << Mage --Magister's Bindings (x1)
+    .collect 16697,1,84158,1 << Priest --Devout Bracers (x1)
+    .collect 16710,1,84159,1 << Rogue --Shadowcraft Bracers (x1)
+    .collect 16671,1,84160,1 << Shaman --Bindings of Elements (x1)
+    .collect 16703,1,84161,1 << Warlock --Dreadmist Bracers (x1)
+    .collect 16735,1,84162,1 << Warrior --Bracers of Valor (x1)
+    .collect 16722,1,97411,1 << Paladin --Lightforge Bracers (x1)
+    .turnin 84155 >>Turn in An Earnest Proposition << Druid
+    .turnin 84156 >>Turn in An Earnest Proposition << Hunter
+    .turnin 84157 >>Turn in An Earnest Proposition << Mage
+    .turnin 84158 >>Turn in An Earnest Proposition << Priest
+    .turnin 84159 >>Turn in An Earnest Proposition << Rogue
+    .turnin 84160 >>Turn in An Earnest Proposition << Shaman
+    .turnin 84161 >>Turn in An Earnest Proposition << Warlock
+    .turnin 84162 >>Turn in An Earnest Proposition << Warrior
+    .turnin 97411 >>Turn in An Earnest Proposition << Paladin
     .accept 8923 >>Accept A Supernatural Device
     .target Mokvar
 
@@ -241,22 +253,24 @@ RXPGuides.RegisterGuide([[
 step
     #optional
     +|cRXP_WARN_You must complete Part 1: Bracers before starting this part of the guide|r
-    .isQuestAvailable 8905 << Alliance Druid
-    .isQuestAvailable 8906 << Alliance Hunter
-    .isQuestAvailable 8907 << Alliance Mage
-    .isQuestAvailable 8908 << Alliance Paladin
-    .isQuestAvailable 8909 << Alliance Priest
-    .isQuestAvailable 8910 << Alliance Rogue
-    .isQuestAvailable 8911 << Alliance Warlock
-    .isQuestAvailable 8912 << Alliance Warrior
-    .isQuestAvailable 8913 << Horde Druid
-    .isQuestAvailable 8914 << Horde Hunter
-    .isQuestAvailable 8915 << Horde Mage
-    .isQuestAvailable 8916 << Horde Priest
-    .isQuestAvailable 8917 << Horde Rogue
-    .isQuestAvailable 8918 << Horde Shaman
-    .isQuestAvailable 8919 << Horde Warlock
-    .isQuestAvailable 8920 << Horde Warrior
+    .isQuestAvailable 84147 << Alliance Druid
+    .isQuestAvailable 84148 << Alliance Hunter
+    .isQuestAvailable 84149 << Alliance Mage
+    .isQuestAvailable 84150 << Alliance Paladin
+    .isQuestAvailable 84151 << Alliance Priest
+    .isQuestAvailable 84152 << Alliance Rogue
+    .isQuestAvailable 84153 << Alliance Warlock
+    .isQuestAvailable 84154 << Alliance Warrior
+    .isQuestAvailable 97447 << Alliance Shaman
+    .isQuestAvailable 84155 << Horde Druid
+    .isQuestAvailable 84156 << Horde Hunter
+    .isQuestAvailable 84157 << Horde Mage
+    .isQuestAvailable 84158 << Horde Priest
+    .isQuestAvailable 84159 << Horde Rogue
+    .isQuestAvailable 84160 << Horde Shaman
+    .isQuestAvailable 84161 << Horde Warlock
+    .isQuestAvailable 84162 << Horde Warrior
+    .isQuestAvailable 97411 << Horde Paladin
 step
     >>Obtain the |T132504:0|t[|cRXP_LOOT_Wildheart Belt|r]. This is a Bind-on-Equip drop in |cFFfa9602Scholomance|r and |cFFfa9602Blackrock Spire|r << Druid
     >>Obtain the |T132517:0|t[|cRXP_LOOT_Beaststalker's Belt|r]. This is a Bind-on-Equip drop in |cFFfa9602Blackrock Spire|r << Hunter
@@ -269,22 +283,24 @@ step
     >>Obtain the |T132523:0|t[|cRXP_LOOT_Belt of Valor|r]. This is a Bind-on-Equip drop in |cFFfa9602Blackrock Spire|r and |cFFfa9602Stratholme|r << Warrior
     >>|cRXP_WARN_Alternatively buy them from the Auction House << !sod
     >>|cRXP_WARN_Alternatively buy them from the Auction House or from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
-    .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
-    .collect 16680,1,8931,1 << Alliance Hunter --Beaststalker's Belt (x1)
-    .collect 16685,1,8932,1 << Alliance Mage --Magister's Belt (x1)
-    .collect 16723,1,8933,1 << Alliance Paladin --Lightforge Belt (x1)
-    .collect 16696,1,8934,1 << Alliance Priest --Devout Belt (x1)
-    .collect 16713,1,8935,1 << Alliance Rogue --Shadowcraft Belt (x1)
-    .collect 16702,1,8936,1 << Alliance Warlock --Dreadmist Belt (x1)
-    .collect 16736,1,8937,1 << Alliance Warrior --Belt of Valor (x1)
-    .collect 16716,1,8927,1 << Horde Druid --Wildheart Belt (x1)
-    .collect 16680,1,8938,1 << Horde Hunter --Beaststalker's Belt (x1)
-    .collect 16685,1,8939,1 << Horde Mage --Magister's Belt (x1)
-    .collect 16696,1,8940,1 << Horde Priest --Devout Belt (x1)
-    .collect 16713,1,8941,1 << Horde Rogue --Shadowcraft Belt (x1)
-    .collect 16673,1,8942,1 << Horde Shaman --Cord of Elements (x1)
-    .collect 16702,1,8943,1 << Horde Warlock --Dreadmist Belt (x1)
-    .collect 16736,1,8944,1 << Horde Warrior --Belt of Valor (x1)
+    .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
+    .collect 16680,1,84164,1 << Alliance Hunter --Beaststalker's Belt (x1)
+    .collect 16685,1,84165,1 << Alliance Mage --Magister's Belt (x1)
+    .collect 16723,1,84166,1 << Alliance Paladin --Lightforge Belt (x1)
+    .collect 16696,1,84167,1 << Alliance Priest --Devout Belt (x1)
+    .collect 16713,1,84168,1 << Alliance Rogue --Shadowcraft Belt (x1)
+    .collect 16702,1,84169,1 << Alliance Warlock --Dreadmist Belt (x1)
+    .collect 16736,1,84170,1 << Alliance Warrior --Belt of Valor (x1)
+    .collect 16673,1,97448,1 << Alliance Shaman --Cord of Elements (x1)
+    .collect 16716,1,84171,1 << Horde Druid --Wildheart Belt (x1)
+    .collect 16680,1,84172,1 << Horde Hunter --Beaststalker's Belt (x1)
+    .collect 16685,1,84173,1 << Horde Mage --Magister's Belt (x1)
+    .collect 16696,1,84174,1 << Horde Priest --Devout Belt (x1)
+    .collect 16713,1,84175,1 << Horde Rogue --Shadowcraft Belt (x1)
+    .collect 16673,1,84176,1 << Horde Shaman --Cord of Elements (x1)
+    .collect 16702,1,84177,1 << Horde Warlock --Dreadmist Belt (x1)
+    .collect 16736,1,84178,1 << Horde Warrior --Belt of Valor (x1)
+    .collect 16723,1,97412,1 << Horde Paladin --Lightforge Belt (x1)
     .equip 6,16716 << Druid
     .equip 6,16680 << Hunter
     .equip 6,16685 << Mage
@@ -306,22 +322,24 @@ step
     >>Obtain the |T132960:0|t[|cRXP_LOOT_Gauntlets of Valor|r]. This is a Bind-on-Equip drop in |cFFfa9602Stratholme|r << Warrior
     >>|cRXP_WARN_Alternatively buy them from the Auction House << !sod
     >>|cRXP_WARN_Alternatively buy them from the Auction House or from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
-    .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
-    .collect 16676,1,8931,1 << Alliance Hunter --Beaststalker's Gloves (x1)
-    .collect 16684,1,8932,1 << Alliance Mage --Magister's Gloves (x1)
-    .collect 16724,1,8933,1 << Alliance Paladin --Lightforge Gauntlets (x1)
-    .collect 16692,1,8934,1 << Alliance Priest --Devout Gloves (x1)
-    .collect 16712,1,8935,1 << Alliance Rogue --Shadowcraft Gloves (x1)
-    .collect 16705,1,8936,1 << Alliance Warlock --Dreadmist Wraps (x1)
-    .collect 16737,1,8937,1 << Alliance Warrior --Gauntlets of Valor (x1)
-    .collect 16717,1,8927,1 << Horde Druid --Wildheart Gloves (x1)
-    .collect 16676,1,8938,1 << Horde Hunter --Beaststalker's Gloves (x1)
-    .collect 16684,1,8939,1 << Horde Mage --Magister's Gloves (x1)
-    .collect 16692,1,8940,1 << Horde Priest --Devout Gloves (x1)
-    .collect 16712,1,8941,1 << Horde Rogue --Shadowcraft Gloves (x1)
-    .collect 16672,1,8942,1 << Horde Shaman --Gauntlets of Elements (x1)
-    .collect 16705,1,8943,1 << Horde Warlock --Dreadmist Wraps (x1)
-    .collect 16737,1,8944,1 << Horde Warrior --Gauntlets of Valor (x1)
+    .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
+    .collect 16676,1,84164,1 << Alliance Hunter --Beaststalker's Gloves (x1)
+    .collect 16684,1,84165,1 << Alliance Mage --Magister's Gloves (x1)
+    .collect 16724,1,84166,1 << Alliance Paladin --Lightforge Gauntlets (x1)
+    .collect 16692,1,84167,1 << Alliance Priest --Devout Gloves (x1)
+    .collect 16712,1,84168,1 << Alliance Rogue --Shadowcraft Gloves (x1)
+    .collect 16705,1,84169,1 << Alliance Warlock --Dreadmist Wraps (x1)
+    .collect 16737,1,84170,1 << Alliance Warrior --Gauntlets of Valor (x1)
+    .collect 16672,1,97448,1 << Alliance Shaman --Gauntlets of Elements (x1)
+    .collect 16717,1,84171,1 << Horde Druid --Wildheart Gloves (x1)
+    .collect 16676,1,84172,1 << Horde Hunter --Beaststalker's Gloves (x1)
+    .collect 16684,1,84173,1 << Horde Mage --Magister's Gloves (x1)
+    .collect 16692,1,84174,1 << Horde Priest --Devout Gloves (x1)
+    .collect 16712,1,84175,1 << Horde Rogue --Shadowcraft Gloves (x1)
+    .collect 16672,1,84176,1 << Horde Shaman --Gauntlets of Elements (x1)
+    .collect 16705,1,84177,1 << Horde Warlock --Dreadmist Wraps (x1)
+    .collect 16737,1,84178,1 << Horde Warrior --Gauntlets of Valor (x1)
+    .collect 16724,1,97412,1 << Horde Paladin --Lightforge Gauntlets (x1)
     .equip 10,16717 << Druid
     .equip 10,16676 << Hunter
     .equip 10,16684 << Mage
@@ -562,14 +580,15 @@ step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     .turnin 8977 >>Turn in Return to Deliana
-    .accept 8926 >>Accept Just Compensation << Druid
-    .accept 8931 >>Accept Just Compensation << Hunter
-    .accept 8932 >>Accept Just Compensation << Mage
-    .accept 8933 >>Accept Just Compensation << Paladin
-    .accept 8934 >>Accept Just Compensation << Priest
-    .accept 8935 >>Accept Just Compensation << Rogue
-    .accept 8936 >>Accept Just Compensation << Warlock
-    .accept 8937 >>Accept Just Compensation << Warrior
+    .accept 84163 >>Accept Just Compensation << Druid
+    .accept 84164 >>Accept Just Compensation << Hunter
+    .accept 84165 >>Accept Just Compensation << Mage
+    .accept 84166 >>Accept Just Compensation << Paladin
+    .accept 84167 >>Accept Just Compensation << Priest
+    .accept 84168 >>Accept Just Compensation << Rogue
+    .accept 84169 >>Accept Just Compensation << Warlock
+    .accept 84170 >>Accept Just Compensation << Warrior
+    .accept 97448 >>Accept Just Compensation << Shaman
     .target Deliana
 step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
@@ -582,30 +601,34 @@ step << Alliance
     >>You will need |T132492:0|t[|cRXP_LOOT_Shadowcraft Belt|r] and |T132958:0|t[|cRXP_LOOT_Shadowcraft Gloves|r] to turn in this quest << Rogue
     >>You will need |T132501:0|t[|cRXP_LOOT_Dreadmist Belt|r] and |T132966:0|t[|cRXP_LOOT_Dreadmist Wraps|r] to turn in this quest << Warlock
     >>You will need |T132523:0|t[|cRXP_LOOT_Belt of Valor|r] and |T132960:0|t[|cRXP_LOOT_Gauntlets of Valor|r]r to turn in this quest << Warrior
-    .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
-    .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
-    .collect 16680,1,8931,1 << Alliance Hunter --Beaststalker's Belt (x1)
-    .collect 16676,1,8931,1 << Alliance Hunter --Beaststalker's Gloves (x1)
-    .collect 16685,1,8932,1 << Alliance Mage --Magister's Belt (x1)
-    .collect 16684,1,8932,1 << Alliance Mage --Magister's Gloves (x1)
-    .collect 16723,1,8933,1 << Alliance Paladin --Lightforge Belt (x1)
-    .collect 16724,1,8933,1 << Alliance Paladin --Lightforge Gauntlets (x1)
-    .collect 16696,1,8934,1 << Alliance Priest --Devout Belt (x1)
-    .collect 16692,1,8934,1 << Alliance Priest --Devout Gloves (x1)
-    .collect 16713,1,8935,1 << Alliance Rogue --Shadowcraft Belt (x1)
-    .collect 16712,1,8935,1 << Alliance Rogue --Shadowcraft Gloves (x1)
-    .collect 16702,1,8936,1 << Alliance Warlock --Dreadmist Belt (x1)
-    .collect 16705,1,8936,1 << Alliance Warlock --Dreadmist Wraps (x1)
-    .collect 16736,1,8937,1 << Alliance Warrior --Belt of Valor (x1)
-    .collect 16737,1,8937,1 << Alliance Warrior --Gauntlets of Valor (x1)
-    .turnin 8926 >>Turn in Just Compensation << Druid
-    .turnin 8931 >>Turn in Just Compensation << Hunter
-    .turnin 8932 >>Turn in Just Compensation << Mage
-    .turnin 8933 >>Turn in Just Compensation << Paladin
-    .turnin 8934 >>Turn in Just Compensation << Priest
-    .turnin 8935 >>Turn in Just Compensation << Rogue
-    .turnin 8936 >>Turn in Just Compensation << Warlock
-    .turnin 8937 >>Turn in Just Compensation << Warrior
+    >>You will need |T132505:0|t[|cRXP_LOOT_Cord of Elements|r] and |T132945:0|t[|cRXP_LOOT_Gauntlets of Elements|r] to turn in this quest << Shaman
+    .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
+    .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
+    .collect 16680,1,84164,1 << Alliance Hunter --Beaststalker's Belt (x1)
+    .collect 16676,1,84164,1 << Alliance Hunter --Beaststalker's Gloves (x1)
+    .collect 16685,1,84165,1 << Alliance Mage --Magister's Belt (x1)
+    .collect 16684,1,84165,1 << Alliance Mage --Magister's Gloves (x1)
+    .collect 16723,1,84166,1 << Alliance Paladin --Lightforge Belt (x1)
+    .collect 16724,1,84166,1 << Alliance Paladin --Lightforge Gauntlets (x1)
+    .collect 16696,1,84167,1 << Alliance Priest --Devout Belt (x1)
+    .collect 16692,1,84167,1 << Alliance Priest --Devout Gloves (x1)
+    .collect 16713,1,84168,1 << Alliance Rogue --Shadowcraft Belt (x1)
+    .collect 16712,1,84168,1 << Alliance Rogue --Shadowcraft Gloves (x1)
+    .collect 16702,1,84169,1 << Alliance Warlock --Dreadmist Belt (x1)
+    .collect 16705,1,84169,1 << Alliance Warlock --Dreadmist Wraps (x1)
+    .collect 16736,1,84170,1 << Alliance Warrior --Belt of Valor (x1)
+    .collect 16737,1,84170,1 << Alliance Warrior --Gauntlets of Valor (x1)
+    .collect 16673,1,97448,1 << Alliance Shaman --Cord of Elements (x1)
+    .collect 16672,1,97448,1 << Alliance Shaman --Gauntlets of Elements (x1)
+    .turnin 84163 >>Turn in Just Compensation << Druid
+    .turnin 84164 >>Turn in Just Compensation << Hunter
+    .turnin 84165 >>Turn in Just Compensation << Mage
+    .turnin 84166 >>Turn in Just Compensation << Paladin
+    .turnin 84167 >>Turn in Just Compensation << Priest
+    .turnin 84168 >>Turn in Just Compensation << Rogue
+    .turnin 84169 >>Turn in Just Compensation << Warlock
+    .turnin 84170 >>Turn in Just Compensation << Warrior
+    .turnin 97448 >>Turn in Just Compensation << Shaman
     .accept 8929 >>Accept In Search of Anthion
     .target Deliana
 step << Horde
@@ -615,14 +638,15 @@ step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     .turnin 8978 >>Turn in Return to Mokvar
-    .accept 8927 >>Accept Just Compensation << Druid
-    .accept 8938 >>Accept Just Compensation << Hunter
-    .accept 8939 >>Accept Just Compensation << Mage
-    .accept 8940 >>Accept Just Compensation << Priest
-    .accept 8941 >>Accept Just Compensation << Rogue
-    .accept 8942 >>Accept Just Compensation << Shaman
-    .accept 8943 >>Accept Just Compensation << Warlock
-    .accept 8944 >>Accept Just Compensation << Warrior
+    .accept 84171 >>Accept Just Compensation << Druid
+    .accept 84172 >>Accept Just Compensation << Hunter
+    .accept 84173 >>Accept Just Compensation << Mage
+    .accept 84174 >>Accept Just Compensation << Priest
+    .accept 84175 >>Accept Just Compensation << Rogue
+    .accept 84176 >>Accept Just Compensation << Shaman
+    .accept 84177 >>Accept Just Compensation << Warlock
+    .accept 84178 >>Accept Just Compensation << Warrior
+    .accept 97412 >>Accept Just Compensation << Paladin
     .target Mokvar
 step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
@@ -635,30 +659,34 @@ step << Horde
     >>You will need |T132505:0|t[|cRXP_LOOT_Cord of Elements|r] and |T132945:0|t[|cRXP_LOOT_Gauntlets of Elements|r] to turn in this quest << Shaman
     >>You will need |T132501:0|t[|cRXP_LOOT_Dreadmist Belt|r] and |T132966:0|t[|cRXP_LOOT_Dreadmist Wraps|r] to turn in this quest << Warlock
     >>You will need |T132523:0|t[|cRXP_LOOT_Belt of Valor|r] and |T132960:0|t[|cRXP_LOOT_Gauntlets of Valor|r]r to turn in this quest << Warrior
-    .collect 16716,1,8927,1 << Horde Druid --Wildheart Belt (x1)
-    .collect 16717,1,8927,1 << Horde Druid --Wildheart Gloves (x1)
-    .collect 16680,1,8938,1 << Horde Hunter --Beaststalker's Belt (x1)
-    .collect 16676,1,8938,1 << Horde Hunter --Beaststalker's Gloves (x1)
-    .collect 16685,1,8939,1 << Horde Mage --Magister's Belt (x1)
-    .collect 16684,1,8939,1 << Horde Mage --Magister's Gloves (x1)
-    .collect 16696,1,8940,1 << Horde Priest --Devout Belt (x1)
-    .collect 16692,1,8940,1 << Horde Priest --Devout Gloves (x1)
-    .collect 16713,1,8941,1 << Horde Rogue --Shadowcraft Belt (x1)
-    .collect 16712,1,8941,1 << Horde Rogue --Shadowcraft Gloves (x1)
-    .collect 16673,1,8942,1 << Horde Shaman --Cord of Elements (x1)
-    .collect 16672,1,8942,1 << Horde Shaman --Gauntlets of Elements (x1)
-    .collect 16702,1,8943,1 << Horde Warlock --Dreadmist Belt (x1)
-    .collect 16705,1,8943,1 << Horde Warlock --Dreadmist Wraps (x1)
-    .collect 16736,1,8944,1 << Horde Warrior --Belt of Valor (x1)
-    .collect 16737,1,8944,1 << Horde Warrior --Gauntlets of Valor (x1)
-    .turnin 8927 >>Turn in Just Compensation << Druid
-    .turnin 8938 >>Turn in Just Compensation << Hunter
-    .turnin 8939 >>Turn in Just Compensation << Mage
-    .turnin 8940 >>Turn in Just Compensation << Priest
-    .turnin 8941 >>Turn in Just Compensation << Rogue
-    .turnin 8942 >>Turn in Just Compensation << Shaman
-    .turnin 8943 >>Turn in Just Compensation << Warlock
-    .turnin 8944 >>Turn in Just Compensation << Warrior
+    >>You will need |T132500:0|t[|cRXP_LOOT_Lightforge Belt|r] and |T132953:0|t[|cRXP_LOOT_Lightforge Gauntlets|r] to turn in this quest << Paladin
+    .collect 16716,1,84171,1 << Horde Druid --Wildheart Belt (x1)
+    .collect 16717,1,84171,1 << Horde Druid --Wildheart Gloves (x1)
+    .collect 16680,1,84172,1 << Horde Hunter --Beaststalker's Belt (x1)
+    .collect 16676,1,84172,1 << Horde Hunter --Beaststalker's Gloves (x1)
+    .collect 16685,1,84173,1 << Horde Mage --Magister's Belt (x1)
+    .collect 16684,1,84173,1 << Horde Mage --Magister's Gloves (x1)
+    .collect 16696,1,84174,1 << Horde Priest --Devout Belt (x1)
+    .collect 16692,1,84174,1 << Horde Priest --Devout Gloves (x1)
+    .collect 16713,1,84175,1 << Horde Rogue --Shadowcraft Belt (x1)
+    .collect 16712,1,84175,1 << Horde Rogue --Shadowcraft Gloves (x1)
+    .collect 16673,1,84176,1 << Horde Shaman --Cord of Elements (x1)
+    .collect 16672,1,84176,1 << Horde Shaman --Gauntlets of Elements (x1)
+    .collect 16702,1,84177,1 << Horde Warlock --Dreadmist Belt (x1)
+    .collect 16705,1,84177,1 << Horde Warlock --Dreadmist Wraps (x1)
+    .collect 16736,1,84178,1 << Horde Warrior --Belt of Valor (x1)
+    .collect 16737,1,84178,1 << Horde Warrior --Gauntlets of Valor (x1)
+    .collect 16723,1,97412,1 << Horde Paladin --Lightforge Belt (x1)
+    .collect 16724,1,97412,1 << Horde Paladin --Lightforge Gauntlets (x1)
+    .turnin 84171 >>Turn in Just Compensation << Druid
+    .turnin 84172 >>Turn in Just Compensation << Hunter
+    .turnin 84173 >>Turn in Just Compensation << Mage
+    .turnin 84174 >>Turn in Just Compensation << Priest
+    .turnin 84175 >>Turn in Just Compensation << Rogue
+    .turnin 84176 >>Turn in Just Compensation << Shaman
+    .turnin 84177 >>Turn in Just Compensation << Warlock
+    .turnin 84178 >>Turn in Just Compensation << Warrior
+    .turnin 97412 >>Turn in Just Compensation << Paladin
     .accept 8930 >>Accept In Search of Anthion
     .target Mokvar
 
@@ -687,22 +715,24 @@ RXPGuides.RegisterGuide([[
 step
     #optional
     +|cRXP_WARN_You must complete Part 2: Belt & Gloves before starting this part of the guide|r
-    .isQuestAvailable 8926 << Alliance Druid
-    .isQuestAvailable 8931 << Alliance Hunter
-    .isQuestAvailable 8932 << Alliance Mage
-    .isQuestAvailable 8933 << Alliance Paladin
-    .isQuestAvailable 8934 << Alliance Priest
-    .isQuestAvailable 8935 << Alliance Rogue
-    .isQuestAvailable 8936 << Alliance Warlock
-    .isQuestAvailable 8937 << Alliance Warrior
-    .isQuestAvailable 8927 << Horde Druid
-    .isQuestAvailable 8938 << Horde Hunter
-    .isQuestAvailable 8939 << Horde Mage
-    .isQuestAvailable 8940 << Horde Priest
-    .isQuestAvailable 8941 << Horde Rogue
-    .isQuestAvailable 8942 << Horde Shaman
-    .isQuestAvailable 8943 << Horde Warlock
-    .isQuestAvailable 8944 << Horde Warrior
+    .isQuestAvailable 84163 << Alliance Druid
+    .isQuestAvailable 84164 << Alliance Hunter
+    .isQuestAvailable 84165 << Alliance Mage
+    .isQuestAvailable 84166 << Alliance Paladin
+    .isQuestAvailable 84167 << Alliance Priest
+    .isQuestAvailable 84168 << Alliance Rogue
+    .isQuestAvailable 84169 << Alliance Warlock
+    .isQuestAvailable 84170 << Alliance Warrior
+    .isQuestAvailable 97448 << Alliance Shaman
+    .isQuestAvailable 84171 << Horde Druid
+    .isQuestAvailable 84172 << Horde Hunter
+    .isQuestAvailable 84173 << Horde Mage
+    .isQuestAvailable 84174 << Horde Priest
+    .isQuestAvailable 84175 << Horde Rogue
+    .isQuestAvailable 84176 << Horde Shaman
+    .isQuestAvailable 84177 << Horde Warlock
+    .isQuestAvailable 84178 << Horde Warrior
+    .isQuestAvailable 97412 << Horde Paladin
 step
     >>Obtain the |T132542:0|t[|cRXP_LOOT_Wildheart Boots|r]. This gets dropped by |cRXP_ENEMY_Mother Smolderweb|r in |cFFfa9602Lower Blackrock Spire|r << Druid
     >>Obtain the |T132588:0|t[|cRXP_LOOT_Beaststalker's Boots|r]. This gets dropped by |cRXP_ENEMY_Nerub'enkan|r in |cFFfa9602Stratholme|r << Hunter
@@ -715,22 +745,24 @@ step
     >>Obtain the |T132539:0|t[|cRXP_LOOT_Dreadmist Sandals|r]. This gets dropped by |cRXP_ENEMY_Baroness Anastari|r in |cFFfa9602Stratholme|r << Warlock
     >>Obtain the |T132584:0|t[|cRXP_LOOT_Boots of Valor|r]. This gets dropped by |cRXP_ENEMY_Kirtonos the Herald|r in |cFFfa9602Scholomance|r << Warrior
     >>|cRXP_WARN_Alternatively buy them from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
-    .collect 16715,1,8951,1 << Alliance Druid --Wildheart Boots (x1)
-    .collect 16675,1,8952,1 << Alliance Hunter --Beaststalker's Boots (x1)
-    .collect 16682,1,8953,1 << Alliance Mage --Magister's Boots (x1)
-    .collect 16725,1,8954,1 << Alliance Paladin --Lightforge Boots (x1)
-    .collect 16691,1,8955,1 << Alliance Priest --Devout Sandals (x1)
-    .collect 16711,1,8956,1 << Alliance Rogue --Shadowcraft Boots (x1)
-    .collect 16704,1,8958,1 << Alliance Warlock --Dreadmist Sandals (x1)
-    .collect 16734,1,8959,1 << Alliance Warrior --Boots of Valor (x1)
-    .collect 16670,1,8957,1 << Horde Shaman --Boots of Elements (x1)
-    .collect 16715,1,9016,1 << Horde Druid --Wildheart Boots (x1)
-    .collect 16675,1,9017,1 << Horde Hunter --Beaststalker's Boots (x1)
-    .collect 16682,1,9018,1 << Horde Mage --Magister's Boots (x1)
-    .collect 16691,1,9019,1 << Horde Priest --Devout Sandals (x1)
-    .collect 16711,1,9020,1 << Horde Rogue --Shadowcraft Boots (x1)
-    .collect 16704,1,9021,1 << Horde Warlock --Dreadmist Sandals (x1)
-    .collect 16734,1,9022,1 << Horde Warrior --Boots of Valor (x1)
+    .collect 16715,1,84179,1 << Alliance Druid --Wildheart Boots (x1)
+    .collect 16675,1,84180,1 << Alliance Hunter --Beaststalker's Boots (x1)
+    .collect 16682,1,84181,1 << Alliance Mage --Magister's Boots (x1)
+    .collect 16725,1,84182,1 << Alliance Paladin --Lightforge Boots (x1)
+    .collect 16691,1,84183,1 << Alliance Priest --Devout Sandals (x1)
+    .collect 16711,1,84184,1 << Alliance Rogue --Shadowcraft Boots (x1)
+    .collect 16704,1,84185,1 << Alliance Warlock --Dreadmist Sandals (x1)
+    .collect 16734,1,84186,1 << Alliance Warrior --Boots of Valor (x1)
+    .collect 16670,1,97449,1 << Alliance Shaman --Boots of Elements (x1)
+    .collect 16670,1,84192,1 << Horde Shaman --Boots of Elements (x1)
+    .collect 16715,1,84187,1 << Horde Druid --Wildheart Boots (x1)
+    .collect 16675,1,84188,1 << Horde Hunter --Beaststalker's Boots (x1)
+    .collect 16682,1,84189,1 << Horde Mage --Magister's Boots (x1)
+    .collect 16691,1,84190,1 << Horde Priest --Devout Sandals (x1)
+    .collect 16711,1,84191,1 << Horde Rogue --Shadowcraft Boots (x1)
+    .collect 16704,1,84193,1 << Horde Warlock --Dreadmist Sandals (x1)
+    .collect 16734,1,84194,1 << Horde Warrior --Boots of Valor (x1)
+    .collect 16725,1,97413,1 << Horde Paladin --Lightforge Boots (x1)
     .equip 8,16715 << Druid
     .equip 8,16675 << Hunter
     .equip 8,16682 << Mage
@@ -751,22 +783,24 @@ step
     >>Obtain the |T134588:0|t[|cRXP_LOOT_Dreadmist Leggings|r]. This gets dropped by |cRXP_ENEMY_Baron Rivendare|r in |cFFfa9602Stratholme|r << Warlock
     >>Obtain the |T134584:0|t[|cRXP_LOOT_Legplates of Valor|r]. This gets dropped by |cRXP_ENEMY_Baron Rivendare|r in |cFFfa9602Stratholme|r << Warrior
     >>|cRXP_WARN_Alternatively buy them from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
-    .collect 16719,1,8951,1 << Alliance Druid --Wildheart Kilt (x1)
-    .collect 16678,1,8952,1 << Alliance Hunter --Beaststalker's Pants (x1)
-    .collect 16687,1,8953,1 << Alliance Mage --Magister's Leggings (x1)
-    .collect 16728,1,8954,1 << Alliance Paladin --Lightforge Legplates (x1)
-    .collect 16694,1,8955,1 << Alliance Priest --Devout Skirt (x1)
-    .collect 16709,1,8956,1 << Alliance Rogue --Shadowcraft Pants (x1)
-    .collect 16699,1,8958,1 << Alliance Warlock --Dreadmist Leggings (x1)
-    .collect 16732,1,8959,1 << Alliance Warrior --Legplates of Valor (x1)
-    .collect 16668,1,8957,1 << Horde Shaman --Kilt of Elements (x1)
-    .collect 16719,1,9016,1 << Horde Druid --Wildheart Kilt (x1)
-    .collect 16678,1,9017,1 << Horde Hunter --Beaststalker's Pants (x1)
-    .collect 16687,1,9018,1 << Horde Mage --Magister's Leggings (x1)
-    .collect 16694,1,9019,1 << Horde Priest --Devout Skirt (x1)
-    .collect 16709,1,9020,1 << Horde Rogue --Shadowcraft Pants (x1)
-    .collect 16699,1,9021,1 << Horde Warlock --Dreadmist Leggings (x1)
-    .collect 16732,1,9022,1 << Horde Warrior --Legplates of Valor (x1)
+    .collect 16719,1,84179,1 << Alliance Druid --Wildheart Kilt (x1)
+    .collect 16678,1,84180,1 << Alliance Hunter --Beaststalker's Pants (x1)
+    .collect 16687,1,84181,1 << Alliance Mage --Magister's Leggings (x1)
+    .collect 16728,1,84182,1 << Alliance Paladin --Lightforge Legplates (x1)
+    .collect 16694,1,84183,1 << Alliance Priest --Devout Skirt (x1)
+    .collect 16709,1,84184,1 << Alliance Rogue --Shadowcraft Pants (x1)
+    .collect 16699,1,84185,1 << Alliance Warlock --Dreadmist Leggings (x1)
+    .collect 16732,1,84186,1 << Alliance Warrior --Legplates of Valor (x1)
+    .collect 16668,1,97449,1 << Alliance Shaman --Kilt of Elements (x1)
+    .collect 16668,1,84192,1 << Horde Shaman --Kilt of Elements (x1)
+    .collect 16719,1,84187,1 << Horde Druid --Wildheart Kilt (x1)
+    .collect 16678,1,84188,1 << Horde Hunter --Beaststalker's Pants (x1)
+    .collect 16687,1,84189,1 << Horde Mage --Magister's Leggings (x1)
+    .collect 16694,1,84190,1 << Horde Priest --Devout Skirt (x1)
+    .collect 16709,1,84191,1 << Horde Rogue --Shadowcraft Pants (x1)
+    .collect 16699,1,84193,1 << Horde Warlock --Dreadmist Leggings (x1)
+    .collect 16732,1,84194,1 << Horde Warrior --Legplates of Valor (x1)
+    .collect 16728,1,97413,1 << Horde Paladin --Lightforge Legplates (x1)
     .equip 7,16719 << Druid
     .equip 7,16678 << Hunter
     .equip 7,16687 << Mage
@@ -787,22 +821,24 @@ step
     >>Obtain the |T133732:0|t[|cRXP_LOOT_Dreadmist Mantle|r]. This gets dropped by |cRXP_ENEMY_Jandice Barov|r in |cFFfa9602Scholomance|r << Warlock
     >>Obtain the |T135061:0|t[|cRXP_LOOT_Spaulders of Valor|r]. This gets dropped by |cRXP_ENEMY_Warchief Rend Blackhand|r in |cFFfa9602Upper Blackrock Spire|r << Warrior
     >>|cRXP_WARN_Alternatively buy them from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
-    .collect 16718,1,8951,1 << Alliance Druid --Wildheart Spaulders (x1)
-    .collect 16679,1,8952,1 << Alliance Hunter --Beaststalker's Mantle (x1)
-    .collect 16689,1,8953,1 << Alliance Mage --Magister's Mantle (x1)
-    .collect 16729,1,8954,1 << Alliance Paladin --Lightforge Spaulders (x1)
-    .collect 16695,1,8955,1 << Alliance Priest --Devout Mantle (x1)
-    .collect 16708,1,8956,1 << Alliance Rogue --Shadowcraft Spaulders (x1)
-    .collect 16701,1,8958,1 << Alliance Warlock --Dreadmist Mantle (x1)
-    .collect 16733,1,8959,1 << Alliance Warrior --Spaulders of Valor (x1)
-    .collect 16669,1,8957,1 << Horde Shaman --Pauldrons of Elements (x1)
-    .collect 16718,1,9016,1 << Horde Druid --Wildheart Spaulders (x1)
-    .collect 16679,1,9017,1 << Horde Hunter --Beaststalker's Mantle (x1)
-    .collect 16689,1,9018,1 << Horde Mage --Magister's Mantle (x1)
-    .collect 16695,1,9019,1 << Horde Priest --Devout Mantle (x1)
-    .collect 16708,1,9020,1 << Horde Rogue --Shadowcraft Spaulders (x1)
-    .collect 16701,1,9021,1 << Horde Warlock --Dreadmist Mantle (x1)
-    .collect 16733,1,9022,1 << Horde Warrior --Spaulders of Valor (x1)
+    .collect 16718,1,84179,1 << Alliance Druid --Wildheart Spaulders (x1)
+    .collect 16679,1,84180,1 << Alliance Hunter --Beaststalker's Mantle (x1)
+    .collect 16689,1,84181,1 << Alliance Mage --Magister's Mantle (x1)
+    .collect 16729,1,84182,1 << Alliance Paladin --Lightforge Spaulders (x1)
+    .collect 16695,1,84183,1 << Alliance Priest --Devout Mantle (x1)
+    .collect 16708,1,84184,1 << Alliance Rogue --Shadowcraft Spaulders (x1)
+    .collect 16701,1,84185,1 << Alliance Warlock --Dreadmist Mantle (x1)
+    .collect 16733,1,84186,1 << Alliance Warrior --Spaulders of Valor (x1)
+    .collect 16669,1,97449,1 << Alliance Shaman --Pauldrons of Elements (x1)
+    .collect 16669,1,84192,1 << Horde Shaman --Pauldrons of Elements (x1)
+    .collect 16718,1,84187,1 << Horde Druid --Wildheart Spaulders (x1)
+    .collect 16679,1,84188,1 << Horde Hunter --Beaststalker's Mantle (x1)
+    .collect 16689,1,84189,1 << Horde Mage --Magister's Mantle (x1)
+    .collect 16695,1,84190,1 << Horde Priest --Devout Mantle (x1)
+    .collect 16708,1,84191,1 << Horde Rogue --Shadowcraft Spaulders (x1)
+    .collect 16701,1,84193,1 << Horde Warlock --Dreadmist Mantle (x1)
+    .collect 16733,1,84194,1 << Horde Warrior --Spaulders of Valor (x1)
+    .collect 16729,1,97413,1 << Horde Paladin --Lightforge Spaulders (x1)
     .equip 3,16718 << Druid
     .equip 3,16679 << Hunter
     .equip 3,16689 << Mage
@@ -1033,22 +1069,24 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Anthion|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Anthion|r
     .turnin 9015 >>Turn in The Challenge
-    .accept 8951 >>Accept Anthion's Parting Words << Alliance Druid
-    .accept 8952 >>Accept Anthion's Parting Words << Alliance Hunter
-    .accept 8953 >>Accept Anthion's Parting Words << Alliance Mage
-    .accept 8954 >>Accept Anthion's Parting Words << Alliance Paladin
-    .accept 8955 >>Accept Anthion's Parting Words << Alliance Priest
-    .accept 8956 >>Accept Anthion's Parting Words << Alliance Rogue
-    .accept 8958 >>Accept Anthion's Parting Words << Alliance Warlock
-    .accept 8959 >>Accept Anthion's Parting Words << Alliance Warrior
-    .accept 8957 >>Accept Anthion's Parting Words << Horde Shaman
-    .accept 9016 >>Accept Anthion's Parting Words << Horde Druid
-    .accept 9017 >>Accept Anthion's Parting Words << Horde Hunter
-    .accept 9018 >>Accept Anthion's Parting Words << Horde Mage
-    .accept 9019 >>Accept Anthion's Parting Words << Horde Priest
-    .accept 9020 >>Accept Anthion's Parting Words << Horde Rogue
-    .accept 9021 >>Accept Anthion's Parting Words << Horde Warlock
-    .accept 9022 >>Accept Anthion's Parting Words << Horde Warrior
+    .accept 84179 >>Accept Anthion's Parting Words << Alliance Druid
+    .accept 84180 >>Accept Anthion's Parting Words << Alliance Hunter
+    .accept 84181 >>Accept Anthion's Parting Words << Alliance Mage
+    .accept 84182 >>Accept Anthion's Parting Words << Alliance Paladin
+    .accept 84183 >>Accept Anthion's Parting Words << Alliance Priest
+    .accept 84184 >>Accept Anthion's Parting Words << Alliance Rogue
+    .accept 84185 >>Accept Anthion's Parting Words << Alliance Warlock
+    .accept 84186 >>Accept Anthion's Parting Words << Alliance Warrior
+    .accept 97449 >>Accept Anthion's Parting Words << Alliance Shaman
+    .accept 84192 >>Accept Anthion's Parting Words << Horde Shaman
+    .accept 84187 >>Accept Anthion's Parting Words << Horde Druid
+    .accept 84188 >>Accept Anthion's Parting Words << Horde Hunter
+    .accept 84189 >>Accept Anthion's Parting Words << Horde Mage
+    .accept 84190 >>Accept Anthion's Parting Words << Horde Priest
+    .accept 84191 >>Accept Anthion's Parting Words << Horde Rogue
+    .accept 84193 >>Accept Anthion's Parting Words << Horde Warlock
+    .accept 84194 >>Accept Anthion's Parting Words << Horde Warrior
+    .accept 97413 >>Accept Anthion's Parting Words << Horde Paladin
     .target Anthion Harmon
 step << Alliance
     #completewith next
@@ -1064,38 +1102,43 @@ step << Alliance
     >>You will need |T132542:0|t[|cRXP_LOOT_Shadowcraft Boots|r], |T134582:0|t[|cRXP_LOOT_Shadowcraft Pants|r] and |T135038:0|t[|cRXP_LOOT_Shadowcraft Spaulders|r] to turn in this quest << Rogue
     >>You will need |T132539:0|t[|cRXP_LOOT_Dreadmist Sandals|r], |T134588:0|t[|cRXP_LOOT_Dreadmist Leggings|r] and |T133732:0|t[|cRXP_LOOT_Dreadmist Mantle|r] to turn in this quest << Warlock
     >>You will need |T132584:0|t[|cRXP_LOOT_Boots of Valor|r], |T134584:0|t[|cRXP_LOOT_Legplates of Valor|r] and |T135061:0|t[|cRXP_LOOT_Spaulders of Valor|r] to turn in this quest << Warrior
-    .collect 16715,1,8951,1 << Alliance Druid --Wildheart Boots (x1)
-    .collect 16719,1,8951,1 << Alliance Druid --Wildheart Kilt (x1)
-    .collect 16718,1,8951,1 << Alliance Druid --Wildheart Spaulders (x1)
-    .collect 16675,1,8952,1 << Alliance Hunter --Beaststalker's Boots (x1)
-    .collect 16678,1,8952,1 << Alliance Hunter --Beaststalker's Pants (x1)
-    .collect 16679,1,8952,1 << Alliance Hunter --Beaststalker's Mantle (x1)
-    .collect 16682,1,8953,1 << Alliance Mage --Magister's Boots (x1)
-    .collect 16687,1,8953,1 << Alliance Mage --Magister's Leggings (x1)
-    .collect 16689,1,8953,1 << Alliance Mage --Magister's Mantle (x1)
-    .collect 16725,1,8954,1 << Alliance Paladin --Lightforge Boots (x1)
-    .collect 16728,1,8954,1 << Alliance Paladin --Lightforge Legplates (x1)
-    .collect 16729,1,8954,1 << Alliance Paladin --Lightforge Spaulders (x1)
-    .collect 16691,1,8955,1 << Alliance Priest --Devout Sandals (x1)
-    .collect 16694,1,8955,1 << Alliance Priest --Devout Skirt (x1)
-    .collect 16695,1,8955,1 << Alliance Priest --Devout Mantle (x1)
-    .collect 16711,1,8956,1 << Alliance Rogue --Shadowcraft Boots (x1)
-    .collect 16709,1,8956,1 << Alliance Rogue --Shadowcraft Pants (x1)
-    .collect 16708,1,8956,1 << Alliance Rogue --Shadowcraft Spaulders (x1)
-    .collect 16704,1,8958,1 << Alliance Warlock --Dreadmist Sandals (x1)
-    .collect 16699,1,8958,1 << Alliance Warlock --Dreadmist Leggings (x1)
-    .collect 16701,1,8958,1 << Alliance Warlock --Dreadmist Mantle (x1)
-    .collect 16734,1,8959,1 << Alliance Warrior --Boots of Valor (x1)
-    .collect 16732,1,8959,1 << Alliance Warrior --Legplates of Valor (x1)
-    .collect 16733,1,8959,1 << Alliance Warrior --Spaulders of Valor (x1)
-    .turnin 8951 >>Turn in Anthion's Parting Words << Druid
-    .turnin 8952 >>Turn in Anthion's Parting Words << Hunter
-    .turnin 8953 >>Turn in Anthion's Parting Words << Mage
-    .turnin 8954 >>Turn in Anthion's Parting Words << Paladin
-    .turnin 8955 >>Turn in Anthion's Parting Words << Priest
-    .turnin 8956 >>Turn in Anthion's Parting Words << Rogue
-    .turnin 8958 >>Turn in Anthion's Parting Words << Warlock
-    .turnin 8959 >>Turn in Anthion's Parting Words << Warrior
+    >>You will need |T132592:0|t[|cRXP_LOOT_Boots of Elements|r], |T134583:0|t[|cRXP_LOOT_Kilt of Elements|r] and  |T135060:0|t[|cRXP_LOOT_Pauldrons of Elements|r] to turn in this quest << Shaman
+    .collect 16715,1,84179,1 << Alliance Druid --Wildheart Boots (x1)
+    .collect 16719,1,84179,1 << Alliance Druid --Wildheart Kilt (x1)
+    .collect 16718,1,84179,1 << Alliance Druid --Wildheart Spaulders (x1)
+    .collect 16675,1,84180,1 << Alliance Hunter --Beaststalker's Boots (x1)
+    .collect 16678,1,84180,1 << Alliance Hunter --Beaststalker's Pants (x1)
+    .collect 16679,1,84180,1 << Alliance Hunter --Beaststalker's Mantle (x1)
+    .collect 16682,1,84181,1 << Alliance Mage --Magister's Boots (x1)
+    .collect 16687,1,84181,1 << Alliance Mage --Magister's Leggings (x1)
+    .collect 16689,1,84181,1 << Alliance Mage --Magister's Mantle (x1)
+    .collect 16725,1,84182,1 << Alliance Paladin --Lightforge Boots (x1)
+    .collect 16728,1,84182,1 << Alliance Paladin --Lightforge Legplates (x1)
+    .collect 16729,1,84182,1 << Alliance Paladin --Lightforge Spaulders (x1)
+    .collect 16691,1,84183,1 << Alliance Priest --Devout Sandals (x1)
+    .collect 16694,1,84183,1 << Alliance Priest --Devout Skirt (x1)
+    .collect 16695,1,84183,1 << Alliance Priest --Devout Mantle (x1)
+    .collect 16711,1,84184,1 << Alliance Rogue --Shadowcraft Boots (x1)
+    .collect 16709,1,84184,1 << Alliance Rogue --Shadowcraft Pants (x1)
+    .collect 16708,1,84184,1 << Alliance Rogue --Shadowcraft Spaulders (x1)
+    .collect 16704,1,84185,1 << Alliance Warlock --Dreadmist Sandals (x1)
+    .collect 16699,1,84185,1 << Alliance Warlock --Dreadmist Leggings (x1)
+    .collect 16701,1,84185,1 << Alliance Warlock --Dreadmist Mantle (x1)
+    .collect 16734,1,84186,1 << Alliance Warrior --Boots of Valor (x1)
+    .collect 16732,1,84186,1 << Alliance Warrior --Legplates of Valor (x1)
+    .collect 16733,1,84186,1 << Alliance Warrior --Spaulders of Valor (x1)
+    .collect 16670,1,97449,1 << Alliance Shaman --Boots of Elements (x1)
+    .collect 16668,1,97449,1 << Alliance Shaman --Kilt of Elements (x1)
+    .collect 16669,1,97449,1 << Alliance Shaman --Pauldrons of Elements (x1)
+    .turnin 84179 >>Turn in Anthion's Parting Words << Druid
+    .turnin 84180 >>Turn in Anthion's Parting Words << Hunter
+    .turnin 84181 >>Turn in Anthion's Parting Words << Mage
+    .turnin 84182 >>Turn in Anthion's Parting Words << Paladin
+    .turnin 84183 >>Turn in Anthion's Parting Words << Priest
+    .turnin 84184 >>Turn in Anthion's Parting Words << Rogue
+    .turnin 84185 >>Turn in Anthion's Parting Words << Warlock
+    .turnin 84186 >>Turn in Anthion's Parting Words << Warrior
+    .turnin 97449 >>Turn in Anthion's Parting Words << Shaman
     .accept 8960 >>Accept Bodley's Unfortunate Fate
     .target Deliana
 step << Horde
@@ -1112,38 +1155,43 @@ step << Horde
     >>You will need |T132592:0|t[|cRXP_LOOT_Boots of Elements|r], |T134583:0|t[|cRXP_LOOT_Kilt of Elements|r] and  |T135060:0|t[|cRXP_LOOT_Pauldrons of Elements|r] to turn in this quest << Shaman
     >>You will need |T132539:0|t[|cRXP_LOOT_Dreadmist Sandals|r], |T134588:0|t[|cRXP_LOOT_Dreadmist Leggings|r] and |T133732:0|t[|cRXP_LOOT_Dreadmist Mantle|r] to turn in this quest << Warlock
     >>You will need |T132584:0|t[|cRXP_LOOT_Boots of Valor|r], |T134584:0|t[|cRXP_LOOT_Legplates of Valor|r] and |T135061:0|t[|cRXP_LOOT_Spaulders of Valor|r] to turn in this quest << Warrior
-    .collect 16670,1,8957,1 << Horde Shaman --Boots of Elements (x1)
-    .collect 16668,1,8957,1 << Horde Shaman --Kilt of Elements (x1)
-    .collect 16669,1,8957,1 << Horde Shaman --Pauldrons of Elements (x1)
-    .collect 16715,1,9016,1 << Horde Druid --Wildheart Boots (x1)
-    .collect 16719,1,9016,1 << Horde Druid --Wildheart Kilt (x1)
-    .collect 16718,1,9016,1 << Horde Druid --Wildheart Spaulders (x1)
-    .collect 16675,1,9017,1 << Horde Hunter --Beaststalker's Boots (x1)
-    .collect 16678,1,9017,1 << Horde Hunter --Beaststalker's Pants (x1)
-    .collect 16679,1,9017,1 << Horde Hunter --Beaststalker's Mantle (x1)
-    .collect 16682,1,9018,1 << Horde Mage --Magister's Boots (x1)
-    .collect 16687,1,9018,1 << Horde Mage --Magister's Leggings (x1)
-    .collect 16689,1,9018,1 << Horde Mage --Magister's Mantle (x1)
-    .collect 16691,1,9019,1 << Horde Priest --Devout Sandals (x1)
-    .collect 16694,1,9019,1 << Horde Priest --Devout Skirt (x1)
-    .collect 16695,1,9019,1 << Horde Priest --Devout Mantle (x1)
-    .collect 16711,1,9020,1 << Horde Rogue --Shadowcraft Boots (x1)
-    .collect 16709,1,9020,1 << Horde Rogue --Shadowcraft Pants (x1)
-    .collect 16708,1,9020,1 << Horde Rogue --Shadowcraft Spaulders (x1)
-    .collect 16704,1,9021,1 << Horde Warlock --Dreadmist Sandals (x1)
-    .collect 16699,1,9021,1 << Horde Warlock --Dreadmist Leggings (x1)
-    .collect 16701,1,9021,1 << Horde Warlock --Dreadmist Mantle (x1)
-    .collect 16734,1,9022,1 << Horde Warrior --Boots of Valor (x1)
-    .collect 16732,1,9022,1 << Horde Warrior --Legplates of Valor (x1)
-    .collect 16733,1,9022,1 << Horde Warrior --Spaulders of Valor (x1)
-    .turnin 8957 >>Turn in Anthion's Parting Words << Shaman
-    .turnin 9016 >>Turn in Anthion's Parting Words << Druid
-    .turnin 9017 >>Turn in Anthion's Parting Words << Hunter
-    .turnin 9018 >>Turn in Anthion's Parting Words << Mage
-    .turnin 9019 >>Turn in Anthion's Parting Words << Priest
-    .turnin 9020 >>Turn in Anthion's Parting Words << Rogue
-    .turnin 9021 >>Turn in Anthion's Parting Words << Warlock
-    .turnin 9022 >>Turn in Anthion's Parting Words << Warrior
+    >>You will need |T132584:0|t[|cRXP_LOOT_Lightforge Boots|r], |T134584:0|t[|cRXP_LOOT_Lightforge Legplates|r] and |T135041:0|t[|cRXP_LOOT_Lightforge Spaulders|r] to turn in this quest << Paladin
+    .collect 16670,1,84192,1 << Horde Shaman --Boots of Elements (x1)
+    .collect 16668,1,84192,1 << Horde Shaman --Kilt of Elements (x1)
+    .collect 16669,1,84192,1 << Horde Shaman --Pauldrons of Elements (x1)
+    .collect 16715,1,84187,1 << Horde Druid --Wildheart Boots (x1)
+    .collect 16719,1,84187,1 << Horde Druid --Wildheart Kilt (x1)
+    .collect 16718,1,84187,1 << Horde Druid --Wildheart Spaulders (x1)
+    .collect 16675,1,84188,1 << Horde Hunter --Beaststalker's Boots (x1)
+    .collect 16678,1,84188,1 << Horde Hunter --Beaststalker's Pants (x1)
+    .collect 16679,1,84188,1 << Horde Hunter --Beaststalker's Mantle (x1)
+    .collect 16682,1,84189,1 << Horde Mage --Magister's Boots (x1)
+    .collect 16687,1,84189,1 << Horde Mage --Magister's Leggings (x1)
+    .collect 16689,1,84189,1 << Horde Mage --Magister's Mantle (x1)
+    .collect 16691,1,84190,1 << Horde Priest --Devout Sandals (x1)
+    .collect 16694,1,84190,1 << Horde Priest --Devout Skirt (x1)
+    .collect 16695,1,84190,1 << Horde Priest --Devout Mantle (x1)
+    .collect 16711,1,84191,1 << Horde Rogue --Shadowcraft Boots (x1)
+    .collect 16709,1,84191,1 << Horde Rogue --Shadowcraft Pants (x1)
+    .collect 16708,1,84191,1 << Horde Rogue --Shadowcraft Spaulders (x1)
+    .collect 16704,1,84193,1 << Horde Warlock --Dreadmist Sandals (x1)
+    .collect 16699,1,84193,1 << Horde Warlock --Dreadmist Leggings (x1)
+    .collect 16701,1,84193,1 << Horde Warlock --Dreadmist Mantle (x1)
+    .collect 16734,1,84194,1 << Horde Warrior --Boots of Valor (x1)
+    .collect 16732,1,84194,1 << Horde Warrior --Legplates of Valor (x1)
+    .collect 16733,1,84194,1 << Horde Warrior --Spaulders of Valor (x1)
+    .collect 16725,1,97413,1 << Horde Paladin --Lightforge Boots (x1)
+    .collect 16728,1,97413,1 << Horde Paladin --Lightforge Legplates (x1)
+    .collect 16729,1,97413,1 << Horde Paladin --Lightforge Spaulders (x1)
+    .turnin 84192 >>Turn in Anthion's Parting Words << Shaman
+    .turnin 84187 >>Turn in Anthion's Parting Words << Druid
+    .turnin 84188 >>Turn in Anthion's Parting Words << Hunter
+    .turnin 84189 >>Turn in Anthion's Parting Words << Mage
+    .turnin 84190 >>Turn in Anthion's Parting Words << Priest
+    .turnin 84191 >>Turn in Anthion's Parting Words << Rogue
+    .turnin 84193 >>Turn in Anthion's Parting Words << Warlock
+    .turnin 84194 >>Turn in Anthion's Parting Words << Warrior
+    .turnin 97413 >>Turn in Anthion's Parting Words << Paladin
     .accept 8960 >>Accept Bodley's Unfortunate Fate
     .target Mokvar
 
@@ -1172,22 +1220,24 @@ RXPGuides.RegisterGuide([[
 step
     #optional
     +|cRXP_WARN_You must complete Part 3: Pants, Shoulders & Boots before starting this part of the guide|r
-    .isQuestAvailable 8951 << Alliance Druid
-    .isQuestAvailable 8952 << Alliance Hunter
-    .isQuestAvailable 8953 << Alliance Mage
-    .isQuestAvailable 8954 << Alliance Paladin
-    .isQuestAvailable 8955 << Alliance Priest
-    .isQuestAvailable 8956 << Alliance Rogue
-    .isQuestAvailable 8958 << Alliance Warlock
-    .isQuestAvailable 8959 << Alliance Warrior
-    .isQuestAvailable 8957 << Horde Shaman
-    .isQuestAvailable 9016 << Horde Druid
-    .isQuestAvailable 9017 << Horde Hunter
-    .isQuestAvailable 9018 << Horde Mage
-    .isQuestAvailable 9019 << Horde Priest
-    .isQuestAvailable 9020 << Horde Rogue
-    .isQuestAvailable 9021 << Horde Warlock
-    .isQuestAvailable 9022 << Horde Warrior
+    .isQuestAvailable 84179 << Alliance Druid
+    .isQuestAvailable 84180 << Alliance Hunter
+    .isQuestAvailable 84181 << Alliance Mage
+    .isQuestAvailable 84182 << Alliance Paladin
+    .isQuestAvailable 84183 << Alliance Priest
+    .isQuestAvailable 84184 << Alliance Rogue
+    .isQuestAvailable 84185 << Alliance Warlock
+    .isQuestAvailable 84186 << Alliance Warrior
+    .isQuestAvailable 97449 << Alliance Shaman
+    .isQuestAvailable 84192 << Horde Shaman
+    .isQuestAvailable 84187 << Horde Druid
+    .isQuestAvailable 84188 << Horde Hunter
+    .isQuestAvailable 84189 << Horde Mage
+    .isQuestAvailable 84190 << Horde Priest
+    .isQuestAvailable 84191 << Horde Rogue
+    .isQuestAvailable 84193 << Horde Warlock
+    .isQuestAvailable 84194 << Horde Warrior
+    .isQuestAvailable 97413 << Horde Paladin
 step
     >>Obtain the |T133129:0|t[|cRXP_LOOT_Wildheart Cowl|r]. This gets dropped by |cRXP_ENEMY_Darkmaster Gandling|r in |cFFfa9602Scholomance|r << Druid
     >>Obtain the |T133126:0|t[|cRXP_LOOT_Beaststalker's Cap|r]. This gets dropped by |cRXP_ENEMY_Darkmaster Gandling|r in |cFFfa9602Scholomance|r << Hunter
@@ -1199,22 +1249,24 @@ step
     >>Obtain the |T133070:0|t[|cRXP_LOOT_Helm of Valor|r]. This gets dropped by |cRXP_ENEMY_Darkmaster Gandling|r in |cFFfa9602Scholomance|r << Warrior
     >>Obtain the |T132768:0|t[|cRXP_LOOT_Magister's Crown|r]. This gets dropped by |cRXP_ENEMY_Darkmaster Gandling|r in |cFFfa9602Scholomance|r << Mage
     >>|cRXP_WARN_Alternatively buy them from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
-    .collect 16727,1,9002,1 << Alliance Paladin --Lightforge Helm (x1)
-    .collect 16720,1,8999,1 << Alliance Druid --Wildheart Cowl (x1)
-    .collect 16677,1,9000,1 << Alliance Hunter --Beaststalker's Cap (x1)
-    .collect 16693,1,9003,1 << Alliance Priest --Devout Crown (x1)
-    .collect 16707,1,9004,1 << Alliance Rogue --Shadowcraft Cap (x1)
-    .collect 16698,1,9005,1 << Alliance Warlock --Dreadmist Mask (x1)
-    .collect 16731,1,9006,1 << Alliance Warrior --Helm of Valor (x1)
-    .collect 16686,1,9001,1 << Alliance Mage --Magister's Crown (x1)
-    .collect 16720,1,9007,1 << Horde Druid --Wildheart Cowl (x1)
-    .collect 16677,1,9008,1 << Horde Hunter --Beaststalker's Cap (x1)
-    .collect 16693,1,9009,1 << Horde Priest --Devout Crown (x1)
-    .collect 16707,1,9010,1 << Horde Rogue --Shadowcraft Cap (x1)
-    .collect 16667,1,9011,1 << Horde Shaman --Coif of Elements (x1)
-    .collect 16698,1,9012,1 << Horde Warlock --Dreadmist Mask (x1)
-    .collect 16731,1,9013,1 << Horde Warrior --Helm of Valor (x1)
-    .collect 16686,1,9014,1 << Horde Mage --Magister's Crown (x1)
+    .collect 16727,1,84198,1 << Alliance Paladin --Lightforge Helm (x1)
+    .collect 16720,1,84195,1 << Alliance Druid --Wildheart Cowl (x1)
+    .collect 16677,1,84196,1 << Alliance Hunter --Beaststalker's Cap (x1)
+    .collect 16693,1,84199,1 << Alliance Priest --Devout Crown (x1)
+    .collect 16707,1,84200,1 << Alliance Rogue --Shadowcraft Cap (x1)
+    .collect 16698,1,84201,1 << Alliance Warlock --Dreadmist Mask (x1)
+    .collect 16731,1,84202,1 << Alliance Warrior --Helm of Valor (x1)
+    .collect 16686,1,84197,1 << Alliance Mage --Magister's Crown (x1)
+    .collect 16667,1,97450,1 << Alliance Shaman --Coif of Elements (x1)
+    .collect 16720,1,84203,1 << Horde Druid --Wildheart Cowl (x1)
+    .collect 16677,1,84204,1 << Horde Hunter --Beaststalker's Cap (x1)
+    .collect 16693,1,84206,1 << Horde Priest --Devout Crown (x1)
+    .collect 16707,1,84207,1 << Horde Rogue --Shadowcraft Cap (x1)
+    .collect 16667,1,84208,1 << Horde Shaman --Coif of Elements (x1)
+    .collect 16698,1,84209,1 << Horde Warlock --Dreadmist Mask (x1)
+    .collect 16731,1,84210,1 << Horde Warrior --Helm of Valor (x1)
+    .collect 16686,1,84205,1 << Horde Mage --Magister's Crown (x1)
+    .collect 16727,1,97414,1 << Horde Paladin --Lightforge Helm (x1)
     .equip 1,16727 << Paladin
     .equip 1,16720 << Druid
     .equip 1,16677 << Hunter
@@ -1235,22 +1287,24 @@ step
     >>Obtain the |T132738:0|t[|cRXP_LOOT_Breastplate of Valor|r]. This gets dropped by |cRXP_ENEMY_General Drakkisath|r in |cFFfa9602Upper Blackrock Spire|r << Warrior
     >>Obtain the |T132666:0|t[|cRXP_LOOT_Magister's Robes|r]. This gets dropped by |cRXP_ENEMY_General Drakkisath|r in |cFFfa9602Upper Blackrock Spire|r << Mage
     >>|cRXP_WARN_Alternatively buy them from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
-    .collect 16726,1,9002,1 << Alliance Paladin --Lightforge Breastplate (x1)
-    .collect 16706,1,8999,1 << Alliance Druid --Wildheart Vest (x1)
-    .collect 16674,1,9000,1 << Alliance Hunter --Beaststalker's Tunic (x1)
-    .collect 16690,1,9003,1 << Alliance Priest --Devout Robe (x1)
-    .collect 16721,1,9004,1 << Alliance Rogue --Shadowcraft Tunic (x1)
-    .collect 16700,1,9005,1 << Alliance Warlock --Dreadmist Robe (x1)
-    .collect 16730,1,9006,1 << Alliance Warrior --Breastplate of Valor (x1)
-    .collect 16688,1,9001,1 << Alliance Mage --Magister's Robes (x1)
-    .collect 16706,1,9007,1 << Horde Druid --Wildheart Vest (x1)
-    .collect 16674,1,9008,1 << Horde Hunter --Beaststalker's Tunic (x1)
-    .collect 16690,1,9009,1 << Horde Priest --Devout Robe (x1)
-    .collect 16721,1,9010,1 << Horde Rogue --Shadowcraft Tunic (x1)
-    .collect 16666,1,9011,1 << Horde Shaman --Vest of Elements (x1)
-    .collect 16700,1,9012,1 << Horde Warlock --Dreadmist Robe (x1)
-    .collect 16730,1,9013,1 << Horde Warrior --Breastplate of Valor (x1)
-    .collect 16688,1,9014,1 << Horde Mage --Magister's Robes (x1)
+    .collect 16726,1,84198,1 << Alliance Paladin --Lightforge Breastplate (x1)
+    .collect 16706,1,84195,1 << Alliance Druid --Wildheart Vest (x1)
+    .collect 16674,1,84196,1 << Alliance Hunter --Beaststalker's Tunic (x1)
+    .collect 16690,1,84199,1 << Alliance Priest --Devout Robe (x1)
+    .collect 16721,1,84200,1 << Alliance Rogue --Shadowcraft Tunic (x1)
+    .collect 16700,1,84201,1 << Alliance Warlock --Dreadmist Robe (x1)
+    .collect 16730,1,84202,1 << Alliance Warrior --Breastplate of Valor (x1)
+    .collect 16688,1,84197,1 << Alliance Mage --Magister's Robes (x1)
+    .collect 16666,1,97450,1 << Alliance Shaman --Vest of Elements (x1)
+    .collect 16706,1,84203,1 << Horde Druid --Wildheart Vest (x1)
+    .collect 16674,1,84204,1 << Horde Hunter --Beaststalker's Tunic (x1)
+    .collect 16690,1,84206,1 << Horde Priest --Devout Robe (x1)
+    .collect 16721,1,84207,1 << Horde Rogue --Shadowcraft Tunic (x1)
+    .collect 16666,1,84208,1 << Horde Shaman --Vest of Elements (x1)
+    .collect 16700,1,84209,1 << Horde Warlock --Dreadmist Robe (x1)
+    .collect 16730,1,84210,1 << Horde Warrior --Breastplate of Valor (x1)
+    .collect 16688,1,84205,1 << Horde Mage --Magister's Robes (x1)
+    .collect 16726,1,97414,1 << Horde Paladin --Lightforge Breastplate (x1)
     .equip 5,16726 << Paladin
     .equip 5,16706 << Druid
     .equip 5,16674 << Hunter
@@ -1335,9 +1389,20 @@ step
     .complete 8961,1 --Incendicite of Incendius (x1)
     .mob Lord Incendius
 step
+    #completewith next
+    .zone Burning Steppes >>Travel to |cFFfa9602Burning Steppes|r
+step
+    .goto 1428/0,-2426.500,-8329.200,30,0
+    .goto 1428/0,-2392.500,-8377.000
+    >>Click the |cRXP_PICK_Forgotten Brazier|r in the cave
+    >>Kill |cRXP_ENEMY_Executor Asharell|r (62 elite) as he spawns. Loot him for the |cRXP_LOOT_Ash of Asharell|r
+    >>|cRXP_WARN_It is recommended to do this in a group of at least 3 players|r
+    .complete 8961,3 --Ash of Asharell (x1)
+    .mob Executor Asharell
+step << skip
     #completewith DukeofCynders
     .zone Silithus >>Travel to |cFFfa9602Silithus|r
-step
+step << skip
     #loop
     .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
     .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
@@ -1359,23 +1424,23 @@ step
     .mob Twilight Overlord
     .mob Twilight Flamereaver
     .mob Twilight Master
-step
+step << skip
     .reputation 609,friendly >>Get a friendly reputation with the Cenarion Circle
     >>|cRXP_WARN_Grind |cRXP_ENEMY_Twilight|r mobs or complete Cenarion Circle quests in Silithus to obtain reputation|r
-step
+step << skip
     .goto 1451/1,843.90,-6838.02--c:Silithus,48.62,37.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Huum Wildmane|r
     .accept 8331 >>Accept Aurel Goldleaf
     .target Huum Wildmane
     .itemcount 20422,<1
-step
+step << skip
     .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aurel Goldleaf|r
     .turnin 8331 >>Turn in Aurel Goldleaf
     .accept 8332 >>Accept Dukes of the Council
     .target Aurel Goldleaf
     .itemcount 20422,<1
-step
+step << skip
     .goto 1451/1,1203.03,-7036.63--c:Silithus,38.31,46.42
     .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
     .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
@@ -1389,19 +1454,19 @@ step
     .mob Crimson Templar
     .mob Hoary Templar
     .mob Azure Templar
-step
+step << skip
     .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aurel Goldleaf|r
     .turnin 8332 >>Turn in Dukes of the Council
     .target Aurel Goldleaf
     .itemcount 20513,3
-step
+step << skip
     .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aurel Goldleaf|r
     .turnin 8333 >>Turn in Medallion of Station
     .target Aurel Goldleaf
     .itemcount 20513,3
-step
+step << skip
     #label DukeofCynders
     .goto 1451/1,1225.33,-6999.23--c:Silithus,37.67,44.81
     .goto 1451/1,1225.33,-6999.23,0--c:Silithus,37.67,44.81
@@ -2184,14 +2249,15 @@ step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     .turnin 8997 >>Turn in Back to the Beginning
-    .accept 8999 >>Accept Saving the Best for Last << Druid
-    .accept 9000 >>Accept Saving the Best for Last << Hunter
-    .accept 9001 >>Accept Saving the Best for Last << Mage
-    .accept 9002 >>Accept Saving the Best for Last << Paladin
-    .accept 9003 >>Accept Saving the Best for Last << Priest
-    .accept 9004 >>Accept Saving the Best for Last << Rogue
-    .accept 9005 >>Accept Saving the Best for Last << Warlock
-    .accept 9006 >>Accept Saving the Best for Last << Warrior
+    .accept 84195 >>Accept Saving the Best for Last << Druid
+    .accept 84196 >>Accept Saving the Best for Last << Hunter
+    .accept 84197 >>Accept Saving the Best for Last << Mage
+    .accept 84198 >>Accept Saving the Best for Last << Paladin
+    .accept 84199 >>Accept Saving the Best for Last << Priest
+    .accept 84200 >>Accept Saving the Best for Last << Rogue
+    .accept 84201 >>Accept Saving the Best for Last << Warlock
+    .accept 84202 >>Accept Saving the Best for Last << Warrior
+    .accept 97450 >>Accept Saving the Best for Last << Shaman
     .target Deliana
 step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
@@ -2204,30 +2270,34 @@ step << Alliance
     >>You will need |T133143:0|t[|cRXP_LOOT_Shadowcraft Cap|r] and |T132722:0|t[|cRXP_LOOT_Shadowcraft Tunic|r] to turn in this quest << Rogue
     >>You will need |T133131:0|t[|cRXP_LOOT_Dreadmist Mask|r] and |T132690:0|t[|cRXP_LOOT_Dreadmist Robe|r] to turn in this quest << Warlock
     >>You will need |T133070:0|t[|cRXP_LOOT_Helm of Valor|r] and |T132738:0|t[|cRXP_LOOT_Breastplate of Valor|r] to turn in this quest << Warrior
-    .collect 16720,1,8999,1 << Alliance Druid --Wildheart Cowl (x1)
-    .collect 16677,1,9000,1 << Alliance Hunter --Beaststalker's Cap (x1)
-    .collect 16686,1,9001,1 << Alliance Mage --Magister's Crown (x1)
-    .collect 16727,1,9002,1 << Alliance Paladin --Lightforge Helm (x1)
-    .collect 16693,1,9003,1 << Alliance Priest --Devout Crown (x1)
-    .collect 16707,1,9004,1 << Alliance Rogue --Shadowcraft Cap (x1)
-    .collect 16698,1,9005,1 << Alliance Warlock --Dreadmist Mask (x1)
-    .collect 16731,1,9006,1 << Alliance Warrior --Helm of Valor (x1)
-    .collect 16726,1,9002,1 << Alliance Paladin --Lightforge Breastplate (x1)
-    .collect 16688,1,9001,1 << Alliance Mage --Magister's Robes (x1)
-    .collect 16706,1,8999,1 << Alliance Druid --Wildheart Vest (x1)
-    .collect 16674,1,9000,1 << Alliance Hunter --Beaststalker's Tunic (x1)
-    .collect 16690,1,9003,1 << Alliance Priest --Devout Robe (x1)
-    .collect 16721,1,9004,1 << Alliance Rogue --Shadowcraft Tunic (x1)
-    .collect 16700,1,9005,1 << Alliance Warlock --Dreadmist Robe (x1)
-    .collect 16730,1,9006,1 << Alliance Warrior --Breastplate of Valor (x1)
-    .turnin 8999 >>Turn in Saving the Best for Last << Druid
-    .turnin 9000 >>Turn in Saving the Best for Last << Hunter
-    .turnin 9001 >>Turn in Saving the Best for Last << Mage
-    .turnin 9002 >>Turn in Saving the Best for Last << Paladin
-    .turnin 9003 >>Turn in Saving the Best for Last << Priest
-    .turnin 9004 >>Turn in Saving the Best for Last << Rogue
-    .turnin 9005 >>Turn in Saving the Best for Last << Warlock
-    .turnin 9006 >>Turn in Saving the Best for Last << Warrior
+    >>You will need |T133072:0|t[|cRXP_LOOT_Coif of Elements|r] and |T132633:0|t[|cRXP_LOOT_Vest of Elements|r] to turn in this quest << Shaman
+    .collect 16720,1,84195,1 << Alliance Druid --Wildheart Cowl (x1)
+    .collect 16677,1,84196,1 << Alliance Hunter --Beaststalker's Cap (x1)
+    .collect 16686,1,84197,1 << Alliance Mage --Magister's Crown (x1)
+    .collect 16727,1,84198,1 << Alliance Paladin --Lightforge Helm (x1)
+    .collect 16693,1,84199,1 << Alliance Priest --Devout Crown (x1)
+    .collect 16707,1,84200,1 << Alliance Rogue --Shadowcraft Cap (x1)
+    .collect 16698,1,84201,1 << Alliance Warlock --Dreadmist Mask (x1)
+    .collect 16731,1,84202,1 << Alliance Warrior --Helm of Valor (x1)
+    .collect 16726,1,84198,1 << Alliance Paladin --Lightforge Breastplate (x1)
+    .collect 16688,1,84197,1 << Alliance Mage --Magister's Robes (x1)
+    .collect 16706,1,84195,1 << Alliance Druid --Wildheart Vest (x1)
+    .collect 16674,1,84196,1 << Alliance Hunter --Beaststalker's Tunic (x1)
+    .collect 16690,1,84199,1 << Alliance Priest --Devout Robe (x1)
+    .collect 16721,1,84200,1 << Alliance Rogue --Shadowcraft Tunic (x1)
+    .collect 16700,1,84201,1 << Alliance Warlock --Dreadmist Robe (x1)
+    .collect 16730,1,84202,1 << Alliance Warrior --Breastplate of Valor (x1)
+    .collect 16667,1,97450,1 << Alliance Shaman --Coif of Elements (x1)
+    .collect 16666,1,97450,1 << Alliance Shaman --Vest of Elements (x1)
+    .turnin 84195 >>Turn in Saving the Best for Last << Druid
+    .turnin 84196 >>Turn in Saving the Best for Last << Hunter
+    .turnin 84197 >>Turn in Saving the Best for Last << Mage
+    .turnin 84198 >>Turn in Saving the Best for Last << Paladin
+    .turnin 84199 >>Turn in Saving the Best for Last << Priest
+    .turnin 84200 >>Turn in Saving the Best for Last << Rogue
+    .turnin 84201 >>Turn in Saving the Best for Last << Warlock
+    .turnin 84202 >>Turn in Saving the Best for Last << Warrior
+    .turnin 97450 >>Turn in Saving the Best for Last << Shaman
     .target Deliana
 step << Horde
     #completewith next
@@ -2236,14 +2306,15 @@ step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     .turnin 8998 >>Turn in Back to the Beginning
-    .accept 9007 >>Accept Saving the Best for Last << Druid
-    .accept 9008 >>Accept Saving the Best for Last << Hunter
-    .accept 9009 >>Accept Saving the Best for Last << Priest
-    .accept 9010 >>Accept Saving the Best for Last << Rogue
-    .accept 9011 >>Accept Saving the Best for Last << Shaman
-    .accept 9012 >>Accept Saving the Best for Last << Warlock
-    .accept 9013 >>Accept Saving the Best for Last << Warrior
-    .accept 9014 >>Accept Saving the Best for Last << Mage
+    .accept 84203 >>Accept Saving the Best for Last << Druid
+    .accept 84204 >>Accept Saving the Best for Last << Hunter
+    .accept 84206 >>Accept Saving the Best for Last << Priest
+    .accept 84207 >>Accept Saving the Best for Last << Rogue
+    .accept 84208 >>Accept Saving the Best for Last << Shaman
+    .accept 84209 >>Accept Saving the Best for Last << Warlock
+    .accept 84210 >>Accept Saving the Best for Last << Warrior
+    .accept 84205 >>Accept Saving the Best for Last << Mage
+    .accept 97414 >>Accept Saving the Best for Last << Paladin
     .target Mokvar
 step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
@@ -2256,30 +2327,34 @@ step << Horde
     >>You will need |T133072:0|t[|cRXP_LOOT_Coif of Elements|r] and |T132633:0|t[|cRXP_LOOT_Vest of Elements|r] to turn in this quest << Shaman
     >>You will need |T133131:0|t[|cRXP_LOOT_Dreadmist Mask|r] and |T132690:0|t[|cRXP_LOOT_Dreadmist Robe|r] to turn in this quest << Warlock
     >>You will need |T133070:0|t[|cRXP_LOOT_Helm of Valor|r] and |T132738:0|t[|cRXP_LOOT_Breastplate of Valor|r] to turn in this quest << Warrior
-    .collect 16720,1,9007,1 << Horde Druid --Wildheart Cowl (x1)
-    .collect 16677,1,9008,1 << Horde Hunter --Beaststalker's Cap (x1)
-    .collect 16693,1,9009,1 << Horde Priest --Devout Crown (x1)
-    .collect 16707,1,9010,1 << Horde Rogue --Shadowcraft Cap (x1)
-    .collect 16667,1,9011,1 << Horde Shaman --Coif of Elements (x1)
-    .collect 16698,1,9012,1 << Horde Warlock --Dreadmist Mask (x1)
-    .collect 16731,1,9013,1 << Horde Warrior --Helm of Valor (x1)
-    .collect 16686,1,9014,1 << Horde Mage --Magister's Crown (x1)
-    .collect 16706,1,9007,1 << Horde Druid --Wildheart Vest (x1)
-    .collect 16674,1,9008,1 << Horde Hunter --Beaststalker's Tunic (x1)
-    .collect 16690,1,9009,1 << Horde Priest --Devout Robe (x1)
-    .collect 16721,1,9010,1 << Horde Rogue --Shadowcraft Tunic (x1)
-    .collect 16666,1,9011,1 << Horde Shaman --Vest of Elements (x1)
-    .collect 16700,1,9012,1 << Horde Warlock --Dreadmist Robe (x1)
-    .collect 16730,1,9013,1 << Horde Warrior --Breastplate of Valor (x1)
-    .collect 16688,1,9014,1 << Horde Mage --Magister's Robes (x1)
-    .turnin 9007 >>Turn in Saving the Best for Last << Druid
-    .turnin 9008 >>Turn in Saving the Best for Last << Hunter
-    .turnin 9009 >>Turn in Saving the Best for Last << Priest
-    .turnin 9010 >>Turn in Saving the Best for Last << Rogue
-    .turnin 9011 >>Turn in Saving the Best for Last << Shaman
-    .turnin 9012 >>Turn in Saving the Best for Last << Warlock
-    .turnin 9013 >>Turn in Saving the Best for Last << Warrior
-    .turnin 9014 >>Turn in Saving the Best for Last << Mage
+    >>You will need |T133076:0|t[|cRXP_LOOT_Lightforge Helm|r] and |T132738:0|t[|cRXP_LOOT_Lightforge Breastplate|r] to turn in this quest << Paladin
+    .collect 16720,1,84203,1 << Horde Druid --Wildheart Cowl (x1)
+    .collect 16677,1,84204,1 << Horde Hunter --Beaststalker's Cap (x1)
+    .collect 16693,1,84206,1 << Horde Priest --Devout Crown (x1)
+    .collect 16707,1,84207,1 << Horde Rogue --Shadowcraft Cap (x1)
+    .collect 16667,1,84208,1 << Horde Shaman --Coif of Elements (x1)
+    .collect 16698,1,84209,1 << Horde Warlock --Dreadmist Mask (x1)
+    .collect 16731,1,84210,1 << Horde Warrior --Helm of Valor (x1)
+    .collect 16686,1,84205,1 << Horde Mage --Magister's Crown (x1)
+    .collect 16706,1,84203,1 << Horde Druid --Wildheart Vest (x1)
+    .collect 16674,1,84204,1 << Horde Hunter --Beaststalker's Tunic (x1)
+    .collect 16690,1,84206,1 << Horde Priest --Devout Robe (x1)
+    .collect 16721,1,84207,1 << Horde Rogue --Shadowcraft Tunic (x1)
+    .collect 16666,1,84208,1 << Horde Shaman --Vest of Elements (x1)
+    .collect 16700,1,84209,1 << Horde Warlock --Dreadmist Robe (x1)
+    .collect 16730,1,84210,1 << Horde Warrior --Breastplate of Valor (x1)
+    .collect 16688,1,84205,1 << Horde Mage --Magister's Robes (x1)
+    .collect 16727,1,97414,1 << Horde Paladin --Lightforge Helm (x1)
+    .collect 16726,1,97414,1 << Horde Paladin --Lightforge Breastplate (x1)
+    .turnin 84203 >>Turn in Saving the Best for Last << Druid
+    .turnin 84204 >>Turn in Saving the Best for Last << Hunter
+    .turnin 84206 >>Turn in Saving the Best for Last << Priest
+    .turnin 84207 >>Turn in Saving the Best for Last << Rogue
+    .turnin 84208 >>Turn in Saving the Best for Last << Shaman
+    .turnin 84209 >>Turn in Saving the Best for Last << Warlock
+    .turnin 84210 >>Turn in Saving the Best for Last << Warrior
+    .turnin 84205 >>Turn in Saving the Best for Last << Mage
+    .turnin 97414 >>Turn in Saving the Best for Last << Paladin
     .target Mokvar
 
 ]])
