@@ -1932,20 +1932,10 @@ function addon:LoadGuide(guide, OnLoad)
     RXPCData.currentGuideName = guide.name
     RXPCData.currentGuideGroup = guide.group
 
-    if useV2GuideWindow and addon.v2:IsEnabled() then
+    if useV2GuideWindow then
         local guideWindow = addon.v2:GetGuideWindow()
-
-        if guideWindow then
-            local guideName = addon.GetGuideName(guide) or ""
-            local title = guide.title or guide.subgroup or guideName
-
-            guideWindow.title:SetText(title)
-            guideWindow.subtitle:SetText(not guide.title and guide.subgroup and guideName or "")
-            guideWindow:UpdateResizeBounds(guideWindow.guideSteps.frame:IsShown(), false)
-        end
-    end
-
-    if not useV2GuideWindow then
+        if guideWindow then guideWindow:SetTitle(guide) end
+    else
         local guidename = guide.title or addon.GetGuideName(guide)
 
         if guide.subgroup and not guide.title then

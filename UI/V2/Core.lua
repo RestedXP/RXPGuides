@@ -1709,15 +1709,15 @@ function addon.v2:BuildGuideStepsSnapshot(includeRows)
     -- Translate the mutable legacy guide state into rows consumed by the V2 guide window.
     local guide = addon.currentGuide
     local profile = addon.settings and addon.settings.profile
-    local currentStep = addon.GetGuideProgress()
     local rows = {}
 
-    if not profile then return {title = "", subtitle = "", rows = rows} end
+    if not profile then return {rows = rows} end
 
     if not guide or guide.empty then
-        return {title = L("Welcome to RestedXP"), subtitle = L("Select a guide:"), rows = rows, empty = true}
+        return {rows = rows, empty = true}
     end
 
+    local currentStep = addon.GetGuideProgress()
     local activeStepIndex, step, hidden, complete, text, rawtext
 
     local level = addon.player.level
@@ -1773,15 +1773,7 @@ function addon.v2:BuildGuideStepsSnapshot(includeRows)
         end
     end
 
-    local guideName = addon.GetGuideName(guide) or ""
-    local title = guide.title or guide.subgroup or guideName
-    local subtitle = not guide.title and guide.subgroup and guideName or ""
-
-    return {
-        title = title,
-        subtitle = subtitle,
-        rows = rows
-    }
+    return {rows = rows}
 end
 
 function addon.ui.v2:RegisterRXPV2GuideStepsItem()
@@ -2053,8 +2045,6 @@ function addon.ui.v2:RegisterRXPV2GuideSteps()
     AceGUI:RegisterWidgetType(Type, Constructor, Version)
 end
 
-local guideWindowDefaultWidth, guideWindowDefaultHeight = 265, 270
-
 local function GetGuideWindowHeaderBackgroundColor(theme)
     local color = theme.version == 1 and theme.backgroundColors.common or theme.backgroundColors.guideName
 
@@ -2130,8 +2120,7 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
                     frame:SetHeight(this:GetShellHeight())
                 end
             elseif this.guideSteps.frame:IsShown() or not addon.settings:IsStepListShown() then
-                this.guideHeight = frame:GetHeight()
-                addon.settings.profile.v2GuideWindowExpandedHeight = this.guideHeight
+                addon.settings.profile.v2GuideWindowExpandedHeight = frame:GetHeight()
 
                 if not addon.settings:IsStepListShown() then addon.settings:SetStepListShown(true) end
             end
@@ -2154,95 +2143,6 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
                        scrollbar.ScrollDownButton:GetHeight() + scrollbar.ThumbTexture:GetHeight()
         end,
 
-        ["GetMinimumWidth"] = function(this)
-            local textWidth = max(this.title:GetStringWidth() or 0, this.subtitle:GetStringWidth() or 0)
-
-            if textWidth <= 0 then return guideWindowDefaultWidth end
-
-            return max(guideWindowDefaultWidth, ceil(textWidth + 121))
-        end,
-
-        ["UpdateHeaderHeight"] = function(this)
-            local headerHeight = this.snapshotEmpty and 34 or 36
-
-            this.upperFrame:SetHeight(headerHeight)
-            this.header:SetHeight(headerHeight - 2)
-
-            this.guideStepsFrame:ClearAllPoints()
-            this.guideStepsFrame:SetPoint("TOPLEFT", this.upperFrame, "TOPLEFT", 0, -headerHeight)
-            this.guideStepsFrame:SetPoint("BOTTOMRIGHT", this.frame, "BOTTOMRIGHT", 0, 0)
-        end,
-
-        ["UpdateFrameLayout"] = function(this)
-            this:UpdateHeaderHeight()
-            this.header:ClearAllPoints()
-            this.header:SetPoint("TOPLEFT", this.upperFrame, "TOPLEFT", 1, -1)
-            this.header:SetPoint("TOPRIGHT", this.upperFrame, "TOPRIGHT", -1, -1)
-            this.header:SetHeight(this.upperFrame:GetHeight() - 2)
-            this.guideNameFrame:ClearAllPoints()
-            this.guideNameFrame:SetPoint("TOPLEFT", this.header, "TOPLEFT", 0, 0)
-            this.guideNameFrame:SetPoint("BOTTOMRIGHT", this.header, "BOTTOMRIGHT")
-
-            this.iconLogo:ClearAllPoints()
-            this.iconLogo:SetPoint("LEFT", this.header, "LEFT", 6, 0)
-            this.iconLogo:SetSize(34, 34)
-            this.classIcon:ClearAllPoints()
-            this.classIcon:SetPoint("BOTTOMRIGHT", this.iconLogo, "BOTTOMRIGHT", 2, 1)
-            this.classIcon:SetSize(19, 19)
-
-            this.settingsButton:ClearAllPoints()
-            this.settingsButton:SetPoint("RIGHT", this.guideNameFrame, "RIGHT", -16, 0)
-            this.settingsButton:SetSize(27, 27)
-            this.guideSelectButton:ClearAllPoints()
-            this.guideSelectButton:SetPoint("RIGHT", this.settingsButton, "LEFT", -7, 0)
-            this.guideSelectButton:SetSize(27, 27)
-
-            this.title:ClearAllPoints()
-            this.title:SetPoint("TOPLEFT", this.guideNameFrame, "TOPLEFT", 46, -6)
-            this.title:SetPoint("TOPRIGHT", this.guideSelectButton, "TOPLEFT", -4, -6)
-            this.subtitle:ClearAllPoints()
-            this.subtitle:SetPoint("TOPLEFT", this.title, "BOTTOMLEFT", 0, -2)
-            this.subtitle:SetPoint("TOPRIGHT", this.title, "BOTTOMRIGHT", 0, -2)
-
-            this.guideSteps.frame:ClearAllPoints()
-            this.guideSteps.frame:SetPoint("TOPLEFT", this.guideStepsFrame, "TOPLEFT", 2, -2)
-            this.guideSteps.frame:SetPoint("BOTTOMRIGHT", this.guideStepsFrame, "BOTTOMRIGHT", -2, 16)
-            this.guideSteps.scroll:SetContentTopPadding(4)
-
-            this.footer:ClearAllPoints()
-            this.footer:SetPoint("BOTTOMLEFT", this.guideStepsFrame, "BOTTOMLEFT", 0, 0)
-            this.footer:SetPoint("BOTTOMRIGHT", this.guideStepsFrame, "BOTTOMRIGHT", 0, 0)
-
-            this.banner:ClearAllPoints()
-            this.banner:SetPoint("TOPLEFT", this.header, "TOPLEFT")
-            this.banner:SetPoint("BOTTOMRIGHT", this.header, "BOTTOMRIGHT")
-            this.banner:Show()
-            this.iconLogo:Show()
-            this.classIcon:Show()
-            this.settingsButton:Show()
-            this.guideSelectButton:Show()
-            this.closebutton:SetShown(addon.v2:GetTheme().version ~= 1)
-            addon.ui.v2:SetFrameBottomShadowShown(this.upperFrame, not this.guideStepsFrame:IsShown())
-
-            this:UpdateResizeBounds()
-
-            if this.snapshotEmpty then
-                this.frame:SetHeight(this:GetShellHeight())
-            elseif not this.guideStepsFrame:IsShown() then
-                this.frame:SetHeight(this:GetShellHeight())
-            end
-
-            this:RefreshLayout()
-        end,
-
-        ["UpdateResizeBounds"] = function(this)
-            local minimumWidth = this:GetMinimumWidth()
-
-            addon.SetResizeBounds(this.frame, minimumWidth, this:GetShellHeight())
-
-            if this.frame:GetWidth() < minimumWidth then this.frame:SetWidth(minimumWidth) end
-        end,
-
         ["OnHeightSet"] = function(this, height)
             if not this.guideSteps.resizing or this.snapshotEmpty or not addon.settings:IsStepListShown() then return end
 
@@ -2257,17 +2157,30 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
 
         ["OnRelease"] = function(this) this.frame:Hide() end,
 
+        ["GetTitle"] = function(this) return this.guideName:GetText() end,
+
+        ["SetTitle"] = function(this, guide)
+            local isEmptyGuide = not guide or guide.empty
+            this.guideTooltip:Hide()
+            if isEmptyGuide then
+                local welcome = NORMAL_FONT_COLOR:WrapTextInColorCode(L("Welcome to RestedXP"))
+                this.guideGroup = nil
+                this.guideName:SetText(welcome .. "\n" .. L("Select a guide:"))
+            else
+                this.guideGroup = guide.subgroup or guide.groupdisplayname or guide.group
+                this.guideName:SetText(guide.title or addon.GetGuideName(guide) or "")
+            end
+        end,
+
         ["SetSnapshot"] = function(this, snapshot, scrollToActive)
+            local profile = addon.settings.profile
             local guideStepsShown = this.guideSteps.frame:IsShown()
             local wasEmptyGuide = this.snapshotEmpty == true
             local emptyGuide = snapshot.empty
             local stepListShown = addon.settings:IsStepListShown()
 
-            this.guideHeight = this.guideHeight or addon.settings.profile.v2GuideWindowExpandedHeight or
-                                   guideWindowDefaultHeight
-
-            if wasEmptyGuide and not snapshot.empty and stepListShown then
-                addon.settings.profile.frameHeight = max(addon.settings.profile.frameHeight or 0, addon.height or 35)
+            if wasEmptyGuide and not emptyGuide and stepListShown then
+                profile.frameHeight = max(profile.frameHeight or 0, addon.height or 35)
             end
 
             if stepListShown or emptyGuide then
@@ -2275,42 +2188,35 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
             end
 
             local rowsHeight = this.guideSteps.rowsHeight or 0
-            local hasRows = stepListShown and not snapshot.empty and rowsHeight > 0
-            local empty = not hasRows or not stepListShown
+            local showSteps = stepListShown and not emptyGuide and rowsHeight > 0
 
             this.snapshotEmpty = emptyGuide
-            this:UpdateHeaderHeight()
 
-            if hasRows and this.guideHeight < this:GetMinimumExpandedHeight() then
-                this.guideHeight = guideWindowDefaultHeight
-                addon.settings.profile.v2GuideWindowExpandedHeight = this.guideHeight
+            local expandedHeight = profile.v2GuideWindowExpandedHeight or 270
+            if showSteps and expandedHeight < this:GetMinimumExpandedHeight() then
+                profile.v2GuideWindowExpandedHeight = nil
                 addon.settings:SetStepListShown(false)
                 return
             end
 
-            if emptyGuide then
-                this.frame:SetHeight(this:GetShellHeight())
-            elseif empty then
-                this.frame:SetHeight(this:GetShellHeight())
+            if showSteps then
+                this.frame:SetHeight(expandedHeight)
             else
-                this.frame:SetHeight(this.guideHeight)
+                this.frame:SetHeight(this:GetShellHeight())
             end
 
-            this.title:SetText(snapshot.title)
-            this.subtitle:SetText(snapshot.subtitle)
             this.guideStepsFrame:Show()
-            this.guideSteps.frame:SetShown(not empty)
+            this.guideSteps.frame:SetShown(showSteps)
             this.footer:Show()
             this.sizer:Show()
             addon.ui.v2:SetFrameBottomShadowShown(this.upperFrame, false)
 
-            if guideStepsShown ~= (not empty) then addon:SortTimers() end
+            if guideStepsShown ~= showSteps then addon:SortTimers() end
 
-            this:UpdateResizeBounds()
             this.guideSteps:UpdateScrollbar()
 
-            if not empty then
-                if scrollToActive or not guideStepsShown then this.guideSteps:ScrollToActive() end
+            if showSteps and (scrollToActive or not guideStepsShown) then
+                this.guideSteps:ScrollToActive()
             end
         end,
 
@@ -2332,16 +2238,21 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
                                            {0, 0, 0, 0})
             addon.ui.v2:HideFrameTopEdge(this.guideStepsFrame)
 
-            this.title:SetFont(theme.font, addon.v2:GetGuideFontSize(), "")
-            this.title:SetTextColor(1, 0.82, 0)
-            this.subtitle:SetFont(theme.font, addon.v2:GetGuideFontSize() + 2, "")
-            this.subtitle:SetTextColor(unpack(theme.textColor.common))
-            this.footerText:SetFont(theme.font, addon.v2:GetGuideFontSize() - 1, "")
+            local fontSize = addon.v2:GetGuideFontSize()
+            this.guideName:SetFont(theme.font, min(fontSize, 16), "")
+            this.guideName:SetTextColor(unpack(theme.textColor.common))
+            this.guideTooltip.TextLeft1:SetFont(theme.font, fontSize + 2, "")
+            this.guideTooltip.TextLeft2:SetFont(theme.font, fontSize, "")
+            this.footerText:SetFont(theme.font, fontSize - 1, "")
             this.footerBackground:SetColorTexture(unpack(theme.version == 1 and theme.backgroundColors.common or
                                                              theme.backgroundColors.scrollbar))
 
             addon.ui.v2:ApplyFrameBackdrop(this.guideNameFrame, theme.edge, GetGuideWindowHeaderBackgroundColor(theme),
                                            {0, 0, 0, 0})
+            local tooltipBackground = theme.backgroundColors.common
+            addon.ui.v2:ApplyFrameBackdrop(this.guideTooltip, theme.edge,
+                                           {tooltipBackground[1], tooltipBackground[2], tooltipBackground[3], 1},
+                                           theme.borderColors.commonEdge)
 
             this.closebutton:SetShown(theme.version ~= 1)
             this.classIcon:SetTexture(addon.GetV1Texture(addon.player.class))
@@ -2357,8 +2268,11 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
             this.banner:SetTexture(theme.headerTexture.path)
             this.banner:SetTexCoord(unpack(theme.headerTexture.texCoords))
 
-            this:UpdateFrameLayout()
-
+            this:SetTitle(addon.currentGuide)
+            if this.snapshotEmpty or not this.guideStepsFrame:IsShown() then
+                this.frame:SetHeight(this:GetShellHeight())
+            end
+            this:RefreshLayout()
             this.guideSteps:UpdateSubTheme()
         end
     }
@@ -2373,16 +2287,13 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
         frame:SetFrameStrata("BACKGROUND")
         frame:SetFrameLevel(100)
 
-        local theme = addon.v2:GetTheme()
         frame:SetToplevel(true)
 
         local upperFrame = CreateFrame("Frame", nil, frame, BackdropTemplateMixin and "BackdropTemplate")
         upperFrame:SetPoint("TOPLEFT")
         upperFrame:SetPoint("TOPRIGHT")
-        upperFrame:SetHeight(80)
+        upperFrame:SetHeight(36)
         upperFrame:SetFrameLevel(frame:GetFrameLevel() + 1)
-        addon.ui.v2:ApplyFrameBackdrop(upperFrame, theme.edge, theme.version == 1 and theme.backgroundColors.common or
-                                           theme.backgroundColors.guideWindow, theme.borderColors.commonEdge)
         addon.ui.v2:AddFrameShadow(upperFrame, 0, 0, 0.5, 4)
 
         local header = CreateFrame("Frame", nil, upperFrame)
@@ -2390,23 +2301,15 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
         header:EnableMouse(true)
         header:SetPoint("TOPLEFT", 1, -1)
         header:SetPoint("TOPRIGHT", -1, -1)
-        header:SetHeight(78)
+        header:SetHeight(34)
 
         local banner = header:CreateTexture(nil, "BACKGROUND")
-        banner:SetPoint("TOPLEFT")
-        banner:SetPoint("TOPRIGHT")
-        banner:SetHeight(38)
-        banner:SetTexture(theme.headerTexture.path)
-        banner:SetTexCoord(unpack(theme.headerTexture.texCoords))
+        banner:SetAllPoints(header)
 
         local guideNameFrame = CreateFrame("Frame", nil, header)
-        guideNameFrame:SetPoint("TOPLEFT", header, "TOPLEFT", 0, -38)
-        guideNameFrame:SetPoint("BOTTOMRIGHT")
+        guideNameFrame:SetAllPoints(header)
         guideNameFrame:SetFrameLevel(header:GetFrameLevel() + 1)
         guideNameFrame:EnableMouse(true)
-
-        addon.ui.v2:ApplyFrameBackdrop(guideNameFrame, theme.edge, GetGuideWindowHeaderBackgroundColor(theme),
-                                       {0, 0, 0, 0})
 
         local logoFrame = CreateFrame("Frame", nil, header)
         logoFrame:SetAllPoints(header)
@@ -2419,16 +2322,10 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
         local classIcon = logoFrame:CreateTexture(nil, "OVERLAY")
         classIcon:SetPoint("BOTTOMRIGHT", iconLogo, "BOTTOMRIGHT", 2, 1)
         classIcon:SetSize(19, 19)
-        classIcon:SetTexture(addon.GetV1Texture(addon.player.class))
 
         local settingsButton = CreateFrame("Button", nil, guideNameFrame)
         settingsButton:SetPoint("RIGHT", guideNameFrame, "RIGHT", -16, 0)
         settingsButton:SetSize(27, 27)
-
-        iconLogo:SetTexture(theme.guideWindow.logo, nil, nil, theme.version == 2 and "TRILINEAR" or nil)
-        settingsButton:SetNormalTexture(theme.guideWindow.settingsIcon)
-        settingsButton:SetPushedTexture(theme.guideWindow.settingsIcon)
-        settingsButton:SetHighlightTexture(theme.guideWindow.settingsIcon, "ADD")
 
         settingsButton.rxpTooltipText = L("Open Settings")
         settingsButton:SetScript("OnEnter", addon.ui.v2.Button_OnEnter)
@@ -2439,27 +2336,18 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
         guideSelectButton:SetPoint("RIGHT", settingsButton, "LEFT", -7, 0)
         guideSelectButton:SetSize(27, 27)
         guideSelectButton:SetFrameLevel(guideNameFrame:GetFrameLevel() + 2)
-        guideSelectButton:SetNormalTexture(theme.guideWindow.guideSelectIcon)
-        guideSelectButton:SetPushedTexture(theme.guideWindow.guideSelectIcon)
-        guideSelectButton:SetHighlightTexture(theme.guideWindow.guideSelectIcon, "ADD")
         guideSelectButton.rxpTooltipText = L("Browse Guides")
         guideSelectButton:SetScript("OnEnter", addon.ui.v2.Button_OnEnter)
         guideSelectButton:SetScript("OnLeave", addon.ui.v2.Button_OnLeave)
         guideSelectButton:SetScript("OnClick", function() addon.v2:ShowGuideSelectionMenu() end)
 
-        local title = guideNameFrame:CreateFontString(nil, "OVERLAY")
-        title:SetPoint("TOPLEFT", guideNameFrame, "TOPLEFT", 44, -9)
-        title:SetPoint("TOPRIGHT", guideSelectButton, "TOPLEFT", -4, -9)
-        title:SetJustifyH("LEFT")
-        title:SetFont(theme.font, addon.v2:GetGuideFontSize(), "")
-        title:SetTextColor(1, 0.82, 0)
-
-        local subtitle = guideNameFrame:CreateFontString(nil, "OVERLAY")
-        subtitle:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -2)
-        subtitle:SetPoint("TOPRIGHT", title, "BOTTOMRIGHT", 0, -2)
-        subtitle:SetJustifyH("LEFT")
-        subtitle:SetFont(theme.font, addon.v2:GetGuideFontSize() + 2, "")
-        subtitle:SetTextColor(unpack(theme.textColor.common))
+        local guideName = guideNameFrame:CreateFontString(nil, "OVERLAY")
+        guideName:SetPoint("LEFT", guideNameFrame, "LEFT", 46, 0)
+        guideName:SetPoint("RIGHT", guideSelectButton, "LEFT", -4, 0)
+        guideName:SetJustifyH("LEFT")
+        guideName:SetWordWrap(true)
+        guideName:SetNonSpaceWrap(true)
+        guideName:SetMaxLines(2)
 
         local closebutton = CreateFrame("Button", nil, upperFrame)
         closebutton:SetFrameStrata("LOW")
@@ -2470,13 +2358,12 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
         closebutton:SetPushedTexture(addon.ui.v2:GetTexture("rxp-btn-close"))
         closebutton:SetHighlightTexture(addon.ui.v2:GetTexture("rxp-btn-close"), "ADD")
         closebutton:RegisterForClicks("LeftButtonUp")
-        closebutton:SetShown(theme.version ~= 1)
 
         local guideStepsFrame = CreateFrame("Frame", nil, frame, BackdropTemplateMixin and "BackdropTemplate")
+        guideStepsFrame:SetPoint("TOPLEFT", upperFrame, "BOTTOMLEFT")
+        guideStepsFrame:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT")
         guideStepsFrame:SetFrameLevel(frame:GetFrameLevel())
-        addon.ui.v2:ApplyFrameBackdrop(guideStepsFrame, theme.edge, theme.backgroundColors.common, {0, 0, 0, 0})
         addon.ui.v2:AddFrameShadow(guideStepsFrame, 0, 0, 0.5, 4)
-        addon.ui.v2:HideFrameTopEdge(guideStepsFrame)
 
         local footer = CreateFrame("Frame", nil, guideStepsFrame)
         footer:SetPoint("BOTTOMLEFT", guideStepsFrame, "BOTTOMLEFT", 0, 0)
@@ -2486,14 +2373,10 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
 
         local footerBackground = footer:CreateTexture(nil, "BACKGROUND")
         footerBackground:SetAllPoints()
-        footerBackground:SetColorTexture(unpack(theme.version == 1 and theme.backgroundColors.common or
-                                                    theme.backgroundColors.scrollbar))
 
         local footerText = footer:CreateFontString(nil, "OVERLAY")
         footerText:SetPoint("CENTER")
-        footerText:SetFont(theme.font, addon.v2:GetGuideFontSize() - 1, "")
         footerText:SetTextColor(0.65, 0.65, 0.7)
-        footerText:SetText("RestedXP Guides " .. (addon.release or ""))
 
         local sizer = CreateFrame("Button", nil, guideStepsFrame)
         sizer:SetFrameLevel(footer:GetFrameLevel() + 2)
@@ -2505,6 +2388,13 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
 
         local guideSteps = AceGUI:Create("RXPV2GuideSteps")
         guideSteps.frame:SetParent(guideStepsFrame)
+        guideSteps.frame:ClearAllPoints()
+        guideSteps.frame:SetPoint("TOPLEFT", guideStepsFrame, "TOPLEFT", 2, -2)
+        guideSteps.frame:SetPoint("BOTTOMRIGHT", guideStepsFrame, "BOTTOMRIGHT", -2, 16)
+        guideSteps.scroll:SetContentTopPadding(4)
+
+        local guideTooltip = CreateFrame("GameTooltip", "RXPV2GuideNameTooltip", UIParent, "SharedTooltipTemplate")
+        guideTooltip.NineSlice:Hide()
 
         local widget = {
             frame = frame,
@@ -2515,12 +2405,12 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
             iconLogo = iconLogo,
             classIcon = classIcon,
             settingsButton = settingsButton,
-            title = title,
-            subtitle = subtitle,
+            guideName = guideName,
             footer = footer,
             footerBackground = footerBackground,
             footerText = footerText,
             guideNameFrame = guideNameFrame,
+            guideTooltip = guideTooltip,
             guideSelectButton = guideSelectButton,
             sizer = sizer,
             guideSteps = guideSteps,
@@ -2530,8 +2420,10 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
 
         for method, func in pairs(methods) do widget[method] = func end
 
+        addon.SetResizeBounds(frame, 225, widget:GetShellHeight())
         widget:UpdateTheme({})
-        frame:SetHeight(widget:GetShellHeight())
+        footerText:SetText("RestedXP Guides " .. (addon.release or ""))
+        frame:SetSize(265, widget:GetShellHeight())
         guideSteps.frame:Hide()
 
         guideNameFrame:SetScript("OnMouseDown", function(_, button)
@@ -2545,7 +2437,30 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
             end
         end)
 
-        widget:UpdateResizeBounds()
+        local guideNameHover = CreateFrame("Frame", nil, guideNameFrame)
+        guideNameHover:SetAllPoints(guideName)
+        guideNameHover:SetScript("OnEnter", function(this)
+            local guide = addon.currentGuide
+            if not guide or guide.empty then return end
+            local name = widget:GetTitle()
+            if not name or name == "" then return end
+
+            local red, green, blue = guideName:GetTextColor()
+            guideTooltip:SetOwner(this, "ANCHOR_TOP")
+            guideTooltip:SetFrameStrata("TOOLTIP")
+            guideTooltip:ClearLines()
+            guideTooltip:AddLine(name, red, green, blue, true)
+            if widget.guideGroup and widget.guideGroup ~= "" then
+                red, green, blue = NORMAL_FONT_COLOR:GetRGB()
+                guideTooltip:AddLine(widget.guideGroup, red, green, blue, true)
+            end
+            guideTooltip:Show()
+        end)
+        guideNameHover:SetScript("OnLeave", function() guideTooltip:Hide() end)
+        guideNameHover:SetScript("OnHide", function() guideTooltip:Hide() end)
+        guideNameHover:EnableMouseMotion(true)
+        guideNameHover:SetMouseClickEnabled(false)
+
         frame:SetScript("OnMouseDown", function(_, button)
             if button == "LeftButton" and not addon.settings.profile.lockFrames then frame:StartMoving() end
         end)
@@ -2600,9 +2515,7 @@ function addon.v2:GetGuideWindow()
 
     if positions and positions.RXPV2GuideWindow then
         addon.settings:LoadFramePosition("RXPV2GuideWindow", frame)
-        frame:SetWidth(max(frame:GetWidth(), guideWindowDefaultWidth))
     else
-        frame:SetSize(guideWindowDefaultWidth, window:GetShellHeight())
         frame:ClearAllPoints()
         frame:SetPoint("LEFT", UIParent, "LEFT", 0, 35)
     end
@@ -2613,7 +2526,6 @@ function addon.v2:GetGuideWindow()
         profile.v2GuideWindowExpandedHeight = frame:GetHeight()
     end
 
-    window.guideHeight = profile.v2GuideWindowExpandedHeight or guideWindowDefaultHeight
     frame:SetHeight(window:GetShellHeight())
 
     return window
