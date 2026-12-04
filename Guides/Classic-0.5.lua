@@ -60,7 +60,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Travel to |cFFfa9602Ironforge|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     .accept 8905 >>Accept An Earnest Proposition << Druid
     .accept 8906 >>Accept An Earnest Proposition << Hunter
@@ -76,14 +76,14 @@ step << Alliance
     .zone Winterspring >>Travel to |cFFfa9602Winterspring|r
 step << Alliance
     #loop
-    .goto Winterspring,50.54,14.27,0
-    .goto Winterspring,50.54,14.27,50,0
-    .goto Winterspring,48.52,12.15,50,0
-    .goto Winterspring,49.72,8.84,50,0
-    .goto Winterspring,48.54,7.89,50,0
-    .goto Winterspring,49.67,7.03,50,0
-    .goto Winterspring,51.94,9.31,50,0
-    .goto Winterspring,51.64,11.34,50,0
+    .goto 1452/1,-3905.01,7857.89,0--c:Winterspring,50.54,14.27
+    .goto 1452/1,-3905.01,7857.89,50,0--c:Winterspring,50.54,14.27
+    .goto 1452/1,-3761.59,7958.23,50,0--c:Winterspring,48.52,12.15
+    .goto 1452/1,-3846.79,8114.91,50,0--c:Winterspring,49.72,8.84
+    .goto 1452/1,-3763.01,8159.87,50,0--c:Winterspring,48.54,7.89
+    .goto 1452/1,-3843.24,8200.58,50,0--c:Winterspring,49.67,7.03
+    .goto 1452/1,-4004.41,8092.66,50,0--c:Winterspring,51.94,9.31
+    .goto 1452/1,-3983.11,7996.57,50,0--c:Winterspring,51.64,11.34
     >>Kill all types of |cRXP_ENEMY_Shardtooth Bears|r and |cRXP_ENEMY_Frostsabers|r. Loot them for their |cRXP_LOOT_Winterspring Blood Samples|r
     .complete 8905,1 << Druid --Winterspring Blood Sample (x15)
     .complete 8906,1 << Hunter --Winterspring Blood Sample (x15)
@@ -106,7 +106,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Travel to |cFFfa9602Ironforge|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     >>|cRXP_WARN_You will need 20 gold and|r |T132608:0|t[|cRXP_LOOT_Wildheart Bracers|r] |cRXP_WARN_to turn in this quest|r << Druid
     >>|cRXP_WARN_You will need 20 gold and|r |T132616:0|t[|cRXP_LOOT_Beaststalker's Bindings|r] |cRXP_WARN_to turn in this quest|r << Hunter
@@ -138,7 +138,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Travel to |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     .accept 8913 >>Accept An Earnest Proposition << Druid
     .accept 8914 >>Accept An Earnest Proposition << Hunter
@@ -154,20 +154,20 @@ step << Horde
     .zone Silithus >>Travel to |cFFfa9602Silithus|r
 step << Horde
     #loop
-    .goto Silithus,64.82,41.47,0
-    .goto Silithus,58.38,21.10,0
-    .goto Silithus,33.34,35.27,0
-    .goto Silithus,36.65,62.73,0
-    .goto Silithus,28.52,77.73,0
-    .goto Silithus,45.40,80.20,0
-    .goto Silithus,58.80,61.99,0
-    .goto Silithus,64.82,41.47,90,0
-    .goto Silithus,58.38,21.10,90,0
-    .goto Silithus,33.34,35.27,90,0
-    .goto Silithus,36.65,62.73,90,0
-    .goto Silithus,28.52,77.73,90,0
-    .goto Silithus,45.40,80.20,90,0
-    .goto Silithus,58.80,61.99,90,0
+    .goto 1451/1,279.60,-6921.65,0--c:Silithus,64.82,41.47
+    .goto 1451/1,503.93,-6448.47,0--c:Silithus,58.38,21.10
+    .goto 1451/1,1376.16,-6777.63,0--c:Silithus,33.34,35.27
+    .goto 1451/1,1260.86,-7415.50,0--c:Silithus,36.65,62.73
+    .goto 1451/1,1544.05,-7763.94,0--c:Silithus,28.52,77.73
+    .goto 1451/1,956.07,-7821.31,0--c:Silithus,45.40,80.20
+    .goto 1451/1,489.30,-7398.31,0--c:Silithus,58.80,61.99
+    .goto 1451/1,279.60,-6921.65,90,0--c:Silithus,64.82,41.47
+    .goto 1451/1,503.93,-6448.47,90,0--c:Silithus,58.38,21.10
+    .goto 1451/1,1376.16,-6777.63,90,0--c:Silithus,33.34,35.27
+    .goto 1451/1,1260.86,-7415.50,90,0--c:Silithus,36.65,62.73
+    .goto 1451/1,1544.05,-7763.94,90,0--c:Silithus,28.52,77.73
+    .goto 1451/1,956.07,-7821.31,90,0--c:Silithus,45.40,80.20
+    .goto 1451/1,489.30,-7398.31,90,0--c:Silithus,58.80,61.99
     >>Kill all types of |cRXP_ENEMY_Spiders|r and |cRXP_ENEMY_Scorpids|r. Loot them for their |cRXP_LOOT_Silithus Venom Samples|r
     .complete 8913,1 << Druid --Silithus Venom Sample (x15)
     .complete 8914,1 << Hunter --Silithus Venom Sample (x15)
@@ -186,7 +186,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Travel to |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     >>|cRXP_WARN_You will need 20 gold and|r |T132608:0|t[|cRXP_LOOT_Wildheart Bracers|r] |cRXP_WARN_to turn in this quest|r << Druid
     >>|cRXP_WARN_You will need 20 gold and|r |T132616:0|t[|cRXP_LOOT_Beaststalker's Bindings|r] |cRXP_WARN_to turn in this quest|r << Hunter
@@ -346,7 +346,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Travel to |cFFfa9602Ironforge|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     .accept 8922 >>Accept A Supernatural Device
     .target Deliana
@@ -354,7 +354,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Travel to |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     .accept 8923 >>Accept A Supernatural Device
     .target Mokvar
@@ -362,7 +362,7 @@ step
     #completewith next
     .subzone 976 >>Travel to Gadgetzan in |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mux Manascrambler|r
     .turnin 8922 >>Turn in A Supernatural Device << Alliance
     .turnin 8923 >>Turn in A Supernatural Device << Horde
@@ -409,7 +409,7 @@ step
     #completewith next
     .subzone 976 >>Travel to Gadgetzan in |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mux Manascrambler|r
     >>|cRXP_WARN_You will need 40 gold to turn in this quest|r
     .turnin 8921 >>Turn in The Ectoplasmic Distiller
@@ -429,14 +429,14 @@ step
     .use 21946 >>|cRXP_WARN_One|r |T132621:0|t[Goblin Rocket Fuel] |cRXP_WARN_is needed each time you use the|r |T133882:0|t[Ectoplasmic Distiller]
 step
     #loop
-	.goto Silithus,61.60,48.60,0
-	.goto Silithus,61.60,48.60,60,0
-	.goto Silithus,63.80,48.60,60,0
-	.goto Silithus,63.60,51.60,60,0
-	.goto Silithus,62.60,55.60,60,0
-	.goto Silithus,62.60,58.60,60,0
-	.goto Silithus,60.00,55.80,60,0
-	.goto Silithus,60.60,52.80,60,0
+	.goto 1451/1,391.77,-7087.27,0--c:Silithus,61.60,48.60
+	.goto 1451/1,391.77,-7087.27,60,0--c:Silithus,61.60,48.60
+	.goto 1451/1,315.13,-7087.27,60,0--c:Silithus,63.80,48.60
+	.goto 1451/1,322.10,-7156.96,60,0--c:Silithus,63.60,51.60
+	.goto 1451/1,356.93,-7249.88,60,0--c:Silithus,62.60,55.60
+	.goto 1451/1,356.93,-7319.56,60,0--c:Silithus,62.60,58.60
+	.goto 1451/1,447.50,-7254.52,60,0--c:Silithus,60.00,55.80
+	.goto 1451/1,426.60,-7184.83,60,0--c:Silithus,60.60,52.80
     >>Kill |cRXP_ENEMY_Tortured Druids|r and |cRXP_ENEMY_Tortured Sentinels|r. Loot them for their |cRXP_LOOT_Scorched Ectoplasms|r
     >>|cRXP_WARN_Pull them to the|r |T133882:0|t[Ectoplasmic Distiller] |cRXP_WARN_as you kill them|r
     .complete 8924,1 --Scorched Ectoplasm (x12)
@@ -451,12 +451,12 @@ step
     .use 21946 >>|cRXP_WARN_One|r |T132621:0|t[Goblin Rocket Fuel] |cRXP_WARN_is needed each time you use the|r |T133882:0|t[Ectoplasmic Distiller]
 step
     #loop
-    .goto Winterspring,55.42,43.41,0
-    .goto Winterspring,53.29,43.82,0
-    .goto Winterspring,52.60,40.59,0
-    .goto Winterspring,55.42,43.41,50,0
-    .goto Winterspring,53.29,43.82,50,0
-    .goto Winterspring,52.60,40.59,50,0
+    .goto 1452/1,-4251.49,6478.59,0--c:Winterspring,55.42,43.41
+    .goto 1452/1,-4100.26,6459.19,0--c:Winterspring,53.29,43.82
+    .goto 1452/1,-4051.27,6612.07,0--c:Winterspring,52.60,40.59
+    .goto 1452/1,-4251.49,6478.59,50,0--c:Winterspring,55.42,43.41
+    .goto 1452/1,-4100.26,6459.19,50,0--c:Winterspring,53.29,43.82
+    .goto 1452/1,-4051.27,6612.07,50,0--c:Winterspring,52.60,40.59
     >>Kill |cRXP_ENEMY_Suffering Highborne|r and |cRXP_ENEMY_Anguished Highborne|r. Loot them for their |cRXP_LOOT_Frozen Ectoplasms|r
     >>|cRXP_WARN_Pull them to the|r |T133882:0|t[Ectoplasmic Distiller] |cRXP_WARN_as you kill them|r
     .complete 8924,2 --Frozen Ectoplasm (x12)
@@ -471,7 +471,7 @@ step
     +|cRXP_WARN_Be careful! You will encounter level 60 mobs on the way to|r |cRXP_FRIENDLY_Vi'el|r|cRXP_WARN_. Avoid them as much as possible|r
 step
     #label FelElemRod
-    .goto Winterspring,58.87,78.40
+    .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Vi'el|r
     >>|cRXP_BUY_Buy a|r |T135155:0|t[|cRXP_LOOT_Fel Elemental Rod|r] |cRXP_BUY_from him|r
     >>|cRXP_WARN_This will cost 40 gold|r
@@ -503,7 +503,7 @@ step
     #completewith next
     .subzone 976 >>Travel to Gadgetzan in |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mux Manascrambler|r
     .turnin 8924 >>Turn in Hunting for Ectoplasm
     .accept 8925 >>Accept A Portable Power Source
@@ -520,7 +520,7 @@ step
     #completewith next
     .subzone 976 >>Travel to Gadgetzan in |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mux Manascrambler|r
     .turnin 8925 >>Turn in A Portable Power Source
     .accept 8928 >>Accept A Shifty Merchant
@@ -537,7 +537,7 @@ step
 step
     #label FelElemRod2
     #optional --user should already have bought this during .complete 8924,2 earlier in Winterspring
-    .goto Winterspring,58.87,78.40
+    .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Vi'el|r
     >>|cRXP_BUY_Buy a|r |T135155:0|t[|cRXP_LOOT_Fel Elemental Rod|r] |cRXP_BUY_from him|r
     >>|cRXP_WARN_This will cost 40 gold|r
@@ -549,7 +549,7 @@ step
     .subzone 976 >>Travel to Gadgetzan in |cFFfa9602Tanaris|r
     .zoneskip Winterspring,1
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mux Manascrambler|r
     .turnin 8928 >>Turn in A Shifty Merchant
     .accept 8977 >>Accept Return to Deliana << Alliance
@@ -559,7 +559,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Travel to |cFFfa9602Ironforge|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     .turnin 8977 >>Turn in Return to Deliana
     .accept 8926 >>Accept Just Compensation << Druid
@@ -572,7 +572,7 @@ step << Alliance
     .accept 8937 >>Accept Just Compensation << Warrior
     .target Deliana
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     >>You will need |T132504:0|t[|cRXP_LOOT_Wildheart Belt|r] and |T132951:0|t[|cRXP_LOOT_Wildheart Gloves|r] to turn in this quest << Druid
     >>You will need |T132517:0|t[|cRXP_LOOT_Beaststalker's Belt|r] and |T132944:0|t[|cRXP_LOOT_Beaststalker's Gloves|r] to turn in this quest << Hunter
@@ -612,7 +612,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Travel to |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     .turnin 8978 >>Turn in Return to Mokvar
     .accept 8927 >>Accept Just Compensation << Druid
@@ -625,7 +625,7 @@ step << Horde
     .accept 8944 >>Accept Just Compensation << Warrior
     .target Mokvar
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     >>You will need |T132504:0|t[|cRXP_LOOT_Wildheart Belt|r] and |T132951:0|t[|cRXP_LOOT_Wildheart Gloves|r] to turn in this quest << Druid
     >>You will need |T132517:0|t[|cRXP_LOOT_Beaststalker's Belt|r] and |T132944:0|t[|cRXP_LOOT_Beaststalker's Gloves|r] to turn in this quest << Hunter
@@ -830,7 +830,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Travel to |cFFfa9602Ironforge|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     .accept 8929 >>Accept In Search of Anthion
     .target Deliana
@@ -838,7 +838,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Travel to |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     .accept 8930 >>Accept In Search of Anthion
     .target Mokvar
@@ -914,7 +914,7 @@ step
     .subzoneskip 2557
 step
     #completewith AnthionsFriend
-    .goto Kalimdor,43.39,66.52,20 >>Enter the Northern entrance of Dire Maul
+    .goto 1464/1,408.87,-3720.97,20 >>Enter the Northern entrance of Dire Maul--c:Kalimdor,43.39,66.52
     >>|cRXP_WARN_You must have the|r |T134244:0|t[Crescent Key] |cRXP_WARN_to be able to open the door into Dire Maul North and into the library|r << !Rogue
     >>|cRXP_WARN_You must have the|r |T134244:0|t[Crescent Key] |cRXP_WARN_or have 300 skill in lockpicking to be able to open the door into Dire Maul North and into the library|r << Rogue
     >>|cRXP_WARN_Alternatively ask another player to open the doors for you|r
@@ -923,7 +923,7 @@ step
 step
     #optional
     #completewith AnthionsFriend
-    .goto Kalimdor,43.39,66.52,20 >>Enter the Northern entrance of Dire Maul
+    .goto 1464/1,408.87,-3720.97,20 >>Enter the Northern entrance of Dire Maul--c:Kalimdor,43.39,66.52
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -959,7 +959,7 @@ step
     .target Falrin Treeshaper
 step
     #completewith SpectreEssence
-    .goto Kalimdor,42.98,67.73,20 >>Enter the Western instance of Dire Maul
+    .goto 1464/1,508.67,-4015.48,20 >>Enter the Western instance of Dire Maul--c:Kalimdor,42.98,67.73
     >>|cRXP_WARN_You must have the|r |T134244:0|t[Crescent Key] |cRXP_WARN_to be able to open the door into Dire Maul West|r << !Rogue
     >>|cRXP_WARN_You must have the|r |T134244:0|t[Crescent Key] |cRXP_WARN_or have 300 skill in lockpicking to be able to open the door into Dire Maul West|r << Rogue
     >>|cRXP_WARN_Alternatively ask another player to open the door for you|r
@@ -967,7 +967,7 @@ step
     .skill lockpicking,300,1 << Rogue
 step
     #completewith SpectreEssence
-    .goto Kalimdor,42.98,67.73,20 >>Enter the Western entrance of Dire Maul
+    .goto 1464/1,508.67,-4015.48,20 >>Enter the Western entrance of Dire Maul--c:Kalimdor,42.98,67.73
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -990,7 +990,7 @@ step
     .collect 20520,4,8950,1 --Dark Rune (x4)
 step
     #completewith AnthionsFriend2
-    .goto Kalimdor,43.39,66.52,20 >>Enter the Northern entrance of Dire Maul
+    .goto 1464/1,408.87,-3720.97,20 >>Enter the Northern entrance of Dire Maul--c:Kalimdor,43.39,66.52
     >>|cRXP_WARN_You must have the|r |T134244:0|t[Crescent Key] |cRXP_WARN_to be able to open the door into Dire Maul North and into the library|r << !Rogue
     >>|cRXP_WARN_You must have the|r |T134244:0|t[Crescent Key] |cRXP_WARN_or have 300 skill in lockpicking to be able to open the door into Dire Maul North and into the library|r << Rogue
     >>|cRXP_WARN_Alternatively ask another player to open the doors for you|r
@@ -999,7 +999,7 @@ step
 step
     #optional
     #completewith AnthionsFriend2
-    .goto Kalimdor,43.39,66.52,20 >>Enter the Northern entrance of Dire Maul
+    .goto 1464/1,408.87,-3720.97,20 >>Enter the Northern entrance of Dire Maul--c:Kalimdor,43.39,66.52
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -1054,7 +1054,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Travel to |cFFfa9602Ironforge|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     >>You will need |T132542:0|t[|cRXP_LOOT_Wildheart Boots|r], |T134588:0|t[|cRXP_LOOT_Wildheart Kilt|r] and |T135032:0|t[|cRXP_LOOT_Wildheart Spaulders|r] to turn in this quest << Druid
     >>You will need |T132588:0|t[|cRXP_LOOT_Beaststalker's Boots|r], |T134583:0|t[|cRXP_LOOT_Beaststalker's Pants|r] and |T135041:0|t[|cRXP_LOOT_Beaststalker's Mantle|r] to turn in this quest << Hunter
@@ -1102,7 +1102,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Travel to |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     >>You will need |T132542:0|t[|cRXP_LOOT_Wildheart Boots|r], |T134588:0|t[|cRXP_LOOT_Wildheart Kilt|r] and |T135032:0|t[|cRXP_LOOT_Wildheart Spaulders|r] to turn in this quest << Druid
     >>You will need |T132588:0|t[|cRXP_LOOT_Beaststalker's Boots|r], |T134583:0|t[|cRXP_LOOT_Beaststalker's Pants|r] and |T135041:0|t[|cRXP_LOOT_Beaststalker's Mantle|r] to turn in this quest << Hunter
@@ -1264,7 +1264,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Travel to |cFFfa9602Ironforge|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     .accept 8960 >>Accept Bodley's Unfortunate Fate
     .target Deliana
@@ -1272,7 +1272,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Travel to |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     .accept 8960 >>Accept Bodley's Unfortunate Fate
     .target Mokvar
@@ -1339,12 +1339,12 @@ step
     .zone Silithus >>Travel to |cFFfa9602Silithus|r
 step
     #loop
-    .goto Silithus,38.31,46.42,0
-    .goto Silithus,27.93,30.66,0
-    .goto Silithus,20.47,86.11,0
-    .goto Silithus,38.31,46.42,80,0
-    .goto Silithus,27.93,30.66,80,0
-    .goto Silithus,20.47,86.11,80,0
+    .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,0--c:Silithus,20.47,86.11
+    .goto 1451/1,1203.03,-7036.63,80,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,80,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,80,0--c:Silithus,20.47,86.11
     >>Kill |cRXP_ENEMY_Twilight|r mobs in |cFFfa9602Silithus|r. Loot them for their |T132658:0|t[|cRXP_FRIENDLY_Twilight Cultist|r] gear
     >>|cRXP_WARN_You are going to need multiple|r |T132658:0|t[|cRXP_FRIENDLY_Twilight Cultist|r] |cRXP_WARN_sets. It is recommended for your group to have at least 5 sets|r
     >>|cRXP_WARN_Alternatively buy them from the auction house|r
@@ -1363,23 +1363,23 @@ step
     .reputation 609,friendly >>Get a friendly reputation with the Cenarion Circle
     >>|cRXP_WARN_Grind |cRXP_ENEMY_Twilight|r mobs or complete Cenarion Circle quests in Silithus to obtain reputation|r
 step
-    .goto Silithus,48.62,37.87
+    .goto 1451/1,843.90,-6838.02--c:Silithus,48.62,37.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Huum Wildmane|r
     .accept 8331 >>Accept Aurel Goldleaf
     .target Huum Wildmane
     .itemcount 20422,<1
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aurel Goldleaf|r
     .turnin 8331 >>Turn in Aurel Goldleaf
     .accept 8332 >>Accept Dukes of the Council
     .target Aurel Goldleaf
     .itemcount 20422,<1
 step
-    .goto Silithus,38.31,46.42
-    .goto Silithus,38.31,46.42,0
-    .goto Silithus,27.93,30.66,0
-    .goto Silithus,20.47,86.11,0
+    .goto 1451/1,1203.03,-7036.63--c:Silithus,38.31,46.42
+    .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,0--c:Silithus,20.47,86.11
     >>Travel to a |cRXP_PICK_Lesser Wind Stone|r in one of the three |cRXP_ENEMY_Twilight|r camps. They are marked on your map
     >>Summon |cRXP_ENEMY_Templars|r and kill them. Loot them for their |T133438:0|t[|cRXP_LOOT_Abyssal Crests|r]
     >>|cRXP_WARN_You or somebody in your group must equip a|r |T132658:0|t[|cRXP_FRIENDLY_Twilight Cultist|r] |cRXP_WARN_set every time to summon a|r |cRXP_ENEMY_Templar|r
@@ -1390,23 +1390,23 @@ step
     .mob Hoary Templar
     .mob Azure Templar
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aurel Goldleaf|r
     .turnin 8332 >>Turn in Dukes of the Council
     .target Aurel Goldleaf
     .itemcount 20513,3
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aurel Goldleaf|r
     .turnin 8333 >>Turn in Medallion of Station
     .target Aurel Goldleaf
     .itemcount 20513,3
 step
     #label DukeofCynders
-    .goto Silithus,37.67,44.81
-    .goto Silithus,37.67,44.81,0
-    .goto Silithus,24.74,32.68,0
-    .goto Silithus,17.24,84.75,0
+    .goto 1451/1,1225.33,-6999.23--c:Silithus,37.67,44.81
+    .goto 1451/1,1225.33,-6999.23,0--c:Silithus,37.67,44.81
+    .goto 1451/1,1675.72,-6717.46,0--c:Silithus,24.74,32.68
+    .goto 1451/1,1936.97,-7927.01,0--c:Silithus,17.24,84.75
     >>Travel to a |cRXP_PICK_Wind Stone|r in one of the three |cRXP_ENEMY_Twilight|r camps. They are marked on your map
     >>Summon |cRXP_ENEMY_Dukes|r until the |cRXP_ENEMY_The Duke of Cynders|r spawns |cRXP_WARN_(25% spawn chance)|r. Kill him and loot him for the |cRXP_LOOT_Cinder of Cynders|r
     >>|cRXP_WARN_You or somebody in your group must have a|r |T133281:0|t[|cRXP_LOOT_Twilight Cultist Medallion of Station|r] |cRXP_WARN_and must equip a|r |T132658:0|t[|cRXP_FRIENDLY_Twilight Cultist|r] |cRXP_WARN_set every time to summon a new|r |cRXP_ENEMY_Duke|r
@@ -1429,16 +1429,16 @@ step
     .isOnQuest 8962
 step
     #loop
-    .goto Silithus,55.77,71.71,0
-    .goto Silithus,60.92,82.04,0
-    .goto Silithus,60.43,89.80,0
-    .goto Silithus,56.57,86.74,0
-    .goto Silithus,54.55,82.84,0
-    .goto Silithus,55.77,71.71,70,0
-    .goto Silithus,60.92,82.04,70,0
-    .goto Silithus,60.43,89.80,70,0
-    .goto Silithus,56.57,86.74,70,0
-    .goto Silithus,54.55,82.84,70,0
+    .goto 1451/1,594.84,-7624.10,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,0--c:Silithus,54.55,82.84
+    .goto 1451/1,594.84,-7624.10,70,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,70,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,70,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,70,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,70,0--c:Silithus,54.55,82.84
     >>Kill |cRXP_ENEMY_Hive'Regal|r mobs (elite). Loot them for the |cRXP_LOOT_Druidical Remains|r
     >>|cRXP_WARN_This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group|r
     .complete 8962,1 --Druidical Remains (x1)
@@ -1454,19 +1454,19 @@ step
     .isOnQuest 8963
 step
     #loop
-    .goto Winterspring,61.44,68.26,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,63.62,69.30,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,60.19,64.96,60,0
-    .goto Winterspring,64.06,66.80,60,0
-    .goto Winterspring,65.81,69.15,60,0
-    .goto Winterspring,65.10,72.07,60,0
-    .goto Winterspring,61.50,72.64,60,0
-    .goto Winterspring,59.60,69.74,60,0
-    .goto Winterspring,58.20,67.59,60,0
+    .goto 1452/1,-4678.91,5302.36,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4833.69,5253.13,60,0--c:Winterspring,63.62,69.30
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4590.16,5458.56,60,0--c:Winterspring,60.19,64.96
+    .goto 1452/1,-4864.93,5371.47,60,0--c:Winterspring,64.06,66.80
+    .goto 1452/1,-4989.18,5260.23,60,0--c:Winterspring,65.81,69.15
+    .goto 1452/1,-4938.77,5122.02,60,0--c:Winterspring,65.10,72.07
+    .goto 1452/1,-4683.17,5095.04,60,0--c:Winterspring,61.50,72.64
+    .goto 1452/1,-4548.27,5232.31,60,0--c:Winterspring,59.60,69.74
+    .goto 1452/1,-4448.87,5334.07,60,0--c:Winterspring,58.20,67.59
     >>Kill |cRXP_ENEMY_Frostmaul Giants|r and |cRXP_ENEMY_Frostmaul Preservers|r (elite). Loot them for the |cRXP_LOOT_Starbreeze Village Relic|r
     >>|cRXP_WARN_This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group|r
     .complete 8963,1 --Starbreeze Village Relic (x1)
@@ -1603,7 +1603,7 @@ step
     .isOnQuest 8967
 step
     #completewith next
-    .goto Kalimdor,43.84,67.41,20 >>Enter the Eastern entrance of Dire Maul
+    .goto 1464/1,299.34,-3937.59,20 >>Enter the Eastern entrance of Dire Maul--c:Kalimdor,43.84,67.41
     >>|cRXP_WARN_Make sure you have a group ready|r
     .isOnQuest 8967
 step
@@ -1767,16 +1767,16 @@ step
     .isOnQuest 8986
 step
     #loop
-    .goto Silithus,55.77,71.71,0
-    .goto Silithus,60.92,82.04,0
-    .goto Silithus,60.43,89.80,0
-    .goto Silithus,56.57,86.74,0
-    .goto Silithus,54.55,82.84,0
-    .goto Silithus,55.77,71.71,70,0
-    .goto Silithus,60.92,82.04,70,0
-    .goto Silithus,60.43,89.80,70,0
-    .goto Silithus,56.57,86.74,70,0
-    .goto Silithus,54.55,82.84,70,0
+    .goto 1451/1,594.84,-7624.10,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,0--c:Silithus,54.55,82.84
+    .goto 1451/1,594.84,-7624.10,70,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,70,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,70,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,70,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,70,0--c:Silithus,54.55,82.84
     >>Kill |cRXP_ENEMY_Hive'Regal|r mobs (elite). Loot them for the |cRXP_LOOT_Druidical Remains|r
     >>|cRXP_WARN_This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group|r
     .complete 8986,1 --Druidical Remains (x1)
@@ -1792,19 +1792,19 @@ step
     .isOnQuest 8985
 step
     #loop
-    .goto Winterspring,61.44,68.26,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,63.62,69.30,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,60.19,64.96,60,0
-    .goto Winterspring,64.06,66.80,60,0
-    .goto Winterspring,65.81,69.15,60,0
-    .goto Winterspring,65.10,72.07,60,0
-    .goto Winterspring,61.50,72.64,60,0
-    .goto Winterspring,59.60,69.74,60,0
-    .goto Winterspring,58.20,67.59,60,0
+    .goto 1452/1,-4678.91,5302.36,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4833.69,5253.13,60,0--c:Winterspring,63.62,69.30
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4590.16,5458.56,60,0--c:Winterspring,60.19,64.96
+    .goto 1452/1,-4864.93,5371.47,60,0--c:Winterspring,64.06,66.80
+    .goto 1452/1,-4989.18,5260.23,60,0--c:Winterspring,65.81,69.15
+    .goto 1452/1,-4938.77,5122.02,60,0--c:Winterspring,65.10,72.07
+    .goto 1452/1,-4683.17,5095.04,60,0--c:Winterspring,61.50,72.64
+    .goto 1452/1,-4548.27,5232.31,60,0--c:Winterspring,59.60,69.74
+    .goto 1452/1,-4448.87,5334.07,60,0--c:Winterspring,58.20,67.59
     >>Kill |cRXP_ENEMY_Frostmaul Giants|r and |cRXP_ENEMY_Frostmaul Preservers|r (elite). Loot them for the |cRXP_LOOT_Starbreeze Village Relic|r
     >>|cRXP_WARN_This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group|r
     .complete 8985,1 --Starbreeze Village Relic (x1)
@@ -1957,7 +1957,7 @@ step
     .isOnQuest 8990
 step
     #completewith next
-    .goto Kalimdor,43.84,67.41,20 >>Enter the Eastern entrance of Dire Maul
+    .goto 1464/1,299.34,-3937.59,20 >>Enter the Eastern entrance of Dire Maul--c:Kalimdor,43.84,67.41
     >>|cRXP_WARN_Make sure you have a group ready|r
     .isOnQuest 8990
 step
@@ -2181,7 +2181,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Travel to |cFFfa9602Ironforge|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     .turnin 8997 >>Turn in Back to the Beginning
     .accept 8999 >>Accept Saving the Best for Last << Druid
@@ -2194,7 +2194,7 @@ step << Alliance
     .accept 9006 >>Accept Saving the Best for Last << Warrior
     .target Deliana
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r
     >>You will need |T133129:0|t[|cRXP_LOOT_Wildheart Cowl|r] and |T132741:0|t[|cRXP_LOOT_Wildheart Vest|r] to turn in this quest << Druid
     >>You will need |T133126:0|t[|cRXP_LOOT_Beaststalker's Cap|r] and |T132625:0|t[|cRXP_LOOT_Beaststalker's Tunic|r] to turn in this quest <<  Hunter
@@ -2233,7 +2233,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Travel to |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     .turnin 8998 >>Turn in Back to the Beginning
     .accept 9007 >>Accept Saving the Best for Last << Druid
@@ -2246,7 +2246,7 @@ step << Horde
     .accept 9014 >>Accept Saving the Best for Last << Mage
     .target Mokvar
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r
     >>You will need |T133129:0|t[|cRXP_LOOT_Wildheart Cowl|r] and |T132741:0|t[|cRXP_LOOT_Wildheart Vest|r] to turn in this quest << Druid
     >>You will need |T133126:0|t[|cRXP_LOOT_Beaststalker's Cap|r] and |T132625:0|t[|cRXP_LOOT_Beaststalker's Tunic|r] to turn in this quest <<  Hunter

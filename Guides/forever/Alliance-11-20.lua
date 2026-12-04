@@ -4544,7 +4544,7 @@ step
     #optional
     .destroy 7442 >> Delete |T134459:0|t[Gyromast's Key] from your bags, as it's no longer needed
 step << Hunter
-    .goto Darkshore,48.5,12.3
+    .goto 1439/1,-235.08,7796.23--c:Darkshore,48.5,12.3
     >>Swim out into the Sea and look for the |cRXP_ENEMY_Stormscale Beastmistress|r. Kill her and loot for her |T134924:0|t[|cRXP_LOOT_Rod of Deep Dominion|r]
     .complete 87760,1 --Rod of Deep Dominion (1)
 step << !NightElf/!Dwarf Hunter/!Human Hunter/!Druid

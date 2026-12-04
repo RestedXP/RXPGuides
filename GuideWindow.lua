@@ -1932,20 +1932,10 @@ function addon:LoadGuide(guide, OnLoad)
     RXPCData.currentGuideName = guide.name
     RXPCData.currentGuideGroup = guide.group
 
-    if useV2GuideWindow and addon.v2:IsEnabled() then
+    if useV2GuideWindow then
         local guideWindow = addon.v2:GetGuideWindow()
-
-        if guideWindow then
-            local guideName = addon.GetGuideName(guide) or ""
-            local title = guide.title or guide.subgroup or guideName
-
-            guideWindow.title:SetText(title)
-            guideWindow.subtitle:SetText(not guide.title and guide.subgroup and guideName or "")
-            guideWindow:UpdateResizeBounds(guideWindow.guideSteps.frame:IsShown(), false)
-        end
-    end
-
-    if not useV2GuideWindow then
+        if guideWindow then guideWindow:SetTitle(guide) end
+    else
         local guidename = guide.title or addon.GetGuideName(guide)
 
         if guide.subgroup and not guide.title then
@@ -2754,9 +2744,7 @@ addon.v2.state = {
 }
 
 function addon.v2:IsActivePartyStepsAvailable()
-    return addon.settings.profile.enableBetaFeatures and
-           addon.settings.profile.enableV2ActivePartyStepsFrame and
-           not _G.IsInRaid()
+    return addon.settings.profile.enableV2ActivePartyStepsFrame and not _G.IsInRaid()
 end
 
 function addon.v2:GetActivePartyStepsFrame()
@@ -2836,7 +2824,7 @@ function addon.v2:HasActivePartySteps()
 end
 
 function addon.v2:IsActivePartyStepsFrameHidden()
-    if not addon.settings.profile.enableBetaFeatures or _G.IsInRaid() then
+    if _G.IsInRaid() then
         return false
     end
 
@@ -2969,10 +2957,6 @@ function addon.v2:GetActiveStepsFrame(player)
         return self.state.player[player].activeStepFrame
     elseif player ~= addon.player.name and self.state.player[player].childContainer then
         return self.state.activePartyStepFrame
-    end
-
-    if not addon.settings.profile.enableBetaFeatures then
-        return
     end
 
     if player == addon.player.name and not addon.v2:IsEnabled() then
@@ -3457,11 +3441,6 @@ function addon.v2:RenderActivePartyStepsFrame(steps, player, encodedPayload)
 end
 
 function addon.v2:UpdateActiveStepsFrame(steps, questId)
-    if not addon.settings.profile.enableBetaFeatures then
-        self:ClearActiveStepEventWatchers()
-        return
-    end
-
     local player = addon.player.name
     self.state.player[player] = self.state.player[player] or {}
 
@@ -3507,10 +3486,6 @@ function addon.v2:UpdateActiveStepsFrame(steps, questId)
 end
 
 function addon.v2:UpdateActivePartyStepsFrame(encodedPayload, player)
-    if not addon.settings.profile.enableBetaFeatures then
-        return
-    end
-
     if _G.IsInRaid() then
         self:RefreshActivePartyTabs()
         return
