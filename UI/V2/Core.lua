@@ -2724,6 +2724,7 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
 
     local function Constructor()
         local frame = CreateFrame("Frame", nil, UIParent, BackdropTemplateMixin and "BackdropTemplate")
+        local theme = addon.v2:GetTheme()
 
         frame:Hide()
         frame:SetMovable(true)
