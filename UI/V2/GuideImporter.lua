@@ -18,7 +18,6 @@ end
 addon.guideImporter = addon.guideImporter or {}
 
 function addon.ui.v2:InitializeGuideImporter()
-    self:RegisterRXPV2Popup()
     self:RegisterRXPV2GuideImporterEditBox()
 end
 

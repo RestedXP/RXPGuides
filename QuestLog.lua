@@ -57,14 +57,8 @@ function addon.UpdateQuestButton(index)
             _G.GameTooltip:AddLine(self.tooltip)
             _G.GameTooltip:Show()
         end
-        local function tpOnLeave(self)
-            if self:IsForbidden() or _G.GameTooltip:IsForbidden() then
-                return
-            end
-            _G.GameTooltip:Hide()
-        end
         button:SetScript("OnEnter", tpOnEnter)
-        button:SetScript("OnLeave", tpOnLeave)
+        button:SetScript("OnLeave", addon.ui.v2.Button_OnLeave)
 
     end
     local questLogTitleText, level, questTag, isHeader, isCollapsed, isComplete,
@@ -147,7 +141,7 @@ function addon.UpdateQuestButton(index)
         end
 
         -- If showButton, then it's a pickUp or turnIn, without the table lookup cost
-        if not showButton and addon.orphanedList and addon.orphanedList[questID] then
+        if not showButton and addon.orphans:IsOrphaned(questID) then
             tooltip = format("%s%s%s%s%s|r", tooltip, separator,
                                 addon.icons.error, addon.colors.tooltip,
                                 L("Quest is not part of any guide"))
@@ -172,202 +166,6 @@ end
 
 if _G.QuestLog_SetSelection then
     hooksecurefunc("QuestLog_SetSelection", addon.UpdateQuestButton)
-end
-
--- Debug function, helps finding out quest log problems on a given guide
---Returns the expected quest log and a list of quest that will be turend in later
---This will run from the 1st guide to the point where you are now, counting the accept/turn in steps in order to determine the quest log state
---After determining the expected quest log, it will run from the current step forward, counting existing turn in steps for the quests in your quest log currently
-
---Guides have a lot of optional steps of the like: Turn in this quest if you have completed it, otherwise do it later
-
-local stepIndex = 0
-local guideKey,qLogCache,futureTurnInsCache
-function addon.GetExpectedQuestLog()
-    local guide = addon.currentGuide
-    local grp = guide and guide.group
-    local isPrepGuide = grp and strlower(grp):find("prep")
-    if isPrepGuide then
-        return {},{}
-    end
-    local startGuide
-    local currentStep = addon.GetGuideProgress()
-    local scanQuests
-    if guideKey ~= guide.key or stepIndex ~= currentStep or not qLogCache then
-        scanQuests = true
-    end
-    guideKey = guide.key
-    stepIndex = currentStep
-
-    local function scanGuides()
-        if guide.standalone then
-            startGuide = guide
-        else
-            local list = addon.guideList[guide.groupdisplayname or guide.group]
-            if not list and guide.group then
-                list = addon.guideList["*"..guide.group]
-            end
-            list = list or {}
-            local group = list.defaultGroup_
-            local name = list.defaultGuide_
-            startGuide = addon:FetchGuide(group,name)
-        end
-        startGuide = addon.ProcessGuideTable(startGuide)
-        if not (startGuide and startGuide.steps) then return {},{} end
-        --print(group,name)
-        local qLog = addon.GetQuestLog(nil,nil,startGuide,true,guide.key,currentStep)
-        if not qLog or not next(qLog) then
-            return {},{}
-        end
-        local futureTurnIns = {}
-
-        local function ProcessStep(step,guide)
-            for _,element in ipairs(step.elements) do
-                if element.tag and (element.tag:find("turnin")) then
-                    local ids = element.ids or {element.questId}
-                    for _,id in pairs(ids) do
-                        if addon.IsOnQuest(id) then
-                            futureTurnIns[id] = guide.key
-                        end
-                    end
-                end
-            end
-        end
-        for i = currentStep,#guide.steps do
-            local step = guide.steps[i]
-            if step then
-                ProcessStep(step,guide)
-            end
-        end
-
-        local nextGroup,nextName,nextGuide
-
-        repeat
-            nextGroup,nextName = addon.functions.next(false,guide)
-            nextGuide = addon:FetchGuide(nextGroup,nextName)
-            if nextGuide and nextGuide.steps then
-                if guide.key ~= nextGuide.key then
-                    nextGuide = addon.ProcessGuideTable(nextGuide)
-                    guide = nextGuide
-                    for _,step in ipairs(guide.steps) do
-                        ProcessStep(step,guide)
-                    end
-                else
-                    nextGuide = nil
-                end
-            end
-        until not nextGuide
-
-        return qLog,futureTurnIns
-    end
-    if scanQuests then
-        qLogCache,futureTurnInsCache = scanGuides()
-    end
-    return qLogCache,futureTurnInsCache
-end
-local maxQLogSize = 0
-local maxIndex = 0
-function addon.GetQuestLog(QL, LT, guide, silent, stopGuide, stopStep)
-    if not (QL and LT) then
-        QL = {}
-        LT = {}
-        guide = guide or addon.currentGuide
-    end
-    local name = guide.name
-    local group = addon.functions
-    local qError
-    local eStep
-    local stop
-    local lastQuestAccepted
-    if not (guide and addon.stepLogic.SeasonCheck(guide)) then return end
-    for _, step in ipairs(guide.steps) do
-        local remove = tonumber(step.qremove)
-        if remove then
-            QL[remove] = nil
-        end
-        for en, element in pairs(step.elements) do
-            local ids
-            if element.tag == "accept" or element.tag == "daily" then
-                local id = element.questId or element.ids[1]
-                id = addon.GetQuestId(id,guide)
-                local qname = element.text or tostring(id)
-                LT[id] = false
-                qname = qname:gsub("^Accept ", "")
-                lastQuestAccepted = qname
-                QL[id] = qname
-            elseif element.tag and (element.tag:find("turnin") or element.tag == "abandon") then
-                ids = element.ids or {element.questId}
-                for _,id in pairs(ids) do
-                    id = addon.GetQuestId(id,guide)
-                    if LT[id] == nil and not element.skipIfMissing then
-                        local t = id .. "/" ..
-                                    (element.text or tostring(id)) ..
-                                    "/" .. guide.name
-                        LT[id] = t:gsub("^[Tt]urn in", "")
-                    end
-                    QL[id] = nil
-                end
-            end
-        end
-        local nQuests = 0
-        for n in pairs(QL) do nQuests = nQuests + 1 end
-        if nQuests > maxQLogSize then
-            maxIndex = step.index
-            maxQLogSize = nQuests
-        end
-        if (not silent and (nQuests > maxQuests or step.stop)) or (stopGuide == guide.key and stopStep == step.index) then
-            qError = true
-            eStep = step
-            stop = step.stop
-            break
-        end
-    end
-
-    if not silent then
-        local n = 0
-        print("\n\nGuide: " .. name)
-        for i, v in pairs(QL) do
-            print(format("%s (%d)", v:gsub("^Accept ", ""), i))
-            n = n + 1
-        end
-        print("QuestLog length: " .. n)
-        print(format("QuestLog maximum size: %d - step %d",maxQLogSize,maxIndex))
-        maxQLogSize = 0
-        maxIndex = 0
-    end
-    if qError then
-        if not silent then
-            if stop then
-                print(format("Stopped at step %d", eStep.index or 0))
-            else
-                print(format("Error at step %d: Quest log length greater than " ..
-                                maxQuests, eStep.index or 0))
-                print('Last Quest Accepted: ',lastQuestAccepted)
-            end
-        end
-    else
-        local nextGroup,nextName = group.next(false,guide)
-        local nextGuide = addon:FetchGuide(nextGroup,nextName)
-        if nextGuide and nextGuide.steps then
-            nextGuide = addon.ProcessGuideTable(nextGuide)
-            if guide.key ~= nextGuide.key then
-                return addon.GetQuestLog(QL, LT, nextGuide, silent, stopGuide, stopStep)
-            end
-        elseif eStep and not silent then
-            addon.comms.PrettyPrint("Error at step %d (%s)", eStep.index or 0,guide.name)
-        end
-    end
-
-    if not silent then
-        local prefix = "\n\nQuests missing an accept step:\n"
-        for _, v in pairs(LT) do
-            if type(v) == "string" and not v:find("A Donation of") then
-                print(prefix .. v)
-                prefix = ""
-            end
-        end
-    end
-    return QL
 end
 
 local function SetItemTooltip(tooltip, tooltipInfo)
@@ -415,496 +213,945 @@ else
     _G.GameTooltip:HookScript("OnTooltipSetItem", SetItemTooltip)
 end
 
-local function getQuestData(questLogIndex)
-    if C_QuestLog.GetInfo then
-        local questInfo = C_QuestLog.GetInfo(questLogIndex)
-        if not questInfo then return {} end
-
-        local questID = questInfo.questID
-        local isComplete
-        if C_QuestLog.IsComplete and not questInfo.isHeader and questID and
-            questID > 0 then
-            isComplete = C_QuestLog.IsComplete(questID)
-        end
-
-        return {
-            ["questLogTitleText"] = questInfo.title,
-            ["level"] = questInfo.level,
-            ["isHeader"] = questInfo.isHeader,
-            ["questID"] = questID,
-            ["frequency"] = questInfo.frequency,
-            ["isComplete"] = isComplete
-        }
-    end
-
-    local questLogTitleText, level, _, isHeader, _, isComplete, frequency, questID =
-        GetQuestLogTitle(questLogIndex)
-
-    return {
-        ["questLogTitleText"] = questLogTitleText,
-        ["level"] = level,
-        ["isHeader"] = isHeader,
-        ["questID"] = questID,
-        ["frequency"] = frequency,
-        ["isComplete"] = questID and isComplete
-    }
-end
-
--- Set when orphaned quests are explicitly inventoried.
-addon.orphanedList = nil -- {}
-function addon.GetOrphanedQuests()
-    if addon.player.hardcore then
-        addon.orphanedList = {}
-        return {}, {}
-    end
-    if addon.isHidden or not addon.currentGuide or not addon.currentGuide.key then
-        return {}, {}
-    end
-    local invertedList, orphanedList = {}, {}
-
-    local guideQuests, futureTurnIns = addon.GetExpectedQuestLog()
-
-    local questData, orphanData
-    local isPartOfGuide
-
-    for i = 1, GetNumQuests() do
-        questData = getQuestData(i)
-
-        if not questData.isHeader and questData.questID and questData.questID > 0 then
-            orphanData = {
-                ["questLogTitleText"] = questData.questLogTitleText,
-                ["level"] = questData.level,
-                ["questID"] = questData.questID,
-                ["questLogIndex"] = i
-            }
-
-            isPartOfGuide = guideQuests[questData.questID] or futureTurnIns[questData.questID]
-
-            if not isPartOfGuide and not questData.isComplete then
-                table.insert(invertedList, 1, orphanData)
-
-                orphanedList[questData.questID] = orphanData
-            end
-        end
-
-    end
-
-    -- orphanedList for quest log parsing similar to addon.turnInList
-    addon.orphanedList = orphanedList
-
-    -- invertedList to abandon from questlog bottom, no required refresh on bulk abandon
-    return invertedList
-end
-
-
 local SetAbandonQuest = C_QuestLog.SetAbandonQuest or _G.SetAbandonQuest
 local AbandonQuest = C_QuestLog.AbandonQuest or _G.AbandonQuest
+local GetQuestDifficulty = C_PlayerInfo and C_PlayerInfo.GetContentDifficultyQuestForPlayer
+local GetDifficultyColor = _G.GetDifficultyColor
+local GetQuestDifficultyColor = _G.GetQuestDifficultyColor
 
-function addon.AbandonOrphanedQuests(orphans)
-    -- Likely addon.orphanedList but re-create if empty
-    orphans = orphans or addon.GetOrphanedQuests()
+function addon.ScanGuideQuests(guide, onQuest, firstStep, lastStep, checkpoint)
+    local step, questID, tag, result
 
-    local function abandonQuest(questInfo)
-        addon.comms.PrettyPrint(L"Abandoning %s", questInfo.questLogTitleText)
+    for index = firstStep or 1, math.min(lastStep or #guide.steps, #guide.steps) do
+        if checkpoint then checkpoint() end
+        step = guide.steps[index]
 
-        if C_QuestLog.SetSelectedQuest then
-            C_QuestLog.SetSelectedQuest(questInfo.questID)
-        else
-            _G.SelectQuestLogEntry(questInfo.questLogIndex)
-        end
+        if step then
+            questID = tonumber(step.qremove)
+            if questID then
+                result = onQuest("abandon", questID)
+                if result ~= nil then return result, index end
+            end
 
-        SetAbandonQuest()
-
-        AbandonQuest()
-    end
-
-    local id, questData
-
-    -- Reverse process list, to avoid searching, abandon from bottom
-    for i = #orphans, 1, -1 do
-        questData = orphans[i]
-
-        if C_QuestLog.SetSelectedQuest then
-            abandonQuest(questData)
-        else
-            id = select(8, GetQuestLogTitle(questData.questLogIndex))
-
-            if id == questData.questID then
-                abandonQuest(questData)
-            else
-                for j = 1, GetNumQuests() do
-                    id = select(8, GetQuestLogTitle(j))
-
-                    if id == questData.questID then
-                        abandonQuest(questData)
-
-                        break
+            if step.elements then
+                for _, element in ipairs(step.elements) do
+                    tag = element.tag
+                    if tag == "accept" or tag == "acceptmultiple" or tag == "acceptmap" or tag == "daily"
+                        or tag == "turnin" or tag == "turninmultiple" or tag == "dailyturnin"
+                        or tag == "complete" or tag == "abandon"
+                    then
+                        for _, id in ipairs(element.ids or {tag == "acceptmap" and element.id or element.questId}) do
+                            result = onQuest(tag, id, element)
+                            if result ~= nil then return result, index end
+                        end
                     end
                 end
             end
         end
     end
+end
 
-    -- Workaround async UI draws, abandon won't have completed before next name func called
-    C_Timer.After(2, function()
-        LibStub("AceConfigRegistry-3.0"):NotifyChange(addon.title)
+addon.orphans = {questIDs = {}}
+
+function addon.orphans:IsCurrentRoute(route)
+    return route.guide == addon.currentGuide
+        and route.step == addon.GetGuideProgress()
+        and route.level == UnitLevel("player")
+        and route.hardcore == addon.settings.profile.hardcore
+        and route.enableXpStepSkipping == addon.settings.profile.enableXpStepSkipping
+        and route.autoSkip == (not (addon.isHidden or addon.settings.profile.disableAutoSkip))
+end
+
+function addon.orphans:Scan(work, onComplete)
+    local route = {
+        guide = addon.currentGuide,
+        step = addon.GetGuideProgress(),
+        level = UnitLevel("player"),
+        hardcore = addon.settings.profile.hardcore,
+        enableXpStepSkipping = addon.settings.profile.enableXpStepSkipping,
+        autoSkip = not (addon.isHidden or addon.settings.profile.disableAutoSkip)
+    }
+
+    local frameStart
+    local scan = coroutine.create(function()
+        return work(self, function()
+            if debugprofilestop() - frameStart >= 2 then coroutine.yield() end
+        end, route)
     end)
-end
+    self.scan = scan
 
--- ====================================================================
--- Quest Log Button: Cleanup Orphaned Quests (Retail + Classic support)
--- ====================================================================
+    local resume
+    resume = function()
+        if self.scan ~= scan then return end
 
--- Localization for button/tooltip — don't shadow your global L() accessor
-local Loc = addon and addon.L or nil
-local CLEANUP_LABEL = (Loc and Loc.CLEANUP_ORPHANED_QUESTS) or L"Cleanup Orphaned Quests"
-local CLEANUP_DESC  = (Loc and Loc.CLEANUP_ORPHANED_QUESTS_DESC)
-    or L"Abandons quests that aren't referenced by your current RestedXP guide."
-
--- Icon path for button + tooltip
-local ICON_PATH = "Interface\\AddOns\\" .. addonName .. "\\Textures\\rxp_logo-64"
-local ICON_INLINE = "|T" .. ICON_PATH .. ":14|t "
-
--- ---------- helpers --------------------------------------------------
-local function GetQuestLogParentAndAbandon()
-    -- Retail
-    local qmf = _G.QuestMapFrame
-    if qmf and qmf.DetailsFrame and qmf.DetailsFrame.AbandonButton then
-        return qmf.DetailsFrame, qmf.DetailsFrame.AbandonButton, "RETAIL"
-    end
-
-    -- Popular replacements
-    if _G.ClassicQuestLog and _G.QuestLogFrameAbandonButton then
-        return _G.ClassicQuestLog, _G.QuestLogFrameAbandonButton, "CLASSIC"
-    end
-    if _G.QuestLogExFrame and _G.QuestLogFrameAbandonButton then
-        return _G.QuestLogExFrame, _G.QuestLogExFrameAbandonButton, "CLASSIC"
-    end
-    if _G.QuestGuru and _G.QuestLogFrameAbandonButton then
-        return _G.QuestGuru, _G.QuestLogFrameAbandonButton, "CLASSIC"
-    end
-
-    --Default Quest Log
-    if _G.QuestLogFrame and _G.QuestLogFrameAbandonButton then
-        return _G.QuestLogFrame, _G.QuestLogFrameAbandonButton, "CLASSIC"
-    end
-    return nil, nil, nil
-end
-
-local function BuildOrphanListText(orphans)
-    local t = {}
-    for i = 1, #orphans do
-        local q = orphans[i]
-        local name = q.questLogTitleText or L"Unknown"
-        local lvl  = q.level and format(L" (level %d)", q.level) or ""
-        table.insert(t,name .. lvl)
-    end
-    return table.concat(t, "\n")
-end
-
-local function TrySettingsCleanup(orphans)
-    if addon.SettingsPanel and type(addon.SettingsPanel.CleanupOrphanedQuests) == "function" then
-        if C_Timer and C_Timer.After then
-            C_Timer.After(0, function() addon.SettingsPanel:CleanupOrphanedQuests(orphans) end)
-        else
-            addon.SettingsPanel:CleanupOrphanedQuests(orphans)
-        end
-        return true
-    end
-    if type(addon.CleanupOrphanedQuests) == "function" then
-        if C_Timer and C_Timer.After then
-            C_Timer.After(0, function() addon:CleanupOrphanedQuests(true, orphans) end)
-        else
-            addon:CleanupOrphanedQuests(true, orphans)
-        end
-        return true
-    end
-    return false
-end
-
-function addon.BeginAbandonOrphans(orphans)
-    if not (type(orphans) == "table" and #orphans > 0) then
-        addon.comms.PrettyPrint(L"Cleanup: no orphaned quests to abandon.")
-        return
-    end
-
-    addon.comms.PrettyPrint(L"Cleanup: abandoning %d orphaned quest(s)...", #orphans)
-
-    local i = #orphans
-    local function step()
-        if i < 1 then
-            if C_Timer and C_Timer.After then
-                C_Timer.After(0.5, function()
-                    local reg = LibStub and LibStub("AceConfigRegistry-3.0", true)
-                    if reg and addon and addon.title then
-                        reg:NotifyChange(addon.title)
-                    end
-                end)
-            end
+        if InCombatLockdown() or not self:IsCurrentRoute(route) then
+            self.scan = nil
             return
         end
 
-        local q = orphans[i]
-        i = i - 1
-
-        if C_QuestLog and C_QuestLog.SetSelectedQuest then
-            C_QuestLog.SetSelectedQuest(q.questID)
-        else
-            _G.SelectQuestLogEntry(q.questLogIndex)
+        frameStart = debugprofilestop()
+        local ok, result, index = coroutine.resume(scan)
+        if ok and coroutine.status(scan) ~= "dead" then
+            C_Timer.After(0, resume)
+            return
         end
 
-        if C_QuestLog and C_QuestLog.SetAbandonQuest then
-            C_QuestLog.SetAbandonQuest()
+        self.scan = nil
+        if ok then
+            onComplete(self, result, index, route)
         else
-            _G.SetAbandonQuest()
+            geterrorhandler()(result)
         end
+    end
+    C_Timer.After(0, resume)
+end
 
-        if C_QuestLog and C_QuestLog.AbandonQuest then
-            C_QuestLog.AbandonQuest()
-        else
-            _G.AbandonQuest()
-        end
+function addon.orphans:ScanRouteQuests(
+    guide, onQuest, checkpoint, firstStep, stopGuideKey, stopStep, onStep
+)
+    if not guide or not guide.steps then return false end
 
-        if _G.ConfirmAbandonQuest then
-            _G.ConfirmAbandonQuest()
-        else
-            local f = _G.StaticPopup_FindVisible and _G.StaticPopup_FindVisible("ABANDON_QUEST")
-            if f and f.button1 and f.button1.Click then
-                f.button1:Click()
+    local routes = {
+        {guide = guide, required = true, firstStep = firstStep}
+    }
+    local scanned = {}
+    local unresolved
+    local routeIndex, route = 1
+
+    while routeIndex <= #routes do
+        route = routes[routeIndex]
+        routeIndex = routeIndex + 1
+
+        local seen = {}
+        local current, link, startStep = route.guide, route.links, route.firstStep or 1
+
+        repeat
+            if link then
+                checkpoint()
+                current = addon.ResolveNextGuide(current, link)
+                checkpoint()
+                current = addon:FetchGuide(current)
+                if not current or not current.steps then
+                    unresolved = unresolved or route.required
+                    break
+                end
+            end
+
+            local key = current.key or current
+            if seen[key] then
+                unresolved = unresolved or route.required
+                break
+            end
+
+            -- A guide reached through a click still needs validation if an automatic route reaches it.
+            if scanned[key] == true or scanned[key] == route.required then
+                break
+            end
+
+            seen[key] = true
+
+            if startStep == 1 or current.loop then
+                scanned[key] = route.required
+            end
+
+            if stopGuideKey and not addon.stepLogic.SeasonCheck(current) then
+                return
+            end
+
+            if link then
+                if addon.currentGuide and current.key and current.key == addon.currentGuide.key then
+                    current = addon.currentGuide
+                else
+                    current = addon.ProcessGuideTable(current)
+                end
+            end
+
+            local step, links
+            local scanQuest = function(tag, questID, element)
+                if tag == "collect" and (element.subtract or element.checkObjectives) then
+                    local objectiveQuestID = addon.GetQuestId(questID, current, true)
+
+                    if objectiveQuestID ~= questID then
+                        if onQuest(tag, questID, element, step, current, route.required) then
+                            return true
+                        end
+
+                        questID = objectiveQuestID
+                    end
+                elseif element and tag ~= "acceptmap" and tag ~= "collect" then
+                    questID = addon.GetQuestId(
+                        questID,
+                        current,
+                        tag == "complete" or tag:find("turnin", 1, true)
+                    )
+                end
+
+                return onQuest(tag, questID, element, step, current, route.required)
+            end
+
+            local atStopGuide = stopGuideKey and current.key == stopGuideKey
+            local lastStep = atStopGuide and math.min(stopStep, #current.steps) or #current.steps
+
+            for index = stopGuideKey and startStep or 1, lastStep do
+                checkpoint()
+                step = current.steps[index]
+                if step and (index >= startStep or current.loop or (step.sticky and step.active)) then
+                    if not stopGuideKey then
+                        for _, element in ipairs(step.elements or {}) do
+                            if element.tag == "collect"
+                                and element.questId
+                                and element.questId > 0
+                                and scanQuest("collect", element.questId, element)
+                            then
+                                return current, index
+                            end
+
+                            links = element.next or (element.tag == "skipto" and element.arg == "guide"
+                                and element.parent and element.target)
+
+                            if links and links ~= "" then
+                                routes[#routes + 1] = {
+                                    guide = current,
+                                    links = links,
+                                    required = route.required and element.tag ~= "clicknext"
+                                }
+                            end
+                        end
+                    end
+
+                    if addon.ScanGuideQuests(current, scanQuest, index, index) then
+                        return current, index
+                    end
+
+                    if onStep then
+                        onStep(current, step, index, route.required)
+                    end
+                end
+            end
+
+            if atStopGuide then
+                return current, stopStep
+            end
+
+            if current.loop and not stopGuideKey then
+                break
+            end
+
+            link = current.next
+            startStep = 1
+        until not link or link == ""
+    end
+
+    if unresolved then return false end
+end
+
+function addon.orphans:ProtectsQuest(tag, questID, element, step)
+    if tag:find("turnin", 1, true) then
+        return true
+    end
+
+    local needsQuest =
+        (tag == "complete" and not element.skipIfMissing and not element.textOnly)
+        or (tag == "collect" and (not element.textOnly or element.hideText)
+            and (element.objFlags == 0 or element.subtract or element.checkObjectives))
+    if not needsQuest then
+        return false
+    end
+
+    if addon.settings.profile.disableAutoSkip or addon.isHidden then
+        return true
+    end
+
+    local onlyThisQuest
+    for _, guard in ipairs(step.elements) do
+        if guard.tag == "isOnQuest"
+            and not guard.reverse
+            and guard.questIds[1] == questID
+        then
+            onlyThisQuest = true
+
+            for index = 2, #guard.questIds do
+                if guard.questIds[index] ~= questID then
+                    onlyThisQuest = false
+                    break
+                end
+            end
+
+            if onlyThisQuest then
+                return false
             end
         end
+    end
+    return true
+end
 
-        if C_Timer and C_Timer.After then
-            C_Timer.After(0.15, step)
-        else
-            step()
+function addon.orphans:GetRouteQuests(guide, currentStep, checkpoint, report)
+    if type(guide) ~= "table" or not guide.key
+        or type(guide.steps) ~= "table" or #guide.steps == 0
+        or type(currentStep) ~= "number" or currentStep < 1 or currentStep % 1 ~= 0
+        or type(checkpoint) ~= "function"
+        or (report ~= nil and type(report) ~= "table")
+    then
+        return
+    end
+
+    local startGuide = guide
+
+    if not guide.standalone then
+        local list = addon.guideList[guide.groupdisplayname or guide.group]
+
+        if not list and guide.group then
+            list = addon.guideList["*" .. guide.group]
+        end
+
+        if list then
+            startGuide = addon:FetchGuide(list.defaultGroup_, list.defaultGuide_)
+
+            if startGuide and startGuide.steps and startGuide.key ~= guide.key then
+                startGuide = addon.ProcessGuideTable(startGuide)
+            else
+                startGuide = guide
+            end
         end
     end
 
-    step()
-end
+    local routeQuests = {}
+    local matchedGuide
 
-local function VerifyThenFallback(originalOrphans)
-    local wasHidden = addon.isHidden
-    addon.isHidden = false
-    local still = addon.GetOrphanedQuests()
-    addon.isHidden = wasHidden
+    while not matchedGuide do
+        if report then
+            report.questLog, report.accepted, report.missingAccepts = {}, {}, {}
+            report.questCount, report.maximumSize, report.maximumStep = 0, 0, 0
+            report.errorStep, report.stopStep, report.lastQuestAccepted = nil, nil, nil
+        end
 
-    if still and #still > 0 then
-        addon.comms.PrettyPrint(L"Cleanup: Settings handler did not complete; using fallback.")
-        addon.BeginAbandonOrphans(originalOrphans)
-    else
-        addon.comms.PrettyPrint(L"Cleanup: completed via Settings handler.")
-    end
-end
-
-local function RXP_RunCleanupOrphanedQuests()
-    if not (addon.currentGuide and addon.currentGuide.key) then
-        addon.comms.PrettyPrint(L"Cleanup: no active guide detected.")
-        return
-    end
-
-    -- ensure GetOrphanedQuests() returns data even if UI = hidden
-    local wasHidden = addon.isHidden
-    addon.isHidden = false
-    local orphans = addon.GetOrphanedQuests()
-    addon.isHidden = wasHidden
-
-    local count = (orphans and #orphans) or 0
-    if count == 0 then
-        addon.comms.PrettyPrint(L"Cleanup: no orphaned quests found.")
-        return
-    end
-
-    local listText = BuildOrphanListText(orphans)
-    local DLG = "RXP_CONFIRM_ORPHANED_CLEANUP_LIST"
-    if not _G.StaticPopupDialogs[DLG] then
-        _G.StaticPopupDialogs[DLG] = {
-            text = L"Abandon the following quests?\n%s",
-            button1 = ACCEPT,
-            button2 = CANCEL,
-            OnAccept = function(_, data)
-                if TrySettingsCleanup(data) then
-                    if C_Timer and C_Timer.After then
-                        C_Timer.After(0.25, function() VerifyThenFallback(data) end)
-                    else
-                        VerifyThenFallback(data)
+        matchedGuide = self:ScanRouteQuests(
+            startGuide,
+            function(tag, questID, element, _, current, required)
+                if tag == "abandon" or tag:find("turnin", 1, true) then
+                    routeQuests[questID] = nil
+                    if report and required and not report.stopStep and not report.errorStep then
+                        if element and not report.accepted[questID]
+                            and not report.missingAccepts[questID]
+                            and not element.skipIfMissing
+                        then
+                            report.missingAccepts[questID] = format(
+                                "%s/%s/%s",
+                                tostring(questID),
+                                (tostring(element.text or questID):gsub("^[Tt]urn in", "")),
+                                current.name or ""
+                            )
+                        end
+                        if report.questLog[questID] then
+                            report.questCount = report.questCount - 1
+                        end
+                        report.questLog[questID] = nil
                     end
-                else
-                    addon.BeginAbandonOrphans(data)
+                elseif tag == "accept" or tag == "acceptmultiple"
+                    or tag == "acceptmap" or tag == "daily"
+                then
+                    routeQuests[questID] = true
+                    if report and required and not report.stopStep and not report.errorStep then
+                        if not report.questLog[questID] then
+                            report.questCount = report.questCount + 1
+                        end
+                        report.questLog[questID] = tostring(element.text or questID):gsub("^Accept ", "")
+                        report.accepted[questID] = true
+                        report.missingAccepts[questID] = nil
+                        report.lastQuestAccepted = report.questLog[questID]
+                    end
                 end
             end,
-            timeout = 0,
-            whileDead = 1,
-            hideOnEscape = 1,
-            showAlert = 0,
-            preferredIndex = 3,
-        }
-    end
-    _G.StaticPopup_Show(DLG, listText, nil, orphans)
-end
+            checkpoint,
+            1,
+            guide.key,
+            currentStep,
+            report and function(_, step, index, required)
+                if not required or report.stopStep or report.errorStep then return end
 
--- ---------- UI creation Retail + ClassicQuestLog -------
+                if report.questCount > report.maximumSize then
+                    report.maximumSize = report.questCount
+                    report.maximumStep = step.index or index
+                end
 
-local cleanupBtn
-local createdCleanupBtn = false
+                if step.stop then
+                    report.stopStep = step.index or index
+                elseif maxQuests and report.questCount > maxQuests then
+                    report.errorStep = step.index or index
+                end
+            end
+        )
 
-local function SetCleanupBtnEnabled(enabled)
-    if not cleanupBtn then return end
-    if enabled then
-        cleanupBtn:Enable()
-        cleanupBtn:SetAlpha(1)
-    else
-        cleanupBtn:Disable()
-        cleanupBtn:SetAlpha(0.5)
-    end
-end
-
-local function AnchorCleanupButton()
-    if not cleanupBtn or not cleanupBtn:GetParent() then return end
-    cleanupBtn.AnchorCleanupButton = AnchorCleanupButton
-    local _, abandon = GetQuestLogParentAndAbandon()
-    if abandon and abandon:IsShown() then
-        cleanupBtn:ClearAllPoints()
-        cleanupBtn:SetParent(abandon:GetParent())
-        cleanupBtn:SetPoint("TOPLEFT", abandon, "BOTTOMLEFT", 0, -1)
-    else
-        -- Defensive fallback inside parent
-        cleanupBtn:ClearAllPoints()
-        cleanupBtn:SetPoint("BOTTOMLEFT", cleanupBtn:GetParent(), "BOTTOMLEFT", 20, 45)
-    end
-end
-
-local function CreateCleanupButton()
-    if createdCleanupBtn then return end
-
-    -- Ensure the relevant Blizzard UI is loaded
-    if not GetQuestLogParentAndAbandon() and _G.UIParentLoadAddOn then
-        pcall(_G.UIParentLoadAddOn, "Blizzard_WorldMap")   -- Retail
-        pcall(_G.UIParentLoadAddOn, "Blizzard_QuestLog")   -- Classic
-    end
-
-    local parent, _, flavor = GetQuestLogParentAndAbandon()
-    if not parent then return end
-
-    cleanupBtn = CreateFrame("Button", "RXPQuestLogCleanupButton", parent, "UIPanelButtonTemplate")
-    cleanupBtn:SetText(ICON_INLINE .. CLEANUP_LABEL)
-    cleanupBtn:SetSize(200, 22)
-    addon.cleanupBtn = cleanupBtn
-    AnchorCleanupButton()
-
-    cleanupBtn:SetScript("OnClick", function()
-        if InCombatLockdown and InCombatLockdown() then
-            addon.comms.PrettyPrint(L"You can't do that in combat.")
+        if matchedGuide == false then
             return
         end
-        RXP_RunCleanupOrphanedQuests()
-    end)
 
-    cleanupBtn:SetScript("OnEnter", function(self)
-        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-        GameTooltip:SetText("|T" .. ICON_PATH .. ":16|t " .. CLEANUP_LABEL, 1, 1, 1)
-        GameTooltip:AddLine(CLEANUP_DESC, nil, nil, nil, true)
-        if InCombatLockdown and InCombatLockdown() then
-            GameTooltip:AddLine("\nUnavailable in combat.", 1, 0.2, 0.2, true)
+        if not matchedGuide then
+            wipe(routeQuests)
+
+            if startGuide == guide then
+                break
+            end
+
+            startGuide = guide
         end
-        GameTooltip:Show()
+    end
+
+    if self:ScanRouteQuests(guide, function(tag, questID, element, step)
+        if self:ProtectsQuest(tag, questID, element, step) then
+            routeQuests[questID] = true
+        end
+    end, checkpoint, currentStep) == false then
+        return
+    end
+
+    return routeQuests
+end
+
+function addon.orphans:CanCleanup()
+    local guide = addon.currentGuide
+
+    if addon.player.hardcore or not guide or not guide.key or guide.empty then
+        return false
+    end
+
+    return not (guide.group and strlower(guide.group):find("prep"))
+end
+
+function addon.orphans:IsOrphaned(questID)
+    return self.questIDs[questID] == true
+        and self:CanCleanup()
+        and self:IsCurrentRoute(self.route)
+end
+
+function addon.orphans:GetQuests(checkpoint, route)
+    local orphans = {}
+    wipe(self.questIDs)
+
+    if not self:CanCleanup() then
+        return
+    end
+
+    local routeQuests = self:GetRouteQuests(route.guide, route.step, checkpoint)
+    if not routeQuests then
+        return
+    end
+
+    local title, level, isHeader, questID, category, questLink
+    local categoryIndex = 0
+
+    for index = 1, GetNumQuests() do
+        title, level, _, isHeader, _, _, _, questID = GetQuestLogTitle(index)
+
+        if isHeader then
+            categoryIndex = index
+            category = not addon.IsSecretValue(title) and title or nil
+        elseif not addon.IsSecretValue(questID)
+            and questID
+            and questID > 0
+        then
+            questLink = format(
+                "|cffffff00|Hquest:%d|h[%s]|h|r",
+                questID,
+                not addon.IsSecretValue(title) and title or questID
+            )
+
+            if routeQuests[questID] then
+                addon.comms.PrettyDebug("Orphans: %s (%d) kept (route)", questLink, questID)
+            elseif addon.IsQuestComplete(questID, index) then
+                addon.comms.PrettyDebug("Orphans: %s (%d) kept (complete)", questLink, questID)
+            else
+                orphans[#orphans + 1] = {
+                    questLogTitleText = title,
+                    level = not addon.IsSecretValue(level) and level or nil,
+                    questID = questID,
+                    questLogIndex = index,
+                    category = category,
+                    categoryIndex = categoryIndex
+                }
+                self.questIDs[questID] = true
+            end
+        end
+    end
+
+    self.route = route
+    return orphans
+end
+
+function addon.orphans:AbandonQuest(questID, index)
+    if InCombatLockdown() then
+        return
+    end
+
+    if C_QuestLog.SetSelectedQuest then
+        if C_QuestLog.CanAbandonQuest and not C_QuestLog.CanAbandonQuest(questID) then
+            return
+        end
+
+        if C_QuestLog.IsOnQuest and not C_QuestLog.IsOnQuest(questID) then
+            return
+        end
+
+        C_QuestLog.SetSelectedQuest(questID)
+    else
+        if not index or select(8, GetQuestLogTitle(index)) ~= questID then
+            index = addon.GetLogIndexForQuestID(questID)
+
+            if not index or select(8, GetQuestLogTitle(index)) ~= questID then
+                return
+            end
+        end
+
+        _G.SelectQuestLogEntry(index)
+    end
+
+    SetAbandonQuest()
+    AbandonQuest()
+end
+
+function addon.orphans:AbandonQuests(selectedQuests)
+    if self.scan or InCombatLockdown() or not next(selectedQuests) then return end
+
+    self:Scan(self.GetQuests, function(this, orphans)
+        if not orphans then return end
+
+        -- Abandon from the end of the quest log so earlier saved indexes stay valid.
+        local quest
+        for i = #orphans, 1, -1 do
+            quest = orphans[i]
+            if selectedQuests[quest.questID] then
+                this:AbandonQuest(quest.questID, quest.questLogIndex)
+            end
+        end
     end)
-    cleanupBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
+end
 
-    createdCleanupBtn = true
-    SetCleanupBtnEnabled(not (InCombatLockdown and InCombatLockdown()))
-    cleanupBtn:SetShown(not addon.isHidden and not addon.player.hardcore)
+function addon.orphans:ShowCleanup()
+    if self.window or self.scan or InCombatLockdown() then return end
 
-    -- Re-anchor
-    if parent.HookScript then
-        parent:HookScript("OnShow", function()
-            AnchorCleanupButton()
-            if cleanupBtn then
-                local enabled = addon.currentGuide and not addon.currentGuide.empty
-                local grp = addon.currentGuide and addon.currentGuide.group
-                local isPrepGuide = grp and strlower(grp):find("prep")
-                cleanupBtn:SetShown(not addon.isHidden and not addon.player.hardcore and enabled and not isPrepGuide)
+    self:Scan(self.GetQuests, self.ShowCleanupWindow)
+end
+
+function addon.orphans:ShowCleanupWindow(orphans)
+    local hasOrphans = orphans and #orphans > 0
+    local fullHeight, maxListHeight = 334, 240
+
+    local AceGUI = LibStub("AceGUI-3.0")
+
+    local window = addon.comms.CreateWindow(
+        format("RestedXP %s", L("Cleanup Orphaned Quests")),
+        (hasOrphans or not orphans) and 300 or 220,
+        hasOrphans and fullHeight or 86
+    )
+
+    window:EnableResize(false)
+    window:SetLayout("Table")
+    window:SetUserData("table", {
+        columns = hasOrphans and {{weight = 1}, 80, 88} or {{weight = 1}},
+        spaceH = 8,
+        spaceV = 10
+    })
+    window:PauseLayout()
+
+    local prompt = AceGUI:Create("RXPV2CommsText")
+    prompt:SetFontSize(11)
+
+    if hasOrphans then
+        prompt:SetText(L("Abandon the following quests?"))
+    elseif orphans then
+        prompt:SetText(L("No orphaned quests found."))
+    else
+        prompt:SetText(L("Quest cleanup is unavailable for this guide."))
+    end
+    prompt:SetFullWidth(true)
+    prompt:SetUserData("cell", {colspan = 3})
+    window:AddChild(prompt)
+
+    local cancel = AceGUI:Create("RXPV2Button")
+    cancel:SetText(hasOrphans and _G.CANCEL or _G.CLOSE)
+    cancel:SetWidth(hasOrphans and 80 or 108)
+    cancel:SetUserData("cell", {alignH = "right"})
+    cancel:SetCallback("OnClick", function()
+        window:Hide()
+    end)
+
+    local list
+    if hasOrphans then
+        local selectedQuests = {}
+
+        local abandon = AceGUI:Create("RXPV2Button")
+        abandon:SetText(_G.ABANDON_QUEST_ABBREV)
+        abandon:SetFullWidth(true)
+        abandon:SetCallback("OnClick", function()
+            if not next(selectedQuests) then return end
+
+            local questsToAbandon = CopyTable(selectedQuests)
+            local questNames = {}
+            for _, quest in ipairs(orphans) do
+                if questsToAbandon[quest.questID] then
+                    local questName = quest.questLogTitleText or _G.UNKNOWN
+                    if quest.level then
+                        questName = format("%s (%s %d)", questName, _G.LEVEL, quest.level)
+                    end
+                    questNames[#questNames + 1] = "- " .. questName
+                end
             end
+
+            addon.comms:ShowConfirmation(
+                format("RestedXP %s", L("Cleanup Orphaned Quests")),
+                L("Abandon the following quests?") .. "\n\n" .. table.concat(questNames, "\n"),
+                L("Confirm"),
+                function()
+                    window:Hide()
+                    self:AbandonQuests(questsToAbandon)
+                end,
+                {width = 360, anchor = _G.StaticPopup1, autoHeight = true}
+            )
         end)
+
+        list = AceGUI:Create("RXPV2ScrollFrame")
+        list:SetLayout("Flow")
+        list:SetFullWidth(true)
+        list:SetHeight(maxListHeight)
+        list:SetUserData("cell", {colspan = 3})
+        list:PauseLayout()
+
+        local clear = AceGUI:Create("RXPV2Button")
+        clear:SetText(L("Clear All"))
+        clear:SetWidth(96)
+        clear:SetCallback("OnClick", function()
+            wipe(selectedQuests)
+            for _, row in ipairs(list.children) do
+                if row.SetChecked then row:SetChecked(false) end
+            end
+
+            clear:SetDisabled(true)
+            abandon:SetDisabled(true)
+        end)
+
+        local difficulty
+        for _, quest in ipairs(orphans) do
+            difficulty = GetQuestDifficulty and GetQuestDifficulty(quest.questID)
+            if addon.IsSecretValue(difficulty) then
+                difficulty = nil
+            end
+
+            quest.difficulty = difficulty or math.huge
+
+            if difficulty and GetDifficultyColor then
+                quest.difficultyColor = GetDifficultyColor(difficulty)
+            elseif quest.level and GetQuestDifficultyColor then
+                quest.difficultyColor = GetQuestDifficultyColor(quest.level)
+            end
+        end
+
+        table.sort(orphans, function(a, b)
+            if a.categoryIndex ~= b.categoryIndex then
+                return a.categoryIndex < b.categoryIndex
+            end
+
+            if a.difficulty ~= b.difficulty then
+                return a.difficulty < b.difficulty
+            end
+
+            local aLevel, bLevel = a.level or math.huge, b.level or math.huge
+            if aLevel ~= bLevel then
+                return aLevel < bLevel
+            end
+
+            return a.questLogIndex < b.questLogIndex
+        end)
+
+        local labelWidth = 0
+        local categoryIndex, heading, row, title, difficultyColor
+        for _, quest in ipairs(orphans) do
+            if quest.categoryIndex ~= categoryIndex then
+                categoryIndex = quest.categoryIndex
+
+                if quest.category then
+                    heading = AceGUI:Create("RXPV2SectionHeading")
+                    heading:SetFullWidth(true)
+                    heading:SetText(quest.category)
+                    list:AddChild(heading)
+                end
+            end
+
+            selectedQuests[quest.questID] = true
+
+            row = AceGUI:Create("RXPV2OptionRow")
+            row:SetFullWidth(true)
+            row:SetSetting(selectedQuests, quest.questID, function(questID, checked)
+                if not checked then selectedQuests[questID] = nil end
+
+                clear:SetDisabled(not next(selectedQuests))
+                abandon:SetDisabled(not next(selectedQuests))
+            end)
+
+            title = quest.questLogTitleText or _G.UNKNOWN
+            if quest.level then
+                title = format("%s (%s %d)", title, _G.LEVEL, quest.level)
+            end
+
+            difficultyColor = quest.difficultyColor
+            if difficultyColor then
+                title = format(
+                    "|c%s%s|r",
+                    addon.settings:RGBToString(
+                        difficultyColor.r,
+                        difficultyColor.g,
+                        difficultyColor.b
+                    ),
+                    title
+                )
+            end
+
+            row:SetLabel(title)
+            labelWidth = math.max(labelWidth, row:GetLabelWidth())
+
+            row:SetCallback("OnEnter", function(this)
+                if addon.EnsureQuestData(quest.questID) then
+                    addon.ui.v2.Hyperlink_OnEnter(this.frame, format("quest:%d", quest.questID))
+                end
+            end)
+
+            row:SetCallback("OnLeave", function(this)
+                addon.ActiveStepElementOnLeave(this.frame)
+            end)
+            list:AddChild(row)
+        end
+
+        window:SetWidth(math.min(math.max(300, math.ceil(labelWidth) + 80), UIParent:GetWidth() - 40))
+        list:ResumeLayout()
+
+        window:AddChildren(list, clear, cancel, abandon)
+    else
+        window:AddChild(cancel)
     end
 
-    if flavor == "RETAIL" and _G.WorldMapFrame and _G.WorldMapFrame.HookScript then
-        _G.WorldMapFrame:HookScript("OnShow", function()
-            AnchorCleanupButton()
-            if cleanupBtn then
-                cleanupBtn:SetShown(not addon.isHidden and not addon.player.hardcore)
-            end
-        end)
+    window:SetCallback("OnClose", function(this)
+        self.window = nil
+        this:Release()
+    end)
+
+    window:ResumeLayout()
+    window:DoLayout()
+
+    if list then
+        local contentHeight = list:GetContentHeight()
+        if contentHeight > 0 and contentHeight < maxListHeight then
+            list:SetHeight(contentHeight)
+            window:SetHeight(fullHeight - (maxListHeight - contentHeight))
+        end
+    end
+
+    self.window = window
+    if addon.game == "FOREVER" and _G.QuestMapFrame and _G.QuestMapFrame:IsShown() then
+        window.frame:ClearAllPoints()
+        window.frame:SetPoint("BOTTOMLEFT", _G.QuestMapFrame, "BOTTOMRIGHT", 20, 0)
+    end
+    window:Show()
+end
+
+function addon.orphans:GetQuestLogParentAndAbandon()
+    local details = _G.QuestMapFrame and _G.QuestMapFrame.DetailsFrame
+    if details and details.AbandonButton then
+        return addon.game == "FOREVER" and _G.QuestMapFrame or details, details.AbandonButton
+    end
+
+    if _G.ClassicQuestLog and _G.QuestLogFrameAbandonButton then
+        return _G.ClassicQuestLog, _G.QuestLogFrameAbandonButton
+    end
+    if _G.QuestLogExFrame and _G.QuestLogExFrameAbandonButton then
+        return _G.QuestLogExFrame, _G.QuestLogExFrameAbandonButton
+    end
+    if (_G.QuestGuru or _G.QuestLogFrame) and _G.QuestLogFrameAbandonButton then
+        return _G.QuestGuru or _G.QuestLogFrame, _G.QuestLogFrameAbandonButton
     end
 end
 
-local function ReanchorCleanupButtonIfNeeded()
-    if not cleanupBtn or not cleanupBtn:IsShown() then return end
-    AnchorCleanupButton()
+function addon.orphans:RefreshCleanupButton()
+    if not self.button then return end
+    self.button:SetShown(not addon.isHidden and self:CanCleanup())
+
+    local parent, abandon = self:GetQuestLogParentAndAbandon()
+    self.button:ClearAllPoints()
+
+    if parent and parent == _G.QuestMapFrame then
+        if _G.WorldMapFrame and _G.WorldMapFrame.SidePanelToggle then
+            self.button:SetPoint("RIGHT", _G.WorldMapFrame.SidePanelToggle, "LEFT", -4, 0)
+        else
+            self.button:SetPoint("RIGHT", parent, "BOTTOMLEFT", -36, 18)
+        end
+    elseif abandon and abandon:IsShown() then
+        self.button:SetParent(abandon:GetParent())
+        self.button:SetPoint("TOPLEFT", abandon, "BOTTOMLEFT", 0, -1)
+    else
+        self.button:SetPoint("BOTTOMLEFT", self.button:GetParent(), "BOTTOMLEFT", 20, 45)
+    end
 end
 
--- ---------- events ---------------------------------------------------
-do
-    local f = CreateFrame("Frame")
-    f:RegisterEvent("ADDON_LOADED")
-    f:RegisterEvent("PLAYER_ENTERING_WORLD")
-    f:RegisterEvent("PLAYER_REGEN_DISABLED")
-    f:RegisterEvent("PLAYER_REGEN_ENABLED")
+function addon.orphans:UpdateTheme()
+    if not self.button then return end
 
+    local filter = addon.v2:GetTextureFilter()
+    if self.button.logo then
+        self.button.logo:SetTexture(addon.ui.v2:GetTexture("rxp-icon-logo"), nil, nil, filter)
+    else
+        local logoPath = addon.v2:GetTheme().guideWindow.logo
+        self.button:GetNormalTexture():SetTexture(logoPath, nil, nil, filter)
+        self.button:GetDisabledTexture():SetTexture(logoPath, nil, nil, filter)
+    end
+end
+
+function addon.orphans:SetupCleanupButton()
+    if self.button then
+        self:RefreshCleanupButton()
+        return
+    end
+
+    local parent, abandon = self:GetQuestLogParentAndAbandon()
+    if not parent and _G.UIParentLoadAddOn then
+        pcall(_G.UIParentLoadAddOn, "Blizzard_WorldMap") -- Retail
+        pcall(_G.UIParentLoadAddOn, "Blizzard_QuestLog") -- Classic
+        parent, abandon = self:GetQuestLogParentAndAbandon()
+    end
+    if not parent or self.button then return end
+
+    self.button = CreateFrame("Button", "RXPQuestLogCleanupButton", parent,
+                              parent ~= _G.QuestMapFrame and "UIPanelButtonTemplate" or nil)
+    if parent == _G.QuestMapFrame then
+        self.button:SetSize(30, 30)
+        self.button:RegisterForClicks("LeftButtonUp")
+
+        local logo = self.button:CreateTexture(nil, "ARTWORK")
+        logo:SetAllPoints(self.button)
+        self.button:SetNormalTexture(logo)
+
+        local disabledLogo = self.button:CreateTexture(nil, "ARTWORK")
+        disabledLogo:SetAllPoints(self.button)
+        disabledLogo:SetDesaturated(true)
+        self.button:SetDisabledTexture(disabledLogo)
+        self.button:SetHighlightTexture(addon.ui.v2:GetTexture("configurator-option-hover"), "BLEND")
+
+        self.button.rxpTooltipText = L("Cleanup Orphaned Quests")
+        self.button.rxpTooltipDescription = L("Cleanup obsolete or leftover quests")
+        self.button:SetScript("OnEnter", addon.ui.v2.Button_OnEnter)
+    else
+        self.button:SetSize(200, 22)
+        self.button:SetText(L("Cleanup Orphaned Quests"))
+
+        local label = self.button:GetFontString()
+        label:ClearAllPoints()
+        label:SetPoint("LEFT", self.button, "LEFT", 26, 0)
+        label:SetPoint("RIGHT", self.button, "RIGHT", -8, 0)
+        label:SetJustifyH("LEFT")
+
+        self.button.logo = self.button:CreateTexture(nil, "ARTWORK")
+        self.button.logo:SetSize(14, 14)
+        self.button.logo:SetPoint("LEFT", self.button, "LEFT", 8, 0)
+
+        self.button:SetScript("OnEnter", function(this)
+            if this:IsForbidden() or GameTooltip:IsForbidden() then return end
+
+            GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
+            GameTooltip:SetText(L("Cleanup Orphaned Quests"), 1, 1, 1)
+            GameTooltip:AddLine(L("Cleanup obsolete or leftover quests"), nil, nil, nil, true)
+            GameTooltip:Show()
+        end)
+    end
+
+    self.button:SetScript("OnLeave", addon.ui.v2.Button_OnLeave)
+    self.button:SetScript("OnClick", function() self:ShowCleanup() end)
+
+    self:UpdateTheme()
+    self.button:SetEnabled(not InCombatLockdown())
+    self:RefreshCleanupButton()
+
+    parent:HookScript("OnShow", function() self:RefreshCleanupButton() end)
+    if _G.WorldMapFrame and _G.QuestMapFrame and parent == _G.QuestMapFrame.DetailsFrame then
+        _G.WorldMapFrame:HookScript("OnShow", function() self:RefreshCleanupButton() end)
+    end
+end
+
+function addon.orphans:Setup()
     local hookedToggle = false
 
-    f:SetScript("OnEvent", function(_, ev, arg1)
+    hooksecurefunc(addon, "UpdateTheme", function() self:UpdateTheme() end)
+
+    -- The quest log may load before or after Setup runs.
+    local frame = CreateFrame("Frame")
+    frame:RegisterEvent("ADDON_LOADED")
+    frame:RegisterEvent("PLAYER_ENTERING_WORLD")
+    frame:RegisterEvent("PLAYER_REGEN_DISABLED")
+    frame:RegisterEvent("PLAYER_REGEN_ENABLED")
+
+    frame:SetScript("OnEvent", function(_, ev, arg1)
         if ev == "ADDON_LOADED" then
-            if arg1 == "Blizzard_QuestLog" or arg1 == "Blizzard_WorldMap" or arg1 == addonName then
-                CreateCleanupButton()
+            if not self.button and (arg1 == "Blizzard_QuestLog" or arg1 == "Blizzard_WorldMap") then
+                self:SetupCleanupButton()
             end
 
         elseif ev == "PLAYER_ENTERING_WORLD" then
-            CreateCleanupButton()
-            cleanupBtn.hook = function()
-                CreateCleanupButton()
-                ReanchorCleanupButtonIfNeeded()
-            end
+            self:SetupCleanupButton()
 
             if not hookedToggle then
                 if _G.ToggleQuestLog then
                     hookedToggle = true
-                    cleanupBtn.hookedToggle = hookedToggle
-                    hooksecurefunc("ToggleQuestLog", cleanupBtn.hook)
-                elseif _G.WorldMapFrame and _G.WorldMapFrame.HookScript then
+                    hooksecurefunc("ToggleQuestLog", function() self:SetupCleanupButton() end)
+                elseif not self.button and _G.WorldMapFrame and _G.WorldMapFrame.HookScript then
                     hookedToggle = true
-                    _G.WorldMapFrame:HookScript("OnShow", cleanupBtn.hook)
+                    _G.WorldMapFrame:HookScript("OnShow", function() self:SetupCleanupButton() end)
                 end
             end
 
-            if cleanupBtn then
-                cleanupBtn:SetShown(not addon.isHidden and not addon.player.hardcore)
+        elseif self.button and (ev == "PLAYER_REGEN_DISABLED" or ev == "PLAYER_REGEN_ENABLED") then
+            self.button:SetEnabled(ev == "PLAYER_REGEN_ENABLED")
+        end
+    end)
+
+    self:SetupCleanupButton()
+end
+
+function addon.GetQuestLog()
+    if addon.orphans.scan then return end
+
+    local report
+    addon.orphans:Scan(function(this, checkpoint, route)
+        if not route.guide or not route.guide.steps then return end
+        report = {}
+        return this:GetRouteQuests(route.guide, route.step, checkpoint, report)
+    end, function(_, routeQuests)
+        if not routeQuests or not report then return end
+
+        print("\n\nGuide: " .. addon.currentGuide.name)
+        for questID, questName in pairs(report.questLog) do
+            print(format("%s (%s)", questName, tostring(questID)))
+        end
+
+        print("QuestLog length: " .. report.questCount)
+        print(format(
+            "QuestLog maximum size: %d - step %d",
+            report.maximumSize,
+            report.maximumStep
+        ))
+
+        if report.stopStep then
+            print(format("Stopped at step %d", report.stopStep))
+        elseif report.errorStep then
+            print(format(
+                "Error at step %d: Quest log length greater than %d",
+                report.errorStep,
+                maxQuests
+            ))
+            print("Last Quest Accepted: " .. tostring(report.lastQuestAccepted))
+        end
+
+        local prefix = "\n\nQuests missing an accept step:\n"
+        for _, missingAccept in pairs(report.missingAccepts) do
+            if not missingAccept:find("A Donation of") then
+                print(prefix .. missingAccept)
+                prefix = ""
             end
-
-        elseif ev == "PLAYER_REGEN_DISABLED" then
-            SetCleanupBtnEnabled(false)
-
-        elseif ev == "PLAYER_REGEN_ENABLED" then
-            SetCleanupBtnEnabled(true)
         end
     end)
 end
-
-
---[[ no longer necessary
--- Classic / Cata
-if _G.ToggleQuestLog and _G.QuestLogFrame then
-    hooksecurefunc("ToggleQuestLog", function()
-        if _G.QuestLogFrame:IsShown() then
-            -- Update before UpdateQuestButton fires
-            addon.GetOrphanedQuests()
-        else
-            -- Inventory orphaned quests on close
-            addon:ScheduleTask(addon.GetOrphanedQuests)
-        end
-    end)
--- else
---     addon.game == 'RETAIL'
-end
-]]

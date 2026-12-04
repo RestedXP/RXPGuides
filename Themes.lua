@@ -451,6 +451,10 @@ function addon.v2:GetTheme()
     return self.themes[addon.activeTheme.name] or self.themes['RXP Blue V2']
 end
 
+function addon.v2:GetTextureFilter()
+    return self:GetTheme().version == 2 and "TRILINEAR" or "LINEAR"
+end
+
 function addon.v2:GetAuctionHouseTheme()
     local theme = self:GetTheme()
 

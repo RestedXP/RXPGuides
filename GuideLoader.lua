@@ -974,6 +974,97 @@ function addon.SelectDefaultGuide()
     end
 end
 
+function addon.ResolveNextGuide(guide, links)
+    local seen = {}
+    local group, name, guideSkip, nextGuide
+    local condensedGroup, key, faction
+    local hardcore = addon.settings.profile.hardcore
+
+    while links do
+        group = guide and guide.group or ""
+        name = links
+        guideSkip, nextGuide = nil, nil
+
+        for guideName in string.gmatch(links, "%s*([^;]+)%s*") do
+            name = guideName:gsub("^%s*(.+)\\%s*", function(groupName)
+                group = groupName
+                return ""
+            end)
+            name = name:gsub("^(%d)-(%d%d?)", addon.affix)
+
+            guideSkip = addon.GetGuideTable(group, name)
+            if not guideSkip then
+                condensedGroup = addon.condenseGroups[group]
+
+                if condensedGroup then
+                    for candidate, displayName in pairs(addon.condenseGroups) do
+                        if displayName == condensedGroup then
+                            guideSkip = addon.GetGuideTable(candidate, name)
+
+                            if guideSkip then
+                                group = candidate
+                                break
+                            end
+                        end
+                    end
+                end
+            end
+
+            if guideSkip and addon.IsGuideActive(guideSkip) then
+                nextGuide = guideSkip
+                break
+            end
+        end
+
+        if addon.game ~= "CLASSIC" then
+            faction = name:match("Aldor") or name:match("Scryer")
+
+            if not addon.stepLogic.AldorScryerCheck(faction) then
+                if faction == "Aldor" then
+                    name = name:gsub("Scryer", "Aldor")
+                elseif faction == "Scryer" then
+                    name = name:gsub("Aldor", "Scryer")
+                end
+            end
+        else
+            if addon.settings.profile.season == 1 then
+                name = name:gsub("%(Era%)", "(SoM)")
+            else
+                name = name:gsub("%(SoM%)", "(Era)")
+            end
+        end
+
+        nextGuide = nextGuide or addon.GetGuideTable(group, name)
+
+        if nextGuide then
+            if addon.stepLogic.SeasonCheck(nextGuide)
+                and (not nextGuide.hardcore or hardcore)
+                and (not nextGuide.softcore or not hardcore)
+            then
+                return nextGuide, group, name
+            end
+
+            key = nextGuide.key or nextGuide
+            if seen[key] then
+                return
+            end
+
+            seen[key] = true
+            guide, links = nextGuide, nextGuide.next
+        elseif guideSkip then
+            key = guideSkip.key or guideSkip
+            if seen[key] then
+                return
+            end
+
+            seen[key] = true
+            guide, links = guideSkip, guideSkip.next
+        else
+            return
+        end
+    end
+end
+
 local function parseLine(linetext,step,parsingLogic)
     if not parsingLogic then
         parsingLogic = addon.functions

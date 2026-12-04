@@ -584,7 +584,7 @@ function addon.settings:CreateAceOptionsPanel()
     end
 
     local optionsWidth = 1.08
-    local settingsCache = {invertedOrphans = {}}
+    local settingsCache = {}
 
     local optionsTable = {
         type = "group",
@@ -1203,6 +1203,17 @@ function addon.settings:CreateAceOptionsPanel()
                 name = L("Guide Routing"),
                 order = 3,
                 args = {
+                    abandonOrphanedQuests = {
+                        name = L("Cleanup Orphaned Quests"),
+                        desc = L("Cleanup obsolete or leftover quests"),
+                        order = 0.1,
+                        type = "execute",
+                        width = optionsWidth * 1.5,
+                        hidden = function()
+                            return addon.player.hardcore
+                        end,
+                        func = function() addon.orphans:ShowCleanup() end
+                    },
                     experienceHeader = {
                         name = _G.POWER_TYPE_EXPERIENCE,
                         type = "header",
@@ -1567,66 +1578,6 @@ function addon.settings:CreateAceOptionsPanel()
                             addon.ReloadGuide()
                             addon.RXPFrame.GenerateMenuTable()
                         end,
-                    },
-                    questCleanupHeader = {
-                        name = L("Quest Cleanup"),
-                        type = "header",
-                        width = "full",
-                        order = 10.0,
-                        hidden = function()
-                            return addon.player.hardcore
-                        end
-                    },
-                    abandonOrphanedQuests = {
-                        name = L("Cleanup Orphaned Quests"), -- TODO locale
-                        desc = L("Cleanup obsolete or leftover quests"),
-                        order = 10.1,
-                        type = "execute",
-                        width = optionsWidth,
-                        hidden = function()
-                            return addon.player.hardcore
-                        end,
-                        func = function()
-                            addon.AbandonOrphanedQuests(settingsCache.invertedOrphans)
-                            wipe(settingsCache.invertedOrphans)
-                        end,
-                        confirm = function()
-                            local result = L("Abandon the following quests?")
-
-                            for _, d in ipairs(settingsCache.invertedOrphans) do
-                                result =
-                                    fmt("%s\n%s (level %d)", result,
-                                        d.questLogTitleText, d.level)
-                            end
-
-                            return result
-                        end,
-                        disabled = function()
-                            return #settingsCache.invertedOrphans == 0
-                        end
-                    },
-                    orphanedQuestBox = {
-                        order = 10.2,
-                        type = 'description',
-                        hidden = function()
-                            return addon.player.hardcore
-                        end,
-                        name = function()
-                            -- TODO prevent double call on settings frame load, optimization
-                            -- Explicity not using addon.orphanedList to reduce chance of outdated results
-                            local result = ""
-                            local invertedOrphans = addon.GetOrphanedQuests()
-                            for _, d in ipairs(invertedOrphans) do
-                                result =
-                                    fmt("%s\n%s (level %d)", result,
-                                        d.questLogTitleText, d.level)
-                            end
-
-                            settingsCache.invertedOrphans = invertedOrphans
-
-                            return result
-                        end,
-                        width = optionsWidth
                     }
                 }
             },
