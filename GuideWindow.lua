@@ -2744,9 +2744,7 @@ addon.v2.state = {
 }
 
 function addon.v2:IsActivePartyStepsAvailable()
-    return addon.settings.profile.enableBetaFeatures and
-           addon.settings.profile.enableV2ActivePartyStepsFrame and
-           not _G.IsInRaid()
+    return addon.settings.profile.enableV2ActivePartyStepsFrame and not _G.IsInRaid()
 end
 
 function addon.v2:GetActivePartyStepsFrame()
@@ -2826,7 +2824,7 @@ function addon.v2:HasActivePartySteps()
 end
 
 function addon.v2:IsActivePartyStepsFrameHidden()
-    if not addon.settings.profile.enableBetaFeatures or _G.IsInRaid() then
+    if _G.IsInRaid() then
         return false
     end
 
@@ -2959,10 +2957,6 @@ function addon.v2:GetActiveStepsFrame(player)
         return self.state.player[player].activeStepFrame
     elseif player ~= addon.player.name and self.state.player[player].childContainer then
         return self.state.activePartyStepFrame
-    end
-
-    if not addon.settings.profile.enableBetaFeatures then
-        return
     end
 
     if player == addon.player.name and not addon.v2:IsEnabled() then
@@ -3447,11 +3441,6 @@ function addon.v2:RenderActivePartyStepsFrame(steps, player, encodedPayload)
 end
 
 function addon.v2:UpdateActiveStepsFrame(steps, questId)
-    if not addon.settings.profile.enableBetaFeatures then
-        self:ClearActiveStepEventWatchers()
-        return
-    end
-
     local player = addon.player.name
     self.state.player[player] = self.state.player[player] or {}
 
@@ -3497,10 +3486,6 @@ function addon.v2:UpdateActiveStepsFrame(steps, questId)
 end
 
 function addon.v2:UpdateActivePartyStepsFrame(encodedPayload, player)
-    if not addon.settings.profile.enableBetaFeatures then
-        return
-    end
-
     if _G.IsInRaid() then
         self:RefreshActivePartyTabs()
         return

@@ -1498,7 +1498,7 @@ end
 function addon.v2:IsEnabled()
     local profile = addon.settings and addon.settings.profile
 
-    return profile and profile.enableBetaFeatures and profile.enableV2Interface
+    return profile and profile.enableV2Interface
 end
 
 function addon.v2:GetGuideFontSize()

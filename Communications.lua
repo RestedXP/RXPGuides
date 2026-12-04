@@ -139,7 +139,8 @@ end
 function addon.comms:PLAYER_REGEN_ENABLED() self:ProcessActiveStepFrameCleanup() end
 
 function addon.comms:AdvertiseCurrentStepOnce()
-    if not (addon.settings.profile.enableBetaFeatures and addon.RXPFrame and addon.RXPFrame.activeSteps) then return end
+    if not (addon.RXPFrame and addon.RXPFrame.activeSteps) then return end
+    if not self.grouping:CanBroadcastCurrentStep() then return end
 
     addon.comms.grouping:BroadcastCurrentStep(addon.v2:EncodePlayerActiveSteps(addon.RXPFrame.activeSteps))
 end
@@ -951,7 +952,7 @@ end
 local ACTIVE_STEP_BROADCAST_INTERVAL = 0.2
 
 function addon.comms.grouping:CanBroadcastCurrentStep()
-    return addon.settings.profile.enableBetaFeatures and addon.settings.profile.shareActiveSteps and
+    return addon.settings.profile.shareActiveSteps and
                UnitInBattleground("player") == nil and GetNumGroupMembers() > 1
 end
 

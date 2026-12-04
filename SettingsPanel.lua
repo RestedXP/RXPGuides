@@ -42,7 +42,6 @@ local L = addon.locale.Get
 addon.settings = addon:NewModule("Settings", "AceConsole-3.0")
 if not addon.settings.gui then addon.settings.gui = {} end
 addon.settings.enabledBetaFeatures = {
-    ["Guide Window v2"] = "Allow the Guide Window and Active Steps v2", --GuideWindow/addon.v2
     ["Standby Mode"] = "Pause guide processing when addon is hidden.",
 }
 
@@ -543,7 +542,6 @@ end
 
 if GetLocale() ~= "enUS" then
     addon.locale.AddGenericTranslation("Enable Group Settings",fmt("%s %s", _G.ENABLE, _G.COMMUNITIES_SETTINGS_LABEL))
-    addon.locale.AddGenericTranslation("Interface Version 2 (Beta)",fmt("%s %s %d", _G.INTERFACE_LABEL or "", _G.GAME_VERSION_LABEL or "", 2) .. L(" (Beta)"))
     addon.locale.AddGenericTranslation("Enable Active Step v2",fmt("%s %s %sv2", _G.ENABLE, _G.ACTIVE_PETS, L("Step ")))
     addon.locale.AddGenericTranslation("Enable Targeting",fmt("%s %s", _G.ENABLE, _G.BINDING_HEADER_TARGETING))
     addon.locale.AddGenericTranslation("Enable Target Markers (Group)",fmt("%s %s (%s)", _G.ENABLE, _G.BINDING_HEADER_RAID_TARGET, _G.GROUP))
@@ -554,7 +552,7 @@ if GetLocale() ~= "enUS" then
     addon.locale.AddGenericTranslation("Show Friendly Target",fmt("%s %s %s", _G.SHOW, _G.FRIENDLY, _G.TARGET))
     addon.locale.AddGenericTranslation("Follow Party Leader Target",fmt("%s %s %s", _G.FOLLOW, _G.PARTY_LEADER, _G.TARGET))
     addon.locale.AddGenericTranslation("Show party leader target",fmt("%s %s %s", _G.SHOW, strlower(_G.PARTY_LEADER), strlower(_G.TARGET)))
-    addon.locale.AddGenericTranslation("Active Party Step v2 (Beta)",fmt("%s %s %sv2", _G.ACTIVE_PETS, _G.PARTY, L("Step ")) .. L(" (Beta)"))
+    addon.locale.AddGenericTranslation("Active Party Step v2",fmt("%s %s %sv2", _G.ACTIVE_PETS, _G.PARTY, L("Step ")))
     addon.locale.AddGenericTranslation("Enable Active Party Step v2",fmt("%s %s %s %sv2", _G.ENABLE, _G.ACTIVE_PETS, _G.PARTY, L("Step ")))
     addon.locale.AddGenericTranslation("Hide Party Background",fmt("%s %s %s", _G.HIDE, _G.PARTY, _G.BACKGROUND))
     addon.locale.AddGenericTranslation("Share Active Step ",fmt("%s %s %s", _G.SHARE_QUEST_ABBREV, _G.ACTIVE_PETS, L("Step ")))
@@ -932,11 +930,10 @@ function addon.settings:CreateAceOptionsPanel()
                         order = 4.7
                     },
                     v2UIHeader = {
-                        name = L("Interface Version 2 (Beta)"),
+                        name = L("Interface Version 2"),
                         type = "header",
                         width = "full",
                         order = 5.0,
-                        hidden = isNotAdvanced,
                     },
                     enableV2Interface = {
                         name = L("Enable V2 Interface"),
@@ -949,7 +946,6 @@ function addon.settings:CreateAceOptionsPanel()
                             SetProfileOption(info, value)
                             _G.ReloadUI()
                         end,
-                        hidden = isNotAdvanced
                     },
                     activeStepsV2RenderQuestName = {
                         name = L("Display Quest Link"),
@@ -961,7 +957,6 @@ function addon.settings:CreateAceOptionsPanel()
                             SetProfileOption(info, value)
                             addon.v2:UpdateActiveStepTheme()
                         end,
-                        hidden = isNotAdvanced,
                         disabled = function()
                             return not addon.v2:IsEnabled()
                         end
@@ -972,7 +967,6 @@ function addon.settings:CreateAceOptionsPanel()
                         type = "toggle",
                         width = optionsWidth,
                         order = 5.3,
-                        hidden = isNotAdvanced,
                         disabled = function()
                             return not addon.v2:IsEnabled()
                         end
@@ -2300,11 +2294,10 @@ function addon.settings:CreateAceOptionsPanel()
                         order = 3.2
                     },
                     activePartyStepsV2Header = {
-                        name = L("Active Party Step v2 (Beta)"),
+                        name = L("Active Party Step v2"),
                         type = "header",
                         width = "full",
                         order = 4.0,
-                        hidden = isNotAdvanced
                     },
                     enableV2ActivePartyStepsFrame = {
                         name = L("Enable Active Party Step v2"),
@@ -2317,7 +2310,6 @@ function addon.settings:CreateAceOptionsPanel()
                             SetProfileOption(info, value)
                             _G.ReloadUI()
                         end,
-                        hidden = isNotAdvanced
                     },
                     activePartyStepsV2WindowScale = {
                         name = L("Window Scale"),
@@ -2333,7 +2325,6 @@ function addon.settings:CreateAceOptionsPanel()
                             SetProfileOption(info, value)
                             addon.v2:UpdateActiveStepTheme()
                         end,
-                        hidden = isNotAdvanced,
                         disabled = function()
                             return not self.profile.enableV2ActivePartyStepsFrame
                         end
@@ -2348,7 +2339,6 @@ function addon.settings:CreateAceOptionsPanel()
                             SetProfileOption(info, value)
                             addon.v2:UpdateActiveStepTheme()
                         end,
-                        hidden = isNotAdvanced,
                         disabled = function()
                             return not self.profile.enableV2ActivePartyStepsFrame
                         end
@@ -2359,7 +2349,6 @@ function addon.settings:CreateAceOptionsPanel()
                         type = "toggle",
                         width = optionsWidth,
                         order = 4.4,
-                        hidden = isNotAdvanced
                     }
                 }
             },
