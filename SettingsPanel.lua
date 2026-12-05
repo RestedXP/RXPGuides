@@ -1821,6 +1821,12 @@ function addon.settings:CreateAceOptionsPanel()
                             addon.ResetTargetPosition()
                         end
                     },
+                    targetKeybindSpacer = {
+                        name = "",
+                        type = "description",
+                        width = "full",
+                        order = 3.33,
+                    },
 
                     alertHeader = {
                         name = _G.COMMUNITIES_NOTIFICATION_SETTINGS,
@@ -3573,6 +3579,56 @@ function addon.settings:CreateAceOptionsPanel()
             }
         }
     }
+
+    local activeTargetBindings = {
+        "FriendlyButton1", "FriendlyButton2", "FriendlyButton3", "FriendlyButton4",
+        "EnemyButton1", "EnemyButton2", "EnemyButton3", "EnemyButton4",
+    }
+    local targetingOptions = optionsTable.args.targeting.args
+    local command
+    for index, button in _G.ipairs(activeTargetBindings) do
+        command = "CLICK RXPTargetFrame_" .. button .. ":LeftButton"
+
+        targetingOptions[button] = {
+            name = _G["BINDING_NAME_" .. command],
+            type = "description",
+            fontSize = "medium",
+            width = "relative",
+            relWidth = optionsWidth * 0.35,
+            order = 3.32 + index * 0.02,
+        }
+
+        targetingOptions[button .. "Keybind"] = {
+            name = "",
+            desc = _G["BINDING_NAME_" .. command],
+            type = "keybinding",
+            width = "relative",
+            relWidth = optionsWidth * 0.25,
+            order = targetingOptions[button].order + 0.01,
+            arg = command,
+            disabled = function()
+                return _G.InCombatLockdown()
+            end,
+            get = function(info)
+                return _G.GetBindingKey(info.arg)
+            end,
+            set = function(info, key)
+                if _G.InCombatLockdown() then return end
+
+                local currentKey = _G.GetBindingKey(info.arg)
+
+                if key == "" then
+                    if not currentKey then return end
+                elseif _G.GetBindingAction(key) == info.arg or not _G.SetBinding(key, info.arg) then
+                    return
+                end
+
+                if currentKey then _G.SetBinding(currentKey) end
+
+                _G.SaveBindings(_G.GetCurrentBindingSet())
+            end,
+        }
+    end
 
     -- Build FAQ items
     local helpBatch = 2
