@@ -2712,13 +2712,28 @@ function addon.settings:CreateAceOptionsPanel()
                                        addon.player.level == addon.player.maxlevel
                         end
                     },
+                    allowUntrainedWeaponRecommendations = {
+                        name = L("Allow Untrained Recommendations"),
+                        desc = L("Include untrained weapon recommendations"),
+                        type = "toggle",
+                        width = optionsWidth * 1.5,
+                        order = 5.7,
+                        hidden = function()
+                            return not addon.itemUpgrades
+                        end,
+                        disabled = function()
+                            return not (self.profile.enableTips and
+                                       self.profile.enableItemUpgrades) or
+                                       addon.player.level == addon.player.maxlevel
+                        end
+                    },
                     enableItemUpgradesAH = {
                         name = fmt("%s %s", _G.ENABLE,
                                    _G.MINIMAP_TRACKING_AUCTIONEER),
                         desc = L("Auction Item Search"),
                         type = "toggle",
                         width = optionsWidth,
-                        order = 5.6,
+                        order = 5.8,
                         hidden = function()
                             return not addon.itemUpgrades or addon.game == "CATA"
                         end,
