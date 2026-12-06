@@ -1773,6 +1773,36 @@ function addon.settings:CreateAceOptionsPanel()
                             return not self.profile.enableTargetFrame
                         end,
                     },
+                    pingActiveEnemyTarget = {
+                        name = L("Ping Enemy Target"),
+                        desc = L("Ping target while solo or party leader"),
+                        type = "toggle",
+                        width = optionsWidth,
+                        order = 3.15,
+                        hidden = not (_G.C_Ping and _G.C_Ping.SendMacroPing),
+                        set = function(info, value)
+                            SetProfileOption(info, value)
+                            addon.targeting:UpdateTargetFrame()
+                        end,
+                        disabled = function()
+                            return not self.profile.enableTargetFrame or not self.profile.enableEnemyTargeting
+                        end
+                    },
+                    pingActiveFriendlyTarget = {
+                        name = L("Ping Friendly Target"),
+                        desc = L("Ping target while solo or party leader"),
+                        type = "toggle",
+                        width = optionsWidth * 1.5,
+                        order = 3.16,
+                        hidden = not (_G.C_Ping and _G.C_Ping.SendMacroPing),
+                        set = function(info, value)
+                            SetProfileOption(info, value)
+                            addon.targeting:UpdateTargetFrame()
+                        end,
+                        disabled = function()
+                            return not self.profile.enableTargetFrame or not self.profile.enableFriendlyTargeting
+                        end
+                    },
                     scanForRares = {
                         name = L("Scan for Nearby Rares"), -- TODO locale
                         desc = L("Checks for nearby rare spawns"),

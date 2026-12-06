@@ -69,6 +69,20 @@ function addon.targeting:ConfigureTargetButton(button, targetName, kind, index, 
         end
     end
 
+    local pingType
+    if kind == "friendly" and addon.settings.profile.pingActiveFriendlyTarget then
+        pingType = "Assist"
+    elseif kind == "mob" and addon.settings.profile.pingActiveEnemyTarget then
+        pingType = "Attack"
+    elseif kind == "unitscan" and addon.settings.profile.pingActiveEnemyTarget then
+        pingType = "Warning"
+    end
+
+    if pingType and SendMacroPing and _G.GetCVarBool("enablePings") and
+        (not IsInGroup() or UnitIsGroupLeader("player")) then
+        macrotext = macrotext .. "\n/ping [@target,exists] " .. pingType
+    end
+
     button:SetAttribute("type", "macro")
     button:SetAttribute("macrotext", macrotext)
 end
