@@ -4541,7 +4541,7 @@ step
     .goto Orgrimmar,55.59,62.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thathung|r
     >>|cRXP_BUY_Buy the remaining|r |T134332:0|t[Shredder Operating Manual Pages] |cRXP_BUY_from the Auction House if they're available|r --Shredder Operating Manual Page 1-12
-    >>|cRXP_WARN_Comebine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r]
+    >>|cRXP_WARN_Combine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r]
     >>|cRXP_WARN_Skip this step if you cannot obtain them all|r
 	.target Auctioneer Thathung
     .collect 16642,1,6504,1 --Shredder Operating Manual - Chapter 1
