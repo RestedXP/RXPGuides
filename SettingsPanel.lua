@@ -1669,12 +1669,27 @@ function addon.settings:CreateAceOptionsPanel()
                         order = 2.1,
                         disabled = not addon.targeting:CanCreateMacro()
                     },
+                    pingTargetMacro = {
+                        name = L("Ping Macro Target"),
+                        desc = L("Ping target while solo or party leader"),
+                        type = "toggle",
+                        width = optionsWidth,
+                        order = 2.2,
+                        hidden = not (_G.C_Ping and _G.C_Ping.SendMacroPing),
+                        disabled = function()
+                            return not self.profile.enableTargetMacro
+                        end,
+                        set = function(info, value)
+                            SetProfileOption(info, value)
+                            addon.targeting:UpdateMacro()
+                        end
+                    },
                     notifyOnTargetUpdates = {
                         name = L("Notify on new target"), -- TODO locale
                         desc = L("Notify when a new target is loaded"),
                         type = "toggle",
                         width = optionsWidth,
-                        order = 2.2,
+                        order = 2.3,
                         disabled = not addon.targeting:CanCreateMacro() or
                             not self.profile.enableTargetMacro
                     },
@@ -1683,7 +1698,7 @@ function addon.settings:CreateAceOptionsPanel()
                         desc = L("Enable follow party leader macro"),
                         type = "toggle",
                         width = optionsWidth * 1.5,
-                        order = 2.3,
+                        order = 2.4,
                         set = function(info, value)
                             SetProfileOption(info, value)
                             addon.targeting:UpdateFollowMacro()
