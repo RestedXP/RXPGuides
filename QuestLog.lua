@@ -1112,46 +1112,156 @@ function addon.orphans:Setup()
     self:SetupCleanupButton()
 end
 
-function addon.GetQuestLog()
-    if addon.orphans.scan then return end
+-- function addon.GetQuestLog()
+--     if addon.orphans.scan then return end
 
-    local report
-    addon.orphans:Scan(function(this, checkpoint, route)
-        if not route.guide or not route.guide.steps then return end
-        report = {}
-        return this:GetRouteQuests(route.guide, route.step, checkpoint, report)
-    end, function(_, routeQuests)
-        if not routeQuests or not report then return end
+--     local report
+--     addon.orphans:Scan(function(this, checkpoint, route)
+--         if not route.guide or not route.guide.steps then return end
+--         report = {}
+--         return this:GetRouteQuests(route.guide, route.step, checkpoint, report)
+--     end, function(_, routeQuests)
+--         if not routeQuests or not report then return end
 
-        print("\n\nGuide: " .. addon.currentGuide.name)
-        for questID, questName in pairs(report.questLog) do
-            print(format("%s (%s)", questName, tostring(questID)))
+--         print("\n\nGuide: " .. addon.currentGuide.name)
+--         for questID, questName in pairs(report.questLog) do
+--             print(format("%s (%s)", questName, tostring(questID)))
+--         end
+
+--         print("QuestLog length: " .. report.questCount)
+--         print(format(
+--             "QuestLog maximum size: %d - step %d",
+--             report.maximumSize,
+--             report.maximumStep
+--         ))
+
+--         if report.stopStep then
+--             print(format("Stopped at step %d", report.stopStep))
+--         elseif report.errorStep then
+--             print(format(
+--                 "Error at step %d: Quest log length greater than %d",
+--                 report.errorStep,
+--                 maxQuests
+--             ))
+--             print("Last Quest Accepted: " .. tostring(report.lastQuestAccepted))
+--         end
+
+--         local prefix = "\n\nQuests missing an accept step:\n"
+--         for _, missingAccept in pairs(report.missingAccepts) do
+--             if not missingAccept:find("A Donation of") then
+--                 print(prefix .. missingAccept)
+--                 prefix = ""
+--             end
+--         end
+--     end)
+-- end
+
+
+local maxQLogSize = 0
+local maxIndex = 0
+function addon.GetQuestLog(QL, LT, guide, silent, stopGuide, stopStep)
+    -- local maxQuests = addon.settings.profile.questLogSize or
+    --     (addon.game == "CLASSIC" and 20 or addon.game == "FOREVER" and 40 or 25)
+    if not (QL and LT) then
+        QL = {}
+        LT = {}
+        guide = guide or addon.currentGuide
+    end
+    local name = guide.name
+    local group = addon.functions
+    local qError
+    local eStep
+    local stop
+    local lastQuestAccepted
+    if not (guide and addon.stepLogic.SeasonCheck(guide)) then return end
+    for _, step in ipairs(guide.steps) do
+        if guide.disabledungeons and addon.stepLogic.DungeonCheck(step,guide) then
+            local remove = tonumber(step.qremove)
+            if remove then
+                QL[remove] = nil
+            end
+            for en, element in pairs(step.elements) do
+                local ids
+                if element.tag == "accept" or element.tag == "daily" then
+                    local id = element.questId or element.ids[1]
+                    id = addon.GetQuestId(id,guide)
+                    local qname = element.text or tostring(id)
+                    LT[id] = false
+                    qname = qname:gsub("^Accept ", "")
+                    lastQuestAccepted = qname
+                    QL[id] = qname
+                elseif element.tag and (element.tag:find("turnin") or element.tag == "abandon") then
+                    ids = element.ids or {element.questId}
+                    for _,id in pairs(ids) do
+                        id = addon.GetQuestId(id,guide)
+                        if LT[id] == nil and not element.skipIfMissing then
+                            local t = id .. "/" ..
+                                        (element.text or tostring(id)) ..
+                                        "/" .. guide.name
+                            LT[id] = t:gsub("^[Tt]urn in", "")
+                        end
+                        QL[id] = nil
+                    end
+                end
+            end
+            local nQuests = 0
+            for n in pairs(QL) do nQuests = nQuests + 1 end
+            if nQuests > maxQLogSize then
+                maxIndex = step.index
+                maxQLogSize = nQuests
+            end
+            if (not silent and (nQuests > maxQuests or step.stop)) or (stopGuide == guide.key and stopStep == step.index) then
+                qError = true
+                eStep = step
+                stop = step.stop
+                break
+            end
         end
+    end
 
-        print("QuestLog length: " .. report.questCount)
-        print(format(
-            "QuestLog maximum size: %d - step %d",
-            report.maximumSize,
-            report.maximumStep
-        ))
-
-        if report.stopStep then
-            print(format("Stopped at step %d", report.stopStep))
-        elseif report.errorStep then
-            print(format(
-                "Error at step %d: Quest log length greater than %d",
-                report.errorStep,
-                maxQuests
-            ))
-            print("Last Quest Accepted: " .. tostring(report.lastQuestAccepted))
+    if not silent then
+        local n = 0
+        print("\n\nGuide: " .. name)
+        for i, v in pairs(QL) do
+            print(format("%s (%d)", v:gsub("^Accept ", ""), i))
+            n = n + 1
         end
+        print("QuestLog length: " .. n)
+        print(format("QuestLog maximum size: %d - step %d",maxQLogSize,maxIndex))
+        maxQLogSize = 0
+        maxIndex = 0
+    end
+    if qError then
+        if not silent then
+            if stop then
+                print(format("Stopped at step %d", eStep.index or 0))
+            else
+                print(format("Error at step %d: Quest log length greater than " ..
+                                maxQuests, eStep.index or 0))
+                print('Last Quest Accepted: ',lastQuestAccepted)
+            end
+        end
+    else
+        local nextGroup,nextName = group.next(false,guide)
+        local nextGuide = addon:FetchGuide(nextGroup,nextName)
+        if nextGuide and nextGuide.steps then
+            nextGuide = addon.ProcessGuideTable(nextGuide)
+            if guide.key ~= nextGuide.key then
+                return addon.GetQuestLog(QL, LT, nextGuide, silent, stopGuide, stopStep)
+            end
+        elseif eStep and not silent then
+            addon.comms.PrettyPrint("Error at step %d (%s)", eStep.index or 0,guide.name)
+        end
+    end
 
+    if not silent then
         local prefix = "\n\nQuests missing an accept step:\n"
-        for _, missingAccept in pairs(report.missingAccepts) do
-            if not missingAccept:find("A Donation of") then
-                print(prefix .. missingAccept)
+        for _, v in pairs(LT) do
+            if type(v) == "string" and not v:find("A Donation of") then
+                print(prefix .. v)
                 prefix = ""
             end
         end
-    end)
+    end
+    return QL
 end
