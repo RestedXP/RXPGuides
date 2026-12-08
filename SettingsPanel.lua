@@ -1669,12 +1669,27 @@ function addon.settings:CreateAceOptionsPanel()
                         order = 2.1,
                         disabled = not addon.targeting:CanCreateMacro()
                     },
+                    pingTargetMacro = {
+                        name = L("Ping Macro Target"),
+                        desc = L("Ping target while solo or party leader"),
+                        type = "toggle",
+                        width = optionsWidth,
+                        order = 2.2,
+                        hidden = not (_G.C_Ping and _G.C_Ping.SendMacroPing),
+                        disabled = function()
+                            return not self.profile.enableTargetMacro
+                        end,
+                        set = function(info, value)
+                            SetProfileOption(info, value)
+                            addon.targeting:UpdateMacro()
+                        end
+                    },
                     notifyOnTargetUpdates = {
                         name = L("Notify on new target"), -- TODO locale
                         desc = L("Notify when a new target is loaded"),
                         type = "toggle",
                         width = optionsWidth,
-                        order = 2.2,
+                        order = 2.3,
                         disabled = not addon.targeting:CanCreateMacro() or
                             not self.profile.enableTargetMacro
                     },
@@ -1683,7 +1698,7 @@ function addon.settings:CreateAceOptionsPanel()
                         desc = L("Enable follow party leader macro"),
                         type = "toggle",
                         width = optionsWidth * 1.5,
-                        order = 2.3,
+                        order = 2.4,
                         set = function(info, value)
                             SetProfileOption(info, value)
                             addon.targeting:UpdateFollowMacro()
@@ -1757,6 +1772,36 @@ function addon.settings:CreateAceOptionsPanel()
                         disabled = function()
                             return not self.profile.enableTargetFrame
                         end,
+                    },
+                    pingActiveEnemyTarget = {
+                        name = L("Ping Enemy Target"),
+                        desc = L("Ping target while solo or party leader"),
+                        type = "toggle",
+                        width = optionsWidth,
+                        order = 3.15,
+                        hidden = not (_G.C_Ping and _G.C_Ping.SendMacroPing),
+                        set = function(info, value)
+                            SetProfileOption(info, value)
+                            addon.targeting:UpdateTargetFrame()
+                        end,
+                        disabled = function()
+                            return not self.profile.enableTargetFrame or not self.profile.enableEnemyTargeting
+                        end
+                    },
+                    pingActiveFriendlyTarget = {
+                        name = L("Ping Friendly Target"),
+                        desc = L("Ping target while solo or party leader"),
+                        type = "toggle",
+                        width = optionsWidth * 1.5,
+                        order = 3.16,
+                        hidden = not (_G.C_Ping and _G.C_Ping.SendMacroPing),
+                        set = function(info, value)
+                            SetProfileOption(info, value)
+                            addon.targeting:UpdateTargetFrame()
+                        end,
+                        disabled = function()
+                            return not self.profile.enableTargetFrame or not self.profile.enableFriendlyTargeting
+                        end
                     },
                     scanForRares = {
                         name = L("Scan for Nearby Rares"), -- TODO locale
@@ -2667,13 +2712,28 @@ function addon.settings:CreateAceOptionsPanel()
                                        addon.player.level == addon.player.maxlevel
                         end
                     },
+                    allowUntrainedWeaponRecommendations = {
+                        name = L("Allow Untrained Recommendations"),
+                        desc = L("Include untrained weapon recommendations"),
+                        type = "toggle",
+                        width = optionsWidth * 1.5,
+                        order = 5.7,
+                        hidden = function()
+                            return not addon.itemUpgrades
+                        end,
+                        disabled = function()
+                            return not (self.profile.enableTips and
+                                       self.profile.enableItemUpgrades) or
+                                       addon.player.level == addon.player.maxlevel
+                        end
+                    },
                     enableItemUpgradesAH = {
                         name = fmt("%s %s", _G.ENABLE,
                                    _G.MINIMAP_TRACKING_AUCTIONEER),
                         desc = L("Auction Item Search"),
                         type = "toggle",
                         width = optionsWidth,
-                        order = 5.6,
+                        order = 5.8,
                         hidden = function()
                             return not addon.itemUpgrades or addon.game == "CATA"
                         end,

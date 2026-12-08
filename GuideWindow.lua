@@ -751,6 +751,7 @@ end
 
 function addon.SetStep(n, n2, loopback)
     if type(n) == "table" then n = n2 end
+    if type(n) ~= "number" then return end
     local guide = addon.currentGuide
     if not guide then return end
     local group = guide.group

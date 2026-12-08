@@ -25,6 +25,25 @@ local AddTooltipPostCall = _G.TooltipDataProcessor and _G.TooltipDataProcessor.A
 local C_AuctionHouse = _G.C_AuctionHouse
 
 local ItemArmorSubclass, ItemWeaponSubclass = Enum.ItemArmorSubclass, Enum.ItemWeaponSubclass
+local IsPlayerSpellKnown = C_SpellBook and C_SpellBook.IsSpellKnown or _G.IsPlayerSpell
+local GetSkillLineInfoByID = C_SkillInfo and C_SkillInfo.GetSkillLineInfoByID
+
+local WEAPON_PROFICIENCIES = {
+    [ItemWeaponSubclass.Axe1H] = {spellID = 196, skillLineID = 44},
+    [ItemWeaponSubclass.Axe2H] = {spellID = 197, skillLineID = 172},
+    [ItemWeaponSubclass.Bows] = {spellID = 264, skillLineID = 45},
+    [ItemWeaponSubclass.Guns] = {spellID = 266, skillLineID = 46},
+    [ItemWeaponSubclass.Mace1H] = {spellID = 198, skillLineID = 54},
+    [ItemWeaponSubclass.Mace2H] = {spellID = 199, skillLineID = 160},
+    [ItemWeaponSubclass.Polearm] = {spellID = 200, skillLineID = 229},
+    [ItemWeaponSubclass.Sword1H] = {spellID = 201, skillLineID = 43},
+    [ItemWeaponSubclass.Sword2H] = {spellID = 202, skillLineID = 55},
+    [ItemWeaponSubclass.Staff] = {spellID = 227, skillLineID = 136},
+    [ItemWeaponSubclass.Unarmed] = {spellID = 15590, skillLineID = 473},
+    [ItemWeaponSubclass.Dagger] = {spellID = 1180, skillLineID = 173},
+    [ItemWeaponSubclass.Thrown] = {spellID = 2567, skillLineID = 176},
+    [ItemWeaponSubclass.Crossbow] = {spellID = 5011, skillLineID = 226}
+}
 
 addon.itemUpgrades = addon:NewModule("ItemUpgrades", "AceEvent-3.0")
 
@@ -888,26 +907,35 @@ local function GetComparisonTip()
     return session.comparisonTip
 end
 
-local function IsUsableForClass(itemSubTypeID, itemEquipLoc)
-    if type(itemSubTypeID) ~= "number" then
-        addon.error("IsUsableForClass, itemSubTypeID number required")
-        return
+local function IsWeaponTrained(itemSubTypeID)
+    if addon.game == "CATA" then return true, true end
+
+    local proficiency = WEAPON_PROFICIENCIES[itemSubTypeID]
+    if not proficiency then return true, true end
+
+    local trained
+    if GetSkillLineInfoByID then
+        local skill = GetSkillLineInfoByID(proficiency.skillLineID)
+        trained = skill ~= nil and skill.rank > 0
+    else
+        trained = IsPlayerSpellKnown(proficiency.spellID)
     end
 
-    if type(itemEquipLoc) ~= "string" then
-        addon.error("IsUsableForClass, itemEquipLoc string required")
-        return
-    end
+    return trained, trained or addon.settings.profile.allowUntrainedWeaponRecommendations
+end
+
+local function IsUsableByPlayer(itemSubTypeID, itemEquipLoc)
+    if type(itemSubTypeID) ~= "number" then return end
+    if type(itemEquipLoc) ~= "string" then return end
 
     if IsWeaponSlot(itemEquipLoc) then
         if not session.equippableWeapons[itemSubTypeID] then return end
-    else
-        if not session.equippableArmor[itemSubTypeID] then return end
+        local _, recommendable = IsWeaponTrained(itemSubTypeID)
+        if not recommendable then return end
+    elseif not session.equippableArmor[itemSubTypeID] then
+        return
     end
 
-    -- A fully trained class will get to here, but that's not the case when leveling
-    -- TODO exclude untrained weapon types
-    -- https://www.wowhead.com/classic/spells/proficiencies?filter=22;1;0
     return true
 end
 
@@ -1052,8 +1080,9 @@ function addon.itemUpgrades:GetItemData(itemLink, tooltip)
         itemEquipLoc == "INVTYPE_NON_EQUIP_IGNORE" then return end
 
     local itemData
-
-    if not IsUsableForClass(itemSubTypeID, itemEquipLoc) then
+    if not IsUsableByPlayer(itemSubTypeID, itemEquipLoc) and not
+        (tooltip and addon.settings.profile.debug and IsWeaponSlot(itemEquipLoc) and
+         session.equippableWeapons[itemSubTypeID] and not IsWeaponTrained(itemSubTypeID)) then
         itemData = {
             unusable = true,
             itemLink = itemLink,
@@ -1064,7 +1093,7 @@ function addon.itemUpgrades:GetItemData(itemLink, tooltip)
             setID = setID
         }
 
-        session.itemCache[itemLink] = itemData
+        if not IsWeaponSlot(itemEquipLoc) then session.itemCache[itemLink] = itemData end
 
         return itemData
     end
@@ -1225,7 +1254,9 @@ function addon.itemUpgrades:GetItemData(itemLink, tooltip)
     itemData.stats = stats
 
     -- TODO validate edge cases or failures before return
-    session.itemCache[itemLink] = itemData
+    if not IsWeaponSlot(itemEquipLoc) or IsWeaponTrained(itemSubTypeID) then
+        session.itemCache[itemLink] = itemData
+    end
 
     return itemData
 end
@@ -1296,6 +1327,7 @@ function addon.itemUpgrades:CompareItemWeight(itemLink, tooltip)
         -- print("CompareItemWeight: Failed to query comparedStats", itemLink)
         return nil, "query failed"
     end
+    if comparedData.unusable then return end
 
     -- Not an equippable item
     if not comparedData.itemEquipLoc then
@@ -1303,11 +1335,6 @@ function addon.itemUpgrades:CompareItemWeight(itemLink, tooltip)
         return nil, "not itemEquipLoc"
     end
     -- print("comparedData.itemEquipLoc", comparedData.itemEquipLoc)
-
-    if not IsUsableForClass(comparedData.itemSubTypeID, comparedData.itemEquipLoc) then
-        -- print("CompareItemWeight: not usable by class")
-        return nil, "unusable"
-    end
 
     local statComparisons = {
         -- { ['Ratio'] = 1.23, ['WeightIncrease'] = 23.4, ['ItemLink'] = 'item:1234', ['itemEquipLoc'] = itemEquipLoc },
@@ -1358,6 +1385,11 @@ function addon.itemUpgrades:CompareItemWeight(itemLink, tooltip)
 
         -- Even if ratio nil, add to comparisons for upstream handling based on debug value
         if ratio or equippedItemLink == _G.EMPTY or equippedItemLink == _G.NONE then
+            if addon.settings.profile.debug and IsWeaponSlot(comparedData.itemEquipLoc) and
+                not IsWeaponTrained(comparedData.itemSubTypeID) then
+                debug = "untrained"
+            end
+
             tinsert(statComparisons, {
                 ['Ratio'] = ratio,
                 ['WeightIncrease'] = weightIncrease or 0,
@@ -2377,7 +2409,7 @@ local function processReplicateResults()
                 buyout and buyout > 0 and itemID and itemID > 0 then
                 _, _, _, equipSlot, _, classID, subclassID = GetItemInfoInstant(itemID)
                 if (classID == Enum.ItemClass.Armor or classID == Enum.ItemClass.Weapon) and
-                    session.equippableSlots[equipSlot] and IsUsableForClass(subclassID, equipSlot) then
+                    session.equippableSlots[equipSlot] and IsUsableByPlayer(subclassID, equipSlot) then
                     itemLink = GetReplicateItemLink(index)
                     if itemLink then
                         _, _, _, itemLevel, requiredLevel = GetItemInfo(itemLink)

@@ -13,6 +13,7 @@ local UnitIsGroupLeader, IsInGroup, IsInRaid, UnitOnTaxi, InCombatLockdown = _G.
 local GetRaidTargetIndex, SetRaidTarget = _G.GetRaidTargetIndex, _G.SetRaidTarget
 local GetTime, FlashClientIcon, PlaySound = _G.GetTime, _G.FlashClientIcon, _G.PlaySound
 local GetRealZoneText, GetNamePlates = _G.GetRealZoneText, _G.C_NamePlate.GetNamePlates
+local SendMacroPing = _G.C_Ping and _G.C_Ping.SendMacroPing
 local HBD = _G.LibStub("HereBeDragons-2.0")
 local AceGUI = _G.LibStub("AceGUI-3.0")
 
@@ -66,6 +67,20 @@ function addon.targeting:ConfigureTargetButton(button, targetName, kind, index, 
             local markerPrefix = kind == "friendly" and "" or (addon.game == "FOREVER" and "!" or "~")
             macrotext = macrotext .. "\n/tm " .. markerPrefix .. markerIndex
         end
+    end
+
+    local pingType
+    if kind == "friendly" and addon.settings.profile.pingActiveFriendlyTarget then
+        pingType = "Assist"
+    elseif kind == "mob" and addon.settings.profile.pingActiveEnemyTarget then
+        pingType = "Attack"
+    elseif kind == "unitscan" and addon.settings.profile.pingActiveEnemyTarget then
+        pingType = "Warning"
+    end
+
+    if pingType and SendMacroPing and _G.GetCVarBool("enablePings") and
+        (not IsInGroup() or UnitIsGroupLeader("player")) then
+        macrotext = macrotext .. "\n/ping [@target,exists] " .. pingType
     end
 
     button:SetAttribute("type", "macro")
@@ -248,9 +263,16 @@ function addon.targeting:UpdateMacro(queuedTargets)
         maxMacroSize = 223
     end
 
+    local pingCommand = ""
+    if addon.settings.profile.pingTargetMacro and SendMacroPing and
+        _G.GetCVarBool("enablePings") and (not IsInGroup() or UnitIsGroupLeader("player")) then
+        pingCommand = "\n/ping [@target,exists]"
+        maxMacroSize = maxMacroSize - #pingCommand
+    end
+
     if content then
         while #content > maxMacroSize do content = content:gsub("^\n?[^\n]*[\n]*", "") end
-        content = content .. targetMarker .. '\n/targetlasttarget [dead]'
+        content = content .. targetMarker .. pingCommand .. '\n/targetlasttarget [dead]'
     else
         content = fmt('//%s - %s', addon.title, L("current step has no configured targets")) -- TODO locale
     end

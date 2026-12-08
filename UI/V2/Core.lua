@@ -1175,13 +1175,11 @@ function addon.ui.v2:RegisterRXPV2CommsEditBox()
             end)
             this.scrollFrame:SetVerticalScroll(0)
             this:UpdateSubTheme()
-            this.scrollRange = 0
             this.label:SetText("")
             this.settingText = true
             this.editBox:SetText("")
             this.settingText = nil
             this.submitButton:SetText("")
-            this.scrollbar:Hide()
             updateEditBoxLayout(this)
         end,
 
@@ -1190,7 +1188,6 @@ function addon.ui.v2:RegisterRXPV2CommsEditBox()
             this.label:SetText("")
             this.readOnly = false
             this.value = ""
-            this.scrollRange = 0
             this.settingText = true
             this.editBox:SetText("")
             this.settingText = nil
@@ -1338,9 +1335,8 @@ function addon.ui.v2:RegisterRXPV2CommsEditBox()
             end
         end)
         scrollFrame:SetScript("OnMouseWheel", function(this, delta)
-            local widget = this.obj
             local nextScroll = this:GetVerticalScroll() - delta * 24
-            this:SetVerticalScroll(min(max(nextScroll, 0), widget.scrollRange or 0))
+            this:SetVerticalScroll(min(max(nextScroll, 0), this:GetVerticalScrollRange()))
         end)
 
         scrollFrame.obj = widget
@@ -1353,23 +1349,24 @@ function addon.ui.v2:RegisterRXPV2CommsEditBox()
             editBox:SetHitRectInsets(0, 0, offset, editBox:GetHeight() - offset - this:GetHeight())
             widget.scrollbar:SetValue(offset)
         end)
-        scrollFrame:HookScript("OnScrollRangeChanged", function(this, _, range)
+        local function updateScrollRange(this, _, range)
             local widget = this.obj
             local scrollbar = widget.scrollbar
-            range = max(range or 0, 0)
-
-            if widget.scrollRange ~= range then
-                widget.scrollRange = range
-                local showScrollbar = range > 0
-                if scrollbar:IsShown() ~= showScrollbar then
-                    scrollbar:SetShown(showScrollbar)
-                    updateEditBoxLayout(widget)
-                end
+            range = max(range or this:GetVerticalScrollRange(), 0)
+            local showScrollbar = range > 0
+            if scrollbar:IsShown() ~= showScrollbar then
+                scrollbar:SetShown(showScrollbar)
+                updateEditBoxLayout(widget)
             end
 
             scrollbar:SetMinMaxValues(0, range)
             if this:GetVerticalScroll() > range then this:SetVerticalScroll(range) end
             scrollbar:SetValue(this:GetVerticalScroll())
+        end
+        scrollFrame:HookScript("OnScrollRangeChanged", updateScrollRange)
+        scrollFrame:SetScript("OnShow", function(this)
+            this:UpdateScrollChildRect()
+            updateScrollRange(this)
         end)
         return AceGUI:RegisterAsWidget(widget)
     end
