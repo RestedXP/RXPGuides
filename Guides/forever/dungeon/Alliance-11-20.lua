@@ -103,7 +103,7 @@ step
     .turnin 96390 >> Turn in Nip 'Em in the Bud
     .target Earthseer Farsen
 step
-    #include RestedXP Forever Guide (A)\15-16 Loch Modan@LochEnter-LochEnd
+    #include RestedXP Forever Guide (A)\14-16 Loch Modan@LochEnter-LochEnd
 step << NightElf Druid
     #completewith next
 	.cast 18960 >> Cast Teleport: Moonglade
