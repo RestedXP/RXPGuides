@@ -220,7 +220,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Maximillion|r << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Isabella|r << Mage
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Clérigo das Trevas Duesten|r << Priest
-    .turnin 364 >> Entregue The Mentecapto Ones
+    .turnin 364 >> Entregue Os desmiolados
     .accept 3095 >> Aceite Pergaminho simples << Warrior
     .accept 3096 >> Aceite Pergaminho cifrado << Rogue
     .accept 3097 >> Aceite Pergaminho consagrado << Priest
@@ -250,7 +250,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Maximillion|r << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Isabella|r << Mage
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Clérigo das Trevas Duesten|r << Priest
-    .turnin 364 >> Entregue The Mentecapto Ones
+    .turnin 364 >> Entregue Os desmiolados
     .accept 3095 >> Aceite Pergaminho simples << Warrior
     .accept 3096 >> Aceite Pergaminho cifrado << Rogue
     .accept 3097 >> Aceite Pergaminho consagrado << Priest
@@ -866,7 +866,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith Claws
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1283,7 +1283,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -1299,7 +1299,7 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest
@@ -1368,7 +1368,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith NewPlague1
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1542,7 +1542,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -1552,7 +1552,7 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest
@@ -1609,7 +1609,7 @@ step << Rogue
     #xprate <1.5
     #optional
     #completewith Doomweed
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1951,7 +1951,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -1971,7 +1971,7 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest
@@ -2027,7 +2027,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith MillsOverun
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -2117,7 +2117,7 @@ step
     .mob Devlin Agamand
 step
     .goto Tirisfal Glades,49.34,36.02
-    >>Mate |cRXP_ENEMY_Nissa|r. Saque-a pelos seus |cRXP_LOOT_Restos|r. Ela pode estar dentro do prédio
+    >>Mate |cRXP_ENEMY_Nissa Agamand|r. Saque-a para pegar |cRXP_LOOT_Restos Mortais de Nissa|r. Ela pode estar dentro do prédio
     .complete 354,2 --Nissa's Remains (1)
     .mob Nissa Agamand
 step
@@ -2382,7 +2382,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -2393,7 +2393,7 @@ step
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target +Coleman Farthing
     .goto Tirisfal Glades,61.72,52.29
@@ -2402,14 +2402,14 @@ step
     .goto Tirisfal Glades,61.72,52.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Eurico|r
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target Coleman Farthing
 step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest
@@ -2588,7 +2588,7 @@ step
 --XX Priest skips on 1.5x unless they go for a Wand. No reason to go Undercity if skipping Lich quest and not setting hearth
 step << Rogue
     .goto Undercity,57.29,32.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Arquibaldo|r no Distrito da Guerra
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|rFale com|cRXP_FRIENDLY_ Arquibaldo|r no Distrito Bélico
     .train 201 >>Treine Espadas de Uma Mão
     .target Archibald
 step << Warrior/Rogue
@@ -2615,7 +2615,7 @@ step
     #ah
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Leiloeira Rhyker|r
-    >>|cRXP_BUY_Compre uma|r |T135139:0|t[Varinha Mágica Inferior] |cRXP_BUY_da Casa de Leilão|r << Priest
+    >>|cRXP_BUY_Compre uma|r |T135139:0|t[Varinha Mágica Inferior] |cRXP_BUY_da Casa de Leilões|r << Priest
     >>|cRXP_BUY_Compre uma|r |T135139:0|t[Varinha Mágica Inferior] |cRXP_BUY_da Casa de Leilões se desejar|r << Mage/Warlock
     >>|cRXP_WARN_Se você fez isso e estava coletando|r |T132889:0|t[Linho] |cRXP_WARN_anteriormente, você pode vender seu|r |T132889:0|t[Linho] |cRXP_WARN_na Casa de Leilões|r << Priest
     >>Se você não quiser ou não puder fazer isso, pule esta etapa
@@ -2646,7 +2646,7 @@ step << Warlock
     .use 6284
 step << Warlock
     .goto Undercity,86.64,27.10
-    >>Abate o |cRXP_ENEMY_Invocado Emissário do Caos|r
+    >>Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1471,1 --Kill Summoned Voidwalker (1)
     .mob Summoned Voidwalker
     .use 6284
@@ -3243,7 +3243,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -3252,7 +3252,7 @@ step
     #xprate >1.49
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .isQuestAvailable 375
@@ -3268,14 +3268,14 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
 step
     .goto Tirisfal Glades,61.71,52.06
@@ -3333,7 +3333,7 @@ step
 step
     #xprate <1.5
     #completewith UndercityLS2
-    .zone Undercity >>Viaje para Undercity
+    .zone Undercity >>Vá para Undercity
     .cooldown item,6948,<0
 step
     #xprate <1.5
@@ -3676,7 +3676,7 @@ step
     #xprate <1.5
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .isQuestAvailable 375
@@ -3684,7 +3684,7 @@ step
     #xprate <1.5
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
 
     --XX End of <1.5x section
@@ -3759,7 +3759,7 @@ step << Priest
     #ah
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Leiloeira Rhyker|r
-    >>|cRXP_BUY_Compre uma|r |T135139:0|t[Varinha Mágica Inferior] |cRXP_BUY_da Casa de Leilão|r
+    >>|cRXP_BUY_Compre uma|r |T135139:0|t[Varinha Mágica Inferior] |cRXP_BUY_da Casa de Leilões|r
     >>|cRXP_WARN_Se você fez isso e estava coletando|r |T132889:0|t[Linho] |cRXP_WARN_anteriormente, você pode vender seu|r |T132889:0|t[Linho] |cRXP_WARN_na Casa de Leilões|r
     >>Se você não quiser ou não puder fazer isso, pule esta etapa
     .collect 11287,1,435,1 --Lesser Magic Wand (1)
@@ -5928,7 +5928,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Maximillion|r << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Isabella|r << Mage
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Clérigo das Trevas Duesten|r << Priest
-    .turnin 364 >> Entregue The Mentecapto Ones
+    .turnin 364 >> Entregue Os desmiolados
     .accept 3095 >> Aceite Pergaminho simples << Warrior
     .accept 3096 >> Aceite Pergaminho cifrado << Rogue
     .accept 3097 >> Aceite Pergaminho consagrado << Priest
@@ -5957,7 +5957,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Maximillion|r << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Isabella|r << Mage
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Clérigo das Trevas Duesten|r << Priest
-    .turnin 364 >> Entregue The Mentecapto Ones
+    .turnin 364 >> Entregue Os desmiolados
     .accept 3095 >> Aceite Pergaminho simples << Warrior
     .accept 3096 >> Aceite Pergaminho cifrado << Rogue
     .accept 3097 >> Aceite Pergaminho consagrado << Priest
@@ -6081,7 +6081,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Maximillion|r << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Isabella|r << Mage
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Clérigo das Trevas Duesten|r << Priest
-    .turnin 364 >> Entregue The Mentecapto Ones
+    .turnin 364 >> Entregue Os desmiolados
     .accept 3095 >> Aceite Pergaminho simples << Warrior
     .accept 3096 >> Aceite Pergaminho cifrado << Rogue
     .accept 3097 >> Aceite Pergaminho consagrado << Priest
@@ -6110,7 +6110,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Maximillion|r << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Isabella|r << Mage
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sacerdote Sombrio Sarvis|r, |cRXP_FRIENDLY_Noviça Elvira|r e |cRXP_FRIENDLY_Clérigo das Trevas Duesten|r << Priest
-    .turnin 364 >> Entregue The Mentecapto Ones
+    .turnin 364 >> Entregue Os desmiolados
     .accept 3095 >> Aceite Pergaminho simples << Warrior
     .accept 3096 >> Aceite Pergaminho cifrado << Rogue
     .accept 3097 >> Aceite Pergaminho consagrado << Priest
@@ -6593,7 +6593,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith Claws
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -7013,7 +7013,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -7029,7 +7029,7 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest
@@ -7098,7 +7098,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith NewPlague1
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -7277,7 +7277,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -7287,7 +7287,7 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest
@@ -7344,7 +7344,7 @@ step << Rogue
     #xprate <1.5
     #optional
     #completewith Doomweed
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -7716,7 +7716,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -7736,7 +7736,7 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest
@@ -7857,7 +7857,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith MillsOverun
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -7986,7 +7986,7 @@ step
 step
     #xprate <2.1
     .goto Tirisfal Glades,49.34,36.02
-    >>Mate |cRXP_ENEMY_Nissa|r. Saque-a pelos seus |cRXP_LOOT_Restos|r. Ela pode estar dentro do prédio
+    >>Mate |cRXP_ENEMY_Nissa Agamand|r. Saque-a para pegar |cRXP_LOOT_Restos Mortais de Nissa|r. Ela pode estar dentro do prédio
     .complete 354,2 --Nissa's Remains (1)
     .mob Nissa Agamand
 step
@@ -8249,7 +8249,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -8261,7 +8261,7 @@ step
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target +Coleman Farthing
     .goto Tirisfal Glades,61.72,52.29
@@ -8271,7 +8271,7 @@ step
     .goto Tirisfal Glades,61.72,52.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Eurico|r
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .turnin 1820 >>Entregue Encontrando Eurico << Warrior
     .accept 355 >>Aceite Fale com Sevren
     .target Coleman Farthing
@@ -8282,7 +8282,7 @@ step << Warrior
     .goto Tirisfal Glades,61.72,52.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Eurico|r
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target Coleman Farthing
 step
@@ -8290,7 +8290,7 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest
@@ -8527,7 +8527,7 @@ step << Priest
     .train 2652,1 --Touch of Weakness not trained
 step << Rogue
     .goto Undercity,57.29,32.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Arquibaldo|r no Distrito da Guerra
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|rFale com|cRXP_FRIENDLY_ Arquibaldo|r no Distrito Bélico
     .train 201 >>Treine Espadas de Uma Mão
     .target Archibald
 step << Warrior/Rogue
@@ -8575,7 +8575,7 @@ step << !Mage
     #ah
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Leiloeira Rhyker|r
-    >>|cRXP_BUY_Compre uma|r |T135139:0|t[Varinha Mágica Inferior] |cRXP_BUY_da Casa de Leilão|r << Priest
+    >>|cRXP_BUY_Compre uma|r |T135139:0|t[Varinha Mágica Inferior] |cRXP_BUY_da Casa de Leilões|r << Priest
     >>|cRXP_BUY_Compre uma|r |T135139:0|t[Varinha Mágica Inferior] |cRXP_BUY_da Casa de Leilões se desejar|r << Mage/Warlock
     >>|cRXP_WARN_Se você fez isso e estava coletando|r |T132889:0|t[Linho] |cRXP_WARN_anteriormente, você pode vender seu|r |T132889:0|t[Linho] |cRXP_WARN_na Casa de Leilões|r << Priest
     >>Se você não quiser ou não puder fazer isso, pule esta etapa
@@ -8616,7 +8616,7 @@ step << Warlock
     .use 6284
 step << Warlock
     .goto Undercity,86.64,27.10
-    >>Abate o |cRXP_ENEMY_Invocado Emissário do Caos|r
+    >>Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1471,1 --Kill Summoned Voidwalker (1)
     .mob Summoned Voidwalker
     .use 6284
@@ -8914,7 +8914,7 @@ step
 step
     #xprate >2.09
     .goto Tirisfal Glades,49.34,36.02
-    >>Mate |cRXP_ENEMY_Nissa|r. Saque-a pelos seus |cRXP_LOOT_Restos|r. Ela pode estar dentro do prédio
+    >>Mate |cRXP_ENEMY_Nissa Agamand|r. Saque-a para pegar |cRXP_LOOT_Restos Mortais de Nissa|r. Ela pode estar dentro do prédio
     .complete 354,2 --Nissa's Remains (1)
     .mob Nissa Agamand
 step
@@ -8988,7 +8988,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -9000,7 +9000,7 @@ step
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .target +Coleman Farthing
     .goto Tirisfal Glades,61.72,52.29
     .isOnQuest 361
@@ -9009,7 +9009,7 @@ step
     .goto Tirisfal Glades,61.72,52.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Eurico|r
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .turnin 1820 >>Entregue Encontrando Eurico << Warrior
     .target Coleman Farthing
     .isQuestTurnedIn 1819 << Warrior
@@ -9019,14 +9019,14 @@ step << Warrior
     .goto Tirisfal Glades,61.72,52.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Eurico|r
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .target Coleman Farthing
 step
     #xprate >2.09
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest
@@ -9445,7 +9445,7 @@ step
     #xprate <2.1
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -9463,14 +9463,14 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step
     #xprate <2.1
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
 step
     #xprate <2.1

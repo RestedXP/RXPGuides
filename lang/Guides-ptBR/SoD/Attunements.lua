@@ -2,7 +2,7 @@ if GetLocale() ~= "ptBR" then return end
 RXPGuides.RegisterGuide([[
 #classic
 #season 2
-#group Guias de Fim de Jogo
+#group Guias de Fim de Jogo da RestedXP
 #subgroup Sintonizações
 #name Atunamento das Catacumbas de Karazhan
 #guideKind attunement
@@ -215,7 +215,7 @@ step
 RXPGuides.RegisterGuide([[
 #classic
 #season 2
-#group Guias de Fim de Jogo
+#group Guias de Fim de Jogo da RestedXP
 #subgroup Sintonizações
 #name Introdução ao Enclave Escarlate
 #guideKind attunement

@@ -235,7 +235,7 @@ step << Shaman
 step << Shaman
     .goto Mulgore,45.01,75.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Meela|r
-    .turnin 3093 >>Entregue Bilhete Inscrito em Runas
+    .turnin 3093 >>Entregue Bilhete inscrito em runas
     .train 8042 >>Aprenda |T136026:0|t[Choque Terreno]
     .target Meela Dawnstrider
 step
@@ -1005,7 +1005,7 @@ step
     .goto Mulgore,31.27,49.87
     >>Mate |cRXP_ENEMY_Escavadores de Bael'Dun|r e |cRXP_ENEMY_Avaliadores de Bael'Dun|r. Pegue suas |cRXP_LOOT_Picaretas do Prospector|r
     .use 4702 >> |cRXP_WARN_Quebre as|r |T134707:0|t[Picaretas] |cRXP_WARN_na forja|r
-    >>|cRXP_WARN_Tenha cuidado pois |cRXP_ENEMY_Bael'dun Appraisers|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(Lançamento à distância: Curam a si mesmos ou um inimigo próximo abaixo de 50% dos pontos de vida por cerca de 75 pontos de vida)|r
+    >>|cRXP_WARN_Cuidado, pois |cRXP_ENEMY_Avaliadores de Bael'Dun|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(à distância: restaura cerca de 75 de vida deles ou de um inimigo próximo com menos de 50% de vida)|r
     .complete 746,1 --Broken Tools (5)
     .mob Bael'dun Digger
     .mob Bael'dun Appraiser
@@ -1330,7 +1330,7 @@ step << Shaman
 step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
-    .accept 6061 >>Aceite Domando a Fera
+    .accept 6061 >>Aceite Domando a fera
     .trainer >>Treine suas magias de classe
     .target Yaw Sharpmane
 step << Druid
@@ -1358,7 +1358,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6061 >>Entregue Domando a fera
-    .accept 6087 >>Aceite Domando a Fera
+    .accept 6087 >>Aceite Domando a fera
     .target Yaw Sharpmane
 step << Hunter
     #loop
@@ -1374,7 +1374,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6087 >>Entregue Domando a fera
-    .accept 6088 >>Aceite Domando a Fera
+    .accept 6088 >>Aceite Domando a fera
     .target Yaw Sharpmane
 step << Hunter
     #loop
@@ -1390,7 +1390,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6088 >>Entregue Domando a fera
-    .accept 6089 >>Aceite Treinamento da Fera - Missão
+    .accept 6089 >>Aceite Treinando a fera
     .target Yaw Sharpmane
 step
     .goto Mulgore,47.63,61.49
@@ -1581,7 +1581,7 @@ step << Hunter
     .target Hesuwa Thunderhorn
 step << Hunter
     #completewith ReturntoJahan
-    +|cRXP_WARN_Arrastar|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_Nas suas barras de ação. Ensine habilidades para seu mascote|r
+    +|cRXP_WARN_Arraste|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ações. Ensine habilidades ao seu ajudante|r
 step << Druid
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Turak Runa Totem|r
     .goto Thunder Bluff,76.7,27.3
@@ -1640,7 +1640,7 @@ step << Druid
     .goto Thunder Bluff,76.7,27.3
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Turak Runa Totem|r
     .turnin 5932 >>Entregue De volta ao Penhasco do Trovão
-    .accept 6002 >>Aceite Corpo e Coração
+    .accept 6002 >>Aceite Corpo e coração
     .target Turak Runetotem
 step << Druid/Hunter
     .goto Thunder Bluff,47.00,49.82
@@ -1723,7 +1723,7 @@ step << Hunter/Druid
     #label ReturntoJahan
     .goto The Barrens,51.21,29.05
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jahan Asa de Falcão|r
-    .turnin 6364 >>Entregue Volte para Jahan
+    .turnin 6364 >>Entregue Fale novamente com Jahan
     .target Jahan Hawkwing
 step << Shaman/Druid
     .goto The Barrens,51.24,29.15
@@ -2014,7 +2014,7 @@ step
     .mob Bloodtalon Taillasher
 step
     #completewith MinshinasSkull
-    .goto Durotar,67.06,87.21,120 >>Nade para a ilha principal
+    .goto Durotar,67.06,87.21,120 >>Nade até a ilha principal
 step
     #completewith MinshinasSkull
     >>Mate |cRXP_ENEMY_Surfatiscos Pigmeus|r e |cRXP_ENEMY_Surfatiscos|r. Saqueie-os para pegar |cRXP_LOOT_Muco|r
@@ -2140,8 +2140,8 @@ step
     .target Trayexir
 step
     #label Zalazaneturnin
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Gadrin|r, |cRXP_FRIENDLY_Vornal|r e |cRXP_FRIENDLY_Vel'rin|r
-    .turnin 808 >>Entregue O Crânio de Minshina
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tfale com |cRXP_FRIENDLY_Mestre Gadrin|r, |cRXP_FRIENDLY_Mestre Vornal|r e |cRXP_FRIENDLY_Vel'rin Presa|r
+    .turnin 808 >>Entregue O crânio de Minshina
     .turnin 826,2 >>Entregue Zalazane << Shaman
     .turnin 826 >>Entregue Zalazane << !Shaman
     .target +Master Gadrin
@@ -2198,7 +2198,7 @@ step
     .accept 806 >>Aceite Tempestades sombrias
     .target +Orgnil Soulscar
     .goto Durotar,52.25,43.18
-    .turnin 784 >>Entregue Subjuguem os Traidores
+    .turnin 784 >>Entregue Aniquile os invasores
     .turnin 837 >>Entregue Invasão
     .turnin 830 >>Entregue As ordens do almirante
     .accept 831 >>Aceite As Ordens do Almirante
@@ -2213,7 +2213,7 @@ step
     .turnin 823 >>Entregue Apresente-se a Orgnil
     .target +Orgnil Soulscar
     .goto Durotar,52.25,43.18
-    .turnin 784 >>Entregue Subjuguem os Traidores
+    .turnin 784 >>Entregue Aniquile os invasores
     .turnin 837 >>Entregue Invasão
     .turnin 830 >>Entregue As ordens do almirante
     .accept 831 >>Aceite As Ordens do Almirante
@@ -2982,7 +2982,7 @@ step << Shaman/Warrior
     #label ReturntoJahan2
     .goto The Barrens,51.21,29.05
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jahan Asa de Falcão|r
-    .turnin 6364 >>Entregue Volte para Jahan
+    .turnin 6364 >>Entregue Fale novamente com Jahan
     .target Jahan Hawkwing
 step
     #label FlytoOrg

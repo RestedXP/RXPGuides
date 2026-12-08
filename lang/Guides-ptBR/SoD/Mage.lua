@@ -561,7 +561,7 @@ step
     #optional
     #label Charm
     #completewith next
-    .zone Undercity >> Viaje para Undercity
+    .zone Undercity >> Vá para Undercity
     .train 401767,1
 step
     #label Comprehension
@@ -754,7 +754,7 @@ step
     #optional
     #label Charm
     #completewith next
-    .zone Undercity >> Viaje para Undercity
+    .zone Undercity >> Vá para Undercity
     .train 401765,1
 step
     #label Comprehension
@@ -995,7 +995,7 @@ step
 step
     .goto 1429,43.248,66.192
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zaldimar Wefhellt|r
-    .train 118 >> Treine |T136071:0|t[Polimorfia]
+    .train 118 >> Aprenda |T136071:0|t[Polimorfia]
     .target Zaldimar Wefhellt
     .train 415942,1
     .xp <8,1
@@ -1082,7 +1082,7 @@ step
 step
     .goto 1420,61.972,52.476
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Caio Cantígnea|r
-    .train 118 >> Treine |T136071:0|t[Polimorfia]
+    .train 118 >> Aprenda |T136071:0|t[Polimorfia]
     .target Cain Firesong
     .train 415942,1
     .xp <8,1

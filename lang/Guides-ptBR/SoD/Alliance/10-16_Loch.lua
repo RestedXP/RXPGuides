@@ -467,7 +467,7 @@ step << Human
 step << Dwarf/Gnome
     #label ThelsaHS
     .goto Loch Modan,35.534,48.404
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeiro Fornalenha|r dentro
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeiro Fornalenha|r lá dentro
     .home >> Defina sua Pedra de Regresso em Thelsamar
     .target Innkeeper Hearthstove
 step << Dwarf/Gnome
@@ -619,19 +619,19 @@ step << Dwarf Paladin
     .goto 1455,27.622,12.177
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r acima
     .turnin 2999 >>Entregue Tomo de Divindade
-    .accept 1645 >>Aceite Tomo de Divindade
-    .turnin 1645 >>Entregue Tomo de Divindade
+    .accept 1645 >>Aceite Tomo da Divindade
+    .turnin 1645 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     .goto 1455,27.622,12.177
     >>|cRXP_WARN_Use o |T133739:0|t|cRXP_LOOT_[Tomo de Divindade]|r para iniciar a missão|r
-    .accept 1646 >>Aceite Tomo de Divindade
+    .accept 1646 >>Aceite Tomo da Divindade
     .use 6916
 step << Dwarf Paladin
     .goto 1455,27.622,12.177
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r acima
-    .turnin 1646 >>Entregue Tomo de Divindade
-    .accept 1647 >>Aceite Tomo de Divindade
+    .turnin 1646 >>Entregue Tomo da Divindade
+    .accept 1647 >>Aceite Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     #loop
@@ -652,9 +652,9 @@ step << Dwarf Paladin
     .goto 1455,42.944,84.113,20,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_João Turner|r
     >>|cRXP_FRIENDLY_João Turner|r |cRXP_WARN_patrulha ao longo do anel externo de Ironforge entre logo após a Stonefire Tavern e logo após o Visitor's Centro|r
-    .turnin 1647 >>Entregue Tomo de Divindade
-    .accept 1648 >>Aceite Tomo de Divindade
-    .turnin 1648 >>Entregue Tomo de Divindade
+    .turnin 1647 >>Entregue Tomo da Divindade
+    .accept 1648 >>Aceite Tomo da Divindade
+    .turnin 1648 >>Entregue Tomo da Divindade
     --.accept 1778 >>Accept The Tome of Divinity
     .unitscan John Turner
 step << Gnome Mage
@@ -1188,7 +1188,7 @@ step
     .target Mountaineer Cobbleflint
 step << !Human
     #completewith Algaz
-    .hs >> Use sua Pedra de Retorno para ir a Thelsamar
+    .hs >> Use a Pedra de Regresso para voltar a Thelsamar
     .cooldown item,6948,>0
     .subzoneskip 924,1--valley of kings
 

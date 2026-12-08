@@ -369,7 +369,7 @@ step << skip --!Tauren
 step << skip --!Tauren
     .goto Stonetalon Mountains,74.69,98.10
     .goto Thunder Bluff,56.65,18.96,30 >>|cRXP_WARN_Pule em uma das jaulas. Faça o atalho por reconexão saindo e entrando no jogo novamente|r
-    .link https://www.youtube.com/watch?v=cp2YI86AO4Y&ab >> |cRXP_WARN_CLIQUE AQUI para um exemplo|r
+    .link https://www.youtube.com/watch?v=cp2YI86AO4Y&ab >> |cRXP_WARN_CLIQUE AQUI para ver um exemplo|r
     .dungeon RFC
 step << skip --!Tauren
     #completewith RFCPickups
@@ -2019,7 +2019,7 @@ step
     .mob Stormsnout
 step
     #completewith next
-    .goto The Barrens,45.23,58.41,120 >> Vá para Camp Taurajo
+    .goto The Barrens,45.23,58.41,120 >> Vá ao Acampamento Taurajo
     .subzoneskip 378
 step
     #label SetCampTaurajoHS
@@ -2266,7 +2266,7 @@ step
     .goto Stonetalon Mountains,60.71,66.12,30,0
     .goto Stonetalon Mountains,60.96,63.99,30,0
     .goto Stonetalon Mountains,60.25,63.21,30,0
-    >>Pegue os |cRXP_PICK_Spider Eggs|r perto das árvores
+    >>Pegue os |cRXP_PICK_Ovos de Aranha|r perto das árvores
     >>|cRXP_WARN_Cuidado! Os|r |cRXP_ENEMY_Filhotes de Aranha de Fundolimo|r |cRXP_WARN_podem invocar uma|r |cRXP_ENEMY_Matriarca de Fundolimo|r de nível 22
     .complete 1069,1 --Collect Deepmoss Egg (x15)
 step
@@ -4146,7 +4146,7 @@ step
 step << skip
     .goto Stonetalon Mountains,74.69,98.10
     .goto Thunder Bluff,56.65,18.96,30 >>|cRXP_WARN_Pule em uma das jaulas. Faça o atalho por reconexão saindo e entrando no jogo novamente|r
-    .link https://www.youtube.com/watch?v=cp2YI86AO4Y&ab >> |cRXP_WARN_CLIQUE AQUI para um exemplo|r
+    .link https://www.youtube.com/watch?v=cp2YI86AO4Y&ab >> |cRXP_WARN_CLIQUE AQUI para ver um exemplo|r
     .solo
 step
     #completewith next
@@ -4494,7 +4494,7 @@ step
     .group 2
 step
     .goto Ashenvale,9.63,27.63
-    >>Clique no |cRXP_PICK_Braseiro|r quando chegar
+    >>Clique no |cRXP_PICK_Braseiro|r quando chegar lá
     >>|cRXP_WARN_Aparecerão ondas de|r |cRXP_ENEMY_Nagas|r |cRXP_WARN_. Cuidado quando|r |cRXP_ENEMY_Vorsha|r |cRXP_WARN_aparecer, ela causa muito dano|r
     >>|cRXP_WARN_Você pode deixar|r |cRXP_FRIENDLY_Muglash|r |cRXP_WARN_atrair os ataques antes de enfrentá-la|r
     .complete 6641,1 --Defeat Vorsha the Lasher

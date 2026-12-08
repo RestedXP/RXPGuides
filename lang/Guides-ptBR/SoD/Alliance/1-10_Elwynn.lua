@@ -942,7 +942,7 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith GSHS
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -1078,7 +1078,7 @@ step << Warrior
     .target Lyria Du Lac
 step << Paladin
     .goto Elwynn Forest,41.096,66.041
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .trainer >> Treine suas magias de classe
     .target Brother Wilhelm
 step
@@ -1545,7 +1545,7 @@ step << Rogue
     .itemStat 17,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith CandlesEnd
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -1572,7 +1572,7 @@ step << Paladin
     #season 2
     #xprate >1.59
     .goto Elwynn Forest,41.096,66.041
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     >>|cRXP_WARN_Treine|r |T135949:0|t[Purificar] |cRXP_WARN_para adquirir|r |T133815:0|t[Gravar Peitoral - Égide] |cRXP_WARN_logo|r
     .train 1152 >>Treine |T135949:0|t[Purificar]
     .trainer >> Treine suas magias de classe
@@ -1581,7 +1581,7 @@ step << Paladin
     #season 0,1
     #xprate >1.59
     .goto Elwynn Forest,41.096,66.041
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .trainer >> Treine suas magias de classe
     .target Brother Wilhelm
 step << Warrior
@@ -2118,7 +2118,7 @@ step << Rogue
     >>|interface/worldmap/chatbubble_64grey.blp:20|t Fale com |cRXP_FRIENDLY_Anabela Cabreira|r
     >>|cRXP_WARN_apenas treine|r |T132147:0|t[Empunhar Duas Armas] |cRXP_WARN_e|r |T132307:0|t[Disparada]|cRXP_WARN_. Não treine outros feitiços para economizar dinheiro para depois|r
     .train 674 >> Aprenda |T132147:0|t[Empunhar Duas Armas]
-    .train 2983 >> Treine |T132307:0|t[Disparada]
+    .train 2983 >> Aprenda |T132307:0|t[Disparada]
     .target Keryn Sylvius
     .xp <10,1
 step
@@ -2155,7 +2155,7 @@ step << Paladin
     #optional
     #requires GoldshireVendor
     .goto Elwynn Forest,41.096,66.041
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .trainer >> Treine suas magias de classe
     .target Brother Wilhelm
     .xp <10,1
@@ -2164,7 +2164,7 @@ step << Paladin
     #optional
     #requires GoldshireVendor
     .goto Elwynn Forest,41.096,66.041
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .accept 2998 >> Aceite Tomo de Divindade
     .trainer >> Treine suas magias de classe
     .target Brother Wilhelm
@@ -2211,7 +2211,7 @@ step << skip --Rogue
     >>|interface/worldmap/chatbubble_64grey.blp:20|t Fale com |cRXP_FRIENDLY_Anabela Cabreira|r
     >>|cRXP_WARN_apenas treine|r |T132147:0|t[Empunhar Duas Armas] |cRXP_WARN_e|r |T132307:0|t[Disparada]|cRXP_WARN_. Não treine outros feitiços para economizar dinheiro para depois|r
     .train 674 >> Aprenda |T132147:0|t[Empunhar Duas Armas]
-    .train 2983 >> Treine |T132307:0|t[Disparada]
+    .train 2983 >> Aprenda |T132307:0|t[Disparada]
     .target Keryn Sylvius
 --XX skip quest, not worth going inside for
 step
@@ -2519,9 +2519,9 @@ step << skip --Human Paladin
     #xprate >1.59
     .goto StormwindClassic,57.08,61.74
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Stephanie Turner|r
-    .turnin 1643 >> Entregue Tomo de Divindade
-    .accept 1644 >> Aceite Tomo de Divindade
-    .turnin 1644 >> Entregue Tomo de Divindade
+    .turnin 1643 >> Entregue Tomo da Divindade
+    .accept 1644 >> Aceite Tomo da Divindade
+    .turnin 1644 >> Entregue Tomo da Divindade
     --.accept 1780 >> Accept The Tome of Divinity
     .target Stephanie Turner
     .isQuestTurnedIn 1643
@@ -2563,29 +2563,29 @@ step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
     .turnin 2998 >> Entregue Tomo de Divindade
-    .accept 1641 >> Aceite Tomo de Divindade
-    .turnin 1641 >> Entregue Tomo de Divindade
+    .accept 1641 >> Aceite Tomo da Divindade
+    .turnin 1641 >> Entregue Tomo da Divindade
     .target Duthorian Rall
     .isOnQuest 2998
 step << Human Paladin
     #xprate >1.59
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .accept 1641 >> Aceite Tomo de Divindade
-    .turnin 1641 >> Entregue Tomo de Divindade
+    .accept 1641 >> Aceite Tomo da Divindade
+    .turnin 1641 >> Entregue Tomo da Divindade
     .target Duthorian Rall
 step << Human Paladin
     #xprate >1.59
     .goto StormwindClassic,39.80,29.77
     >>|cRXP_WARN_Use [|cRXP_LOOT_O Tomo da Divindade|r]| para iniciar a missão|r
-    .accept 1642 >>Aceite Tomo de Divindade
+    .accept 1642 >>Aceite Tomo da Divindade
     .use 6775
 step << Human Paladin
     #xprate >1.59
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .turnin 1642 >>Entregue Tomo de Divindade
-    .accept 1643 >>Aceite Tomo de Divindade
+    .turnin 1642 >>Entregue Tomo da Divindade
+    .accept 1643 >>Aceite Tomo da Divindade
     .target Duthorian Rall
 step << Human Paladin
     #xprate >1.59
@@ -2607,9 +2607,9 @@ step << Human Paladin
     #xprate >1.59
     .goto StormwindClassic,57.08,61.74
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Stephanie Turner|r
-    .turnin 1643 >> Entregue Tomo de Divindade
-    .accept 1644 >> Aceite Tomo de Divindade
-    .turnin 1644 >> Entregue Tomo de Divindade
+    .turnin 1643 >> Entregue Tomo da Divindade
+    .accept 1644 >> Aceite Tomo da Divindade
+    .turnin 1644 >> Entregue Tomo da Divindade
     --.accept 1780 >> Accept The Tome of Divinity
     .target Stephanie Turner
 ----XX if ever in the future, add Level 12 xp grind for 1.5x Tome of Divinity
@@ -2804,7 +2804,7 @@ step << Warlock
     .use 6928
 step << Warlock
     .goto StormwindClassic,25.154,77.406
-    .use 6928 >> Abate o |cRXP_ENEMY_Invocado Emissário do Caos|r
+    .use 6928 >> Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1689,1 --Kill Summoned Voidwalker (x1)
     .mob Summoned Voidwalker
 step << Warlock
@@ -2877,7 +2877,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Osborne, o Homem da Madrugada|r
     >>|cRXP_WARN_Certifique-se de que você tem pelo menos 24 de prata restante após o treinamento. Você precisará disso para obter uma Gun em Ironforge para usar suas runas|r
     .train 674 >> Aprenda |T132147:0|t[Empunhar Duas Armas]
-    .train 2983 >> Treine |T132307:0|t[Disparada]
+    .train 2983 >> Aprenda |T132307:0|t[Disparada]
     .target Osborne the Night Man
     .xp <10,1
     .xp >12,1
@@ -3052,8 +3052,8 @@ step
     #completewith next
     .goto StormwindClassic,61.149,11.568,25,0
     .goto StormwindClassic,64.0,8.10
-    >>|cRXP_WARN_Aumente o Nível de seu|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_se necessário enquanto espera o bonde|r << Rogue/Warrior/Paladin
-    .zone Ironforge >>Pegue o Bonde para Ironforge
+    >>|cRXP_WARN_Aumente sua perícia em|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_se necessário enquanto espera o Metrô|r << Rogue/Warrior/Paladin
+    .zone Ironforge >>Pegue o Metrô para Altaforja
 step
     .zone Ironforge >>Entre em Ironforge
     .isQuestAvailable 314

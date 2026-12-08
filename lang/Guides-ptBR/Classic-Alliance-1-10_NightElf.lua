@@ -21,7 +21,7 @@ step << !NightElf
 step
     .goto Teldrassil,58.695,44.266
     .target Conservator Ilthalaine
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ilthalaine|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Conservador Ilthalaine|r
     .accept 456 >> Aceite O equilíbrio da natureza
 step
     #sticky
@@ -56,7 +56,7 @@ step << Hunter
 #xprate >1.99
     #requires balance1
 	.goto Teldrassil,58.695,44.266
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ilthalaine|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Conservador Ilthalaine|r
     .turnin 456,1 >> Entregue O equilíbrio da natureza << Hunter
     .target Conservator Ilthalaine
     .accept 457 >> Aceite O equilíbrio da natureza
@@ -84,14 +84,14 @@ step << Hunter
 step << Hunter
     .goto Teldrassil,57.9,45.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tarindrella|r
-    .turnin 458 >> Entregue A Protetora dos Bosques
+    .turnin 458 >> Entregue A protetora dos bosques
     .target Tarindrella
     .accept 459 >> Aceite O Protetor da Floresta
 step << Hunter
 #xprate >1.99
     #requires balance1
 	.goto Teldrassil,58.695,44.266
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ilthalaine|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Conservador Ilthalaine|r
     .turnin 457 >> Entregue O equilíbrio da natureza
     .target Conservator Ilthalaine
 	.accept 3117 >> Aceite O Selo Cinzelado
@@ -106,7 +106,7 @@ step
 #xprate <1.99 << Hunter/Warrior
     #requires balance1
 	.goto Teldrassil,58.695,44.266
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ilthalaine|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Conservador Ilthalaine|r
     .turnin 456,1 >> Entregue O equilíbrio da natureza << Hunter
     .turnin 456 >> Entregue O equilíbrio da natureza << !Hunter
     .target Conservator Ilthalaine
@@ -156,28 +156,28 @@ step << !Hunter
     #season 0 << Druid/Warrior
     .goto Teldrassil,57.9,45.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tarindrella|r
-    .turnin 458 >> Entregue A Protetora dos Bosques
+    .turnin 458 >> Entregue A protetora dos bosques
     .target Tarindrella
     .accept 459 >> Aceite O Protetor da Floresta
 step << !Hunter
     #season 0 << Druid
     .goto Teldrassil,58.695,44.266
     .target Conservator Ilthalaine
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ilthalaine|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Conservador Ilthalaine|r
     .turnin 457 >> Entregue O equilíbrio da natureza
 step
     .goto Teldrassil,60.899,41.961
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dirânia Pratafulge|r
     .turnin 3519 >> Entregue Um amigo em apuros
     .target Dirania Silvershine
-    .accept 3521 >> Aceite O Antídoto de Iverron
+    .accept 3521 >> Aceite O antídoto de Iverron
 step << Hunter
     #season 0
     #completewith htraining
     .goto Teldrassil,59.306,41.091
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Keina|r
     >>|cRXP_WARN_Certifique-se de sair do vendedor com 1 prata sobrando para aprender|r |T132204:0|t[|cRXP_FRIENDLY_Picada de Serpente|r]
-	.vendor >> |cRXP_BUY_Compre 2 pilhas de|r |T132382:0|t[Rough Flechas]
+	.vendor >> |cRXP_BUY_Compre 2 pilhas de|r |T132382:0|t[Flechas Rústicas]
     .target Keina
 step << Druid
     #season 0,1
@@ -197,7 +197,7 @@ step << Hunter
 step << Hunter
     .goto Teldrassil,57.80,40.97,25,0
     .goto Teldrassil,58.659,40.449
-    >>Suba a Árvore Aldrassil
+    >>Suba na árvore de Aldrassil
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ayanna Perenanda|r
     .turnin 3117 >> Entregue O selo cinzelado
     .train 1978 >>Aprenda Picada de Serpente
@@ -208,13 +208,13 @@ step
     .goto Teldrassil,58.21,36.40,10,0
     .goto Teldrassil,58.81,37.83,10,0
     .goto Teldrassil,57.95,38.20
-    >>Saque o |cRXP_LOOT_Moonpetal Lilies|r no chão
+    >>Pegue os |cRXP_LOOT_Lírios Lunapétala|r no chão
     .complete 3521,2 --Collect Moonpetal Lily (x4)
 step << Hunter
 #optional
 #season 2
 #completewith next
-    >>Mate as |cRXP_ENEMY_Webwood Aranhas|r. Saqueie-as para obter |cRXP_LOOT_Ichor|r e |cRXP_LOOT_Venom Sacs|r
+    >>Mate as |cRXP_ENEMY_Aranhas Lenhateia|r. Pegue a |cRXP_LOOT_Linfa de Lenhateia|r e as |cRXP_LOOT_Vesículas de Peçonha de Lenhateia|r delas
     .complete 3521,3 --Collect Webwood Ichor (x1)
     .complete 916,1 --Collect Webwood Venom Sac (x10)
     .mob Webwood Spider
@@ -222,7 +222,7 @@ step
     #season 0 << Warrior
     #label IchorVenomSac
     .goto Teldrassil,56.8,31.7
-    >>Mate as |cRXP_ENEMY_Webwood Aranhas|r. Saqueie-as para obter |cRXP_LOOT_Ichor|r e |cRXP_LOOT_Venom Sacs|r
+    >>Mate as |cRXP_ENEMY_Aranhas Lenhateia|r. Pegue a |cRXP_LOOT_Linfa de Lenhateia|r e as |cRXP_LOOT_Vesículas de Peçonha de Lenhateia|r delas
     .complete 3521,3 --Collect Webwood Ichor (x1)
     .complete 916,1 --Collect Webwood Venom Sac (x10)
     .mob Webwood Spider
@@ -231,18 +231,18 @@ step << skip --logout skip Warrior
 	#completewith next
     #season 2
 	+Faça o atalho por reconexão na saliência atrás dos ovos. Mova o personagem até parecer que está flutuando, depois saia do jogo e entre de novo.
-	>>Se você cair, apenas corra para fora da caverna normalmente para entregar a missão
+	>>Se cair, saia da caverna pelo caminho normal e vá entregar a missão
 	.link https://www.youtube.com/watch?v=TTZZT3jpv1s >> CLIQUE AQUI para referência
 step << skip --logout skip Hunter
 	#hardcore
     #season 2
 	#completewith next
 	+Faça o atalho por reconexão na saliência atrás dos ovos. Mova o personagem até parecer que está flutuando, depois saia do jogo e entre de novo.
-	>>Se você cair, apenas corra para fora da caverna normalmente para entregar a missão
+	>>Se cair, saia da caverna pelo caminho normal e vá entregar a missão
 	.link https://www.youtube.com/watch?v=TTZZT3jpv1s >> CLIQUE AQUI para referência
 step
     .goto Teldrassil,55.0,43.7
-    >>Abata os |cRXP_ENEMY_Capeta|r e os |cRXP_ENEMY_Tinhoso|r. Saqueie-os por seus |cRXP_LOOT_Mushrooms|r e |cRXP_LOOT_Limo Vil|r
+    >>Mate os |cRXP_ENEMY_Capetas|r e os |cRXP_ENEMY_Tinhosos|r. Pegue os |cRXP_LOOT_Cogumelos Jacinto|r e o |cRXP_LOOT_Limo Vil|r deles
     .complete 3521,1 --Collect Hyacinth Mushroom (x7)
     .complete 459,1 --Collect Fel Moss (x8)
     .mob Grell
@@ -259,14 +259,14 @@ step
     .goto Teldrassil,57.8,45.1
     .target Tarindrella
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tarindrella|r
-    >>DICA: |cRXP_WARN_Pegue as perneiras como recompensa e guarde-as. Você as utilizará para engravar uma runa depois|r << sod Hunter/sod Rogue/sod Warrior/sod Druid
-    .turnin 459 >> Entregue A Protetora dos Bosques
+    >>DICA: |cRXP_WARN_Pegue as perneiras como recompensa e guarde-as. Use-as mais tarde para gravar uma runa|r << sod Hunter/sod Rogue/sod Warrior/sod Druid
+    .turnin 459 >> Entregue A protetora dos bosques
 step
     .goto Teldrassil,60.899,41.961
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dirânia Pratafulge|r
-    .turnin 3521 >> Entregue Antídoto de Iverron
+    .turnin 3521 >> Entregue O antídoto de Iverron
     .target Dirania Silvershine
-    .accept 3522 >> Aceite O Antídoto de Iverron
+    .accept 3522 >> Aceite O antídoto de Iverron
 step << !Priest !Warrior
     #season 0 << Hunter
     .goto Teldrassil,59.306,41.091
@@ -298,12 +298,12 @@ step
     #season 0 << Warrior
     .goto Teldrassil,57.807,41.653
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gilshalan Andavento|r
-    .turnin 916 >> Entregue Veneno do Bosque-aracnídeo
+    .turnin 916 >> Entregue Peçonha de lenhateia
     .target Gilshalan Windwalker
     .accept 917 >> Aceite Ovo de Lenhateia
 step << Hunter/Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Adaga de Pau-cardo]
+    +|cRXP_WARN_Equipe a|r |T135641:0|t[Adaga de Pau-cardo]
     .use 5392
     .itemcount 5392,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.05
@@ -311,7 +311,7 @@ step << Druid
     #season 0,1
     .goto Teldrassil,57.80,40.97,25,0
     .goto Teldrassil,58.626,40.287
-    >>Suba a Árvore Aldrassil
+    >>Suba na árvore de Aldrassil
     .target Mardant Strongoak
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mardant Carvalhaço|r
 	.turnin 3120 >> Entregue O selo verdejante
@@ -322,7 +322,7 @@ step
     .target Iverron
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Iverron|r
     >>DICA: |cRXP_WARN_Pegue as calças como recompensa com ele. Use-as mais tarde para gravar uma runa|r << Priest sod
-    .turnin 3522 >> Entregue Antídoto de Iverron
+    .turnin 3522 >> Entregue O antídoto de Iverron
 step
     #season 0 << Warrior
     #completewith next
@@ -330,7 +330,7 @@ step
 step
     .goto Teldrassil,57.0,26.4
     #season 0 << Warrior
-    >>Saque a |cRXP_LOOT_Webwood Ovo|r no chão no fundo da Caverna
+    >>Pegue um |cRXP_LOOT_Ovo de Lenhateia|r no chão, no fundo da caverna
     .complete 917,1 --Collect Webwood Egg (x1)
 step
 	#softcore
@@ -343,7 +343,7 @@ step << skip --logout skip
 	#completewith next
     #season 0 << Warrior
 	+Faça o atalho por reconexão na saliência atrás dos ovos. Mova o personagem até parecer que está flutuando, depois saia do jogo e entre de novo.
-	>>Se você cair, apenas corra para fora da caverna normalmente para entregar a missão
+	>>Se cair, saia da caverna pelo caminho normal e vá entregar a missão
 	.link https://www.youtube.com/watch?v=TTZZT3jpv1s >> CLIQUE AQUI para referência
 step
 #xprate <1.99
@@ -356,7 +356,7 @@ step
 #xprate <1.99
     .goto Teldrassil,57.80,40.97,25,0
     .goto Teldrassil,59.062,39.448
-    >>Suba a Árvore Aldrassil
+    >>Suba na árvore de Aldrassil
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenaron Fortagarras|r
     .turnin 920 >> Entregue Tenaron's Summons
     .target Tenaron Stormgrip
@@ -387,7 +387,7 @@ step << Hunter
     #requires vial1
     .goto Teldrassil,58.695,44.266
     .target Conservator Ilthalaine
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ilthalaine|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Conservador Ilthalaine|r
     .turnin 457,2 >> Entregue O equilíbrio da natureza
 step << Priest
     #requires vial1
@@ -400,7 +400,7 @@ step
     #requires vial1
     .goto Teldrassil,57.80,40.97,25,0
     .goto Teldrassil,59.062,39.448
-    >>Suba a Árvore Aldrassil
+    >>Suba na árvore de Aldrassil
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenaron Fortagarras|r
     .turnin 921 >> Entregue Coroa da Terra
     .target Tenaron Stormgrip
@@ -458,13 +458,13 @@ step
     .goto Teldrassil,56.08,57.72
     .target Syral Bladeleaf
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Syral Folhâmina|r
-    >>|cRXP_WARN_Certifique-se de que você tem 1 espaço vazio na mochila antes de aceitar esta missão|r
+    >>|cRXP_WARN_Certifique-se de ter 1 espaço livre na bolsa antes de aceitar esta missão|r
     .accept 997 >> Aceite A terra de Denalan
 step
     .goto Teldrassil,55.954,57.272
     .target Athridas Bearmantle
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Athridas Mantursino|r
-    .accept 475 >> Aceite Uma Leve Brisa
+    .accept 475 >> Aceite Uma leve brisa
 step << Priest
     .goto Teldrassil,55.564,56.746
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Laurna Luzalbor|r
@@ -474,7 +474,7 @@ step << Priest
 	.trainer >> Treine suas magias de classe
 step << Rogue
     .goto Teldrassil,55.508,57.145
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r subindo as escadas
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r no andar de cima
     .vendor >> |cRXP_BUY_Compre e equipe um|r |T135426:0|t[Pequeno Arremessando Faca]
     .target Aldia
 step
@@ -544,14 +544,14 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
 step << Druid
     .goto Teldrassil,56.308,59.488
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shalomon|r
-    >>|cRXP_BUY_Compre e equipe uma|r |T135145:0|t[Bengala] |cRXP_BUY_se puder pagá-la (5s 4c), caso contrário, pule este passo|r
+    >>|cRXP_BUY_Compre e equipe uma|r |T135145:0|t[Bengala] |cRXP_BUY_se tiver dinheiro suficiente (5 pratas e 4 cobres). Caso contrário, pule esta etapa|r
     .collect 2495,1 --Walking Stick (1)
     .target Shalomon
     .money <0.0504
@@ -568,7 +568,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeiro Keldamyr|r
     .turnin 2159,2 >> Entregue Entrega para Dolanaar << Hunter
     .turnin 2159 >> Entregue Entrega para Dolanaar << !Hunter
-    .vendor >>|cRXP_BUY_Compre 10 |T132815:0|t|cRXP_LOOT_Leite Gelado|r ou o máximo que você puder pagar << Priest
+    .vendor >>Compre 10 |T132815:0|t|cRXP_BUY_Leites Gelados|cRXP_LOOT_ ou quantos puder pagar|r << Priest
     .home >> Defina sua Pedra de Regresso para Dolanaar
 step << Hunter
     .goto Teldrassil,56.676,59.489
@@ -847,14 +847,14 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
 step << Druid
     .goto Teldrassil,56.308,59.488
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shalomon|r
-    >>|cRXP_BUY_Compre e equipe uma|r |T135145:0|t[Bengala] |cRXP_BUY_se puder pagá-la (5s 4c), caso contrário, pule este passo|r
+    >>|cRXP_BUY_Compre e equipe uma|r |T135145:0|t[Bengala] |cRXP_BUY_se tiver dinheiro suficiente (5 pratas e 4 cobres). Caso contrário, pule esta etapa|r
     .collect 2495,1 --Walking Stick (1)
     .target Shalomon
     .money <0.0504
@@ -1057,7 +1057,7 @@ step
     #label SpiderLegsEnd
     .goto Teldrassil,57.121,61.296
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zarrin|r
-    .train 2550 >>Treine Culinária
+    .train 2550 >>Aprenda Culinária
     .accept 4161 >> Aceite Recipe of the Kaldorei
     .turnin 4161 >> Entregue Recipe of the Kaldorei
     .target Zarrin
@@ -1102,7 +1102,7 @@ step << Hunter
     .goto Teldrassil,56.676,59.489
     .target Dazalar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
-    .accept 6063 >> Aceite Domando a Fera
+    .accept 6063 >> Aceite Domando a fera
 	.trainer >> Treine suas magias de classe
 step << Hunter
 #xprate >1.99
@@ -1116,7 +1116,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6063 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6101 >> Aceite Domando a Fera
+    .accept 6101 >> Aceite Domando a fera
 step << Hunter
 #xprate >1.99
     .goto Teldrassil,62.6,72.2
@@ -1130,7 +1130,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6101 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6102 >> Aceite Domando a Fera
+    .accept 6102 >> Aceite Domando a fera
 step << Hunter
 #xprate >1.99
     .goto Teldrassil,64.7,66.7
@@ -1144,7 +1144,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6102 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6103 >> Aceite Treinamento da Fera - Missão
+    .accept 6103 >> Aceite Treinando a fera
     .train 1130 >> |cRXP_WARN_Certifique-se de ter treinado Marca do Caçador. Você precisará dela para obter uma runa em breve|r
 step << Warrior
 #xprate >1.99
@@ -1365,7 +1365,7 @@ step << !Rogue
     .accept 2518 >> Aceite Lágrima da Lua
 step << Druid
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
     >>|cRXP_WARN_Estará em seu grimório|r
 	.zoneskip Moonglade
 step << Druid
@@ -1383,7 +1383,7 @@ step << Druid
     .target Great Bear Spirit
 step << Druid
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
     >>|cRXP_WARN_Isso o fará voltar mais rápido|r
 step << Druid
     .goto Moonglade,56.21,30.64
@@ -1405,7 +1405,7 @@ step << Hunter
 step
 	#xprate 1.49-1.99
     .goto Teldrassil,57.121,61.296
-    .train 2550 >>Treine Culinária
+    .train 2550 >>Aprenda Culinária
     .target Zarrin
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zarrin|r
     .accept 4161 >> Aceite Recipe of the Kaldorei
@@ -1427,7 +1427,7 @@ step << Hunter
     .goto Teldrassil,56.676,59.489
     .target Dazalar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
-    .accept 6063 >> Aceite Domando a Fera
+    .accept 6063 >> Aceite Domando a fera
 	.train 13165 >> Treine seus feitiços de nível 10
 step << Hunter
 #xprate <1.99
@@ -1450,7 +1450,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6063 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6101 >> Aceite Domando a Fera
+    .accept 6101 >> Aceite Domando a fera
 step
 	#xprate <1.5
     .goto Teldrassil,56.142,61.714
@@ -1522,7 +1522,7 @@ step << Hunter
     .goto Teldrassil,56.676,59.489
     .target Dazalar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
-    .accept 6063 >> Aceite Domando a Fera
+    .accept 6063 >> Aceite Domando a fera
 	.trainer >> Treine suas magias de classe
 step << Hunter
 #xprate <1.99
@@ -1536,7 +1536,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6063 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6101 >> Aceite Domando a Fera
+    .accept 6101 >> Aceite Domando a fera
 step << Hunter
 #xprate <1.99
     .goto Teldrassil,62.6,72.2
@@ -1550,7 +1550,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6101 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6102 >> Aceite Domando a Fera
+    .accept 6102 >> Aceite Domando a fera
 step << Hunter
 #xprate <1.99
     .goto Teldrassil,64.7,66.7
@@ -1564,7 +1564,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6102 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6103 >> Aceite Treinamento da Fera - Missão
+    .accept 6103 >> Aceite Treinando a fera
 step << Warrior
 #xprate <1.99
     .goto Teldrassil,55.83,58.31,40,0
@@ -1811,7 +1811,7 @@ step << Druid
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mathrengyl Ursivagus|r no nível intermediário
     .turnin 5931 >> Entregue De Volta para Darnassus - Missão
     .target Mathrengyl Bearwalker
-    .accept 6001 >> Aceite Corpo e Coração
+    .accept 6001 >> Aceite Corpo e coração
 step
     #season 0
     .goto Darnassus,34.814,9.255
@@ -1879,7 +1879,7 @@ step
     >>|T134187:0|t[Earthroot] << Druid era
     >>|T133912:0|t[Garoupa da Costa Negra]
     >>|T133972:0|t[Carne de Moa]
-    *Pule este passo se não desejar comprar nenhum
+    *Pule este passo se você não desejar comprar nada
     .collect 5469,5,2178,1 -- Strider Meat (5)
     .collect 12238,6,1141,1 -- Darkshore Grouper (6)
     .collect 2449,5,6123,1 << Druid

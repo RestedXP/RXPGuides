@@ -113,7 +113,7 @@ step
     .target Gryan Stoutmantle
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Miguel Mantoforte|r
     .accept 12 >> Aceite A Milícia do Povo
-    .turnin 98021 >>Entregue Jornada para Colina do Sentinela << Skyborne
+    .turnin -98021 >>Entregue Jornada para Sentinela Hill << Skyborne
 step << skip
     .goto 1436/0,1041.97,-10511.13
     .target Captain Danuvin
@@ -588,7 +588,7 @@ step << Skyborne
     .zoneskip Darkshore
 step << !NightElf
     .goto 1453/0,596.400,-8831.700
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Túlio Malheiros|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Túlio Malheiros|r
     >>|cRXP_BUY_Compre um|r [Simple Wood] |cRXP_BUY_and a|r [Flint and Tinder] |cRXP_BUY_from him|r
     >>|cRXP_WARN_Isto é usado para fazer|r |T135805:0|t[Fogueira de Acampamento Básica] |cRXP_WARN_em Barcos para subir seu nível de|r |T133971:0|t[Culinária] |cRXP_WARN_habilidade sem perder tempo|r
     >>Você precisa de 50 em [Culinária] para uma missão mais tarde na Floresta do Crepúsculo
@@ -702,7 +702,7 @@ step << Human Paladin
     .isOnQuest 1780
     .goto 1453/0,845.800,-8545.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .turnin 1780 >>Entregue Tomo de Divindade
+    .turnin 1780 >>Entregue Tomo da Divindade
     .target Duthorian Rall
 step << Paladin
     #label train19742
@@ -842,10 +842,11 @@ RXPGuides.RegisterGuide([[
 #subgroup Guia Speedrun 1-20
 --#groupid RXP-SRGCE-A1
 #name 14-16 Costa Negra
-#displayname 11-16 Costa Negra/Loch Modan << NightElf
+#displayname 11-14 Costa Negra << NightElf
 #displayname 13-16 Costa Negra << Dwarf Hunter/Human Hunter/Skyborne Hunter
 #displayname 15-16 Costa Negra << !NightElf/!Dwarf/!Human/!Skyborne Hunter
-#next 16-19 Costa Negra
+#next 16-19 Costa Negra << !NightElf
+#next 14-16 Loch Modan << NightElf
 
 
 -- #displayname 11-16 Darkshore << NightElf/Dwarf Hunter !SoD
@@ -1163,7 +1164,7 @@ step << Druid NightElf
     .goto 1439/1,472.12,6438.51--c:1439,37.703,43.393
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Glynda Nal'Shea|r
     .accept 4811 >> Aceite O Cristal Vermelho
-    .target Sentinel Glynda Nal'Shea   
+    .target Sentinel Glynda Nal'Shea
 step << Druid NightElf
     #optional
     #completewith Lunaclaw
@@ -1193,7 +1194,7 @@ step << Druid NightElf
 step << Druid NightElf
     #optional
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid NightElf
     #completewith next
@@ -2199,7 +2200,7 @@ step
 step
     .goto 1439/1,384.35,6431.43--c:1439,39.043,43.555
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Elissa Brisastral|r acima
-    .accept 965 >> Aceite The Torre of Althalaxx
+    .accept 965 >> Aceite A Torre de Althalaxx
     .target Sentinel Elissa Starbreeze
 step
     #optional
@@ -2278,609 +2279,7 @@ step << NightElf
     .isQuestComplete 963
 step
     #label DarkshoreEndNE --hidden step for #include
-step  << NightElf
-    #include 15-16 Loch Modan
-step << NightElf
-    .goto 1439/1,577.38,6371.35
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gubber Blump|r
-    .accept 1138 >> Aceite Fruit of the Sea
-    .target Gubber Blump
-step
-    #optional
-    #completewith next
-    +Pressione Escape, depois vá em -> Opções -> Controles
-    >>Marque "Ativar Tecla de Interação" e vincule a opção "Interagir com o Alvo" a uma tecla
-step
-    .goto 1439/1,438.72,7077.74--c:1439,38.213,28.754
---  .goto 1439,38.234,28.796
-    >>==FIQUE ATENTO AO SEU MEDIDOR DE FÔLEGO==
-    >>Nade debaixo d’água até a parte externa da traseira do barco
-    >>|cRXP_WARN_Na localização da seta, pressione sua tecla de "Interagir com o Alvo" para saquear o|cRXP_LOOT_ Cofre da Aurora Prateada|r pelo lado de fora do barco|r
-    >>|cRXP_WARN_Se você não quiser fazer isso, nade debaixo d’água até o piso inferior do barco e saque o|cRXP_LOOT_ Cofre da Aurora Prateada|r por dentro|r
-    .complete 982,1 --Silver Dawning's Lockbox (1)
-    .isOnQuest 982
-step
-    #label MistVeil
-    .goto 1439/1,349.11,7133.07--c:1439,39.581,27.487
---  .goto 1439,39.629,27.462
-    >>==FIQUE ATENTO AO SEU MEDIDOR DE FÔLEGO==
-    >>Nade debaixo d’água até a parte externa da traseira do barco
-    >>|cRXP_WARN_Na localização da seta, pressione sua tecla de "Interagir com o Alvo" para saquear o|cRXP_LOOT_ Cofre do Véu da Névoa|r pelo lado de fora do barco|r
-    >>|cRXP_WARN_Se você não quiser fazer isso, nade debaixo d’água até o piso inferior do barco e saque o|cRXP_LOOT_ Cofre do Véu da Névoa|r por dentro|r
-    .complete 982,2 --Mist Veil Lockbox (1)
-    .isOnQuest 982
-step
-    #optional
-    .goto 1439/1,197.15,6964.86--c:1439,41.901,31.339
-    >>Clique na |cRXP_PICK_Criatura Marinha Encalhada|r
-    .accept 4723 >> Aceite Criatura Marinha Encalhada
-    .isOnQuest 982
 
-
-----End of NE >1.49x catchup (everyone 1x) Final boat section----
-
-
-step
-    #optional
-    #completewith BoatSeaCreature
-    .goto 1439/1,47.22,6861.90,0--c:1439,44.190,33.697
-    >>Abate os |cRXP_ENEMY_Moonstalker Nanico|r e os |cRXP_ENEMY_Moonstalkers|r. Saque-os para obter suas |cRXP_LOOT_Moonstalker Presas|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob Moonstalker Runt
-    .mob Moonstalker
-    .isOnQuest 1002
-step
-    #optional
-    #completewith BoatSeaCreature
-    .goto 1439/1,91.83,6883.29,0--c:1439,43.509,33.207
-    >>Abate os |cRXP_ENEMY_Foreststrider Fledglings|r. Saque-os para obter sua |cRXP_LOOT_Strider Carne|r
-    >>|cRXP_WARN_Tenha cuidado pois eles|r |T132307:0|t[Fugir] |cRXP_WARN_com menos de 30% de vida|r
-    .collect 5469,5,2178,1 --Strider Meat (5)
-    .mob Foreststrider Fledgling
-step
-    #optional
-    #completewith BoatSeaCreature
-    >>Mate |cRXP_ENEMY_Luniscantes|r. Saqueie-os para obter |cRXP_LOOT_[Ovo Pequeno]|r
-    >>|cRXP_WARN_Isso será usado para elevar sua|r |T133971:0|t[Culinária] |cRXP_WARN_para 50 depois|r
-    >>|cRXP_WARN_Não vá procurando farmar isso agora. Apenas lembre-se de guardar os ovos e comece a pensar em quantos aumentos você ainda precisa para alcançar nível 50 em culinária|r
-    .collect 6889,50,90,1,0x20,cooking --Small Egg (10-49)
-    .mob Young Moonkin
-    .mob Raging Moonkin
-    .mob Moonkin Oracle
-    .mob Moonkin
-    .subzoneskip 446 --BashalAran
-    .subzoneskip 452 --Mists Edge
---   .skill cooking,<10,1
-    .skill cooking,50,1 --XX Shows if cooking skill is between 10-50
-step
-    .goto 1439/1,-157.40,6207.81--c:1439,47.314,48.676
-    >>Clique no |cRXP_PICK_Cristal Vermelho Misterioso|r
-    >>|cRXP_WARN_Cuidado com os 2 grupos de 2|cRXP_ENEMY_ Raging Moonkins|r a oeste da|cRXP_PICK_ Mysterious Vermelho Cristal|r pois as duplas mais próximas uma da outra estão acorrentadas juntas|r
-    .turnin 4812 >> Entregue Como cascatas
-    .accept 4813 >> Aceite Fragmentos incrustados
-step
-    #label BashalEnd
-    .goto 1439/1,48.66,6748.71--c:1439,44.168,36.289
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Astérion|r
-    .turnin 957 >> Entregue Bashal'Aran
-    .isOnQuest 957
-    .target Asterion
-step
-    #optional
-    #completewith CrabTurtle
-    >>Mate |cRXP_ENEMY_Ursocardos Raivosos|r
-    >>Tenha cuidado, pois eles lançam [Raiva] se você não os matar rápido o suficiente (Corpo a corpo instantâneo: reduz toda a regeneração de vida em 50% por 10 minutos)
-    .complete 2138,1 -- Rabid Thistle Bear slain (20)
-    .mob Rabid Thistle Bear
-step
-    #label BoatSeaCreature
-    .goto 1439/1,197.15,6964.86--c:1439,41.901,31.339
-    >>Clique na |cRXP_PICK_Criatura Marinha Encalhada|r
-    .accept 4723 >> Aceite Criatura Marinha Encalhada
-step
-    #optional
-    #completewith CrabTurtle
-    >>Mate |cRXP_ENEMY_Filhote de Florestruz|r e |cRXP_ENEMY_Florestruz|r. Saqueie-os para obter |cRXP_LOOT_Carne de Moa|r
-    >>Tenha cuidado |cRXP_ENEMY_Filhote de Florestruz|r [Fugir] com menos de 30% de vida
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob Foreststrider Fledgling
-    .mob Foreststrider
-step
-    #optional
-    #completewith CrabTurtle
-    >>Abate os |cRXP_ENEMY_Moonstalker Nanico|r e os |cRXP_ENEMY_Moonstalkers|r. Saque-os para obter suas |cRXP_LOOT_Moonstalker Presas|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob Moonstalker Runt
-    .mob Moonstalker
-    .isOnQuest 1002
-step
-    #label CrabTurtle
-    .goto 1439/1,47.88,7433.800
-    >>Clique na |cRXP_PICK_Tartaruga Marinha Encalhada|r
-    .accept 4725 >> Aceite Tartaruga Marinha Encalhada
-step
-    #optional
-    #completewith next
-    .goto 1439/1,-6.10,7401.31,0--c:1439,45.004,21.344
-    .goto 1439/1,-203.18,7398.47,0--c:1439,48.013,21.409
-    .goto 1439/1,-312.37,7352.23,0--c:1439,49.680,22.468
-    .goto 1439/1,-6.10,7401.31,70,0--c:1439,45.004,21.344
-    .goto 1439/1,-36.49,7445.33,70,0--c:1439,45.468,20.336
-    .goto 1439/1,-160.15,7435.59,70,0--c:1439,47.356,20.559
-    .goto 1439/1,-203.18,7398.47,70,0--c:1439,48.013,21.409
-    .goto 1439/1,-242.42,7427.47,70,0--c:1439,48.612,20.745
-    .goto 1439/1,-312.37,7352.23,70,0--c:1439,49.680,22.468
-    .goto 1439/1,-288.33,7273.50,70,0--c:1439,49.313,24.271
-    >>Abate os |cRXP_ENEMY_Reef Crawlers|r. Saqueie-os para obter |cRXP_LOOT_Fine Caranguejo Chunks|r
-    >>|cRXP_WARN_Considere pular alguns|r |cRXP_ENEMY_Reef Crawlers|r |cRXP_WARN_nível 17 se conseguir bons itens.|r |cRXP_WARN_Você não precisa completar esta missão agora|r
-    >>|cRXP_WARN_Cuidado, eles podem conjurar|r |T132155:0|t[Rasgar Músculos] |cRXP_WARN_, um ataque instantâneo causando 30-55 de dano|r
-    .complete 1138,1 --Fine Crab Chunks (6)
-    .mob Reef Crawler
-step
-    .goto 1439/1,-386.39,7219.830
-    >>Use o [Tubo de Amostragem Vazio] na base do Rio Fontescarpa
-    .complete 4762,1 --Cliffspring River Sample (1)
-    .use 12350
-step
-    #optional
-    #completewith next
-    .goto 1439/1,-406.56,7299.74,20,0--c:1439,51.118,23.670
-    .goto 1439/1,-417.70,7261.14,12 >>Vá pela rampa em direção ao |cRXP_PICK_Buzzbox 323|r--c:1439,51.288,24.554
-    .isQuestComplete 1002
-step
-    #optional
-    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>Clique no |cRXP_PICK_Buzzbox 323|r no chão
-    .turnin 1002 >> Entregue NO TRANSLATION FOUND TO THIS ELEMENT
-    .accept 1003 >> Aceite Buzzbox 525
-    .isQuestComplete 1002
-step
-    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>Clique no |cRXP_PICK_Buzzbox 323|r no chão
-    .accept 1003 >> Aceite Buzzbox 525
-    .isQuestTurnedIn 1002
-
-
-----Start of Hunter/Druid 1x early Althalaxx section (for money+xp)----
-
-
-step << Hunter/Druid
-    #optional
-    #completewith Tower1
-    >>Mate |cRXP_ENEMY_Ursocardos Raivosos|r
-    >>Tenha cuidado, pois eles lançam [Raiva] se você não os matar rápido o suficiente (Corpo a corpo instantâneo: reduz toda a regeneração de vida em 50% por 10 minutos)
-    .complete 2138,1 -- Rabid Thistle Bear slain (20)
-    .mob Rabid Thistle Bear
-step << Hunter/Druid
-    #optional
-    #completewith Tower1
-    >>Abate os |cRXP_ENEMY_Foreststriders|r. Saqueie-os para obter |cRXP_LOOT_Strider Carne|r
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob Foreststrider
-step << Hunter/Druid
-    #optional
-    #completewith Tower1
-    >>Abate os |cRXP_ENEMY_Moonstalkers|r. Saqueie-os para obter |cRXP_LOOT_Moonstalker Presas|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob Moonstalker
-    .isOnQuest 1002
-step << Hunter/Druid
-    #optional
-    #completewith Tower1
-    .goto 1439/1,-406.56,7299.74,20,0--c:1439,51.118,23.670
-    .goto 1439/1,-430.93,7269.26,30,0--c:1439,51.490,24.368
-    .goto 1439/1,-659.06,7246.69,15 >>Vá em direção a |cRXP_FRIENDLY_Balthule Umbrataque|r--c:1439,54.973,24.885
-    .isQuestAvailable 1002 << !NightElf/Hunter
-step << Hunter/Druid
-    #label Tower1
-    .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
-    .turnin 965 >> Entregue A Torre de Althalaxx
-    .accept 966 >> Aceite The Torre of Althalaxx
-    .target Balthule Shadowstrike
-step << Hunter/Druid
-    #loop
-    .goto 1439/1,-675.96,7175.82,0--c:1439,55.231,26.508
-    .goto 1439/1,-739.04,7151.23,0--c:1439,56.194,27.071
-    .goto 1439/1,-729.41,7172.41,0--c:1439,56.047,26.586
-    .goto 1439/1,-675.96,7175.82,50,0--c:1439,55.231,26.508
-    .goto 1439/1,-685.00,7153.24,50,0--c:1439,55.369,27.025
-    .goto 1439/1,-710.81,7167.65,50,0--c:1439,55.763,26.695
-    .goto 1439/1,-714.22,7155.56,50,0--c:1439,55.815,26.972
-    .goto 1439/1,-739.04,7151.23,50,0--c:1439,56.194,27.071
-    .goto 1439/1,-778.08,7127.22,50,0--c:1439,56.790,27.621
-    .goto 1439/1,-810.04,7184.42,50,0--c:1439,57.278,26.311
-    .goto 1439/1,-794.85,7187.78,50,0--c:1439,57.046,26.234
-    .goto 1439/1,-761.97,7171.89,50,0--c:1439,56.544,26.598
-    .goto 1439/1,-729.41,7172.41,50,0--c:1439,56.047,26.586
-    .goto 1439/1,-709.50,7201.71,50,0--c:1439,55.743,25.915
-    >>Mate os |cRXP_ENEMY_Dark Strand Fanatics|r e saqueie seus |cRXP_LOOT_Worn Parchments|r
-    .complete 966,1 --Worn Parchment (4)
-    .mob Dark Strand Fanatic
-step << Hunter/Druid
-    .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
-    .turnin 966 >> Entregue A Torre de Althalaxx
-    .accept 967 >> Aceite The Torre of Althalaxx
-    .target Balthule Shadowstrike
-step << Hunter/Druid
-    #loop
-    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
-    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
-    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
-    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
-    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
-    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
-    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
-    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
-    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
-    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
-    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
-    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
-    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
-    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
-    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
-    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
-    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
-    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
-    >>Abate os |cRXP_ENEMY_Foreststriders|r. Saqueie-os para obter |cRXP_LOOT_Strider Carne|r
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob Foreststrider
-
-----End of Hunter/Druid 1x and SoD Warrior early Althalaxx section (for money+xp)----
-
-step
-    #optional
-    #completewith CliffCave
-    >>Mate |cRXP_ENEMY_Ursocardos Raivosos|r
-    >>Tenha cuidado, pois eles lançam [Raiva] se você não os matar rápido o suficiente (Corpo a corpo instantâneo: reduz toda a regeneração de vida em 50% por 10 minutos)
-    .complete 2138,1 -- Rabid Thistle Bear slain (20)
-    .mob Rabid Thistle Bear
-step
-    #optional
-    #completewith CliffCave
-    >>Abate os |cRXP_ENEMY_Moonstalkers|r. Saqueie-os para obter |cRXP_LOOT_Moonstalker Presas|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob Moonstalker
-    .isOnQuest 1002
-step
-    #optional
-    #loop
-    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
-    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
-    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
-    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
-    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
-    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
-    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
-    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
-    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
-    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
-    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
-    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
-    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
-    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
-    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
-    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
-    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
-    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
-    >>Abate os |cRXP_ENEMY_Foreststriders|r. Saqueie-os para obter |cRXP_LOOT_Strider Carne|r
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob Foreststrider
-    .itemcount 5469,3 --Strider Meat (3+)
-----XX Start from West Side if 3+
-step
-    #loop
-    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
-    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
-    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
-    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
-    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
-    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
-    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
-    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
-    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
-    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
-    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
-    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
-    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
-    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
-    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
-    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
-    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
-    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
-    >>Abate os |cRXP_ENEMY_Foreststriders|r. Saqueie-os para obter |cRXP_LOOT_Strider Carne|r
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob Foreststrider
-step
-    #optional
-    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>Clique no |cRXP_PICK_Buzzbox 323|r no chão
-    .turnin 1002 >> Entregue NO TRANSLATION FOUND TO THIS ELEMENT
-    .accept 1003 >> Aceite Buzzbox 525
-    .isQuestComplete 1002
-    .subzoneskip 456,1 --Only turnin if you're nearby (Cliffspring River)
-step
-    #optional
-    #completewith next
-    #label CliffCave
-    .goto 1439/1,-656.51,6904.52,20,0--c:1439,54.934,32.721
-    .goto 1439/1,-667.91,6866.13,40 >> Vá para a Cliffspring Rio Cave--c:1439,55.108,33.600
-step << Druid
-    .goto 1439/1,-660.18,6874.43
-    >>Use o [Amostrador Vazio das Cataratas do Rio Penhasco] na água na entrada da Caverna do Rio Penhasco
-    .complete 6122,1 --Filled Cliffspring Falls Sampler (1)
-    .isOnQuest 6122
-step
-    #label CaveMushrooms
-    .goto 1439/1,-690.31,6751.29,12,0
-    .goto 1439/1,-706.68,6748.23,12,0
-    .goto 1439/1,-719.13,6787.530,12,0
-    >>Pegue os |cRXP_LOOT_Scaber Stalks|r e um |cRXP_LOOT_Death Cap|r no chão
-    >>|cRXP_WARN_Permaneça na seção superior. Se não houver um|cRXP_LOOT_ Cogumelo-da-morte|r no final do lado superior, desça e pegue um na sala ao sul abaixo|r
-    >>|cRXP_WARN_Tenha cuidado com os|cRXP_ENEMY_Cavalga-onda Skamatrom|r |rao conjurarem|cRXP_WARN_|r[Jato Aquático] (Alcance Instantâneo: causa dano em área nos inimigos próximos e os empurra para trás) certifique-se de não estar em uma posição para ser derrubado do nível superior da caverna
-    .complete 947,1 --Scaber Stalk (5)
-    .goto 1439/1,-663.45,6877.49,8,0
-    .goto 1439/1,-679.17,6848.67,8,0
-    .goto 1439/1,-666.73,6819.41,8,0
-    .goto 1439/1,-680.48,6779.67,8,0
-    .goto 1439/1,-663.45,6877.49,8,0
-    .goto 1439/1,-679.17,6848.67,8,0
-    .goto 1439/1,-666.73,6819.41,8,0
-    .goto 1439/1,-680.48,6779.67,8,0
-    .goto 1439/1,-663.45,6877.49
-    .complete 947,2 --Death Cap (1)
-    .goto 1439/1,-685.72,6746.49
--- step << NightElf !Druid
---     #softcore
---     #optional
---     #completewith CavetoAuber
---     .deathskip >> Die and respawn at the |cRXP_FRIENDLY_Spirit Healer|r
---     .target Spirit Healer
-step << skip --logout skip
-    #optional
-    #label MushroomLS
-    #completewith CavetoAuber
-    .goto 1439/1,-658.48,6825.26--c:1439,54.964,34.536
-    .goto 1439/1,209.99,6739.19,20 >>|cRXP_WARN_Salte no topo da rocha no andar superior dentro da caverna. Posicione seu personagem até parecer que está flutuando, depois realize um Logout Pular ao fazer logout e login novamente|r--c:1439,41.705,36.507
-step
-    #completewith CavetoAuber
-    >>Abate os |cRXP_ENEMY_Foreststrider Fledglings|r. Saque-os para obter sua |cRXP_LOOT_Strider Carne|r
-    >>|cRXP_WARN_Tenha cuidado pois eles|r |T132307:0|t[Fugir] |cRXP_WARN_com menos de 30% de vida|r
-    .collect 5469,5,2178,1 --Strider Meat (5)
-    .mob Foreststrider Fledgling
-    .isQuestAvailable 2178
-step
-    #requires MushroomLS
-    #completewith CavetoAuber
-    >>Abate os |cRXP_ENEMY_Moonstalker Nanico|r e os |cRXP_ENEMY_Moonstalkers|r. Saque-os para obter suas |cRXP_LOOT_Moonstalker Presas|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob Moonstalker Runt
-    .mob Moonstalker
-    .isOnQuest 1002
-step
-    #optional
-    #label CavetoAuber
-    #completewith CliffspringEnd
-    .subzone 442 >> Viaje para Auberdine
-step
-    #label CliffspringEnd
-    .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trovejius Tecevento|r
-    .turnin 4762 >> Entregue Rio Fontescarpa
-    .accept 4763 >> Aceite O Blackwood Corrompido
-    .target Thundris Windweaver
-step
-    .goto 1439/1,472.32,6556.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alanndária Noturcanto|r
-    .accept 2178 >> Aceite Vida Fácil de Moa
-    .turnin 2178 >> Entregue Vida Fácil de Moa
-    .target Alanndarian Nightsong
-    .skill cooking,<10,1 -- step only displays if skill is 10 or higher
-    .itemcount 5469,5 -- strider meat (5)
-step << Druid
-    #optional
-    .isOnQuest 6122
-    .goto 1439/1,472.32,6556.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alanndária Noturcanto|r
-    .turnin 6122 >> Entregue The Principal Source
-    .accept 6123 >> Aceite Colhendo the Curar
-    .target Alanndarian Nightsong
-step << Druid
-    #optional
-    .isQuestTurnedIn 6123
-    .goto 1439/1,472.32,6556.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alanndária Noturcanto|r
-    .accept 6123 >> Aceite Colhendo the Curar
-    .target Alanndarian Nightsong
-step << !NightElf
-    #optional
-    .goto 1439/1,489.41,6506.36--c:1439,37.439,41.839
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arqueóloga Hollee|r
-    .accept 729 >> Aceite O Prospector Distraído
-    .target Archaeologist Hollee
-    .isQuestComplete 2138
-step
-    .goto 1439/1,445.66,6535.79--c:1439,38.107,41.165
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gorbold Manácero|r
-    .turnin 982 >> Entregue Deep Oceano, Vast Sea
-    .target Gorbold Steelhand
-step << !NightElf
-    .goto 1439/1,489.41,6506.36--c:1439,37.439,41.839
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arqueóloga Hollee|r
-    .accept 729 >> Aceite O Prospector Distraído
-    .target Archaeologist Hollee
-step
-    .goto 1439/1,397.45,6437.50--c:1439,38.843,43.416
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tharnariun Tratárvore|r
-    .turnin 2138 >> Entregue Purificação dos infectados
-    .accept 2139 >> Aceite A Esperança de Tharnariun
-    .target Tharnariun Treetender
-    .isQuestComplete 2138
-step
-    .goto 1439/1,397.45,6437.50--c:1439,38.843,43.416
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tharnariun Tratárvore|r
-    .accept 2139 >> Aceite A Esperança de Tharnariun
-    .target Tharnariun Treetender
-    .isQuestTurnedIn 2138
-step
-    .goto 1439/1,472.32,6438.64
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Glynda Nal'Shea|r
-    >>|cRXP_WARN_Escolha a|r |T135641:0|t[Adaga de Madeira Curva] |cRXP_WARN_pois você deve tentar salvar um|r |T135641:0|t[Dagger] |cRXP_WARN_para seu|r |T132290:0|t[Venenos] |cRXP_WARN_missão depois|r << Rogue
-    .turnin 4813 >> Entregue Fragmentos incrustados
-    .target Sentinel Glynda Nal'Shea
-step
-    .goto 1439/1,467.08,6409.38
-    >>|cRXP_WARN_Use a|r |T133748:0|t[Tigela de Purificação Vazia] |cRXP_WARN_no poço lunar de Auberdine|r
-    .collect 12347,1,4763,1 --Filled Cleansing Bowl (1)
-    .use 12346
-    .isOnQuest 4763
-step
-    .goto 1439/1,497.08,6427.72--c:1439,37.322,43.640
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Barithras Sombraluna|r
-    .turnin 947 >> Entregue Cogumelos da Caverna
-    .accept 948 >> Aceite Onu
-    .target Barithras Moonshade
-step
-    .goto 1439/1,504.41,6402.39
-    >>Clique no |cRXP_PICK_Cartaz de Procurado|r
-    .accept 4740 >> Aceite PROCURADO: Lodofundo!
--- step << NightElf !Druid
---     .goto 1439,36.767,44.285
---     #optional
---     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Laird|r
---     .accept 6343 >> Accept Return to Nessa
---     .isQuestAvailable 6343
---     .target Laird
-step
-    #optional
-    .goto 1439/1,577.38,6371.35
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gubber Blump|r
-    .turnin 1138 >> Entregue Frutos do mar
-    .target Gubber Blump
-    .isQuestComplete 1138
-step
-    #optional
-    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
-    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
-    .turnin 4723 >> Entregue a Criatura Marinha Encalhada
-    .turnin 4725 >> Entregue Tartaruga Marinha Encalhada
-    .target Gwennyth Bly'Leggonde
-    .isOnQuest 4723
-step
-    #optional
-    #label End
-    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
-    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
-    .turnin 4725 >> Entregue Tartaruga Marinha Encalhada
-    .target Gwennyth Bly'Leggonde
-
-
-----Start of Druid Quest section----
-
-
-step << Druid
-    #optional
-    .goto 1439/1,328.28,5942.80,0--c:1439,39.899,54.745
-    .goto 1439/1,309.81,5878.00,0--c:1439,40.181,56.229
-    .goto 1439/1,369.68,6014.98,50,0--c:1439,39.267,53.092
-    .goto 1439/1,337.78,5999.61,50,0--c:1439,39.754,53.444
-    .goto 1439/1,306.34,5961.14,50,0--c:1439,40.234,54.325
-    .goto 1439/1,328.28,5942.80,50,0--c:1439,39.899,54.745
-    .goto 1439/1,309.81,5878.00,50,0--c:1439,40.181,56.229
-    .goto 1439/1,361.75,5858.70,50,0--c:1439,39.388,56.671
-    .goto 1439/1,374.66,5871.32,50,0--c:1439,39.191,56.382
-    .goto 1439/1,324.48,5918.57,50,0--c:1439,39.957,55.300
-    .goto 1439/1,365.42,5971.88,50,0--c:1439,39.332,54.079
-    .xp 16 >> Suba até o nível 16
-    .mob Blackwood Pathfinder
-    .mob Blackwood Windtalker
-step << Skyborne Druid
-    .goto 1439/1,766.22,6591.78--c:1439,33.213,39.883
-    .zone Teldrassil >> Pegue o barco para Darnassus
-    .zoneskip Darnassus
-step << Skyborne Druid
-    .goto 1438/1,841.56,8640.79
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vesprystus|r
-    .fp Teldrassil >> Pegue a rota de voo de Teldrassil
-    .target Vesprystus
-step << NightElf Druid
-    #optional
-    #completewith DruidLesson
-    .goto 1439/1,561.66,6343.27
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Caylais Plumaluna|r
-    .fly Teldrassil >> Voe para Teldrassil
-    .target Caylais Moonfeather
-step << NightElf Druid
-    #optional
-    .goto 1438/1,950.52,8694.07
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Nessa Cantonegro|r
-    .turnin 6343 >> Entregue Retornar para Nessa
-    .target Nessa Shadowsong
-step << Druid
-    #optional
-    #label DruidLesson
-    #completewith next
-    .goto 1438/1,965.80,8780.95
-    .zone Darnassus >> Entre no portal roxo para Darnassus
-step << Druid
-    .goto 1457/1,2563.98,10179.00
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mathrengyl Ursivagus|r
-    .accept 26 >> Aceite Uma lição a aprender
-    .trainer >> Treine suas magias de classe
-    .target Mathrengyl Bearwalker
-step << Druid
-    #optional
-    #completewith next
-    .abandon 729 >> Abandone The Absent Minded Prospector para aceitar Trouble In Costa Negra?
-step << NightElf Druid
-    .goto 1438/1,2607.86,9641.94
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arqueólogo-chefe Suiçagris|r
-    .accept 730 >> Aceite Trouble In Costa Negra?
-    .target Chief Archaeologist Greywhisker
-step << Druid
-    #optional
-	#completewith TotL
-	.cast 18960 >> Use Teleporte: Clareira da Lua
-	.zoneskip Moonglade
-step << Druid
-    .goto 1450/1,-2676.22,8019.01
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Dendrite Stellardor|r
-    .turnin 26 >> Entregar Uma Lição a Aprender
-    .accept 29 >> Aceitar Prova do Lago
-    .target Dendrite Starblaze
-step << Druid
-    .goto 1450/1,-2595.43,7697.24
-    >>Nade para Lake Elune'Ara
-    >>Abra o |cRXP_PICK_Bauble Recipiente|r. Pegue um |T134125:0|t[Adorno de Altar] dele
-    >>|cRXP_WARN_Pode aparecer em diferentes locais subaquáticos|r
-    .collect 15877,1,29,1 -- Shrine Bauble (1)
-step << Druid
-    #optional
-    #completewith next
-    .cast 18960 >> Use Teleporte: Clareira da Lua
-    .itemcount 15877,1 -- Shrine Bauble (1)
-step << Druid
-    .goto 1450/1,-2212.85,7854.68
-    >>Use o [Adorno de Altar] no Santuário da árvore de Remulos.
-    .complete 29,1 --Complete the Trial of the Lake.
-    .use 15877
-step << Druid
-    #label TotL
-    .goto 1450/1,-2224.18,7874.23
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jaeana|r
-    .turnin 29 >> Entregar Prova do Lago
-    .accept 272 >> Aceitar Prova do Leão Marinho
-    .target Tajarri
-step << Druid
-    #optional
-    .hs >> Use a pedra do regresso para Costa Negra
-    .zoneskip Darkshore
-
-
-----End of Druid Quest section----
 
 
 ]])
@@ -2889,12 +2288,17 @@ RXPGuides.RegisterGuide([[
 #forever
 #disabledungeons
 #version 1
-<< Alliance
-#defaultfor None
+<< NightElf
 #group Guia RestedXP Forever (A)
 #subgroup Guia Speedrun 1-20
 --#groupid RXP-SRGCE-A1
-#name 15-16 Loch Modan
+#name 14-16 Loch Modan
+#next 16-19 Costa Negra
+
+step
+    #completewith next
+    +|cRXP_WARN_Esta é uma seção de preenchimento para você ganhar XP e terminar Costa Negra após retornar|r
+    >>Você será guiado através de missões de Loch Modan. |cRXP_WARN_Alternativamente, você poderia fazer a masmorra Hall of Thanes e pular a seção de Loch|r
 step
     #label SWBoat
     .goto 1439/1,929.100,6543.600
@@ -3104,7 +2508,7 @@ step
     .goto 1432/0,-2575.92,-5683.36,20,0--c:1432,21.106,65.007
     .goto 1432/0,-2583.70,-5708.19,20,0--c:1432,21.388,66.357
     .goto 1432/0,-2586.74,-5735.47--c:1432,21.498,67.840
-    .subzone 924 >> Passe pelo Portal do Sul para Loch Modan
+    .subzone 924 >> Atravesse o Desfiladeiro do Portão Sul para entrar em Loch Modan
     .zoneskip Loch Modan
 step
     .goto 1432/0,-2602.54,-5832.73
@@ -3426,9 +2830,9 @@ step
     .goto 1432/0,-2971.11,-5374.97,12 >> Entre na Stoutlager Estalagem--c:1432,35.433,48.243
 step
     .goto 1432/0,-2954.42,-5394.10
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vidra Fornalenha|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com a |cRXP_FRIENDLY_Vidra Fornalenha|r
     .accept 418 >> Aceite Chouriço de Thelsamar
-    .turnin 418 >> Entregue Chouriço de Thelsamar
+    .turnin 418 >> Entregue Chouriço em Thelsamar
     .target Vidra Hearthstove
 step
     #label FlintTinder
@@ -3649,7 +3053,7 @@ step << Warrior
     .target Bilban Tosslespanner
 step << Druid
     #completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     .goto 1450/1,-2593.82,7867.06
@@ -3759,6 +3163,612 @@ RXPGuides.RegisterGuide([[
 -- step << NightElf !Druid
 --     #label start
 --     .hs >> Hearth to Auberdine
+step << NightElf
+    .goto 1439/1,577.38,6371.35
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gubber Blump|r
+    .accept 1138 >> Aceite Fruit of the Sea
+    .target Gubber Blump
+step
+    #optional
+    #completewith next
+    +Pressione Escape, depois vá em -> Opções -> Controles
+    >>Marque "Ativar Tecla de Interação" e vincule a opção "Interagir com o Alvo" a uma tecla
+step
+    .goto 1439/1,438.72,7077.74--c:1439,38.213,28.754
+--  .goto 1439,38.234,28.796
+    >>==FIQUE ATENTO AO SEU MEDIDOR DE FÔLEGO==
+    >>Nade debaixo d’água até a parte externa da traseira do barco
+    >>|cRXP_WARN_Na localização da seta, pressione sua tecla de "Interagir com o Alvo" para saquear o|cRXP_LOOT_ Cofre da Aurora Prateada|r pelo lado de fora do barco|r
+    >>|cRXP_WARN_Se você não quiser fazer isso, nade debaixo d’água até o piso inferior do barco e saque o|cRXP_LOOT_ Cofre da Aurora Prateada|r por dentro|r
+    .complete 982,1 --Silver Dawning's Lockbox (1)
+    .isOnQuest 982
+step
+    #label MistVeil
+    .goto 1439/1,349.11,7133.07--c:1439,39.581,27.487
+--  .goto 1439,39.629,27.462
+    >>==FIQUE ATENTO AO SEU MEDIDOR DE FÔLEGO==
+    >>Nade debaixo d’água até a parte externa da traseira do barco
+    >>|cRXP_WARN_Na localização da seta, pressione sua tecla de "Interagir com o Alvo" para saquear o|cRXP_LOOT_ Cofre do Véu da Névoa|r pelo lado de fora do barco|r
+    >>|cRXP_WARN_Se você não quiser fazer isso, nade debaixo d’água até o piso inferior do barco e saque o|cRXP_LOOT_ Cofre do Véu da Névoa|r por dentro|r
+    .complete 982,2 --Mist Veil Lockbox (1)
+    .isOnQuest 982
+step
+    #optional
+    .goto 1439/1,197.15,6964.86--c:1439,41.901,31.339
+    >>Clique na |cRXP_PICK_Criatura Marinha Encalhada|r
+    .accept 4723 >> Aceite Criatura Marinha Encalhada
+    .isOnQuest 982
+
+
+----End of NE >1.49x catchup (everyone 1x) Final boat section----
+
+
+step
+    #optional
+    #completewith BoatSeaCreature
+    .goto 1439/1,47.22,6861.90,0--c:1439,44.190,33.697
+    >>Abate os |cRXP_ENEMY_Moonstalker Nanico|r e os |cRXP_ENEMY_Moonstalkers|r. Saque-os para obter suas |cRXP_LOOT_Moonstalker Presas|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob Moonstalker Runt
+    .mob Moonstalker
+    .isOnQuest 1002
+step
+    #optional
+    #completewith BoatSeaCreature
+    .goto 1439/1,91.83,6883.29,0--c:1439,43.509,33.207
+    >>Abate os |cRXP_ENEMY_Foreststrider Fledglings|r. Saque-os para obter sua |cRXP_LOOT_Strider Carne|r
+    >>|cRXP_WARN_Tenha cuidado pois eles|r |T132307:0|t[Fugir] |cRXP_WARN_com menos de 30% de vida|r
+    .collect 5469,5,2178,1 --Strider Meat (5)
+    .mob Foreststrider Fledgling
+step
+    #optional
+    #completewith BoatSeaCreature
+    >>Mate |cRXP_ENEMY_Luniscantes|r. Saqueie-os para obter |cRXP_LOOT_[Ovo Pequeno]|r
+    >>|cRXP_WARN_Isso será usado para elevar sua|r |T133971:0|t[Culinária] |cRXP_WARN_para 50 depois|r
+    >>|cRXP_WARN_Não vá procurando farmar isso agora. Apenas lembre-se de guardar os ovos e comece a pensar em quantos aumentos você ainda precisa para alcançar nível 50 em culinária|r
+    .collect 6889,50,90,1,0x20,cooking --Small Egg (10-49)
+    .mob Young Moonkin
+    .mob Raging Moonkin
+    .mob Moonkin Oracle
+    .mob Moonkin
+    .subzoneskip 446 --BashalAran
+    .subzoneskip 452 --Mists Edge
+--   .skill cooking,<10,1
+    .skill cooking,50,1 --XX Shows if cooking skill is between 10-50
+step
+    .goto 1439/1,-157.40,6207.81--c:1439,47.314,48.676
+    >>Clique no |cRXP_PICK_Cristal Vermelho Misterioso|r
+    >>|cRXP_WARN_Cuidado com os 2 grupos de 2|cRXP_ENEMY_ Raging Moonkins|r a oeste da|cRXP_PICK_ Mysterious Vermelho Cristal|r pois as duplas mais próximas uma da outra estão acorrentadas juntas|r
+    .turnin 4812 >> Entregue Como cascatas
+    .accept 4813 >> Aceite Fragmentos incrustados
+step
+    #label BashalEnd
+    .goto 1439/1,48.66,6748.71--c:1439,44.168,36.289
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Astérion|r
+    .turnin 957 >> Entregue Bashal'Aran
+    .isOnQuest 957
+    .target Asterion
+step
+    #optional
+    #completewith CrabTurtle
+    >>Mate |cRXP_ENEMY_Ursocardos Raivosos|r
+    >>Tenha cuidado, pois eles lançam [Raiva] se você não os matar rápido o suficiente (Corpo a corpo instantâneo: reduz toda a regeneração de vida em 50% por 10 minutos)
+    .complete 2138,1 -- Rabid Thistle Bear slain (20)
+    .mob Rabid Thistle Bear
+step
+    #label BoatSeaCreature
+    .goto 1439/1,197.15,6964.86--c:1439,41.901,31.339
+    >>Clique na |cRXP_PICK_Criatura Marinha Encalhada|r
+    .accept 4723 >> Aceite Criatura Marinha Encalhada
+step
+    #optional
+    #completewith CrabTurtle
+    >>Mate |cRXP_ENEMY_Filhote de Florestruz|r e |cRXP_ENEMY_Florestruz|r Saqueie-os para obter |cRXP_LOOT_Carne de Moa|r
+    >>Tenha cuidado |cRXP_ENEMY_Filhote de Florestruz|r [Fugir] com menos de 30% de vida
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob Foreststrider Fledgling
+    .mob Foreststrider
+step
+    #optional
+    #completewith CrabTurtle
+    >>Abate os |cRXP_ENEMY_Moonstalker Nanico|r e os |cRXP_ENEMY_Moonstalkers|r. Saque-os para obter suas |cRXP_LOOT_Moonstalker Presas|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob Moonstalker Runt
+    .mob Moonstalker
+    .isOnQuest 1002
+step
+    #label CrabTurtle
+    .goto 1439/1,47.88,7433.800
+    >>Clique na |cRXP_PICK_Tartaruga Marinha Encalhada|r
+    .accept 4725 >> Aceite Tartaruga Marinha Encalhada
+step
+    #optional
+    #completewith next
+    .goto 1439/1,-6.10,7401.31,0--c:1439,45.004,21.344
+    .goto 1439/1,-203.18,7398.47,0--c:1439,48.013,21.409
+    .goto 1439/1,-312.37,7352.23,0--c:1439,49.680,22.468
+    .goto 1439/1,-6.10,7401.31,70,0--c:1439,45.004,21.344
+    .goto 1439/1,-36.49,7445.33,70,0--c:1439,45.468,20.336
+    .goto 1439/1,-160.15,7435.59,70,0--c:1439,47.356,20.559
+    .goto 1439/1,-203.18,7398.47,70,0--c:1439,48.013,21.409
+    .goto 1439/1,-242.42,7427.47,70,0--c:1439,48.612,20.745
+    .goto 1439/1,-312.37,7352.23,70,0--c:1439,49.680,22.468
+    .goto 1439/1,-288.33,7273.50,70,0--c:1439,49.313,24.271
+    >>Abate os |cRXP_ENEMY_Reef Crawlers|r. Saqueie-os para obter |cRXP_LOOT_Fine Caranguejo Chunks|r
+    >>|cRXP_WARN_Considere pular alguns|r |cRXP_ENEMY_Reef Crawlers|r |cRXP_WARN_nível 17 se conseguir bons itens.|r |cRXP_WARN_Você não precisa completar esta missão agora|r
+    >>|cRXP_WARN_Cuidado, eles podem conjurar|r |T132155:0|t[Rasgar Músculos] |cRXP_WARN_, um ataque instantâneo causando 30-55 de dano|r
+    .complete 1138,1 --Fine Crab Chunks (6)
+    .mob Reef Crawler
+step
+    .goto 1439/1,-386.39,7219.830
+    >>Use o [Tubo de Amostragem Vazio] na base do **Rio Fontescarpa**
+    .complete 4762,1 --Cliffspring River Sample (1)
+    .use 12350
+step
+    #optional
+    #completewith next
+    .goto 1439/1,-406.56,7299.74,20,0--c:1439,51.118,23.670
+    .goto 1439/1,-417.70,7261.14,12 >>Vá pela rampa em direção ao |cRXP_PICK_Buzzbox 323|r--c:1439,51.288,24.554
+    .isQuestComplete 1002
+step
+    #optional
+    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
+    >>Clique no |cRXP_PICK_Buzzbox 323|r no chão
+    .turnin 1002 >> Entregue NO TRANSLATION FOUND TO THIS ELEMENT
+    .accept 1003 >> Aceite Buzzbox 525
+    .isQuestComplete 1002
+step
+    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
+    >>Clique no |cRXP_PICK_Buzzbox 323|r no chão
+    .accept 1003 >> Aceite Buzzbox 525
+    .isQuestTurnedIn 1002
+
+
+----Start of Hunter/Druid 1x early Althalaxx section (for money+xp)----
+
+
+step << Hunter/Druid
+    #optional
+    #completewith Tower1
+    >>Mate |cRXP_ENEMY_Ursocardos Raivosos|r
+    >>Tenha cuidado, pois eles lançam [Raiva] se você não os matar rápido o suficiente (Corpo a corpo instantâneo: reduz toda a regeneração de vida em 50% por 10 minutos)
+    .complete 2138,1 -- Rabid Thistle Bear slain (20)
+    .mob Rabid Thistle Bear
+step << Hunter/Druid
+    #optional
+    #completewith Tower1
+    >>Abate os |cRXP_ENEMY_Foreststriders|r. Saqueie-os para obter |cRXP_LOOT_Strider Carne|r
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob Foreststrider
+step << Hunter/Druid
+    #optional
+    #completewith Tower1
+    >>Abate os |cRXP_ENEMY_Moonstalkers|r. Saqueie-os para obter |cRXP_LOOT_Moonstalker Presas|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob Moonstalker
+    .isOnQuest 1002
+step << Hunter
+    .goto 1439/1,-537.23,7543.01--c:1439,53.113,18.099
+    >>Clique na |cRXP_PICK_Tartaruga Marinha Encalhada|r
+    .accept 4727 >> Aceite Tartaruga Marinha Encalhada
+step << Hunter/Druid
+    #optional
+    #completewith Tower1
+    .goto 1439/1,-406.56,7299.74,20,0--c:1439,51.118,23.670
+    .goto 1439/1,-430.93,7269.26,30,0--c:1439,51.490,24.368
+    .goto 1439/1,-659.06,7246.69,15 >>Vá em direção a |cRXP_FRIENDLY_Balthule Umbrataque|r--c:1439,54.973,24.885
+    .isQuestAvailable 1002 << !NightElf/Hunter
+step << Hunter/Druid
+    #label Tower1
+    .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
+    .turnin 965 >> Entregue A Torre de Althalaxx
+    .accept 966 >> Aceite A Torre de Althalaxx
+    .target Balthule Shadowstrike
+step << Hunter/Druid
+    #loop
+    .goto 1439/1,-675.96,7175.82,0--c:1439,55.231,26.508
+    .goto 1439/1,-739.04,7151.23,0--c:1439,56.194,27.071
+    .goto 1439/1,-729.41,7172.41,0--c:1439,56.047,26.586
+    .goto 1439/1,-675.96,7175.82,50,0--c:1439,55.231,26.508
+    .goto 1439/1,-685.00,7153.24,50,0--c:1439,55.369,27.025
+    .goto 1439/1,-710.81,7167.65,50,0--c:1439,55.763,26.695
+    .goto 1439/1,-714.22,7155.56,50,0--c:1439,55.815,26.972
+    .goto 1439/1,-739.04,7151.23,50,0--c:1439,56.194,27.071
+    .goto 1439/1,-778.08,7127.22,50,0--c:1439,56.790,27.621
+    .goto 1439/1,-810.04,7184.42,50,0--c:1439,57.278,26.311
+    .goto 1439/1,-794.85,7187.78,50,0--c:1439,57.046,26.234
+    .goto 1439/1,-761.97,7171.89,50,0--c:1439,56.544,26.598
+    .goto 1439/1,-729.41,7172.41,50,0--c:1439,56.047,26.586
+    .goto 1439/1,-709.50,7201.71,50,0--c:1439,55.743,25.915
+    >>Mate os |cRXP_ENEMY_Dark Strand Fanatics|r e saqueie seus |cRXP_LOOT_Worn Parchments|r
+    .complete 966,1 --Worn Parchment (4)
+    .mob Dark Strand Fanatic
+step << Hunter/Druid
+    .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
+    .turnin 966 >> Entregue A Torre de Althalaxx
+    .accept 967 >> Aceite A Torre de Althalaxx
+    .target Balthule Shadowstrike
+step << Hunter/Druid
+    #loop
+    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
+    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
+    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
+    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
+    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
+    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
+    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
+    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
+    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
+    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
+    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
+    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
+    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
+    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
+    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
+    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
+    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
+    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
+    >>Abate os |cRXP_ENEMY_Foreststriders|r. Saqueie-os para obter |cRXP_LOOT_Strider Carne|r
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob Foreststrider
+
+----End of Hunter/Druid 1x and SoD Warrior early Althalaxx section (for money+xp)----
+
+step
+    #optional
+    #completewith CliffCave
+    >>Mate |cRXP_ENEMY_Ursocardos Raivosos|r
+    >>Tenha cuidado, pois eles lançam [Raiva] se você não os matar rápido o suficiente (Corpo a corpo instantâneo: reduz toda a regeneração de vida em 50% por 10 minutos)
+    .complete 2138,1 -- Rabid Thistle Bear slain (20)
+    .mob Rabid Thistle Bear
+step
+    #optional
+    #completewith CliffCave
+    >>Abate os |cRXP_ENEMY_Moonstalkers|r. Saqueie-os para obter |cRXP_LOOT_Moonstalker Presas|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob Moonstalker
+    .isOnQuest 1002
+step
+    #optional
+    #loop
+    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
+    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
+    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
+    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
+    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
+    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
+    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
+    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
+    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
+    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
+    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
+    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
+    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
+    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
+    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
+    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
+    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
+    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
+    >>Abate os |cRXP_ENEMY_Foreststriders|r. Saqueie-os para obter |cRXP_LOOT_Strider Carne|r
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob Foreststrider
+    .itemcount 5469,3 --Strider Meat (3+)
+----XX Start from West Side if 3+
+step
+    #loop
+    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
+    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
+    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
+    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
+    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
+    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
+    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
+    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
+    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
+    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
+    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
+    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
+    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
+    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
+    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
+    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
+    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
+    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
+    >>Abate os |cRXP_ENEMY_Foreststriders|r. Saqueie-os para obter |cRXP_LOOT_Strider Carne|r
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob Foreststrider
+step
+    #optional
+    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
+    >>Clique no |cRXP_PICK_Buzzbox 323|r no chão
+    .turnin 1002 >> Entregue NO TRANSLATION FOUND TO THIS ELEMENT
+    .accept 1003 >> Aceite Buzzbox 525
+    .isQuestComplete 1002
+    .subzoneskip 456,1 --Only turnin if you're nearby (Cliffspring River)
+step
+    #optional
+    #completewith next
+    #label CliffCave
+    .goto 1439/1,-656.51,6904.52,20,0--c:1439,54.934,32.721
+    .goto 1439/1,-667.91,6866.13,40 >> Vá para a Cliffspring Rio Cave--c:1439,55.108,33.600
+step << Druid
+    .goto 1439/1,-660.18,6874.43
+    >>Use o [Amostrador Vazio das Cataratas do Rio Penhasco] na água na entrada da Caverna do Rio Penhasco
+    .complete 6122,1 --Filled Cliffspring Falls Sampler (1)
+    .isOnQuest 6122
+step
+    #label CaveMushrooms
+    .goto 1439/1,-690.31,6751.29,12,0
+    .goto 1439/1,-706.68,6748.23,12,0
+    .goto 1439/1,-719.13,6787.530,12,0
+    >>Pegue os |cRXP_LOOT_Scaber Stalks|r e um |cRXP_LOOT_Death Cap|r no chão
+    >>|cRXP_WARN_Permaneça na seção superior. Se não houver um|cRXP_LOOT_ Cogumelo-da-morte|r no final do lado superior, desça e pegue um na sala ao sul abaixo|r
+    >>|cRXP_WARN_Tenha cuidado com os|cRXP_ENEMY_Cavalga-onda Skamatrom|r |rao conjurarem|cRXP_WARN_|r[Jato Aquático] (Alcance Instantâneo: causa dano em área nos inimigos próximos e os empurra para trás) certifique-se de não estar em uma posição para ser derrubado do nível superior da caverna
+    .complete 947,1 --Scaber Stalk (5)
+    .goto 1439/1,-663.45,6877.49,8,0
+    .goto 1439/1,-679.17,6848.67,8,0
+    .goto 1439/1,-666.73,6819.41,8,0
+    .goto 1439/1,-680.48,6779.67,8,0
+    .goto 1439/1,-663.45,6877.49,8,0
+    .goto 1439/1,-679.17,6848.67,8,0
+    .goto 1439/1,-666.73,6819.41,8,0
+    .goto 1439/1,-680.48,6779.67,8,0
+    .goto 1439/1,-663.45,6877.49
+    .complete 947,2 --Death Cap (1)
+    .goto 1439/1,-685.72,6746.49
+-- step << NightElf !Druid
+--     #softcore
+--     #optional
+--     #completewith CavetoAuber
+--     .deathskip >> Die and respawn at the |cRXP_FRIENDLY_Spirit Healer|r
+--     .target Spirit Healer
+step << skip --logout skip
+    #optional
+    #label MushroomLS
+    #completewith CavetoAuber
+    .goto 1439/1,-658.48,6825.26--c:1439,54.964,34.536
+    .goto 1439/1,209.99,6739.19,20 >>|cRXP_WARN_Salte no topo da rocha no andar superior dentro da caverna. Posicione seu personagem até parecer que está flutuando, depois realize um Logout Pular ao fazer logout e login novamente|r--c:1439,41.705,36.507
+step
+    #completewith CavetoAuber
+    >>Abate os |cRXP_ENEMY_Foreststrider Fledglings|r. Saque-os para obter sua |cRXP_LOOT_Strider Carne|r
+    >>|cRXP_WARN_Tenha cuidado pois eles|r |T132307:0|t[Fugir] |cRXP_WARN_com menos de 30% de vida|r
+    .collect 5469,5,2178,1 --Strider Meat (5)
+    .mob Foreststrider Fledgling
+    .isQuestAvailable 2178
+step
+    #requires MushroomLS
+    #completewith CavetoAuber
+    >>Abate os |cRXP_ENEMY_Moonstalker Nanico|r e os |cRXP_ENEMY_Moonstalkers|r. Saque-os para obter suas |cRXP_LOOT_Moonstalker Presas|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob Moonstalker Runt
+    .mob Moonstalker
+    .isOnQuest 1002
+step
+    #optional
+    #label CavetoAuber
+    #completewith CliffspringEnd
+    .subzone 442 >> Viaje para Auberdine
+step
+    #label CliffspringEnd
+    .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trovejius Tecevento|r
+    .turnin 4762 >> Entregue Rio Fontescarpa
+    .accept 4763 >> Aceite A Corrupção de Bosque Negro
+    .target Thundris Windweaver
+step
+    .goto 1439/1,472.32,6556.100
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alanndária Noturcanto|r
+    .accept 2178 >> Aceite Vida Fácil de Moa
+    .turnin 2178 >> Entregue Vida Fácil de Moa
+    .target Alanndarian Nightsong
+    .skill cooking,<10,1 -- step only displays if skill is 10 or higher
+    .itemcount 5469,5 -- strider meat (5)
+step << Druid
+    #optional
+    .isOnQuest 6122
+    .goto 1439/1,472.32,6556.100
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alanndária Noturcanto|r
+    .turnin 6122 >> Entregue The Principal Source
+    .accept 6123 >> Aceite Colhendo the Curar
+    .target Alanndarian Nightsong
+step << Druid
+    #optional
+    .isQuestTurnedIn 6123
+    .goto 1439/1,472.32,6556.100
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alanndária Noturcanto|r
+    .accept 6123 >> Aceite Colhendo the Curar
+    .target Alanndarian Nightsong
+step << !NightElf
+    #optional
+    .goto 1439/1,489.41,6506.36--c:1439,37.439,41.839
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arqueóloga Hollee|r
+    .accept 729 >> Aceite O Prospector Distraído
+    .target Archaeologist Hollee
+    .isQuestComplete 2138
+step
+    .goto 1439/1,445.66,6535.79--c:1439,38.107,41.165
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gorbold Manácero|r
+    .turnin 982 >> Entregue Deep Oceano, Vast Sea
+    .target Gorbold Steelhand
+step << !NightElf
+    .goto 1439/1,489.41,6506.36--c:1439,37.439,41.839
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arqueóloga Hollee|r
+    .accept 729 >> Aceite O Prospector Distraído
+    .target Archaeologist Hollee
+step
+    .goto 1439/1,397.45,6437.50--c:1439,38.843,43.416
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tharnariun Tratárvore|r
+    .turnin 2138 >> Entregue Purificação dos infectados
+    .accept 2139 >> Aceite A Esperança de Tharnariun
+    .target Tharnariun Treetender
+    .isQuestComplete 2138
+step
+    .goto 1439/1,397.45,6437.50--c:1439,38.843,43.416
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tharnariun Tratárvore|r
+    .accept 2139 >> Aceite A Esperança de Tharnariun
+    .target Tharnariun Treetender
+    .isQuestTurnedIn 2138
+step
+    .goto 1439/1,472.32,6438.64
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Glynda Nal'Shea|r
+    >>|cRXP_WARN_Escolha a|r |T135641:0|t[Adaga de Madeira Curva] |cRXP_WARN_pois você deve tentar salvar um|r |T135641:0|t[Dagger] |cRXP_WARN_para seu|r |T132290:0|t[Venenos] |cRXP_WARN_missão depois|r << Rogue
+    .turnin 4813 >> Entregue Fragmentos incrustados
+    .target Sentinel Glynda Nal'Shea
+step
+    .goto 1439/1,467.08,6409.38
+    >>|cRXP_WARN_Use a|r |T133748:0|t[Tigela de Purificação Vazia] |cRXP_WARN_no poço lunar de Auberdine|r
+    .collect 12347,1,4763,1 --Filled Cleansing Bowl (1)
+    .use 12346
+    .isOnQuest 4763
+step
+    .goto 1439/1,497.08,6427.72--c:1439,37.322,43.640
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Barithras Sombraluna|r
+    .turnin 947 >> Entregue Cogumelos da Caverna
+    .accept 948 >> Aceite Onu
+    .target Barithras Moonshade
+step
+    .goto 1439/1,504.41,6402.39
+    >>Clique no |cRXP_PICK_Cartaz de Procurado|r
+    .accept 4740 >> Aceite PROCURADO: Lodofundo!
+-- step << NightElf !Druid
+--     .goto 1439,36.767,44.285
+--     #optional
+--     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Laird|r
+--     .accept 6343 >> Accept Return to Nessa
+--     .isQuestAvailable 6343
+--     .target Laird
+step
+    #optional
+    .goto 1439/1,577.38,6371.35
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gubber Blump|r
+    .turnin 1138 >> Entregue Frutos do mar
+    .target Gubber Blump
+    .isQuestComplete 1138
+step
+    #optional
+    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
+    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    .turnin 4723 >> Entregue a Criatura Marinha Encalhada
+    .turnin 4725 >> Entregue Tartaruga Marinha Encalhada
+    .target Gwennyth Bly'Leggonde
+    .isOnQuest 4723
+step
+    #optional
+    #label End
+    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
+    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    .turnin 4725 >> Entregue Tartaruga Marinha Encalhada
+    .turnin 4727 >> Entregue Tartaruga Marinha Encalhada << Hunter
+    .target Gwennyth Bly'Leggonde
+
+
+----Start of Druid Quest section----
+
+
+step << Druid
+    #optional
+    .goto 1439/1,328.28,5942.80,0--c:1439,39.899,54.745
+    .goto 1439/1,309.81,5878.00,0--c:1439,40.181,56.229
+    .goto 1439/1,369.68,6014.98,50,0--c:1439,39.267,53.092
+    .goto 1439/1,337.78,5999.61,50,0--c:1439,39.754,53.444
+    .goto 1439/1,306.34,5961.14,50,0--c:1439,40.234,54.325
+    .goto 1439/1,328.28,5942.80,50,0--c:1439,39.899,54.745
+    .goto 1439/1,309.81,5878.00,50,0--c:1439,40.181,56.229
+    .goto 1439/1,361.75,5858.70,50,0--c:1439,39.388,56.671
+    .goto 1439/1,374.66,5871.32,50,0--c:1439,39.191,56.382
+    .goto 1439/1,324.48,5918.57,50,0--c:1439,39.957,55.300
+    .goto 1439/1,365.42,5971.88,50,0--c:1439,39.332,54.079
+    .xp 16 >> Suba até o nível 16
+    .mob Blackwood Pathfinder
+    .mob Blackwood Windtalker
+step << Skyborne Druid
+    .goto 1439/1,766.22,6591.78--c:1439,33.213,39.883
+    .zone Teldrassil >> Pegue o barco para Darnassus
+    .zoneskip Darnassus
+step << Skyborne Druid
+    .goto 1438/1,841.56,8640.79
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vesprystus|r
+    .fp Teldrassil >> Pegue a rota de voo de Teldrassil
+    .target Vesprystus
+step << NightElf Druid
+    #optional
+    #completewith DruidLesson
+    .goto 1439/1,561.66,6343.27
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Caylais Plumaluna|r
+    .fly Teldrassil >> Voe para Teldrassil
+    .target Caylais Moonfeather
+step << NightElf Druid
+    #optional
+    .goto 1438/1,950.52,8694.07
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Nessa Cantonegro|r
+    .turnin 6343 >> Entregue Retornar para Nessa
+    .target Nessa Shadowsong
+step << Druid
+    #optional
+    #label DruidLesson
+    #completewith next
+    .goto 1438/1,965.80,8780.95
+    .zone Darnassus >> Entre no portal roxo para Darnassus
+step << Druid
+    .goto 1457/1,2563.98,10179.00
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mathrengyl Ursivagus|r
+    .accept 26 >> Aceite Uma lição a aprender
+    .trainer >> Treine suas magias de classe
+    .target Mathrengyl Bearwalker
+step << Druid
+    #optional
+    #completewith next
+    .abandon 729 >> Abandone The Absent Minded Prospector para aceitar Trouble In Costa Negra?
+step << NightElf Druid
+    .goto 1438/1,2607.86,9641.94
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arqueólogo-chefe Suiçagris|r
+    .accept 730 >> Aceite Trouble In Costa Negra?
+    .target Chief Archaeologist Greywhisker
+step << Druid
+    #optional
+	#completewith TotL
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
+	.zoneskip Moonglade
+step << Druid
+    .goto 1450/1,-2676.22,8019.01
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Dendrite Stellardor|r
+    .turnin 26 >> Entregar Uma Lição a Aprender
+    .accept 29 >> Aceitar Prova do Lago
+    .target Dendrite Starblaze
+step << Druid
+    .goto 1450/1,-2595.43,7697.24
+    >>Nade para Lake Elune'Ara
+    >>Abra o |cRXP_PICK_Bauble Recipiente|r. Pegue um |T134125:0|t[Adorno de Altar] dele
+    >>|cRXP_WARN_Pode aparecer em diferentes locais subaquáticos|r
+    .collect 15877,1,29,1 -- Shrine Bauble (1)
+step << Druid
+    #optional
+    #completewith next
+    .cast 18960 >> Lance Teleporte: Clareira da Lua
+    .itemcount 15877,1 -- Shrine Bauble (1)
+step << Druid
+    .goto 1450/1,-2212.85,7854.68
+    >>Use o [Adorno de Altar] no Santuário da árvore de Remulos.
+    .complete 29,1 --Complete the Trial of the Lake.
+    .use 15877
+step << Druid
+    #label TotL
+    .goto 1450/1,-2224.18,7874.23
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jaeana|r
+    .turnin 29 >> Entregar Prova do Lago
+    .accept 272 >> Aceitar Prova do Leão Marinho
+    .target Tajarri
+step << Druid
+    #optional
+    .hs >> Use a pedra do regresso para Costa Negra
+    .zoneskip Darkshore
+
+----End of Druid Quest section----
+
 step
     .goto 1439/1,504.41,6402.39
     >>Clique no |cRXP_PICK_Cartaz de Procurado|r
@@ -4112,7 +4122,7 @@ step << Druid
     #label Southcrabs
     #requires earthroot
 	#completewith FlyDarkshore
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     #requires earthroot
@@ -4159,6 +4169,7 @@ step
     .turnin 4731 >> Entregue Tartaruga Marinha Encalhada
     .turnin 4732 >> Entregue Tartaruga Marinha Encalhada << Hunter
     .turnin 4733 >> Entregue a Criatura Marinha Encalhada << Hunter
+    .accept 87760 >> Aceite Sagrado Diver << Hunter
     .target Gwennyth Bly'Leggonde
 step
     #optional
@@ -4372,7 +4383,7 @@ step << !Hunter !Druid
     .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
     .turnin 965 >> Entregue A Torre de Althalaxx
-    .accept 966 >> Aceite The Torre of Althalaxx
+    .accept 966 >> Aceite A Torre de Althalaxx
     .target Balthule Shadowstrike
 step << !Hunter !Druid
     #loop
@@ -4397,7 +4408,7 @@ step << !Hunter !Druid
     .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
     .turnin 966 >> Entregue A Torre de Althalaxx
-    .accept 967 >> Aceite The Torre of Althalaxx
+    .accept 967 >> Aceite A Torre de Althalaxx
     .target Balthule Shadowstrike
 step
     .goto 1439/1,-800.35,7370.92,55,0
@@ -4490,7 +4501,7 @@ step
     >>|cRXP_WARN_Esta missão é MUITO difícil|r
     .target The Threshwackonator 4100
     .isOnQuest 2078 << Warrior/Paladin/Rogue/Shaman
-step
+step << !Hunter
     #label Turtle4727
     .goto 1439/1,-537.23,7543.01--c:1439,53.113,18.099
     >>Clique na |cRXP_PICK_Tartaruga Marinha Encalhada|r
@@ -4532,6 +4543,10 @@ step
     #label DeleteGyromast
     #optional
     .destroy 7442 >> Remova |T134459:0|t[Gyromast's Chave] da mochila, pois não é mais necessária
+step << Hunter
+    .goto 1439/1,-235.08,7796.23--c:Darkshore,48.5,12.3
+    >>Nade para o Mar e procure a |cRXP_ENEMY_Stormscale Beastmistress|r. Mate-a e saqueie a |T134924:0|t[|cRXP_LOOT_Rod of Deep Domínio|r]
+    .complete 87760,1 --Rod of Deep Dominion (1)
 step << !NightElf/!Dwarf Hunter/!Human Hunter/!Druid
     #completewith BeachedCloak
     #map Darkshore
@@ -4582,6 +4597,7 @@ step << !NightElf !Hunter
     #completewith next
     .deathskip >> Morra e reviva no |cRXP_FRIENDLY_Anjo da Cura|r
     .target Anjo da Cura
+    .subzoneskip 442
 step << !NightElf
     .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trovejius Tecevento|r
@@ -4716,7 +4732,7 @@ step << Dwarf Hunter/Human Hunter/Skyborne Hunter
 step << Druid
     #optional
 	#completewith MoongladeTrain
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 -- step << Druid
 --     .goto 1450/1,-2678.53,8023.63
@@ -4742,12 +4758,19 @@ step << NightElf/Dwarf Hunter/Human Hunter/Skyborne Hunter
     #completewith next
     .hs >> Use a Pedra de Regresso para Auberdine
     .cooldown item,6948,>0,1
-step
+step << !Hunter
     #label BeachedCloak
     .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
     .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4727 >> Entregue Tartaruga Marinha Encalhada
+    .target Gwennyth Bly'Leggonde
+step << Hunter
+    #label BeachedCloak
+    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
+    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    .turnin 87760 >> Entregue Sagrado Diver
     .target Gwennyth Bly'Leggonde
 step
     #requires DeleteGyromast
@@ -4930,7 +4953,7 @@ step << Shaman
 step << Shaman
     .goto 1455/0,-1330.28,-4843.6,5,0
     .zone Stormwind City >> Entre no Metrô Correfundo. Pegue o metrô até Ventobravo
-    >>|cRXP_WARN_Aumente o Nível de seu|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_se necessário enquanto espera o bonde|r
+    >>|cRXP_WARN_Aumente sua perícia em|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_se necessário enquanto espera o Metrô|r
     >>você precisará de seu|cRXP_WARN_ |T135966:0|t[Primeiros Socorros] |rem nível 80 para uma missão de nível 24|cRXP_WARN_ << Rogue !Dwarf
 ]])
 
@@ -5013,14 +5036,14 @@ step << Paladin
 step << Human Paladin
     .goto 1453/0,845.800,-8545.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .turnin 1780 >>Entregue Tomo de Divindade
-    .accept 1781 >>Aceite Tomo de Divindade
+    .turnin 1780 >>Entregue Tomo da Divindade
+    .accept 1781 >>Aceite Tomo da Divindade
     .target Duthorian Rall
 step << Human Paladin
     .goto 1453/0,862.400,-8516.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gazin Tenorm|r
-    .turnin 1781 >>Entregue Tomo de Divindade
-    .accept 1786 >>Aceite Tomo de Divindade
+    .turnin 1781 >>Entregue Tomo da Divindade
+    .accept 1786 >>Aceite Tomo da Divindade
     .target Gazin Tenorm
 step << Priest
     .goto 1453/0,862.89,-8519.61
@@ -5155,7 +5178,7 @@ step << !Skyborne
     #completewith orcs
     .goto 1453/0,484.200,-8832.500
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dungar Tragolongo|r
-    .fly Redridge >> Voe para Montanhas Cristarrubra << !NightElf !Dwarf/!Hunter
+    .fly Redridge >> Voe para Montanhas Cristarrubra << !NightElf !(Dwarf Hunter)
     .fp Stormwind >> Aprenda o Ponto de Voo de Ventabela << NightElf/Dwarf Hunter
     .target Dungar Longdrink
     .zoneskip Redridge Mountains
@@ -5194,7 +5217,7 @@ step
     .accept 98387 >>Aceite Blackrock Blockade
     .target Marshal Marris
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
     .goto 1433/0,-2268.32,-9279.12
     .accept 125 >> Aceite As Ferramentas Perdidas
     .target Foreman Oslow
@@ -5398,7 +5421,7 @@ step
     #label orcs
     #loop
     >>Mate |cRXP_ENEMY_Brutos Rocha Negra|r e |cRXP_ENEMY_Vanguardeiros Rocha Negra|r. Saqueie-os em busca de seus |cRXP_LOOT_Machados|r
-	>>|cRXP_WARN_Tenha cuidado, os |cRXP_ENEMY_Blackrock Outrunners|r lançarão |T132149:0|t[Rede] em você|r
+	>>|cRXP_WARN_Cuidado, os |cRXP_ENEMY_Vanguardeiros Rocha Negra|r lançarão |T132149:0|t[Rede] em você|r
     .goto 1433/0,-3177.25,-9718.85,60,0
     .goto 1433/0,-3224.57,-9782.42,60,0
     .goto 1433/0,-3259.74,-9566.82,60,0
@@ -5459,7 +5482,7 @@ step
     .turnin 20 >> Entregue Ameaça dos Rochas Negras
     .turnin 98387 >>Entregue Blackrock Blockade
 step
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
 	.target Foreman Oslow
     .goto 1433/0,-2268.32,-9279.12
     .turnin 125 >> Entregue As Ferramentas Perdidas
@@ -5539,7 +5562,7 @@ step
 
 step << Druid
     #completewith catspirit1
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 step << Druid
     #completewith next
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
@@ -5565,7 +5588,7 @@ step << Druid
 
 step << Druid
     #completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
     .zoneskip Moonglade
 step << Druid
     .goto 1450/1,-2678.900,8020.000
@@ -5738,7 +5761,7 @@ step << Warrior/Paladin
 step << Warrior/Paladin
     #optional
     #completewith next
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.89
@@ -5912,7 +5935,7 @@ step << Rogue
     >>Saia manualmente de [Furtividade]|cRXP_WARN_, depois pressione sua tecla de atalho "Interagir com Alvo" para abrir o |cRXP_PICK_Baú da Floresta do Crepúsculo|r. Saqueie-o para obter |cRXP_LOOT_Diário de Filipe Pinel|r |r
     >>OBS.: Sua [Furtividade] vai parar de funcionar temporariamente após saquear |cRXP_LOOT_Diário de Filipe Pinel|r
     >>|cRXP_WARN_Esteja preparado para correr se você não matar as |cRXP_ENEMY_Sentinelas da Torre Défias|r no 2º andar. Elas provavelmente vão te manter em aggro permanente (mas sem te atacar) quando você estiver em cima da estante pois é um ponto de evade|r
-    >>|cRXP_WARN_Se você tiver um|r |T135641:0|t[Adaga] |cRXP_WARN_nas suas bolsas ou equipado, você pode lançar|r |T132282:0|t[Emboscada] |cRXP_WARN_no |cRXP_ENEMY_Patrulheiros da Torre Défias|r e |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Prepare-se para correr depois de matar o primeiro |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se de que você pode ser atingido de cima. É mais lento, mas MUITO mais seguro|r
+    >>Se você tiver uma [Adaga] na bolsa ou equipada, você pode usar [Emboscada] |cRXP_WARN_nos |cRXP_ENEMY_Patrulheiros da Torre Défias|r e nas |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Esteja pronto para correr depois de matar a primeira |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se você pode levar golpes vindos de cima. É mais lento, mas MUITO mais seguro|r
     >>|cRXP_WARN_Tome cuidado, pois |cRXP_ENEMY_Parasita Défias Mal Formado|r e |cRXP_ENEMY_Parasita Défias|r podem ficar na entrada da torre, caso você precise sair correndo dela|r
     .complete 2359,1 --Collect Klaven Mortwake's Journal (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> Clique AQUI para o guia em vídeo
@@ -5998,7 +6021,7 @@ step << Rogue
     #requires AntiVenomEnd2 << Rogue
     .goto 1453/0,362.28,-8815.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre Mathias Shaw|r
-    >>|cRXP_WARN_Lembre-se|r de re-equipar sua arma principal se você trocou para uma |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
+    >>|cRXP_WARN_Lembre-se de reequipar sua arma principal caso você tenha trocado para uma|r |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
     .turnin 2359 >> Entregue A Torre de Klaven
     .target Master Mathias Shaw
 
@@ -6158,7 +6181,7 @@ step
     .turnin 124 >> Entregue A Baying of Gnolls
     .turnin 122 >> Entregue Underbelly Escamoso
 step
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
 	.target Foreman Oslow
     .goto 1433/0,-2267.67,-9280.140
     .turnin 89 >> Entregue The Everstill Ponte
@@ -6191,13 +6214,13 @@ step
     .accept 5321 >> Aceite A Adormecida Despertou
     .target Kerlonian Evershade
     .isQuestTurnedIn 731 --Only shows if Prospector was already escorted
-step
-    #optional
-    .isOnQuest 5321
-    .goto 1439/1,34.78,5001.570
-    >>Abra |cRXP_PICK_Baú de Kerlonian|r. Pegue-o para o |T134229:0|t[|cRXP_LOOT_Corneta do Despertar|r]
-    .complete 5321,1 -- Horn of Awakening (1)
-    .isQuestTurnedIn 731 --Only shows if Prospector was already escorted
+--step
+--    #optional
+--    .isOnQuest 5321
+--    .goto 1439/1,34.78,5001.570
+--    >>Open |cRXP_PICK_Kerlonian's Chest|r. Loot it for the |T134229:0|t[|cRXP_LOOT_Horn of Awakening|r]
+--    .complete 5321,1 -- Horn of Awakening (1)
+--    .isQuestTurnedIn 731 --Only shows if Prospector was already escorted
 step
     #sticky
     #label prospector
@@ -6309,7 +6332,7 @@ step
     .goto 1439/1,190.40,4766.29--c:1439,42.004,81.688
     >>Escolte |cRXP_FRIENDLY_Volcor|r
     >>Após cruzar a 3ª tocha ao sair da caverna, um |cRXP_ENEMY_Furlbog|r aparecerá de ambos os lados e atacará |cRXP_FRIENDLY_Volcor|r
-    >>Metade do caminho para a estrada, um |cRXP_ENEMY_Furlbogs|r aparecerá de ambos os lados e atacará |cRXP_FRIENDLY_Volcor|r
+    >>Na metade do caminho até a estrada, um |cRXP_ENEMY_Furbolgs|r aparecerá de ambos os lados e atacará |cRXP_FRIENDLY_Volcor|r
     .complete 994,1 --Help Volcor to the road (1)
     .isQuestTurnedIn 993
 step
@@ -6326,19 +6349,19 @@ step
     .accept 5321 >> Aceite A Adormecida Despertou
     .target Kerlonian Evershade
     .itemcount 13536,<1 --Horn of Awakening
-step
-    .isOnQuest 5321
-    .goto 1439/1,34.78,5001.570
-    >>Abra |cRXP_PICK_Baú de Kerlonian|r. Pegue-o para o |T134229:0|t[|cRXP_LOOT_Corneta do Despertar|r]
-    .complete 5321,1 -- Horn of Awakening (1)
-    .itemcount 13536,<1 --Horn of Awakening
+--step
+--    .isOnQuest 5321
+--    .goto 1439/1,34.78,5001.570
+--    >>Open |cRXP_PICK_Kerlonian's Chest|r. Loot it for the |T134229:0|t[|cRXP_LOOT_Horn of Awakening|r]
+--    .complete 5321,1 -- Horn of Awakening (1)
+--    .itemcount 13536,<1 --Horn of Awakening
 step
     #label Kerlonian
     .goto 1439/1,206.400,4402.500
     >>|cRXP_WARN_Escorte |cRXP_FRIENDLY_Kerlonian|r até a mochila dele em Costa Negra|r
     .use 13536 >> |cRXP_WARN_Use a|r |T134229:0|t[|cRXP_LOOT_Corneta do Despertar|r] |cRXP_WARN_sempre que |cRXP_FRIENDLY_Kerlonian|r adormecer, ao lado dele|r
     >>|cRXP_WARN_Evasão: não corra na estrada principal tanto quanto possível. Inimigos só aparecerão se você estiver na estrada|r
-    .complete 5321,2
+    .complete 5321,1
     .isOnQuest 5321
 step
     #label AshenStart
@@ -6363,7 +6386,7 @@ step
 	.target Delgren the Purifier
     .goto 1440/1,189.71,3185.77
     .turnin 967 >> Entregue A Torre de Althalaxx
-    .accept 970 >> Aceite The Torre of Althalaxx
+    .accept 970 >> Aceite A Torre de Althalaxx
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Orendil Folharga|r
 	.target Orendil Broadleaf
@@ -6425,7 +6448,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dinis, o Purificador|r
     .goto 1440/1,189.71,3185.77
     .turnin 970 >> Entregue A Torre de Althalaxx
-    .accept 973 >> Aceite The Torre of Althalaxx
+    .accept 973 >> Aceite A Torre de Althalaxx
     .target Delgren the Purifier
 step
     #sticky
@@ -6468,7 +6491,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shindrell Fogofugaz|r
 	.target Shindrell Swiftfire
     .goto 1440/1,-299.30,2796.01
-    .accept 1008 >> Aceite The Zoram Strand
+    .accept 1008 >> Aceite A Praia de Zoram
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Tenysil|r
 	.target Sentinel Thenysil
@@ -6748,7 +6771,7 @@ step
     .bankdeposit 5996,1468,2251,1015 >> Deposite os itens a seguir no seu banco
     .target Garryeth
     >>|T134797:0|t[Draught of Respiração Aquática] --5996
-    >>|T134304:0|t[Murloc Fins] --1468
+    >>|T134304:0|t[Barbatanas de Murloc] --1468
     >>|T134321:0|t[Pernas de Aranha Pegajosa] --2251
     >>|T133970:0|t[Lombos de Lobo Magro] --1015
 step << Dwarf Hunter/Human Hunter/Skyborne Hunter
@@ -6804,7 +6827,7 @@ RXPGuides.RegisterGuide([[
 
 step << Druid
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     .goto 1450/1,-2593.82,7867.06
@@ -7089,11 +7112,11 @@ step
     >>|cRXP_WARN_Esta é uma missão cronometrada, você tem que escoltá-lo até a mochila dele em 20 minutos|r
     .accept 5321 >> Aceite A Adormecida Despertou
     .target Kerlonian Evershade
-step
-    .goto 1439/1,34.78,5001.570
-    >>Abra |cRXP_PICK_Baú de Kerlonian|r. Pegue-o para o |T134229:0|t[|cRXP_LOOT_Corneta do Despertar|r]
-    .complete 5321,1 -- Horn of Awakening (1)
-    .isOnQuest 5321
+--step
+--    .goto 1439/1,34.78,5001.570
+--    >>Open |cRXP_PICK_Kerlonian's Chest|r. Loot it for the |T134229:0|t[|cRXP_LOOT_Horn of Awakening|r]
+--    .complete 5321,1 -- Horn of Awakening (1)
+--    .isOnQuest 5321
 step
     #completewith volcorEnd
     .goto 1440/1,128.01,3305.31
@@ -7131,7 +7154,7 @@ step
     >>|cRXP_WARN_Escorte |cRXP_FRIENDLY_Kerlonian|r até a mochila dele em Costa Negra|r
     .use 13536 >> |cRXP_WARN_Use a|r |T134229:0|t[|cRXP_LOOT_Corneta do Despertar|r] |cRXP_WARN_sempre que |cRXP_FRIENDLY_Kerlonian|r adormecer, ao lado dele|r
     >>|cRXP_WARN_Evasão: não corra na estrada principal tanto quanto possível. Inimigos só aparecerão se você estiver na estrada|r
-    .complete 5321,2
+    .complete 5321,1
     .isOnQuest 5321
 step
     #completewith tower
@@ -7148,7 +7171,7 @@ step
     .goto 1440/1,189.71,3185.77
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dinis, o Purificador|r
     .turnin 967 >> Entregue A Torre de Althalaxx
-    .accept 970 >> Aceite The Torre of Althalaxx
+    .accept 970 >> Aceite A Torre de Althalaxx
     .target Delgren the Purifier
 step
     #optional
@@ -7211,7 +7234,7 @@ step
 	.target Delgren the Purifier
     .goto 1440/1,189.71,3185.77
     .turnin 970 >> Entregue A Torre de Althalaxx
-    .accept 973 >> Aceite The Torre of Althalaxx
+    .accept 973 >> Aceite A Torre de Althalaxx
 step
     .goto 1440/1,-138.99,3806.92
     .xp 20 >> Mate inimigos até o nível 20
@@ -7258,7 +7281,7 @@ step
     #label TZS
     .goto 1440/1,-299.30,2796.01
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shindrell Fogofugaz|r
-    .accept 1008 >> Aceite The Zoram Strand
+    .accept 1008 >> Aceite A Praia de Zoram
     .target Shindrell Swiftfire
 step
     .goto 1440/1,-311.99,2759.11

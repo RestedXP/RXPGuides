@@ -1031,7 +1031,7 @@ step << Mage
     .target Magis Sparkmantle
     .goto Dun Morogh,47.498,52.076
     .trainer >> Treine suas magias de classe
-    .train 118 >> Treine |T136071:0|t[Polimorfia]
+    .train 118 >> Aprenda |T136071:0|t[Polimorfia]
 step << Priest
     .xp <8,1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConversar com |cRXP_FRIENDLY_Maxan Begurno|r dentro
@@ -1248,7 +1248,7 @@ step << Hunter
     .goto Dun Morogh,45.810,53.039
     .target Grif Wildheart
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
-    .accept 6064 >>Aceite Domando a Fera
+    .accept 6064 >>Aceite Domando a fera
 step << Hunter
     .goto Dun Morogh,48.3,56.9
     >>|cRXP_WARN_Use o|r |T132164:0|t[Bastão de Adestramento] |cRXP_WARN_em um|r |cRXP_ENEMY_Grande Rochetusco|r
@@ -1259,7 +1259,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6064 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6084 >>Aceite Domando a Fera
+    .accept 6084 >>Aceite Domando a fera
 step << Hunter
     .goto Dun Morogh,49.4,59.4
     >>|cRXP_WARN_Use o|r |T132164:0|t[Bastão de Adestramento] |cRXP_WARN_em um|r |cRXP_ENEMY_Leopardo da Neve|r
@@ -1270,7 +1270,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6084 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6085 >>Aceite Domando a Fera
+    .accept 6085 >>Aceite Domando a fera
 step << Hunter
     .goto Dun Morogh,50.4,59.7
     >>|cRXP_WARN_Use o|r |T132164:0|t[Bastão de Adestramento] |cRXP_WARN_em um|r |cRXP_ENEMY_Urso Garra de Gelo|r
@@ -1281,7 +1281,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6085 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6086 >>Aceite Treinamento da Fera - Missão
+    .accept 6086 >>Aceite Treinando a fera
 step << Warrior
     #sticky
     #completewith next
@@ -1690,7 +1690,7 @@ step << Rogue
 step << Rogue
     .goto StormwindClassic,57.32,62.08,20,0
     .goto StormwindClassic,58.362,61.678
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Túlio Malheiros|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Túlio Malheiros|r
     .vendor >> |cRXP_BUY_Compre um|r |T135425:0|t[Faca de Arremesso Afiada]|cRXP_BUY_. Equipe quando estiver no nível 11|r
     .target Thurman Mullby
 ]])
@@ -2072,7 +2072,7 @@ step << Warlock
     .use 6928
 step << Warlock
     .goto StormwindClassic,25.154,77.406
-    .use 6928 >> Abate o |cRXP_ENEMY_Invocado Emissário do Caos|r
+    .use 6928 >> Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1689,1 --Kill Summoned Voidwalker (x1)
     .mob Summoned Voidwalker
 step << Warlock
@@ -2384,18 +2384,18 @@ step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
     .turnin 2999 >>Entregue Tomo de Divindade
-    .accept 1645 >>Aceite Tomo de Divindade
-    .turnin 1645 >>Entregue Tomo de Divindade
+    .accept 1645 >>Aceite Tomo da Divindade
+    .turnin 1645 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     .use 6916>>|cRXP_WARN_Use [|cRXP_LOOT_O Tomo da Divindade|r]| para iniciar a missão|r
-    .accept 1646 >>Aceite Tomo de Divindade
+    .accept 1646 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
-    .turnin 1646 >>Entregue Tomo de Divindade
-    .accept 1647 >>Aceite Tomo de Divindade
+    .turnin 1646 >>Entregue Tomo da Divindade
+    .accept 1647 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,21.643,36.199,20,0
     .goto Ironforge,23.401,62.898,20,0
@@ -2404,10 +2404,10 @@ step << Dwarf Paladin
     .goto Ironforge,26.719,69.884
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_João Turner|r
     >>|cRXP_FRIENDLY_John Turner|r patrulha o anel externo de Altaforja perto da Casa de Leilões
-    .turnin 1647 >>Entregue Tomo de Divindade
-    .accept 1648 >>Aceite Tomo de Divindade
-    .turnin 1648 >>Entregue Tomo de Divindade
-    .accept 1778 >>Aceite Tomo de Divindade
+    .turnin 1647 >>Entregue Tomo da Divindade
+    .accept 1648 >>Aceite Tomo da Divindade
+    .turnin 1648 >>Entregue Tomo da Divindade
+    .accept 1778 >>Aceite Tomo da Divindade
     .unitscan John Turner
 step << Dwarf Paladin
     .goto Ironforge,25.27,1.53,9,0
@@ -2415,14 +2415,14 @@ step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r nas escadas
     .target Tiza Battleforge
-    .turnin 1778 >>Entregue Tomo de Divindade
-    .accept 1779 >>Aceite Tomo de Divindade
+    .turnin 1778 >>Entregue Tomo da Divindade
+    .accept 1779 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r
     .target Muiredon Battleforge
-    .turnin 1779 >>Entregue Tomo de Divindade
-    .accept 1783 >>Aceite Tomo de Divindade
+    .turnin 1779 >>Entregue Tomo da Divindade
+    .accept 1783 >>Aceite Tomo da Divindade
 step << Paladin
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
     .goto Ironforge,55.501,47.742
@@ -2696,8 +2696,8 @@ step << Dwarf Paladin
     .goto Dun Morogh,78.321,58.088
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Narm Faulk|r
     .use 6866
-    .turnin 1783 >>Entregue Tomo de Divindade
-    .accept 1784 >>Aceite Tomo de Divindade
+    .turnin 1783 >>Entregue Tomo da Divindade
+    .accept 1784 >>Aceite Tomo da Divindade
     .target Narm Faulk
 step << Dwarf Paladin
     .goto Dun Morogh,77.3,60.5,20,0

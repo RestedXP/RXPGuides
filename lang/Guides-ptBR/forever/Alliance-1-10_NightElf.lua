@@ -335,7 +335,7 @@ step
     .goto 1438/1,926.08,10773.42,25 >> Entre na Caverna Fionumbra
 step
     .goto 1438/1,912.33,10935.30
-    >>Mate |cRXP_ENEMY_Githyiss, a Torpe|r e pegue sua |T134298:0|t[|cRXP_LOOT_Presa|r]
+    >>Mate |cRXP_ENEMY_Githyiss, a Torpe|r e saqueie a |T134298:0|t[|cRXP_LOOT_Dentada|r]
     >>Pegue um |cRXP_LOOT_Ovo de Lenhateia|r no chão, no fundo da caverna
     .collect 277190,1 --Fang of Githyiss (x1)
     .complete 917,1 --Collect Webwood Egg (x1)
@@ -364,7 +364,7 @@ step
 step
     .goto 1438/1,871.6,10440.83,25,0
     .goto 1438/1,807.34,10492.48
-    >>Suba a Árvore Aldrassil
+    >>Suba na árvore de Aldrassil
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenaron Fortagarras|r
     .turnin 920 >> Entregue Tenaron's Summons
     .target Tenaron Stormgrip
@@ -391,13 +391,13 @@ step << Hunter/Druid
     #requires vial1
     .goto 1438/1,826.03,10328.97
     .target Conservator Ilthalaine
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ilthalaine|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Conservador Ilthalaine|r
     .turnin 457,2 >> Entregue O equilíbrio da natureza
 step
     #requires vial1
     .goto 1438/1,871.6,10440.83,25,0
     .goto 1438/1,807.34,10492.48
-    >>Suba a Árvore Aldrassil
+    >>Suba na árvore de Aldrassil
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenaron Fortagarras|r
     .turnin 921 >> Entregue Coroa da Terra
     .target Tenaron Stormgrip
@@ -595,7 +595,7 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
@@ -641,7 +641,7 @@ step
 step
     .goto 1438/1,906.17,9751.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zarrin|r
-    .train 2550 >>Treine Culinária
+    .train 2550 >>Aprenda Culinária
     .accept 4161 >> Aceite Recipe of the Kaldorei
     .turnin 96634 >> Entregue Acampamento 101: Culinária
     .target Zarrin
@@ -760,7 +760,7 @@ step
 step
     .goto 1438/1,351.23,9806.54
     >>Abra |cRXP_PICK_Aparador de Tallonkai|r. Pegue o |cRXP_LOOT_Emerald Apanhador de Sonhos|r
-    >>|cRXP_WARN_Procure terminar de pegar as|r |cRXP_LOOT_Pinha de Coruja|r das corujas ao lado dos furlbogs
+    >>|cRXP_WARN_Tente terminar|r de saquear o |cRXP_LOOT_Owl Peninha|r das corujas perto dos Furbolgs
     .complete 488,2 --Collect Strigid Owl Feather (x3)
     .disablecheckbox
     .complete 2438,1 --Collect Emerald Dreamcatcher (x1)
@@ -842,7 +842,7 @@ step << Priest
 step
     #optional
     .goto 1438/1,988.30,9891.89
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r acima das escadas
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r no andar de cima
     .turnin 87288 >> Entregue Pelegos Macios de Sabre
     .target Aldia
     .isQuestComplete 87288
@@ -913,14 +913,14 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
 step << Druid
     .goto 1438/1,947.57,9812.38
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shalomon|r
-    >>|cRXP_BUY_Compre e equipe uma|r |T135145:0|t[Bengala] |cRXP_BUY_se puder pagá-la (5s 4c), caso contrário, pule este passo|r
+    >>|cRXP_BUY_Compre e equipe uma|r |T135145:0|t[Bengala] |cRXP_BUY_se tiver dinheiro suficiente (5 pratas e 4 cobres). Caso contrário, pule esta etapa|r
     .collect 2495,1 --Walking Stick (1)
     .target Shalomon
     .money <0.0504
@@ -1135,7 +1135,7 @@ step
     #label SpiderLegsEnd
     .goto 1438/1,906.17,9751.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zarrin|r
-    .train 2550 >>Treine Culinária
+    .train 2550 >>Aprenda Culinária
     .turnin 96634 >> Entregue Acampamento 101: Culinária
     .accept 4161 >> Aceite Recipe of the Kaldorei
     .turnin 4161 >> Entregue Receita dos Kaldorei
@@ -1273,7 +1273,7 @@ step
 step << Priest/Druid
     #optional
     .goto 1438/1,988.30,9891.89
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r subindo as escadas
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r no andar de cima
     .turnin 87288 >> Entregue Peles Macias de Saber
     .target Aldia
     .isQuestComplete 87288
@@ -1618,7 +1618,7 @@ step << Priest
     .target Priestess Alathea
 step << Druid NightElf
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
     >>|cRXP_WARN_Estará em seu grimório|r
 	.zoneskip Moonglade
 step << Druid NightElf
@@ -1636,7 +1636,7 @@ step << Druid NightElf
     .target Great Bear Spirit
 step << Druid NightElf
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
     >>|cRXP_WARN_Isso o fará voltar mais rápido|r
 step << Druid NightElf
     .goto 1450/1,-2678.76,8019.94
@@ -1663,7 +1663,7 @@ step << !Druid
 step
     #optional
     .goto 1438/1,988.30,9891.89
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r acima das escadas
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r no andar de cima
     .turnin 87288 >> Entregue Pelegos Macios de Sabre
     .target Aldia
     .isQuestComplete 87288
@@ -1732,7 +1732,7 @@ step
 step << Hunter
     .goto 1438/1,947.57,9812.38
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shalomon|r
-    >>|cRXP_BUY_Compre e equipe uma|r |T135145:0|t[Bengala] |cRXP_BUY_se puder pagá-la (5s 4c), caso contrário, pule este passo|r
+    >>|cRXP_BUY_Compre e equipe uma|r |T135145:0|t[Bengala] |cRXP_BUY_se tiver dinheiro suficiente (5 pratas e 4 cobres). Caso contrário, pule esta etapa|r
     .collect 2495,1 --Walking Stick (1)
     .target Shalomon
     .money <0.0504
@@ -1758,7 +1758,7 @@ step << Hunter
     .goto 1438/1,928.83,9812.34
     .target Dazalar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
-    .accept 6063 >> Aceite Domando a Fera
+    .accept 6063 >> Aceite Domando a fera
 	.train 13165 >> Treine seus feitiços de nível 10
 step << Hunter
 #xprate <1.99
@@ -1781,7 +1781,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6063 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6101 >> Aceite Domando a Fera
+    .accept 6101 >> Aceite Domando a fera
 step
     .goto 1438/1,956.02,9736.83
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Corithras Lunafúria|r
@@ -1866,7 +1866,7 @@ step
 step
     #optional
     .goto 1438/1,988.30,9891.89
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r subindo as escadas
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áldia|r no andar de cima
     .turnin 87288 >> Entregue Peles Macias de Saber
     .target Aldia
     .isQuestComplete 87288
@@ -1887,7 +1887,7 @@ step << Hunter
     .goto 1438/1,928.83,9812.34
     .target Dazalar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
-    .accept 6063 >> Aceite Domando a Fera
+    .accept 6063 >> Aceite Domando a fera
 	.trainer >> Treine suas magias de classe
 step << Hunter
     .goto 1438/1,764.68,9835.73
@@ -1899,7 +1899,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6063 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6101 >> Aceite Domando a Fera
+    .accept 6101 >> Aceite Domando a fera
 step << Hunter
     #completewith next
     >>Mate todos os |cRXP_ENEMY_Lasher Sproutlings|r que você vê no caminho para o gato. Saqueie-os para obter |T237424:0|t[|cRXP_LOOT_Dewy Açoitadeira Fronds|r]
@@ -1927,7 +1927,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6101 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6102 >> Aceite Domando a Fera
+    .accept 6102 >> Aceite Domando a fera
 step << Hunter
     .goto 1438/1,520.28,9567.62
     .use 15923 >>|cRXP_WARN_Use o|r |T132164:0|t[Bastão de Adestramento] |cRXP_WARN_em uma|r |cRXP_ENEMY_Guinchadora Estrígida|r
@@ -1939,7 +1939,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dazalar|r
     .turnin 6102 >> Entregue Domando a fera
     .target Dazalar
-    .accept 6103 >> Aceite Treinamento da Fera - Missão
+    .accept 6103 >> Aceite Treinando a fera
 step << Warrior
     .goto 1438/1,971.91,9852.35,40,0
     .goto 1438/1,1257.55,10004.39
@@ -2212,7 +2212,7 @@ step << Druid NightElf
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mathrengyl Ursivagus|r no nível intermediário
     .turnin 5931 >> Entregue De Volta para Darnassus - Missão
     .target Mathrengyl Bearwalker
-    .accept 6001 >> Aceite Corpo e Coração
+    .accept 6001 >> Aceite Corpo e coração
 step
     .goto 1457/1,2569.91,10173.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Arquidruida Fandral Guenelmo|r

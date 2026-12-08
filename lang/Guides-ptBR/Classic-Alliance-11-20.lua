@@ -452,7 +452,7 @@ step << Gnome Rogue/Dwarf Rogue
 step << Dwarf !Paladin/Gnome
     #label end
     #completewith DarkshoreBoat
-    .hs >> Use sua Pedra de Retorno para ir a Thelsamar
+    .hs >> Use a Pedra de Regresso para voltar a Thelsamar
 step << Dwarf !Paladin/Gnome
     #softcore
     #completewith DarkshoreBoat
@@ -539,13 +539,13 @@ step << Dwarf Paladin
 step << Dwarf Paladin
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r
-    .turnin 1784 >>Entregue Tomo de Divindade
-    .accept 1785 >>Aceite Tomo de Divindade
+    .turnin 1784 >>Entregue Tomo da Divindade
+    .accept 1785 >>Aceite Tomo da Divindade
     .target Muiredon Battleforge
 step << Dwarf Paladin
     .goto Ironforge,27.63,12.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
-    .turnin 1785 >>Entregue Tomo de Divindade
+    .turnin 1785 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     #softcore
@@ -1861,7 +1861,7 @@ step << Druid
     #optional
     #season 0
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     #season 0
@@ -2197,7 +2197,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Farme os |cRXP_ENEMY_Furlbogs|r no acampamento. |cRXP_WARN_Esta é uma área de hiperbrotação|r, o que significa que o jogo forçará reaparições se inimigos suficientes forem mortos. Isto a torna um ponto de grinding |cRXP_WARN_EXTREMAMENTE eficiente|r para seu nível (xp/hora é comparável a fazer missões)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Completar este grind permitirá que você faça missões em toda Costa Negra depois sem dificuldade com inimigos de nível superior|r
     >>Tenha cuidado, os |cRXP_ENEMY_Desbravadores Blackwood|r |T132152:0|t[Surra] podem acertá-lo até 3 vezes de uma vez
     >>Os Faladores de Vento Blackwood|cRXP_ENEMY_ lançam a |T136022:0|t[Rajada de Vento]|r, um atordoamento de alcance corpo a corpo. |cRXP_WARN_Saia do alcance corpo a corpo quando eles estiverem lançando-a|r para evitar ser atordoado
@@ -2220,7 +2220,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Farme os |cRXP_ENEMY_Furlbogs|r no acampamento. |cRXP_WARN_Esta é uma área de hiperbrotação|r, o que significa que o jogo forçará reaparições se inimigos suficientes forem mortos. Isto a torna um ponto de grinding |cRXP_WARN_EXTREMAMENTE eficiente|r para seu nível (xp/hora é comparável a fazer missões)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Completar este grind permitirá que você faça missões em toda Costa Negra depois sem dificuldade com inimigos de nível superior|r
     >>Tenha cuidado, os |cRXP_ENEMY_Desbravadores Blackwood|r |T132152:0|t[Surra] podem acertá-lo até 3 vezes de uma vez
     >>Os Faladores de Vento Blackwood|cRXP_ENEMY_ lançam a |T136022:0|t[Rajada de Vento]|r, um atordoamento de alcance corpo a corpo. |cRXP_WARN_Saia do alcance corpo a corpo quando eles estiverem lançando-a|r para evitar ser atordoado
@@ -2243,7 +2243,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Farme os |cRXP_ENEMY_Furlbogs|r no acampamento. |cRXP_WARN_Esta é uma área de hiperbrotação|r, o que significa que o jogo forçará reaparições se inimigos suficientes forem mortos. Isto a torna um ponto de grinding |cRXP_WARN_EXTREMAMENTE eficiente|r para seu nível (xp/hora é comparável a fazer missões)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Completar este grind permitirá que você faça missões em toda Costa Negra depois sem dificuldade com inimigos de nível superior|r
     >>Tenha cuidado, os |cRXP_ENEMY_Desbravadores Blackwood|r |T132152:0|t[Surra] podem acertá-lo até 3 vezes de uma vez
     >>Os Faladores de Vento Blackwood|cRXP_ENEMY_ lançam a |T136022:0|t[Rajada de Vento]|r, um atordoamento de alcance corpo a corpo. |cRXP_WARN_Saia do alcance corpo a corpo quando eles estiverem lançando-a|r para evitar ser atordoado
@@ -2266,7 +2266,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Farme os |cRXP_ENEMY_Furlbogs|r no acampamento. |cRXP_WARN_Esta é uma área de hiperbrotação|r, o que significa que o jogo forçará reaparições se inimigos suficientes forem mortos. Isto a torna um ponto de grinding |cRXP_WARN_EXTREMAMENTE eficiente|r para seu nível (xp/hora é comparável a fazer missões)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Completar este grind permitirá que você faça missões em toda Costa Negra depois sem dificuldade com inimigos de nível superior|r
     >>Tenha cuidado, os |cRXP_ENEMY_Desbravadores Blackwood|r |T132152:0|t[Surra] podem acertá-lo até 3 vezes de uma vez
     >>Os Faladores de Vento Blackwood|cRXP_ENEMY_ lançam a |T136022:0|t[Rajada de Vento]|r, um atordoamento de alcance corpo a corpo. |cRXP_WARN_Saia do alcance corpo a corpo quando eles estiverem lançando-a|r para evitar ser atordoado
@@ -2382,7 +2382,7 @@ step
 step
     .goto 1439,39.043,43.555
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Elissa Brisastral|r acima
-    .accept 965 >> Aceite The Torre of Althalaxx
+    .accept 965 >> Aceite A Torre de Althalaxx
     .target Sentinel Elissa Starbreeze
 step << !Hunter
     #optional
@@ -2551,7 +2551,7 @@ step
     #optional
     #season 0 << !Warrior !Rogue
     #completewith CrabTurtle
-    >>Mate |cRXP_ENEMY_Filhote de Florestruz|r e |cRXP_ENEMY_Florestruz|r. Saqueie-os para obter |cRXP_LOOT_Carne de Moa|r
+    >>Mate |cRXP_ENEMY_Filhote de Florestruz|r e |cRXP_ENEMY_Florestruz|r Saqueie-os para obter |cRXP_LOOT_Carne de Moa|r
     >>Tenha cuidado |cRXP_ENEMY_Filhote de Florestruz|r [Fugir] com menos de 30% de vida
     .collect 5469,5,2178,1 -- Strider Meat (5)
     .mob Foreststrider Fledgling
@@ -2593,7 +2593,7 @@ step
 step
     .goto Darkshore,50.81,25.50
     #season 0 << !Warrior !Rogue
-    >>Use o [Tubo de Amostragem Vazio] na base do Rio Fontescarpa
+    >>Use o [Tubo de Amostragem Vazio] na base do **Rio Fontescarpa**
     .complete 4762,1 --Cliffspring River Sample (1)
     .use 12350
 step
@@ -2659,7 +2659,7 @@ step << Hunter/Druid
     .goto 1439,54.973,24.885
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
     .turnin 965 >> Entregue A Torre de Althalaxx
-    .accept 966 >> Aceite The Torre of Althalaxx
+    .accept 966 >> Aceite A Torre de Althalaxx
     .target Balthule Shadowstrike
 step << Hunter/Druid
 #xprate <1.5 << Hunter/Druid
@@ -2686,7 +2686,7 @@ step << Hunter/Druid
     .goto 1439,54.973,24.885
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
     .turnin 966 >> Entregue A Torre de Althalaxx
-    .accept 967 >> Aceite The Torre of Althalaxx
+    .accept 967 >> Aceite A Torre de Althalaxx
     .target Balthule Shadowstrike
 step << Hunter/Druid
 #xprate <1.5 << Hunter/Druid
@@ -3050,7 +3050,7 @@ step << Druid
     #optional
 	#completewith TotL
     #season 0
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     #season 0
@@ -3070,7 +3070,7 @@ step << Druid
     #optional
     #season 0
     #completewith next
-    .cast 18960 >> Use Teleporte: Clareira da Lua
+    .cast 18960 >> Lance Teleporte: Clareira da Lua
     .itemcount 15877,1 -- Shrine Bauble (1)
 step << Druid
     #season 0
@@ -3593,7 +3593,7 @@ step << Druid
     #season 0
     #requires earthroot
 	#completewith FlyDarkshore
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     #requires earthroot
@@ -3870,7 +3870,7 @@ step
     .goto 1439,54.973,24.885
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
     .turnin 965 >> Entregue A Torre de Althalaxx
-    .accept 966 >> Aceite The Torre of Althalaxx
+    .accept 966 >> Aceite A Torre de Althalaxx
     .target Balthule Shadowstrike
 step
 	#xprate >1.49 << Hunter/Druid
@@ -3917,7 +3917,7 @@ step
     .goto 1439,54.973,24.885
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Balthule Umbrataque|r
     .turnin 966 >> Entregue A Torre de Althalaxx
-    .accept 967 >> Aceite The Torre of Althalaxx
+    .accept 967 >> Aceite A Torre de Althalaxx
     .target Balthule Shadowstrike
 step
     #season 0
@@ -4099,7 +4099,7 @@ step << Druid
     #xprate >1.59
     #optional
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
     .xp <20,1
 step << Druid
@@ -4332,7 +4332,7 @@ step << !NightElf Warrior/Paladin
 step << !NightElf Warrior/Paladin
     #xprate >1.59
     #optional
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
@@ -4535,7 +4535,7 @@ step << Paladin/Warrior
     #xprate >1.59
     #season 1 --Not loading for now
     #optional
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
@@ -4663,7 +4663,7 @@ step << skip --logout skip Mage
     #optional
     #completewith DeeprunNoDM
     .goto 1455,27.611,8.074
-    .goto 1455,76.414,51.226,20 >>|cRXP_WARN_Salte no topo do pilar acima |cRXP_FRIENDLY_Bink|r, depois caminhe ligeiramente para leste dela até a posição da seta. Posicione seu personagem até parecer que está flutuando, então execute um Logout Pular desconectando e reconectando|r
+    .goto 1455,76.414,51.226,20 >>|cRXP_WARN_Pule no topo do pilar acima |cRXP_FRIENDLY_Bink|r, então caminhe um pouco para leste dela até a posição da seta. Posicione seu personagem até parecer que ele está flutuando e faça um Salto de Logout saindo do jogo e entrando novamente.|r
     .zoneskip Elwynn Forest
     .zoneskip Stormwind City
     .zoneskip Westfall
@@ -4828,7 +4828,7 @@ step << Rogue
     #label RogueTrainNoDMEnd
     .goto StormwindClassic,74.65,52.83
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Osborne, o Homem da Madrugada|r
-    >>Certifique-se de treinar [Abrir Fechadura], pois você vai precisar disso mais tarde
+    >>Certifique-se de treinar [Abrir Fechadura] pois você precisará disso mais tarde
     >>|cRXP_WARN_TENHA MUITO CUIDADO com sua gestão de dinheiro nos próximos passos. Compre apenas feitiços essenciais. Você precisará ter dinheiro para Esfumar-se em breve e 75 pratas para obter uma runa após retornar às Terras do Interior|r
     .train 1804 >> Treine [Abrir Fechadura]
     .trainer >> Treine suas magias de classe
@@ -4894,7 +4894,7 @@ step << NightElf Warrior
     #xprate >1.59
     #season 1 --Not loading for now
     #optional
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
@@ -5057,7 +5057,7 @@ step << Rogue
 step << Rogue
     #xprate >1.59
     .goto Redridge Mountains,32.2,48.6
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
     .accept 89 >> Aceite The Everstill Ponte
     .target Foreman Oslow
     .xp 21.4,1
@@ -5115,7 +5115,7 @@ step << Rogue
 step << Rogue
     #xprate >1.59
     .goto Redridge Mountains,32.2,48.6
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
     .turnin 89 >> Entregue The Everstill Ponte
     .isQuestComplete 89
     .target Foreman Oslow
@@ -5234,7 +5234,7 @@ step << Rogue
     >>Saia manualmente de [Furtividade]|cRXP_WARN_, depois pressione sua tecla de atalho "Interagir com Alvo" para abrir o |cRXP_PICK_Baú da Floresta do Crepúsculo|r. Saqueie-o para obter |cRXP_LOOT_Diário de Filipe Pinel|r |r
     >>OBS.: Sua [Furtividade] vai parar de funcionar temporariamente após saquear |cRXP_LOOT_Diário de Filipe Pinel|r
     >>|cRXP_WARN_Esteja preparado para correr se você não matar as |cRXP_ENEMY_Sentinelas da Torre Défias|r no 2º andar. Elas provavelmente vão te manter em aggro permanente (mas sem te atacar) quando você estiver em cima da estante pois é um ponto de evade|r
-    >>|cRXP_WARN_Se você tiver um|r |T135641:0|t[Adaga] |cRXP_WARN_nas suas bolsas ou equipado, você pode lançar|r |T132282:0|t[Emboscada] |cRXP_WARN_no |cRXP_ENEMY_Patrulheiros da Torre Défias|r e |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Prepare-se para correr depois de matar o primeiro |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se de que você pode ser atingido de cima. É mais lento, mas MUITO mais seguro|r
+    >>Se você tiver uma [Adaga] na bolsa ou equipada, você pode usar [Emboscada] |cRXP_WARN_nos |cRXP_ENEMY_Patrulheiros da Torre Défias|r e nas |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Esteja pronto para correr depois de matar a primeira |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se você pode levar golpes vindos de cima. É mais lento, mas MUITO mais seguro|r
     >>|cRXP_WARN_Tome cuidado, pois |cRXP_ENEMY_Parasita Défias Mal Formado|r e |cRXP_ENEMY_Parasita Défias|r podem ficar na entrada da torre, caso você precise sair correndo dela|r
     .complete 2359,1 --Collect Klaven Mortwake's Journal (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> Clique AQUI para o guia em vídeo
@@ -5340,7 +5340,7 @@ step << Rogue
     #label KlavenFinish
     .goto Stormwind City,75.78,59.84
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre Mathias Shaw|r
-    >>|cRXP_WARN_Lembre-se|r de re-equipar sua arma principal se você trocou para uma |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue !sod
+    >>|cRXP_WARN_Lembre-se de reequipar sua arma principal caso você tenha trocado para uma|r |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue !sod
     .turnin 135 >> Entregue A Irmandade Défias
 --  .accept 141 >> Accept The Defias Brotherhood
     .turnin 2359 >> Entregue A Torre de Klaven
@@ -5894,7 +5894,7 @@ step << Druid
     #xprate <1.59
     #optional
 	#completewith MoongladeTrain
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     #xprate <1.5
@@ -6097,7 +6097,7 @@ step << Paladin/Warrior !NightElf
     #xprate >1.59
     #optional
     #completewith DeeprunDM
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
@@ -6386,7 +6386,7 @@ step << skip --logout skip Mage/Priest
     #requires MilstaffDM << Mage
     #completewith DeeprunDM
     .goto 1455,27.611,8.074
-    .goto 1455,76.414,51.226,20 >>|cRXP_WARN_Salte no topo do pilar acima |cRXP_FRIENDLY_Bink|r, depois caminhe ligeiramente para leste dela até a posição da seta. Posicione seu personagem até parecer que está flutuando, então execute um Logout Pular desconectando e reconectando|r
+    .goto 1455,76.414,51.226,20 >>|cRXP_WARN_Pule no topo do pilar acima |cRXP_FRIENDLY_Bink|r, então caminhe um pouco para leste dela até a posição da seta. Posicione seu personagem até parecer que ele está flutuando e faça um Salto de Logout saindo do jogo e entrando novamente.|r
     .zoneskip Elwynn Forest
     .zoneskip Stormwind City
     .zoneskip Westfall
@@ -6614,7 +6614,7 @@ step << Rogue
     #label RogueTrainDMEnd
     .goto StormwindClassic,74.65,52.83
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Osborne, o Homem da Madrugada|r
-    >>Certifique-se de treinar [Abrir Fechadura], pois você vai precisar disso mais tarde
+    >>Certifique-se de treinar [Abrir Fechadura] pois você precisará disso mais tarde
     .train 1804 >> Treine [Abrir Fechadura]
     .trainer >> Treine suas magias de classe
     .target Osborne the Night Man
@@ -6759,7 +6759,7 @@ step << Paladin/Warrior
 step << Paladin/Warrior
     #xprate >1.59
     #optional
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
@@ -7186,7 +7186,7 @@ step << Rogue
     >>Saia manualmente de [Furtividade]|cRXP_WARN_, depois pressione sua tecla de atalho "Interagir com Alvo" para abrir o |cRXP_PICK_Baú da Floresta do Crepúsculo|r. Saqueie-o para obter |cRXP_LOOT_Diário de Filipe Pinel|r |r
     >>OBS.: Sua [Furtividade] vai parar de funcionar temporariamente após saquear |cRXP_LOOT_Diário de Filipe Pinel|r
     >>|cRXP_WARN_Esteja preparado para correr se você não matar as |cRXP_ENEMY_Sentinelas da Torre Défias|r no 2º andar. Elas provavelmente vão te manter em aggro permanente (mas sem te atacar) quando você estiver em cima da estante pois é um ponto de evade|r
-    >>|cRXP_WARN_Se você tiver um|r |T135641:0|t[Adaga] |cRXP_WARN_nas suas bolsas ou equipado, você pode lançar|r |T132282:0|t[Emboscada] |cRXP_WARN_no |cRXP_ENEMY_Patrulheiros da Torre Défias|r e |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Prepare-se para correr depois de matar o primeiro |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se de que você pode ser atingido de cima. É mais lento, mas MUITO mais seguro|r
+    >>Se você tiver uma [Adaga] na bolsa ou equipada, você pode usar [Emboscada] |cRXP_WARN_nos |cRXP_ENEMY_Patrulheiros da Torre Défias|r e nas |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Esteja pronto para correr depois de matar a primeira |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se você pode levar golpes vindos de cima. É mais lento, mas MUITO mais seguro|r
     >>|cRXP_WARN_Tome cuidado, pois |cRXP_ENEMY_Parasita Défias Mal Formado|r e |cRXP_ENEMY_Parasita Défias|r podem ficar na entrada da torre, caso você precise sair correndo dela|r
     .complete 2359,1 --Collect Klaven Mortwake's Journal (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> Clique AQUI para o guia em vídeo
@@ -7292,7 +7292,7 @@ step
     #label KlavenFinish
     .goto Stormwind City,75.78,59.84
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre Mathias Shaw|r
-    >>|cRXP_WARN_Lembre-se|r de re-equipar sua arma principal se você trocou para uma |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
+    >>|cRXP_WARN_Lembre-se de reequipar sua arma principal caso você tenha trocado para uma|r |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
     .turnin 135 >> Entregue A Irmandade Défias
     .accept 141 >> Aceitar A Irmandade Défias
     .turnin 2359 >> Entregue A Torre de Klaven << Rogue
@@ -7411,7 +7411,7 @@ step << Paladin/Warrior
     #xprate >1.59
     #optional
     #completewith EnterDM
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
@@ -7505,7 +7505,7 @@ step << Paladin/Warrior
     #xprate >1.59
     #optional
     #completewith VanCleef
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
@@ -7681,7 +7681,7 @@ step << Paladin/Warrior
     #xprate >1.59
     #optional
     #completewith DeadminesEnd
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
@@ -7957,7 +7957,7 @@ step << Druid
     #xprate >1.59
     #optional
     #completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     #xprate >1.59
@@ -8300,7 +8300,7 @@ step << skip --logout skip !Hunter NightElf
 step << !Hunter NightElf
     #xprate <1.59
     .goto Ironforge,55.51,47.75
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gryth|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
     .fp Ironforge >> Aprenda a rota de voo para Ironforge
     .target Gryth Thurden
 
@@ -8470,10 +8470,10 @@ step
 step << Human Paladin
     .goto StormwindClassic,57.08,61.74
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Stephanie Turner|r
-    .turnin 1643 >> Entregue Tomo de Divindade
+    .turnin 1643 >> Entregue Tomo da Divindade
     .target Stephanie Turner
-    .accept 1644 >> Aceite Tomo de Divindade
-    .turnin 1644 >> Entregue Tomo de Divindade
+    .accept 1644 >> Aceite Tomo da Divindade
+    .turnin 1644 >> Entregue Tomo da Divindade
     >>você precisará de 10|cRXP_WARN_ |T132889:0|t[Linho]|r
 --  .accept 1780 >> Accept The Tome of Divinity
 step << Rogue
@@ -9033,7 +9033,7 @@ step << Warrior/Paladin
 .dungeon DM
     #optional
     #completewith next
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.89
@@ -9136,7 +9136,7 @@ step
     .accept 20 >> Aceite Ameaça dos Rochas Negras
     .target Marshal Marris
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
     .goto Redridge Mountains,32.13,48.63
     .accept 125 >> Aceite As Ferramentas Perdidas
     .target Foreman Oslow
@@ -9332,7 +9332,7 @@ step
 step
     #label orcs
     >>Mate |cRXP_ENEMY_Brutos Rocha Negra|r e |cRXP_ENEMY_Vanguardeiros Rocha Negra|r. Saqueie-os em busca de seus |cRXP_LOOT_Machados|r
-	>>|cRXP_WARN_Tenha cuidado, os |cRXP_ENEMY_Blackrock Outrunners|r lançarão |T132149:0|t[Rede] em você|r
+	>>|cRXP_WARN_Cuidado, os |cRXP_ENEMY_Vanguardeiros Rocha Negra|r lançarão |T132149:0|t[Rede] em você|r
     .goto Redridge Mountains,74.00,79.00,60,0
     .goto Redridge Mountains,76.18,83.39,60,0
     .goto Redridge Mountains,77.80,68.50,60,0
@@ -9379,7 +9379,7 @@ step
     .goto Redridge Mountains,33.50,48.97
     .turnin 20 >> Entregue Ameaça dos Rochas Negras
 step
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
 	.target Foreman Oslow
     .goto Redridge Mountains,32.13,48.63
     .turnin 125 >> Entregue As Ferramentas Perdidas
@@ -9516,7 +9516,7 @@ step << Warrior/Paladin
 .dungeon !DM
     #optional
     #completewith next
-    +|cRXP_WARN_Equipe|r |T135280:0|t[Falx Dácia]
+    +|cRXP_WARN_Equipe a|r |T135280:0|t[Falx Dácia]
     .use 922
     .itemcount 922,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.89
@@ -9711,7 +9711,7 @@ step << Rogue
     >>Saia manualmente de [Furtividade]|cRXP_WARN_, depois pressione sua tecla de atalho "Interagir com Alvo" para abrir o |cRXP_PICK_Baú da Floresta do Crepúsculo|r. Saqueie-o para obter |cRXP_LOOT_Diário de Filipe Pinel|r |r
     >>OBS.: Sua [Furtividade] vai parar de funcionar temporariamente após saquear |cRXP_LOOT_Diário de Filipe Pinel|r
     >>|cRXP_WARN_Esteja preparado para correr se você não matar as |cRXP_ENEMY_Sentinelas da Torre Défias|r no 2º andar. Elas provavelmente vão te manter em aggro permanente (mas sem te atacar) quando você estiver em cima da estante pois é um ponto de evade|r
-    >>|cRXP_WARN_Se você tiver um|r |T135641:0|t[Adaga] |cRXP_WARN_nas suas bolsas ou equipado, você pode lançar|r |T132282:0|t[Emboscada] |cRXP_WARN_no |cRXP_ENEMY_Patrulheiros da Torre Défias|r e |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Prepare-se para correr depois de matar o primeiro |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se de que você pode ser atingido de cima. É mais lento, mas MUITO mais seguro|r
+    >>Se você tiver uma [Adaga] na bolsa ou equipada, você pode usar [Emboscada] |cRXP_WARN_nos |cRXP_ENEMY_Patrulheiros da Torre Défias|r e nas |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Esteja pronto para correr depois de matar a primeira |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se você pode levar golpes vindos de cima. É mais lento, mas MUITO mais seguro|r
     >>|cRXP_WARN_Tome cuidado, pois |cRXP_ENEMY_Parasita Défias Mal Formado|r e |cRXP_ENEMY_Parasita Défias|r podem ficar na entrada da torre, caso você precise sair correndo dela|r
     .complete 2359,1 --Collect Klaven Mortwake's Journal (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> Clique AQUI para o guia em vídeo
@@ -9797,7 +9797,7 @@ step << Rogue
     #requires AntiVenomEnd2 << Rogue
     .goto StormwindClassic,75.78,59.84
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre Mathias Shaw|r
-    >>|cRXP_WARN_Lembre-se|r de re-equipar sua arma principal se você trocou para uma |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
+    >>|cRXP_WARN_Lembre-se de reequipar sua arma principal caso você tenha trocado para uma|r |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
     .turnin 2359 >> Entregue A Torre de Klaven
     .target Master Mathias Shaw
 
@@ -9990,7 +9990,7 @@ step
     .goto Redridge Mountains,30.97,47.27
     .turnin 124 >> Entregue A Baying of Gnolls
 step
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
 	.target Foreman Oslow
     .goto Redridge Mountains,32.10,48.70
     .turnin 89 >> Entregue The Everstill Ponte
@@ -10243,7 +10243,7 @@ step
     .goto 1439,42.004,81.688
     >>Escolte |cRXP_FRIENDLY_Volcor|r
     >>Após cruzar a 3ª tocha ao sair da caverna, um |cRXP_ENEMY_Furlbog|r aparecerá de ambos os lados e atacará |cRXP_FRIENDLY_Volcor|r
-    >>Metade do caminho para a estrada, um |cRXP_ENEMY_Furlbogs|r aparecerá de ambos os lados e atacará |cRXP_FRIENDLY_Volcor|r
+    >>Halfway to the road, a |cRXP_ENEMY_Furbolgs|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
     .complete 994,1 --Help Volcor to the road (1)
     .isQuestTurnedIn 993
 step
@@ -10315,7 +10315,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dinis, o Purificador|r
 	.target Delgren the Purifier
     .goto Ashenvale,26.19,38.69
-    .accept 970 >> Aceite The Torre of Althalaxx
+    .accept 970 >> Aceite A Torre de Althalaxx
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Orendil Folharga|r
 	.target Orendil Broadleaf
@@ -10380,7 +10380,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dinis, o Purificador|r
     .goto Ashenvale,26.19,38.69
     .turnin 970 >> Entregue A Torre de Althalaxx
-    .accept 973 >> Aceite The Torre of Althalaxx
+    .accept 973 >> Aceite A Torre de Althalaxx
     .target Delgren the Purifier
 step
     #sticky
@@ -10427,7 +10427,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shindrell Fogofugaz|r
 	.target Shindrell Swiftfire
     .goto Ashenvale,34.67,48.83
-    .accept 1008 >> Aceite The Zoram Strand
+    .accept 1008 >> Aceite A Praia de Zoram
 step
     #xprate <1.59
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Tenysil|r
@@ -10739,7 +10739,7 @@ step
     .bankdeposit 5996,1468,2251,1015 >> Deposite os itens a seguir no seu banco
     .target Garryeth
     >>|T134797:0|t[Elixir de Respiração Aquática] --5996
-    >>|T134304:0|t[Murloc Fins] --1468
+    >>|T134304:0|t[Barbatanas de Murloc] --1468
     >>|T134321:0|t[Pernas de Aranha Pegajosa] --2251
     >>|T133970:0|t[Lombos de Lobo Magro] --1015
 step << Dwarf Hunter
@@ -10808,7 +10808,7 @@ RXPGuides.RegisterGuide([[
 step << Druid
     #xprate <1.59
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     #xprate <1.59
@@ -11273,7 +11273,7 @@ step
     .goto Ashenvale,26.19,38.69
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dinis, o Purificador|r
     .turnin 967 >> Entregue A Torre de Althalaxx
-    .accept 970 >> Aceite The Torre of Althalaxx
+    .accept 970 >> Aceite A Torre de Althalaxx
     .target Delgren the Purifier
 step
     #xprate <1.59
@@ -11343,7 +11343,7 @@ step
 	.target Delgren the Purifier
     .goto Ashenvale,26.19,38.69
     .turnin 970 >> Entregue A Torre de Althalaxx
-    .accept 973 >> Aceite The Torre of Althalaxx
+    .accept 973 >> Aceite A Torre de Althalaxx
 step
     #xprate <1.59
     .goto Ashenvale,31.89,22.53
@@ -11398,7 +11398,7 @@ step
     #label TZS
     .goto Ashenvale,34.67,48.83
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shindrell Fogofugaz|r
-    .accept 1008 >> Aceite The Zoram Strand
+    .accept 1008 >> Aceite A Praia de Zoram
     .target Shindrell Swiftfire
 step
     #xprate <1.59

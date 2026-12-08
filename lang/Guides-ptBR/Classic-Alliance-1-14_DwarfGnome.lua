@@ -1557,7 +1557,7 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
@@ -1822,7 +1822,7 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
@@ -2192,7 +2192,7 @@ step << Rogue
 step << Rogue
     #xprate <1.59
     #completewith Tundra
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
@@ -2738,7 +2738,7 @@ step << Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .trainer >> Treine suas magias de classe
-    .accept 6064 >>Aceite Domando a Fera << Dwarf
+    .accept 6064 >>Aceite Domando a fera << Dwarf
     .target Grif Wildheart
 step << Dwarf Hunter
     #xprate >1.59
@@ -2751,7 +2751,7 @@ step << Dwarf Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6064 >>Entregue Domando a fera
-    .accept 6084 >>Aceite Domando a Fera
+    .accept 6084 >>Aceite Domando a fera
     .target Grif Wildheart
 step << Dwarf Hunter
     #xprate >1.59
@@ -2764,7 +2764,7 @@ step << Dwarf Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6084 >>Entregue Domando a fera
-    .accept 6085 >>Aceite Domando a Fera
+    .accept 6085 >>Aceite Domando a fera
     .target Grif Wildheart
 step << Dwarf Hunter
     #xprate >1.59
@@ -2777,7 +2777,7 @@ step << Dwarf Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6085 >>Entregue Domando a fera
-    .accept 6086 >>Aceite Treinamento da Fera - Missão
+    .accept 6086 >>Aceite Treinando a fera
     .target Grif Wildheart
 step << Warlock
     .goto Dun Morogh,47.327,53.693
@@ -2796,7 +2796,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConversar com |cRXP_FRIENDLY_Hogral Bakkan|r na sala de trás
     >>|cRXP_WARN_apenas treine|r |T132147:0|t[Empunhar Duas Armas] |cRXP_WARN_e|r |T132307:0|t[Disparada]|cRXP_WARN_. Não treine outros feitiços para economizar dinheiro para depois|r
     .train 674 >> Aprenda |T132147:0|t[Empunhar Duas Armas]
-    .train 2983 >> Treine |T132307:0|t[Disparada]
+    .train 2983 >> Aprenda |T132307:0|t[Disparada]
     .accept 2218 >> Aceite Estrada para a Salvação
     .target Hogral Bakkan
 step << Rogue
@@ -2818,7 +2818,7 @@ step << Warrior
 step << Mage
     .goto Dun Morogh,47.498,52.076
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConversar com |cRXP_FRIENDLY_Magis Fagulhamanto|r dentro no andar de cima
-    .train 118 >> Treine |T136071:0|t[Polimorfia]
+    .train 118 >> Aprenda |T136071:0|t[Polimorfia]
     .target Magis Sparkmantle
 step << Priest
     .goto Dun Morogh,47.342,52.190
@@ -2871,7 +2871,7 @@ step << Rogue
 step << Rogue
     #xprate <1.59
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
@@ -3292,7 +3292,7 @@ step << Hunter
     #xprate 1.49-1.59
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
-    .accept 6064 >>Aceite Domando a Fera
+    .accept 6064 >>Aceite Domando a fera
     .target Grif Wildheart
 step << Hunter
     #xprate 1.49-1.59
@@ -3305,7 +3305,7 @@ step << Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6064 >>Entregue Domando a fera
-    .accept 6084 >>Aceite Domando a Fera
+    .accept 6084 >>Aceite Domando a fera
     .target Grif Wildheart
 step << Hunter
     #xprate 1.49-1.59
@@ -3318,7 +3318,7 @@ step << Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6084 >>Entregue Domando a fera
-    .accept 6085 >>Aceite Domando a Fera
+    .accept 6085 >>Aceite Domando a fera
     .target Grif Wildheart
 step << Hunter
     #xprate 1.49-1.59
@@ -3331,7 +3331,7 @@ step << Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6085 >>Entregue Domando a fera
-    .accept 6086 >>Aceite Treinamento da Fera - Missão
+    .accept 6086 >>Aceite Treinando a fera
     .target Grif Wildheart
 step << Rogue
     #xprate <1.59
@@ -3628,7 +3628,7 @@ step
     .goto 1426,67.687,60.059,45,0
     .goto 1426,68.958,59.357,45,0
     .goto 1426,70.475,59.420,45,0
-    .xp 10 >> Farme até o nível 10
+    .xp 10 >> Mate inimigos até atingir o nível 10
     .mob Rockjaw Skullthumper
 step << Rogue
     #season 2
@@ -3840,7 +3840,7 @@ step
     .goto 1432,21.106,65.007,20,0
     .goto 1432,21.388,66.357,20,0
     .goto 1432,21.498,67.840
-    .subzone 924 >> Passe pelo Portal do Sul para Loch Modan
+    .subzone 924 >> Atravesse o Desfiladeiro do Portão Sul para entrar em Loch Modan
 step
     .goto Loch Modan,22.071,73.127
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Montanhista Sapatorro|r
@@ -3904,7 +3904,7 @@ step
     #xprate >1.49 << Paladin
     #label ThelsaHS
     .goto Loch Modan,35.534,48.404
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeiro Fornalenha|r dentro
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeiro Fornalenha|r lá dentro
     .home >> Defina sua Pedra de Regresso em Thelsamar
     .target Innkeeper Hearthstove
 step
@@ -4225,21 +4225,21 @@ step << Dwarf Paladin
     .goto 1455,27.622,12.177
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r acima
     .turnin 2999 >>Entregue Tomo de Divindade
-    .accept 1645 >>Aceite Tomo de Divindade
-    .turnin 1645 >>Entregue Tomo de Divindade
+    .accept 1645 >>Aceite Tomo da Divindade
+    .turnin 1645 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     #xprate >1.49
     .goto 1455,27.622,12.177
     >>|cRXP_WARN_Use o |T133739:0|t|cRXP_LOOT_[Tomo de Divindade]|r para iniciar a missão|r
-    .accept 1646 >>Aceite Tomo de Divindade
+    .accept 1646 >>Aceite Tomo da Divindade
     .use 6916
 step << Dwarf Paladin
     #xprate >1.49
     .goto 1455,27.622,12.177
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r acima
-    .turnin 1646 >>Entregue Tomo de Divindade
-    .accept 1647 >>Aceite Tomo de Divindade
+    .turnin 1646 >>Entregue Tomo da Divindade
+    .accept 1647 >>Aceite Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     #xprate >1.49
@@ -4261,10 +4261,10 @@ step << Dwarf Paladin
     .goto 1455,42.944,84.113,20,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_João Turner|r
     >>|cRXP_FRIENDLY_João Turner|r |cRXP_WARN_patrulha ao longo do anel externo de Ironforge entre logo após a Stonefire Tavern e logo após o Visitor's Centro|r
-    .turnin 1647 >>Entregue Tomo de Divindade
-    .accept 1648 >>Aceite Tomo de Divindade
-    .turnin 1648 >>Entregue Tomo de Divindade
-    .accept 1778 >>Aceite Tomo de Divindade
+    .turnin 1647 >>Entregue Tomo da Divindade
+    .accept 1648 >>Aceite Tomo da Divindade
+    .turnin 1648 >>Entregue Tomo da Divindade
+    .accept 1778 >>Aceite Tomo da Divindade
     .unitscan John Turner
 step << Mage
     #season 2
@@ -4346,15 +4346,15 @@ step << Dwarf Paladin
     #label Tiza2
     .goto 1455,27.622,12.177
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r acima
-    .turnin 1778 >>Entregue Tomo de Divindade
-    .accept 1779 >>Aceite Tomo de Divindade
+    .turnin 1778 >>Entregue Tomo da Divindade
+    .accept 1779 >>Aceite Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     #xprate >1.49
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r acima
-    .turnin 1779 >>Entregue Tomo de Divindade
-    .accept 1783 >>Aceite Tomo de Divindade
+    .turnin 1779 >>Entregue Tomo da Divindade
+    .accept 1783 >>Aceite Tomo da Divindade
     .target Muiredon Battleforge
 step << Dwarf Paladin
     #xprate >1.49
@@ -4367,7 +4367,7 @@ step << skip --logout skip << Dwarf Paladin
     #optional
     #completewith DRT
     .goto 1455,27.611,8.074
-    .goto 1455,76.414,51.226,20 >>|cRXP_WARN_Salte no topo do pilar acima |cRXP_FRIENDLY_Bink|r, depois caminhe ligeiramente para leste dela até a posição da seta. Posicione seu personagem até parecer que está flutuando, então execute um Logout Pular desconectando e reconectando|r
+    .goto 1455,76.414,51.226,20 >>|cRXP_WARN_Pule no topo do pilar acima |cRXP_FRIENDLY_Bink|r, então caminhe um pouco para leste dela até a posição da seta. Posicione seu personagem até parecer que ele está flutuando e faça um Salto de Logout saindo do jogo e entrando novamente.|r
 step << skip --logout skip << !Hunter !Warrior --Hunter Class q, Warrior training Era SoD, Rune SoD
     #ah
     #season 0,1 << Paladin --Rebuke Rune
@@ -5090,7 +5090,7 @@ step
     .use 6928
 step
     .goto StormwindClassic,25.154,77.406
-    >>Abate o |cRXP_ENEMY_Invocado Emissário do Caos|r
+    >>Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1689,1 --Kill Summoned Voidwalker (x1)
     .use 6928
     .mob Summoned Voidwalker
@@ -5653,7 +5653,7 @@ step << Warlock
     .use 6928
 step << Warlock
     .goto StormwindClassic,25.154,77.406
-    .use 6928 >> Abate o |cRXP_ENEMY_Invocado Emissário do Caos|r
+    .use 6928 >> Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1689,1 --Kill Summoned Voidwalker (x1)
     .mob Summoned Voidwalker
 step << Warlock
@@ -5911,7 +5911,7 @@ step << Rogue
     #optional
     #label KeenT
     .goto 1453,58.380,61.683
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Túlio Malheiros|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Túlio Malheiros|r
     >>|cRXP_BUY_Compre|r |T135425:0|t[Keen Arremessando Knives] |cRXP_BUY_dele|r
     .collect 3107,200 --Collect Keen Throwing Knife (200)
     .target Thurman Mullby
@@ -5920,7 +5920,7 @@ step << Rogue
 step << Rogue
     #optional
     .goto 1453,58.380,61.683
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Túlio Malheiros|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Túlio Malheiros|r
     >>|cRXP_BUY_Compre|r |T135641:0|t[Equilibrado Arremessando Adagas] |cRXP_BUY_dele|r
     .collect 2946,200 --Collect Balanced Throwing Dagger (200)
     .target Thurman Mullby
@@ -6007,21 +6007,21 @@ step << Dwarf Paladin
     .goto 1455,27.622,12.177
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r acima
     .turnin 2999 >>Entregue Tomo de Divindade
-    .accept 1645 >>Aceite Tomo de Divindade
-    .turnin 1645 >>Entregue Tomo de Divindade
+    .accept 1645 >>Aceite Tomo da Divindade
+    .turnin 1645 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     #xprate <1.5
     .goto 1455,27.622,12.177
     >>|cRXP_WARN_Use o |T133739:0|t|cRXP_LOOT_[Tomo de Divindade]|r para iniciar a missão|r
-    .accept 1646 >>Aceite Tomo de Divindade
+    .accept 1646 >>Aceite Tomo da Divindade
     .use 6916
 step << Dwarf Paladin
     #xprate <1.5
     .goto 1455,27.622,12.177
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r acima
-    .turnin 1646 >>Entregue Tomo de Divindade
-    .accept 1647 >>Aceite Tomo de Divindade
+    .turnin 1646 >>Entregue Tomo da Divindade
+    .accept 1647 >>Aceite Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     #xprate <1.5
@@ -6043,10 +6043,10 @@ step << Dwarf Paladin
     .goto 1455,42.944,84.113,20,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_João Turner|r
     >>|cRXP_FRIENDLY_João Turner|r |cRXP_WARN_patrulha ao longo do anel externo de Ironforge entre logo após a Stonefire Tavern e logo após o Visitor's Centro|r
-    .turnin 1647 >>Entregue Tomo de Divindade
-    .accept 1648 >>Aceite Tomo de Divindade
-    .turnin 1648 >>Entregue Tomo de Divindade
-    .accept 1778 >>Aceite Tomo de Divindade
+    .turnin 1647 >>Entregue Tomo da Divindade
+    .accept 1648 >>Aceite Tomo da Divindade
+    .turnin 1648 >>Entregue Tomo da Divindade
+    .accept 1778 >>Aceite Tomo da Divindade
     .unitscan John Turner
 step << Dwarf Paladin
     #xprate <1.5
@@ -6071,15 +6071,15 @@ step << Dwarf Paladin
     #label Tiza2
     .goto 1455,27.622,12.177
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r acima
-    .turnin 1778 >>Entregue Tomo de Divindade
-    .accept 1779 >>Aceite Tomo de Divindade
+    .turnin 1778 >>Entregue Tomo da Divindade
+    .accept 1779 >>Aceite Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     #xprate <1.5
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r acima
-    .turnin 1779 >>Entregue Tomo de Divindade
-    .accept 1783 >>Aceite Tomo de Divindade
+    .turnin 1779 >>Entregue Tomo da Divindade
+    .accept 1783 >>Aceite Tomo da Divindade
     .target Muiredon Battleforge
 step << Paladin
     #xprate <1.5
@@ -6598,8 +6598,8 @@ step << Dwarf Paladin
 step << Dwarf Paladin
     .goto Dun Morogh,78.321,58.088
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Narm Faulk|r
-    .turnin 1783 >>Entregue Tomo de Divindade
-    .accept 1784 >>Aceite Tomo de Divindade
+    .turnin 1783 >>Entregue Tomo da Divindade
+    .accept 1784 >>Aceite Tomo da Divindade
     .use 6866
     .target Narm Faulk
 step << Dwarf Paladin
@@ -6640,7 +6640,7 @@ step << skip --logout skip << Mage/Priest
     #optional
     #completewith Deeprun
     .goto 1455,27.611,8.074
-    .goto 1455,76.414,51.226,20 >>|cRXP_WARN_Salte no topo do pilar acima |cRXP_FRIENDLY_Bink|r, depois caminhe ligeiramente para leste dela até a posição da seta. Posicione seu personagem até parecer que está flutuando, então execute um Logout Pular desconectando e reconectando|r
+    .goto 1455,76.414,51.226,20 >>|cRXP_WARN_Pule no topo do pilar acima |cRXP_FRIENDLY_Bink|r, então caminhe um pouco para leste dela até a posição da seta. Posicione seu personagem até parecer que ele está flutuando e faça um Salto de Logout saindo do jogo e entrando novamente.|r
 step << Dwarf Rogue/Gnome Rogue
     #xprate <1.5
     #season 0,1
@@ -7123,14 +7123,14 @@ step << Dwarf Paladin
     #xprate >1.49
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r acima
-    .turnin 1784 >>Entregue Tomo de Divindade
-    .accept 1785 >>Aceite Tomo de Divindade
+    .turnin 1784 >>Entregue Tomo da Divindade
+    .accept 1785 >>Aceite Tomo da Divindade
     .target Muiredon Battleforge
 step << Dwarf Paladin
     #xprate >1.49
     .goto Ironforge,27.63,12.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r acima
-    .turnin 1785 >>Entregue Tomo de Divindade
+    .turnin 1785 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step << Paladin
     #xprate >1.49
@@ -7992,7 +7992,7 @@ step << Hunter
     .goto Dun Morogh,45.810,53.039
     .target Grif Wildheart
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
-    .accept 6064 >>Aceite Domando a Fera
+    .accept 6064 >>Aceite Domando a fera
 step << Hunter
 #xprate >1.49
     .goto Dun Morogh,48.3,56.9
@@ -8005,7 +8005,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6064 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6084 >>Aceite Domando a Fera
+    .accept 6084 >>Aceite Domando a fera
 step << Hunter
 #xprate >1.49
     .goto Dun Morogh,49.4,59.4
@@ -8018,7 +8018,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6084 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6085 >>Aceite Domando a Fera
+    .accept 6085 >>Aceite Domando a fera
 step << Hunter
 #xprate >1.49
     .goto Dun Morogh,50.4,59.7
@@ -8031,7 +8031,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6085 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6086 >>Aceite Treinamento da Fera - Missão
+    .accept 6086 >>Aceite Treinando a fera
 step
 #xprate <1.5
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConversar com |cRXP_FRIENDLY_Razzle Molavivaz|r
@@ -8192,7 +8192,7 @@ step << Hunter
     .goto Dun Morogh,45.810,53.039
     .target Grif Wildheart
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
-    .accept 6064 >>Aceite Domando a Fera
+    .accept 6064 >>Aceite Domando a fera
 step << Hunter
 #xprate <1.5
     .goto Dun Morogh,48.3,56.9
@@ -8205,7 +8205,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6064 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6084 >>Aceite Domando a Fera
+    .accept 6084 >>Aceite Domando a fera
 step << Hunter
 #xprate <1.5
     .goto Dun Morogh,49.4,59.4
@@ -8218,7 +8218,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6084 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6085 >>Aceite Domando a Fera
+    .accept 6085 >>Aceite Domando a fera
 step << Hunter
 #xprate <1.5
     .goto Dun Morogh,50.4,59.7
@@ -8231,7 +8231,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6085 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6086 >>Aceite Treinamento da Fera - Missão
+    .accept 6086 >>Aceite Treinando a fera
 step
     #completewith next
     .goto Dun Morogh,68.5,54.6,60 >> Viaje para Gol'Bolar Pedreira
@@ -8623,7 +8623,7 @@ step
 step
 #xprate <1.5
     #hardcore
-    .hs >> Use sua Pedra de Retorno para ir a Thelsamar
+    .hs >> Use a Pedra de Regresso para voltar a Thelsamar
 step
 #xprate <1.5
     #softcore

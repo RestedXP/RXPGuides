@@ -11,7 +11,7 @@ step << Druid
     #season 2
     .goto Teldrassil,57.80,40.97,25,0
     .goto Teldrassil,58.626,40.287
-    >>Suba a Árvore Aldrassil
+    >>Suba na árvore de Aldrassil
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mardant Carvalhaço|r
     .accept 77571 >> Aceite Relíquias dos Kaldorei
     .trainer >> Treine seus feitiços de classe. Aprenda |T136096:0|t[Fogo Lunar]
@@ -40,7 +40,7 @@ step << Druid
     #season 2
     .goto Teldrassil,57.80,40.97,25,0
     .goto Teldrassil,58.626,40.287
-    >>Suba a Árvore Aldrassil
+    >>Suba na árvore de Aldrassil
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mardant Carvalhaço|r
     .turnin 77571 >> Entregue Relíquias dos Kaldorei
     .target Mardant Strongoak

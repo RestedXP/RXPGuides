@@ -34,25 +34,25 @@ step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
     .turnin -2998 >> Entregue Tomo de Divindade
-    .accept 1641 >> Aceite Tomo de Divindade
-    .turnin 1641 >> Entregue Tomo de Divindade
+    .accept 1641 >> Aceite Tomo da Divindade
+    .turnin 1641 >> Entregue Tomo da Divindade
     .target Duthorian Rall
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .accept 1641 >> Aceite Tomo de Divindade
-    .turnin 1641 >> Entregue Tomo de Divindade
+    .accept 1641 >> Aceite Tomo da Divindade
+    .turnin 1641 >> Entregue Tomo da Divindade
     .target Duthorian Rall
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|cRXP_WARN_Use [|cRXP_LOOT_O Tomo da Divindade|r]| para iniciar a missão|r
-    .accept 1642 >>Aceite Tomo de Divindade
+    .accept 1642 >>Aceite Tomo da Divindade
     .use 6775
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .turnin 1642 >>Entregue Tomo de Divindade
-    .accept 1643 >>Aceite Tomo de Divindade
+    .turnin 1642 >>Entregue Tomo da Divindade
+    .accept 1643 >>Aceite Tomo da Divindade
     .target Duthorian Rall
 step << Paladin
     .goto StormwindClassic,38.67,32.82
@@ -62,23 +62,23 @@ step << Paladin
 step << Human Paladin
     .goto StormwindClassic,57.08,61.74
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Stephanie Turner|r
-    .turnin 1643 >> Entregue Tomo de Divindade
-    .accept 1644 >> Aceite Tomo de Divindade
-    .turnin 1644 >> Entregue Tomo de Divindade
-    .accept 1780 >> Aceite Tomo de Divindade
+    .turnin 1643 >> Entregue Tomo da Divindade
+    .accept 1644 >> Aceite Tomo da Divindade
+    .turnin 1644 >> Entregue Tomo da Divindade
+    .accept 1780 >> Aceite Tomo da Divindade
     .target Stephanie Turner
 step << Human Paladin
     .goto StormwindClassic,40.1,29.9
     >>Fale com |cRXP_FRIENDLY_Benedito Brião|r
-    .turnin 1780 >>Entregue Tomo de Divindade
+    .turnin 1780 >>Entregue Tomo da Divindade
     .target Duthorian Rall
-    .accept 1781 >>Aceite Tomo de Divindade
+    .accept 1781 >>Aceite Tomo da Divindade
 step << Human Paladin
     .goto StormwindClassic,38.7,26.6
     >>Fale com |cRXP_FRIENDLY_Gazin Tenorm|r
-    .turnin 1781 >>Entregue Tomo de Divindade
+    .turnin 1781 >>Entregue Tomo da Divindade
     .target Gazin Tenorm
-    .accept 1786 >>Aceite Tomo de Divindade
+    .accept 1786 >>Aceite Tomo da Divindade
 step << Priest !NightElf
     #season 2
     .goto StormwindClassic,20.8,50.2
@@ -118,7 +118,7 @@ step << Warlock
     .use 6928
 step << Warlock
     .goto StormwindClassic,25.154,77.406
-    .use 6928 >> Abate o |cRXP_ENEMY_Invocado Emissário do Caos|r
+    .use 6928 >> Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1689,1 --Kill Summoned Voidwalker (x1)
     .mob Summoned Voidwalker
 step << Warlock
@@ -252,7 +252,7 @@ step << Warrior
     .target Lyria Du Lac
 step << Paladin
     .goto Elwynn Forest,41.096,66.041
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .trainer >> Treine suas magias de classe
     .target Brother Wilhelm
 step << !Human !Warlock
@@ -278,9 +278,9 @@ step << Human Paladin
     .goto Elwynn Forest,72.7,51.5
     >>Usar o |cRXP_PICK_Símbolo da Vida|r em |cRXP_FRIENDLY_Henze Faulk|r
 >>Fale com |cRXP_FRIENDLY_Henze Faulk|r
-    .turnin 1786 >>Entregue Tomo de Divindade
+    .turnin 1786 >>Entregue Tomo da Divindade
 .target Henze Faulk
-    .accept 1787 >>Aceite Tomo de Divindade
+    .accept 1787 >>Aceite Tomo da Divindade
     .use 6866
 step << Human Paladin
     .goto Elwynn Forest,73.5,51.3
@@ -481,7 +481,7 @@ step
     .target Marshal Marris
     .xp <18,1
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
     .goto Redridge Mountains,32.13,48.63
     .accept 125 >> Aceite As Ferramentas Perdidas
     .target Foreman Oslow
@@ -584,7 +584,7 @@ step
     .goto Redridge Mountains,41.52,54.68
     .complete 125,1 --Oslow's Toolbox (1)
 step
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
 	.target Foreman Oslow
     .goto Redridge Mountains,32.13,48.63
     .turnin 125 >> Entregue As Ferramentas Perdidas
@@ -676,14 +676,14 @@ step
 step << Human Paladin
     .goto StormwindClassic,38.6,26.7
 >>Fale com |cRXP_FRIENDLY_Gazin Tenorm|r
-    .turnin 1787 >>Entregue Tomo de Divindade
+    .turnin 1787 >>Entregue Tomo da Divindade
 .target Gazin Tenorm
-    .accept 1788 >>Aceite Tomo de Divindade
+    .accept 1788 >>Aceite Tomo da Divindade
 step << Human Paladin
     .goto StormwindClassic,39.9,29.8
 .target Duthorian Rall
 >>Fale com |cRXP_FRIENDLY_Benedito Brião|r
-    .turnin 1788 >>Entregue Tomo de Divindade
+    .turnin 1788 >>Entregue Tomo da Divindade
 step
     .goto StormwindClassic,55.510,12.504
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shoni, a Shilenchiosa|r
@@ -879,7 +879,7 @@ step
     .turnin 124 >> Entregue A Baying of Gnolls
     .accept 126 >> Aceite O gnoll de Vila Plácida
 step
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Encarregado Oslow|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Encarregado Oslow|r
 	.target Foreman Oslow
     .goto Redridge Mountains,32.13,48.63
     .turnin 89 >> Entregue The Everstill Ponte
@@ -1034,7 +1034,7 @@ step << Rogue
     >>Saia manualmente de [Furtividade]|cRXP_WARN_, depois pressione sua tecla de atalho "Interagir com Alvo" para abrir o |cRXP_PICK_Baú da Floresta do Crepúsculo|r. Saqueie-o para obter |cRXP_LOOT_Diário de Filipe Pinel|r |r
     >>OBS.: Sua [Furtividade] vai parar de funcionar temporariamente após saquear |cRXP_LOOT_Diário de Filipe Pinel|r
     >>|cRXP_WARN_Esteja preparado para correr se você não matar as |cRXP_ENEMY_Sentinelas da Torre Défias|r no 2º andar. Elas provavelmente vão te manter em aggro permanente (mas sem te atacar) quando você estiver em cima da estante pois é um ponto de evade|r
-    >>|cRXP_WARN_Se você tiver um|r |T135641:0|t[Adaga] |cRXP_WARN_nas suas bolsas ou equipado, você pode lançar|r |T132282:0|t[Emboscada] |cRXP_WARN_no |cRXP_ENEMY_Patrulheiros da Torre Défias|r e |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Prepare-se para correr depois de matar o primeiro |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se de que você pode ser atingido de cima. É mais lento, mas MUITO mais seguro|r
+    >>Se você tiver uma [Adaga] na bolsa ou equipada, você pode usar [Emboscada] |cRXP_WARN_nos |cRXP_ENEMY_Patrulheiros da Torre Défias|r e nas |cRXP_ENEMY_Sentinelas da Torre Défias|r lá dentro para matá-los instantaneamente. Esteja pronto para correr depois de matar a primeira |cRXP_ENEMY_Sentinela da Torre Défias|r e lembre-se você pode levar golpes vindos de cima. É mais lento, mas MUITO mais seguro|r
     >>|cRXP_WARN_Tome cuidado, pois |cRXP_ENEMY_Parasita Défias Mal Formado|r e |cRXP_ENEMY_Parasita Défias|r podem ficar na entrada da torre, caso você precise sair correndo dela|r
     .complete 2359,1 --Collect Klaven Mortwake's Journal (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> Clique AQUI para o guia em vídeo
@@ -1120,7 +1120,7 @@ step << Rogue
     #requires AntiVenomEnd2 << Rogue
     .goto StormwindClassic,75.78,59.84
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre Mathias Shaw|r
-    >>|cRXP_WARN_Lembre-se|r de re-equipar sua arma principal se você trocou para uma |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
+    >>|cRXP_WARN_Lembre-se de reequipar sua arma principal caso você tenha trocado para uma|r |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
     .turnin 2359 >> Entregue A Torre de Klaven
     .turnin 135 >> Entregue A Irmandade Défias
     .target Master Mathias Shaw
@@ -1288,7 +1288,7 @@ step << Warlock
 step
     #loop
     >>Mate |cRXP_ENEMY_Brutos Rocha Negra|r e |cRXP_ENEMY_Vanguardeiros Rocha Negra|r. Saqueie-os em busca de seus |cRXP_LOOT_Machados|r
-	>>|cRXP_WARN_Tenha cuidado, os |cRXP_ENEMY_Blackrock Outrunners|r lançarão |T132149:0|t[Rede] em você|r
+	>>|cRXP_WARN_Cuidado, os |cRXP_ENEMY_Vanguardeiros Rocha Negra|r lançarão |T132149:0|t[Rede] em você|r
     .goto Redridge Mountains,74.00,79.00,60,0
     .goto Redridge Mountains,76.18,83.39,60,0
     .goto Redridge Mountains,77.80,68.50,60,0

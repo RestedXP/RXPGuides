@@ -573,6 +573,7 @@ step
     #completewith RatchetEnter
     .goto 1413/1,-3851.27,-526.53,100,0
     >>Mate |cRXP_ENEMY_Zevra Corredora|r. Pegue seus |cRXP_LOOT_Cascos|r
+    >>|cRXP_WARN_Garanta que mate os |cRXP_ENEMY_Zhevra's|r de nível mais baixo perto do rio|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
     .isOnQuest 872
@@ -847,7 +848,7 @@ step
     .turnin 1492 >>Entregue Mestre Portuário Caruncho
     .turnin 890 >>Entregue Carregamento perdido
     .accept 892 >>Aceite Carregamento perdido
-    --.accept 896 >>Accept Miner's Fortune
+    .accept 896 >>Aceite A fortuna do mineiro << Tauren/Hunter/Orc Shaman/Troll Shaman
     .target Wharfmaster Dizzywig
 step
     .goto 1413/1,-3728.66,-835.29
@@ -1049,6 +1050,14 @@ step << Tauren
     .turnin 6362 >>Entregue Voo para o Penhasco do Trovão
     .accept 6363 >>Aceite Tal, o Mestre de Mantícoras
     .target Ahanu
+    .isOnQuest 6362
+step << Tauren
+    #optional
+    .goto 1456/1,40.72,-1238.97--c:Thunder Bluff,45.6,55.9
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ahanu|r
+    .accept 6363 >>Aceite Tal, o Mestre de Mantícoras
+    .target Ahanu
+    .isQuestTurnedIn 6362
 step << Tauren Shaman
     .goto 1456/1,269.92,-980.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tigor Persegue-céus|r
@@ -1099,6 +1108,7 @@ step << Tauren
     .turnin 6363 >>Entregue Tal, o Mestre de Mantícoras
     .accept 6364 >>Aceite Fale novamente com Jahan
     .target Tal
+    .isQuestTurnedIn 6362
 step << Tauren
     #label FlyXroads2
     #completewith HidesTurnIn
@@ -1132,7 +1142,7 @@ step << Tauren
     #label HidesTurnIn
     .goto 1413/1,-2566.36,-350.19--c:The Barrens,51.21,29.05
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jahan Asa de Falcão|r
-    .turnin 6364 >>Entregue Volte para Jahan
+    .turnin 6364 >>Entregue Fale novamente com Jahan
     .target Jahan Hawkwing
     .isOnQuest 6364
 step << Troll Hunter/Orc Hunter
@@ -2140,6 +2150,9 @@ step
     .mob Searing Blade Warlock
     .isOnQuest 5725
 step
+    #completewith OrgTurnins
+    .zone Orgrimmar >>Saia de Cavernas Ígneas
+step
     .goto 1454/1,-4376.29,1802.43--c:Orgrimmar,49.6,50.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Neeru Cortafogo|r
     .turnin 5761 >>Entregue Mate a besta
@@ -2166,6 +2179,7 @@ step
     .target Neeru Fireblade
     .isQuestTurnedIn 5728
 step
+    #label OrgTurnins
     .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     .turnin 5730 >> Entregue Inimigos ocultos
@@ -2185,9 +2199,11 @@ RXPGuides.RegisterGuide([[
 #next 18-21 Savanas
 
 step
+    #optional
     #sticky
     #completewith EnterRoL
-    .subzone 16611 >> Agora você deve estar procurando por um grupo para Ruins of Lordaeron
+    .subzone 16611 >> Agora você deveria estar procurando um grupo para Ruins of Lordaeron
+    .isQuestAvailable 447
 step
     #completewith next
     .zone Durotar >> Saia de Orgrimmar
@@ -2311,13 +2327,14 @@ step
     .target Theodore Griffs::11835
     .isQuestTurnedIn 451
 step
-    .goto 1458/0,415.400,1389.900,50,0
-    .goto 1458/0,373.500,1362.200,50,0
-    .goto 1458/0,341.400,1434.800,50,0
-    .goto 1458/0,369.400,1467.800,50,0
-    .goto 1458/0,427.900,1413.700,50,0
-    .goto 1458/0,438.100,1352.900,50,0
-    .goto 1458/0,396.100,1308.800,50,0
+    #completewith UCPickups
+    .goto 1458/0,374.41,1464.82,10,0
+    .goto 1458/0,429.48,1409.26,10,0
+    .goto 1458/0,438.40,1376.62,10,0
+    .goto 1458/0,429.39,1340.83,10,0
+    .goto 1458/0,402.81,1315.17,10,0
+    .goto 1458/0,365.30,1304.410,10 >>Entre no Distrito Real
+step
     .goto 1458/0,316.000,1304.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Morbin Lightbane::266484|r
     .accept 92421 >>Aceite Justiça da Luz
@@ -2441,6 +2458,12 @@ step
     .mob Vile Fin Lakestalker
     .mob Vile Fin Oracle
     .isQuestTurnedIn 447
+step
+    #optional
+    #sticky
+    #completewith EnterRoL
+    .subzone 16611 >> Agora você deveria estar procurando um grupo para Ruins of Lordaeron
+    .isQuestComplete 451
 step
     #completewith EnterRoL
     .zone Undercity >>Vá à Cidade Baixa
@@ -2938,7 +2961,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Cobogó|r
     .turnin 902 >>Entregue A rebimboca
     .target Sputtervalve
-step << skip
+step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3796.55,-985.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dizzywig|r
     .turnin 896 >> Entregue A fortuna do mineiro
@@ -3854,7 +3877,7 @@ step << Warlock
 step
     .goto 1413/1,-2589.67,-424.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Boticário Hermógenes|r
-    >>|cRXP_FRIENDLY_Boticário Hermógenes|r |cRXP_WARN_inicia uma missão com prazo de 45 minutos|r
+    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_inicia uma missão temporizada de 45 minutos|r
     .accept 853 >> Aceite Boticária Zaqueia
     .target Apothecary Helbrim
     .isQuestTurnedIn 848
@@ -4101,7 +4124,6 @@ step
     .target Innkeeper Pala
     .bindlocation 1638
     .isQuestAvailable 6442
-    .dungeon !WC
 step << Hunter
     #completewith HunterTraining2
     .goto 1456/1,-123.26,-1394.49,60 >> Vá ao Platô dos Caçadores
@@ -4391,7 +4413,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Turak Runa Totem|r
-    .turnin 98362 >>Entregue Penhasco do Trovão
+    .turnin 98362 >>Entregue em Trovão Blefe
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05
@@ -4473,7 +4495,7 @@ step << Hunter
     .collect 2515,1600,493,1 << Hunter --Sharp Arrow (1600)
     .target Kina Chifre Troante
 step
-    #completewith next
+    #completewith Leaders
     .goto 1456/1,26.1,-1196.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tal|r
     .fly Crossroads >>Voe para A Encruzilhada
@@ -4844,6 +4866,27 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Cáliper Porcatraca|r
     .accept 1221 >> Aceite Tubérculos de Folha-azul
     .target Mebok Mizzyrix
+step
+    #label RatchetPickups
+    >>Pegue o |cRXP_LOOT_Vara de Comando de Fungafuça|r, o |cRXP_LOOT_Manual do Proprietário do Fungafuça|r e o |cRXP_LOOT_Caixote com Furos|r ao lado de |cRXP_FRIENDLY_Mebok|r
+    .collect 6684,1,1221,1 -- Snufflenose Command Stick
+    .goto 1413/1,-3694.20,-928.32--c:The Barrens,62.340,37.607
+    .collect 5897,1,1221,1 -- Snufflenose Owner's Manual
+    .goto 1413/1,-3693.39,-929.40
+    .collect 5880,1,1221,1 -- Crate With Holes
+    .goto 1413/1,-3692.48,-929.200
+    .isOnQuest 1221
+step
+    .goto The Barrens,62.639,37.421,-1
+    .goto The Barrens,62.680,37.395,-1
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Bancarroto|r ou |cRXP_FRIENDLY_Zikkal|r
+    .bankdeposit 6684,5897,5880 >> Deposite os seguintes itens no seu banco:
+    >>|T135474:0|t[Comando do Fungafuça Vara]
+    >>|T133735:0|t[Manual do Proprietário do Snufflenose]
+    >>|T132765:0|t[Caixote com Furos]
+    .target Fuzruckle
+    .target Zikkel
+    .isOnQuest 1221
 step
     .goto 1413/1,-3770.20,-928.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Operador de Grua Mafuá|r

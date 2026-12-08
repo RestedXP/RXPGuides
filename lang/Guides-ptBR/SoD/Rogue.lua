@@ -1650,7 +1650,7 @@ step
 step
     .train 425103,1
     #completewith Uniform
-    .goto Stranglethorn Vale,46.30,7.61,30 >> Entre na Reserva (Caverna de Kurzen)
+    .goto Stranglethorn Vale,46.30,7.61,30 >> Entre no Arsenal (Caverna do Kurzen)
 step
     .train 425103,1
     #completewith next
@@ -1917,7 +1917,7 @@ step << Horde
     .isQuestAvailable 6681
 step
     #completewith next
-    .zone Hillsbrad Foothills >>Voe para |cFFfa9602Contraforte de Eira dos Montes|r
+    .zone Hillsbrad Foothills >>Vá para |cFFfa9602Contraforte de Eira dos Montes|r
     .isOnQuest 6681
 step
     #completewith next
@@ -1964,7 +1964,7 @@ step
     .train 432295,1
 step
     #completewith next
-    .zone Hillsbrad Foothills >>Voe para |cFFfa9602Contraforte de Eira dos Montes|r
+    .zone Hillsbrad Foothills >>Vá para |cFFfa9602Contraforte de Eira dos Montes|r
 step
     #completewith next
     .goto Hillsbrad Foothills,75.27,23.66,15,0
@@ -2043,7 +2043,7 @@ step
     .train 432295,1
 step
     #completewith next
-    .zone Hillsbrad Foothills >>Voe para |cFFfa9602Contraforte de Eira dos Montes|r
+    .zone Hillsbrad Foothills >>Vá para |cFFfa9602Contraforte de Eira dos Montes|r
 step
     #completewith next
     .goto Hillsbrad Foothills,75.27,23.66,15,0
@@ -2075,7 +2075,7 @@ step
     .train 432295,1
 step
     #completewith next
-    .zone Hillsbrad Foothills >>Voe para |cFFfa9602Contraforte de Eira dos Montes|r
+    .zone Hillsbrad Foothills >>Vá para |cFFfa9602Contraforte de Eira dos Montes|r
 step
     #completewith next
     .goto Hillsbrad Foothills,75.27,23.66,15,0

@@ -284,7 +284,7 @@ step
     .accept 3084 >>Aceite Tabuleta Inscrita em Runas << Troll Shaman
     .accept 3085 >>Aceite Tabuleta consagrada << Troll Priest
     .accept 3086 >>Aceite Tabuleta glífica << Troll Mage
-    .accept 3087 >>Aceite Pergaminho Cinzelado << Orc Hunter
+    .accept 3087 >>Aceite Pergaminho cinzelado << Orc Hunter
     .accept 3088 >>Aceite Pergaminho cifrado << Orc Rogue
     .accept 3089 >>Aceite Pergaminho inscrito em runas << Orc Shaman
     .accept 3090 >>Aceite Pergaminho maculado << Orc Warlock
@@ -389,7 +389,7 @@ step << !Warlock
 step << Hunter
     .goto Durotar,42.84,69.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jen'shan|r
-    .turnin 3082 >>Entregue Tábua Cinzelada << Troll
+    .turnin 3082 >>Entregue Tabuleta cinzelada << Troll
     .turnin 3087 >>Entregue Pergaminho cinzelado << Orc
     .train 1978 >> Aprenda |T132204:0|t[Picada de Serpente]
     .target Jen'shan
@@ -397,7 +397,7 @@ step << Hunter
 step << Hunter
     .goto Durotar,42.84,69.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jen'shan|r
-    .turnin 3082 >>Entregue Tábua Cinzelada << Troll
+    .turnin 3082 >>Entregue Tabuleta cinzelada << Troll
     .turnin 3087 >>Entregue Pergaminho cinzelado << Orc
     .target Jen'shan
 step << Warrior
@@ -994,7 +994,7 @@ step << Warlock
     #label Hraug3
     .goto Durotar,40.56,68.44
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Hraug|r
-    >>|cRXP_BUY_Compre o|r |T133738:0|t[Grimório of Pacto de Sangue] |cRXP_BUY_dele|r
+    >>|cRXP_BUY_Compre |r |T133738:0|t[Grimório de Pacto de Sangue] |cRXP_BUY_dele|r
     .collect 16321,1,817,1 --Grimoire of Blood Pact
     .vendor >>Venda os itens de lixo
     .target Hraug
@@ -1215,7 +1215,7 @@ step << Shaman
 step << Rogue
     #optional
     #completewith Bonfire
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1426,7 +1426,7 @@ step << Shaman
 step << Rogue
     #optional
     #completewith TravelToTiragarde
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1636,12 +1636,12 @@ step
     #completewith next
     .subzone 362 >>Vá para Monte Navalha
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r e |cRXP_FRIENDLY_Torka|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil Chaganalma|r, |cRXP_FRIENDLY_Gar'Thok|r e |cRXP_FRIENDLY_Cozinheiro Torka|r
     .turnin 823 >>Entregue Apresente-se a Orgnil
     .accept 806 >>Aceite Tempestades sombrias
     .target +Orgnil Soulscar
     .goto Durotar,52.24,43.15
-    .turnin 784 >>Entregue Subjuguem os Traidores
+    .turnin 784 >>Entregue Aniquile os invasores
     .turnin 830 >>Entregue As ordens do almirante
     .accept 825 >>Aceite Dos destroços...
     .accept 831 >>Aceite As Ordens do Almirante
@@ -1657,7 +1657,7 @@ step
     .turnin 823 >>Entregue Apresente-se a Orgnil
     .target +Orgnil Soulscar
     .goto Durotar,52.24,43.15
-    .turnin 784 >>Entregue Subjuguem os Traidores
+    .turnin 784 >>Entregue Aniquile os invasores
     .turnin 830 >>Entregue As ordens do almirante
     .accept 825 >>Aceite Dos destroços...
     .accept 831 >>Aceite As Ordens do Almirante
@@ -1781,7 +1781,7 @@ step << Shaman
 step << Rogue
     #optional
     #completewith Toolboxes
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1905,7 +1905,7 @@ step << Troll Priest
 step << Priest
     .goto Durotar,54.26,42.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tai'jin|r
-    .turnin 5648 >>Entregue Garments of Spirituality << Troll Priest
+    .turnin 5648 >>Entregue Vestes da espiritualidade << Troll Priest
     .trainer >> Treine suas magias de classe
     .target Tai'jin
 step
@@ -1990,7 +1990,7 @@ step
     .mob +Makrura Shellhide
     .mob +Makrura Clacker
 step
-    .goto Durotar,66.94,84.41,150 >>Nade para a ilha principal
+    .goto Durotar,66.94,84.41,150 >>Nade até a ilha principal
 step
     #completewith ZalazaneKill
     >>Mate os |cRXP_ENEMY_Hexed Trolls|r e os |cRXP_ENEMY_Voodoo Trolls|r.
@@ -2111,8 +2111,8 @@ step << Mage
     .target Un'Thuwa
 step
     #label Zalazaneturnin
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Gadrin|r, |cRXP_FRIENDLY_Vornal|r e |cRXP_FRIENDLY_Vel'rin|r
-    .turnin 808 >>Entregue O Crânio de Minshina
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tfale com |cRXP_FRIENDLY_Mestre Gadrin|r, |cRXP_FRIENDLY_Mestre Vornal|r e |cRXP_FRIENDLY_Vel'rin Presa|r
+    .turnin 808 >>Entregue O crânio de Minshina
     .turnin 826,2 >>Entregue Zalazane << Shaman
     .turnin 826 >>Entregue Zalazane << !Shaman
     .target +Master Gadrin
@@ -2195,7 +2195,7 @@ step << !Shaman !Hunter
 step << Hunter
     .goto Durotar,51.85,43.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Thotar|r
-    .accept 6062 >>Aceite Domando a Fera
+    .accept 6062 >>Aceite Domando a fera
     .trainer >> Treine suas magias de classe
     .target Thotar
 step << Hunter
@@ -2269,7 +2269,7 @@ step << Hunter
     .goto Durotar,51.85,43.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Thotar|r
     .turnin 6062 >>Entregue Domando a fera
-    .accept 6083 >>Aceite Domando a Fera
+    .accept 6083 >>Aceite Domando a fera
     .target Thotar
 step << Hunter
     #loop
@@ -2285,7 +2285,7 @@ step << Hunter
     .goto Durotar,51.85,43.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Thotar|r
     .turnin 6083 >>Entregue Domando a fera
-    .accept 6082 >>Aceite Domando a Fera
+    .accept 6082 >>Aceite Domando a fera
     .target Thotar
 step << Hunter
     #loop
@@ -2304,7 +2304,7 @@ step << Hunter
     .goto Durotar,51.85,43.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Thotar|r
     .turnin 6082 >>Entregue Domando a fera
-    .accept 6081 >>Aceite Treinamento da Fera - Missão
+    .accept 6081 >>Aceite Treinando a fera
     .target Thotar
 step << Hunter
     .goto Durotar,51.13,42.63
@@ -2471,7 +2471,7 @@ step << Shaman
     #label NeedforaCureAccept
     .goto Durotar,41.54,18.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rhinag|r
-    >>|cRXP_WARN_Isto iniciará um cronômetro de 45 minutos para a missão. NÃO fique AFK ou saia do jogo pelos próximos 5 minutos|r
+    >>|cRXP_WARN_Isso iniciará um limite de 45 minutos para a missão. NÃO fique ausente nem desconecte-se nos próximos 5 minutos|r
     .accept 812 >>Aceite Busca da cura
     .target Rhinag
 step << Hunter
@@ -2531,7 +2531,7 @@ step << !Hunter
 step << Hunter
     .goto Durotar,41.54,18.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rhinag|r
-    >>|cRXP_WARN_Isto iniciará um cronômetro de 45 minutos para a missão. NÃO fique AFK ou saia do jogo pelos próximos 5 minutos|r
+    >>|cRXP_WARN_Isso iniciará um limite de 45 minutos para a missão. NÃO fique ausente nem desconecte-se nos próximos 5 minutos|r
     .accept 812 >>Aceite Busca da cura
     .target Rhinag
 step << Hunter
@@ -2571,7 +2571,7 @@ step << Hunter
     .target Xao'tsu
 step << Hunter
     #completewith Rezlak
-    +|cRXP_WARN_Arrastar|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_Nas suas barras de ação. Ensine habilidades para seu mascote|r
+    +|cRXP_WARN_Arraste|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ações. Ensine habilidades ao seu ajudante|r
 step << Hunter
     .goto Orgrimmar,81.17,18.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Zendo'jian|r|cRXP_BUY_. Compre um|r |T135499:0|t[Arco Recurvo Laminado] |cRXP_BUY_dele|r
@@ -2957,7 +2957,7 @@ step
     .group
 step
 --    .loop
-    .xp 10 >> Farme até o nível 10
+    .xp 10 >> Mate inimigos até atingir o nível 10
     --VV Enter loop coords
 step << Hunter
     #completewith Admiralorders1
@@ -3589,7 +3589,7 @@ step << Orc Rogue/Troll Rogue
 step << Orc Rogue/Troll Rogue
     #label Swordtraining1
     .goto Undercity,57.29,32.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Arquibaldo|r no Distrito da Guerra
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|rFale com|cRXP_FRIENDLY_ Arquibaldo|r no Distrito Bélico
     .train 201 >>Treine Espadas de Uma Mão
     .target Archibald
     .money <0.3023
@@ -4128,7 +4128,7 @@ step << Rogue
     #optional
     #label Swordtraining2
     .goto Undercity,57.29,32.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Arquibaldo|r no Distrito da Guerra
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|rFale com|cRXP_FRIENDLY_ Arquibaldo|r no Distrito Bélico
     .train 201 >>Treine Espadas de Uma Mão
     .target Archibald
     .money <0.1
@@ -4241,7 +4241,7 @@ step << Warlock
     .use 6284
 step << Warlock
     .goto Undercity,86.64,27.10
-    >>Abate o |cRXP_ENEMY_Invocado Emissário do Caos|r
+    >>Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1471,1 --Kill Summoned Voidwalker (1)
     .mob Summoned Voidwalker
     .use 6284
@@ -4303,7 +4303,7 @@ step
 step
     #optional
     .goto Tirisfal Glades,49.34,36.02
-    >>Mate |cRXP_ENEMY_Nissa|r. Saque-a pelos seus |cRXP_LOOT_Restos|r. Ela pode estar dentro do prédio
+    >>Mate |cRXP_ENEMY_Nissa Agamand|r. Saque-a para pegar |cRXP_LOOT_Restos Mortais de Nissa|r. Ela pode estar dentro do prédio
     .complete 354,2 --Nissa's Remains (1)
     .mob Nissa Agamand
     .isOnQuest 354
@@ -4495,11 +4495,11 @@ step
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target +Coleman Farthing
     .goto Tirisfal Glades,61.72,52.29
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target +Gretchen Dedmar
     .goto Tirisfal Glades,61.89,52.73
     .isQuestComplete 375
@@ -4510,11 +4510,11 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Coleman|r e |cRXP_FRIENDLY_Gretchen|r na estalagem
     >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_está no segundo andar|r
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target +Coleman Farthing
     .goto Tirisfal Glades,61.72,52.29
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target +Gretchen Dedmar
     .goto Tirisfal Glades,61.89,52.73
     .isQuestComplete 375
@@ -4527,7 +4527,7 @@ step
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target +Coleman Farthing
     .goto Tirisfal Glades,61.72,52.29
@@ -4537,7 +4537,7 @@ step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Coleman|r na estalagem
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .goto Tirisfal Glades,61.72,52.29
     .target Coleman Farthing
@@ -4551,11 +4551,11 @@ step
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target +Coleman Farthing
     .goto Tirisfal Glades,61.72,52.29
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target +Gretchen Dedmar
     .goto Tirisfal Glades,61.89,52.73
     .isQuestComplete 375
@@ -4565,11 +4565,11 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Coleman|r e |cRXP_FRIENDLY_Gretchen|r na estalagem
     >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_está no segundo andar|r
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target +Coleman Farthing
     .goto Tirisfal Glades,61.72,52.29
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target +Gretchen Dedmar
     .goto Tirisfal Glades,61.89,52.73
     .isQuestComplete 375
@@ -4581,7 +4581,7 @@ step
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .target +Coleman Farthing
     .goto Tirisfal Glades,61.72,52.29
@@ -4590,7 +4590,7 @@ step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Coleman|r na estalagem
     .turnin 354 >>Entregue Mortes na família
-    .turnin 362 >>Vá para Os moinhos assombrados
+    .turnin 362 >>Entregue Os moinhos assombrados
     .accept 355 >>Aceite Fale com Sevren
     .goto Tirisfal Glades,61.72,52.29
     .target Coleman Farthing
@@ -4922,7 +4922,7 @@ step
     #optional
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r acima
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Priest

@@ -31,7 +31,7 @@ step
     .goto Mulgore,31.59,48.19,40,0
     .goto Mulgore,33.10,47.69,40,0
     >>Abate |cRXP_ENEMY_Bael'dun Diggers|r e |cRXP_ENEMY_Bael'dun Appraisers|r. Saque-os para o |cRXP_LOOT_Artifact Storage Chave|r
-    >>|cRXP_WARN_Tenha cuidado pois |cRXP_ENEMY_Bael'dun Appraisers|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(Lançamento à distância: Curam a si mesmos ou um inimigo próximo abaixo de 50% dos pontos de vida por cerca de 75 pontos de vida)|r
+    >>|cRXP_WARN_Cuidado, pois |cRXP_ENEMY_Avaliadores de Bael'Dun|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(à distância: restaura cerca de 75 de vida deles ou de um inimigo próximo com menos de 50% de vida)|r
     .collect 206975,1 --Artifact Storage Key (1)
     .mob Bael'dun Digger
     .mob Bael'dun Appraiser
@@ -2466,7 +2466,7 @@ step
 step
     .train 410100,1
     #completewith next
-    .zone Hillsbrad Foothills >>Voe para |cFFfa9602Contraforte de Eira dos Montes|r
+    .zone Hillsbrad Foothills >>Vá para |cFFfa9602Contraforte de Eira dos Montes|r
 step
     .train 410100,1
     .goto Alterac Mountains,80.499,66.923
@@ -2543,7 +2543,7 @@ step
 step
     .train 410100,1
     #completewith next
-    .zone Hillsbrad Foothills >>Voe para |cFFfa9602Contraforte de Eira dos Montes|r
+    .zone Hillsbrad Foothills >>Vá para |cFFfa9602Contraforte de Eira dos Montes|r
 step
     .train 410100,1
     .goto Alterac Mountains,80.499,66.923
@@ -2592,7 +2592,7 @@ step
 step
     .train 410100,1
     #completewith next
-    .zone Hillsbrad Foothills >>Voe para |cFFfa9602Contraforte de Eira dos Montes|r
+    .zone Hillsbrad Foothills >>Vá para |cFFfa9602Contraforte de Eira dos Montes|r
 step
     .train 410100,1
     .goto Alterac Mountains,80.499,66.923

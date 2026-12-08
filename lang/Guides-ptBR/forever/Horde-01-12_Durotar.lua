@@ -1160,6 +1160,8 @@ step << !Rogue !Warrior
     .train 7411 >> Aprenda |T136244:0|t[Encantamento]
     .target Pa'zula
 step << !Rogue !Warrior
+    #optional
+step << !Rogue !Warrior
     .goto 1411/1,-4960.000,-791.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Pa'zula|r
     .accept 96873 >>Aceite Uma dor no pescoço
@@ -1588,7 +1590,7 @@ step
     .mob +Ridgeshade Creeper
 step
     .goto 1411/1,-4565.700,-192.300
-    >>Mate |cRXP_ENEMY_Ukorsbane|r (elite). Pegue dele |T133628:0|t[|cRXP_LOOT_Mochila Perdida de Ukor|r]
+    .use 275722 >>Mate |cRXP_ENEMY_Ukorsbane|r (élite). Saqueie-o para obter |T133628:0|t[|cRXP_LOOT_Ukor's Perdida Pack|r]. Usar-o para aceitar a missão
     >>|cRXP_WARN_Isso é difícil! Forme um grupo se possível. Pule esta etapa se não conseguir matá-la|r
     .collect 275722,1,96876 --Ukor's Lost Pack (x1)
     .accept 96876 >>Aceite Mochila Perdida de Ukor
@@ -2534,7 +2536,7 @@ step
     .vendor >> Venda os lixos e repare seu equipamento
     .target Trayexir
     .isOnQuest 808
-step
+step << !Rogue !Warrior
     .goto 1411/1,-4960.100,-791.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Pa'zula|r
     .turnin 96873 >>Entregue Uma dor no pescoço
@@ -2764,11 +2766,6 @@ step << Hunter
     .accept 840 >>Aceite Recruta da Horda
     .target Takrin Pathseeker
     .xp <10,1
-step << Hunter/Shaman
-    .goto 1411/1,-4241.94,742.37
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Misha|r
-    .accept 816 >>Aceite Em memória
-    .target Misha Tor'kren
 step << Warrior
     .goto 1411/1,-4827.27,311.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tarshaw Zigatriz|r
@@ -2833,6 +2830,11 @@ step << !Hunter
     .mob +Razormane Dustrunner
     .complete 837,4 --Razormane Battleguard (4)
     .mob +Razormane Battleguard
+step << Hunter/Shaman
+    .goto 1411/1,-4241.94,742.37
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Misha|r
+    .accept 816 >>Aceite Em memória
+    .target Misha Tor'kren
 step
     #completewith next
     .goto 1411/1,-4414.31,999.70,50 >> Vá até Rezlak
@@ -3244,7 +3246,7 @@ step << Shaman
     .turnin 1524 >>Entregue Clamor do Fogo
     .accept 1525 >>Aceite Clamor do Fogo
     .target Telf Joolam
-step << skip --Shaman
+step << Shaman
     #completewith MargozTurnIn
     .deathskip >> Morra e reviva no |cRXP_FRIENDLY_Anjo da Cura|r
 step << Hunter
@@ -3325,7 +3327,7 @@ step
     .mob +Dustwind Storm Witch
     .collect 277661,1,97281 --Dull Storm Orb (x1)
     .accept 97281 >>Aceite Uma tempestade se formando
-step << skip
+step
     #softcore
     #completewith SecuringLinesTurnIn
     .deathskip >> Morra e reviva no |cRXP_FRIENDLY_Anjo da Cura|r
@@ -3379,7 +3381,7 @@ step
     .complete 97282,1 --|5/5 Charged Thunder Lizard Organ
     .mob Lightning Hide
     .mob Charged Thunder Lizard Organ
-step << skip
+step
     #softcore
     #completewith next
     .deathskip >> Morra e reviva no |cRXP_FRIENDLY_Anjo da Cura|r
@@ -3687,33 +3689,33 @@ step
     .accept 809 >>Aceite Ak'Zeloth
     .target Neeru Fireblade
     .isQuestTurnedIn 827
-step << skip --!Shaman !Hunter
+step << !Shaman !Hunter
     #softcore
     #completewith ZeptoUC1
     .goto 1454/1,-4424.40,1817.58
     .subzone 2437 >> Entre nas Cavernas Ígneas
-step << skip --!Shaman !Hunter
+step << !Shaman !Hunter
     #softcore
     #completewith ZeptoUC1
     .goto 1411/1,-4450.27,1188.64
     .deathskip >> Morra e ressuscite no |cRXP_FRIENDLY_Anjo da Cura|r
 step << !Shaman !Hunter
-    --#hardcore
+    #hardcore
     #completewith ZeptoUC1
     .zone Durotar >> Saia de Orgrimmar
     .zoneskip Durotar
-step << skip --Shaman/Hunter
+step << Shaman/Hunter
     #softcore
     #completewith FoundtheCure
     .goto 1454/1,-4424.40,1817.58
     .subzone 2437 >> Entre nas Cavernas Ígneas
-step << skip --Shaman/Hunter
+step << Shaman/Hunter
     #softcore
     #completewith FoundtheCure
     .goto 1411/1,-4450.27,1188.64
     .deathskip >> Morra e ressuscite no |cRXP_FRIENDLY_Anjo da Cura|r
 step << Shaman/Hunter
-    --#hardcore
+    #hardcore
     #completewith FoundtheCure
     .zone Durotar >> Saia de Orgrimmar
     .zoneskip Durotar
@@ -3996,7 +3998,6 @@ step
     .target Hadric Harlson
     .isQuestComplete 96897
     .isQuestComplete 96898
-    .dungeon !ROL
 step
     #optional
     .goto 1420/0,54.500,1996.400
@@ -4004,7 +4005,6 @@ step
     .turnin 96897 >>Entregue A Seita dos malditos
     .target Hadric Harlson
     .isQuestComplete 96897
-    .dungeon !ROL
 step
     #optional
     .goto 1420/0,54.500,1996.400
@@ -4020,7 +4020,6 @@ step
     .turnin 356 >>Entregue Patrulha da retaguarda
     .target Deathguard Linnea
     .isQuestComplete 356
-    .dungeon !ROL
 step
     #label LinneaTurnin
     .goto 1420/0,73.800,2022.300

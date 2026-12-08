@@ -1003,7 +1003,7 @@ step
     >>|cRXP_WARN_Use a|r |T237388:0|t[|cRXP_LOOT_Desenho Primitivo|r] |cRXP_WARN_para iniciar a missão|r
     >>|cRXP_WARN_Suas localizações estão marcadas no seu mapa|r
     .collect 211269,1,78823,1 --Primitive Drawing
-    .accept 78823 >> Aceite Terror dos céus do deserto
+    .accept 78823 >> Aceite Terror dos Céus do Deserto
     .mob Dustbelcher Ogre
     .mob Dustbelcher Brute
     .mob Dustbelcher Mauler
@@ -1022,8 +1022,8 @@ step
 step
     .goto Stranglethorn Vale,35.658,10.808
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rosarães Guima|r
-    .turnin 78823 >> Entregue Terror dos céus do deserto
-    .accept 78830 >> Aceite Terror dos céus do deserto
+    .turnin 78823 >> Entregue Terror dos Céus do Deserto
+    .accept 78830 >> Aceite Terror dos Céus do Deserto
     .target Hemet Nesingwary
     .train 410114,1
 step
@@ -1062,7 +1062,7 @@ step
 step
     .goto Stranglethorn Vale,35.658,10.808
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rosarães Guima|r
-    .turnin 78830 >> Entregue Terror dos céus do deserto
+    .turnin 78830 >> Entregue Terror dos Céus do Deserto
     .target Hemet Nesingwary
     .train 410114,1
 step

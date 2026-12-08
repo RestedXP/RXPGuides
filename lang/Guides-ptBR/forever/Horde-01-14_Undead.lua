@@ -3425,12 +3425,12 @@ step
     .turnin 435 >>Entregue Uma escolta para Orlando
     .accept 449 >>Aceite Relatório dos Sicários
     .target Rane Yorick
-step << skip
+step
     #softcore
     #completewith ProveyourWorth
     .deathskip >> Morra e reviva no |cRXP_FRIENDLY_Anjo da Cura|r
 step
-    --#hardcore
+    #hardcore
     #completewith next
     .goto 1421/0,1359.66,864.19,50,0
     .goto 1421/0,1359.66,741.27,50,0
@@ -3657,7 +3657,7 @@ step
     .mob Giant Grizzled Bear
     .unitscan Old VIcejaw
     .unitscan Son of Arugal
-step << skip
+step
     #softcore
     #completewith ArugalTurnin
     .deathskip >> Morra e reviva no |cRXP_FRIENDLY_Anjo da Cura|r

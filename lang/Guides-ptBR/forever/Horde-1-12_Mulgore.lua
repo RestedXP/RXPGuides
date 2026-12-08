@@ -1226,7 +1226,7 @@ step
 step
     .goto 1412/1,-285.000,-2263.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Pyall Passo Tranquilo|r
-    .train 2550 >>Treine Culinária
+    .train 2550 >>Aprenda Culinária
     .turnin 96661 >>Entregue Introdução ao Acampamento: Cozinha
     .target Pyall Silentstride
 step

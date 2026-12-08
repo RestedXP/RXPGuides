@@ -298,14 +298,14 @@ step << Shaman
     #season 2
     .goto Mulgore,45.01,75.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Meela|r
-    .turnin 3093 >>Entregue Bilhete Inscrito em Runas
+    .turnin 3093 >>Entregue Bilhete inscrito em runas
     .train 8042 >>Aprenda |T136026:0|t[Choque Terreno]
     .target Meela Dawnstrider
 step << Shaman
     #season 0
     .goto Mulgore,45.01,75.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Meela|r
-    .turnin 3093 >>Entregue Bilhete Inscrito em Runas
+    .turnin 3093 >>Entregue Bilhete inscrito em runas
     .train 8042 >>Aprenda |T136026:0|t[Choque Terreno]
     .target Meela Dawnstrider
 step
@@ -1236,7 +1236,7 @@ step
     .goto Mulgore,31.27,49.87
     >>Mate |cRXP_ENEMY_Escavadores de Bael'Dun|r e |cRXP_ENEMY_Avaliadores de Bael'Dun|r. Pegue suas |cRXP_LOOT_Picaretas do Prospector|r
     .use 4702 >> |cRXP_WARN_Quebre as|r |T134707:0|t[Picaretas] |cRXP_WARN_na forja|r
-    >>|cRXP_WARN_Tenha cuidado pois |cRXP_ENEMY_Bael'dun Appraisers|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(Lançamento à distância: Curam a si mesmos ou um inimigo próximo abaixo de 50% dos pontos de vida por cerca de 75 pontos de vida)|r
+    >>|cRXP_WARN_Cuidado, pois |cRXP_ENEMY_Avaliadores de Bael'Dun|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(à distância: restaura cerca de 75 de vida deles ou de um inimigo próximo com menos de 50% de vida)|r
     .complete 746,1 --Broken Tools (5)
     .mob Bael'dun Digger
     .mob Bael'dun Appraiser
@@ -1253,7 +1253,7 @@ step << Shaman
     .goto Mulgore,31.59,48.19,40,0
     .goto Mulgore,33.10,47.69,40,0
     >>Abate |cRXP_ENEMY_Bael'dun Diggers|r e |cRXP_ENEMY_Bael'dun Appraisers|r. Saque-os para o |cRXP_LOOT_Artifact Storage Chave|r
-    >>|cRXP_WARN_Tenha cuidado pois |cRXP_ENEMY_Bael'dun Appraisers|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(Lançamento à distância: Curam a si mesmos ou um inimigo próximo abaixo de 50% dos pontos de vida por cerca de 75 pontos de vida)|r
+    >>|cRXP_WARN_Cuidado, pois |cRXP_ENEMY_Avaliadores de Bael'Dun|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(à distância: restaura cerca de 75 de vida deles ou de um inimigo próximo com menos de 50% de vida)|r
     .collect 206975,1 --Artifact Storage Key (1)
     .mob Bael'dun Digger
     .mob Bael'dun Appraiser
@@ -1803,7 +1803,7 @@ step << Shaman
 step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
-    .accept 6061 >>Aceite Domando a Fera
+    .accept 6061 >>Aceite Domando a fera
     .trainer >> Treine suas magias de classe
     .target Yaw Sharpmane
 step << Druid
@@ -1831,7 +1831,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6061 >>Entregue Domando a fera
-    .accept 6087 >>Aceite Domando a Fera
+    .accept 6087 >>Aceite Domando a fera
     .target Yaw Sharpmane
 step << Hunter
     #loop
@@ -1847,7 +1847,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6087 >>Entregue Domando a fera
-    .accept 6088 >>Aceite Domando a Fera
+    .accept 6088 >>Aceite Domando a fera
     .target Yaw Sharpmane
 step << Hunter
     #loop
@@ -1863,7 +1863,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6088 >>Entregue Domando a fera
-    .accept 6089 >>Aceite Treinamento da Fera - Missão
+    .accept 6089 >>Aceite Treinando a fera
     .target Yaw Sharpmane
 step
     .goto Mulgore,47.63,61.49
@@ -2031,7 +2031,7 @@ step << Druid
     .goto Thunder Bluff,76.7,27.3
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Turak Runa Totem|r
     .turnin 5932 >>Entregue De volta ao Penhasco do Trovão
-    .accept 6002 >>Aceite Corpo e Coração
+    .accept 6002 >>Aceite Corpo e coração
     .target Turak Runetotem
 step << Druid
     #completewith next
@@ -2204,7 +2204,7 @@ step << Hunter
     .target Hesuwa Thunderhorn
 step << Hunter
     #completewith CauldronStirrer
-    +|cRXP_WARN_Arrastar|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_Nas suas barras de ação. Ensine habilidades para seu mascote|r
+    +|cRXP_WARN_Arraste|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ações. Ensine habilidades ao seu ajudante|r
 step << Druid
     .goto Thunder Bluff,40.93,62.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ansekhwa|r
@@ -2833,7 +2833,7 @@ step
     .cooldown item,6948,>0
 step
     #completewith next
-    .subzone 378 >> Vá para Camp Taurajo
+    .subzone 378 >> Vá ao Acampamento Taurajo
     .cooldown item,6948,<0,1
 step
     .goto The Barrens,44.45,59.15
@@ -2845,7 +2845,7 @@ step
     #label HidesTurnIn
     .goto The Barrens,51.21,29.05
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jahan Asa de Falcão|r
-    .turnin 6364 >>Entregue Volte para Jahan
+    .turnin 6364 >>Entregue Fale novamente com Jahan
     .target Jahan Hawkwing
 step
     .goto The Barrens,51.44,30.15
@@ -2931,7 +2931,7 @@ step << Warrior
 step << Warrior
     .goto The Barrens,61.4,21.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uzzek|r
-    .turnin 1498 >>Entregue Caminho da Defesa
+    .turnin 1498 >>Entregue Caminho da defesa
     .accept 1502 >>Aceite Thun'grim Olhafogo
     .target Uzzek
 
@@ -3403,14 +3403,14 @@ step << Shaman
     #season 2
     .goto Mulgore,45.01,75.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Meela|r
-    .turnin 3093 >>Entregue Bilhete Inscrito em Runas
+    .turnin 3093 >>Entregue Bilhete inscrito em runas
     .train 8042 >>Aprenda |T136026:0|t[Choque Terreno]
     .target Meela Dawnstrider
 step << Shaman
     #season 0
     .goto Mulgore,45.01,75.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Meela|r
-    .turnin 3093 >>Entregue Bilhete Inscrito em Runas
+    .turnin 3093 >>Entregue Bilhete inscrito em runas
     .train 8042 >>Aprenda |T136026:0|t[Choque Terreno]
     .target Meela Dawnstrider
 step
@@ -4336,7 +4336,7 @@ step << Hunter
     #optional
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
-    .accept 6061 >>Aceite Domando a Fera
+    .accept 6061 >>Aceite Domando a fera
     .trainer >> Treine suas magias de classe
     .target Yaw Sharpmane
     .xp <10,1
@@ -4356,14 +4356,14 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6061 >>Entregue Domando a fera
-    .accept 6087 >>Aceite Domando a Fera
+    .accept 6087 >>Aceite Domando a fera
     .target Yaw Sharpmane
     .isQuestComplete 6061
 step << Hunter
     #optional
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
-    .accept 6087 >>Aceite Domando a Fera
+    .accept 6087 >>Aceite Domando a fera
     .target Yaw Sharpmane
     .isQuestTurnedIn 6061
 step << Hunter
@@ -4383,7 +4383,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6087 >>Entregue Domando a fera
-    .accept 6088 >>Aceite Domando a Fera
+    .accept 6088 >>Aceite Domando a fera
     .target Yaw Sharpmane
     .isQuestTurnedIn 6061
 step << Hunter
@@ -4403,7 +4403,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6088 >>Entregue Domando a fera
-    .accept 6089 >>Aceite Treinamento da Fera - Missão
+    .accept 6089 >>Aceite Treinando a fera
     .target Yaw Sharpmane
     .isQuestTurnedIn 6061
 step
@@ -4446,7 +4446,7 @@ step << Shaman
 step
     .goto Mulgore,31.27,49.87
     >>Mate |cRXP_ENEMY_Escavadores de Bael'Dun|r e |cRXP_ENEMY_Avaliadores de Bael'Dun|r. Pegue suas |cRXP_LOOT_Picaretas do Prospector|r
-    >>|cRXP_WARN_Tenha cuidado pois |cRXP_ENEMY_Bael'dun Appraisers|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(Lançamento à distância: Curam a si mesmos ou um inimigo próximo abaixo de 50% dos pontos de vida por cerca de 75 pontos de vida)|r
+    >>|cRXP_WARN_Cuidado, pois |cRXP_ENEMY_Avaliadores de Bael'Dun|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(à distância: restaura cerca de 75 de vida deles ou de um inimigo próximo com menos de 50% de vida)|r
     .use 4702 >> Arrebente o |T134707:0|t[Picks] na Forja
     .complete 746,1 --Broken Tools (5)
     .mob Bael'dun Digger
@@ -4464,7 +4464,7 @@ step << Shaman
     .goto Mulgore,31.59,48.19,40,0
     .goto Mulgore,33.10,47.69,40,0
     >>Abate |cRXP_ENEMY_Bael'dun Diggers|r e |cRXP_ENEMY_Bael'dun Appraisers|r. Saque-os para o |cRXP_LOOT_Artifact Storage Chave|r
-    >>|cRXP_WARN_Tenha cuidado pois |cRXP_ENEMY_Bael'dun Appraisers|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(Lançamento à distância: Curam a si mesmos ou um inimigo próximo abaixo de 50% dos pontos de vida por cerca de 75 pontos de vida)|r
+    >>|cRXP_WARN_Cuidado, pois |cRXP_ENEMY_Avaliadores de Bael'Dun|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(à distância: restaura cerca de 75 de vida deles ou de um inimigo próximo com menos de 50% de vida)|r
     .collect 206975,1 --Artifact Storage Key (1)
     .mob Bael'dun Digger
     .mob Bael'dun Appraiser
@@ -4656,7 +4656,7 @@ step << Druid
     .goto Thunder Bluff,76.7,27.3
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Turak Runa Totem|r
     .turnin 5932 >>Entregue De volta ao Penhasco do Trovão
-    .accept 6002 >>Aceite Corpo e Coração
+    .accept 6002 >>Aceite Corpo e coração
     .target Turak Runetotem
     .isQuestTurnedIn 5922
 step << Hunter
@@ -4673,7 +4673,7 @@ step << Hunter
     .isQuestTurnedIn 6089
 step << Hunter
     #completewith SacredBurial
-    +|cRXP_WARN_Arrastar|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_Nas suas barras de ação. Ensine habilidades para seu mascote|r
+    +|cRXP_WARN_Arraste|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ações. Ensine habilidades ao seu ajudante|r
     .isQuestTurnedIn 6089
 step << Druid/Hunter/Shaman
     #xprate <2.1
@@ -5022,7 +5022,7 @@ step << Shaman
 step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
-    .accept 6061 >>Aceite Domando a Fera
+    .accept 6061 >>Aceite Domando a fera
     .train 13165 >>Treine suas magias de classe
     .target Yaw Sharpmane
     .isQuestAvailable 6061
@@ -5060,7 +5060,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6061 >>Entregue Domando a fera
-    .accept 6087 >>Aceite Domando a Fera
+    .accept 6087 >>Aceite Domando a fera
     .target Yaw Sharpmane
 step << Hunter
     #loop
@@ -5076,7 +5076,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6087 >>Entregue Domando a fera
-    .accept 6088 >>Aceite Domando a Fera
+    .accept 6088 >>Aceite Domando a fera
     .target Yaw Sharpmane
 step << Hunter
     #loop
@@ -5092,7 +5092,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6088 >>Entregue Domando a fera
-    .accept 6089 >>Aceite Treinamento da Fera - Missão
+    .accept 6089 >>Aceite Treinando a fera
     .target Yaw Sharpmane
 step
     .goto Mulgore,47.63,61.49
@@ -5379,7 +5379,7 @@ step << Druid
     .goto Thunder Bluff,76.7,27.3
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Turak Runa Totem|r
     .turnin 5932 >>Entregue De volta ao Penhasco do Trovão
-    .accept 6002 >>Aceite Corpo e Coração
+    .accept 6002 >>Aceite Corpo e coração
     .target Turak Runetotem
 step << Druid
     #completewith next
@@ -5564,7 +5564,7 @@ step << Hunter
 step << Hunter
     .goto Thunder Bluff,54.08,84.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Hesuwa Chifre Troante|r
-    >>|cRXP_WARN_Arrastar|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_Nas suas barras de ação. Ensine habilidades para seu mascote|r
+    >>|cRXP_WARN_Arraste|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ações. Ensine habilidades ao seu ajudante|r
     .train 24547 >>Treine as magias do seu mascote
     .target Hesuwa Thunderhorn
 step << Warrior
@@ -5888,7 +5888,7 @@ step
     #label HidesTurnIn
     .goto The Barrens,51.21,29.05
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jahan Asa de Falcão|r
-    .turnin 6364 >>Entregue Volte para Jahan
+    .turnin 6364 >>Entregue Fale novamente com Jahan
     .target Jahan Hawkwing
 step
     .goto The Barrens,51.44,30.15
@@ -6026,7 +6026,7 @@ step << Warrior
 step << Warrior
     .goto The Barrens,61.4,21.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uzzek|r
-    .turnin 1498 >>Entregue Caminho da Defesa
+    .turnin 1498 >>Entregue Caminho da defesa
     .accept 1502 >>Aceite Thun'grim Olhafogo
     .target Uzzek
 step

@@ -1789,9 +1789,9 @@ step
     .goto Arathi Highlands,24.132,21.470,7 >> Suba no carrinho e caminhe ao longo da parede
 step
     .goto Arathi Highlands,22.466,24.127
-    >>Clique em |cRXP_PICK_Messenger Bolsa|r pendurada na parede
+    >>Clique em |cRXP_PICK_Mochila do Mensageiro|r pendurada na parede
     .turnin 79975 >> Entregue Punho da Águia
-    .accept 79976 >> Aceite Deve Ser Este o Lugar
+    .accept 79976 >> Aceite Deve Ser Aqui Mesmo
 step
     .goto Arathi Highlands,22.466,24.127
     >>Clique em |cRXP_PICK_Hastily Rolled-Up Satchel|r no chão

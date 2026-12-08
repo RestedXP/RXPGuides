@@ -279,7 +279,7 @@ step << Druid
     .xp 16 >> Farme caranguejos em Cerro Oeste até o nível 16
 step << Dwarf !Paladin/Gnome
     #label end
-    .hs >> Use sua Pedra de Retorno para ir a Thelsamar
+    .hs >> Use a Pedra de Regresso para voltar a Thelsamar
 step << Dwarf !Paladin/Gnome
     #hardcore
     .goto Loch Modan,33.94,50.95
@@ -315,13 +315,13 @@ step << Dwarf Paladin
 step << Dwarf Paladin
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r
-    .turnin 1784 >>Entregue Tomo de Divindade
-    .accept 1785 >>Aceite Tomo de Divindade
+    .turnin 1784 >>Entregue Tomo da Divindade
+    .accept 1785 >>Aceite Tomo da Divindade
     .target Muiredon Battleforge
 step << Dwarf Paladin
     .goto Ironforge,27.63,12.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
-    .turnin 1785 >>Entregue Tomo de Divindade
+    .turnin 1785 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step
     .goto Ironforge,39.553,57.478
@@ -432,13 +432,13 @@ step << NightElf !Druid
     .target Thor
 step << Druid
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     .goto Moonglade,44.1444,45.227
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Silva Fil'naveth|r
     .skipgossip 1
-    .fly Teldrassil >> Voe para a Vila de Rut'theran
+    .fly Teldrassil >> Voe para Vila de Rut’theran
     .target Silva Fil'naveth
 step << Druid
     #completewith next
@@ -453,7 +453,7 @@ step << Druid
     .target Mathrengyl Bearwalker
 step << Druid
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     .goto Moonglade,56.21,30.63
@@ -471,7 +471,7 @@ step << Druid
     .collect 15877,1,29,1 -- Shrine Bauble (1)
 step << Druid
     #completewith next
-    .cast 18960 >> Use Teleporte: Clareira da Lua
+    .cast 18960 >> Lance Teleporte: Clareira da Lua
     >>|cRXP_WARN_Será mais rápido desta forma para que você não precise nadar por mais tempo|r
 step << Druid
     .goto Moonglade,36.026,41.374
@@ -819,7 +819,7 @@ step
     .accept 4725 >> Aceite Tartaruga Marinha Encalhada
 step
     .goto Darkshore,50.81,25.50
-    .use 12350 >>Use o [Tubo de Amostragem Vazio] na base do Rio Fontescarpa
+    .use 12350 >>Use o [Tubo de Amostragem Vazio] na base do **Rio Fontescarpa**
     .complete 4762,1
 step
 #map Darkshore
@@ -1197,7 +1197,7 @@ step
     .goto Darkshore,39.26,43.04,5,0
     .goto Felwood,21.86,18.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com a |cRXP_FRIENDLY_Sentinela Elissa Brisastral|r subindo as escadas
-    .accept 965 >> Aceite The Torre of Althalaxx
+    .accept 965 >> Aceite A Torre de Althalaxx
     .target Sentinel Elissa Starbreeze
 step
     #era/som
@@ -1308,7 +1308,7 @@ step
 	.target Balthule Shadowstrike
     .goto Winterspring,4.82,27.18
     .turnin 965 >> Entregue A Torre de Althalaxx
-    .accept 966 >> Aceite The Torre of Althalaxx
+    .accept 966 >> Aceite A Torre de Althalaxx
 step << !Paladin
     .goto Darkshore,55.27,27.74,40,0
     .goto Darkshore,56.92,27.27,40,0
@@ -1335,7 +1335,7 @@ step
 	.target Balthule Shadowstrike
     .goto Winterspring,4.82,27.18
     .turnin 966 >> Entregue A Torre de Althalaxx
-    .accept 967 >> Aceite The Torre of Althalaxx
+    .accept 967 >> Aceite A Torre de Althalaxx
 step
 .group 3
 #map Darkshore
@@ -1594,7 +1594,7 @@ step << Druid
     .unitscan Sickly Deer
 step << Druid
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     .goto Moonglade,56.2,30.4
@@ -1612,7 +1612,7 @@ step << Druid
     .goto Moonglade,44.1444,45.227
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Silva Fil'naveth|r
     .skipgossip 1
-    .fly Teldrassil >> Voe para a Vila de Rut'theran
+    .fly Teldrassil >> Voe para Vila de Rut’theran
     .target Silva Fil'naveth
     .zoneskip Teldrassil
     .zoneskip Darnassus
@@ -1660,7 +1660,7 @@ RXPGuides.RegisterGuide([[
 
 step << Druid
 	#completewith next
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 step << Druid
     .goto Moonglade,52.53,40.57
@@ -2015,7 +2015,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dinis, o Purificador|r
 	.target Delgren the Purifier
     .goto Ashenvale,26.19,38.69
-    .accept 970 >> Aceite The Torre of Althalaxx
+    .accept 970 >> Aceite A Torre de Althalaxx
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Orendil Folharga|r
 	.target Orendil Broadleaf
@@ -2045,7 +2045,7 @@ step
 	.target Delgren the Purifier
     .goto Ashenvale,26.19,38.69
     .turnin 970 >> Entregue A Torre de Althalaxx
-    .accept 973 >> Aceite The Torre of Althalaxx
+    .accept 973 >> Aceite A Torre de Althalaxx
 step
     .goto Ashenvale,31.89,22.53
     .xp 20 >> Mate inimigos até o nível 20
@@ -2074,7 +2074,7 @@ step
 	.target Delgren the Purifier
     .goto Ashenvale,26.19,38.69
     .turnin 970 >> Entregue A Torre de Althalaxx
-    .accept 973 >> Aceite The Torre of Althalaxx
+    .accept 973 >> Aceite A Torre de Althalaxx
 step
     #completewith next
     .goto Ashenvale,25.49,39.59,25,0
@@ -2092,7 +2092,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shindrell Fogofugaz|r
 	.target Shindrell Swiftfire
     .goto Ashenvale,34.67,48.83
-    .accept 1008 >> Aceite The Zoram Strand
+    .accept 1008 >> Aceite A Praia de Zoram
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Tenysil|r
 	.target Sentinel Thenysil
@@ -2194,7 +2194,7 @@ step
 .dungeon WC
     #label EnterWC
     .goto 1414,52.37,55.20
-    +Entre na Caverna Ululante
+    +Entre nas Cavernas do Lamento
     .zoneskip 1414,1 -- similar to stockades, no subzone for WC
 step
 .dungeon WC

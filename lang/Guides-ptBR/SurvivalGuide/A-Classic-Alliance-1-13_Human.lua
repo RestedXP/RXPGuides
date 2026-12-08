@@ -501,7 +501,7 @@ step << Warrior
     .goto Elwynn Forest,41.087,65.768
     .trainer >> Treine suas magias de classe
 step << Paladin
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .target Brother Wilhelm
     .goto Elwynn Forest,41.096,66.041
     .trainer >> Treine suas magias de classe
@@ -734,7 +734,7 @@ step << Warrior
     .goto Elwynn Forest,41.087,65.768
     .trainer >> Treine suas magias de classe
 step << Paladin
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .target Brother Wilhelm
     .goto Elwynn Forest,41.096,66.041
     .trainer >> Treine suas magias de classe
@@ -1041,7 +1041,7 @@ step << Warrior
     .accept 1638 >> Aceite O Treinamento do Guerreiro
     .trainer >> Treine suas magias de classe
 step << Paladin
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .target Brother Wilhelm
     .goto Elwynn Forest,41.096,66.041
     .trainer >> Treine suas magias de classe
@@ -1080,7 +1080,7 @@ step << Rogue
     .trainer >> Treine suas magias de classe
     >>|cRXP_WARN_Trem|r |T132147:0|t[Empunhar Duas Armas] |cRXP_WARN_e|r |T132307:0|t[Disparada] |cRXP_WARN_como mínimo. Não treine habilidades extras. Economize seu dinheiro|r
     .train 674 >> Aprenda |T132147:0|t[Empunhar Duas Armas]
-    .train 2983 >> Treine |T132307:0|t[Disparada]
+    .train 2983 >> Aprenda |T132307:0|t[Disparada]
 step << Rogue
     #som
     .goto Elwynn Forest,41.7,65.9
@@ -1339,7 +1339,7 @@ step << Rogue
     #era
     .goto StormwindClassic,57.32,62.08,20,0
     .goto StormwindClassic,58.362,61.678
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Túlio Malheiros|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Túlio Malheiros|r
     .vendor >> |cRXP_WARN_Compre uma|r |T135641:0|t[Adaga Equilibrada de Arremesso]|cRXP_WARN_. Equipe-a|r
     .target Thurman Mullby
 step
@@ -1503,7 +1503,7 @@ step << Warlock
     .use 6928
 step << Warlock
     .goto StormwindClassic,25.154,77.406
-    .use 6928 >> Abate o |cRXP_ENEMY_Invocado Emissário do Caos|r
+    .use 6928 >> Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1689,1 --Kill Summoned Voidwalker (x1)
     .mob Summoned Voidwalker
 step << Warlock
@@ -1583,7 +1583,7 @@ step
     .goto StormwindClassic,61.149,11.568,25,0
     .goto StormwindClassic,64.0,8.10
     .zone Ironforge >> Entre no Bonde Subterrâneo. Pegue o bonde até Altaforja
-    >>|cRXP_WARN_Aumente o Nível de seu|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_se necessário enquanto espera o bonde|r
+    >>|cRXP_WARN_Aumente sua perícia em|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_se necessário enquanto espera o Metrô|r
 step
     >>|cRXP_WARN_Suba no Tram quando chegar. Saia no outro lado e procure |cRXP_FRIENDLY_Monty|r na plataforma do meio|r
     >>|cRXP_WARN_Lance|r |T136221:0|t[Evocar Emissário do Caos] |cRXP_WARN_e|r |T135230:0|t[Criar Pedra de Vida] |cRXP_WARN_enquanto aguarda|r << Warlock
@@ -2219,18 +2219,18 @@ step << Priest/Paladin
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .accept 1641 >> Aceite Tomo de Divindade
-    .turnin 1641 >> Entregue Tomo de Divindade
+    .accept 1641 >> Aceite Tomo da Divindade
+    .turnin 1641 >> Entregue Tomo da Divindade
     .target Duthorian Rall
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     .use 6775>>|cRXP_WARN_Use [|cRXP_LOOT_O Tomo da Divindade|r]| para iniciar a missão|r
-    .accept 1642 >>Aceite Tomo de Divindade
+    .accept 1642 >>Aceite Tomo da Divindade
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .turnin 1642 >>Entregue Tomo de Divindade
-    .accept 1643 >>Aceite Tomo de Divindade
+    .turnin 1642 >>Entregue Tomo da Divindade
+    .accept 1643 >>Aceite Tomo da Divindade
     .target Duthorian Rall
 step << Paladin
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Artur, o Fiel|r
@@ -2264,10 +2264,10 @@ step << Warrior
 step << Human Paladin
     .goto StormwindClassic,57.08,61.74
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Stephanie Turner|r
-    .turnin 1643 >> Entregue Tomo de Divindade
+    .turnin 1643 >> Entregue Tomo da Divindade
     .target Stephanie Turner
-    .accept 1644 >> Aceite Tomo de Divindade
-    .turnin 1644 >> Entregue Tomo de Divindade
+    .accept 1644 >> Aceite Tomo da Divindade
+    .turnin 1644 >> Entregue Tomo da Divindade
     --.accept 1780 >> Accept The Tome of Divinity
 step
     .goto StormwindClassic,66.28,62.13
