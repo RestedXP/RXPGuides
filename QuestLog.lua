@@ -1175,7 +1175,7 @@ function addon.GetQuestLog(QL, LT, guide, silent, stopGuide, stopStep)
     local lastQuestAccepted
     if not (guide and addon.stepLogic.SeasonCheck(guide)) then return end
     for _, step in ipairs(guide.steps) do
-        if guide.disabledungeons and addon.stepLogic.DungeonCheck(step,guide) then
+        if not guide.disabledungeons or addon.stepLogic.DungeonCheck(step,guide) then
             local remove = tonumber(step.qremove)
             if remove then
                 QL[remove] = nil
