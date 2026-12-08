@@ -103,7 +103,7 @@ step
     .turnin 96390 >> Rendez la quête Étouffer le mal dans l’œuf
     .target Earthseer Farsen
 step
-    #include RestedXP Guide Forever (A)\15-16 Loch Modan@LochEnter-LochEnd
+    #include RestedXP Guide Forever (A)\14-16 Loch Modan@LochEnter-LochEnd
 step << NightElf Druid
     #completewith next
 	.cast 18960 >> Lancez [Téléportation : Reflet-de-lune]

@@ -103,7 +103,7 @@ step
     .turnin 96390 >> Entregue Nip 'Em in the Migo
     .target Earthseer Farsen
 step
-    #include Guia RestedXP Forever (A)\15-16 Loch Modan@LochEnter-LochEnd
+    #include Guia RestedXP Forever (A)\14-16 Loch Modan@LochEnter-LochEnd
 step << NightElf Druid
     #completewith next
 	.cast 18960 >> Use Teleporte: Clareira da Lua

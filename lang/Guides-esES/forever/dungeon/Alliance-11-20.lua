@@ -103,7 +103,7 @@ step
     .turnin 96390 >> Entrega la misión Párteles el coco
     .target Earthseer Farsen
 step
-    #include RestedXP Guía Forever (A)\15-16 Loch Modan@LochEnter-LochEnd
+    #include RestedXP Guía Forever (A)\14-16 Loch Modan@LochEnter-LochEnd
 step << NightElf Druid
     #completewith next
 	.cast 18960 >> Lanza Teletransporte a: Claro de la Luna
