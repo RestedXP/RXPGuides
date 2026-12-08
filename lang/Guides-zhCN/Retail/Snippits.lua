@@ -12,7 +12,7 @@ RXPGuides.RegisterGuide([[
 #internal
 
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_雷纳多·加林纳|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_雷纳多·加林纳|r 对话
     .goto 84,63.79,73.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷纳多·加林纳|r对话
     .accept 332 >>接受任务 酒店的广告
@@ -24,20 +24,20 @@ step
     .accept 333 >>接受任务 哈兰需要供货
     .target Harlan Bagley
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_雷玛·施涅德|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_雷玛·施涅德|r 对话
     .goto 84,58.10,67.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷玛·斯涅德|r 对话
     .turnin 333 >>交任务 哈兰需要供货
     .target Rema Schneider
     .accept 334 >>接受任务 萨尔曼的针线包
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_苏泽塔·加林纳|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_苏泽塔·加林纳|r 对话
     .goto 84,60.26,76.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_苏泽塔·加林纳|r 对话
     .turnin 332 >>交任务 酒店的广告
     .target Suzetta Gallina
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_萨尔曼·斯涅德|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_萨尔曼·斯涅德|r 对话
     .goto 84,52.58,83.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_萨尔曼·斯涅德|r 对话
     .turnin 334 >>交任务 萨尔曼的针线包
@@ -49,7 +49,7 @@ RXPGuides.RegisterGuide([[
 #retail
 #version 4
 #group RestedXP 快速升级
-#name a) Housing Tutorial 联盟
+#name a) 联盟家宅系统教程
 #internal
 
 step
@@ -57,7 +57,7 @@ step
     .accept 91863 >>接受任务 我的第一个家
     .macro House Teleport, 975747 >>房屋传送
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_莱莎贝尔·晨瓣|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_莱莎贝尔·晨瓣|r 对话
     .goto 2352,53.13,40.05
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莱莎贝尔·晨瓣|r 对话。
     .complete 91863,1 --1/1 Greet the steward
@@ -94,20 +94,20 @@ step
     #title |cFFFCDC00跟随箭头|r
     .complete 94210,2 --1/1 Visit merchants selling flora decor
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_Altariath|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_阿莱利|r 对话
     .goto 2351,53.69,57.37
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Altariath|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_阿莱利|r 对话。
     .complete 94210,4 --1/1 Ask the Last Architect about other decor sources
     .skipgossipid 137162
     .target Altariath
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_"滔天巨浪"壬恩|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_“滔天巨浪”壬恩|r 对话
     .goto 2351,39.84,72.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_"滔天巨浪"壬恩|r 对话。
     .complete 94210,5 --1/1 Visit the smugglers
     .target "High Tides" Ren
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_"滔天巨浪"壬恩|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_“滔天巨浪”壬恩|r 对话
     .goto 2351,39.84,72.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_"滔天巨浪"壬恩|r 对话。
     .complete 94210,6 --1/1 Buy Sethraliss Priest's Pillow
@@ -119,14 +119,14 @@ step
     .complete 94210,7 --1/1 Add Sethraliss Priest's Pillow to House Chest
     .use 244778
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_托丘·云革|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_托丘·云革|r 对话
     .goto 2351,55.30,57.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_托丘·云革|r 对话。
     .turnin 94210 >>交任务 装点新家
     .target Tocho Cloudhide
     .accept 94379 >>接受任务 旧屋换新颜
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_萝萨|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_萝萨|r 对话
     .goto 2351,53.52,56.58
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萝萨|r 对话。
     .complete 94379,1 --1/1 Visit the general contractor
@@ -137,7 +137,7 @@ RXPGuides.RegisterGuide([[
 #retail
 #version 4
 #group RestedXP 快速升级
-#name a) Housing Tutorial 部落
+#name a) 部落家宅系统教程
 #internal
 
 << Horde
@@ -147,7 +147,7 @@ step
     .accept 91863 >>接受任务 我的第一个家
     .macro House Teleport, 975747 >>房屋传送
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_托丘·云革|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_托丘·云革|r 对话
     .goto 2351,55.30,57.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_托丘·云革|r 对话。
     .complete 91863,1 --1/1 Greet the steward
@@ -158,7 +158,7 @@ step
     >>购买1座可用的房屋
     .complete 91863,4 --1/1 Acquire a house
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_托丘·云革|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_托丘·云革|r 对话
     .goto 2351,56.84,62.72
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_在你旁边的|r |cRXP_WARN_托丘·云革|r 对话。
     .turnin 91863 >>交任务 我的第一个家
@@ -185,20 +185,20 @@ step
     #title |cFFFCDC00跟随箭头|r
     .complete 94210,2 --1/1 Visit merchants selling flora decor
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_Altariath|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_阿莱利|r 对话
     .goto 2351,53.69,57.37
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Altariath|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_阿莱利|r 对话。
     .complete 94210,4 --1/1 Ask the Last Architect about other decor sources
     .skipgossipid 137162
     .target Altariath
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_"滔天巨浪"壬恩|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_“滔天巨浪”壬恩|r 对话
     .goto 2351,39.84,72.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_"滔天巨浪"壬恩|r 对话。
     .complete 94210,5 --1/1 Visit the smugglers
     .target "High Tides" Ren
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_"滔天巨浪"壬恩|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_“滔天巨浪”壬恩|r 对话
     .goto 2351,39.84,72.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_"滔天巨浪"壬恩|r 对话。
     .complete 94210,6 --1/1 Buy Sethraliss Priest's Pillow
@@ -210,14 +210,14 @@ step
     .complete 94210,7 --1/1 Add Sethraliss Priest's Pillow to House Chest
     .use 244778
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_托丘·云革|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_托丘·云革|r 对话
     .goto 2351,55.30,57.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_托丘·云革|r 对话。
     .turnin 94210 >>交任务 装点新家
     .target Tocho Cloudhide
     .accept 94379 >>接受任务 旧屋换新颜
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_萝萨|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_萝萨|r 对话
     .goto 2351,53.52,56.58
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萝萨|r 对话。
     .complete 94379,1 --1/1 Visit the general contractor
@@ -238,7 +238,7 @@ step << Alliance
     .train 2259 >>学习 |T4620669:0|t[炼金术]
     .dmf
 step << Alliance
-    #arrowtext 使用 [采矿]
+    #arrowtext 使用[采矿]
     #completewith ProfessionsDmf1
     .goto 37,41.95,67.16
     >>使用"活动物品框架"中的宏来遗忘|T4620679:0|t[采矿]
@@ -247,7 +247,7 @@ step << Alliance
     .subzoneskip 37,1
     .isOnQuest 7905 --The Darkmoon Faire
 step << Alliance
-    #arrowtext 与\ |cRXP_FRIENDLY_莱恩·法尔娜|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_莱恩·法尔娜|r 对话
     #requires ProfessionsDmf1
     .goto 37,41.95,67.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莱恩·法尔娜|r 对话。
@@ -266,7 +266,7 @@ step << Alliance
     .train 45357 >>学习 |T4620676:0|t[铭文]
     .dmf
 step << Alliance
-    #arrowtext 使用 [草药学]
+    #arrowtext 使用[草药学]
     #completewith ProfessionsDmf2
     .goto 37,41.95,67.16
     >>使用"活动物品框架"中的宏来遗忘 |T4620675:0|t[草药学]。
@@ -275,7 +275,7 @@ step << Alliance
     .isOnQuest 7905 --The Darkmoon Faire
     .train 2366,3
 step << Alliance
-    #arrowtext 与\ |cRXP_FRIENDLY_莱恩·法尔娜|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_莱恩·法尔娜|r 对话
     #requires ProfessionsDmf2
     .goto 37,41.95,67.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莱恩·法尔娜|r 对话。
@@ -288,7 +288,7 @@ step << Alliance
     .isOnQuest 7905 --The Darkmoon Faire
     .dmf
 step << Alliance
-    #arrowtext 与\ |cRXP_FRIENDLY_萨瑞恩·博丁|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_萨瑞恩·博丁|r 对话
     .goto 37,41.89,67.10
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_萨瑞恩·博丁|r 对话。
     .collect 2604,1 --Red Dye (1)
@@ -306,7 +306,7 @@ step << Alliance
     .isOnQuest 7905 --The Darkmoon Faire
     .dmf
 step << Alliance
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .goto 37,41.78,69.55
     .zone 407 >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .subzoneskip 37,1
@@ -321,7 +321,7 @@ step << Alliance
 --    .isOnQuest 7905
 --     .dmf
 step
-    #arrowtext 与\ |cRXP_FRIENDLY_狄珂|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_狄珂|r 对话
     .goto 407,52.78,28.82,20,0
     .goto 407,52.99,38.99,20,0
     .goto 407,53.37,45.81,20,0
@@ -478,7 +478,7 @@ step
 --     .buy 171364
 -- --currencency command
 step
-    #arrowtext 与 |cRXP_FRIENDLY_吉瓦斯·格里加特|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_吉瓦斯·格里加特|r 对话
     -- #requires DarkmoonTopHat1
     .goto 407,47.76,64.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_吉瓦斯·格里加特|r 对话
@@ -487,7 +487,7 @@ step
     .zoneskip 407,1
     .dmf
 step
-    #arrowtext 与 |cRXP_FRIENDLY_斯塔姆·雷角|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_斯塔姆·雷角|r 对话
     .goto 407,52.89,67.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_斯塔姆·雷角|r对话。
     .accept 29509 >>接受任务 让青蛙肉更松脆
@@ -497,7 +497,7 @@ step
     .zoneskip 407,1
     .dmf
 step
-    #arrowtext 使用 [Plump Frogs]
+    #arrowtext 使用[Plump Frogs]
     .goto 407,52.88,67.96
     >>使用 |T133642:0|t[一袋肥美的青蛙]。
     .collect 72056,5,29509,1,-1 --Plump Frogs (5)
@@ -518,7 +518,7 @@ step
     .zoneskip 407,1
     .dmf
 step
-    #arrowtext 与 |cRXP_FRIENDLY_斯塔姆·雷角|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_斯塔姆·雷角|r 对话
     .goto 407,52.88,67.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_斯塔姆·雷角|r对话。
     .turnin 29509 >>交任务 让青蛙肉更松脆
@@ -527,7 +527,7 @@ step
     .zoneskip 407,1
     .dmf
 step
-    #arrowtext 与 |cRXP_FRIENDLY_塞兰妮亚|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_塞兰妮亚|r 对话
     .goto 407,50.54,69.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_塞兰妮亚|r对话。
     .accept 29506 >>接受任务 调制饮料
@@ -538,7 +538,7 @@ step
     .dmf
     .train 2259,3
 step
-    #arrowtext 使用 [Cocktail Shaker]
+    #arrowtext 使用[调酒器]
     .goto 407,50.54,69.56
     >>使用 |T132793:0|t[调酒器]。
     .collect 1645,5,29506,1,-1 --Moonberry Juice (5)
@@ -550,7 +550,7 @@ step
     .dmf
     .isOnQuest 29506 --A Fizzy Fusion
 step
-    #arrowtext 与 |cRXP_FRIENDLY_塞兰妮亚|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_塞兰妮亚|r 对话
     .goto 407,50.53,69.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_塞兰妮亚|r对话。
     .turnin 29506 >>交任务 调制饮料
@@ -559,7 +559,7 @@ step
     .dmf
     .isOnQuest 29506 --A Fizzy Fusion
 step
-    #arrowtext 与 |cRXP_FRIENDLY_塞格|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_塞格|r 对话
     .goto 407,53.23,75.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞格|r对话 [|cRXP_WARN_1|r]。
     .turnin 29445 >>交任务 奇异的魔典
@@ -568,7 +568,7 @@ step
     .isOnQuest 29445 --An Intriguing Grimoire
     .dmf
 step
-    #arrowtext 与 |cRXP_FRIENDLY_塞格|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_塞格|r 对话
     .goto 407,53.23,75.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞格|r对话 [|cRXP_WARN_2|r]。
     .accept 29515 >>接受任务 书写未来
@@ -577,7 +577,7 @@ step
     .dmf
     .train 45357,3
 step
-    #arrowtext 与 |cRXP_FRIENDLY_塞格|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_塞格|r 对话
     .goto 407,53.23,75.82
     .aura 23768 >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞格|r对话 [|cRXP_WARN_3|r]。
     .skipgossipid 31569
@@ -586,7 +586,7 @@ step
     .zoneskip 407,1
     .dmf
 step
-    #arrowtext 使用 [Bundle of Exotic Herbs]
+    #arrowtext 使用[Bundle of Exotic Herbs]
     .goto 407,53.23,75.82
     >>使用 |T413571:0|t[一包奇异的草药]。
     .collect 71972,1,29515,1
@@ -595,7 +595,7 @@ step
     .dmf
     .isOnQuest 29515 --Writing the Future
 step
-    #arrowtext 使用 [Prophetic Ink]
+    #arrowtext 使用[预言墨水]
     .goto 407,53.23,75.82
     >>使用 |T237061:0|t[预言墨水]。
     .collect 39354,5,29515,1,-1 --Light Parchment
@@ -605,7 +605,7 @@ step
     .dmf
     .isOnQuest 29515 --Writing the Future
 step
-    #arrowtext 与 |cRXP_FRIENDLY_塞格|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_塞格|r 对话
     .goto 407,53.23,75.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞格|r对话。
     .turnin 29515 >>交任务 书写未来
@@ -613,7 +613,7 @@ step
     .zoneskip 407,1
     .dmf
 step
-    #arrowtext 与 |cRXP_FRIENDLY_亚布·尼比盖尔|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_亚布·尼比盖尔|r 对话
     .goto 407,51.11,82.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_亚布·尼比盖尔|r 对话。
     .turnin 29444 >>交任务 古怪的蛋
@@ -690,29 +690,29 @@ step << Alliance
     #completewith The Legion Returns
     .goto 84,56.257,17.311,812 >>离开法师塔
 step << Alliance
-    #arrowtext 点击 |cRXP_PICK_Hero's Call 游戏盘|r
+    #arrowtext 点击 |cRXP_PICK_英雄的号召布告栏|r
     #requires The Legion Returns
     .goto 84,62.21,29.84
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_英雄的召唤公告牌|r
     .accept 40519 >>接受任务 军团再临：军团回归
     .choose 1851120
 step << Alliance
-    #arrowtext 点击 |cRXP_PICK_Hero's Call 游戏盘|r
+    #arrowtext 点击 |cRXP_PICK_英雄的号召布告栏|r
     .goto 84,62.21,29.84
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_英雄的召唤公告牌|r
     .accept 62567 >>接受任务 招募冒险者：克罗米的召唤
     .choose 1668214
 step << Alliance
-    #arrowtext 与 |cRXP_FRIENDLY_克罗米|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_克罗米|r 对话
     .goto 84,56.26,17.32
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_克罗米|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_克罗米|r 对话。
     .turnin 62567 >>交任务 招募冒险者：克罗米的召唤
     .target 克罗米
 step << Alliance
-    #arrowtext 与 |cRXP_FRIENDLY_克罗米|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_克罗米|r 对话
     .isQuestAvailable 70122 --Explorers in Peril
     .goto 84,56.257,17.311
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_克罗米|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_克罗米|r 对话。
     -- .complete 53500,1 --Talk to Chromie (1)
     -- .accept 65436 >>Accept The Dragon Isles Await
     .cast 452213 >>进入克罗米时间
@@ -758,11 +758,11 @@ RXPGuides.RegisterGuide([[
 #internal
 
 step
-    #arrowtext 与 |cRXP_FRIENDLY_克罗米|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_克罗米|r 对话
     #label ChromieTime1
     .isQuestAvailable 70122 --Explorers in Peril
     .goto 84,56.257,17.311
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_克罗米|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_克罗米|r 对话。
     -- .complete 53500,1 --Talk to Chromie (1)
     -- .accept 65436 >>Accept The Dragon Isles Await
     .cast 452213 >>进入克罗米时间
@@ -780,7 +780,7 @@ step
     .skipgossipid 51902
     .target 克罗米
 step
-    #arrowtext 点击 |cRXP_PICK_Hero's Call 游戏盘|r
+    #arrowtext 点击 |cRXP_PICK_英雄的号召布告栏|r
     #label CallBoardStart
     .goto 84,62.21,29.84
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_英雄的召唤公告牌|r
@@ -1084,12 +1084,12 @@ step
     .timer 5,RP
     .target Moratari
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .goto 627,72.41,41.40
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .complete 90754,1 --1/1 Take Moratari's portal
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_安德斯塔兹领主|r 对话，并选择一个坐骑。
     *|cRXP_WARN_你仍然可以在其余时间获得其他坐骑|r。
@@ -1110,14 +1110,14 @@ step
     .use 194549
     .use 194705
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .complete 90754,4 --1/1 Speak to Lord Andestrasz about Skyriding
     .target 安德斯塔兹领主
     .skipgossipid 120916
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .turnin 90754 >>交任务 驭空术
@@ -1156,14 +1156,14 @@ step
     >>降落在山丘上
     .complete 80013,3 --1/1 Land in the target area
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_塞罗尔穆|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_塞罗尔穆|r 对话
     .goto 371,66.75,33.37
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_塞罗尔穆|r 对话
     .turnin 80013 >>交任务 驭滑翔术
     .timer 3,RP
     .target 塞洛姆
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .accept 80015 >>接受任务 驭龙俯冲术
@@ -1209,14 +1209,14 @@ step
     >>跟随箭头
     .complete 80015,3 --1/1 Land in the Target Area
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_塞罗尔穆|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_塞罗尔穆|r 对话
     .goto 371,66.25,49.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_塞罗尔穆|r 对话
     .turnin 80015 >>交任务 驭龙俯冲术
     .timer 3,RP
     .target 塞洛姆
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .goto 371,65.27,37.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .accept 80016 >>接受任务 极品飞龙
@@ -1256,14 +1256,14 @@ step
     >>跟随箭头。
     .complete 80016,3 --1/1 Land in the Target Area
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_塞罗尔穆|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_塞罗尔穆|r 对话
     .goto 371,64.98,24.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_塞罗尔穆|r 对话
     .turnin 80016 >>交任务 极品飞龙
     .timer 3,RP
     .target 塞洛姆
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_安德斯塔兹领主|r 对话
     .accept 80017 >>接受任务 极品腾龙
@@ -1334,7 +1334,7 @@ step
     .turnin 90755 >>交任务 光阴似箭
     .target Moratari
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     #completewith TimeFliesA
     .goto 371,65.13,37.09
     .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_通往达拉然的传送门|r
@@ -2059,7 +2059,7 @@ step
     .isInScenario 1026
     .scenario 2158,1 --Karazhan Catacombs infiltrated
 step
-    #arrowtext 跳下去
+    #arrowtext 向下跳跃
     #completewith KarazhanCatacombsA
     .goto 46,71.72,83.73
     .zone 46 >>跳下
@@ -2270,7 +2270,7 @@ step
 step
     #include ac) Order Hall Death Knight Part 2@Plans and Preparations-Enlist Nazgrim
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .zoneskip 648,1
     .goto 648,24.76,33.70
     .zone 627 >>点击|cRXP_PICK_通往达拉然的传送门|r。
@@ -2424,7 +2424,7 @@ step
     .turnin 40819 >>交任务 事务安排
     .accept 39051 >>接受任务 不择手段
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestTurnedIn 40249 --Vengeance Will Be Ours
     #completewith Making Arrangements
     .goto 720,59.31,91.85
@@ -2578,7 +2578,7 @@ step
     .turnin 39247 >>交任务 狩猎
     .target Kor'vas Bloodthorn
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #completewith Turn in The Hunt
     #label ArtifactWeaponHavocY
     .isQuestTurnedIn 40249 --Vengeance Will Be Ours
@@ -2741,7 +2741,7 @@ step
     .disablecheckbox
     .target 大法师卡德加
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestTurnedIn 39247 --The Hunt
     #completewith Turn in Asking a Favor
     .goto 720,59.25,91.82
@@ -2763,7 +2763,7 @@ step
     >>|cRXP_WARN_等待剧情演出|r。
     .complete 41804,1 --1/1 Follow Archmage Khadgar
 step
-    #arrowtext 点击 |cRXP_PICK_板条箱|r
+    #arrowtext 点击\n|cRXP_PICK_Crate|r
     #label Crystallized Soul
     .goto 627,26.78,44.84
     >>|TInterface/cursor/crosshair/interact.blp:20|t 点击 |cRXP_PICK_箱子|r
@@ -3222,7 +3222,7 @@ step
     .goto 715,31.46,26.05
     .zone 116 >>通过传送门前往暮色森林
 step
-    #arrowtext 前往暮色森林
+    #arrowtext 旅行到暮色森林
     #requires ToDuskwoodA
     .goto 715,39.93,69.76
     >>前往暮色森林
@@ -3259,7 +3259,7 @@ step
     .target Belysra Starbreeze
     .accept 40785 >>接受任务 黑暗的敌人
 step
-    #arrowtext |cFFFCDC00回到房屋|r
+    #arrowtext |cFFFCDC00进入房屋|r
     .goto 47,77.42,36.13
     >>|cRXP_WARN_跟随箭头|r。
     .complete 40785,2 --1/1 Investigate Manor Mistmantle in Duskwood
@@ -3367,7 +3367,7 @@ step
     .isInScenario 1014
     .scenario 2108,1 --Karazhan Catacombs infiltrated
 step
-    #arrowtext 跳下去
+    #arrowtext 向下跳跃
     #completewith KarazhanCatacombsA
     .goto 46,71.72,83.73
     .zone 46 >>跳下
@@ -3974,7 +3974,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_月亮井水合剂|r
     .complete 41782,1 --1/1 Flask of Moonwell Water
 step
-    #arrowtext |cFFFCDC00离开 洞穴|r
+    #arrowtext |cFFFCDC00离开洞穴|r
     #completewith ToTheHillsA
     .goto 747,48.08,15.56,15,0
     .goto 747,41.99,9.50,8,0
@@ -4345,7 +4345,7 @@ step
     #completewith Leafbeard the Storied
     +|cRXP_WARN_确保你有可用的武器装备。如果没有，装备一个直到获得你的神器，或切换到已经拥有其神器的专精|r。
 step
-    #arrowtext 与 |cRXP_FRIENDLY_守护者雷姆洛斯|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_守护者雷姆洛斯|r 对话
     .goto 747,44.61,50.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_守护者雷姆洛斯|r 对话。
     .accept 40649 >>接受任务与米露恩见面
@@ -4457,7 +4457,7 @@ step
     .accept 41689 >>接受 净化母亲之树
     .target Lyessa Bloomwatcher
 step
-    #arrowtext |cFFFCDC00离开 洞穴|r
+    #arrowtext |cFFFCDC00离开洞穴|r
     #completewith ReconveneA
     .goto 747,41.02,2.21,8,0
     .goto 747,48.08,15.56,15,0
@@ -4774,7 +4774,7 @@ step
 step
     #include ac) Order Hall Druid Part 2@Sowing The Seed-Making Trails
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .zoneskip 747,1
     .goto 747,56.51,43.15
     .zone 627 >>点击 |cRXP_PICK_传送门|r 到 达拉然。
@@ -4895,7 +4895,7 @@ step
     .accept 41541 >>接受任务 兽性的探索
     .target Emmarel Shadewarden
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .isQuestTurnedIn 40959 --The Campaign Begins
     .isOnQuest 41541 --A Beastly Expedition
     .goto 739,48.66,43.46
@@ -5293,7 +5293,7 @@ step
     .accept 41540 >>接受任务去见信使
     .target Emmarel Shadewarden
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .isQuestTurnedIn 40959 --The Campaign Begins
     .isOnQuest 41540 --Rendezvous with the Courier
     .goto 739,48.66,43.46
@@ -5581,7 +5581,7 @@ step
     .accept 41542 >>接受任务 狩猎准备
     .target Emmarel Shadewarden
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .isQuestTurnedIn 40959 --The Campaign Begins
     .isOnQuest 41542 --Preparation for the Hunt
     .goto 739,48.66,43.46
@@ -5766,7 +5766,7 @@ step
     .scenario 1987,1 --Take Talonclaw.
     .complete 40385,2 --1/1 Slay the Highmountain's Bane and reclaim Talonclaw
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .goto 694,58.58,33.65
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_传送门前往达拉然|r。
     .complete 40385,3 --1/1 Return to Dalaran
@@ -5909,7 +5909,7 @@ step
 step
     #include ac) Order Hall Hunter Part 2@Eagle's Wings-The Campaign Begins
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .zoneskip 739,1
     .goto 739,48.63,43.48
     .zone 627 >>点击 |cRXP_PICK_传送门|r 到 达拉然。
@@ -6041,7 +6041,7 @@ step
     .target Meryl Felstorm
     .accept 41085 >>接受任务法师的武器
 step
-    #arrowtext 点击\n|cRXP_PICK_书籍|r
+    #arrowtext 点击 |cRXP_PICK_书籍|r
     .subzoneskip 7879,1
     .isQuestAvailable 41085 --A Mage's Weapon
     .isOnQuest 41085 --A Mage's Weapon
@@ -6077,7 +6077,7 @@ step
     .target Meryl Felstorm
     .accept 42001 >>接受任务艾露尼斯，护法者之杖
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestAvailable 41113 --The Only Way to Travel
     .goto 735,62.48,51.16
     .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
@@ -6107,7 +6107,7 @@ step
     #completewith Wyrmrest Temple
     .goto 627,49.47,47.22,10 >>前往达拉然的中心
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #requires Wyrmrest Temple
     .goto 629,30.71,84.37
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
@@ -6143,7 +6143,7 @@ step
     >>|cRXP_WARN_等待剧情演出|r。
     .complete 42007,1 --1/1 Activate the communication device
 step
-    #arrowtext 点击 |cRXP_PICK_通讯装置|r
+    #arrowtext 点击 |cRXP_PICK_Communication Device|r
     #completewith Communication Device
     .goto 115,56.66,69.11
     .cast 3365 >>点击 |cRXP_PICK_Communication Device|r
@@ -6472,7 +6472,7 @@ step
     .target Meryl Felstorm
     .accept 41085 >>接受任务法师的武器
 step
-    #arrowtext 点击\n|cRXP_PICK_书籍|r
+    #arrowtext 点击 |cRXP_PICK_书籍|r
     .zoneskip 735,1
     .isQuestAvailable 41085 --A Mage's Weapon
     .isOnQuest 41085 --A Mage's Weapon
@@ -6558,12 +6558,12 @@ step
     >>|cRXP_WARN_等待剧情演出|r。
     .complete 40267,1 --1/1 Discover the Crystal's Message
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestAvailable 41113 --The Only Way to Travel
     .goto 735,62.63,51.41
     .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestTurnedIn 41113 --The Only Way to Travel
     .goto 734,57.31,90.48
     .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
@@ -6585,7 +6585,7 @@ step
     >>前往Dalaran中央并 |TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_传送门|r
     .complete 40267,3 --Optional: Take Portal to Dalaran Crater
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #completewith Dalaran Crater
     .goto 734,57.28,90.47
     .zone 627 >>点击 |cRXP_PICK_传送门|r
@@ -6624,7 +6624,7 @@ step
     .accept 11997 >>接受任务冰冻之焰
     .timer 12,RP
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .goto 25,28.76,37.26
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .complete 11997,1 --1/1 Mage Portal Taken
@@ -6834,7 +6834,7 @@ step
     .target Meryl Felstorm
     .accept 41085 >>接受任务法师的武器
 step
-    #arrowtext 点击\n|cRXP_PICK_书籍|r
+    #arrowtext 点击 |cRXP_PICK_书籍|r
     .zoneskip 735,1
     .isQuestAvailable 41085 --A Mage's Weapon
     .isOnQuest 41085 --A Mage's Weapon
@@ -6939,7 +6939,7 @@ step
     #label Bank of Dalaran
     .complete 42455,1 --1/1 Go to the Bank of Dalaran
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestAvailable 41113 --The Only Way to Travel
     #completewith Bank of Dalaran
     .goto 735,63.77,49.66
@@ -6960,7 +6960,7 @@ step
     #label Bank of Dalaran2
     .complete 42455,1 --1/1 Go to the Bank of Dalaran
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestTurnedIn 41113 --The Only Way to Travel
     #completewith Bank of Dalaran2
     .goto 734,57.34,90.63
@@ -6996,7 +6996,7 @@ step
     >>|cRXP_WARN_等待剧情演出|r。
     .complete 42455,2 --1/1 Speak with the manager
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .goto 627,55.08,16.45
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .complete 42455,3 --1/1 Enter Alodi's personal vault
@@ -7035,7 +7035,7 @@ step
     .skipgossipid 45998
     .target Daio
 step
-    #arrowtext 杀死不断刷新的几波敌人
+    #arrowtext 杀死不断涌来的敌人
     #loop
     .goto 17,32.97,44.98,10,0
     .goto 17,32.22,45.76,10,0
@@ -7064,7 +7064,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_Pole|r
     .complete 42476,3 --1/1 Find remaining ritual items
 step
-    #arrowtext 点击 |cRXP_PICK_注释|r
+    #arrowtext 点击\n|cRXP_PICK_注释|r
     .goto 42,35.04,62.53
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击帐篷里的 |cRXP_PICK_Note|r。
     .complete 42476,4 --1/1 Find any text on the ritual
@@ -7129,13 +7129,13 @@ step
 --     .cast 224869 >>Use |T1535374:0|t[Teleport: Dalaran - Broken Isles]
 --     .usespell 224869
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestAvailable 41113 --The Only Way to Travel
     #completewith Dalaran to Faronaar
     .goto 735,62.44,51.32
     .zone 627 >>点击 |cRXP_PICK_传送门|r
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestTurnedIn 41113 --The Only Way to Travel
     #completewith Dalaran to Faronaar
     .goto 734,57.39,90.1
@@ -7671,7 +7671,7 @@ step
     .complete 42766,1 --1/1 Odd Smelling Brew
     .mob Vadis
 step
-    #arrowtext |cFFFCDC00回到房屋|r
+    #arrowtext |cFFFCDC00进入房屋|r
     #completewith Vadis
     .goto 376,51.6,64.28,10,0
     .goto 376,51.43,65.17,10,0
@@ -7752,7 +7752,7 @@ step
     .cast 217224 >>点击 |cRXP_PICK_Banana|r
     .timer 10,RP
 step
-    #arrowtext 点击 |cRXP_PICK_Objects|r
+    #arrowtext 点击\n|cRXP_PICK_物品|r
     .goto 371,55.28,58.5
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_Objects|r
     .complete 42868,2 --1/1 Brew Completed
@@ -8142,7 +8142,7 @@ step
     .skipgossipid 44884
     .target Fei Li
 step
-    #arrowtext 与 |cRXP_FRIENDLY_陶矢|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_陶矢|r 对话
     .isInScenario 1007
     .goto 728,58.86,48.7
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_陶矢|r 对话
@@ -8158,7 +8158,7 @@ step
     .skipgossipid 44887
     .target Hawkmaster Nurong
 step
-    #arrowtext 与 |cRXP_FRIENDLY_祝踏岚|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_祝踏岚|r 对话
     .isInScenario 1007
     .goto 728,61.89,48.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_祝踏岚|r 对话
@@ -8369,12 +8369,12 @@ step
     .complete 40569,1 --1/1 Speak with Li Li Stormstout
     .target 丽丽·风暴烈酒
 step
-    #arrowtext |cFFFCDC00回到房屋|r
+    #arrowtext |cFFFCDC00进入房屋|r
     #completewith Prepare To Strike
     .goto 709,51.28,53.77,10,0
     .goto 709,49.91,58.68,10 >>进入房屋
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_丽丽·风暴烈酒|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_丽丽·风暴烈酒|r 对话
     #requires Prepare To Strike
     .goto 709,49.12,58.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_丽丽·风暴烈酒|r 对话
@@ -8405,7 +8405,7 @@ step
     .complete 40633,2 --1/1 Meet With Li Li in Ramkahen
     .target 丽丽·风暴烈酒
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_丽丽·风暴烈酒|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_丽丽·风暴烈酒|r 对话
     .goto 249,54.85,32.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_丽丽·风暴烈酒|r 对话
     .turnin 40633 >>交任务出去探险！
@@ -8441,7 +8441,7 @@ step
     .accept 40570 >>接受任务一步登天
     .disablecheckbox
 step
-    #arrowtext |cFFFCDC00进入建筑物|r
+    #arrowtext |cFFFCDC00进入建筑|r
     #completewith Thunder on the Sands
     .goto 249,54.92,33.81,15 >>进入建筑
 step
@@ -8458,7 +8458,7 @@ step
     >>使用 |T348535:0|t[旋风精华]
     .complete 40570,1 --1/1 Use the Essence of the Whirlwind
 step
-    #arrowtext |cFFFCDC00离开建筑物|r
+    #arrowtext |cFFFCDC00离开建筑|r
     #completewith Essence of the Whirlwind
     .goto 249,54.93,33.94,13 >>离开建筑
 step
@@ -8628,7 +8628,7 @@ step
     .vehicle >>点击 Kite
     .timer 28,RP
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_丽丽·风暴烈酒|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_丽丽·风暴烈酒|r 对话
     #requires Into The Heavens1
     .goto 709,49.11,58.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_丽丽·风暴烈酒|r 对话
@@ -8782,13 +8782,13 @@ step
 step
     #include ac) Order Hall Monk Part 2@Matter of Planning-The Fight Begins
 step << Alliance
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .goto 709,52.4,57.17
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .complete 39718,1 --1/1 Travel to Dalaran
     .timer 8,RP
 step << Horde
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .goto 709,52.4,57.17
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .complete 39718,1 --1/1 Travel to Dalaran
@@ -8851,7 +8851,7 @@ step
     -- .use 251821
     -- .use 256763
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .goto 24,49.88,72.38
@@ -8861,7 +8861,7 @@ step
     .choose 1271766
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isOnQuest 44370 --Completing Your Arsenal
@@ -8872,7 +8872,7 @@ step
     .skipgossipid 45133
     .choose 1271766
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isQuestComplete 44370 --Completing Your Arsenal
@@ -8881,7 +8881,7 @@ step
     .turnin 44370 >>交任务集齐你的武器
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .goto 24,49.88,72.38
@@ -8891,7 +8891,7 @@ step
     .skipgossipid 45133
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isOnQuest 44063 --Bolstering Your Arsenal
@@ -8902,7 +8902,7 @@ step
     .skipgossipid 45133 -- I'm ready to make a decision.
     .choose 1271766
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isQuestComplete 44063 --Bolstering Your Arsenal
@@ -8911,7 +8911,7 @@ step
     .turnin 44063 >>交任务强化你的武器库
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .goto 627,74.88,48.26
@@ -8921,7 +8921,7 @@ step
     .choose 1271766
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .isOnQuest 40408 --Weapons of Legend
@@ -8931,7 +8931,7 @@ step
     .skipgossipid 45133
     .choose 1271766
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .subzoneskip 4564,1
     .isQuestComplete 40408 --Weapons of Legend
     .isQuestAvailable 40408 --Weapons of Legend
@@ -8943,13 +8943,13 @@ step
     #completewith Lanigosa
     +|cRXP_WARN_确保你有可用的武器装备。如果没有，装备一个直到获得你的神器，或切换到已经拥有其神器的专精|r。
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .goto 627,74.99,48.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
     .target 玛克斯韦尔·泰罗索斯男爵
     .accept 42231 >>接受任务神秘的圣骑士
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_女伯爵莉亚德琳|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_女伯爵莉亚德琳|r 对话
     .isOnQuest 42881 --Champion: Lady Liadrin
     .goto 24,38.22,64.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_女伯爵莉亚德琳|r 对话
@@ -8958,13 +8958,13 @@ step
     .target 女伯爵莉亚德琳
     .complete 42846,1 --1/1 Enlist Lady Liadrin
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .zoneskip 24,1
     .goto 24,37.63,63.97
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .complete 42231,1 --1/1 Travel to Dalaran
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .zoneskip 24,1
     .goto 24,37.63,63.97
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
@@ -9003,12 +9003,12 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .complete 42377,1 --1/1 Take the Portal to Wyrmrest Temple (Optional)
 step
-    #arrowtext 进入达拉然中央
+    #arrowtext 前往达拉然的中心
     #completewith Wyrmrest Temple
     .goto 627,52.75,51.91,20,0
     .goto 627,49,47.36,5 >>进入达拉然的中心
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #requires Wyrmrest Temple
     .goto 629,30.72,84.46
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
@@ -9200,7 +9200,7 @@ step
     .scenario 2456,1
     .timer 180,RP
 step
-    #arrowtext 杀死一波波敌人
+    #arrowtext 杀死 一波波敌人
     .isInScenario 1092
     .goto 20,37.61,65.32
     >>击杀一波波敌人 |cRXP_WARN_并治疗你的队伍|r。
@@ -9220,7 +9220,7 @@ step
     .zone 627 >>离开副本（右键点击你的角色框架）或按下宏。
     .macro Leave Instance,236367 >> 离开副本
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestAvailable 44370,44063 --Completing Your Arsenal; Bolstering Your Arsenal
     #label Artifact Weapon: Holy Paladin
     .goto 627,71.83,45.01
@@ -9229,19 +9229,19 @@ step
     .target 玛克斯韦尔·泰罗索斯男爵
     .accept 38576 >>接受任务圣光之愿会师
 step << Horde
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .goto 627,58.5,20.55,10,0
     .goto 627,61.89,13.63
     .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
 step << Alliance
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .goto 627,36.64,65.28,15,0
     .goto 627,32.64,69.87
     .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44370,44063 --Completing Your Arsenal; Bolstering Your Arsenal
     .goto 24,49.86,72.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
@@ -9258,7 +9258,7 @@ step << Alliance
     #hidewindow
     .goto 627,32.65,69.91,30 >>跟随箭头
 step << Alliance
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #requires Light's Hope Sanctum
     .goto 627,32.65,69.91
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
@@ -9275,7 +9275,7 @@ step << Alliance
     #hidewindow
     .goto 24,63.15,37.22,40 >>跟随箭头
 step << Alliance
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     #requires A United Force
     .goto 24,63.15,37.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
@@ -9332,7 +9332,7 @@ step
     -- .use 251821
     -- .use 256763
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .goto 24,49.88,72.38
@@ -9343,7 +9343,7 @@ step
     .choose 1271767
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isOnQuest 44370 --Completing Your Arsenal
@@ -9355,7 +9355,7 @@ step
     .skipgossipid 45133
     .choose 1271767
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isQuestComplete 44370 --Completing Your Arsenal
@@ -9364,7 +9364,7 @@ step
     .turnin 44370 >>交任务 Gather 你的 Weapons
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .goto 24,49.88,72.38
@@ -9373,7 +9373,7 @@ step
     .choose 1271767
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isOnQuest 44063 --Bolstering Your Arsenal
@@ -9385,7 +9385,7 @@ step
     .skipgossipid 45133
     .choose 1271767
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isQuestComplete 44063 --Bolstering Your Arsenal
@@ -9394,7 +9394,7 @@ step
     .turnin 44063 >>交任务 Forge 你的 Weapons
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .goto 627,74.88,48.26
@@ -9403,7 +9403,7 @@ step
     .choose 1271767
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .isOnQuest 40408 --Weapons of Legend
@@ -9414,7 +9414,7 @@ step
     .skipgossipid 45133
     .choose 1271767
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .subzoneskip 4564,1
     .isQuestComplete 40408 --Weapons of Legend
     .isQuestAvailable 40408 --Weapons of Legend
@@ -9426,7 +9426,7 @@ step
     #completewith Orik and Tahu
     +|cRXP_WARN_确保你有可用的武器装备。如果没有，装备一个直到获得你的神器，或切换到已经拥有其神器的专精|r。
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_女伯爵莉亚德琳|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_女伯爵莉亚德琳|r 对话
     .isOnQuest 42881 --Champion: Lady Liadrin
     .goto 24,38.22,64.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_女伯爵莉亚德琳|r 对话
@@ -9435,20 +9435,20 @@ step
     .target 女伯爵莉亚德琳
     .complete 42846,1 --1/1 Enlist Lady Liadrin
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .zoneskip 24,1
     .goto 24,49.83,72.25
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
     .accept 42000 >>接受任务 寻找真相
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .zoneskip 24,1
     .goto 24,37.63,63.97
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .complete 42000,1,1 --1/1 Travel to Dalaran
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .zoneskip 627,1
     .goto 627,74.88,48.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
@@ -9606,7 +9606,7 @@ step
     .usespell 86659
     .usespell 31850
 step
-    #arrowtext 点击 |cRXP_PICK_大门|r
+    #arrowtext 点击\n|cRXP_PICK_大门|r
     #completewith magic and survive
     .goto 635,51.03,51.74
     .isInScenario 1082
@@ -9676,7 +9676,7 @@ step
     .target Argent Hippogryph
     .timer 20,RP
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .isOnQuest 42017 --Shrine of the Truthguard
     #label Artifact Weapon: Paladin Protection
@@ -9694,7 +9694,7 @@ step
     .turnin 42017 >>交任务 真理守护者祭坛
     .target 玛克斯韦尔·泰罗索斯男爵
 step << Alliance
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #completewith Shrine of the Truthguard3
     .isOnQuest 42017 --Shrine of the Truthguard
     .isQuestTurnedIn 38576 --We Meet at Light's Hope
@@ -9702,7 +9702,7 @@ step << Alliance
     .goto 627,32.65,69.91
     .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
 step << Horde
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #completewith Shrine of the Truthguard3
     .isOnQuest 42017 --Shrine of the Truthguard
     .isQuestTurnedIn 38576 --We Meet at Light's Hope
@@ -9710,7 +9710,7 @@ step << Horde
     .goto 627,61.93,13.5
     .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     #requires Shrine of the Truthguard3
     .isQuestTurnedIn 38576 --We Meet at Light's Hope
     .goto 24,49.88,72.45
@@ -9730,7 +9730,7 @@ step << Alliance
     #hidewindow
     .goto 627,32.65,69.91,30 >>跟随箭头
 step << Alliance
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #requires Light's Hope Sanctum
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 627,32.65,69.91
@@ -9749,7 +9749,7 @@ step << Horde
     #hidewindow
     .goto 627,61.93,13.5,30 >>跟随箭头
 step << Horde
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #requires Light's Hope Sanctum
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 627,61.93,13.5
@@ -9769,7 +9769,7 @@ step
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 24,63.15,37.22,40 >>跟随箭头
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     #requires A United Force
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 24,63.15,37.22
@@ -9819,7 +9819,7 @@ step
     .use 249788 -- Argussian Reach Champion's Insignia
     .usespell 1241425 -- Temporal Retreat
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .goto 24,49.88,72.38
@@ -9829,7 +9829,7 @@ step
     .choose 1271768
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isOnQuest 44370 --Completing Your Arsenal
@@ -9840,7 +9840,7 @@ step
     .skipgossipid 45133
     .choose 1271768
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isQuestComplete 44370 --Completing Your Arsenal
@@ -9849,7 +9849,7 @@ step
     .turnin 44370 >>交任务 集齐你的武器
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .goto 24,49.88,72.38
@@ -9859,7 +9859,7 @@ step
     .skipgossipid 45133
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isOnQuest 44063 --Bolstering Your Arsenal
@@ -9870,7 +9870,7 @@ step
     .skipgossipid 45133 -- I'm ready to make a decision.
     .choose 1271768
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isQuestComplete 44063 --Bolstering Your Arsenal
@@ -9879,7 +9879,7 @@ step
     .turnin 44063 >>交任务 强化你的武器库
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .goto 627,74.88,48.26
@@ -9889,7 +9889,7 @@ step
     .choose 1271768
     .target 玛克斯韦尔·泰罗索斯男爵
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .isOnQuest 40408 --Weapons of Legend
@@ -9899,7 +9899,7 @@ step
     .skipgossipid 45133
     .choose 1271768
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .subzoneskip 4564,1
     .isQuestComplete 40408 --Weapons of Legend
     .isQuestAvailable 40408 --Weapons of Legend
@@ -9911,7 +9911,7 @@ step
     #completewith Spirits exorcised
     +|cRXP_WARN_确保你有可用的武器装备。如果没有，装备一个直到获得你的神器，或切换到已经拥有其神器的专精|r。
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .goto 627,74.92,48.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
     .target 玛克斯韦尔·泰罗索斯男爵
@@ -9921,7 +9921,7 @@ step
     .complete 42770,1 --1/1 Hearth to Uther's Tomb
     .use 173537
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .goto 22,51.55,79.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
     .turnin 42770 >>交任务 Seek Guidance
@@ -9981,7 +9981,7 @@ step
     .goto 22,51.35,78.99
     .target +Mehlar Dawnblade
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .goto 22,51.62,81.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
     .accept 42773 >>接受任务 Light of Revelation
@@ -10010,7 +10010,7 @@ step
     >>|cRXP_WARN_等待剧情演出|r。
     .complete 42773,2 --1/1 Commune with Uther
 step
-    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .goto 22,52.11,83.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
     .turnin 42773 >>交任务 Light of Revelation
@@ -10032,7 +10032,7 @@ step
 --     .isOnQuest 42774
 --     .countdown 20 >>
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .goto 23,74.28,53.25
     *|cRXP_WARN_等待登出倒计时结束，然后重新登录。|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
@@ -10123,7 +10123,7 @@ step
     .zone 23 >>离开副本（右键点击你的角色框架）或按下宏。
     .macro Leave Instance,236367 >> 离开副本
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .zoneskip 23,1
     .goto 23,74.28,53.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
@@ -10147,7 +10147,7 @@ step
     #completewith Search for the Highlord
     .goto 24,49.9,72.38,20 >>进入圣光之愿礼拜堂并穿过隧道
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     #requires Search for the Highlord
     .goto 24,49.9,72.38
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
@@ -10184,7 +10184,7 @@ step
     .goto 24,41.21,73.21,15,0
     .goto 24,63.20,37.34,40 >>跟随箭头
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     #requires Light's Hope
     .goto 24,63.20,37.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
@@ -10293,7 +10293,7 @@ step
 step
     #include ab) Order Hall Paladin Part 1@An Urgent Gathering-Order Hall Paladin Part 1
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r对话
     .isQuestAvailable 40408 --Weapons of Legend
     .goto 627,74.92,48.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_玛克斯韦尔·泰罗索斯男爵|r 对话
@@ -10438,7 +10438,7 @@ step
     .target Brother Larry
     .skipgossipid 45625
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .isOnQuest 41625 --The Light's Wrath
     .zoneskip 702,1
     .goto 702,49.79,80.78
@@ -10639,7 +10639,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_Light's 愤怒|r。
     .scenario 2280,1 --Subdue Light's Wrath
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     #completewith SubdueLightsWrathA
     .goto 736,60.64,20.51
     .subzone 8119 >>点击|cRXP_PICK_传送门|r。
@@ -10685,7 +10685,7 @@ step
     .accept 41632 >>接受任务时间的馈赠
     .target Archmage Kalec
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .zoneskip 736,1
     #completewith TheNexusVaultA
     .goto 736,59.28,20.40
@@ -11392,7 +11392,7 @@ step
 step
     #include ac) Order Hall Priest Part 2@The Light and the Void-Recruit Ishanah
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .zoneskip 702,1
     .goto 702,49.79,80.59
     .zone 627 >>点击 |cRXP_PICK_传送门|r 到 达拉然。
@@ -11664,7 +11664,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_碗|r
     .complete 42539,2 --1/1 Blood of the Innocent
 step
-    #arrowtext |cFFFCDC00回到房屋|r
+    #arrowtext |cFFFCDC00进入房屋|r
     #requires Blood of the Innocent
     #completewith Blood of the Innocent2
     .goto 47,73.67,44.08,5 >>进入房屋并上楼
@@ -11697,7 +11697,7 @@ step
     .complete 42539,3 --1/1 Attempt to kill Althea Ebonlocke
     .mob Althea Ebonlocke
 step
-    #arrowtext |cFFFCDC00回到房屋|r
+    #arrowtext |cFFFCDC00进入房屋|r
     #requires Althea Ebonlocke
     #completewith Althea Ebonlocke2
     .goto 47,72.83,46.9,5,0
@@ -11810,7 +11810,7 @@ step
     #completewith smoke bomb
     .goto 84,66.07,74.13,10 >>进入暴风城和房屋。
 step
-    #arrowtext 点击 |cRXP_PICK_板条箱|r
+    #arrowtext 点击\n|cRXP_PICK_Crate|r
     #requires smoke bomb
     .isInScenario 1123
     .goto 84,66.81,73.89,8,0
@@ -11875,13 +11875,13 @@ step
     #title |cFFFCDC00跟随箭头|r
     .scenario 2558,1 --Meet Garona at the Pig and Whistle Tavern in Old Town.
 step
-    #arrowtext 点击 |cRXP_PICK_大门|r
+    #arrowtext 点击\n|cRXP_PICK_大门|r
     .goto 84,75.18,55.28
     .isInScenario 1123
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_大门|r
     .scenario 2560,1 --Open the tavern door.
 step
-    #arrowtext 杀死一波波敌人
+    #arrowtext 杀死 一波波敌人
     .goto 84,75.96,53.37
     .isInScenario 1123
     >>击杀一波波敌人
@@ -11922,7 +11922,7 @@ step
     .complete 42504,1 --1/1 Obtain the Kingslayers
     .scenario 2563,1 --Wield the Kingslayers.
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .goto 84,86.9,37.2
     .isInScenario 1123
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
@@ -12477,7 +12477,7 @@ step
     #completewith Lucian Trias'
     +|cRXP_WARN_确保你有可用的武器装备。如果没有，装备一个直到获得你的神器，或切换到已经拥有其神器的专精|r。
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
     .goto 626,41.04,75.70
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
     .accept 41919 >>接受任务 暗影现形
@@ -12591,11 +12591,11 @@ step
     .target 瓦莉拉·萨古纳尔
     .accept 41920 >>接受任务方法才是关键
 step
-    #arrowtext |cFFFCDC00回到房屋|r
+    #arrowtext |cFFFCDC00进入房屋|r
     #completewith The Shadows Reveal2
     .goto 627,51.62,68.76,5 >>进入房屋
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
     #requires The Shadows Reveal2
     .goto 627,51.67,70.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
@@ -12643,7 +12643,7 @@ step
     .complete 41920,2 --1/1 Rune of Portals delivered
     .skipgossipid 45398 -- <Hand the Rune of Portals to Val'zuun.>
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
     .goto 628,67.82,63.07
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
     .turnin 41920 >>交任务方法才是关键
@@ -12661,7 +12661,7 @@ step
     #completewith Akaari confronted
     .goto 627,59.7,48.09,5 >>离开下水道
 step
-    #arrowtext |cFFFCDC00回到房屋|r
+    #arrowtext |cFFFCDC00进入房屋|r
     #requires Akaari confronted
     .goto 627,49.89,37.93,5,0
     .goto 627,50.69,40.98,5,0
@@ -12671,7 +12671,7 @@ step
     .complete 41921,1 --1/1 Akaari confronted
     .mob Akaari Shadowgore
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
     .goto 627,49.48,41.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
     .turnin 41921 >>交任务接近了
@@ -12692,7 +12692,7 @@ step
     #completewith Traitor!
     .goto 628,67.53,62.39,5 >>进入下水道
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
     #requires Traitor!
     .goto 628,67.53,62.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
@@ -12706,7 +12706,7 @@ step
     .timer 15,RP
     .target Val'zuun
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .goto 628,66.73,61.50
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
     .complete 41924,1 --1/1 Use the Twisted Gateway
@@ -12744,13 +12744,13 @@ step
     .usespell 921
     .mob Soulkeeper
 step
-    #arrowtext 点击\n|cRXP_PICK_牢笼|r
+    #arrowtext 点击\n|cRXP_PICK_Cage|r
     .goto 741,67.4,55.3
     .isInScenario 1078
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_笼子|r
     .scenario 2473,1 --Escape the Jailer's Prison.
 step
-    #arrowtext 点击 |cRXP_PICK_板条箱|r
+    #arrowtext 点击\n|cRXP_PICK_Crate|r
     .goto 741,64.5,47.39
     .isInScenario 1078
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_板条箱|r
@@ -12851,7 +12851,7 @@ step
     #completewith Fangs of the Devourer4
     .goto 626,40.88,75.51,30 >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_火把|r 打开秘密房间的门。
 step
-    #arrowtext 与\n|cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
+    #arrowtext 与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
     #requires Fangs of the Devourer4
     .goto 626,40.88,75.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瓦莉拉·萨古纳尔|r 对话
@@ -13114,7 +13114,7 @@ step
     .zone 379 >>点击 |cRXP_FRIENDLY_加多克|r
     .target Graddoc
 step
-    #arrowtext 与 |cRXP_FRIENDLY_雪怒|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_雪怒|r 对话
     #label The Coming Storm
     .goto 379,66.90,56.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雪怒|r 对话
@@ -13272,7 +13272,7 @@ step
     .goto 379,68.6,57.0
     .enterScenario 976 >>进入 |cRXP_PICK_大师级风暴主宰|r 场景。
 step
-    #arrowtext 与 |cRXP_FRIENDLY_雪怒|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_雪怒|r 对话
     .isInScenario 976
     .goto 379,68.6,57.0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雪怒|r 对话
@@ -13287,7 +13287,7 @@ step
     .scenario 1993,1 --Defeat Sigurd the Giantslayer.
     .mob Sigurd the Giantslayer
 step
-    #arrowtext 与 |cRXP_FRIENDLY_雪怒|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_雪怒|r 对话
     #completewith DefeatTheGiantslayerA
     .goto 379,69.32,52.72
     .gossipoption 45122 >>与 |cRXP_FRIENDLY_雪怒|r 对话
@@ -13302,7 +13302,7 @@ step
     .timer 53,雪怒 剧情演出
     .mob Sigurd the Giantslayer
 step
-    #arrowtext 与 |cRXP_FRIENDLY_雪怒|r 对话
+    #arrowtext 与\n|cRXP_FRIENDLY_雪怒|r 对话
     .isInScenario 976
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雪怒|r 对话
     .goto 379,66.7,51.2
@@ -13325,7 +13325,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_莱登之拳|r
     .scenario 2078,1 --Equip the Weapons of the Storm
 step
-    #arrowtext 进入寺庙
+    #arrowtext 进入圣殿
     #completewith WeaponsOfStormA
     .goto 379,68.60,45.89,15 >>进入白虎寺
 step
@@ -14087,7 +14087,7 @@ step
 step
     #include ac) Order Hall Shaman Part 2@A Ring Reforged-Azeroth Needs You
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门前往达拉然|r
+    #arrowtext 点击 |cRXP_PICK_传送门到达拉然|r
     .zoneskip 726,1
     .goto 726,29.81,52.02
     .zone 627 >>点击 |cRXP_PICK_传送门|r 到 达拉然。
@@ -14357,7 +14357,7 @@ step
     .isInScenario 988
     .scenario 2021,1 --Karazhan Catacombs infiltrated
 step
-    #arrowtext 跳下去
+    #arrowtext 向下跳跃
     #completewith KarazhanCatacombsA
     .goto 46,71.72,83.73
     .zone 46 >>跳下
@@ -14714,7 +14714,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_Skull of 堕落者|r。
     .complete 42125,2 --1/1 Obtain the Skull of the Man'ari
 step
-    #arrowtext 点击\n|cRXP_PICK_传送门|r
+    #arrowtext 点击 |cRXP_PICK_传送门|r
     .goto 680,31.36,65.90
     .isInScenario 1097
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_传送门|r。
@@ -15687,7 +15687,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击 |cRXP_PICK_大篝火|r
     .scenario 1888,1 --Light the bonfire.
 step
-    #arrowtext 杀死一波波敌人
+    #arrowtext 杀死 一波波敌人
     #loop
     .goto 634,61.67,46.62,20,0
     .goto 634,61.1,45.11,20,0
@@ -15697,7 +15697,7 @@ step
     .mob Mist Watchhound
     .mob Veteran Harpooner
 step
-    #arrowtext 杀死一波波敌人
+    #arrowtext 杀死 一波波敌人
     .goto 634,60.86,45.42
     .isInScenario 944
     >>击杀一波波敌人。
@@ -15706,7 +15706,7 @@ step
     .mob Veteran Harpooner
     .mob Elder Runecarver
 step
-    #arrowtext 杀死一波波敌人
+    #arrowtext 杀死 一波波敌人
     #loop
     .goto 634,60.95,46.73,25,0
     .goto 634,60.9,45.2,25,0
