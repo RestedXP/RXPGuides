@@ -3565,6 +3565,13 @@ step
     .accept 4763 >> Accept The Blackwood Corrupted
     .target Thundris Windweaver
 step
+    #optional
+    .isOnQuest 97926
+    .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    .turnin 97926 >> Turn in Making Do
+    .target Thundris Windweaver
+step
     .goto 1439/1,472.32,6556.100
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Alanndarian Nightsong|r
     .accept 2178 >> Accept Easy Strider Living
@@ -6868,6 +6875,7 @@ step
     .abandon 2040 >> Abandon Underground Assault
     .abandon 167 >> Abandon Oh Brother. . .
     .abandon 168 >> Abandon Collecting Memories
+    .abandon 96393 >> Abandon Old Ironforge Incursion
 step
     .goto 1439/1,504.41,6402.39
     >>Click the |cRXP_PICK_Wanted Poster|r
