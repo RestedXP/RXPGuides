@@ -6000,7 +6000,7 @@ step << Evoker
     #completewith next
     +Ya puedes usar el Vuelo dinámico
 step << Evoker
-    #arrowtext Haz clic en el\n|cRXP_PICK_Faro|r
+    #arrowtext Haz clic\n|cRXP_PICK_Faro|r
     .goto 2118,45.42,53.71
     >>|TInterface/cursor/crosshair/interact.blp:20|tHaz clic en la |cRXP_PICK_Baliza|r.
     .complete 65615,1 --1/1 Beacon investigated
@@ -24809,7 +24809,7 @@ step
     #label FelendrenTheBanishedA
     >>Mata a |cRXP_ENEMY_Felendren el Desterrado|r. Despójalo para obtener la |T134151:0|t[|cRXP_LOOT_Cabeza de Felendren|r].
     .complete 8335,3 --1/1 Felendren's Head
-    >>Mata una |cRXP_ENEMY_Ánima arcana mácula|r. Despójalo para obtener la [|cRXP_LOOT_Esquirla arcana mácula|r].
+    >>Mata un |cRXP_ENEMY_Ánima arcana mácula|r. Despójala para obtener la [|cRXP_LOOT_Esquirla arcana mácula|r].
     .collect 20483,1,8338,0
     .accept 8338 >>Acepta la misión Esquirla arcana mácula
     .mob Felendren el Desterrado

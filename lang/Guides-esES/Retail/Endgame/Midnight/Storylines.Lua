@@ -7,7 +7,7 @@ RXPGuides.RegisterGuide([[
 #group RestedXP Midnight
 #subgroup |cFFE74C3C(90)|r Max-Level Campaigns
 #name xa) Omnium Folio Unlock
-#displayname Omnium Folio Unlock (12.0.7)
+#displayname Omnium Folio Unlock (12.1.7) |cRXP_WARN_(Updated)|r
 
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Magister's Missive|r
@@ -236,6 +236,7 @@ step
     .complete 96233,1 --1/1 Sunstrider Omnium Activated
     .skipgossipid 139847
 step
+    .isQuestAvailable account,96410
     #arrowtext Talk to\n|cRXP_FRIENDLY_Magister Umbric|r
     .goto 2649,60.39,10.43
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Magister Umbric|r.
@@ -243,6 +244,7 @@ step
     .accept 96410 >>Accept Seeking Knowledge Week 1 of 5: The Omnium Folio
     .target Magister Umbric
 step
+    .isOnQuest 96410
     #arrowtext Talk to\n|cRXP_FRIENDLY_Grand Magister Rommath|r
     .goto 2649,59.75,11.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
@@ -252,42 +254,50 @@ step
     .skipgossipid 139870
     .skipgossipid 139891
 step
+    .isOnQuest 96410
     #arrowtext Open the\n|T7554214:0|t[Omnium Folio]
     .goto 2649,60.91,13.12
     >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the new button on your minimap or use the macro in the active items window.
     .complete 96410,3 --1/1 Open your Omnium Folio and empower your first rune
     .macro Omnium Folio,7554214 >>/click ExpansionLandingPageMinimapButton
 step
+    .isOnQuest 96410
     #arrowtext Talk to\n|cRXP_FRIENDLY_Grand Magister Rommath|r
     .goto 2649,59.70,11.06
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
     .turnin 96410 >>Turn in Seeking Knowledge Week 1 of 5: The Omnium Folio
     .target Grand Magister Rommath
 step
+    .isQuestAvailable account,96441
     #arrowtext Talk to\n|cRXP_FRIENDLY_Grand Magister Rommath|r
     .goto 2649,60.41,10.37
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
     .accept 96441 >>Accept Seeking Knowledge Week 2 of 5: Ritualized Arcana
     .target Magister Rommath
 step
+    .isOnQuest 96441
     #completewith Week2of5A
     #hidewindow
     .areapoiexists 2395,8615
     .goto 2395,37.57,65.26
     +1
 step
+    .isOnQuest 96441
     #completewith Week2of5A
     #hidewindow
     .areapoiexists 2437,8614
     .goto 2437,29.58,77.95
     +1
 step
+    .isOnQuest 96441
     #label Week2of5A
     >>Complete Rituals. Loot the |cRXP_ENEMY_elites|r for |T4226155:0|t[Ritualized Arcana].
     *|cRXP_WARN_Note:|r You can loot all eight arcana in one ritual (at least in the one in Zul'Aman)
     .complete 96441,1 --1/1 Ritual Sites disrupted
     .complete 96441,2 --8/8 Ritualized Arcana
 step
+    .isOnQuest 96441
+    #requires Week2of5A
     #completewith next
     #label RitualizedArcanaA
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
@@ -308,59 +318,71 @@ step
     .turnin 96441 >>Turn in Seeking Knowledge Week 2 of 5: Ritualized Arcana
     .target Magister Rommath
 step
+    .isQuestAvailable account,96442
     #arrowtext Talk to\n|cRXP_FRIENDLY_Grand Magister Rommath|r
     .goto 2649,59.74,10.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
     .accept 96442 >>Accept Seeking Knowledge Week 3 of 5: Ley Line Assaults
     .target Magister Rommath
 step
+    .isOnQuest 96442
     >>Complete 5 Void Strikes :)
     .complete 96442,1 --5/5 Dark-Ley Coalescence
 step
+    .isOnQuest 96442
     #arrowtext Talk to\n|cRXP_FRIENDLY_Grand Magister Rommath|r
     .goto 2649,59.74,10.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
     .turnin 96442 >>Turn in Seeking Knowledge Week 3 of 5: Ley Line Assaults
     .target Magister Rommath
 step
+    .isQuestAvailable account,96443
     #arrowtext Talk to\n|cRXP_FRIENDLY_Grand Magister Rommath|r
     .goto 2649,59.74,10.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
     .accept 96443 >>Accept Seeking Knowledge Week 4 of 5: Magical Primessence
     .target Magister Rommath
 step
+    .isOnQuest 96443
     >>Loot the endboss of a dungeon, delve or the Sporefall raid. You can also open the chest of a random battleground or skirmish.
     .complete 96443,1 --1/1 Recover a Pure Magical Primessence
 step
+    .isOnQuest 96443
     #arrowtext Talk to\n|cRXP_FRIENDLY_Grand Magister Rommath|r
     .goto 2649,59.74,10.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
     .turnin 96443 >>Turn in Seeking Knowledge Week 4 of 5: Magical Primessence
     .target Magister Rommath
 step
+    .isQuestAvailable account,96444
     #arrowtext Talk to\n|cRXP_FRIENDLY_Grand Magister Rommath|r
     .goto 2649,59.74,10.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
     .accept 96444 >>Accept Seeking Knowledge Week 5 of 5: Off-World Magic
     .target Magister Rommath
 step
+    .isOnQuest 96444
     .isQuestAvailable 96708,96051 --To the Voidstorm and Beyond!; Through the Cold Rift
     +You have to unlock Naigtal or Val
 step
+    .isOnQuest 96444
    #arrowtext Click on the\n|cRXP_PICK_Portal to Voidstorm|r
    .goto 2393,35.27,66.20
    .zone 2405 >>Click on the |cRXP_PICK_Portal to Voidstorm|r.
 step
+    .isOnQuest 96444
    .zoneskip 2600
    #arrowtext Click on the\n|cRXP_PICK_Rift|r
    .goto 2405,51.43,71.30
    .zone 2599 >>Click on the |cRXP_PICK_Rift|r.
 step
+    .isOnQuest 96444
    .zoneskip 2600
    #arrowtext Click on the\n|cRXP_PICK_Portal|r
    .goto 2599,49.57,97.00
    .zone 2618 >>Click on the |cRXP_PICK_Portal|r.
 step
+    .isOnQuest 96444
     .zoneskip 2600
     #arrowtext Kill |cRXP_ENEMY_Imperator Pertinax|r\nLoot for |T7554216:0|t[|cRXP_LOOT_Singularian Cryocore|r]
     .goto 2618,84.38,69.58,12,0
@@ -370,6 +392,7 @@ step
     .complete 96444,1 --1/1 Recover a Fragment of Alien Void or Arcane Magic
     .mob Imperator Pertinax
 step
+    .isOnQuest 96444
     .zoneskip 2599
     .zoneskip 2618
     #arrowtext Kill |cRXP_ENEMY_Nexus-Captain Leth'ir|r\nLoot for |T7548890:0|t[|cRXP_LOOT_Arcfluxion Hydrospore|r]
@@ -379,11 +402,60 @@ step
     .complete 96444,1 --1/1 Recover a Fragment of Alien Void or Arcane Magic
     .mob Nexus-Captain Leth'ir
 step
+    .isOnQuest 96444
     #arrowtext Talk to\n|cRXP_FRIENDLY_Grand Magister Rommath|r
     .goto 2649,59.74,10.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath|r.
     .turnin 96444 >>Turn in Seeking Knowledge Week 5 of 5: Off-World Magic
     .target Magister Rommath
+step
+    .isNotOnQuest 99509
+    .isQuestAvailable 99509
+    .subzoneskip 17067
+    .zone 2393 >>Travel to Silvermoon.
+step
+    .isNotOnQuest 99509
+    .isQuestAvailable 99509
+    .goto 2393/0,-4680.800,8801.300
+    .subzone 17067 >>Click on the |cRXP_PICK_Portal to Magisters' Terrace|r.
+step
+    .goto 2424/0,63.884,18.806
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath::264070|r.
+    .accept 99509 >>Accept Seeking Knowledge: Archival Logic
+    .target Grand Magister Rommath::264070
+step
+    #include RestedXP Midnight\j) The Coreway Advance
+step
+    >>Complete the "The Coreway Advance" campaign.
+    .complete 99509,1 --|1/1 Aid the Coreway Expedition
+step
+    .isNotOnQuest 99508
+    .isQuestAvailable 99508
+    .subzoneskip 17067
+    .zone 2393 >>Travel to Silvermoon.
+step
+    .isNotOnQuest 99508
+    .isQuestAvailable 99508
+    .goto 2393/0,-4680.800,8801.300
+    .subzone 17067 >>Click on the |cRXP_PICK_Portal to Magisters' Terrace|r.
+step
+    .goto 2424/0,-4975.600,11563.700
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grand Magister Rommath::264070|r.
+    .turnin 99509 >>Turn in Seeking Knowledge: Archival Logic
+    .target Grand Magister Rommath::264070
+step
+    .goto 2424/0,-4977.700,11565.500
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Magister Umbric::264069|r.
+    .accept 99508 >>Accept Seeking Knowledge: Memories and Tales
+    .target Magister Umbric::264069
+step
+    .goto 2393/0,-4726.700,8548.601
+    >>Collect 40 |T4549181:0|t[Imprinted Tales] by doing one of two things:
+    >>- Kill one boss in the first storyline |cRXP_WARN_AFTER|r the introduction in |cRXP_PICK_Talebound (the new gamemode)|r and then talk to the |cRXP_FRIENDLY_Traveling Raven::277080|r to buy a |T133664:0|t[Satchel of Unread Stories].
+    >>- Complete world quests with each one rewarding around 3 |T4549181:0|t[Imprinted Tales].
+    .complete 99508,2 --|40/40 Imprinted Tales
+    .target Traveling Raven::277080
+    .use 288442
 ]])
 -- The War Within Recap
 RXPGuides.RegisterGuide([[
@@ -2260,4 +2332,338 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Tome of History|r.
     .turnin 91871 >>Turn in Recap: The Dark Heart
     .target Tome of History
+]])
+
+-- ++
+-- ++ 12.1.7 ++
+-- ++
+
+
+-- The Coreway Advance
+RXPGuides.RegisterGuide([[
+#retail
+#version 1
+#group RestedXP Midnight
+#subgroup |cFFE74C3C(90)|r Max-Level Campaigns
+#name j) The Coreway Advance
+#displayname The Core Advance (12.1.7) |cRXP_WARN_(New)|r
+
+step
+    .goto 2393,45.44,70.33
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Lor'themar Theron|r.
+    .accept 95287 >>Accept The Coreway Advance
+    .target Lor'themar Theron
+step
+    .goto 2393,48.21,73.52
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Portal to Dornogal|r.
+    .complete 95287,1 --1/1 Portal to Dornogal (Optional)
+step
+    .goto 2339,30.008,59.557
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Arator::260512|r.
+    .complete 95287,2 --|1/1 Speak with Arator
+    .target Arator::260512
+    .skipgossipid 140035
+step
+    .goto 2339,30.008,59.557
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Arator::279616|r.
+    .turnin 95287 >>Turn in The Coreway Advance
+    .accept 95302 >>Accept To the Core of the Matter
+    .target Arator::279616
+step
+    #arrowtext Fly down through the Coreway
+    -- .isOnQuest 95302 --To the Core of the Matter
+    .zoneskip 2215
+    .goto 2339,39.37,59.82,25,0
+    .goto 2339,48.62,60.29,35,0
+    .goto 2339,49.97,72.07,35,0
+    .goto 2339,47.34,75.00,35,0
+    .goto 2339,34.48,74.64,35,0
+    .goto 2339,32.34,70.09,35,0
+    .goto 2214,35.68,29.61,35,0
+    .goto 2214,38.09,28.31,35,0
+    .zone 2214 >>Fly down through the Coreway into The Ringing Deeps.
+    *You can also take the flight to Gundargaz from |cRXP_FRIENDLY_Breem|r, marked on your map.
+    .pin 2339,44.68,51.16,Breem (optional flight to Gundargaz)
+step
+    #arrowtext Fly to Hallowfall
+    .isOnQuest 95302 --To the Core of the Matter
+    .goto 2214,35.99,24.79,30,0
+    .goto 2215,78.51,42.49
+    .zone 2215 >>Fly to Hallowfall.
+step
+    .goto 2215,75.141,46.071
+    >>Follow the arrow to |cRXP_FRIENDLY_Dagran Thaurissan II::260511|r
+    .complete 95302,2 --|1/1 Dagran found
+    .target Dagran Thaurissan II::260511
+step
+    .goto 2215,75.128,46.085
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran Thaurissan II::260511|r.
+    .turnin 95302 >>Turn in To the Core of the Matter
+    .accept 95292 >>Accept Draw Its Ire
+    .accept 95291 >>Accept Repair and Resist
+    .target Dagran Thaurissan II::260511
+step
+    .goto 2215,75.101,46.026
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Arator::260651|r.
+    .accept 95289 >>Accept No Stalling
+    .target Arator::260651
+step
+    #completewith NoStallingA
+    #hidewindow
+    #loop
+    .goto 2215,75.838,43.559,20,0
+    .goto 2215,75.210,44.244,20,0
+    .goto 2215,75.249,45.160,15,0
+    .goto 2215,75.587,46.164,20,0
+    .goto 2215,76.346,45.177,15,0
+    +1
+step
+    #completewith next
+    >>Kill |cRXP_ENEMY_Encroaching Skardyn::260528|r and |cRXP_ENEMY_Hulking Skardyn::260527|r.
+    .complete 95289,1 --|8/8 Skardyn slain
+    .mob Encroaching Skardyn::260528
+    .mob Hulking Skardyn::260527
+step
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Overwhelmed Earthen::262782|r and |cRXP_PICK_Damaged Power Suits::263233|r.
+    .complete 95291,1 --|3/3 Damaged Power Suits patched
+    .complete 95291,2 --|8/8 Overwhelmed Earthen reassured
+    .target Overwhelmed Earthen::262782
+    .target Damaged Power Suit::263233
+step
+    #label NoStallingA
+    >>Kill |cRXP_ENEMY_Encroaching Skardyn::260528|r and |cRXP_ENEMY_Hulking Skardyn::260527|r.
+    .complete 95289,1 --|8/8 Skardyn slain
+    .mob Encroaching Skardyn::260528
+    .mob Hulking Skardyn::260527
+step
+    .goto 2215,76.333,44.912
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran Thaurissan II::260514|r.
+    .turnin 95292 >>Turn in Draw Its Ire
+    .turnin 95291 >>Turn in Repair and Resist
+    .turnin 95289 >>Turn in No Stalling
+    .accept 95297 >>Accept Path of the Keeper
+    .target Dagran Thaurissan II::260514
+step
+    #arrowtext Fly through the Hallowfall Gate
+    .isOnQuest 95297 --Path of the Keeper
+    .zoneskip 2215,1
+    .goto 2215,78.51,42.49,30,0
+    .goto 2214,35.99,24.79
+    .zone 2214 >>Fly up to Lothar's Landing and back through the Hallowfall Gate into The Ringing Deeps.
+step
+    #arrowtext Fly up through the Coreway
+    -- .isOnQuest 95297 --Path of the Keeper
+    .zoneskip 2214/2339,1
+    .goto 2214,38.12,28.33,30,0
+    .goto 2214,37.34,28.33,30,0
+    .goto 2214,35.68,29.61,35,0
+    .goto 2214,35.54,31.54,30,0
+    .goto 2214,35.82,32.58,30,0
+    .goto 2339,32.34,70.09,35,0
+    .goto 2339,34.48,74.64,35,0
+    .goto 2339,47.34,75.00,35,0
+    .goto 2339,49.97,72.07,35,0
+    .goto 2339,48.62,60.29,35,0
+    .goto 2339,39.37,59.82
+    .zone 2339 >>Follow the Coreway tunnel, then fly up the shaft into Dornogal.
+step
+    .goto 2339,31.215,59.844
+    >>Fly to the Archives in Dornogal.
+    .complete 95297,2 --|1/1 Archives found
+step
+    .goto 2339,31.210,59.821
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Stormrider Meirand::261741|r.
+    .complete 95297,3 --|1/1 Speak with Stormrider Meirand
+    .target Stormrider Meirand::261741
+    .skipgossipid 139245
+step
+    .goto 2248,54.989,55.617
+    >>Follow the arrow.
+    .complete 95297,4 --|1/1 Crossroads Plaza searched
+step
+    .goto 2248,55.159,55.764
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brann|r.
+    .complete 95297,5 --|1/1 Speak with Brann
+    .target Brann
+    .skipgossipid 140063
+step
+    .goto 2248,36.118,68.325
+    >>Follow the arrow.
+    .complete 95297,6 --|1/1 Main Pathway searched
+step
+    .goto 2248,36.118,68.325
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Stormguard Vokmar::266151|r.
+    .complete 95297,7 --|1/1 Speak with Stormguard Vokmar
+    .target Stormguard Vokmar::266151
+    .skipgossipid 140066
+step
+    .goto 2248,27.814,68.403
+    >>Follow the arrow.
+    .complete 95297,8 --|1/1 Tyr found
+step
+    .goto 2248,27.771,68.497
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_High Speaker Brinthe::266226|r.
+    .turnin 95297 >>Turn in Path of the Keeper
+    .accept 95298 >>Accept Access Granted
+    .target High Speaker Brinthe::266226
+step
+    #completewith next
+    #hidewindow
+    .gossipoption 138938 >>1
+    .timer 40,Tyr Roleplay
+step
+    .goto 2248,28.013,68.947
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Tyr::260654|r.
+    .complete 95298,1 --|1/1 Speak with Tyr
+    .target Tyr::260654
+    .skipgossipid 138938
+step
+    .goto 2248,27.930,68.769
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on |cRXP_PICK_Tyr's Security Disc|r.
+    .complete 95298,2 --|1/1 Tyr's Security Disc collected
+step
+    .goto 2248,27.911,68.736
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran Thaurissan II::260658|r.
+    .turnin 95298 >>Turn in Access Granted
+    .accept 95299 >>Accept Family Road Trip
+    .target Dagran Thaurissan II::260658
+step
+    .goto 2339,29.774,59.660
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Waygate|r.
+    .complete 95299,2 --|1/1 Take the Waygate to the Archives (Optional)
+step
+    .goto 2367,50.754,61.522
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran in the Archives|r.
+    .complete 95299,3 --|1/1 Speak with Dagran in the Archives
+    .target Dagran in the Archives
+step
+    .goto 2367,49.992,71.886
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Waygate|r.
+    .complete 95299,4 --|1/1 Teleport to Uldaman (Optional)
+step
+    .goto 2603,19.669,28.475
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran in Uldaman|r.
+    .complete 95299,5 --|1/1 Speak with Dagran in Uldaman
+    .target Dagran in Uldaman
+step
+    .goto 2603,19.395,27.977
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brann Bronzebeard::260664|r.
+    .turnin 95299 >>Turn in Family Road Trip
+    .accept 95301 >>Accept No Competition
+    .target Brann Bronzebeard::260664
+step
+    .goto 2603,19.693,28.422
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran Thaurissan II::260665|r.
+    .accept 95300 >>Accept Clearance Chase
+    .target Dagran Thaurissan II::260665
+step
+    #completewith NoCompetitionA
+    #hidewindow
+    #loop
+    .goto 2603,14.890,36.710,20,0
+    .goto 2603,11.979,45.319,25,0
+    .goto 2603,20.091,53.420,25,0
+    .goto 2603,30.166,53.797,25,0
+    .goto 2603,13.700,51.344,25,0
+    +1
+step
+    #completewith next
+    >>Kill the |cRXP_ENEMY_Plundering Dynamos::260582|r, |cRXP_ENEMY_Nogginthumpin' Pillagers::260581|r, and |cRXP_ENEMY_Pilfering Crackshots::260583|r.
+    .complete 95301,1 --|8/8 Greaseshovel, Inc. looters slain
+    .mob Plundering Dynamos::260582
+    .mob Nogginthumpin' Pillagers::260581
+    .mob Pilfering Crackshots::260583
+step
+    >>Kill the |cRXP_ENEMY_Refti Protocol-Keeper::260585|r. Loot them for the |T1:0|t[|cRXP_LOOT_Security Disc Fragments|r].
+    .complete 95300,1 --|6/6 Security Disc Fragment collected
+    .mob Refti Protocol-Keeper::260585
+step
+    #label NoCompetitionA
+    >>Kill the |cRXP_ENEMY_Plundering Dynamos::260582|r, |cRXP_ENEMY_Nogginthumpin' Pillagers::260581|r, and |cRXP_ENEMY_Pilfering Crackshots::260583|r.
+    .complete 95301,1 --|8/8 Greaseshovel, Inc. looters slain
+    .mob Plundering Dynamos::260582
+    .mob Nogginthumpin' Pillagers::260581
+    .mob Pilfering Crackshots::260583
+step
+    .goto 2603,30.524,58.466,8,0
+    .goto 2603,32.495,74.171
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brann Bronzebeard::260669|r.
+    .turnin 95301 >>Turn in No Competition
+    .target Brann Bronzebeard::260669
+step
+    .goto 2603,32.834,73.707
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran Thaurissan II::260667|r.
+    .turnin 95300 >>Turn in Clearance Chase
+    .accept 95305 >>Accept Synthesis Scrap
+    .target Dagran Thaurissan II::260667
+step
+    .goto 2603,32.834,73.707
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran Thaurissan II::260667|r.
+    .complete 95305,1 --|1/1 Speak with Dagran (Optional)
+    .target Dagran Thaurissan II::260667
+    .skipgossipid 138968
+step
+    .goto 2603,32.834,73.707
+    >>Kill the |cRXP_ENEMY_Nifty "Two Boots" Boltdigger261098|r.
+    .complete 95305,2 --|1/1 Dagran defended
+    .mob Nifty "Two Boots" Boltdigger::261098
+step
+    .goto 2603,32.794,73.741
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran Thaurissan II::260667|r.
+    .turnin 95305 >>Turn in Synthesis Scrap
+    .accept 95303 >>Accept Security Training
+    .target Dagran Thaurissan II::260667
+step
+    #loop
+    .goto 2603,39.395,70.624,25,0
+    .goto 2603,51.173,72.103,20,0
+    .goto 2603,51.122,60.215,20,0
+    .goto 2603,64.819,62.394,20,0
+    .goto 2603,50.911,65.736,20,0
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Inactive Custodian::261092|r and |cRXP_PICK_Inactive Protocol-Keeper::265589|r.
+    *|cRXP_WARN_NOTE:|r They can turn hostile.
+    .target Inactive Protocol-Keeper::265589
+    .target Inactive Custodian::261092
+step
+    .goto 2603,68.365,62.515
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brann Bronzebeard::260668|r.
+    .turnin 95303 >>Turn in Security Training
+    .accept 95306 >>Accept Final Thoughts
+    .target Brann Bronzebeard::260668
+step
+    .goto 2603,68.365,62.515
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brann Bronzebeard::260668|r.
+    .complete 95306,1 --|1/1 Speak with Brann
+    .target Brann Bronzebeard::260668
+    .skipgossipid 139944
+step
+    .goto 2603,69.499,62.247
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Disc|r.
+    .complete 95306,2 --|1/1 Tyr's Security Disc collected
+step
+    .goto 2603,72.263,72.949,15,0
+    .goto 2603,77.473,63.341
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on |cRXP_PICK_Archaedas|r.
+    .complete 95306,3 --|1/1 Archaedas's Security Disc collected
+step
+    .goto 2603,76.509,58.219
+    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Waygate|r.
+    .complete 95306,4 --|1/1 Teleport to the Archives
+step
+    .goto 2367,50.774,61.763
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran Thaurissan II::226543|r.
+    .turnin 95306 >>Turn in Final Thoughts
+    .accept 95307 >>Accept Worldcore Revealed
+    .target Dagran Thaurissan II::226543
+step
+    .goto 2367,50.774,61.763
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dagran Thaurissan II::226543|r.
+    .complete 95307,1 --|1/1 Speak with Dagran
+    .target Dagran Thaurissan II::226543
+    .skipgossipid 138969
+step
+    .goto 2367,48.896,60.572
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Arator::260673|r.
+    .turnin 95307 >>Turn in Worldcore Revealed
+    .target Arator::260673
 ]])

@@ -2568,14 +2568,14 @@ step
     .isQuestAvailable 40249 --Vengeance Will Be Ours
     .goto 627,73.86,46.11
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Kor'vas Espinosangriento|r
-    .turnin 39247 >>Entrega la misión La cacería
+    .turnin 39247 >>Entrega la misión La caza
     .target Kor'vas Espinosangriento
 step
     #completewith next
     #label Turn in The Hunt
     .isQuestTurnedIn 40249 --Vengeance Will Be Ours
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Kor'vas Espinosangriento|r
-    .turnin 39247 >>Entrega la misión La cacería
+    .turnin 39247 >>Entrega la misión La caza
     .target Kor'vas Espinosangriento
 step
     #arrowtext Haz clic en el\n|cRXP_PICK_Portal|r
@@ -2591,7 +2591,7 @@ step
     #label ArtifactWeaponHavocZ
     .goto 720,59.31,57.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Kor'vas Espinosangriento|r
-    .turnin 39247 >>Entrega la misión La cacería
+    .turnin 39247 >>Entrega la misión La caza
     .target Kor'vas Espinosangriento
 ]])
 --Vengeance
