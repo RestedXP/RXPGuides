@@ -832,7 +832,7 @@ step
     #label CampQuest
     .goto 1429/0,-22.99,-9404.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 96627 >> Gebt die Quest Die Abenteurerin ab
+    .turnin 96627 >> Gebt die Quest Der Abenteurer ab
     .accept 95998 >> Akzeptiert die Quest Die große weite Welt
     .target Sam Sarsaparilla
 step
@@ -844,7 +844,7 @@ step
 step
     .goto 1429/0,-22.99,-9404.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Gebt die Quest Die große weite Welt
+    .turnin 95998 >> Gebt die Quest Die große weite Welt ab
     .accept 96626 >> Akzeptiert die Quest Grundlagen des Zeltens: Kochkunst
     .accept 97924 >> Akzeptiert Grundlagen des Zeltens: Kürschnerei
     .target Sam Sarsaparilla
@@ -852,7 +852,7 @@ step
 step
     .goto 1429/0,-22.99,-9404.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Gebt die Quest Die große weite Welt
+    .turnin 95998 >> Gebt die Quest Die große weite Welt ab
     .accept 96626 >> Akzeptiert die Quest Grundlagen des Zeltens: Kochkunst
     .accept 97921 >> Akzeptiert Grundlagen des Zeltens : Kräuterkunde
     .target Sam Sarsaparilla
@@ -860,7 +860,7 @@ step
 step
     .goto 1429/0,-22.99,-9404.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Gebt die Quest Die große weite Welt
+    .turnin 95998 >> Gebt die Quest Die große weite Welt ab
     .accept 96626 >> Akzeptiert die Quest Grundlagen des Zeltens: Kochkunst
     .accept 97923 >> Akzeptiert Grundlagen des Zeltens: Bergbau
     .target Sam Sarsaparilla
@@ -871,7 +871,7 @@ step
 step
     .goto 1429/0,-22.99,-9404.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Gebt die Quest Die große weite Welt
+    .turnin 95998 >> Gebt die Quest Die große weite Welt ab
     .accept 96626 >> Akzeptiert die Quest Grundlagen des Zeltens: Kochkunst
     .target Sam Sarsaparilla
 
@@ -3726,7 +3726,7 @@ step << Mage/Paladin
     .goto 1455/0,-992.68,-4742.08,20,0
     .goto 1455/0,-928.40,-4635.61,20,0 << Paladin
     .goto 1455/0,-931.8,-4627.59,20,0 << Mage
-    .goto 1455/0,-928.40,-4614.51,12 >>Reist in Richtung |cRXP_FRIENDLY_Dink|r << Mage
+    .goto 1455/0,-928.40,-4614.51,12 >>Reist zu |cRXP_FRIENDLY_Dink|r << Mage
     .goto 1455/0,-896.47,-4601.65,12 >>Reisen zu |cRXP_FRIENDLY_Brandur Ironhammer|r << Paladin
 step << Mage
     .goto 1455/0,-928.40,-4614.51
@@ -4115,7 +4115,7 @@ step
 step << Rogue
     #optional
     #completewith next
-    +|cRXP_WARN_Legt den|r |T135641:0|t[Handwerkerdolch] |cRXP_WARN_in eurer Nebenhand an|r
+    +|cRXP_WARN_Legt|r |T135641:0|t[Handwerkerdolch] |cRXP_WARN_in eurer Nebenhand an|r
     .use 2218
     .itemcount 2218,1
     .itemStat 17,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.8

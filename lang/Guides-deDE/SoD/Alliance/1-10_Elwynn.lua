@@ -30,18 +30,18 @@ step
     .target Deputy Willem
 step << Warrior/Rogue/Mage/Warlock
     .goto Elwynn Forest,46.4,40.3
-    .xp 2 >>Tötet |cRXP_ENEMY_Young Wolves|r bis ihr Stufe 2 erreicht (4 Mobs)
-    >>Plündert sie, ihr benötigt 15 Kupfer für Runen und Training << Rogue/Warrior
+    .xp 2 >>Tötet |cRXP_ENEMY_Junge Wölfe|r bis ihr Stufe 2 erreicht (4 Mobs)
+    >>Plündert sie, ihr benötigt 15 Kupfer für Runen und Erlernen << Rogue/Warrior
     >>Plündert sie, ihr benötigt 30 Kupfer für Handschuhe und Runen << Mage
     >>Plündert sie, ihr benötigt 40 Kupfer für Armschienen, Training und Runen << Warlock
 step << Mage/Warlock
     .goto Elwynn Forest,47.57,41.43
-    >>|cRXP_WARN_Falls ihr nicht 30 Kupfer Wert an Müll habt, tötet mehr Wölfe|r << Mage
-    >>|cRXP_WARN_Falls ihr nicht 40 Kupfer Wert an Müll habt, tötet mehr Wölfe|r << Warlock
+    >>|cRXP_WARN_Falls ihr nicht 30 Kupfer an Müll habt, tötet mehr Wölfe|r << Mage
+    >>|cRXP_WARN_Falls ihr nicht 40 Kupfer an Müll habt, tötet mehr Wölfe|r << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dermot Johns|r
     >>|cRXP_WARN_Passt auf, verkauft keine Ausrüstung, die ihr anlegen könnt|r
-    >>Verkauft Müll und kauft die |T132952:0|t[Dünne Stoffhandschuhe], ihr werdet sie bald gravieren << Mage
-    >>Verkauft Müll und kauft die |T132602:0|t[Dünne Stoffarmschienen], ihr werdet sie bald gravieren << Warlock
+    >>Verkauft Müll und kauft die |T132952:0|t[Dünnen Stoffhandschuhe], ihr werdet sie bald gravieren << Mage
+    >>Verkauft Müll und kauft die |T132602:0|t[Dünnen Stoffarmschienen], ihr werdet sie bald gravieren << Warlock
     .collect 2119,1 << Mage --Thin Cloth Gloves (1)
     .collect 3600,1 << Warlock --Thin Cloth Bracers (1)
     .target Dermot Johns
@@ -51,7 +51,7 @@ step << Warrior/Rogue/Mage/Warlock
     >>|cRXP_WARN_Passt auf, verkauft keine Ausrüstung, die ihr anlegen könnt|r
     .vendor >>|cRXP_BUY_Verkauft euren Müll und kauft die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrausches|r] << Warrior
     .vendor >>|cRXP_BUY_Verkauft euren Müll und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune des Schattenschlags|r]|r << Rogue
-    .vendor >>|cRXP_BUY_Kauft alle wichtigen Wirkungsbereich-Runen|r << Mage
+    .vendor >>|cRXP_BUY_Kauft alle wichtigen AoE-Runen|r << Mage
     .vendor >>|cRXP_BUY_Kauft alle der folgenden Runen:|r << Warlock
     .collect 204806,1 << Warrior --Rune of Victory Rush
     .collect 204795,1 << Rogue --Rune of Shadowstrike
@@ -70,7 +70,7 @@ step << Warrior/Rogue/Mage/Warlock
 step << Warrior/Rogue/Mage
     .train 400105 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Schattenschlags|r], um |T132323:0|t[Schattenschlag] zu trainieren, ihr werdet es bald gravieren << Rogue
     .train 403470 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrauschs|r] um |T132342:0|t[Siegesrausch] zu trainieren, ihr werdet sie bald eingravieren << Warrior
-    .train 401768 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r] um |T135820:0|t[Lebende Flamme] zu erlernen << Mage
+    .train 401768 >> Benutzt die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r], um |T135820:0|t[Lebende Flamme] zu erlernen << Mage
     .train 415936 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Bombe|r] um |T236220:0|t[Lebende Bombe] zu erlernen << Mage
     .train 401759 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Feuerfontäne|r] um |T236207:0|t[Feuriger Schub] zu erlernen << Mage
     .train 440858 >> Benutzt die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Gefrorene Kugel|r] um |T135851:0|t[Gefrorene Kugel] zu erlernen << Mage
@@ -615,7 +615,7 @@ step << Priest/Warrior/Paladin
     #season 2
     #optional
     #completewith RuneWorkers
-    .goto 1429,48.198,41.890,12 >> Verlassen Abtei von Nordhain
+    .goto 1429,48.198,41.890,12 >> Verlasst die Abtei von Nordhain
 step
     #xprate >1.59
     #season 2
@@ -776,7 +776,7 @@ step << Human Paladin/Warrior/Priest
     #season 2
     #optional
     #completewith next
-    .goto 1429,48.279,42.171,8 >>Verlassen Abtei von Nordhain
+    .goto 1429,48.279,42.171,8 >>Verlasst die Abtei von Nordhain
     .isQuestTurnedIn 15 << Warrior/Priest
     .isQuestTurnedIn 18 << Paladin
 step << Warlock
@@ -3246,7 +3246,7 @@ step << Mage/Paladin
     .goto Ironforge,35.30,32.76,20,0
     .goto Ironforge,27.17,12.58,20,0 << Paladin
     .goto Ironforge,27.60,11.06,20,0 << Mage
-    .goto Ironforge,26.8,8.6,12 >>Reist in Richtung |cRXP_FRIENDLY_Dink|r << Mage
+    .goto Ironforge,26.8,8.6,12 >>Reist zu |cRXP_FRIENDLY_Dink|r << Mage
     .goto Ironforge,23.131,6.143,12 >>Reisen zu |cRXP_FRIENDLY_Brandur Ironhammer|r << Paladin
 step << Mage
     #xprate >1.49

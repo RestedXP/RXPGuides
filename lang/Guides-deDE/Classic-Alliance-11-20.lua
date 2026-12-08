@@ -2197,7 +2197,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Farmt die |cRXP_ENEMY_Furbolgs|r im Camp. |cRXP_WARN_Dies ist ein Hyperspawn-Gebiet|r – das bedeutet, dass das Spiel Respawns erzwingt, wenn genügend Mobs tot sind. Dies macht es zu einem |cRXP_WARN_ÄUSSERST effizienten Farmspot|r für dieses Level (XP/Std. ist mit Questen vergleichbar)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Das Abschließen dieses Grinds wird euch ermöglichen, später ganz Dunkelküste durch zu questen, ohne gegen höherstufige Mobs kämpfen zu müssen|r
     >>Passt auf, da die |cRXP_ENEMY_Pfadfinder der Schwarzfelle|r |T132152:0|t[Hauen] nutzen und die kann euch bis zu 3 Mal gleichzeitig treffen
     >>|cRXP_ENEMY_Windsprecher der Schwarzfelle|r wirken |T136022:0|t[Windstoß] - einen Nahkampf-Stun, |cRXP_WARN_bewegt euch aus der Nahkampfreichweite, wenn sie ihn wirken|r, um nicht betäubt zu werden
@@ -2220,7 +2220,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Farmt die |cRXP_ENEMY_Furlbogs|r im Camp. |cRXP_WARN_Dies ist ein Hyperspawn-Gebiet|r – das bedeutet, dass das Spiel Respawns erzwingt, wenn genügend Mobs tot sind. Dies macht es zu einem |cRXP_WARN_ÄUSSERST effizienten Farmspot|r für dieses Level (XP/Std. ist mit Questen vergleichbar)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Das Abschließen dieses Grinds wird euch ermöglichen, später ganz Dunkelküste durch zu questen, ohne gegen höherstufige Mobs kämpfen zu müssen|r
     >>Passt auf, da die |cRXP_ENEMY_Pfadfinder der Schwarzfelle|r |T132152:0|t[Hauen] nutzen und die kann euch bis zu 3 Mal gleichzeitig treffen
     >>|cRXP_ENEMY_Windsprecher der Schwarzfelle|r wirken |T136022:0|t[Windstoß] - einen Nahkampf-Stun, |cRXP_WARN_bewegt euch aus der Nahkampfreichweite, wenn sie ihn wirken|r, um nicht betäubt zu werden
@@ -2243,7 +2243,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Farmt die |cRXP_ENEMY_Furlbogs|r im Camp. |cRXP_WARN_Dies ist ein Hyperspawn-Gebiet|r – das bedeutet, dass das Spiel Respawns erzwingt, wenn genügend Mobs tot sind. Dies macht es zu einem |cRXP_WARN_ÄUSSERST effizienten Farmspot|r für dieses Level (XP/Std. ist mit Questen vergleichbar)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Das Abschließen dieses Grinds wird euch ermöglichen, später ganz Dunkelküste durch zu questen, ohne gegen höherstufige Mobs kämpfen zu müssen|r
     >>Passt auf, da die |cRXP_ENEMY_Pfadfinder der Schwarzfelle|r |T132152:0|t[Hauen] nutzen und die kann euch bis zu 3 Mal gleichzeitig treffen
     >>|cRXP_ENEMY_Windsprecher der Schwarzfelle|r wirken |T136022:0|t[Windstoß] - einen Nahkampf-Stun, |cRXP_WARN_bewegt euch aus der Nahkampfreichweite, wenn sie ihn wirken|r, um nicht betäubt zu werden
@@ -2266,7 +2266,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Farmt die |cRXP_ENEMY_Furlbogs|r im Camp. |cRXP_WARN_Dies ist ein Hyperspawn-Gebiet|r – das bedeutet, dass das Spiel Respawns erzwingt, wenn genügend Mobs tot sind. Dies macht es zu einem |cRXP_WARN_ÄUSSERST effizienten Farmspot|r für dieses Level (XP/Std. ist mit Questen vergleichbar)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Das Abschließen dieses Grinds wird euch ermöglichen, später ganz Dunkelküste durch zu questen, ohne gegen höherstufige Mobs kämpfen zu müssen|r
     >>Passt auf, da die |cRXP_ENEMY_Pfadfinder der Schwarzfelle|r |T132152:0|t[Hauen] nutzen und die kann euch bis zu 3 Mal gleichzeitig treffen
     >>|cRXP_ENEMY_Windsprecher der Schwarzfelle|r wirken |T136022:0|t[Windstoß] - einen Nahkampf-Stun, |cRXP_WARN_bewegt euch aus der Nahkampfreichweite, wenn sie ihn wirken|r, um nicht betäubt zu werden
@@ -2614,7 +2614,7 @@ step
 step
 	#xprate <1.5 --<< !NightElf/Hunter
     .goto 1439,51.288,24.554
-    >>Klickt auf die|cRXP_PICK_Dröhnkiste 323|r auf dem Boden
+    >>Klickt auf die |cRXP_PICK_Dröhnkiste 323|r auf dem Boden
     .accept 1003 >> Akzeptiert die Quest Dröhnkiste 525
     .isQuestTurnedIn 1002
 
@@ -3506,7 +3506,7 @@ step << Hunter
     #xprate <1.5
     #season 0
     .goto 1439,31.251,87.419
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4733 >> Akzeptiert die Quest Gestrandete Meereskreatur
     >>|cRXP_WARN_Diese Quest kann SEHR schwierig sein. Bekämpft die |cRXP_ENEMY_Murlocs|r einzeln, Andernfalls könntest du die Aggro von mehreren gleichzeitig auf dich ziehen.|r
     >>|cRXP_WARN_Achtet auf |cRXP_ENEMY_Orakel der Grauflossen|r'|r |T136048:0|t[Blitzschlag] |cRXP_WARN_Schaden, sie können auch mit|r |T136052:0|t[Welle der Heilung]|r heilen
@@ -10030,7 +10030,7 @@ step
 step
     #xprate >1.49
     .goto 1439,32.644,80.711
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4730 >> Akzeptiert die Quest Gestrandete Meereskreatur
 step
     #xprate >1.49
@@ -10071,7 +10071,7 @@ step
     #xprate >1.49
     #label SeaCreatureEnd
     .goto 1439,31.251,87.419
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4733 >> Akzeptiert die Quest Gestrandete Meereskreatur
     >>|cRXP_WARN_Diese Quest kann SEHR schwierig sein. Bekämpft die |cRXP_ENEMY_Murlocs|r einzeln, Andernfalls könntest du die Aggro von mehreren gleichzeitig auf dich ziehen.|r
     .link https://youtu.be/lfQM3Q-Ag5A >> |cRXP_WARN_Klickt hier für einen Videoleitfaden|r
@@ -10149,7 +10149,7 @@ step
     #xprate <1.5
     #optional
     .goto 1439,31.251,87.419
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4733 >> Akzeptiert die Quest Gestrandete Meereskreatur
     >>|cRXP_WARN_Diese Quest kann SEHR schwierig sein. Bekämpft die |cRXP_ENEMY_Murlocs|r einzeln, Andernfalls könntest du die Aggro von mehreren gleichzeitig auf dich ziehen.|r
     .link https://youtu.be/lfQM3Q-Ag5A >> |cRXP_WARN_Klickt hier für einen Videoleitfaden|r
@@ -10169,7 +10169,7 @@ step
     #xprate <1.5
     #optional
     .goto 1439,32.644,80.711
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4730 >> Akzeptiert die Quest Gestrandete Meereskreatur
 step
 	#xprate <1.5
@@ -10243,7 +10243,7 @@ step
     .goto 1439,42.004,81.688
     >>Eskortiert |cRXP_FRIENDLY_Volcor|r
     >>Nachdem ihr die 3. Fackel überquert und die Höhle verlassen habt, spawnet ein |cRXP_ENEMY_Furbog|r von beiden Seiten und greift |cRXP_FRIENDLY_Volcor|r an
-    >>Auf halbem Weg zur Straße spawnen |cRXP_ENEMY_Furbolgs|r von beiden Seiten und greifen |cRXP_FRIENDLY_Volcor|r an
+    >>Halfway to the road, a |cRXP_ENEMY_Furbolgs|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
     .complete 994,1 --Help Volcor to the road (1)
     .isQuestTurnedIn 993
 step
@@ -10500,7 +10500,7 @@ step
     #xprate <1.59
     .goto Ashenvale,33.30,67.79
     >>Loote die |cRXP_PICK_Mit Sternenstaub bedeckter Busch|r für |cRXP_LOOT_Hand voll Sternenstaub|r
-    >>|cRXP_WARN_Ihre Spawpunkte sind über die gesamte Insel verstreut|r
+    >>|cRXP_WARN_Ihre Spawnpunkte sind über die gesamte Insel verstreut|r
     .complete 1034,1
 step
     #xprate <1.59
@@ -11041,7 +11041,7 @@ step
 step
     #xprate >1.49
     .goto 1439,32.644,80.711
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4730 >> Akzeptiert die Quest Gestrandete Meereskreatur
 step
     #xprate >1.49
@@ -11080,7 +11080,7 @@ step
     .accept 4732 >> Akzeptiert die Quest Gestrandete Meeresschildkröte
 step
     .goto 1439,31.251,87.419
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4733 >> Akzeptiert die Quest Gestrandete Meereskreatur
     >>|cRXP_WARN_Diese Quest kann SEHR schwierig sein. Bekämpft die |cRXP_ENEMY_Murlocs|r einzeln, Andernfalls könntest du die Aggro von mehreren gleichzeitig auf dich ziehen.|r
     .link https://youtu.be/lfQM3Q-Ag5A >> |cRXP_WARN_Klickt hier für einen Videoleitfaden|r
@@ -11099,7 +11099,7 @@ step
     #xprate <1.5
     #optional
     .goto 1439,32.644,80.711
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4730 >> Akzeptiert die Quest Gestrandete Meereskreatur
 step
     #xprate <1.5

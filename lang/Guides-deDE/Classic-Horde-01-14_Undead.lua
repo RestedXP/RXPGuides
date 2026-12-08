@@ -2781,7 +2781,7 @@ step << skip
     #xprate <1.5 << !Mage !Warlock
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
 step << skip -- !Mage !Warlock
     #xprate >1.49
@@ -3488,7 +3488,7 @@ step << skip
     #label UndercityLS2
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
     .zoneskip Undercity,1
     .isOnQuest 1886 << Rogue
@@ -3909,7 +3909,7 @@ step << skip --Rogue/Warrior
     #label UndercityLS3
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
     .zoneskip Undercity,1
     .itemcount 7231,<1 << Rogue --Astor's Letter of Introduction (0)
@@ -4302,7 +4302,7 @@ step
     .target Rane Yorick
 step
     #completewith ArugalTurnin
-    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn des Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihn fern!|r
+    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn von Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihm fern!|r
     .unitscan Son of Arugal
 step
     #completewith Nightlash
@@ -4468,7 +4468,7 @@ step
     .goto Silverpine Forest,56.06,45.75,40,0
     .goto Silverpine Forest,55.45,49.18,40,0
     .goto Silverpine Forest,56.80,45.86,40,0
-    >>Tötet |cRXP_ENEMY_Moonrage-Nimmersatt|r und |cRXP_ENEMY_Moonrage-Dunkelseele|r. Plündert sie für |cRXP_LOOT_Dunkelseelenfessel|r
+    >>Tötet |cRXP_ENEMY_Moonrage-Nimmersatt|r und |cRXP_ENEMY_Moonrage-Dunkelseele|r. Plündert sie für ihre |cRXP_LOOT_Fesseln|r
     >>|cRXP_WARN_Passt auf!|r |cRXP_ENEMY_Moonrage-Dunkelseele|r |cRXP_WARN_werden rasend, wenn ihre Gesundheit unter 25% fällt. Tötet sie schnell, wenn sie wenig Leben haben.|r
     .complete 423,1 --Glutton Shackle (6)
     .mob +Moonrage Glutton
@@ -5041,7 +5041,7 @@ step << skip --Undead !Rogue !Warrior
     #xprate <1.5
     .goto Undercity,69.46,25.85 << Priest/Mage/Warlock
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Springt auf den Stapel Fässer, dann meldet euch dann ab und wieder an|r << Priest/Mage/Warlock
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
     .zoneskip Undercity,1
     .dungeon !RFC
@@ -5413,7 +5413,7 @@ step
     .target Takrin Pathseeker
 step
     #completewith next
-    .subzone 379 >> Reist zur Fernwacht
+    .subzone 379 >> Reist zum Farwatch-Posten
 step
     .goto The Barrens,62.27,19.38
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kargal|r
@@ -5568,7 +5568,7 @@ step
     .train 401759 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Feuerfontäne|r] um |T236207:0|t[Feuriger Schub] zu erlernen << Mage
     .train 440858 >> Benutzt die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Gefrorene Kugel|r] um |T135851:0|t[Gefrorene Kugel] zu erlernen << Mage
     .train 401760 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Eislanze|r] um |T135844:0|t[Eislanze] zu erlernen << Mage
-    .train 401768 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r] um |T135820:0|t[Lebende Flamme] zu erlernen << Mage
+    .train 401768 >> Benutzt die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r], um |T135820:0|t[Lebende Flamme] zu erlernen << Mage
     .train 416009 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune der Taktiken|r] um |T136150:0|t[Dämonische Taktiken] zu erlernen << Warlock
     .train 425476 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Pakts|r] um |T237562:0|t[Dämonischer Pakt] zu erlernen << Warlock
     .train 416015 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Verbrennens|r] um |T135789:0|t[Verbrennen] zu erlernen << Warlock
@@ -8781,7 +8781,7 @@ step << skip --Warlock
     #xprate <2.1
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
 step << skip --!Mage !Warlock
     #xprate <2.1
@@ -9859,7 +9859,7 @@ step
     .target Takrin Pathseeker
 step
     #completewith next
-    .subzone 379 >> Reist zur Fernwacht
+    .subzone 379 >> Reist zum Farwatch-Posten
 step
     .goto The Barrens,62.27,19.38
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kargal|r

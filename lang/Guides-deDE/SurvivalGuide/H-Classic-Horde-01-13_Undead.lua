@@ -1415,7 +1415,7 @@ step
     .goto Durotar,59.94,57.61,5,0
     .goto Durotar,59.27,57.65
     >>|cRXP_WARN_Geht die Treppen in der Burg hinauf|r
-    >>Öffnet |cRXP_PICK_Benedict's Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
+    >>Öffnet |cRXP_PICK_Benedicts Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
     >>Benutzt den |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r] um die Quest zu starten
     .collect 4881,1,830 --Collect Aged Envelope (1)
     .accept 830 >>Akzeptiert die Quest Die Befehle des Admirals
@@ -2026,7 +2026,7 @@ step
     .isOnQuest 834
 step
     #completewith next
-    .goto Durotar,46.37,22.94,50 >> Reist nach Rezlak
+    .goto Durotar,46.37,22.94,50 >> Reist zu Rezlak
 step
     .goto Durotar,46.37,22.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rezlak|r
@@ -2633,7 +2633,7 @@ step << Warlock/Mage/Rogue/Priest
 step << Warlock
     #completewith next
     .goto Tirisfal Glades,51.06,67.57
-    >>Plündert |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
+    >>Beute |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
     .complete 1473,1 --Egalin's Grimoire (1)
 step
     #label ScarletCrusade1
@@ -2694,7 +2694,7 @@ step << Warlock
 step << skip --Warlock
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
 step << Warlock
     #completewith next
@@ -2746,7 +2746,7 @@ step
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,45.08,31.15,60,0
-    >>Tötet |cRXP_ENEMY_Thurman|r und |cRXP_ENEMY_Gregor|r. Plündert sie für ihre |cRXP_LOOT_Überreste|r. Sie können umher patroullieren
+    >>Tötet |cRXP_ENEMY_Thurman|r und |cRXP_ENEMY_Gregor|r. Plündert sie für ihre |cRXP_LOOT_überreste|r. Sie können umher patroullieren
     .complete 354,3 --Thurman's Remains (1)
     .unitscan +Thurman Agamand
     .complete 354,1 --Gregor's Remains (1)
@@ -3253,7 +3253,7 @@ step
     .itemcount 2876,5
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r, |cRXP_FRIENDLY_Zygand|r, |cRXP_FRIENDLY_Sevren|r und |cRXP_FRIENDLY_Johaan|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target +Deathguard Burgess
     .goto Tirisfal Glades,60.93,52.01
     .turnin 371 >>Gebt die Quest Im Krieg mit dem Scharlachroten Kreuzzug ab
@@ -3274,7 +3274,7 @@ step
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r, |cRXP_FRIENDLY_Zygand|r, |cRXP_FRIENDLY_Sevren|r und |cRXP_FRIENDLY_Johaan|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target +Deathguard Burgess
     .goto Tirisfal Glades,60.93,52.01
     .turnin 371 >>Gebt die Quest Im Krieg mit dem Scharlachroten Kreuzzug ab
@@ -3292,7 +3292,7 @@ step
     .group
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r, |cRXP_FRIENDLY_Zygand|r, |cRXP_FRIENDLY_Sevren|r und |cRXP_FRIENDLY_Johaan|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target +Deathguard Burgess
     .goto Tirisfal Glades,60.93,52.01
     .turnin 371 >>Gebt die Quest Im Krieg mit dem Scharlachroten Kreuzzug ab
@@ -3311,7 +3311,7 @@ step
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r, |cRXP_FRIENDLY_Zygand|r, |cRXP_FRIENDLY_Sevren|r und |cRXP_FRIENDLY_Johaan|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target +Deathguard Burgess
     .goto Tirisfal Glades,60.93,52.01
     .turnin 371 >>Gebt die Quest Im Krieg mit dem Scharlachroten Kreuzzug ab
@@ -3750,7 +3750,7 @@ step
     .isOnQuest 408
 step << Warrior
     #optional
-    .abandon 1821 >> Brecht die Quest Agamand-Erbstücke ab
+    .abandon 1821 >> Brecht die Quest Agamand-Erbstücke ab.
     .isOnQuest 1821
 step
     #label LeaveUndercity3

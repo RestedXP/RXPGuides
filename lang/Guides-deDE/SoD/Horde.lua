@@ -23,8 +23,8 @@ step
     .goto Mulgore,48.6,16.1,90,0
     .goto Mulgore,51.8,33.8,90,0
     .goto Mulgore,56.2,32.9
-    >>Sucht nach |cRXP_ENEMY_Arra'Chea|r (großes schwarzes Kodo). Er läuft im Uhrzeigersinn. Tötet ihn und sammelt die Beute |T134419:0|t[|cRXP_FRIENDLY_Rune des wütenden Donners|r] << Warrior
-    >>Sucht nach |cRXP_ENEMY_Arra'Chea|r (großes schwarzes Kodo). Er läuft im Uhrzeigersinn. Tötet ihn und sammelt die Beute |T134419:0|t[|cRXP_FRIENDLY_Rune des Explosivschusses|r] << Hunter
+    >>Sucht nach |cRXP_ENEMY_Arra'Chea|r (großer schwarzer Kodo). Er läuft im Uhrzeigersinn. Tötet ihn und plündert ihn für die |T134419:0|t[|cRXP_FRIENDLY_Rune des wütenden Donners|r] << Warrior
+    >>Sucht nach |cRXP_ENEMY_Arra'Chea|r (großer schwarzer Kodo). Er läuft im Uhrzeigersinn. Tötet ihn und plündert ihn für die |T134419:0|t[|cRXP_FRIENDLY_Rune des Explosivschusses|r] << Hunter
     .collect 204809,1 << Warrior --Rune of Furious Thunder(1)
     .collect 206169,1 << Hunter --Rune of Explosive Shot (1)
     .mob Arra'Chea

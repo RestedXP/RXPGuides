@@ -428,11 +428,11 @@ step
     #requires Galgar << Warlock
     .goto Durotar,44.63,68.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thazz'ril|r
-    .accept 5441 >>Annehmen Faule Peons
+    .accept 5441 >>Akzeptiert die Quest Faule Peons
     .target Foreman Thazz'ril
 step
     #completewith Sting
-    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
+    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
 step
     #completewith Tails
@@ -684,7 +684,7 @@ step
 	.goto Durotar,47.28,62.80,25,0
 	.goto Durotar,46.08,62.98,25,0
 	.goto Durotar,44.67,64.92,25,0
-    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
+    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
 step << !Warrior !Rogue !Shaman
     #loop
@@ -916,7 +916,7 @@ step
 step << Priest
     .goto Durotar,42.36,68.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ken'jai|r
-	.accept 5649 >> Annehmen Der Spiritualität geneigt << Troll Priest
+	.accept 5649 >> Akzeptiert die Quest Der Spiritualität geneigt << Troll Priest
 	.train 591 >>Erlernt |T135924:0|t[Heilige Pein]
     .train 17 >>Erlernt |T135940:0|t[Machtwort: Schild]
     .target Ken'jai
@@ -1559,7 +1559,7 @@ step
     .goto Durotar,59.94,57.61,5,0
     .goto Durotar,59.27,57.65
     >>|cRXP_WARN_Geht die Treppen in der Burg hinauf|r
-    >>Öffnet |cRXP_PICK_Benedict's Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
+    >>Öffnet |cRXP_PICK_Benedicts Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
     >>Benutzt den |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r] um die Quest zu starten
     .collect 4881,1,830 --Collect Aged Envelope (1)
     .accept 830 >>Akzeptiert die Quest Die Befehle des Admirals
@@ -2403,13 +2403,13 @@ step << Shaman
     .mob Razormane Thornweaver
 step << Shaman
     #completewith next
-    .goto The Barrens,52.34,29.27,150 >> Reist zum Wegekreuz
+    .goto The Barrens,52.34,29.27,150 >> Reist nach Crossroads
 step << Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zargh|r, |cRXP_FRIENDLY_Sergra|r, |cRXP_FRIENDLY_Thork|r und |cRXP_FRIENDLY_Gazrog|r
     .accept 6365 >>Akzeptiert die Quest Fleisch für Orgrimmar
     .target +Zargh
     .goto The Barrens,52.62,29.84
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target +Sergra Darkthorn
     .goto The Barrens,52.23,31.00
@@ -2500,7 +2500,7 @@ step
     .isOnQuest 834
 step << !Hunter
     #completewith next
-    .goto Durotar,46.37,22.94,50 >> Reist nach Rezlak
+    .goto Durotar,46.37,22.94,50 >> Reist zu Rezlak
 step << !Hunter
     .goto Durotar,46.37,22.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rezlak|r
@@ -2606,7 +2606,7 @@ step << Hunter
     .mob Bloodtalon Scythemaw
 step << Hunter
     #completewith next
-    .goto Durotar,46.37,22.94,50 >> Reist nach Rezlak
+    .goto Durotar,46.37,22.94,50 >> Reist zu Rezlak
 step << Hunter
     #label Rezlak
     .goto Durotar,46.37,22.94
@@ -3156,7 +3156,7 @@ step << Hunter
     .goto Durotar,34.44,44.53,50,0
     .goto Durotar,34.27,47.02,50,0
     .goto Durotar,34.71,42.30
-    >>Reist südlich entlang des Flusses zur Fernwacht
+    >>Reist südlich entlang des Flusses zum Farwatch-Posten
     >>Tötet |cRXP_ENEMY_Schaudermagenkrokilisk|r auf dem Weg. Plündert sie für |cRXP_LOOT_Krons Amulett|r
     >>|cRXP_WARN_Überspringt und brecht die Quest ab, falls es nicht droppt.|r
     .complete 816,1 --Kron's Amulet (1)
@@ -3235,7 +3235,7 @@ step << Shaman/Hunter
     .isQuestComplete 816
 step << Shaman/Hunter
     #label FarWatchPost
-    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
+    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
     .zoneskip The Barrens
 step << Shaman/Hunter
     .goto The Barrens,62.27,19.38
@@ -3265,14 +3265,14 @@ step << Shaman
     .target Kranal Fiss
 step << Hunter
     #completewith next
-    .goto The Barrens,52.34,29.27,150 >> Reist zum Wegekreuz
+    .goto The Barrens,52.34,29.27,150 >> Reist nach Crossroads
 step << Hunter
     #label HunterCrossRoadsVisit1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zargh|r, |cRXP_FRIENDLY_Sergra|r, |cRXP_FRIENDLY_Thork|r und |cRXP_FRIENDLY_Gazrog|r
     .accept 6365 >>Akzeptiert die Quest Fleisch für Orgrimmar
     .target +Zargh
     .goto The Barrens,52.62,29.84
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target +Sergra Darkthorn
     .goto The Barrens,52.23,31.00
@@ -3409,7 +3409,7 @@ step << Hunter
     .xp 11+6980 >> Farmt bis 6980/8800 XP
 step << Shaman/Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zargh|r, |cRXP_FRIENDLY_Sergra|r und |cRXP_FRIENDLY_Thork|r
-    .turnin 6386 >> Kehrt zum Wegekreuz zurück
+    .turnin 6386 >> Gebt die Quest Kehrt nach Crossroads zurück ab
     .target +Zargh
     .goto The Barrens,52.62,29.84
     .turnin 844 >>Gebt die Quest Ebenenschreiter-Bedrohung ab
@@ -3434,7 +3434,7 @@ step << Shaman/Hunter
 step << Shaman/Hunter
     .goto The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein im Wegekreuz
+    .home >>Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .subzoneskip 380,1
@@ -3641,7 +3641,7 @@ step << skip --Orc Rogue/Troll Rogue
     #optional
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip im Magieviertel durch, indem ihr euren Charakter auf dem höchsten Teil der untersten Treppe positioniert, bis es aussieht, als würde er schweben, dann aus- und wieder einloggen|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
     .zoneskip Tirisfal Glades
 step << Orc Rogue/Troll Rogue
@@ -4187,7 +4187,7 @@ step << Warlock
     #optional
     #completewith next
     .goto Tirisfal Glades,51.06,67.57
-    >>Plündert |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
+    >>Beute |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
     .complete 1473,1 --Egalin's Grimoire (1)
     .isQuestAvailable 1504
 step
@@ -4255,7 +4255,7 @@ step << Warlock
 step << skip --Warlock
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
 step << Warlock
     #completewith next
@@ -4318,7 +4318,7 @@ step
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,45.08,31.15,60,0
-    >>Tötet |cRXP_ENEMY_Thurman|r und |cRXP_ENEMY_Gregor|r. Plündert sie für ihre |cRXP_LOOT_Überreste|r. Sie können umher patroullieren
+    >>Tötet |cRXP_ENEMY_Thurman|r und |cRXP_ENEMY_Gregor|r. Plündert sie für ihre |cRXP_LOOT_überreste|r. Sie können umher patroullieren
     .complete 354,3 --Thurman's Remains (1)
     .unitscan +Thurman Agamand
     .complete 354,1 --Gregor's Remains (1)
@@ -4842,7 +4842,7 @@ step
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r, |cRXP_FRIENDLY_Zygand|r, |cRXP_FRIENDLY_Sevren|r und |cRXP_FRIENDLY_Johaan|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target +Deathguard Burgess
     .goto Tirisfal Glades,60.93,52.01
     .turnin 371 >>Gebt die Quest Im Krieg mit dem Scharlachroten Kreuzzug ab
@@ -4864,7 +4864,7 @@ step
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r, |cRXP_FRIENDLY_Zygand|r, |cRXP_FRIENDLY_Sevren|r und |cRXP_FRIENDLY_Johaan|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target +Deathguard Burgess
     .goto Tirisfal Glades,60.93,52.01
     .turnin 371 >>Gebt die Quest Im Krieg mit dem Scharlachroten Kreuzzug ab
@@ -5377,7 +5377,7 @@ step
     .isOnQuest 408
 step << Warrior
     #optional
-    .abandon 1821 >> Brecht die Quest Agamand-Erbstücke ab
+    .abandon 1821 >> Brecht die Quest Agamand-Erbstücke ab.
     .isOnQuest 1821
 step << Shaman/Hunter
     #optional

@@ -30,7 +30,7 @@ step
 step
     .goto 1413/1,-2666.68,-481.94
 >>Sprecht mit |cRXP_FRIENDLY_Sergra Darkthorn|r
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
 .target Sergra Darkthorn
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
 step << Troll Mage
@@ -46,7 +46,7 @@ step
 step
     .goto 1413/1,-2645.40,-406.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >> Setzt euren Ruhestein im Wegekreuz
+    .home >> Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
 step
     .goto 1413/1,-2595.75,-468.43
@@ -56,7 +56,7 @@ step
     .accept 5041 >>Akzeptiert die Quest Vorräte für Crossroads
 step
     .goto 1413/1,-2595.75,-441.40
-    .fp The Crossroads >> Erlernt die Flugroute beim Wegekreuz
+    .fp The Crossroads >> Erlernt die Flugroute nach Crossroads
 step << Troll Mage
     >>Geht NICHT nach Orgrimmar
     .goto 1413/1,-2595.75,-434.64
@@ -243,7 +243,7 @@ step
     .accept 888 >>Akzeptiert die Quest Gestohlene Beute
 step
     .goto 1413/1,-3769.19,-898.12
-    .fly Crossroads >> Fliege nach Das Wegekreuz
+    .fly Crossroads >> Fliegt nach Crossroads
 step
     .goto 1413/1,-2595.75,-468.43
 .target Thork
@@ -438,7 +438,7 @@ step
     .accept 1061 >>Akzeptiert die Quest Die Geister des Steinkrallengebirges
 step
     #completewith next
-    .hs >>Ruhestein nach Das Wegekreuz
+    .hs >>Ruhestein nach Crossroads
 step << Troll Mage
     .goto 1413/1,-2707.22,-407.62
 .target Zargh
@@ -599,7 +599,7 @@ step
 step
     .goto 1413/1,-1886.42,-2387.20
     .fp Camp Taurajo >> Erlernt die Camp Taurajo-Flugroute
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
 step
     .goto 1413/1,-2636.28,-434.64
 .target Gazrog
@@ -904,7 +904,7 @@ step
     .turnin 821 >>Gebt die Quest Chens leeres Fässchen ab
 step
     .goto 1413/1,-3771.22,-894.07
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
 step
     .goto 1413/1,-2666.68,-481.94--??
 >>Sprecht mit |cRXP_FRIENDLY_Tonga Runetotem|r
@@ -1052,7 +1052,7 @@ step
 step
 	.goto 1456/1,26.07,-1196.75
     .fp Thunder Bluff >> Erlernt die Flugroute nach Thunder Bluff
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
 step
     >>Tötet Serena Blutfeder. Plündert sie für ihren Kopf
 	.goto 1413/1,-1349.35,788.24
@@ -1119,7 +1119,7 @@ step
 	>>Spezialisiert euch auf Frostschaden AoE , falls ihr das noch nicht getan habt
 step
     .goto 1456/1,28.19,-1197.92
-    .fly The Crossroads >>Fliege nach Das Wegekreuz
+    .fly The Crossroads >>Fliegt nach Crossroads
 step
     .goto 1413/1,-2605.88,-475.180
 	>>Geh nach oben

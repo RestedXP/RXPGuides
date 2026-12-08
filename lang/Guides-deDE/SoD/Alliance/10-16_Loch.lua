@@ -29,7 +29,7 @@ step << Warrior
     #season 2
     #optional
     #completewith next
-    .train 403474 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune of Blutraserei|r] |cRXP_WARN_zum Trainieren|r |T136012:0|t[Blutraserei]
+    .train 403474 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Blutraserei|r] |cRXP_WARN_um|r |T136012:0|t[Blutraserei] zu erlernen
     .use 204441
     .itemcount 204441,1
 step
@@ -541,7 +541,7 @@ step << Rogue !Human
     .goto 1455,59.236,14.974,30,0
     .goto 1455,52.941,12.466,12,0
     .goto 1455,51.919,14.468,12,0
-    .goto 1455,51.438,16.000,10 >>Reist zu |cRXP_FRIENDLY_Hulfdan Blackbeard|r innerhalb unten
+    .goto 1455,51.438,16.000,10 >>Reisen zu |cRXP_FRIENDLY_Hulfdan Blackbeard|r innerhalb unten
 step << Rogue !Human
     .goto Ironforge,51.958,14.838
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hulfdan Blackbeard|r unten

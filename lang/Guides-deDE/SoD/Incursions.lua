@@ -15,24 +15,24 @@ step
 step
 #ah
     >>Kauft 10 |T133852:0|t[|cRXP_LOOT_Alptraummoos|r], 10 |T134314:0|t[|cRXP_LOOT_Traumberührte Drachenschuppe|r] und 10 |T134575:0|t[|cRXP_LOOT_Kalteisenerz|r] vom Auktionshaus, bevor ihr nach Dämmerwald reist
-    >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr nicht in der Nähe eines Auktionshaus-Ort seid oder die Preise nicht lohnenswert sind. Diese drei Quests geben zusammen 16.000 XP und 225 Ruf.|r
+    >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr nicht in der Nähe eines Auktionshaus-Ortes seid oder die Preise nicht lohnenswert sind. Diese drei Quests geben zusammen 16.000xp und 225 Ruf.|r
     .collect 219399,10 --Nightmare Moss
     .collect 219402,10 --Dream-Touched Dragonscale
     .collect 219401,10 --Cold Iron Ore
     .maxlevel 53
 step
 #completewith next
-.zone Duskwood >> |cRXP_WARN_Reist nach Dämmerwald. Stellt sicher, dass ihr genug Platz in eurem Questtagebuch habt. Ihr werdet 12 bis 15 Quests gleichzeitig aus der Eindringlingzone halten müssen.|r
+.zone Duskwood >> |cRXP_WARN_Reist nach Dämmerwald. Stellt sicher, dass ihr genug Platz in eurem Questlog habt. Ihr werdet 12 bis 15 Quests gleichzeitig aus dem Alptraumeinfall halten müssen.|r
 .maxlevel 53
 step
     #label travel
-  .goto 1431/0,-438.800,-10793.400,30 >> Geht zum Weg, der zum Zwielichtshain führt.
+  .goto 1431/0,-438.800,-10793.400,30 >> Geht zum Weg, der in den Zwielichtshain führt
   .maxlevel 53
 step
     .goto 1431/0,-376.600,-10768.500,30 >> Geht den Weg hinauf
     .maxlevel 53
 step
-    >>Sucht einen Quartiermeister der |cRXP_FRIENDLY_The Emerald Wardens|r am Ort auf und kauft von ihm eine Rune für von Euch.
+    >>Sucht einen Rüstmeister der |cRXP_FRIENDLY_Smaragdwärter|r am markierten Ort auf und kauft von ihm eure Rune
     .goto Duskwood,45.6,51.2
     .target Quartermaster Falinar
     .collect 221480,1 << Mage --Spell Notes: Molten Armor
@@ -56,9 +56,9 @@ step
     .maxlevel 53
 step
     #completewith next
-    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilist Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
-    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zauber-Notizen: Glühende Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
-    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Gebrechen|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
+    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilistische Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
+    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Geschmolzene Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
+    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Gebrechens|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
     .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_um zu trainieren|r |T133713:0|t[T.N.T.] << Hunter
@@ -367,7 +367,7 @@ step
 step
     #season 2
     #label travel
-    .zone Ashenvale >> Reist nach Eschental. |cRXP_WARN_Stellt sicher, dass ihr genug Questtagebuch-Platz habt. Ihr müsst 12 bis 15 Quests auf einmal aus der Incursion im Tagebuch halten|r
+    .zone Ashenvale >> Reist nach Ashenvale. |cRXP_WARN_Stellt sicher, dass ihr genug Platz in eurem Questlog habt. Ihr werdet 12 bis 15 Quests gleichzeitig aus dem Alptraumeinfall halten müssen|r
     >>Wenn ihr die Azshara-Flugroute habt, fliegt dorthin und lauft dann zu Eschental – das ist schneller als nach Astranaar zu fliegen << Alliance
     .maxlevel 53
 step
@@ -398,9 +398,9 @@ step
     .maxlevel 53
 step
     #completewith next
-    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilist Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
-    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zauber-Notizen: Glühende Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
-    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Gebrechen|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
+    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilistische Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
+    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Geschmolzene Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
+    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Gebrechens|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
     .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_um zu trainieren|r |T133713:0|t[T.N.T.] << Hunter
@@ -804,9 +804,9 @@ step
     .maxlevel 53
 step
     #completewith next
-    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilist Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
-    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zauber-Notizen: Glühende Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
-    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Gebrechen|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
+    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilistische Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
+    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Geschmolzene Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
+    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Gebrechens|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
     .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_um zu trainieren|r |T133713:0|t[T.N.T.] << Hunter
@@ -1161,9 +1161,9 @@ step
     .maxlevel 53
 step
     #completewith next
-    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilist Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
-    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zauber-Notizen: Glühende Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
-    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Gebrechen|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
+    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilistische Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
+    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Geschmolzene Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
+    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Gebrechens|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
     .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_um zu trainieren|r |T133713:0|t[T.N.T.] << Hunter

@@ -29,7 +29,7 @@ step
     .target Sten Stoutarm
 step << Warrior
     .goto Dun Morogh,29.68,74.20,40,0
-    >>Tötet |cRXP_ENEMY_Ragged Young Wolves|r bis ihr Müll im Wert von 10+ Kupfer habt
+    >>Tötet |cRXP_ENEMY_Struppige junge Wölfe|r bis ihr Müll im Wert von 10+ Kupfer habt
     >>|cRXP_WARN_Ihr werdet|r |T132333:0|t[Schlachtruf] lernen|cRXP_WARN_was die Levelgeschwindigkeit am Anfrang erhöht|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Grundel Harkin|r
     .vendor >> |cRXP_WARN_verkauft Schrott|r
@@ -44,7 +44,7 @@ step << Warrior
 step << Warlock
     #completewith next
     .goto Dun Morogh,28.792,68.497,20 >> Betretet Ambossar
-    >>|cRXP_WARN_Legt von Euch Körperrüstung, Hemd, Hosen und Stiefel unterwegs ab. Ihr werdet sie an einen Händler verkaufen|r
+    >>|cRXP_WARN_Legt Brust, Hemd, Hosen und Füße unterwegs ab. Ihr werdet sie verkaufen|r
 step << Warlock
     .goto Dun Morogh,28.769,66.377
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Durnan Furcutter|r
@@ -60,8 +60,8 @@ step
     .goto Dun Morogh,30.79,74.48,50,0
     .goto Dun Morogh,29.02,76.38,50,0
     .goto Dun Morogh,26.68,75.57
-    >>Tötet |cRXP_ENEMY_Ragged Young Wolves|r und |cRXP_ENEMY_Ragged Timber Wolves|r. Plündert sie für |cRXP_LOOT_Tough Wolf Fleisch|r
-    >>|cRXP_WARN_Legt beliebige Stoffrüstung an, die ihr bei|r Young Wolves|cRXP_ENEMY_ plündert|r << Warlock
+    >>Tötet |cRXP_ENEMY_Struppige junge Wölfe|r und |cRXP_ENEMY_Struppige Waldwölfe|r. Plündert sie für ihr |cRXP_LOOT_Zähes Wolfsfleisch|r
+    >>|cRXP_WARN_Legt sämtliche Stoffrüstung an, die ihr von den|r Jungen Wölfen|cRXP_ENEMY_ plündert|r << Warlock
     .complete 179,1 --Collect Tough Wolf Meat (x8)
     .mob Ragged Young Wolf
     .mob Ragged Timber Wolf

@@ -335,7 +335,7 @@ step
     .goto 1438/1,926.08,10773.42,25 >> Betretet die Schattenweberhöhle
 step
     .goto 1438/1,912.33,10935.30
-    >>Tötet |cRXP_ENEMY_Githyiss die Üble|r und plündert den |T134298:0|t[|cRXP_LOOT_Fangzahn|r]
+    >>Tötet |cRXP_ENEMY_Githyiss die Üble|r und plündert sie für ihren |T134298:0|t[|cRXP_LOOT_Fangzahn|r]
     >>Sammelt das |cRXP_LOOT_Waldweberei|r auf dem Boden am hinteren Ende der Höhle
     .collect 277190,1 --Fang of Githyiss (x1)
     .complete 917,1 --Collect Webwood Egg (x1)
@@ -498,7 +498,7 @@ step
 step
     .goto 1438/1,879.700,9907.601
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lyreena Duskblade|r
-    .turnin 96606 >> Gebt die Quest Die große weite Welt
+    .turnin 96606 >> Gebt die Quest Die große weite Welt ab
     .accept 96634 >> Akzeptiert die QuestGrundlagen des Zeltens: Kochkunst
     .target Lyreena Duskblade
 step
@@ -658,7 +658,7 @@ step
 step
     #completewith DenlanStart
     +Esst die |T132834:0|t[|cRXP_LOOT_Kräutergebackenes Ei|r] für 10 Sek. um einen |cRXP_WARN_5% Mobkill-Erfahrungsbuff für 15 Minuten|r zu erhalten.
-    >>|cRXP_WARN_Denkt daran, diesen Essensbuff erneut anzuwenden, wenn er abläuft|r
+    >>|cRXP_WARN_Denkt daran, diesen Essensbuff zu erneuern, wenn er abläuft|r
     .itemcount 6888,1
 step
     #sticky
@@ -760,7 +760,7 @@ step
 step
     .goto 1438/1,351.23,9806.54
     >>Öffnet |cRXP_PICK_Tallonkais Kommode|r. Plündert sie für |cRXP_LOOT_Smaragdgrüner Traumfänger|r
-    >>|cRXP_WARN_Versucht, das Sammeln der|r Eulenfedern|cRXP_LOOT_ an den Eulen neben den Furlbogs abzuschließen|r
+    >>|cRXP_WARN_Versucht, das Sammeln der|r Eulenfedern|cRXP_LOOT_ an den Eulen neben den Furbolgs abzuschließen|r
     .complete 488,2 --Collect Strigid Owl Feather (x3)
     .disablecheckbox
     .complete 2438,1 --Collect Emerald Dreamcatcher (x1)
@@ -964,7 +964,7 @@ step << Druid
 step
     #completewith jewel
     +Esst die |T132834:0|t[|cRXP_LOOT_Kräutergebackenes Ei|r] für 10 Sek. um einen |cRXP_WARN_5% Mobkill-Erfahrungsbuff für 15 Minuten|r zu erhalten.
-    >>|cRXP_WARN_Denkt daran, diesen Essensbuff erneut anzuwenden, wenn er abläuft|r
+    >>|cRXP_WARN_Denkt daran, diesen Essensbuff zu erneuern, wenn er abläuft|r
     .itemcount 6888,1
 step
     #sticky
@@ -1152,7 +1152,7 @@ step
 step
     #completewith Melenas
     +Esst die |T132834:0|t[|cRXP_LOOT_Kräutergebackenes Ei|r] für 10 Sek. um einen |cRXP_WARN_5% Mobkill-Erfahrungsbuff für 15 Minuten|r zu erhalten.
-    >>|cRXP_WARN_Denkt daran, diesen Essensbuff erneut anzuwenden, wenn er abläuft|r
+    >>|cRXP_WARN_Denkt daran, diesen Essensbuff zu erneuern, wenn er abläuft|r
     .itemcount 6888,1
 step << Hunter
     .goto 1438/1,928.83,9812.34

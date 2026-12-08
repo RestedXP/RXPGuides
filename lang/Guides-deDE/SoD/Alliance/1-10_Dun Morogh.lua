@@ -26,13 +26,13 @@ step << Mage/Hunter/Priest/Paladin/Warrior/Warlock
     .goto Dun Morogh,29.47,72.06
     >> |Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Runenhändler|r
     >> |cRXP_WARN_Passt auf, verkauft keine Ausrüstung, die ihr anlegen könnt|r
-    >> |cRXP_BUY_Verkauft Euer|r |T135005:0|t[Hemd] |cRXP_BUY_und kauft die |T135975:0|t[|cRXP_FRIENDLY_Prophezeiung einer entweihten Zitadelle|r] von ihm|r << Priest
-    >>|cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] und |T132540:0|t[Stiefels] |cRXP_WARN_(sie können nicht eingraviert werden)|r |cRXP_BUY_und kauft das |T133745:0|t[|cRXP_FRIENDLY_Gegenstände|r] und das |T134916:0|t[|cRXP_FRIENDLY_Buchband des Richturteils|r] von ihm|r << Paladin
-    >> |cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] |cRXP_BUY_und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune of Rasender Angriff|r] von ihm|r << Warrior
+    >> |cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] |cRXP_BUY_und kauft die |T135975:0|t[|cRXP_FRIENDLY_Prophezeiung einer entweihten Zitadelle|r] von ihm|r << Priest
+    >>|cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] und |T132540:0|t[Stiefel] |cRXP_WARN_(sie können nicht eingraviert werden)|r |cRXP_BUY_und kauft das |T133745:0|t[|cRXP_FRIENDLY_Testament des Märtyrertums|r] und das |T134916:0|t[|cRXP_FRIENDLY_Buchband des Richturteils|r] von ihm|r << Paladin
+    >> |cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] |cRXP_BUY_und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune des rasenden Angriffs|r] von ihm|r << Warrior
     >> |cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] |cRXP_BUY_und kauft den |T133733:0|t[|cRXP_FRIENDLY_Zauberfoliant der Teufelsrüstung|r] von ihm|r << Warlock
     >> |cRXP_BUY_Verkauft euren Müll und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune des Schattenschlags|r]|r << Rogue
-    >> |cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] |cRXP_BUY_und kauft |T134939:0|t[|cRXP_FRIENDLY_Spell Notes: Lebende Flamme|r] von ihm|r << Mage
-    >> |cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] und |T132540:0|t[Stiefels] |cRXP_WARN_(sie können nicht eingraviert werden)|r |cRXP_BUY_und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune of Tötungsbefehl|r] und die |T133739:0|t[|cRXP_FRIENDLY_Gegenstände|r] von ihm|r << Hunter
+    >> |cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] |cRXP_BUY_und kauft die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r] von ihm|r << Mage
+    >> |cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] und |T132540:0|t[Stiefel] |cRXP_WARN_(sie können nicht eingraviert werden)|r |cRXP_BUY_und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune des Tötungsbefehl|r] und die |T133739:0|t[|cRXP_FRIENDLY_Abhandlung über das Löwenherz|r] von ihm|r << Hunter
     >> |cRXP_BUY_Verkauft die Trashgegenstände und kauft alle der folgenden Runen:|r << Warlock
     .collect 205947,1 << Priest --Prophecy of a Desecrated Citadel
     .collect 226398,1  << Paladin --Testament of Martyrdom
@@ -66,8 +66,8 @@ step << Mage/Hunter/Priest/Paladin/Warrior/Warlock
     .train 402852 >> Benutzt die |T135975:0|t[|cRXP_FRIENDLY_Prophezeiung einer entweihten Zitadelle|r] um |T237570:0|t[Homunculi] zu erlernen << Priest
     .train 407798 >> Benutzt das |T133745:0|t[|cRXP_FRIENDLY_Gegenstände|r], um |T135961:0|t[Siegel des Märtyrertums] zu trainieren. |cRXP_WARN_Benutzt es als euer primäres Siegel|r << Paladin
     .train 425447 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Rasenden Angriffs|r] << Warrior
-    .train 401768 >> Benutzt das |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r] << Mage
-    .train 410111 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune of Tötungsbefehl|r] << Hunter
+    .train 401768 >> Benutzt die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r] << Mage
+    .train 410111 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Tötungsbefehls|r] << Hunter
     .train 409580 >> Benutzt die |T133739:0|t[|cRXP_FRIENDLY_Abhandlung über das Löwenherz|r] um |T132185:0|t[Löwenherz] zu trainieren << Hunter
     .train 403619 >> Benutzt das |T133733:0|t[Grimoire der Teufelsrüstung|cRXP_FRIENDLY_], um |T136156:0|t[Teufelsrüstung]|r zu trainieren. << Warlock
     .engrave 7 >> Graviert |T236174:0|t[Tödlicher Schuss] auf eure Hosen << Hunter

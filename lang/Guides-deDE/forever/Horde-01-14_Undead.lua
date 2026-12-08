@@ -777,12 +777,12 @@ step
     .goto 1420/0,445.500,2165.900
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eleanor Shackleton|r
     .turnin 86784 >>Gebt die Quest Stöcke und Knochen ab
-    .turnin 96656 >>Gebt die Quest Die Abenteurerin ab
+    .turnin 96656 >>Gebt die Quest Der Abenteurer ab
     .accept 96607 >>Akzeptiert die Quest Die große weite Welt
     .target Eleanor Shackleton
 step
     .goto 1411/1,-4715.200,140.100
-    >>|cRXP_WARN_Tippt am Lagerfeuer /sitzen und wartet eine Minute, bis ihr den Buff "Camp Belohnungen" bekommt|r
+    >>|cRXP_WARN_Tippt am Lagerfeuer /sitzen und wartet eine Minute, bis ihr den Buff "Lagervorteile" bekommt|r
     .complete 96607,1 --|1/1 Use the /sit emote near the campfire
     .macro Sit,134400 >>Sitzen
     .timer 59, RP
@@ -790,7 +790,7 @@ step
 step
     .goto 1420/0,445.400,2166.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eleanor Shackleton|r
-    .turnin 96607 >>Gebt die Quest Die große weite Welt
+    .turnin 96607 >>Gebt die Quest Die große weite Welt ab
     .target Eleanor Shackleton
     .accept 96658 >>Akzeptiert die QuestGrundlagen des Zeltens: Kochkunst
     --.accept 97959 >>Accept Camping 101: Mining
@@ -2099,7 +2099,7 @@ step << Warlock
 step << Warlock
     #completewith next
     .goto 1420/0,726.06,1801.95
-    >>Plündert |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
+    >>Beute |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
     .complete 1473,1 --Egalin's Grimoire (1)
 step
     #label ScarletCrusade1
@@ -2185,7 +2185,7 @@ step << Warlock
 step << Warrior
     #ssf
     .goto 1458/0,133.71,1561.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft eine|r |T135350:0|t[Claymore] |cRXP_BUY_von ihm|r
     .collect 1198,1,371,1 --Collect Claymore (1)
     .money <0.2543
@@ -2195,7 +2195,7 @@ step << Warrior
 step << Warrior
     #ah
     .goto 1458/0,133.71,1561.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft eine|r |T135350:0|t[Claymore] |cRXP_BUY_von ihm|r
     >>|cRXP_WARN_Alternativ könnt ihr bald das Auktionshaus nach etwas Besserem oder Billigerem durchsuchen|r
     .collect 1198,1,371,1 --Collect Claymore (1)
@@ -2214,7 +2214,7 @@ step << Warrior
 step << Rogue
     #ssf
     .goto 1458/0,133.71,1561.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft einen|r |T135346:0|t[Entersäbel] |cRXP_BUY_von ihm|r
     .collect 851,1,371,1 --Collect Cutlass (1)
     .money <0.1922
@@ -2224,7 +2224,7 @@ step << Rogue
 step << Rogue
     #ah
     .goto 1458/0,133.71,1561.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft einen|r |T135346:0|t[Entersäbel] |cRXP_BUY_von ihm|r
     >>|cRXP_WARN_Alternativ könnt ihr bald das Auktionshaus nach etwas Besserem oder Billigerem durchsuchen|r
     .collect 851,1,371,1 --Collect Cutlass (1)
@@ -2307,7 +2307,7 @@ step
 step << skip
     .goto 1458/0,59.07,1747.75
     .goto 1458/0,221.78,1780.14,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
 step << !Priest
     #completewith AtWarS
@@ -2325,7 +2325,7 @@ step
     #optional
     .goto 1420/0,280.06,2270.70
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target Deathguard Burgess
     .isQuestComplete 374
 step
@@ -2371,7 +2371,7 @@ step
 step
     .goto 1420/0,-130.500,1907.800
     >>Tötet |cRXP_ENEMY_Dunkler Vollstrecker|r und |cRXP_ENEMY_Dunkler Neophyt|r. Plündert sie für |cRXP_LOOT_Nekrotisches Kristallfragment|r
-    >>|cRXP_LOOT_Nekrotisches Kristallfragment|r |cRXP_WARN_kann auch vom Boden gelootet werden|r
+    >>|cRXP_LOOT_Nekrotische Kristallfragmente|r |cRXP_WARN_können auch vom Boden gelootet werden|r
     >>|cRXP_WARN_Passt auf! Diese Mobs schlagen hart zu. |cRXP_ENEMY_Dunkler Vollstrecker|r haben auch eine sofort wirkende Fähigkeit mit 50-70 Schaden.|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
@@ -2536,7 +2536,7 @@ step
 step
     .goto 1420/0,280.06,2270.70
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target Deathguard Burgess
 step
     .goto 1420/0,244.81,2269.19
@@ -2731,7 +2731,7 @@ step
 step
     .goto 1420/0,2648.100,2027.200
     .use 268812 >>Tötet die |cRXP_ENEMY_Flüsternder Schrecken|r (elite). Plündert ihn für |T134438:0|t[|cRXP_LOOT_Überreste des flüsternden Schreckens|r]
-    >>|cRXP_WARN_Das ist schwierig! Macht eine Gruppt, falls möglich. Er hat 700 Leben, aber sein Schaden ist bewältigbar. Überspringt diesen Schritt, wenn ihr ihn nicht töten könnt|r
+    >>|cRXP_WARN_Das ist schwierig! Macht eine Gruppe, falls möglich. Er hat 700 Leben, aber sein Schaden ist bewältigbar. Überspringt diesen Schritt, wenn ihr ihn nicht töten könnt|r
     .collect 268812,1,95328 --Whispering Horror Residue (x1)
     .accept 95328 >>Akzeptiert die Quest Überreste des flüsternden Schreckens
     .mob Whispering Horror
@@ -2944,7 +2944,7 @@ step
 step << Rogue
     #ssf
     .goto 1458/0,133.71,1561.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft einen|r |T135346:0|t[Entersäbel] |cRXP_BUY_von ihm|r
     .collect 851,1,372,1 --Collect Cutlass (1)
     .money <0.1922
@@ -2954,7 +2954,7 @@ step << Rogue
 step << Rogue
     #ah
     .goto 1458/0,133.71,1561.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft einen|r |T135346:0|t[Entersäbel] |cRXP_BUY_von ihm|r
     >>|cRXP_WARN_Alternativ könnt ihr bald das Auktionshaus nach etwas Besserem oder Billigerem durchsuchen|r
     .collect 851,1,372,1 --Collect Cutlass (1)
@@ -2973,7 +2973,7 @@ step << Rogue
 step << Warrior
     #ssf
     .goto 1458/0,133.71,1561.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft eine|r |T135350:0|t[Claymore] |cRXP_BUY_von ihm|r
     .collect 1198,1,372,1 --Collect Claymore (1)
     .money <0.2543
@@ -2983,7 +2983,7 @@ step << Warrior
 step << Warrior
     #ah
     .goto 1458/0,133.71,1561.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft eine|r |T135350:0|t[Claymore] |cRXP_BUY_von ihm|r
     >>|cRXP_WARN_Alternativ könnt ihr bald das Auktionshaus nach etwas Besserem oder Billigerem durchsuchen|r
     .collect 1198,1,372,1 --Collect Claymore (1)
@@ -3425,12 +3425,12 @@ step
     .turnin 435 >>Gebt die Quest Eskorte für Erland ab
     .accept 449 >>Akzeptiert die Quest Der Bericht der Todespirscher
     .target Rane Yorick
-step << skip
+step
     #softcore
     #completewith ProveyourWorth
     .deathskip >> Stirb und beleb dich am |cRXP_FRIENDLY_Geistheiler|r wieder
 step
-    --#hardcore
+    #hardcore
     #completewith next
     .goto 1421/0,1359.66,864.19,50,0
     .goto 1421/0,1359.66,741.27,50,0
@@ -3583,7 +3583,7 @@ step
     .mob Vile Vin Tidehunter
 step
     #completewith ArugalTurnin
-    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn des Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihn fern!|r
+    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn von Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihm fern!|r
     .unitscan Son of Arugal
 step
     #completewith Nightlash
@@ -3657,7 +3657,7 @@ step
     .mob Giant Grizzled Bear
     .unitscan Old VIcejaw
     .unitscan Son of Arugal
-step << skip
+step
     #softcore
     #completewith ArugalTurnin
     .deathskip >> Stirb und beleb dich am |cRXP_FRIENDLY_Geistheiler|r wieder
@@ -3742,7 +3742,7 @@ step
     .goto 1421/0,1563.78,738.75,30 >> Reist den Hügel hinunter--c:Silverpine Forest,44.91,33.14
 step
     #completewith Yorick3
-    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn des Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihn fern!|r
+    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn von Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihm fern!|r
     .unitscan Son of Arugal
 step
     #label Shackles
@@ -3765,7 +3765,7 @@ step
     .goto 1421/0,1720.8599,875.3867,50,0
     .goto 1421/0,1685.5799,847.1067,50,0
     .goto 1421/0,1609.1399,798.6667,50,0
-    >>Tötet |cRXP_ENEMY_Moonrage-Nimmersatt|r und |cRXP_ENEMY_Moonrage-Dunkelseele|r. Plündert sie für |cRXP_LOOT_Dunkelseelenfessel|r
+    >>Tötet |cRXP_ENEMY_Moonrage-Nimmersatt|r und |cRXP_ENEMY_Moonrage-Dunkelseele|r. Plündert sie für ihre |cRXP_LOOT_Fesseln|r
     >>|cRXP_WARN_Passt auf!|r |cRXP_ENEMY_Moonrage-Dunkelseele|r |cRXP_WARN_werden rasend, wenn ihre Gesundheit unter 25% fällt. Tötet sie schnell, wenn sie wenig Leben haben.|r
     .complete 423,1 --Glutton Shackle (6)
     .mob +Moonrage Glutton
@@ -3813,7 +3813,7 @@ step
     .goto 1421/0,1079.000,375.000,30,0
     .goto 1421/0,1015.900,417.200,20,0
     .goto 1421/0,1134.400,301.200,40,0
-    >>Tötet |cRXP_ENEMY_Moonrage-Nimmersatt|r und |cRXP_ENEMY_Moonrage-Dunkelseele|r. Plündert sie für |cRXP_LOOT_Dunkelseelenfessel|r
+    >>Tötet |cRXP_ENEMY_Moonrage-Nimmersatt|r und |cRXP_ENEMY_Moonrage-Dunkelseele|r. Plündert sie für ihre |cRXP_LOOT_Fesseln|r
     >>|cRXP_WARN_Passt auf!|r |cRXP_ENEMY_Moonrage-Dunkelseele|r |cRXP_WARN_werden rasend, wenn ihre Gesundheit unter 25% fällt. Tötet sie schnell, wenn sie wenig Leben haben.|r
     .complete 423,1 --Glutton Shackle (6)
     .mob +Moonrage Glutton
@@ -4069,7 +4069,7 @@ step
 step
     .goto 1458/0,334.02,1262.17--c:Undercity,56.2,96.2
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Varimathras|r
-    .accept 5725 >>Akzeptiert die Quest Die Macht zu Zerstören...
+    .accept 5725 >>Akzeptiert die Quest Die Macht der Zerstörung...
     .target Varimathras
     .dungeon RFC
 step << Undead Rogue
@@ -4382,7 +4382,7 @@ step
     .target Takrin Pathseeker
 step
     #completewith next
-    .subzone 379 >> Reist zur Fernwacht
+    .subzone 379 >> Reist zum Farwatch-Posten
 step
     .goto 1413/1,-3687.11,303.14
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kargal|r

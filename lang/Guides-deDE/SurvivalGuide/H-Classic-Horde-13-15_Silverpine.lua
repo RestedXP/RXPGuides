@@ -27,7 +27,7 @@ step
 step
     .goto Silverpine Forest,56.18,9.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Erland|r
-    >>|cRXP_WARN_Stellt sicher, dass eure Gesundheit und Mana voll sind, bevor ihr diese Quest beginnt!|r
+    >>|cRXP_WARN_Stellt sicher, dass euer Leben und Mana voll ist, bevor ihr diese Quest startet!|r
     .accept 435 >>Akzeptiert die Quest Eskorte für Erland
     .target Deathstalker Erland
 step
@@ -197,7 +197,7 @@ step
     .target Rane Yorick
 step
     #completewith ArugalTurnin
-    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn des Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihn fern!|r
+    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn von Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihm fern!|r
     .unitscan Son of Arugal
 step
     #completewith Nightlash
@@ -209,7 +209,7 @@ step
 step
     #label Nightlash
     .goto Silverpine Forest,45.44,21.01
-    >>Tötet |cRXP_ENEMY_Rotpelzige Gnolle|r rund um das Todesfeld, bis |cRXP_ENEMY_Nachtseele|r erscheint. Tötet sie und plündert ihre |cRXP_LOOT_Essenz|r
+    >>Tötet |cRXP_ENEMY_Gnoll der Moderfelle|r rund um das Todesfeld, bis |cRXP_ENEMY_Nachtseele|r erscheint. Tötet sie und plündert ihre |cRXP_LOOT_Essenz|r
     >>|cRXP_WARN_Sie sind immun gegen Furcht!|r << Priest/Warlock
     .complete 437,1 --Enter the Dead Fields (1)
     .complete 437,2 --Essence of Nightlash (1)
@@ -382,7 +382,7 @@ step
     .goto Silverpine Forest,44.91,33.14,30 >> Reist den Hügel hinunter
 step
     #completewith DecrepitFerry
-    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn des Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihn fern!|r
+    +|cRXP_WARN_Passt auf! Es könnte ein|r |cRXP_ENEMY_Sohn von Arugal|r |cRXP_WARN_im Gebiet sein! Das ist ein Elitegegner der Stufe 25. Haltet euch von ihm fern!|r
     .unitscan Son of Arugal
 step
     #label Shackles
@@ -404,7 +404,7 @@ step
 	.goto Silverpine Forest,41.17,28.26,50,0
 	.goto Silverpine Forest,42.01,29.27,50,0
 	.goto Silverpine Forest,43.83,31.00,50,0
-    >>Tötet |cRXP_ENEMY_Moonrage-Nimmersatt|r und |cRXP_ENEMY_Moonrage-Dunkelseele|r. Plündert sie für |cRXP_LOOT_Dunkelseelenfessel|r
+    >>Tötet |cRXP_ENEMY_Moonrage-Nimmersatt|r und |cRXP_ENEMY_Moonrage-Dunkelseele|r. Plündert sie für ihre |cRXP_LOOT_Fesseln|r
     >>|cRXP_WARN_Passt auf!|r |cRXP_ENEMY_Moonrage-Dunkelseele|r |cRXP_WARN_werden rasend, wenn ihre Gesundheit unter 25% fällt. Tötet sie schnell, wenn sie wenig Leben haben.|r
     .complete 423,1 --Glutton Shackle (6)
     .mob +Moonrage Glutton
@@ -749,7 +749,7 @@ step << Undead Rogue
 step
     .goto Undercity,56.2,96.2
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Varimathras|r
-    .accept 5725 >>Akzeptiert die Quest Die Macht zu Zerstören...
+    .accept 5725 >>Akzeptiert die Quest Die Macht der Zerstörung...
     .target Varimathras
     .dungeon RFC
 step << Undead
@@ -982,7 +982,7 @@ step
     .abandon 452 >> Brecht die Quest Hinterhalt in Lohenscheit ab
     .isOnQuest 452
 step << Tauren/Shaman/Hunter
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .use 6948
     .bindlocation 380,1
     .subzoneskip 380

@@ -14,26 +14,26 @@ step << Druid
     >>Klettert auf den Aldrassil-Baum
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mardant Strongoak|r
     .accept 77571 >> Akzeptiert die Quest Relikte der Kaldorei
-    .trainer >> Lernt eure Klassensprüche. Vergewissert euch, dass ihr |T136096:0|t[Mondfeuer] erlernt.
+    .trainer >> Erlernt eure Klassenfähigkeiten. Vergewissert euch, dass ihr |T136096:0|t[Mondfeuer] erlernt
     .target Mardant Strongoak
     .train 410061,1
 step << Druid
     #season 2
     .goto Teldrassil,55.0,43.7
-    >>Tötet |cRXP_ENEMY_Grell|r und |cRXP_ENEMY_Grellkin|r. Plündert sie für |T134903:0|t[|cRXP_FRIENDLY_Lunar Götze|r]
+    >>Tötet |cRXP_ENEMY_Grell|r und |cRXP_ENEMY_Grellkin|r. Plündert sie für |T134903:0|t[|cRXP_FRIENDLY_Mondgötze|r]
     .collect 208414,1 -- Lunar Idol (1)
     .mob Grell
     .mob Grellkin
     .train 410061,1
 step << Druid
     #season 2
-    .equip 18,208414 >> |cRXP_WARN_Legt|r |T134903:0|t[|cRXP_FRIENDLY_Mondgötze|r] an
+    .equip 18,208414 >> |cRXP_WARN_Legt den|r |T134903:0|t[|cRXP_FRIENDLY_Mondgötzen|r] an
     .use 208414
     .train 410061,1
 step << Druid
     #season 2
-    .use 208414 >>|cRXP_WARN_Tötet einen Gegner 6-mal, während sie mit|r |T136096:0|t[Mondfeuer] |cRXP_WARN_gepeinigt sind, um Stapel von|r |T237556:0|t[Inspiration] zu erhalten
-    >>|cRXP_WARN_Sobald ihr den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Buff nach 6 Tötungen, benutzt|r |T134903:0|t[|cRXP_FRIENDLY_Mondgötze|r] |cRXP_WARN_erneut, das ihr gerade angelegt habt|r
+    .use 208414 >>|cRXP_WARN_Tötet 6-mal einen Gegner, während sie mit|r |T136096:0|t[Mondfeuer] |cRXP_WARN_betroffen sind, um Stapel von|r |T237556:0|t[Inspiration] zu erhalten
+    >>|cRXP_WARN_Sobald ihr den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Buff nach 6 Tötungen habt, benutzt den|r |T134903:0|t[|cRXP_FRIENDLY_Mondgötze|r] |cRXP_WARN_erneut, den ihr gerade angelegt habt|r
     .complete 77571,1 -- Learn: Engrave Chest - Fury of Stormrage
     .train 410061,1
 step << Druid
@@ -289,7 +289,7 @@ step << Druid
 step << Druid
     #season 2
     .use 208414 >>|cRXP_WARN_Tötet Gegner 6-mal, während sie mit|r |T136096:0|t[Mondfeuer] |cRXP_WARN_geplagt sind, um|r |T237556:0|t[Inspiration]-Stapel zu erlangen
-    >>|cRXP_WARN_Sobald ihr den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Buff nach 6 Kills habt, benutzt die|r |T134903:0|t[|cRXP_FRIENDLY_Lunar Götze|r] |cRXP_WARN_erneut, welches ihr gerade angelegt habt|r
+    >>|cRXP_WARN_Sobald ihr den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Buff nach 6 Tötungen habt, benutzt den|r |T134903:0|t[|cRXP_FRIENDLY_Mondgötze|r] |cRXP_WARN_erneut, den ihr gerade angelegt habt|r
     .complete 77648,1 -- Learn: Engrave Chest - Fury of Stormrage
     .train 410061,1
 step << Druid
@@ -426,7 +426,7 @@ step
     #completewith next
     .goto Mulgore,37.70,49.52
     .cast 414724 >>|cRXP_WARN_Benutzt die|r |T132767:0|t[Glade Krone] |cRXP_WARN_auf dem |cRXP_ENEMY_Hölzernen Abbild|r. Das wird einen |cRXP_ENEMY_Entfesselten Naturgeist|r erscheinen lassen
-    >>|cRXP_WARN_Ihr könntet möglicherweise ein paar Minuten warten müssen, bis es erneut respawnt|r
+    >>|cRXP_WARN_Möglicherweise müsst ihr ein paar Minuten warten, bis es respawnt|r
     .use 206466
     .mob Wooden Effigy
     .train 416050,1

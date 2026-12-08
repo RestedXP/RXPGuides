@@ -2437,7 +2437,7 @@ step
     .goto The Barrens,43.46,90.18,0
     .goto The Barrens,43.46,90.18,40,0
     .goto 1414,50.877,70.339
-    .subzone 491,2 >> Kral der Klingenhauer betreten
+    .subzone 491,2 >> Betretet den Kral von Razorfen
 step
     .train 410100,1
     >>Tötet |cRXP_ENEMY_Charlga Klingenflanke|r. Plündert ihn für den |T134944:0|t|cRXP_LOOT_Zerfleddertes Notizbuch|r. Benutzt es um die Quest anzunehmen

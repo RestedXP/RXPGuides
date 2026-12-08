@@ -14,7 +14,7 @@ RXPGuides.RegisterGuide([[
 #group RestedXP Überlebens-Guide (H)
 #subgroup RXP Überlebens-Guide 1-20
 #defaultfor Tauren
-#next Lauft zum Dorf der Bluthufe
+#next 6-13 Tauren
 
 step << !Tauren
     #completewith next
@@ -431,7 +431,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #era/som--h
 << Horde
-#name Lauft zum Dorf der Bluthufe
+#name 6-13 Tauren
 #version 1
 #group RestedXP Überlebens-Guide (H)
 #subgroup RXP Überlebens-Guide 1-20
@@ -1517,7 +1517,7 @@ step << Tauren
     .target Kirge Sternhorn
 step
     #completewith next
-    .subzone 380 >>Reisen nördlichen in Richtung Das Wegekreuz
+    .subzone 380 >>Reist nördlich in Richtung Crossroads
     >>|cRXP_WARN_Bleibt auf der Straße. Sonst könntet ihr hochstufige Mobs anziehen.|r
  step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tonga|r, |cRXP_FRIENDLY_Sergra|r, |cRXP_FRIENDLY_Gazrog|r |cRXP_FRIENDLY_Thork|r und |cRXP_FRIENDLY_Jahan|r
@@ -1530,7 +1530,7 @@ step
     .accept 869 >>Akzeptiert die Quest Raptordiebe
     .target +Gazrog
     .goto The Barrens,51.93,30.32
-    .turnin 854 >>Gebt die Quest Reise zum Wegekreuz ab << Tauren
+    .turnin 854 >>Gebt die Quest Reise nach Crossroads ab << Tauren
     .accept 871 >>Akzeptiert die Quest Vereitelung der Angriffe
     .accept 5041 >>Akzeptiert die Quest Vorräte für Crossroads
     .target +Thork
@@ -1680,7 +1680,7 @@ step << Hunter
     #completewith ReturntoJahan
     .goto Thunder Bluff,47.00,49.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliegt nach Kreuzweg
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .zoneskip The Barrens
 step << Druid
@@ -1716,7 +1716,7 @@ step << Druid
     #completewith next
     .goto Thunder Bluff,47.00,49.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliegt nach Kreuzweg
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .zoneskip The Barrens
 step << Hunter/Druid
@@ -1900,7 +1900,7 @@ step
     .goto Durotar,59.94,57.61,5,0
     .goto Durotar,59.27,57.65
     >>|cRXP_WARN_Geht die Treppen in der Burg hinauf|r
-    >>Öffnet |cRXP_PICK_Benedict's Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
+    >>Öffnet |cRXP_PICK_Benedicts Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
     >>Benutzt den |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r] um die Quest zu starten
     .collect 4881,1,830 --Collect Aged Envelope (1)
     .accept 830 >>Akzeptiert die Quest Die Befehle des Admirals
@@ -2283,7 +2283,7 @@ step
     .target Misha Tor'kren
 step
     #completewith next
-    .goto Durotar,46.37,22.94,50 >> Reist nach Rezlak
+    .goto Durotar,46.37,22.94,50 >> Reist zu Rezlak
 step
     .goto Durotar,46.37,22.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rezlak|r
@@ -2690,7 +2690,7 @@ step << !Shaman
     .goto Durotar,34.44,44.53,50,0
     .goto Durotar,34.27,47.02,50,0
     .goto Durotar,34.71,42.30
-    >>Reist südlich entlang des Flusses zur Fernwacht
+    >>Reist südlich entlang des Flusses zum Farwatch-Posten
     >>Tötet |cRXP_ENEMY_Schaudermagenkrokilisk|r auf dem Weg. Plündert sie für |cRXP_LOOT_Krons Amulett|r
     >>|cRXP_WARN_Überspringt und brecht die Quest ab, falls es nicht droppt.|r
     .complete 816,1 --Kron's Amulet (1)
@@ -2769,7 +2769,7 @@ step
     .isQuestComplete 816
 step
     #label FarWatchPost
-    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
+    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
     .zoneskip The Barrens
 step
     #label Conscript
@@ -2897,7 +2897,7 @@ step
 step << Tauren
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r und |cRXP_FRIENDLY_Thork|r
     .turnin 844 >>Gebt die Quest Ebenenschreiter-Bedrohung ab
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
     .accept 845 >>Akzeptiert die Quest Die Zhevras
     .target +Sergra Darkthorn
     .goto The Barrens,52.23,31.00
@@ -2908,7 +2908,7 @@ step << Tauren
 step
     .goto The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein im Wegekreuz
+    .home >>Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
 step << Druid
@@ -2928,7 +2928,7 @@ step << Druid
     .solo
 step << Druid
     #completewith FlytoOrg
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .cooldown item,6948,>0
     .xp <12,1
     .use 6948
@@ -2967,13 +2967,13 @@ step << Shaman/Warrior
     #completewith ReturntoJahan2
     .goto Thunder Bluff,47.00,49.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .cooldown item,6948,<0
     .zoneskip The Barrens
 step << Shaman/Warrior
     #completewith next
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .use 6948
     .cooldown item,6948,>0
     .bindlocation 380,1
@@ -3241,7 +3241,7 @@ step
     .isOnQuest 408
 step << Warrior
     #optional
-    .abandon 1821 >> Brecht die Quest Agamand-Erbstücke ab
+    .abandon 1821 >> Brecht die Quest Agamand-Erbstücke ab.
     .isOnQuest 1821
 step
     #label LeaveUndercity3

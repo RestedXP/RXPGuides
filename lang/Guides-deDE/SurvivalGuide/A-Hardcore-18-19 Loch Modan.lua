@@ -32,7 +32,7 @@ step
 step << Hunter
     .goto Wetlands,11.113,58.316
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Edwina Monzor|r
-    .vendor >> |cRXP_BUY_Kauft einen|r |T134410:0|t[Mittleren Köcher] |cRXP_BUY_und|r |T132382:0|t[Sharp Pfeile]
+    .vendor >> |cRXP_BUY_Kauft einen|r |T134410:0|t[Mittleren Köcher] |cRXP_BUY_und|r |T132382:0|t[Scharfe Pfeile]
     .collect 11362,1 --Medium Quiver (1)
     .collect 2515,1800 --Sharp Arrow (1800)
     .target Edwina Monzor

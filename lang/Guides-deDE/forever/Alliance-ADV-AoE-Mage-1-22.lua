@@ -1101,7 +1101,7 @@ step
     .goto 1455/0,-1036.48,-4804.50,20,0
     .goto 1455/0,-992.68,-4742.08,20,0
     .goto 1455/0,-931.8,-4627.59,20,0
-    .goto 1455/0,-928.40,-4614.51,10 >>Reist in Richtung |cRXP_FRIENDLY_Dink|r
+    .goto 1455/0,-928.40,-4614.51,10 >>Reist zu |cRXP_FRIENDLY_Dink|r
 step
     .goto 1455/0,-928.40,-4614.51
     >>Sprich mit |cRXP_FRIENDLY_Dink|r
@@ -1151,7 +1151,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP ADV AoE Allianz Magier
 #defaultfor none Human Mage
-#next 10-12 ADV Dunkelküste 1 Magier AoE
+#next 10-12 Fortgeschrittender Dunkelküste 1 Magier AoE Guide
 
 step
     #completewith Rudra
@@ -1443,7 +1443,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP ADV AoE Allianz Magier
 #defaultfor none Gnome Mage
-#next 10-12 ADV Dunkelküste 1 Magier AoE
+#next 10-12 Fortgeschrittender Dunkelküste 1 Magier AoE Guide
 
 
 step << !Gnome Mage
@@ -1971,7 +1971,7 @@ step
 step
     #completewith Tannok
     .cast 1459 >> |T135932:0|t[Arkane Intelligenz] nachbuffen
-    .cast 168 >> |T135843:0|t[Frostschadenrüstung] Nachbuffen
+    .cast 168 >> |T135843:0|t[Frostrüstung] Nachbuffen
 step
     .goto 1426/0,-504.29,-5596.24
     >>Sprecht mit |cRXP_FRIENDLY_Ragnar|r
@@ -2580,7 +2580,7 @@ step
 step
     #completewith next
     .cast 1459 >> |T135932:0|t[Arkane Intelligenz] nachbuffen
-    .cast 168 >> |T135843:0|t[Frostschadenrüstung] Nachbuffen
+    .cast 168 >> |T135843:0|t[Frostrüstung] Nachbuffen
 step
     >>Sprecht mit |cRXP_FRIENDLY_Bellowfiz|r und |cRXP_FRIENDLY_Stonegear|r
     .turnin 320,2 >> Gebt die Quest Rückkehr zu Bellowfiz ab
@@ -2965,7 +2965,7 @@ step
     .goto 1455/0,-1036.48,-4804.50,20,0
     .goto 1455/0,-992.68,-4742.08,20,0
     .goto 1455/0,-931.8,-4627.59,20,0
-    .goto 1455/0,-928.40,-4614.51,10 >>Reist in Richtung |cRXP_FRIENDLY_Dink|r
+    .goto 1455/0,-928.40,-4614.51,10 >>Reist zu |cRXP_FRIENDLY_Dink|r
 step
     .goto 1455/0,-928.40,-4614.51
     >>Sprich mit |cRXP_FRIENDLY_Dink|r
@@ -2999,7 +2999,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #disabledungeons
 << Alliance Mage
-#name 10-12 ADV Dunkelküste 1 Magier AoE
+#name 10-12 Fortgeschrittender Dunkelküste 1 Magier AoE Guide
 #version 2
 #group RestedXP ADV AoE Allianz Magier
 #defaultfor none Mage
@@ -3245,7 +3245,7 @@ step
 step
     #completewith Fall
     >>Tötet |cRXP_ENEMY_Verfluchte Hochgeborene|r und |cRXP_ENEMY_Zuckender Hochgeborener|r. Plündert sie für |cRXP_LOOT_Hochgeborenenrelikt|r
-    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Klagende Hochgeborene|r nur, wenn sie euch im Weg sind|r
+    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Wailing Highbornes|r nur falls sie sich auf euren Weg befinden|r
     .complete 958,1 --Highborne Relic (7)
     .mob Cursed Highborne
     .mob Writhing Highborne
@@ -3276,7 +3276,7 @@ step
     .goto 1439/1,242.41,5641.72,50,0
     .goto 1439/1,206.39,5802.41
     >>Tötet |cRXP_ENEMY_Verfluchte Hochgeborene|r und |cRXP_ENEMY_Zuckender Hochgeborener|r
-    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Klagende Hochgeborene|r nur, wenn sie euch im Weg sind|r
+    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Wailing Highbornes|r nur falls sie sich auf euren Weg befinden|r
     .complete 958,1 --Highborne Relic (7)
     .mob Cursed Highborne
     .mob Writhing Highborne
@@ -3444,7 +3444,7 @@ step
     .mob Young Reef Crawler
 step
     .goto 1439/1,541.75,6313.31
-    >>Klickt |cRXP_PICK_Buzzbox 827|r
+    >>Clickt die |cRXP_PICK_Buzzbox 827|r
     .turnin 983 >>Gebt die Quest Dröhnkiste 827 ab
     .accept 1001 >>Akzeptiert die Quest Dröhnkiste 411
 step
@@ -3919,7 +3919,7 @@ step
 step
     #completewith Fall
     >>Tötet |cRXP_ENEMY_Verfluchte Hochgeborene|r und |cRXP_ENEMY_Zuckender Hochgeborener|r. Plündert sie für |cRXP_LOOT_Hochgeborenenrelikt|r
-    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Klagende Hochgeborene|r nur, wenn sie euch im Weg sind|r
+    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Wailing Highbornes|r nur falls sie sich auf euren Weg befinden|r
     .complete 958,1 --Highborne Relic (7)
     .mob Cursed Highborne
     .mob Writhing Highborne
@@ -3955,7 +3955,7 @@ step
     .goto 1439/1,242.41,5641.72,50,0
     .goto 1439/1,206.39,5802.41
     >>Tötet |cRXP_ENEMY_Verfluchte Hochgeborene|r und |cRXP_ENEMY_Zuckender Hochgeborener|r
-    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Klagende Hochgeborene|r nur, wenn sie euch im Weg sind|r
+    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Wailing Highbornes|r nur falls sie sich auf euren Weg befinden|r
     .complete 958,1 --Highborne Relic (7)
     .mob Cursed Highborne
     .mob Writhing Highborne
@@ -4012,7 +4012,7 @@ step
     .target Terenthis
 step
     .goto 1439/1,541.75,6313.31
-    >>Klickt |cRXP_PICK_Buzzbox 827|r
+    >>Clickt die |cRXP_PICK_Buzzbox 827|r
     .turnin 983 >>Gebt die Quest Dröhnkiste 827 ab
     .accept 1001 >>Akzeptiert die Quest Dröhnkiste 411
 step
@@ -4770,7 +4770,7 @@ step
     .goto 1453/0,758.31,-8878.78,20,0
     .goto 1453/0,810.33,-8832.44,20,0
     .goto 1453/0,827.54,-8850.19,15,0
-    .goto 1453/0,822.16,-8865.60,10 >>Reisen zu |cRXP_FRIENDLY_Adair|r
+    .goto 1453/0,822.16,-8865.60,10 >>Reist zu |cRXP_FRIENDLY_Adair|r
     .money <0.0090
 step
     .goto 1453/0,822.16,-8865.60
@@ -7184,7 +7184,7 @@ step
     .goto 1453/0,758.31,-8878.78,20,0
     .goto 1453/0,810.33,-8832.44,20,0
     .goto 1453/0,827.54,-8850.19,15,0
-    .goto 1453/0,822.16,-8865.60,10 >>Reisen zu |cRXP_FRIENDLY_Adair|r
+    .goto 1453/0,822.16,-8865.60,10 >>Reist zu |cRXP_FRIENDLY_Adair|r
 step
     .goto 1453/0,822.16,-8865.60
     >>Betretet das Gebäude
@@ -7278,7 +7278,7 @@ step << skip
     .goto 1429/0,-158.00,-8901.52,10,0
     .goto 1429/0,-174.32,-8881.39,10,0
     >>Nehmt den Bergpfad zu |cRXP_FRIENDLY_Paxton|r
-    .goto 1429/0,-186.46,-8874.91,10 >>Reist zu toward |cRXP_FRIENDLY_Paxton|r
+    .goto 1429/0,-186.46,-8874.91,10 >>Reist zu |cRXP_FRIENDLY_Paxton|r
 step
     .goto 1429/0,8.25,-9460.03
     >>Sprecht mit |cRXP_FRIENDLY_Dobbins|r
@@ -7297,7 +7297,7 @@ step
     #requires FarleyHome
     .goto 1429/0,-158.00,-8901.52,10,0
     .goto 1429/0,-174.32,-8881.39,10,0
-    .goto 1429/0,-186.46,-8874.91,10 >>Reist zu toward |cRXP_FRIENDLY_Paxton|r
+    .goto 1429/0,-186.46,-8874.91,10 >>Reist zu |cRXP_FRIENDLY_Paxton|r
 step
     #requires FarleyHome
     .goto 1429/0,-186.46,-8874.91
@@ -7934,7 +7934,7 @@ step
     #completewith next
     .goto 1429/0,-158.00,-8901.52,10,0
     .goto 1429/0,-174.32,-8881.39,10,0
-    .goto 1429/0,-186.46,-8874.91,10 >>Reist zu toward |cRXP_FRIENDLY_Paxton|r
+    .goto 1429/0,-186.46,-8874.91,10 >>Reist zu |cRXP_FRIENDLY_Paxton|r
 step
     .goto 1429/0,-186.46,-8874.91
     >>Sprecht mit |cRXP_FRIENDLY_Paxton|r
@@ -8012,7 +8012,7 @@ step
     .goto 1453/0,758.31,-8878.78,20,0
     .goto 1453/0,810.33,-8832.44,20,0
     .goto 1453/0,827.54,-8850.19,15,0
-    .goto 1453/0,822.16,-8865.60,10 >>Reisen zu |cRXP_FRIENDLY_Adair|r
+    .goto 1453/0,822.16,-8865.60,10 >>Reist zu |cRXP_FRIENDLY_Adair|r
 step
     #label AdairX
     .goto 1453/0,822.16,-8865.60

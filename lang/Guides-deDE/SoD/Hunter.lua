@@ -30,7 +30,7 @@ step
     #completewith Rune
     .goto 1426,28.298,79.836,15,0
     .goto 1426,29.252,79.043,15,0
-    .goto 1426,30.489,80.165,50 >> Reist zum |cRXP_PICK_Frostmane Beute Beutelager der Frostmane|r im Inneren
+    .goto 1426,30.489,80.165,50 >> Reist zum |cRXP_PICK_Beutelager der Frostmane|r im Inneren
     .train 410121,1
 step
     #label Rune
@@ -1228,7 +1228,7 @@ step
     .train 416083,1
 step
     .goto 1444/1,1778.900,-5179.100,
-    >>Nehmt den Weg der Mitte an der Wegekreuzung, nachdem ihr die zweite Höhle betretet. Im hinteren Bereich findet ihr |cRXP_FRIENDLY_NPCs|r
+    >>Nimm den mittleren Pfad, wenn du bei der Wegkreuzung ankommst. Am Ende findest du einen |cRXP_FRIENDLY_Kleiner Groddoc|r
     .gossip 222376,1 >>Vollendet den Dialog des Affen, um es mit |T133951:0|t|cRXP_PICK_Weiches Bananenbrot|r oder |T133980:0|t|cRXP_PICK_Tel'Abim-Banane|r zu füttern. Es wird eine Version erschaffen, die dir folgt.
     .target Groddoc Infant
     .train 416083,1

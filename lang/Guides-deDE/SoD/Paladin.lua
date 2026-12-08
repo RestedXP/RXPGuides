@@ -27,7 +27,7 @@ step
     .goto Elwynn Forest,48.35,41.97,15,0
     .goto Elwynn Forest,48.87,41.75,12,0
     .goto Elwynn Forest,49.61,41.87,12,0
-    .goto Elwynn Forest,50.433,42.124,10 >>Reisen toward |cRXP_FRIENDLY_Brother Sammuel|r inside
+    .goto Elwynn Forest,50.433,42.124,10 >>Reist zu |cRXP_FRIENDLY_Bruder Sammuel|r innerhalb
     .train 410002,1
     .xp <4,1
 step
@@ -1371,7 +1371,7 @@ step
     .xp <24,1
 step
     #completewith next
-    .zone Duskwood >> Lauf zum Teufelswald
+    .zone Duskwood >> Reist zum Dämmerwald
     .train 416037,1
     .xp <24,1
 step

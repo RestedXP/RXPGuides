@@ -26,8 +26,8 @@ step
 step
     #season 2
     .goto Wetlands,47.24,65.34
-    >>Tötet |cRXP_ENEMY_Carrodin|r. Plündert sie für |T134419:0|t[|cRXP_FRIENDLY_Rune of Verzehrende Wut|r] << Warrior
-    >>Tötet |cRXP_ENEMY_Carrodin|r. Plündert sie für |T134419:0|t[|cRXP_FRIENDLY_Rune of Kobraschlächter|r] << Hunter
+    >>Tötet |cRXP_ENEMY_Carrodin|r. Plündert sie für |T134419:0|t[|cRXP_FRIENDLY_Rune der verzehrenden Wut|r] << Warrior
+    >>Tötet |cRXP_ENEMY_Carrodin|r. Plündert sie für |T134419:0|t[|cRXP_FRIENDLY_Rune des Kobraschlächters|r] << Hunter
     .collect 210573,1 << Warrior --Rune of Consuming Rage (1)
     .collect 211205,1 << Hunter --Rune of Aspect of Cobra Slayer (1)
     .mob Carrodin
@@ -35,12 +35,12 @@ step
     .train 410115,1 << Hunter
 step << Warrior
     #season 2
-    .train 425446 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Verzehrenden Wut|r] |cRXP_WARN_zum Trainieren von|r |T136088:0|t[Von Wut zerfressen]
+    .train 425446 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der verzehrenden Wut|r] |cRXP_WARN_zum Erlernen von|r |T136088:0|t[Von Wut zerfressen]
     .use 210573
     .itemcount 210573,1
 step << Hunter
     #season 2
-    .train 410115 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Kobraschlächters|r] |cRXP_WARN_zum Trainieren von|r |T136040:0|t[Kobraschlächter]
+    .train 410115 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Kobraschlächters|r] |cRXP_WARN_zum Erlernen von|r |T136040:0|t[Kobraschlächter]
     .use 211205
     .itemcount 211205,1
 
@@ -81,7 +81,7 @@ step
 step
     #season 2
     .goto Western Plaguelands,59.4,84.5
-    >>Öffnet |cRXP_PICK_Rostiger Tresor|r im Wasser für |T134419:0|t[|cRXP_FRIENDLY_Rune des Toxins|r]
+    >>Öffnet den |cRXP_PICK_Rostigen Tresor|r im Wasser für |T134419:0|t[|cRXP_FRIENDLY_Rune des Toxins|r]
     .collect 210322,1 --Rune of Venom (1)
     .train 400102,1
 step
@@ -251,7 +251,7 @@ step
     .use 210824 << Warlock
     .use 210653 << Rogue
     .use 210823 << Shaman
-    .train 415995 >>Kauft und benutzt die |T135791:0|t[|cRXP_WARN_Harmonische Offenbarung|r] |cRXP_FRIENDLY_um|r |T237549:0|t[Glücksfall] |cRXP_WARN_zu erlernen|r << Priest
+    .train 415995 >>|cRXP_WARN_Kauft und benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Harmonische Offenbarung|r] |cRXP_WARN_um |r |T237549:0|t[Glücksfall] zu trainieren << Priest
     .train 410010 >>|cRXP_WARN_Kauft und benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Opferung|r] |cRXP_WARN_um |r |T134596:0|t[Gravieren Hosen - Heilige Opferung] zu trainieren << Paladin
     .train 401761 >>|cRXP_WARN_Kauft und benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Zeit zurückdrehen|r] |cRXP_WARN_um |r |T237538:0|t[Zeit zurückdrehen] zu trainieren << Mage
     .train 410122 >>|cRXP_WARN_Kauft und benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des einsamen Wolfs|r] |cRXP_WARN_um |r |T132266:0|t[Einsamer Wolf] zu trainieren << Hunter
@@ -499,7 +499,7 @@ step << Warrior
     >>|cRXP_WARN_Ihr müsst möglicherweise mehrmals als Leiche rennen, um zu ihm zu gelangen|r
     >>|cRXP_BUY_Buy a|r |T135130:0|t[Dragonslayer's Lanze] |cRXP_BUY_it costs 75 silver|r
     .collect 209874,1,78134,1 -- Dragonslayer's Lance (1)
-    .target Dark Iron Entrepreneur
+    .target Unternehmer der Dunkeleisenzwerge
     .train 425444,1
 step << Warrior
     #completewith next
@@ -695,7 +695,7 @@ step
     .goto Hillsbrad Foothills,58.2,19.6,40,0
     .goto Hillsbrad Foothills,57.5,36.4,50,0
     .goto Hillsbrad Foothills,51.1,46.4,40,0
-    >>Sucht nach |cRXP_FRIENDLY_Zixil|r. Er patrouilliert zwischen Tarrens Mühle und Süderstade. Kauft |T134041:0|t[Freshwater Schnapper Köder] von ihm
+    >>Sucht nach |cRXP_FRIENDLY_Zixil|r. Er patrouilliert zwischen Tarrens Mühle und Southshore. Kauft den |T134041:0|t[Süßwasserschnapperköder] von ihm
     .collect 210410,1 --Freshwater Snapper Bait (1)
     .target Zixil
     .train 425759,1
@@ -798,7 +798,7 @@ step
     .train 410111,1
 step
     #season 2
-    .train 410111 >>|cRXP_WARN_Benutzt|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Tötungsbefehls|r] |cRXP_WARN_zum Trainieren|r |T236174:0|t[Tödlicher Schuss]
+    .train 410111 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Tötungsbefehls|r] |cRXP_WARN_zum Erlernen von|r |T236174:0|t[Tödlicher Schuss]
     .use 209852
     .itemcount 209852,1
 
@@ -943,7 +943,7 @@ step
     .mob Dark Rider
 step
     #completewith next
-    .zone Duskwood >>Lauf zum Teufelswald
+    .zone Duskwood >>Reist zum Dämmerwald
 step
     .train 425312,1 << Priest
     .train 426180,1 << Paladin
@@ -1765,7 +1765,7 @@ step
     .goto Stonetalon Mountains,40.19,50.80,15 >> Folgt dem Pfad durch die Berge
 step
     .goto Stonetalon Mountains,39.614,49.783
-    >>Klickt |cRXP_PICK_Mound of Dirt|r auf dem Boden
+    >>Klickt auf den |cRXP_PICK_Erdhaufen|r auf dem Boden
     .turnin 79980 >> Gebt die Quest Weg hier ab
     .accept 79974 >> Akzeptiert die Quest Feuchte Angelegenheit
 step
@@ -1789,7 +1789,7 @@ step
     .goto Arathi Highlands,24.132,21.470,7 >> Klettert auf den Karren und begebt euch entlang der Mauer hinauf
 step
     .goto Arathi Highlands,22.466,24.127
-    >>Klickt |cRXP_PICK_Botenschultertasche|r an der Mauer
+    >>Klickt |cRXP_PICK_Messenger Tasche|r, die an der Wand hängt
     .turnin 79975 >> Gebt die Quest Adlerfaust ab
     .accept 79976 >> Akzeptiert die Quest Das muss der Ort sein
 step
@@ -1847,9 +1847,9 @@ step
     .collect 221517,1 << Druid --Rune of Bloodshed
     .collect 223288,1 << Paladin --Rune of the Hammer
 step
-    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilist Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
-    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zauber-Notizen: Glühende Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
-    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Gebrechen|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
+    .train 431705 >>|cRXP_WARN_Benutzt die|r |T135791:0|t[|cRXP_FRIENDLY_Nihilistische Offenbarung|r] |cRXP_WARN_zum Erlernen von|r |T132886:0|t[Zone der Leere] << Priest
+    .train 429308 >>|cRXP_WARN_Benutzt die|r |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Geschmolzene Rüstung|r] |cRXP_WARN_zum Erlernen von|r |T132221:0|t[Glühende Rüstung] << Mage
+    .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Gebrechens|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 410098 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune of the Protector|r] |cRXP_WARN_zum Trainieren von|r |T132359:0|t[Schildmeisterschaft] << Warrior
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
@@ -1898,11 +1898,11 @@ step
     #optional
     #completewith next
     .goto The Hinterlands,66.27,65.13,0
-    >>|cRXP_WARN_Um diese Quest abzuschließen, benötigt ihr eine Person mit einem|r |T134799:0|t|cRXP_LOOT_Wildwhisper Draught|r |cRXP_WARN_in den Taschen. Es fällt von Elite-Trollen in Jintha'alor im Hinterland ab. Holt es nur, wenn niemand in der Gruppe von Euch für Hügel der Klingenhauer es hat|r
+    >>|cRXP_WARN_Um diese Quest abzuschließen, benötigt ihr eine Person mit einem|r |T134799:0|t|cRXP_LOOT_Wildgeflüstergebräu|r |cRXP_WARN_in den Taschen. Es droppt von Elite-Trollen in Jintha'alor im Hinterland. Holt es nur, wenn niemand in eurer Gruppe für Hügel von Razorfen es hat|r
     .collect 221261,1 --Wildwhisper Draught
 step
     .goto The Barrens,45.5,92.4
-    >>Sucht eine Gruppe für Hügel der Klingenhauer. Räumt die Spirale bis zum Endboss |cRXP_ENEMY_Amnennar der Kältebringer|r und tötet ihn. Danach muss eine Person aus der Gruppe ihren |T134799:0|t|cRXP_LOOT_Wildwhisper Draught|r benutzen, um den geisterhaften |cRXP_FRIENDLY_Geist von Agamaggan|r zu beschwören. Sprecht mit ihm, um die Quest abzugeben und eine Folgequest zu erhalten
+    >>Sucht eine Gruppe für Hügel von Razorfen. Räumt die Spirale bis zum Endboss |cRXP_ENEMY_Amnennar der Kältebringer|r und tötet ihn. Danach muss eine Person aus der Gruppe ihr |T134799:0|t|cRXP_LOOT_Wildgeflüstergebräu|r benutzen, um den geisterhaften |cRXP_FRIENDLY_Geist von Agamaggan|r zu beschwören. Sprecht mit ihm, um die Quest abzugeben und eine Folgequest zu erhalten
     .turnin 82043 >>Gebt die Quest Die wilden Götter ab
     .accept 82044 >>Akzeptiert die Quest Die wilden Götter
     .target Spirit of Agamaggan
@@ -1927,15 +1927,15 @@ step
     .turnin 82044 >>Gebt die Quest Die wilden Götter ab
     .target Shadowtooth Emissary
 step
-    .train 431650 >>Benutzt den |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], den ihr erhalten habt, |cRXP_FRIENDLY_um|r |T237539:0|t[Göttliche Aegis] |cRXP_WARN_zu erlernen|r << Priest
-    .train 431461 >>Benutzt den |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], den ihr erhalten habt, |cRXP_FRIENDLY_um|r |T132091:0|t[Verbesserte rasende Regeneration] |cRXP_WARN_zu erlernen|r << Druid
-    .train 401754 >>Benutzt den |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], den ihr erhalten habt, |cRXP_FRIENDLY_um|r |T135733:0|t[Fortgeschrittener Schutzzauber] |cRXP_WARN_zu erlernen|r << Mage
-    .train 416085 >>Benutzt den |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], den ihr erhalten habt, |cRXP_FRIENDLY_um|r |T236185:0|t[Sichern und Laden] |cRXP_WARN_zu erlernen|r << Hunter
-    .train 429247 >>Benutzt den |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], den ihr erhalten habt, |cRXP_FRIENDLY_um|r |T135925:0|t[Verbessertes Refugium] |cRXP_WARN_zu erlernen|r << Paladin
-    .train 432293 >>Benutzt den |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], den ihr erhalten habt, |cRXP_FRIENDLY_um|r |T135673:0|t[Kampfkraft] |cRXP_WARN_zu erlernen|r << Rogue
-    .train 410105 >>Benutzt den |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], den ihr erhalten habt, |cRXP_FRIENDLY_um|r |T252995:0|t[Springflut] |cRXP_WARN_zu erlernen|r << Shaman
-    .train 426470 >>Benutzt den |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], den ihr erhalten habt, |cRXP_FRIENDLY_um|r |T236299:0|t[Rache] |cRXP_WARN_zu erlernen|r << Warlock
-    .train 427082 >>Benutzt den |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], den ihr erhalten habt, |cRXP_FRIENDLY_um|r |T236315:0|t[Schwert und Schild] |cRXP_WARN_zu erlernen|r << Warrior
+    .train 431650 >>Benutzt die |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], die ihr erhalten habt, |cRXP_FRIENDLY_um|r |T237539:0|t[Göttliche Aegis] |cRXP_WARN_zu erlernen|r << Priest
+    .train 431461 >>Benutzt die |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], die ihr erhalten habt, |cRXP_FRIENDLY_um|r |T132091:0|t[Verbesserte rasende Regeneration] |cRXP_WARN_zu erlernen|r << Druid
+    .train 401754 >>Benutzt die |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], die ihr erhalten habt, |cRXP_FRIENDLY_um|r |T135733:0|t[Fortgeschrittener Schutzzauber] |cRXP_WARN_zu erlernen|r << Mage
+    .train 416085 >>Benutzt die |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], die ihr erhalten habt, |cRXP_FRIENDLY_um|r |T236185:0|t[Sichern und Laden] |cRXP_WARN_zu erlernen|r << Hunter
+    .train 429247 >>Benutzt die |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], die ihr erhalten habt, |cRXP_FRIENDLY_um|r |T135925:0|t[Verbessertes Refugium] |cRXP_WARN_zu erlernen|r << Paladin
+    .train 432293 >>Benutzt die |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], die ihr erhalten habt, |cRXP_FRIENDLY_um|r |T135673:0|t[Kampfkraft] |cRXP_WARN_zu erlernen|r << Rogue
+    .train 410105 >>Benutzt die |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], die ihr erhalten habt, |cRXP_FRIENDLY_um|r |T252995:0|t[Springflut] |cRXP_WARN_zu erlernen|r << Shaman
+    .train 426470 >>Benutzt die |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], die ihr erhalten habt, |cRXP_FRIENDLY_um|r |T236299:0|t[Rache] |cRXP_WARN_zu erlernen|r << Warlock
+    .train 427082 >>Benutzt die |T236160:0|t[|cRXP_WARN_Weisheit des Hyjal|r], die ihr erhalten habt, |cRXP_FRIENDLY_um|r |T236315:0|t[Schwert und Schild] |cRXP_WARN_zu erlernen|r << Warrior
     .use 222962 --Hyjal's Wisdom
 ]])
 
@@ -2446,7 +2446,7 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith next
-    .zone Thousand Needles >> Reist zu den Flimmern Flats in Tausend Nadeln
+    .zone Thousand Needles >> Reist zur Schimmernden Ebene in Tausend Nadeln
     >>Die nächste Flugroute zum Ort ist Gadgetzan
 step
     .goto Thousand Needles,80,77,10 >> Geht in die auf von Euch Karte markierte Hütte

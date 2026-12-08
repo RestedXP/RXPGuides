@@ -20,15 +20,15 @@ RXPGuides.RegisterGuide([[
 
 
 step
-    >>Sammelt die |T132608:0|t[|cRXP_LOOT_Armschienen des Wildherzens|r]. Dies ist ein gebunden beim Anlegen drop in |cFFfa9602Stratholme|r << Druid
-    >>Sammelt die |T132616:0|t[|cRXP_LOOT_Bestienjägerbindungen|r]. Dies ist ein Gegenstand, der beim Anlegen gebunden wird, der in |cFFfa9602Stratholme|r und |cFFfa9602Schwarzfelsspitze|r dropt << Hunter
-    >>Sammelt die |T133365:0|t[|cRXP_LOOT_Bindungen des Magisters|r]. Dies ist ein Gegenstand, der beim Anlegen gebunden wird, der in |cFFfa9602Schwarzfelsspitze|r droppt << Mage
-    >>Sammelt die |T132613:0|t[|cRXP_LOOT_Armschienen des Lichts|r]. Dies ist ein gebunden beim Anlegen drop in |cFFfa9602Stratholme|r << Paladin
-    >>Sammelt die |T132520:0|t[|cRXP_LOOT_Armschienen des Gläubigen|r]. Dies ist ein gebunden beim Anlegen drop in |cFFfa9602Stratholme|r << Priest
-    >>Sammelt die |T132606:0|t[|cRXP_LOOT_Armschienen der Schattenkunst|r]. Dies ist ein beim Anlegen gebunden Loot in |cFFfa9602Scholomance|r << Rogue
-    >>Sammelt die |T132601:0|t[|cRXP_LOOT_Bindungen der Elemente|r]. Dies ist gebunden beim Anlegen loot |cFFfa9602Stratholme|r << Shaman
-    >>Sammelt die |T132612:0|t[|cRXP_LOOT_Armschienen der Furcht|r]. Dies ist ein gebunden beim anlegen Loot in der |cFFfa9602Schwarzfelsspitze|r << Warlock
-    >>Sammelt die |T132617:0|t[|cRXP_LOOT_Armschienen der Ehre|r]. Dies ist ein beim Anlegen gebunden Loot in der |cFFfa9602Schwarzfelsspitze|r << Warrior
+    >>Sammelt die |T132608:0|t[|cRXP_LOOT_Armschienen des Wildherzens|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Stratholme|r << Druid
+    >>Sammelt die |T132616:0|t[|cRXP_LOOT_Bestienjägerbindungen|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Stratholme|r und |cFFfa9602Blackrockspitze|r << Hunter
+    >>Sammelt die |T133365:0|t[|cRXP_LOOT_Bindungen des Magisters|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Blackrockspitze|r << Mage
+    >>Sammelt die |T132613:0|t[|cRXP_LOOT_Armschienen des Lichts|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Stratholme|r << Paladin
+    >>Sammelt die |T132520:0|t[|cRXP_LOOT_Armschienen des Gläubigen|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Stratholme|r << Priest
+    >>Sammelt die |T132606:0|t[|cRXP_LOOT_Armschienen der Schattenkunst|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Scholomance|r << Rogue
+    >>Sammelt die |T132601:0|t[|cRXP_LOOT_Bindungen der Elemente|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Stratholme|r << Shaman
+    >>Sammelt die |T132612:0|t[|cRXP_LOOT_Armschienen der Furcht|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Blackrockspitze|r << Warlock
+    >>Sammelt die |T132617:0|t[|cRXP_LOOT_Armschienen der Ehre|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Blackrockspitze|r << Warrior
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus << !sod
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus oder von |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay gegen|r |T133799:0|t[|cRXP_FRIENDLY_Angelaufener Real aus Undermine|r] << sod
     .collect 16714,1,8905,1 << Alliance Druid --Wildheart Bracers (x1)
@@ -60,7 +60,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Reist nach |cFFfa9602Eisenschmiede|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     .accept 8905 >>Akzeptiert die Quest Ein aufrichtiges Angebot << Druid
     .accept 8906 >>Akzeptiert die Quest Ein aufrichtiges Angebot << Hunter
@@ -76,14 +76,14 @@ step << Alliance
     .zone Winterspring >>Reist nach |cFFfa9602Winterspring|r
 step << Alliance
     #loop
-    .goto Winterspring,50.54,14.27,0
-    .goto Winterspring,50.54,14.27,50,0
-    .goto Winterspring,48.52,12.15,50,0
-    .goto Winterspring,49.72,8.84,50,0
-    .goto Winterspring,48.54,7.89,50,0
-    .goto Winterspring,49.67,7.03,50,0
-    .goto Winterspring,51.94,9.31,50,0
-    .goto Winterspring,51.64,11.34,50,0
+    .goto 1452/1,-3905.01,7857.89,0--c:Winterspring,50.54,14.27
+    .goto 1452/1,-3905.01,7857.89,50,0--c:Winterspring,50.54,14.27
+    .goto 1452/1,-3761.59,7958.23,50,0--c:Winterspring,48.52,12.15
+    .goto 1452/1,-3846.79,8114.91,50,0--c:Winterspring,49.72,8.84
+    .goto 1452/1,-3763.01,8159.87,50,0--c:Winterspring,48.54,7.89
+    .goto 1452/1,-3843.24,8200.58,50,0--c:Winterspring,49.67,7.03
+    .goto 1452/1,-4004.41,8092.66,50,0--c:Winterspring,51.94,9.31
+    .goto 1452/1,-3983.11,7996.57,50,0--c:Winterspring,51.64,11.34
     >>Tötet alle Arten von |cRXP_ENEMY_Splitterzahnbär|r und |cRXP_ENEMY_Frostsäbler|r. Plündert sie für ihre |cRXP_LOOT_Blutprobe aus Winterspring|r
     .complete 8905,1 << Druid --Winterspring Blood Sample (x15)
     .complete 8906,1 << Hunter --Winterspring Blood Sample (x15)
@@ -106,7 +106,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Reist nach |cFFfa9602Eisenschmiede|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132608:0|t[|cRXP_LOOT_Armschienen des Wildherzens|r] |cRXP_WARN_um diese Quest abzugeben|r << Druid
     >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132616:0|t[|cRXP_LOOT_Bestienjägerbindungen|r] |cRXP_WARN_um diese Quest abzugeben|r << Hunter
@@ -138,7 +138,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Reist nach |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     .accept 8913 >>Akzeptiert die Quest Ein aufrichtiges Angebot << Druid
     .accept 8914 >>Akzeptiert die Quest Ein aufrichtiges Angebot << Hunter
@@ -154,20 +154,20 @@ step << Horde
     .zone Silithus >>Reist nach |cFFfa9602Silithus|r
 step << Horde
     #loop
-    .goto Silithus,64.82,41.47,0
-    .goto Silithus,58.38,21.10,0
-    .goto Silithus,33.34,35.27,0
-    .goto Silithus,36.65,62.73,0
-    .goto Silithus,28.52,77.73,0
-    .goto Silithus,45.40,80.20,0
-    .goto Silithus,58.80,61.99,0
-    .goto Silithus,64.82,41.47,90,0
-    .goto Silithus,58.38,21.10,90,0
-    .goto Silithus,33.34,35.27,90,0
-    .goto Silithus,36.65,62.73,90,0
-    .goto Silithus,28.52,77.73,90,0
-    .goto Silithus,45.40,80.20,90,0
-    .goto Silithus,58.80,61.99,90,0
+    .goto 1451/1,279.60,-6921.65,0--c:Silithus,64.82,41.47
+    .goto 1451/1,503.93,-6448.47,0--c:Silithus,58.38,21.10
+    .goto 1451/1,1376.16,-6777.63,0--c:Silithus,33.34,35.27
+    .goto 1451/1,1260.86,-7415.50,0--c:Silithus,36.65,62.73
+    .goto 1451/1,1544.05,-7763.94,0--c:Silithus,28.52,77.73
+    .goto 1451/1,956.07,-7821.31,0--c:Silithus,45.40,80.20
+    .goto 1451/1,489.30,-7398.31,0--c:Silithus,58.80,61.99
+    .goto 1451/1,279.60,-6921.65,90,0--c:Silithus,64.82,41.47
+    .goto 1451/1,503.93,-6448.47,90,0--c:Silithus,58.38,21.10
+    .goto 1451/1,1376.16,-6777.63,90,0--c:Silithus,33.34,35.27
+    .goto 1451/1,1260.86,-7415.50,90,0--c:Silithus,36.65,62.73
+    .goto 1451/1,1544.05,-7763.94,90,0--c:Silithus,28.52,77.73
+    .goto 1451/1,956.07,-7821.31,90,0--c:Silithus,45.40,80.20
+    .goto 1451/1,489.30,-7398.31,90,0--c:Silithus,58.80,61.99
     >>Tötet alle Arten von |cRXP_ENEMY_Spinnen|r und |cRXP_ENEMY_Scorpione|r. Plündert sie für ihre |cRXP_LOOT_Giftprobe aus Silithus|r
     .complete 8913,1 << Druid --Silithus Venom Sample (x15)
     .complete 8914,1 << Hunter --Silithus Venom Sample (x15)
@@ -186,7 +186,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Reist nach |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132608:0|t[|cRXP_LOOT_Armschienen des Wildherzens|r] |cRXP_WARN_um diese Quest abzugeben|r << Druid
     >>|cRXP_WARN_Ihr werdet 20 Gold benötigen und|r |T132616:0|t[|cRXP_LOOT_Bestienjägerbindungen|r] |cRXP_WARN_um diese Quest abzugeben|r << Hunter
@@ -262,11 +262,11 @@ step
     >>Erhaltet den |T132517:0|t[|cRXP_LOOT_Gürtel des Bestienjägers|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Schwarzfelsspitze|r << Hunter
     >>Erhaltet den |T132497:0|t[|cRXP_LOOT_Gürtel des Magisters|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Stratholme|r und |cFFfa9602Schwarzfelsspitze|r << Mage
     >>Erhaltet den |T132500:0|t[|cRXP_LOOT_Gürtel der Lichts|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Stratholme|r << Paladin
-    >>Sammelt |T132499:0|t[|cRXP_LOOT_Gürtel des Gläubigen|r]. Dies ist ein gebunden beim Anlegen loot in |cFFfa9602Schwarzfelsspitze|r << Priest
-    >>Sammelt |T132492:0|t[|cRXP_LOOT_Gürtel der Schattenkunst|r]. Dies ist eine gebunden beim Anlegen drop in |cFFfa9602Schwarzfelsspitze|r << Rogue
-    >>Sammelt |T132505:0|t[|cRXP_LOOT_Kordel der Elemente|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Schwarzfelsspitze|r << Shaman
-    >>Sammelt |T132501:0|t[|cRXP_LOOT_Gürtel der Furcht|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Stratholme|r << Warlock
-    >>Sammelt |T132523:0|t[|cRXP_LOOT_Gürtel der Ehre|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Schwarzfelsspitze|r und |cFFfa9602Stratholme|r << Warrior
+    >>Sammelt den |T132499:0|t[|cRXP_LOOT_Gürtel des Gläubigen|r]. Er ist ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Blackrockspitze|r << Priest
+    >>Sammelt den |T132492:0|t[|cRXP_LOOT_Gürtel der Schattenkunst|r]. Er ist ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Blackrockspitze|r << Rogue
+    >>Sammelt die |T132505:0|t[|cRXP_LOOT_Kordel der Elemente|r]. Sie ist ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Blackrockspitze|r << Shaman
+    >>Sammelt den|T132501:0|t[|cRXP_LOOT_Gürtel der Furcht|r]. Er ist ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Stratholme|r << Warlock
+    >>Sammelt den |T132523:0|t[|cRXP_LOOT_Gürtel der Ehre|r]. Er ist ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Blackrockspitze|r und |cFFfa9602Stratholme|r << Warrior
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus << !sod
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus oder von |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay gegen|r |T133799:0|t[|cRXP_FRIENDLY_Angelaufener Real aus Undermine|r] << sod
     .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
@@ -295,15 +295,15 @@ step
     .equip 6,16736 << Warrior
     .equip 6,16673 << Shaman
 step
-    >>Sammelt |T132951:0|t[|cRXP_LOOT_Handschuhe des Wildherzens|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Stratholme|r << Druid
-    >>Sammelt |T132944:0|t[|cRXP_LOOT_Handschuhe des Bestienjägers|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Schwarzfelsspitze|r << Hunter
-    >>Sammelt |T132951:0|t[|cRXP_LOOT_Handschuhe des Magisters|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Scholomance|r << Mage
-    >>Sammelt |T132953:0|t[|cRXP_LOOT_Stulpen des Lichts|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Stratholme|r << Paladin
-    >>Sammelt |T132948:0|t[|cRXP_LOOT_Handschuhe des Gläubigen|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Stratholme|r << Priest
-    >>Sammelt |T132958:0|t[|cRXP_LOOT_Handschuhe der Schattenkunst|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Schwarzfelsspitze|r << Rogue
-    >>Sammelt |T132945:0|t[|cRXP_LOOT_Stulpen der Elemente|r]. Dies ist eine Beim-Anlegen-gebunden-Beute in |cFFfa9602Obere Schwarzfelsspitze|r << Shaman
-    >>Sammelt |T132966:0|t[|cRXP_LOOT_Wickeltücher der Furcht|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Scholomance|r << Warlock
-    >>Sammelt |T132960:0|t[|cRXP_LOOT_Stulpen der Ehre|r]. Dies ist eine Gebunden-beim-Anlegen-Beute in |cFFfa9602Stratholme|r << Warrior
+    >>Sammelt die |T132951:0|t[|cRXP_LOOT_Handschuhe des Wildherzens|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Stratholme|r << Druid
+    >>Sammelt die |T132944:0|t[|cRXP_LOOT_Bestienjägerhandschuhe|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Blackrockspitze|r << Hunter
+    >>Sammelt die |T132951:0|t[|cRXP_LOOT_Handschuhe des Magisters|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Scholomance|r << Mage
+    >>Sammelt die |T132953:0|t[|cRXP_LOOT_Stulpen des Lichts|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Stratholme|r << Paladin
+    >>Sammelt die |T132948:0|t[|cRXP_LOOT_Handschuhe des Gläubigen|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Stratholme|r << Priest
+    >>Sammelt die |T132958:0|t[|cRXP_LOOT_Handschuhe der Schattenkunst|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Blackrockspitze|r << Rogue
+    >>Sammelt die |T132945:0|t[|cRXP_LOOT_Stulpen der Elemente|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Obere Blackrockspitze|r << Shaman
+    >>Sammelt die |T132966:0|t[|cRXP_LOOT_Wickeltücher der Furcht|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Scholomance|r << Warlock
+    >>Sammelt die |T132960:0|t[|cRXP_LOOT_Stulpen der Ehre|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Stratholme|r << Warrior
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus << !sod
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus oder von |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay gegen|r |T133799:0|t[|cRXP_FRIENDLY_Angelaufener Real aus Undermine|r] << sod
     .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
@@ -346,7 +346,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Reist nach |cFFfa9602Eisenschmiede|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     .accept 8922 >>Akzeptiert die Quest Ein übernatürlicher Apparat
     .target Deliana
@@ -354,15 +354,15 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Reist nach |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     .accept 8923 >>Akzeptiert die Quest Ein übernatürlicher Apparat
     .target Mokvar
 step
     #completewith next
-    .subzone 976 >>Reist nach Gadgetzan im |cFFfa9602Tanaris|r
+    .subzone 976 >>Reist nach Gadgetzan in |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mux Manascrambler|r
     .turnin 8922 >>Gebt die Quest Ein übernatürlicher Apparat ab << Alliance
     .turnin 8923 >>Gebt die Quest Ein übernatürlicher Apparat ab << Horde
@@ -407,9 +407,9 @@ step
     .collect 9061,6,8924,1 --Goblin Rocket Fuel (x6)
 step
     #completewith next
-    .subzone 976 >>Reist nach Gadgetzan im |cFFfa9602Tanaris|r
+    .subzone 976 >>Reist nach Gadgetzan in |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mux Manascrambler|r
     >>|cRXP_WARN_Ihr werdet 40 Gold benötigen, um diese Quest abzugeben|r
     .turnin 8921 >>Gebt die Quest Der Ektoplasmadestillierer ab
@@ -429,14 +429,14 @@ step
     .use 21946 >>|cRXP_WARN_Eins|r |T132621:0|t[Goblin-Raketentreibstoff] |cRXP_WARN_wird jedesmal benötigt, wenn ihr |r |T133882:0|t[Ektoplasmadestillierer] benutzt
 step
     #loop
-	.goto Silithus,61.60,48.60,0
-	.goto Silithus,61.60,48.60,60,0
-	.goto Silithus,63.80,48.60,60,0
-	.goto Silithus,63.60,51.60,60,0
-	.goto Silithus,62.60,55.60,60,0
-	.goto Silithus,62.60,58.60,60,0
-	.goto Silithus,60.00,55.80,60,0
-	.goto Silithus,60.60,52.80,60,0
+	.goto 1451/1,391.77,-7087.27,0--c:Silithus,61.60,48.60
+	.goto 1451/1,391.77,-7087.27,60,0--c:Silithus,61.60,48.60
+	.goto 1451/1,315.13,-7087.27,60,0--c:Silithus,63.80,48.60
+	.goto 1451/1,322.10,-7156.96,60,0--c:Silithus,63.60,51.60
+	.goto 1451/1,356.93,-7249.88,60,0--c:Silithus,62.60,55.60
+	.goto 1451/1,356.93,-7319.56,60,0--c:Silithus,62.60,58.60
+	.goto 1451/1,447.50,-7254.52,60,0--c:Silithus,60.00,55.80
+	.goto 1451/1,426.60,-7184.83,60,0--c:Silithus,60.60,52.80
     >>Tötet |cRXP_ENEMY_Gequälter Druide|r und |cRXP_ENEMY_Gequälte Schildwache|r. Plündert sie für |cRXP_LOOT_Versengtes Ektoplasma|r
     >>|cRXP_WARN_Zieht sie zum|r |T133882:0|t[Ektoplasmadestillierer] |cRXP_WARN_während ihr sie tötet|r
     .complete 8924,1 --Scorched Ectoplasm (x12)
@@ -451,12 +451,12 @@ step
     .use 21946 >>Ein |T132621:0|t[Goblin-Raketentreibstoff] |cRXP_WARN_wird jedes Mal benötigt, wenn ihr den|r |T133882:0|t[Ektoplasmadestillierer] |cRXP_WARN_benutzt|r
 step
     #loop
-    .goto Winterspring,55.42,43.41,0
-    .goto Winterspring,53.29,43.82,0
-    .goto Winterspring,52.60,40.59,0
-    .goto Winterspring,55.42,43.41,50,0
-    .goto Winterspring,53.29,43.82,50,0
-    .goto Winterspring,52.60,40.59,50,0
+    .goto 1452/1,-4251.49,6478.59,0--c:Winterspring,55.42,43.41
+    .goto 1452/1,-4100.26,6459.19,0--c:Winterspring,53.29,43.82
+    .goto 1452/1,-4051.27,6612.07,0--c:Winterspring,52.60,40.59
+    .goto 1452/1,-4251.49,6478.59,50,0--c:Winterspring,55.42,43.41
+    .goto 1452/1,-4100.26,6459.19,50,0--c:Winterspring,53.29,43.82
+    .goto 1452/1,-4051.27,6612.07,50,0--c:Winterspring,52.60,40.59
     >>Tötet |cRXP_ENEMY_Leidender Hochgeborener|r und |cRXP_ENEMY_Gepeinigter Hochgeborener|r. Plündert sie für |cRXP_LOOT_Gefrorenes Ektoplasma|r
     >>|cRXP_WARN_Zieht sie zum|r |T133882:0|t[Ektoplasmadestillierer] |cRXP_WARN_während ihr sie tötet|r
     .complete 8924,2 --Frozen Ectoplasm (x12)
@@ -471,7 +471,7 @@ step
     +|cRXP_WARN_Passt auf! Ihr werdet Mobs der Stufe 60 auf dem Weg zu|r |cRXP_FRIENDLY_Vi'el|r|cRXP_WARN_begegnen. Vermeidet sie so viel wie möglich|r
 step
     #label FelElemRod
-    .goto Winterspring,58.87,78.40
+    .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Vi'el|r
     >>|cRXP_BUY_Kauft einen|r |T135155:0|t[|cRXP_LOOT_Teufelselementarer Brennstab|r] |cRXP_BUY_von ihm|r
     >>|cRXP_WARN_Er wird 40 Gold kosten|r
@@ -501,9 +501,9 @@ step
     .mob Hate Shrieker
 step
     #completewith next
-    .subzone 976 >>Reist nach Gadgetzan im |cFFfa9602Tanaris|r
+    .subzone 976 >>Reist nach Gadgetzan in |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mux Manascrambler|r
     .turnin 8924 >>Gebt die Quest Ektoplasmajagd ab
     .accept 8925 >>Akzeptiert die Quest Eine portable Energiequelle
@@ -518,9 +518,9 @@ step
     .mob Magma Lord Bokk
 step
     #completewith next
-    .subzone 976 >>Reist nach Gadgetzan im |cFFfa9602Tanaris|r
+    .subzone 976 >>Reist nach Gadgetzan in |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mux Manascrambler|r
     .turnin 8925 >>Gebt die Quest Eine portable Energiequelle ab
     .accept 8928 >>Akzeptiert die Quest Ein verschlagener Händler
@@ -537,7 +537,7 @@ step
 step
     #label FelElemRod2
     #optional --user should already have bought this during .complete 8924,2 earlier in Winterspring
-    .goto Winterspring,58.87,78.40
+    .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Vi'el|r
     >>|cRXP_BUY_Kauft einen|r |T135155:0|t[|cRXP_LOOT_Teufelselementarer Brennstab|r] |cRXP_BUY_von ihm|r
     >>|cRXP_WARN_Er wird 40 Gold kosten|r
@@ -546,10 +546,10 @@ step
 step
     #optional
     #completewith next
-    .subzone 976 >>Reist nach Gadgetzan im |cFFfa9602Tanaris|r
+    .subzone 976 >>Reist nach Gadgetzan in |cFFfa9602Tanaris|r
     .zoneskip Winterspring,1
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mux Manascrambler|r
     .turnin 8928 >>Gebt die Quest Ein verschlagener Händler ab
     .accept 8977 >>Akzeptiert die Quest Rückkehr zu Deliana << Alliance
@@ -559,7 +559,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Reist nach |cFFfa9602Eisenschmiede|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     .turnin 8977 >>Gebt die Quest Rückkehr zu Deliana ab
     .accept 8926 >>Akzeptiert die Quest Die angemessene Entlohnung << Druid
@@ -572,7 +572,7 @@ step << Alliance
     .accept 8937 >>Akzeptiert die Quest Die angemessene Entlohnung << Warrior
     .target Deliana
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     >>Ihr benötigt |T132504:0|t[|cRXP_LOOT_Gürtel des Wildherzens|r] und |T132951:0|t[|cRXP_LOOT_Handschuhe des Wildherzens|r], um diese Quest abzugeben << Druid
     >>Ihr benötigt |T132517:0|t[|cRXP_LOOT_Bestienjägergürtel|r] und |T132944:0|t[|cRXP_LOOT_Bestienjägerhandschuhe|r] um diese Quest abzugeben << Hunter
@@ -612,7 +612,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Reist nach |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     .turnin 8978 >>Gebt die Quest Rückkehr zu Mokvar ab
     .accept 8927 >>Akzeptiert die Quest Die angemessene Entlohnung << Druid
@@ -625,7 +625,7 @@ step << Horde
     .accept 8944 >>Akzeptiert die Quest Die angemessene Entlohnung << Warrior
     .target Mokvar
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     >>Ihr benötigt |T132504:0|t[|cRXP_LOOT_Gürtel des Wildherzens|r] und |T132951:0|t[|cRXP_LOOT_Handschuhe des Wildherzens|r], um diese Quest abzugeben << Druid
     >>Ihr benötigt |T132517:0|t[|cRXP_LOOT_Bestienjägergürtel|r] und |T132944:0|t[|cRXP_LOOT_Bestienjägerhandschuhe|r] um diese Quest abzugeben << Hunter
@@ -830,7 +830,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Reist nach |cFFfa9602Eisenschmiede|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     .accept 8929 >>Akzeptiert die Quest Suche nach Anthion
     .target Deliana
@@ -838,7 +838,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Reist nach |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     .accept 8930 >>Akzeptiert die Quest Suche nach Anthion
     .target Mokvar
@@ -914,7 +914,7 @@ step
     .subzoneskip 2557
 step
     #completewith AnthionsFriend
-    .goto Kalimdor,43.39,66.52,20 >>BETRETET den nördlichen Eingang von Düsterbruch
+    .goto 1464/1,408.87,-3720.97,20 >>BETRETET den nördlichen Eingang von Düsterbruch--c:Kalimdor,43.39,66.52
     >>|cRXP_WARN_Ihr müsst den|r |T134244:0|t[Mondsichelschlüssel] |cRXP_WARN_haben, um die Tür in Düsterbruch Nord und in die Bibliothek öffnen zu können|r << !Rogue
     >>|cRXP_WARN_Ihr müsst den|r |T134244:0|t[Mondsichelschlüssel] |cRXP_WARN_oder 300 skill im Schlösserknacken haben, um die Tür in Düsterbruch Nord und in die Bibliothek öffnen zu können|r << Rogue
     >>|cRXP_WARN_Alternativ fragt einen anderen Spieler, die Türen für euch zu öffnen|r
@@ -923,7 +923,7 @@ step
 step
     #optional
     #completewith AnthionsFriend
-    .goto Kalimdor,43.39,66.52,20 >>BETRETET den nördlichen Eingang von Düsterbruch
+    .goto 1464/1,408.87,-3720.97,20 >>BETRETET den nördlichen Eingang von Düsterbruch--c:Kalimdor,43.39,66.52
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -959,7 +959,7 @@ step
     .target Falrin Treeshaper
 step
     #completewith SpectreEssence
-    .goto Kalimdor,42.98,67.73,20 >>Betretet die westliche Instanz von Düsterbruch
+    .goto 1464/1,508.67,-4015.48,20 >>Betretet die westliche Instanz von Düsterbruch--c:Kalimdor,42.98,67.73
     >>|cRXP_WARN_Ihr müsst den|r |T134244:0|t[Mondsichelschlüssel] |cRXP_WARN_haben, um die Tür zu Düsterbruch West öffnen zu können|r << !Rogue
     >>|cRXP_WARN_Ihr müsst den|r |T134244:0|t[Mondsichelschlüssel] |cRXP_WARN_oder 300 Geschicklichkeit im Schlösserknacken haben, um die Tür zum Düsterbruch West öffnen zu können|r << Rogue
     >>|cRXP_WARN_Alternativ fragt einen anderen Spieler, die Tür für euch zu öffnen|r
@@ -967,7 +967,7 @@ step
     .skill lockpicking,300,1 << Rogue
 step
     #completewith SpectreEssence
-    .goto Kalimdor,42.98,67.73,20 >>Betretet den westlichen Eingang von Düsterbruch
+    .goto 1464/1,508.67,-4015.48,20 >>Betretet den westlichen Eingang von Düsterbruch--c:Kalimdor,42.98,67.73
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -990,7 +990,7 @@ step
     .collect 20520,4,8950,1 --Dark Rune (x4)
 step
     #completewith AnthionsFriend2
-    .goto Kalimdor,43.39,66.52,20 >>BETRETET den nördlichen Eingang von Düsterbruch
+    .goto 1464/1,408.87,-3720.97,20 >>BETRETET den nördlichen Eingang von Düsterbruch--c:Kalimdor,43.39,66.52
     >>|cRXP_WARN_Ihr müsst den|r |T134244:0|t[Mondsichelschlüssel] |cRXP_WARN_haben, um die Tür in Düsterbruch Nord und in die Bibliothek öffnen zu können|r << !Rogue
     >>|cRXP_WARN_Ihr müsst den|r |T134244:0|t[Mondsichelschlüssel] |cRXP_WARN_oder 300 skill im Schlösserknacken haben, um die Tür in Düsterbruch Nord und in die Bibliothek öffnen zu können|r << Rogue
     >>|cRXP_WARN_Alternativ fragt einen anderen Spieler, die Türen für euch zu öffnen|r
@@ -999,7 +999,7 @@ step
 step
     #optional
     #completewith AnthionsFriend2
-    .goto Kalimdor,43.39,66.52,20 >>BETRETET den nördlichen Eingang von Düsterbruch
+    .goto 1464/1,408.87,-3720.97,20 >>BETRETET den nördlichen Eingang von Düsterbruch--c:Kalimdor,43.39,66.52
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -1054,7 +1054,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Reist nach |cFFfa9602Eisenschmiede|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     >>Ihr benötigt |T132542:0|t[|cRXP_LOOT_Stiefel des Wildherzens|r], |T134588:0|t[|cRXP_LOOT_Kilt des Wildherzens|r] und |T135032:0|t[|cRXP_LOOT_Schiftung des Wildherzens|r] um diese Quest abzugeben << Druid
     >>Ihr benötigt |T132588:0|t[|cRXP_LOOT_Bestienjägerstiefel|r], |T134583:0|t[|cRXP_LOOT_Bestienjägerhose|r] und |T135041:0|t[|cRXP_LOOT_Bestienjägermantel|r] um diese Quest abzugeben << Hunter
@@ -1102,7 +1102,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Reist nach |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     >>Ihr benötigt |T132542:0|t[|cRXP_LOOT_Stiefel des Wildherzens|r], |T134588:0|t[|cRXP_LOOT_Kilt des Wildherzens|r] und |T135032:0|t[|cRXP_LOOT_Schiftung des Wildherzens|r] um diese Quest abzugeben << Druid
     >>Ihr werdet |T132588:0|t[|cRXP_LOOT_Bestienjägerstiefer|r], |T134583:0|t[|cRXP_LOOT_Bestienjägerhose|r] und |T135041:0|t[|cRXP_LOOT_Bestienjägermantel|r] benötigen, um diese Quest abzugeben << Hunter
@@ -1264,7 +1264,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Reist nach |cFFfa9602Eisenschmiede|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     .accept 8960 >>Akzeptiert die Quest Bodleys Trauriges Schicksal
     .target Deliana
@@ -1272,7 +1272,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Reist nach |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     .accept 8960 >>Akzeptiert die Quest Bodleys Trauriges Schicksal
     .target Mokvar
@@ -1339,12 +1339,12 @@ step
     .zone Silithus >>Reist nach |cFFfa9602Silithus|r
 step
     #loop
-    .goto Silithus,38.31,46.42,0
-    .goto Silithus,27.93,30.66,0
-    .goto Silithus,20.47,86.11,0
-    .goto Silithus,38.31,46.42,80,0
-    .goto Silithus,27.93,30.66,80,0
-    .goto Silithus,20.47,86.11,80,0
+    .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,0--c:Silithus,20.47,86.11
+    .goto 1451/1,1203.03,-7036.63,80,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,80,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,80,0--c:Silithus,20.47,86.11
     >>Tötet die |cRXP_ENEMY_Twilight|r Mobs in |cFFfa9602Silithus|r. Plündert sie für ihr |T132658:0|t[|cRXP_FRIENDLY_Twilight Kultist|r] Ausrüstung
     >>|cRXP_WARN_Ihr werdet mehrere|r |T132658:0|t[|cRXP_FRIENDLY_Twighlight kultist|r]-|cRXP_WARN_Sets benötigen. Es wird empfohlen, dass eure Gruppe mindestens 5 Sets hat|r
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus|r
@@ -1363,23 +1363,23 @@ step
     .reputation 609,friendly >>Erlangt ein freundlichen Ruf mit dem Zirkel des Cenarius
     >>|cRXP_WARN_Farmt |cRXP_ENEMY_Twilight|r Mobs oder absolviert die Zirkel des Cenarius-Quests in Silithus, um Ruf zu erhalten|r
 step
-    .goto Silithus,48.62,37.87
+    .goto 1451/1,843.90,-6838.02--c:Silithus,48.62,37.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Huum Wildmane|r
     .accept 8331 >>Akzeptiert die Quest Aurel Goldleaf
     .target Huum Wildmane
     .itemcount 20422,<1
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aurel Goldleaf|r
     .turnin 8331 >>Gebt die Quest Aurel Goldleaf ab
     .accept 8332 >>Akzeptiert die Quest Fürsten des Rates
     .target Aurel Goldleaf
     .itemcount 20422,<1
 step
-    .goto Silithus,38.31,46.42
-    .goto Silithus,38.31,46.42,0
-    .goto Silithus,27.93,30.66,0
-    .goto Silithus,20.47,86.11,0
+    .goto 1451/1,1203.03,-7036.63--c:Silithus,38.31,46.42
+    .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,0--c:Silithus,20.47,86.11
     >>Reist zu einem |cRXP_PICK_Geringer Windstein|r in einem der drei |cRXP_ENEMY_Twilight|r-Lager. Sie sind auf der Karte markiert
     >>Beschwört |cRXP_ENEMY_Templer|r und tötet sie. Plündert sie um ihre |T133438:0|t[|cRXP_LOOT_Abyssisches Wappen|r] zu erhalten
     >>|cRXP_WARN_Ihr oder jemand in eurer Gruppe muss|r |T132658:0|t[|cRXP_FRIENDLY_Twilightkultist|r]|cRXP_WARN_-Ausrüstung jedes Mal anlegen, um einen|r Templer|cRXP_ENEMY_ zu beschwören|r
@@ -1390,23 +1390,23 @@ step
     .mob Hoary Templar
     .mob Azure Templar
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aurel Goldleaf|r
     .turnin 8332 >>Gebt die Quest Fürsten des Rates ab
     .target Aurel Goldleaf
     .itemcount 20513,3
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aurel Goldleaf|r
     .turnin 8333 >>Gebt die Quest Das Standesmedallion ab
     .target Aurel Goldleaf
     .itemcount 20513,3
 step
     #label DukeofCynders
-    .goto Silithus,37.67,44.81
-    .goto Silithus,37.67,44.81,0
-    .goto Silithus,24.74,32.68,0
-    .goto Silithus,17.24,84.75,0
+    .goto 1451/1,1225.33,-6999.23--c:Silithus,37.67,44.81
+    .goto 1451/1,1225.33,-6999.23,0--c:Silithus,37.67,44.81
+    .goto 1451/1,1675.72,-6717.46,0--c:Silithus,24.74,32.68
+    .goto 1451/1,1936.97,-7927.01,0--c:Silithus,17.24,84.75
     >>Reist zu einem |cRXP_PICK_Windstein|r in einem der drei |cRXP_ENEMY_Twilight|r-Lager. Sie sind auf der Karte markiert
     >>Beschwört |cRXP_ENEMY_Fürst|r bis |cRXP_ENEMY_Der Fürst der Asche|r erscheint |cRXP_WARN_(25% spawn chance)|r. Tötet ihn und plündert ihn für die |cRXP_LOOT_Asche des Fürsten|r
     >>|cRXP_WARN_Ihr oder jemand in Eurer Gruppe muss|r |T133281:0|t[|cRXP_LOOT_Standesmedaillon eines Twilightkultisten|r] |cRXP_WARN_haben und|r |T132658:0|t[|cRXP_FRIENDLY_Twilight Cultist|r]|cRXP_WARN_Ausrüstung anlegen, um einen neuen|r Fürst|cRXP_ENEMY_ zu beschwören|r
@@ -1429,16 +1429,16 @@ step
     .isOnQuest 8962
 step
     #loop
-    .goto Silithus,55.77,71.71,0
-    .goto Silithus,60.92,82.04,0
-    .goto Silithus,60.43,89.80,0
-    .goto Silithus,56.57,86.74,0
-    .goto Silithus,54.55,82.84,0
-    .goto Silithus,55.77,71.71,70,0
-    .goto Silithus,60.92,82.04,70,0
-    .goto Silithus,60.43,89.80,70,0
-    .goto Silithus,56.57,86.74,70,0
-    .goto Silithus,54.55,82.84,70,0
+    .goto 1451/1,594.84,-7624.10,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,0--c:Silithus,54.55,82.84
+    .goto 1451/1,594.84,-7624.10,70,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,70,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,70,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,70,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,70,0--c:Silithus,54.55,82.84
     >>Tötet |cRXP_ENEMY_Regalschwarm|r mobs (elite). Plündert sie für |cRXP_LOOT_Druidenüberreste|r
     >>|cRXP_WARN_Dies hat eine sehr niedrige droprate und kann ziemlich lange dauern. Es wird empfohlen, sie in einer 5er-Gruppe zu farmen|r
     .complete 8962,1 --Druidical Remains (x1)
@@ -1454,19 +1454,19 @@ step
     .isOnQuest 8963
 step
     #loop
-    .goto Winterspring,61.44,68.26,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,63.62,69.30,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,60.19,64.96,60,0
-    .goto Winterspring,64.06,66.80,60,0
-    .goto Winterspring,65.81,69.15,60,0
-    .goto Winterspring,65.10,72.07,60,0
-    .goto Winterspring,61.50,72.64,60,0
-    .goto Winterspring,59.60,69.74,60,0
-    .goto Winterspring,58.20,67.59,60,0
+    .goto 1452/1,-4678.91,5302.36,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4833.69,5253.13,60,0--c:Winterspring,63.62,69.30
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4590.16,5458.56,60,0--c:Winterspring,60.19,64.96
+    .goto 1452/1,-4864.93,5371.47,60,0--c:Winterspring,64.06,66.80
+    .goto 1452/1,-4989.18,5260.23,60,0--c:Winterspring,65.81,69.15
+    .goto 1452/1,-4938.77,5122.02,60,0--c:Winterspring,65.10,72.07
+    .goto 1452/1,-4683.17,5095.04,60,0--c:Winterspring,61.50,72.64
+    .goto 1452/1,-4548.27,5232.31,60,0--c:Winterspring,59.60,69.74
+    .goto 1452/1,-4448.87,5334.07,60,0--c:Winterspring,58.20,67.59
     >>Tötet |cRXP_ENEMY_Frosthagelriesen|r und |cRXP_ENEMY_Frosthagelbewahrer|r (elite). Plündert sie für |cRXP_LOOT_Relikt von Starbreeze|r
     >>|cRXP_WARN_Dies hat eine sehr niedrige droprate und kann ziemlich lange dauern. Es wird empfohlen, sie in einer 5er-Gruppe zu farmen|r
     .complete 8963,1 --Starbreeze Village Relic (x1)
@@ -1603,7 +1603,7 @@ step
     .isOnQuest 8967
 step
     #completewith next
-    .goto Kalimdor,43.84,67.41,20 >>Betretet den östlichen Eingang von Düsterbruch
+    .goto 1464/1,299.34,-3937.59,20 >>Betretet den östlichen Eingang von Düsterbruch--c:Kalimdor,43.84,67.41
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
     .isOnQuest 8967
 step
@@ -1767,16 +1767,16 @@ step
     .isOnQuest 8986
 step
     #loop
-    .goto Silithus,55.77,71.71,0
-    .goto Silithus,60.92,82.04,0
-    .goto Silithus,60.43,89.80,0
-    .goto Silithus,56.57,86.74,0
-    .goto Silithus,54.55,82.84,0
-    .goto Silithus,55.77,71.71,70,0
-    .goto Silithus,60.92,82.04,70,0
-    .goto Silithus,60.43,89.80,70,0
-    .goto Silithus,56.57,86.74,70,0
-    .goto Silithus,54.55,82.84,70,0
+    .goto 1451/1,594.84,-7624.10,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,0--c:Silithus,54.55,82.84
+    .goto 1451/1,594.84,-7624.10,70,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,70,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,70,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,70,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,70,0--c:Silithus,54.55,82.84
     >>Tötet |cRXP_ENEMY_Regalschwarm|r mobs (elite). Plündert sie für |cRXP_LOOT_Druidenüberreste|r
     >>|cRXP_WARN_Dies hat eine sehr niedrige droprate und kann ziemlich lange dauern. Es wird empfohlen, sie in einer 5er-Gruppe zu farmen|r
     .complete 8986,1 --Druidical Remains (x1)
@@ -1792,19 +1792,19 @@ step
     .isOnQuest 8985
 step
     #loop
-    .goto Winterspring,61.44,68.26,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,63.62,69.30,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,60.19,64.96,60,0
-    .goto Winterspring,64.06,66.80,60,0
-    .goto Winterspring,65.81,69.15,60,0
-    .goto Winterspring,65.10,72.07,60,0
-    .goto Winterspring,61.50,72.64,60,0
-    .goto Winterspring,59.60,69.74,60,0
-    .goto Winterspring,58.20,67.59,60,0
+    .goto 1452/1,-4678.91,5302.36,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4833.69,5253.13,60,0--c:Winterspring,63.62,69.30
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4590.16,5458.56,60,0--c:Winterspring,60.19,64.96
+    .goto 1452/1,-4864.93,5371.47,60,0--c:Winterspring,64.06,66.80
+    .goto 1452/1,-4989.18,5260.23,60,0--c:Winterspring,65.81,69.15
+    .goto 1452/1,-4938.77,5122.02,60,0--c:Winterspring,65.10,72.07
+    .goto 1452/1,-4683.17,5095.04,60,0--c:Winterspring,61.50,72.64
+    .goto 1452/1,-4548.27,5232.31,60,0--c:Winterspring,59.60,69.74
+    .goto 1452/1,-4448.87,5334.07,60,0--c:Winterspring,58.20,67.59
     >>Tötet |cRXP_ENEMY_Frosthagelriesen|r und |cRXP_ENEMY_Frosthagelbewahrer|r (elite). Plündert sie für |cRXP_LOOT_Relikt von Starbreeze|r
     >>|cRXP_WARN_Dies hat eine sehr niedrige droprate und kann ziemlich lange dauern. Es wird empfohlen, sie in einer 5er-Gruppe zu farmen|r
     .complete 8985,1 --Starbreeze Village Relic (x1)
@@ -1957,7 +1957,7 @@ step
     .isOnQuest 8990
 step
     #completewith next
-    .goto Kalimdor,43.84,67.41,20 >>Betretet den östlichen Eingang von Düsterbruch
+    .goto 1464/1,299.34,-3937.59,20 >>Betretet den östlichen Eingang von Düsterbruch--c:Kalimdor,43.84,67.41
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
     .isOnQuest 8990
 step
@@ -2181,7 +2181,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Reist nach |cFFfa9602Eisenschmiede|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     .turnin 8997 >>Gebt die Quest Zurück zum Anfang ab
     .accept 8999 >>Akzeptiert Das Beste gibt's zum Schluss << Druid
@@ -2194,7 +2194,7 @@ step << Alliance
     .accept 9006 >>Akzeptiert Das Beste gibt's zum Schluss << Warrior
     .target Deliana
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     >>Ihr benötigt |T133129:0|t[|cRXP_LOOT_Kutte des Wildherzens|r] und |T132741:0|t[|cRXP_LOOT_Weste des Wildherzens|r], um diese Quest abzugeben << Druid
     >>Ihr benötigt |T133126:0|t[|cRXP_LOOT_Bestienjägerkappe|r] und |T132625:0|t[|cRXP_LOOT_Bestienjägertunika|r], um diese Quest abzugeben <<  Hunter
@@ -2233,7 +2233,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Reist nach |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     .turnin 8998 >>Gebt die Quest Zurück zum Anfang ab
     .accept 9007 >>Akzeptiert Das Beste gibt's zum Schluss << Druid
@@ -2246,7 +2246,7 @@ step << Horde
     .accept 9014 >>Akzeptiert Das Beste gibt's zum Schluss << Mage
     .target Mokvar
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     >>Ihr benötigt |T133129:0|t[|cRXP_LOOT_Kutte des Wildherzens|r] und |T132741:0|t[|cRXP_LOOT_Weste des Wildherzens|r] um diese Quest abzugeben << Druid
     >>Ihr benötigt |T133126:0|t[|cRXP_LOOT_Bestienjägerkappe|r] und |T132625:0|t[|cRXP_LOOT_Bestienjägertunika|r] um diese Quest abzugeben <<  Hunter

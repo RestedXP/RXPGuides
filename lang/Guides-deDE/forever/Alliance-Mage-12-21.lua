@@ -1174,5 +1174,5 @@ step
     >>Falls ihr nicht genug Fleisch habt, farmt auf dem Weg nach Dunkelhain einige Eber
 step
     .goto 1433/0,-1711.94,-9895.21,90,0
-    .zone Duskwood >> Lauf zum Teufelswald
+    .zone Duskwood >> Reist zum Dämmerwald
 ]])

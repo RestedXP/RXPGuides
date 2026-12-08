@@ -649,7 +649,7 @@ step
     #requires Galgar << Warlock
     .goto Durotar,44.63,68.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thazz'ril|r
-    .accept 5441 >>Annehmen Faule Peons
+    .accept 5441 >>Akzeptiert die Quest Faule Peons
     .target Foreman Thazz'ril
 step << Priest
     #season 2
@@ -667,7 +667,7 @@ step << Priest
     .target Ken'jai
 step
     #completewith Sting
-    >>Sammelt die |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
+    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
 step
     #completewith Tails
@@ -1109,7 +1109,7 @@ step
 	.goto Durotar,47.28,62.80,25,0
 	.goto Durotar,46.08,62.98,25,0
 	.goto Durotar,44.67,64.92,25,0
-    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
+    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
 step << !Warrior !Rogue !Shaman
     #optional
@@ -1359,8 +1359,8 @@ step
 step << Priest
     .goto Durotar,42.36,68.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ken'jai|r
-	.accept 5649 >> Annehmen Der Spiritualität geneigt
-	.train 591 >>Erlernt |T135924:0|t[Heilige Pein]
+	.accept 5649 >> Akzeptiert die Quest Der Spiritualität geneigt
+	.train 591 >>Erlernt |T135924:0|t[Göttliche Pein]
     .train 17 >>Erlernt |T135940:0|t[Machtwort: Schild]
     .target Ken'jai
 step << Mage
@@ -1817,7 +1817,7 @@ step << Warrior
 step
     #xprate <1.5
     .goto Durotar,49.81,81.29
-    >>Verbrennt den |cRXP_PICK_Angriffsplan|r im Zelt auf dem Boden auf
+    >>Verbrennt den |cRXP_PICK_Angriffsplan|r im Zelt auf dem Boden
     .complete 786,1 --Attack Plan: Valley of Trials destroyed (1)
 step
     #xprate <1.5
@@ -2191,7 +2191,7 @@ step
     .goto Durotar,59.94,57.61,5,0
     .goto Durotar,59.27,57.65
     >>|cRXP_WARN_Geht die Treppen in der Burg hinauf|r
-    >>Öffnet |cRXP_PICK_Benedict's Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
+    >>Öffnet |cRXP_PICK_Benedicts Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
     >>Benutzt den |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r] um die Quest zu starten
     .collect 4881,1,830 --Collect Aged Envelope (1)
     .accept 830 >>Akzeptiert die Quest Die Befehle des Admirals
@@ -3233,7 +3233,7 @@ step
     .mob +Razormane Battleguard
 step << Warrior/Shaman
     #xprate >1.49
-    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
+    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
     .zoneskip The Barrens
 step << Warrior/Shaman
     #xprate >1.49
@@ -3351,7 +3351,7 @@ step << Warrior/Shaman
     .isQuestComplete 806
 step
     #completewith next
-    .goto Durotar,46.37,22.94,50 >> Reist nach Rezlak
+    .goto Durotar,46.37,22.94,50 >> Reist zu Rezlak
 step
     .goto Durotar,46.37,22.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rezlak|r
@@ -3781,7 +3781,7 @@ step << Warrior/Shaman
     .target Takrin Pathseeker
 step << Warrior/Shaman
     #label FarWatchPost
-    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
+    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
     .zoneskip The Barrens
 step << Warrior/Shaman
     .goto The Barrens,62.27,19.38
@@ -3814,7 +3814,7 @@ step << Warrior/Shaman
     #hardcore
     #completewith PoolsPickup
     .goto The Barrens,52.34,29.27,150,0
-    .subzone 380 >> Reist zum Wegekreuz
+    .subzone 380 >> Reist nach Crossroads
 step << Warrior/Shaman
     #softcore
     #completewith next
@@ -3828,7 +3828,7 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     .goto The Barrens,52.23,31.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target Sergra Darkthorn
 step << Warrior/Shaman
@@ -3845,7 +3845,7 @@ step << Warrior/Shaman
     #xprate >1.49
     .goto The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein im Wegekreuz
+    .home >>Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .subzoneskip 380,1
@@ -3859,7 +3859,7 @@ step << Warrior/Shaman
     .goto The Barrens,51.50,30.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Devrak|r
     >>|cRXP_WARN_Fliegt NICHT nach Orgrimmar!|r
-    .fp The Crossroads >> Erlernt die Flugroute beim Wegekreuz
+    .fp The Crossroads >> Erlernt die Flugroute nach Crossroads
     .turnin 6365 >>Gebt die Quest Fleisch für Orgrimmar ab
     .accept 6384 >>Akzeptiert die Quest Flug nach Orgrimmar
     .target Devrak
@@ -3895,7 +3895,7 @@ step << Warrior/Shaman
     #hardcore
     #completewith FungalSporesComplete
     .goto The Barrens,52.34,29.27,150,0
-    .subzone 380 >> Reist zum Wegekreuz
+    .subzone 380 >> Reist nach Crossroads
 step << Warrior/Shaman
     #softcore
     #completewith next
@@ -4611,7 +4611,7 @@ step << Warrior/Shaman
     .abandon 766 >> Brecht die Quest Mazzranache ab
 step << Warrior/Shaman
     #xprate >1.49
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .subzoneskip 380
     .bindlocation 380,1
     .use 6948
@@ -5093,7 +5093,7 @@ step << Warrior/Shaman/Hunter
     .goto Durotar,34.44,44.53,50,0
     .goto Durotar,34.27,47.02,50,0
     .goto Durotar,34.71,42.30
-    >>Reist südlich entlang des Flusses zur Fernwacht
+    >>Reist südlich entlang des Flusses zum Farwatch-Posten
     >>Tötet |cRXP_ENEMY_Schaudermagenkrokilisk|r auf dem Weg. Plündert sie für |cRXP_LOOT_Krons Amulett|r
     >>|cRXP_WARN_Überspringt und brecht die Quest ab, falls es nicht droppt.|r
     .complete 816,1 --Kron's Amulet (1)
@@ -5108,7 +5108,7 @@ step << Warrior/Shaman/Hunter
 step << Warrior/Shaman/Hunter
     #xprate <1.5 << !Hunter
     #label FarWatchPost
-    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
+    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
     .zoneskip The Barrens
 step << Hunter
     .goto The Barrens,62.27,19.38
@@ -5258,7 +5258,7 @@ step << Orc Rogue/Troll Rogue
 step << skip --Orc Rogue/Troll Rogue
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip im Magieviertel durch, indem ihr euren Charakter auf dem höchsten Teil der untersten Treppe positioniert, bis es aussieht, als würde er schweben, dann aus- und wieder einloggen|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
     .zoneskip Undercity,1
 step
@@ -5896,7 +5896,7 @@ step << Warlock
 step << skip --Warlock
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
     >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
     .zoneskip Undercity,1
 step << Warlock
@@ -7081,7 +7081,7 @@ step
     .train 401759 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Feuerfontäne|r] um |T236207:0|t[Feuriger Schub] zu erlernen << Mage
     .train 440858 >> Benutzt die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Gefrorene Kugel|r] um |T135851:0|t[Gefrorene Kugel] zu erlernen << Mage
     .train 401760 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Eislanze|r] um |T135844:0|t[Eislanze] zu erlernen << Mage
-    .train 401768 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r] um |T135820:0|t[Lebende Flamme] zu erlernen  << Mage
+    .train 401768 >> Benutzt die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r], um |T135820:0|t[Lebende Flamme] zu erlernen  << Mage
     .train 410121 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune der Chimäre|r] um |T236176:0|t[Schimärenschuss] zu trainieren << Hunter
     .train 410122 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des einsamen Wolfs|r] um |T132266:0|t[Einsamer Wolf] zu trainieren << Hunter
     .train 416086 >> Benutzt |T134419:0|t[|cRXP_FRIENDLY_Rune des Nahkampfs|r], um |T132394:0|t[Nahkampfspezialist] zu trainieren << Hunter
@@ -7837,11 +7837,11 @@ step
     #requires Galgar << Warlock
     .goto Durotar,44.63,68.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thazz'ril|r
-    .accept 5441 >>Annehmen Faule Peons
+    .accept 5441 >>Akzeptiert die Quest Faule Peons
     .target Foreman Thazz'ril
 step
     #completewith Sting
-    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
+    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
     .isOnQuest 4402
 step
@@ -8134,7 +8134,7 @@ step
     .goto Durotar,46.87,60.36,25,0
     .goto Durotar,47.28,62.80,25,0
     .goto Durotar,46.08,62.98,25,0
-    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
+    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
     .isOnQuest 4402
 step
@@ -8303,15 +8303,15 @@ step << Priest
     #season 0
     .goto Durotar,42.36,68.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ken'jai|r
-	.accept 5649 >> Annehmen Der Spiritualität geneigt
-	.train 591 >>Erlernt |T135924:0|t[Heilige Pein]
+	.accept 5649 >> Akzeptiert die Quest Der Spiritualität geneigt
+	.train 591 >>Erlernt |T135924:0|t[Göttliche Pein]
     .train 17 >>Erlernt |T135940:0|t[Machtwort: Schild]
     .target Ken'jai
 step << Priest
     #season 2
     .goto Durotar,42.36,68.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ken'jai|r
-	.accept 5649 >> Annehmen Der Spiritualität geneigt
+	.accept 5649 >> Akzeptiert die Quest Der Spiritualität geneigt
     .train 17 >>Erlernt |T135940:0|t[Machtwort: Schild]
     .target Ken'jai
 step << Mage
@@ -9059,7 +9059,7 @@ step
     .goto Durotar,59.94,57.61,5,0
     .goto Durotar,59.27,57.65
     >>|cRXP_WARN_Geht die Treppen in der Burg hinauf|r
-    >>Öffnet |cRXP_PICK_Benedict's Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
+    >>Öffnet |cRXP_PICK_Benedicts Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
     >>Benutzt den |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r] um die Quest zu starten
     .collect 4881,1,830 --Collect Aged Envelope (1)
     .accept 830 >>Akzeptiert die Quest Die Befehle des Admirals
@@ -9606,7 +9606,7 @@ step << Warrior
 step << Warrior/Shaman
     #xprate <2.1
     #completewith next
-    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
+    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
     .zoneskip The Barrens
 step << Warrior/Shaman
     #xprate <2.1
@@ -9618,7 +9618,7 @@ step << Warrior/Shaman
 step
     #xprate >2.09
     #completewith next
-    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
+    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
     .zoneskip The Barrens
 step
     #xprate >2.09
@@ -9835,7 +9835,7 @@ step << Mage
 step << Warrior/Shaman
     #xprate >2.09
     #completewith next
-    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
+    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
     .zoneskip The Barrens
 step << Warrior
     #xprate >2.09
@@ -9855,7 +9855,7 @@ step
     #xprate >2.09
     #hardcore
     #completewith
-    .goto The Barrens,52.34,29.27,150 >> Reist zum Wegekreuz
+    .goto The Barrens,52.34,29.27,150 >> Reist nach Crossroads
 step
     #xprate >2.09
     .goto The Barrens,51.50,30.87
@@ -9867,7 +9867,7 @@ step
     #xprate >2.09
     .goto The Barrens,52.24,31.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target Sergra Darkthorn
 step
@@ -9880,7 +9880,7 @@ step
     #xprate >2.09
     .goto The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >> Setzt euren Ruhestein im Wegekreuz
+    .home >> Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .subzoneskip 380,1
@@ -9888,7 +9888,7 @@ step
     #xprate >2.09
     .goto The Barrens,51.50,30.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Devrak|r
-    .fp The Crossroads >> Erlernt die Flugroute beim Wegekreuz
+    .fp The Crossroads >> Erlernt die Flugroute nach Crossroads
     .turnin 6365 >>Gebt die Quest Fleisch für Orgrimmar ab
     .accept 6384 >>Akzeptiert die Quest Flug nach Orgrimmar
     .target Devrak
@@ -10282,7 +10282,7 @@ step << Mage
     --Living Flame Rune
 step
     #xprate >2.09
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .use 6948
     .subzoneskip 380
     .bindlocation 380,1
@@ -10291,7 +10291,7 @@ step
     #xprate >2.09
     .goto Orgrimmar,45.12,63.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Doras|r
-    .fly Crossroads >> Fliege nach Das Wegekreuz
+    .fly Crossroads >> Fliegt nach Crossroads
     .target Doras
     .subzoneskip 380
     .cooldown item,6948,<0
@@ -10373,7 +10373,7 @@ step << Hunter
 step
     #xprate <2.1
     #label FarWatchPost
-    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
+    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
     .zoneskip The Barrens
 step
     #xprate <2.1

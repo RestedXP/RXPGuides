@@ -498,13 +498,13 @@ step
     #hardcore
     .goto 1412/1,-363.000,-2490.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kaga Wildhoof|r
-    .turnin 96659 >>Gebt die Quest Die Abenteurerin ab
+    .turnin 96659 >>Gebt die Quest Der Abenteurer ab
     .accept 96605 >>Akzeptiert die Quest Die große weite Welt
     .target Kaga Wildhoof
 step
     #hardcore
     .goto 1412/1,-363.000,-2490.700
-    >>|cRXP_WARN_Tippt am Lagerfeuer /sitzen und wartet eine Minute, bis ihr den Buff "Camp Belohnungen" bekommt|r
+    >>|cRXP_WARN_Tippt am Lagerfeuer /sitzen und wartet eine Minute, bis ihr den Buff "Lagervorteile" bekommt|r
     .complete 96605,1 --|1/1 Use the /sit emote near the campfire
     .macro Sit,134400 >>Sitzen
     .timer 59, RP
@@ -513,7 +513,7 @@ step
     #hardcore
     .goto 1412/1,-363.000,-2490.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kaga Wildhoof|r
-    .turnin 96605 >>Gebt die Quest Die große weite Welt
+    .turnin 96605 >>Gebt die Quest Die große weite Welt ab
     .accept 96661 >>Akzeptiert die QuestGrundlagen des Zeltens: Kochkunst
     .target Kaga Wildhoof
 step
@@ -699,13 +699,13 @@ step
     #softcore
     .goto 1412/1,-363.000,-2490.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kaga Wildhoof|r
-    .turnin 96659 >>Gebt die Quest Die Abenteurerin ab
+    .turnin 96659 >>Gebt die Quest Der Abenteurer ab
     .accept 96605 >>Akzeptiert die Quest Die große weite Welt
     .target Kaga Wildhoof
 step
     #softcore
     .goto 1412/1,-363.000,-2490.700
-    >>|cRXP_WARN_Tippt am Lagerfeuer /sitzen und wartet eine Minute, bis ihr den Buff "Camp Belohnungen" bekommt|r
+    >>|cRXP_WARN_Tippt am Lagerfeuer /sitzen und wartet eine Minute, bis ihr den Buff "Lagervorteile" bekommt|r
     .complete 96605,1 --|1/1 Use the /sit emote near the campfire
     .macro Sit,134400 >>Sitzen
     .timer 59, RP
@@ -714,7 +714,7 @@ step
     #softcore
     .goto 1412/1,-363.000,-2490.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kaga Wildhoof|r
-    .turnin 96605 >>Gebt die Quest Die große weite Welt
+    .turnin 96605 >>Gebt die Quest Die große weite Welt ab
     .accept 96661 >>Akzeptiert die QuestGrundlagen des Zeltens: Kochkunst
     .target Kaga Wildhoof
 step
@@ -2420,7 +2420,7 @@ step << Tauren
     .target Kirge Sternhorn
 step
     #completewith next
-    .subzone 380 >>Reisen nördlichen in Richtung Das Wegekreuz
+    .subzone 380 >>Reist nördlich in Richtung Crossroads
 step
     .goto 1413/1,-2672.76,-544.77--c:The Barrens,52.26,31.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tonga|r
@@ -2436,7 +2436,7 @@ step
 step
     .goto 1413/1,-2595.75,-473.15--c:The Barrens,51.50,30.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thork|r
-    .turnin 854 >>Gebt die Quest Reise zum Wegekreuz ab << Tauren
+    .turnin 854 >>Gebt die Quest Reise nach Crossroads ab << Tauren
     .accept 871 >>Akzeptiert die Quest Vereitelung der Angriffe
     .accept 5041 >>Akzeptiert die Quest Vorräte für Crossroads
     .target Thork
@@ -2472,7 +2472,7 @@ step
 step << skip
     .goto 1413/1,-2645.40,-406.94--c:The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein im Wegekreuz
+    .home >>Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     --Setting HS later, gonna hearth back to TB first after Ratchet pirate section

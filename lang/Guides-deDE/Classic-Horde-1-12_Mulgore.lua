@@ -2057,7 +2057,7 @@ step << Tauren
     .target Kirge Sternhorn
 step
     #completewith next
-    .subzone 380 >>Reisen nördlichen in Richtung Das Wegekreuz
+    .subzone 380 >>Reist nördlich in Richtung Crossroads
 step
     .goto The Barrens,52.26,31.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tonga|r
@@ -2067,7 +2067,7 @@ step
 step << Tauren
     .goto The Barrens,51.5,30.8
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thork|r
-    .turnin 854 >>Gebt die Quest Reise zum Wegekreuz ab
+    .turnin 854 >>Gebt die Quest Reise nach Crossroads ab
     .target Thork
 step
     .goto The Barrens,51.44,30.15
@@ -2077,7 +2077,7 @@ step
 step
     .goto The Barrens,51.50,30.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Devrak|r
-    .fp The Crossroads >> Erlernt die Flugroute beim Wegekreuz
+    .fp The Crossroads >> Erlernt die Flugroute nach Crossroads
     .target Devrak
     .isQuestAvailable 848
 step
@@ -2113,7 +2113,7 @@ step
 step
     #hardcore
     #completewith ZamahPickup
-    .subzone 380 >> Reist zurück zum Wegekreuz
+    .subzone 380 >> Reist zurück nach Crossroads
 step
     .goto The Barrens,52.26,31.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tonga|r
@@ -2131,7 +2131,7 @@ step
 step
     .goto The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein im Wegekreuz
+    .home >>Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .isQuestAvailable 853
@@ -2826,7 +2826,7 @@ step << Hunter
     .xp <12,1
 step
     #completewith HidesTurnIn
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .use 6948
     .bindlocation 380,1
     .subzoneskip 380
@@ -2838,7 +2838,7 @@ step
 step
     .goto The Barrens,44.45,59.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Omusa|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Omusa Thunderhorn
     .cooldown item,6948,<0,1
 step
@@ -5408,7 +5408,7 @@ step << Tauren
     .target Kirge Sternhorn
 step
     #completewith next
-    .subzone 380 >>Reisen nördlichen in Richtung Das Wegekreuz
+    .subzone 380 >>Reist nördlich in Richtung Crossroads
 step
     .goto The Barrens,52.26,31.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tonga|r
@@ -5418,14 +5418,14 @@ step
 step
     .goto The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein im Wegekreuz
+    .home >>Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380,1
     .subzoneskip 380
 step << Tauren
     .goto The Barrens,51.5,30.8
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thork|r
-    .turnin 854 >>Gebt die Quest Reise zum Wegekreuz ab
+    .turnin 854 >>Gebt die Quest Reise nach Crossroads ab
     .target Thork
 step
     .goto The Barrens,51.21,29.05
@@ -5472,7 +5472,7 @@ step
     #xprate <2.1
     #hardcore
     #completewith ZamahPickup
-    .subzone 380 >> Reist zurück zum Wegekreuz
+    .subzone 380 >> Reist zurück nach Crossroads
 step
     #xprate <2.1
     .goto The Barrens,52.26,31.93
@@ -5871,7 +5871,7 @@ step << Shaman
     .train 410104,1
 step
     #completewith HidesTurnIn
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .cooldown item,6948,>0
     .use 6948
     .bindlocation 380,1
@@ -5880,7 +5880,7 @@ step
     #completewith next
     .goto Thunder Bluff,47.00,49.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .zoneskip The Barrens
     .cooldown item,6948,<0

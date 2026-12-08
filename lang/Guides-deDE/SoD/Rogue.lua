@@ -39,7 +39,7 @@ step
     #completewith Rune
     .goto 1426,28.298,79.836,15,0
     .goto 1426,29.252,79.043,15,0
-    .goto 1426,30.489,80.165,50 >> Reist zum |cRXP_PICK_Frostmane Beute Beutelager der Frostmane|r im Inneren
+    .goto 1426,30.489,80.165,50 >> Reist zum |cRXP_PICK_Beutelager der Frostmane|r im Inneren
 step
     .goto Dun Morogh,30.773,80.063
     >>Öffnet die |cRXP_PICK_Beutelager der Frostmane|r auf dem Boden im Inneren. Plündert sie für die |T134419:0|t|cRXP_LOOT_[Rune des Schattenschlags]|r
@@ -65,7 +65,7 @@ step << Rogue
     .goto Teldrassil,58.709,38.782,10,0
     .goto Teldrassil,59.15,40.66,20,0
     .goto Teldrassil,59.674,42.613
-    >>|cRXP_WARN_Macht von Euch Weg die Rampe auf dem Aldrassil-Baum hinauf und springt auf das Dach|r
+    >>|cRXP_WARN_Geht die Rampe auf den Aldrassil-Baum hinauf und springt auf das Dach|r
     >>|cRXP_WARN_Der |cRXP_PICK_Götze|r befindet sich oben auf dem Dach|r
     >>Öffnet |cRXP_PICK_Götze|r. Plündert |T134419:0|t|cRXP_LOOT_[Rune des Schattenschlags]|r
     >>|cRXP_WARN_Falls ihr Schwierigkeiten habt, auf das Dach zu springen, versucht über das Geländer zu springen, während ihr die Rampe hinabläuft|r
@@ -902,7 +902,7 @@ step << Horde
     .zoneskip Undercity
     .train 400080,1
 step << Alliance
-    >>Lauft nach Süderstade
+    >>Lauft nach Southshore
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Darla Harris|r
     .goto Hillsbrad Foothills,49.338,52.272
     .fly Ironforge >> Fliege nach Eisenschmiede
@@ -916,7 +916,7 @@ step
     #season 2
     #completewith next
     +|cRXP_WARN_Öffnet euren Briefkasten, um die Post von *C* zu lesen, wenn sie angekommen ist. Fliegt nach Silberwald zurück, wenn ihr bereit seid|r << Horde
-    +|cRXP_WARN_Öffnet die Mailbox von Euch um die Post von *C* zu lesen sobald sie angekommen ist. Fliegt zurück nach Süderstade und macht den Weg von Euch nach Silverpine wenn ihr bereit seid|r << Alliance
+    +|cRXP_WARN_Öffnet euren Briefkasten, um die Post von *C* zu lesen sobald sie angekommen ist. Fliegt zurück nach Southshore und macht euch auf den Weg in den Silberwald, wenn ihr bereit seid|r << Alliance
 step << Horde
     #season 2
     .goto Undercity,63.27,48.55
@@ -1560,7 +1560,7 @@ step << Horde
     .zoneskip Undercity
     .train 400101,1
 step << Alliance
-    >>Lauft nach Süderstade
+    >>Lauft nach Southshore
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Darla Harris|r
     .goto Hillsbrad Foothills,49.338,52.272
     .fly Ironforge >> Fliege nach Eisenschmiede
@@ -1573,7 +1573,7 @@ step
 step
     #completewith next
     +|cRXP_WARN_Öffnet euren Briefkasten, um die Post von *C* zu lesen, wenn sie angekommen ist. Fliegt nach Silberwald zurück, wenn ihr bereit seid|r << Horde
-    +|cRXP_WARN_Öffnet das Postfach von Euch, um die Post von *C* zu lesen, sobald sie angekommen ist. Fliegt nach Süderstade zurück und begebt euch dann nach Silverpine, wenn ihr bereit seid.|r << Alliance
+    +|cRXP_WARN_Öffnet euren Briefkasten, um die Post von *C* zu lesen sobald sie angekommen ist. Fliegt zurück nach Southshore und macht euch auf den Weg in den Silberwald, wenn ihr bereit seid|r << Alliance
 step << Horde
     .goto Undercity,63.27,48.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r

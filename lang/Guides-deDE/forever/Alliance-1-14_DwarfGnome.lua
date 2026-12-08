@@ -707,7 +707,7 @@ step
     .goto 1426/0,-498.400,-5648.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eric Brighthammer::265813|r
     .target Eric Brighthammer::265813
-    .turnin 96628 >>Gebt die Quest Die Abenteurerin ab
+    .turnin 96628 >>Gebt die Quest Der Abenteurer ab
     .accept 96608 >>Akzeptiert die Quest Die große weite Welt
 step
     .goto 1426/0,-498.400,-5648.400
@@ -718,7 +718,7 @@ step
     .goto 1426/0,-498.400,-5648.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eric Brighthammer::265813|r
     .target Eric Brighthammer::265813
-    .turnin 96608 >>Gebt die Quest Die große weite Welt
+    .turnin 96608 >>Gebt die Quest Die große weite Welt ab
     .accept 96629 >>Akzeptiert die Quest Grundlagen des Zeltens: Kochkunst
 step
     #label SenirEnd
@@ -3718,7 +3718,7 @@ step
     .mob +Tunnel Rat Geomancer
     .mob +Tunnel Rat Digger
     .mob +Tunnel Rat Surveyor
-    .complete 94466,1 -- Fire Tar (1)
+    .complete 94466,1 << Shaman -- Fire Tar (1)
     .mob +Tunnel Rat Geomancer
 step
     #optional
@@ -4122,6 +4122,7 @@ step << Dwarf Paladin
     .turnin 1783 >>Gebt die Quest Der Foliant der Offenbarung ab
     .accept 1784 >>Akzeptiert die Quest Der Foliant der Offenbarung
     .use 6866
+    .addquestitem 6866,1783--Symbol of Life
     .target Narm Faulk
 step << Dwarf Paladin
     .goto 1426/0,-2004.94,-5863.50,20,0

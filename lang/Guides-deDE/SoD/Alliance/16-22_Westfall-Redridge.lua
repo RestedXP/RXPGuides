@@ -15,7 +15,7 @@ RXPGuides.RegisterGuide([[
 step << Paladin
     .goto Stormwind City,74.182,7.465 << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Milton Garbenbund|r << Alliance
-    >>Kauft die |T133745:0|t|cRXP_LOOT_[MoP - Gegenstände]|r von ihm und erlernt |T135956:0|t[Exorzist] << Paladin
+    >>Kauft das |T133745:0|t|cRXP_LOOT_[Testament des Exorzisten]|r von ihm und erlernt |T135956:0|t[Exorzist] << Paladin
     .collect 226398,1 << Paladin
     .train 415076,1 << Paladin
 step

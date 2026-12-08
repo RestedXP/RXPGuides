@@ -26,7 +26,7 @@ step << Warrior
     .train 403470,1
 step << Warrior
     #season 2
-    .train 403470 >>|cRXP_WARN_Benutzt die|r |T134419:0|t|cRXP_LOOT_[Rune des Siegesrauschs]|r |cRXP_WARN_um zu erlernen|r |T132342:0|t[Siegesrausch]
+    .train 403470 >>|cRXP_WARN_Benutzt die|r |T134419:0|t|cRXP_LOOT_[Rune des Siegesrauschs]|r |cRXP_WARN_um|r |T132342:0|t[Siegesrausch] zu erlernen
     .use 204806
     .itemcount 204806,1 -- Rune of Victory Rush (1)
 ]])
@@ -53,7 +53,7 @@ step << Warrior
 step << Warrior
     #season 2
     #label WarriorVR
-    .cast 402265 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune of Siegesrausch|r]
+    .cast 402265 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrauschs|r]
     .use 204806
     .itemcount 204806,1
     .train 403470,1
@@ -70,13 +70,13 @@ RXPGuides.RegisterGuide([[
 step << Warrior
     #season 2
     .goto Teldrassil,56.8,31.7
-    >>Tötet |cRXP_ENEMY_Webwood Spinnen|r. Plündert sie für |T134419:0|t[|cRXP_FRIENDLY_Rune of Siegesrausch|r]
+    >>Tötet |cRXP_ENEMY_Waldweberspinnen|r. Plündert sie für die |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrauschs|r]
     .collect 204806,1 -- Rune of Victory Rush (1)
     .mob Webwood Spider
     .train 403470,1
 step << Warrior
     #season 2
-    .cast 402265 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune of Siegesrausch|r]
+    .cast 402265 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrauschs|r]
     .use 204806
     .itemcount 204806,1
     .train 403470,1

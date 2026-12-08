@@ -22,7 +22,7 @@ step
     #optional
     #label IceLance1
     #completewith Research
-    .goto Elwynn Forest,48.33,41.90,15 >>Betretet Abtei von Nordhain
+    .goto Elwynn Forest,48.33,41.90,15 >>Betretet die Abtei von Nordhain
     .train 401760,1
     .xp <2,1
 step
@@ -51,7 +51,7 @@ step
 step
     #optional
     #completewith next
-    .goto 1429,48.303,42.098,15 >>Verlassen Abtei von Nordhain
+    .goto 1429,48.303,42.098,15 >>Verlasst die Abtei von Nordhain
     .train 401760,1
     .xp <2,1
 step
@@ -63,7 +63,7 @@ step
     .goto Elwynn Forest,55.09,49.00,50,0
     .goto Elwynn Forest,55.43,45.87,50,0
     .goto Elwynn Forest,53.86,47.05,50,0
-    >>Tötet |cRXP_ENEMY_Defias Thugs|r. Plündert sie für |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r
+    >>Tötet |cRXP_ENEMY_Rohlinge der Defias|r. Plündert sie für die |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r
     .collect 203751,1,77620,1 -- Spell Notes: CALE ENCI (1)
     .mob Defias Thug
     .train 401760,1
@@ -1411,7 +1411,7 @@ step
     #completewith next
     .isQuestAvailable 78146
     .zone Stonetalon Mountains >>Reist nach |cFFfa9602Steinkrallengebirge|r |cRXP_WARN_zu Fuß, falls keine Flugroute freigeschaltet ist|r
-    .fly Stonetalon Mountains >>Fliegt nach |cFFfa9602Steinkrallengebirge|r |cRXP_WARN_falls ihr die Flugroute freigeschaltet habt.|r
+    .fly Stonetalon Mountains >>Fliegt ins |cFFfa9602Steinkrallengebirge|r |cRXP_WARN_, falls ihr die Flugroute freigeschaltet habt.|r
     .disablecheckbox
 step
     .goto 1442,74.27,85.72,5,0
@@ -1886,7 +1886,7 @@ step
     .isQuestAvailable 78142
 step
     #completewith next
-    .zone Duskwood >>Reist nach |cFFfa9602Dämmerwald|r
+    .zone Duskwood >>Reist zum |cFFfa9602Dämmerwald|r
     .fly Westfall >>Erlernt die Flugroute zum |cFFfa9602Westfall|r, |cRXP_WARN_falls ihr sie freigeschaltet habt und ihr noch nicht dort seid.|r
     .disablecheckbox
     .isQuestAvailable 78147

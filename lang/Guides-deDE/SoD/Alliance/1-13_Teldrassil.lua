@@ -25,11 +25,11 @@ step
 step << Druid/Warrior/Rogue/Hunter/Priest
     .goto Teldrassil,58.88,43.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Runenhändler|r
-    >>|cRXP_BUY_Verkauft Euer|r |T135005:0|t[Hemd] |cRXP_BUY_und kauft die |T135975:0|t[|cRXP_FRIENDLY_Prophezeiung einer entweihten Zitadelle|r] von ihm|r << Priest
+    >>|cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] |cRXP_BUY_und kauft die |T135975:0|t[|cRXP_FRIENDLY_Prophezeiung einer entweihten Zitadelle|r] von ihm|r << Priest
     >>|cRXP_BUY_Verkauft Eure|r |T133975:0|t[Äpfel] |cRXP_BUY_und kauft die folgenden Runen:|r << Druid
-    >>|cRXP_BUY_Verkauft eines Eurer |T133972:0|t|cRXP_LOOT_[Hart Jerky]|r und kauft die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrauschs|r] << Warrior
-    >>|cRXP_BUY_Verkauft Euer|r |T135005:0|t[Hemd] und |T132540:0|t[Stiefel] |cRXP_WARN_(sie können nicht eingraviert werden)|r |cRXP_BUY_und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune des Schattenschlags|r] |cRXP_BUY_und|r |T134419:0|t[|cRXP_FRIENDLY_Rune of Säbelhieb|r] << Rogue
-    >>|cRXP_BUY_Verkauft Euer|r |T135005:0|t[Hemd] und |T132540:0|t[Stiefel] |cRXP_WARN_(sie können nicht eingraviert werden)|r |cRXP_BUY_und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune of Tötungsbefehl|r] |cRXP_BUY_und|r |T133739:0|t[|cRXP_FRIENDLY_Gegenstände|r] von ihm|r << Hunter
+    >>|cRXP_BUY_Verkauft eins euer |T133972:0|t|cRXP_LOOT_[Zähes Stockfleisch]|r und kauft die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrauschs|r] << Warrior
+    >>|cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] und |T132540:0|t[Stiefel] |cRXP_WARN_(sie können nicht eingraviert werden)|r |cRXP_BUY_und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune des Schattenschlags|r] |cRXP_BUY_und|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Säbelschlitzers|r] << Rogue
+    >>|cRXP_BUY_Verkauft euer|r |T135005:0|t[Hemd] und |T132540:0|t[Stiefel] |cRXP_WARN_(sie können nicht eingraviert werden)|r |cRXP_BUY_und kauft die |T134419:0|t[|cRXP_FRIENDLY_Rune des Tötungsbefehl|r] |cRXP_BUY_und|r |T133739:0|t[|cRXP_FRIENDLY_Abhandlung über das Löwenherz|r] von ihm|r << Hunter
     .collect 205947,1 << Priest --Prophecy of a Desecrated Citadel
     .collect 209852,1 << Hunter --Rune of Kill Command
     .collect 226401,1 << Hunter --Treatise on the Heart of the Lion
@@ -49,7 +49,7 @@ step << Warrior/Rogue/Hunter/Druid/Priest
     .train 400105 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Schattenschlags|r] um |T132323:0|t[Schattenschlag] zu erlernen << Rogue
     .train 424984 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Säbelschlitzers|r] um |T132375:0|t[Säbelhieb] zu erlernen << Rogue
     .train 403470 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrauschs|r] um |T132342:0|t[Siegesrausch] zu trainieren, ihr werdet sie bald eingravieren << Warrior
-    .train 410111 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune of Tötungsbefehl|r] << Hunter
+    .train 410111 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Tötungsbefehls|r] << Hunter
     .train 409580 >> Benutzt die |T133739:0|t[|cRXP_FRIENDLY_Abhandlung über das Löwenherz|r] um |T132185:0|t[Löwenherz] zu trainieren << Hunter
     .train 424718 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune der Sterne|r] um |T135730:0|t[Sternensog] zu trainieren << Druid
     .train 416044 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune der Sonne|r] um |T236216:0|t[Sonnenfeuer] zu trainieren << Druid
@@ -241,7 +241,7 @@ step << NightElf Priest
 step << NightElf Priest
     #season 2
     .goto Teldrassil,59.174,40.442
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Shanda|r upstairs
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Shanda|r oben
     .accept 77574 >> Akzeptiert die Quest Meditation über Elune
     .turnin 77574 >> Gebt die Quest Meditation über Elune ab
     .target Shanda

@@ -5,13 +5,13 @@ RXPGuides.RegisterGuide([[
 #disabledungeons
 #version 1
 #name 1-9 Die Insel Zephras V2
-#displayname 1-9 Skyborne << Alliance
-#displayname 1-9 Skyborne << Horde
+#displayname 1-9 Himmelsgeborene << Alliance
+#displayname 1-9 Himmelsgeborene << Horde
 #group RestedXP Forever Route (A) << Alliance
 #group RestedXP Forever Route (H) << Horde
 #subgroup Schnellste Route 1-20 << Alliance
 #subgroup Schnellste Route 1-22 << Horde
-#next 9-13 Zephras Isle V2
+#next 9-13 Die Insel Zephras V2
 #defaultfor Skyborne
 
 step
@@ -21,14 +21,14 @@ step
     .target Ailee Farheart::251362
 step
     .goto 2521,42.07,23.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
     .turnin 92460 >>Gebt die Quest Erwachsen werden ab
     .target Rorian the Dayseeker::251361
-    .accept 92461 >>Akzeptiert die Quest Harmonie in Gleichgewicht
+    .accept 92461 >>Akzeptiert die Quest Harmonisches Gleichgewicht
 step
     .goto 2521,43.44,24.80
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elatrell Federleicht::251368|r.
-    .accept 92462 >>Akzeptiert die Quest Befall Untersuchung
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elatrell Featherlight::251368|r.
+    .accept 92462 >>Akzeptiert die Quest Befallsbegutachtung
     .target Elatrell Featherlight::251368
 step << Alliance/!Shaman
     #hidewindow
@@ -57,17 +57,17 @@ step << Horde Shaman
 step
     #optional
     #completewith next
-    >>Tötet |cRXP_ENEMY_Juvenile Vuldrens::250873|r.
+    >>Tötet |cRXP_ENEMY_Junge Vuldren::250873|r.
     .complete 92461,1 --8/8 Juvenile Vuldren slain
     .mob Juvenile Vuldren::250873
 step
-    >>Tötet |cRXP_ENEMY_Pesky Cirrusflies::251169|r.
+    >>Tötet |cRXP_ENEMY_Lästige Zirrusfliegen::251169|r.
     *|cRXP_WARN_Priorisiert sie|r
     .complete 92462,1 --8/8 Pesky Cirrusfly slain
     .mob Pesky Cirrusfly::251169
 step
     #label Juvenile Vuldren
-    >>Tötet |cRXP_ENEMY_Juvenile Vuldrens::250873|r.
+    >>Tötet |cRXP_ENEMY_Junge Vuldren::250873|r.
     .complete 92461,1 --8/8 Juvenile Vuldren slain
     .mob Juvenile Vuldren::250873
 step << Horde Shaman
@@ -75,17 +75,17 @@ step << Horde Shaman
     .xp 2+480 >>Farmt bis 480+/900XP, um Stufe 3 nach den Abgaben der Totem-Quest zu erreichen.
 step
     .goto 2521,43.44,24.78
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elatrell Federleicht::251368|r.
-    *|cRXP_WARN_Nicht use |r|T132845:0|t[Gehen on Luft] |cRXP_WARN_as we need it soon|r.
-    .turnin 92462 >>Gebt die Quest Befall Untersuchung ab
-    .accept 92463 >>Akzeptiert die Quest Cirrusfly Königin
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elatrell Featherlight::251368|r.
+    *|cRXP_WARN_Benutzt nicht |r|T132845:0|t[Luftwandeln] |cRXP_WARN_, da wir es gleich brauchen werden|r.
+    .turnin 92462 >>Gebt die Quest Befallsbegutachtung ab
+    .accept 92463 >>Akzeptiert die Quest Die Zirrusfliegenkönigin
     .target Elatrell Featherlight::251368
 step << Warrior
     .money <0.0010
     .xp <1,1
     .train 5242,1 -- Battle Shout (Rank 2) Not Trained
     .goto 2521,43.66,24.13
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Blademaster Ren::251964|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Klingenmeisterin Ren::251964|r.
     .train 6673 >>Erlernt |T132333:0|t[Schlachtruf]
     .skipgossipid 136813,1
     .target Blademaster Ren::251964
@@ -100,21 +100,21 @@ step
     .goto 2521,43.83,24.18,5,0
     .goto 2521,43.83,24.32,8,0
     .goto 2521,43.80,24.05
-    >>Klettert die Wendeltreppe hinauf, dann |Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Halaan Falkenauge::257554|r |cRXP_WARN_an der Turmspitze|r.
-    .accept 94414 >>Akzeptiert die Quest The Anchors of Zephras
+    >>Klettert die Wendeltreppe hinauf, dann |Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Halaan Hawk-Eye::257554|r |cRXP_WARN_an der Spitze des Turms|r.
+    .accept 94414 >>Akzeptiert die Quest Die Anker von Zephras
     .target Halaan Hawk-Eye::257554
 step
     .goto 2521,43.80,24.05
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Halaan Falkenauge::257554|r.
-    *|cRXP_WARN_Bewegt oder drückt ESC um abzubrechen|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Halaan Hawk-Eye::257554|r.
+    *|cRXP_WARN_Bewegt euch oder drückt ESC um abzubrechen|r.
     .complete 94414,1 --View the Anchor Pylon
     .skipgossipid 137720,1
     .target Halaan Hawk-Eye::257554
 step
     .goto 2521,43.80,24.05
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Halaan Falkenauge::257554|r.
-    *|cRXP_WARN_Bewegt oder drückt ESC um abzubrechen|r.
-    .turnin 94414 >>Gebt die Quest The Anchors of Zephras ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Halaan Hawk-Eye::257554|r.
+    *|cRXP_WARN_Bewegt euch oder drückt ESC um abzubrechen|r.
+    .turnin 94414 >>Gebt die Quest Die Anker von Zephras ab
     .target Halaan Hawk-Eye::257554
 step << Skyborne
     .goto 2521,43.65,24.05
@@ -125,67 +125,67 @@ step << Skyborne
     #optional
     #completewith next
     #label Harmony in Balance
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
-    .turnin 92461,1 >>Gebt die Quest Harmonie in Gleichgewicht ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
+    .turnin 92461,1 >>Gebt die Quest Harmonisches Gleichgewicht ab
     .target Rorian the Dayseeker::251361
 step << Skyborne
     #completewith Harmony in Balance
     .goto 2521,42.06,23.48
-    >>Während ihr vom Turm fallt, benutzt |T132845:0|t[Luftwandeln] und zielt auf den Questgeber ab.
-    *Ihr könnt auch einfach springen und auf den Knopf spammen.
-    *Falls es im Cooldown ist, wird dieser Schritt übersprungen bei der Abgabe von Harmonie in Gleichgewicht. Ihr könnt ihn später abschließen.
+    >>Während ihr vom Turm fallt, benutzt |T132845:0|t[Luftwandeln] und zielt auf den Questgeber.
+    *Ihr könnt auch einfach springen und auf dem Boden den Knopf spammen.
+    *Falls es auf Abklingzeit ist, wird dieser Schritt bei der Abgabe von Harmonisches Gleichgewicht übersprungen. Ihr könnt ihn später abschließen.
     .complete 92474,1 --Use Walk on Air
-    .macro Walk on Air, 132845 >>Gehen on Luft
+    .macro Walk on Air, 132845 >>Luftwandeln
     -- .macro Cancel Walk on Air,132745 >>/cancelaura Walk on Air
 step << Skyborne
     #requires Harmony in Balance
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
-    .turnin 92461,1 >>Gebt die Quest Harmonie in Gleichgewicht ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
+    .turnin 92461,1 >>Gebt die Quest Harmonisches Gleichgewicht ab
     .target Rorian the Dayseeker::251361
-    .accept 92464 >>Akzeptiert die Quest Elementar Unrest
-    .accept 92481 >>Akzeptiert die Quest A Student of the Arkan << Mage
-    .accept 92483 >>Akzeptiert die Quest At Start in the Schatten << Rogue
-    .accept 92482 >>Akzeptiert die Quest The Way of the Jäger << Hunter
-    .accept 92484 >>Akzeptiert die Quest Embracing the Elements << Shaman
-    .accept 92532 >>Akzeptiert die Quest The Krieger's Pfad << Warrior
-    .accept 92485 >>Akzeptiert die Quest A Student of Naturschaden << Druid
+    .accept 92464 >>Akzeptiert die Quest Unruhige Elemente
+    .accept 92481 >>Akzeptiert die Quest Ein Schüler des Arkanen << Mage
+    .accept 92483 >>Akzeptiert die Quest Zu Hause in den Schatten << Rogue
+    .accept 92482 >>Akzeptiert die Quest Der Weg des Jägers << Hunter
+    .accept 92484 >>Akzeptiert die Quest Hingabe zu den Elementen << Shaman
+    .accept 92532 >>Akzeptiert die Quest Der Pfad des Kriegers << Warrior
+    .accept 92485 >>Akzeptiert die Quest Ein Schüler der Natur << Druid
 --Split so players can complete this later if they used Walk on Air early
 step << Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
     .target Rorian the Dayseeker::251361
-    .turnin 92474 >>Gebt die Quest Fallen with Stil ab
+    .turnin 92474 >>Gebt die Quest Fallen mit Stil ab
 step << !Skyborne
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
-    .turnin 92461,1 >>Gebt die Quest Harmonie in Gleichgewicht ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
+    .turnin 92461,1 >>Gebt die Quest Harmonisches Gleichgewicht ab
     .target Rorian the Dayseeker::251361
-    .accept 92464 >>Akzeptiert die Quest Elementar Unrest
-    .accept 92481 >>Akzeptiert die Quest A Student of the Arkan << Alliance Mage
-    .accept 92483 >>Akzeptiert die Quest At Start in the Schatten << Rogue
-    .accept 92482 >>Akzeptiert die Quest The Way of the Jäger << Hunter
-    .accept 92484 >>Akzeptiert die Quest Embracing the Elements << Horde Shaman
-    .accept 92532 >>Akzeptiert die Quest The Krieger's Pfad << Warrior
-    .accept 92485 >>Akzeptiert die Quest A Student of Naturschaden << Druid
+    .accept 92464 >>Akzeptiert die Quest Unruhige Elemente
+    .accept 92481 >>Akzeptiert die Quest Ein Schüler des Arkanen << Alliance Mage
+    .accept 92483 >>Akzeptiert die Quest Zu Hause in den Schatten << Rogue
+    .accept 92482 >>Akzeptiert die Quest Der Weg des Jägers << Hunter
+    .accept 92484 >>Akzeptiert die Quest Hingabe zu den Elementen << Horde Shaman
+    .accept 92532 >>Akzeptiert die Quest Der Pfad des Kriegers << Warrior
+    .accept 92485 >>Akzeptiert die Quest Ein Schüler der Natur << Druid
 step << Druid
     .goto 2521,41.653,23.337
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Xyton Silverwind::251373|r.
-    .turnin 92485 >>Gebt die Quest A Student of Naturschaden ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Xyton Silberwind::251373|r.
+    .turnin 92485 >>Gebt die Quest Ein Schüler der Natur ab
     .target Xyton Silverwind::251373
 step << Druid
     .money <0.0010
     .xp <1,1
     .goto 2521,41.653,23.337
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Xyton Silverwind::251373|r.
-    .train 1126 >>Erlernen |T136078:0|t[Mal der Wildnis]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Xyton Silberwind::251373|r.
+    .train 1126 >>Erlernt |T136078:0|t[Mal der Wildnis]
     .skipgossipid 136805
     .target Xyton Silverwind::251373
 step << Alliance Mage
     .goto 2521,41.55,23.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dorii Brightwhisper::251379|r.
-    .turnin 92481 >>Gebt die Quest A Student of the Arkan ab
+    .turnin 92481 >>Gebt die Quest Ein Schüler des Arkanen ab
     .target Dorii Brightwhisper::251379
 step << Alliance Mage
     .money <0.0010
@@ -197,22 +197,22 @@ step << Alliance Mage
     .target Dorii Brightwhisper::251379
 step << Horde Shaman
     .goto 2521,42.790,23.566
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windshaper Boro::251374|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windformer Boro::251374|r
     .target Windshaper Boro::251374
-    .turnin 92484 >>Gebt die Quest Embracing the Elements ab
+    .turnin 92484 >>Gebt die Quest Hingabe zu den Elementen ab
     .accept 92466 >>Akzeptiert die Quest Ruf der Erde
 step << Horde Shaman
     .money <0.0010
     .xp <1,1
     .goto 2521,42.79,23.57
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windshaper Boro::251374|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windformer Boro::251374|r.
     .train 8017 >>Erlernen |T136086:0|t[Waffe des Felsbeißers]
     .target Windshaper Boro::251374
     .skipgossipid 136811
 step << Hunter
     .goto 2521,42.47,23.73
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tai'ree Fernsicht::251376|r.
-    .turnin 92482 >>Gebt die Quest The Way of the Jäger ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tai'ree Farsight::251376|r.
+    .turnin 92482 >>Gebt die Quest Der Weg des Jägers ab
     .target Tai'ree Farsight::251376
 step << Alliance Rogue/Alliance Warrior
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<1.15 << Rogue
@@ -254,7 +254,7 @@ step
 step
     #completewith next
     .goto 2521,43.53,23.83,7,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     .complete 93552,1 --15/15 Windstone Cluster
 step << Alliance Hunter/Horde Rogue/Horde Warrior
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.17 << Hunter/Warrior
@@ -270,7 +270,7 @@ step << Alliance Hunter/Horde Rogue/Horde Warrior
 step << Alliance
     .goto 2521,43.33,24.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falorne Fallwind::251371|r.
-    .accept 92597 >>Akzeptiert die Quest Leylinien lesen
+    .accept 92597 >>Akzeptiert die Quest Die Leylinien lesen
     .target Falorne Fallwind::251371
 
 -- ============================================================================
@@ -280,35 +280,35 @@ step << Alliance
 step << Horde Shaman
     #optional
     #completewith next
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     .complete 93552,1 --15/15 Windstone Cluster
 step << Horde Shaman
     .goto 2521,47.29,21.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yala Windwatcher::249363|r.
-    .turnin 92464 >>Gebt die Quest Elementar Unrest ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yala Windwächter::249363|r.
+    .turnin 92464 >>Gebt die Quest Unruhige Elemente ab
     .accept 92465 >>Akzeptiert die Quest Aufrührer
     .target Yala Windwatcher::249363
 step << Horde Shaman
     #optional
     #completewith next
-    >>Tötet |cRXP_ENEMY_Al'Aketh Converts::251160|r und |cRXP_ENEMY_Roiling Winde::251143|r.
-    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Roiling Winde::251143|r|r
+    >>Tötet |cRXP_ENEMY_Konvertit der Al'Aketh::251160|r und |cRXP_ENEMY_Aufgewühlte Winde::251143|r.
+    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Aufgewühlte Winde::251143|r|r
     .complete 92465,1 --7/7 Al'Aketh Convert slain
     .mob +Al'Aketh Convert::251160
     .complete 92465,2 --6/6 Roiling Winds destroyed
     .mob +Roiling Winds::251143
 step << Horde Shaman
     .goto 2521,48.4,20.4
-    >>Benutzt |T1029587:0|t[Himmelssicht] in der Nähe von |cRXP_PICK_Elementar Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    >>Benutzt |T1029587:0|t[Himmelssicht] in der Nähe der |cRXP_PICK_Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
     .complete 92598,1 --Use your Skysight ability near the Elemental Convergence
     .macro Skysight,1029587 >>Himmelssicht
 step << Horde Shaman
     #optional
     #completewith next
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     *|cRXP_WARN_Rechnet damit, etwa 10 Steine zu zerbrechen, aber ihr könntet bis zu 15 benötigen|r.
-    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campiert an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
+    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campt an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
     .complete 93552,1 --15/15 Windstone Cluster
 step << Horde Shaman
     #loop
@@ -322,9 +322,9 @@ step << Horde Shaman
     .goto 2521,45.82,19.09,40,0
     .goto 2521,47.19,23.55,30,0
     .goto 2521,46.6,24.62,30,0
-    >>Tötet |cRXP_ENEMY_Al'Aketh Converts::251160|r und |cRXP_ENEMY_Roiling Winde::251143|r.
+    >>Tötet |cRXP_ENEMY_Konvertit der Al'Aketh::251160|r und |cRXP_ENEMY_Aufgewühlte Winde::251143|r.
     *Plündert sie für |T1020384:0|t[Siegel von Akir]
-    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Roiling Winde::251143|r|r
+    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Aufgewühlte Winde::251143|r|r
     .complete 92465,1 --7/7 Al'Aketh Convert slain
     .mob +Al'Aketh Convert::251160
     .complete 92465,2 --6/6 Roiling Winds destroyed
@@ -332,7 +332,7 @@ step << Horde Shaman
     .complete 92466,1 --|1/1 Signet of Akir
 step << Horde Shaman
     .goto 2521,47.29,21.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yala Windwatcher::249363|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yala Windwächter::249363|r.
     .turnin 92465 >>Gebt die Quest Aufrührer ab
     .accept 92469 >>Akzeptiert die Quest Rückkehr zu Rorian
     .target Yala Windwatcher::249363
@@ -343,7 +343,7 @@ step << Horde Shaman
     .cooldown item,6948,>0 --Hearthstone
 step << Horde Shaman
     .goto 2521,42.788,23.566
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windshaper Boro::251374|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windformer Boro::251374|r
     .turnin 92466 >>Gebt die Quest Ruf der Erde ab
     .accept 92467 >>Akzeptiert die Quest Ruf der Erde
     .target Windshaper Boro::251374
@@ -360,13 +360,13 @@ step
     .goto 2521,45.33,29.15,30,0
     .goto 2521,46.77,27.96,30,0
     .goto 2521,48.14,29.31,30,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     *|cRXP_WARN_Rechnet damit, etwa 10 Steine zu zerbrechen, aber ihr könntet bis zu 15 benötigen|r.
-    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campiert an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
+    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campt an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
     .complete 93552,1 --15/15 Windstone Cluster
 step
     .goto 2521,48.41,28.37
-    >>Tötet |cRXP_ENEMY_Cirrusfly Königin::251404|r.
+    >>Tötet |cRXP_ENEMY_Zirrusfliegenkönigin::251404|r.
     .complete 92463,1 --1/1 Cirrusfly Queen slain
     .mob Cirrusfly Queen::251404
 
@@ -378,8 +378,8 @@ step << Horde Shaman
     .goto 2521,47.241,25.244,25,0
     .goto 2521,48.802,25.869,30,0
     .goto 2521,49.677,23.806
-    >>Benutzt die |T134743:0|t[Erdsapta].
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Minor Manifestation of Erde::251166|r
+    >>Benutzt das |T134743:0|t[Erdsapta].
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Schwache Erdmanifestation::251166|r
     .turnin 92467 >>Gebt die Quest Ruf der Erde ab
     .accept 92468 >>Akzeptiert die Quest Ruf der Erde
     .target Minor Manifestation of Earth::251166
@@ -406,7 +406,7 @@ step << Horde Shaman
     .goto 2521,42.832,22.274,20,0
     .goto 2521,43.473,23.845,20,0
     .goto 2521,43.809,25.423,20,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     .complete 93552,1 --15/15 Windstone Cluster
 
 -- ============================================================================
@@ -420,28 +420,28 @@ step << Alliance/!Shaman
     .goto 2521,46.62,24.61,30,0
     .goto 2521,48.3,25.67,30,0
     .goto 2521,47.19,23.57,30,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     *|cRXP_WARN_Rechnet damit, etwa 10 Steine zu zerbrechen, aber ihr könntet bis zu 15 benötigen|r.
-    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campiert an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
+    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campt an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
     .complete 93552,1 --15/15 Windstone Cluster
 step << Alliance/!Shaman
     .goto 2521,47.29,21.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yala Windwatcher::249363|r.
-    .turnin 92464 >>Gebt die Quest Elementar Unrest ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yala Windwächter::249363|r.
+    .turnin 92464 >>Gebt die Quest Unruhige Elemente ab
     .accept 92465 >>Akzeptiert die Quest Aufrührer
     .target Yala Windwatcher::249363
 step << Alliance/!Shaman
     #optional
     #completewith UseRacialAbility
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     *|cRXP_WARN_Rechnet damit, etwa 10 Steine zu zerbrechen, aber ihr könntet bis zu 15 benötigen|r.
-    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campiert an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
+    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campt an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
     .complete 93552,1 --15/15 Windstone Cluster
 step << Alliance/!Shaman
     #optional
     #completewith UseRacialAbility
-    >>Tötet |cRXP_ENEMY_Al'Aketh Converts::251160|r und |cRXP_ENEMY_Roiling Winde::251143|r.
-    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Roiling Winde::251143|r|r
+    >>Tötet |cRXP_ENEMY_Konvertit der Al'Aketh::251160|r und |cRXP_ENEMY_Aufgewühlte Winde::251143|r.
+    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Aufgewühlte Winde::251143|r|r
     .complete 92465,1 --7/7 Al'Aketh Convert slain
     .mob +Al'Aketh Convert::251160
     .complete 92465,2 --6/6 Roiling Winds destroyed
@@ -451,15 +451,15 @@ step << Alliance
     .goto 2521,47.8,21.02,30,0
     .goto 2521,46.9,20.82,30,0
     .goto 2521,46.41,18.21
-    >>Benutzt |T236219:0|t[Leylinie erschließen] in der Nähe von |cRXP_WARN_Blau Rift|r |cRXP_WARN_auf dem Boden|r um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    >>Benutzt |T236219:0|t[Leylinie lesen] in der Nähe des |cRXP_WARN_Blauen Risses|r |cRXP_WARN_auf dem Boden|r um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .complete 92597,1 --Use your Read Ley Line ability near the Thendal Grove Ley Line
     .usespell 1259705
 step << Horde !Shaman
     #label UseRacialAbility
     .goto 2521,48.4,20.4
-    >>Benutzt |T1029587:0|t[Himmelssicht] in der Nähe von |cRXP_PICK_Elementar Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    >>Benutzt |T1029587:0|t[Himmelssicht] in der Nähe der |cRXP_PICK_Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
     .complete 92598,1 --Use your Skysight ability near the Elemental Convergence
     .macro Skysight,1029587 >>Himmelssicht
 step << Alliance/!Shaman
@@ -480,30 +480,30 @@ step << Alliance/!Shaman
 step << Alliance/!Shaman
     #optional
     #completewith next
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     *|cRXP_WARN_Rechnet damit, etwa 10 Steine zu zerbrechen, aber ihr könntet bis zu 15 benötigen|r.
-    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campiert an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
+    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campt an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
     .complete 93552,1 --15/15 Windstone Cluster
 step << Alliance/!Shaman
-    >>Tötet |cRXP_ENEMY_Al'Aketh Converts::251160|r und |cRXP_ENEMY_Roiling Winde::251143|r.
+    >>Tötet |cRXP_ENEMY_Konvertit der Al'Aketh::251160|r und |cRXP_ENEMY_Aufgewühlte Winde::251143|r.
     *Plündert sie für |T1020384:0|t[Siegel von Akir] << Shaman
-    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Roiling Winde::251143|r|r
+    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Aufgewühlte Winde::251143|r|r
     .complete 92465,1 --7/7 Al'Aketh Convert slain
     .mob +Al'Aketh Convert::251160
     .complete 92465,2 --6/6 Roiling Winds destroyed
     .mob +Roiling Winds::251143
     .complete 92466,1 << Shaman --|1/1 Signet of Akir
 step << Alliance/!Shaman
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     *|cRXP_WARN_Rechnet damit, etwa 10 Steine zu zerbrechen, aber ihr könntet bis zu 15 benötigen|r.
-    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campiert an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
+    *|cRXP_WARN_Falls die Gegend überraschend überlaufen ist, campt an einem Spawn-Punkt oder wechselt zwischen nahegelegenen Steinen|r.
     .complete 93552,1 --15/15 Windstone Cluster
 step << Alliance/!Shaman
     #label Windstone Cluster
-    .xp 3+300 >>Farmt bis 300+/1400 XP
+    .xp 3+300 >>Farmt bis 300+/1400xp
 step << Alliance/!Shaman
     .goto 2521,47.29,21.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yala Windwatcher::249363|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yala Windwächter::249363|r.
     .turnin 92465 >>Gebt die Quest Aufrührer ab
     .accept 92469 >>Akzeptiert die Quest Rückkehr zu Rorian
     .target Yala Windwatcher::249363
@@ -517,7 +517,7 @@ step << !Shaman
     #optional
     .goto 2521,43.89,22.27,40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dalia die Sammlerin::251363|r.
-    *|cRXP_WARN_Choose between Bergbau, Kräuterkunde, oder Kürschnerei|r.
+    *|cRXP_WARN_Wählt zwischen Bergbau, Kräuterkunde, oder Kürschnerei|r.
     .turnin 93552 >>Gebt die Quest Windsteine anzapfen ab
     .target Dalia the Collector::251363
 step << !Shaman
@@ -528,13 +528,13 @@ step
     #requires Harvesting Windstones2
     .goto 2521,43.37,23.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dalia die Sammlerin::251363|r.
-    *|cRXP_WARN_Choose between Bergbau, Kräuterkunde, oder Kürschnerei|r.
+    *|cRXP_WARN_Wählt zwischen Bergbau, Kräuterkunde, oder Kürschnerei|r.
     .turnin 93552 >>Gebt die Quest Windsteine anzapfen ab
     .target Dalia the Collector::251363
 step << Rogue
     .goto 2521,43.74,24.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Akeri Duskblade::251389|r.
-    .turnin 92483 >>Gebt die Quest At Start in the Schatten ab
+    .turnin 92483 >>Gebt die Quest Zu Hause in den Schatten ab
     .target Akeri Duskblade::251389
 step << Warrior
     .money <0.02
@@ -543,7 +543,7 @@ step << Warrior
     .xp <4,1
     .isOnQuest 92469 -- Return to Rorian
     .goto 2521,43.66,24.14
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Blademaster Ren::251964|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Klingenmeisterin Ren::251964|r.
     .train 100 >>Erlernt |T132337:0|t[Sturmangriff]
     .train 772 >>Erlernt |T132155:0|t[Verwunden]
     .skipgossipid 136813,1
@@ -551,33 +551,33 @@ step << Warrior
 step << Warrior
     .xp <4,1
     .goto 2521,43.66,24.14
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Blademaster Ren::251964|r.
-    .turnin 92532 >>Gebt die Quest The Krieger's Pfad ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Klingenmeisterin Ren::251964|r.
+    .turnin 92532 >>Gebt die Quest Der Pfad des Kriegers ab
     .target Blademaster Ren::251964
 step
     .goto 2521,43.44,24.80
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elatrell Federleicht::251368|r.
-    .turnin 92463,3 >>Gebt die Quest The Cirrusfly Königin ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elatrell Featherlight::251368|r.
+    .turnin 92463,3 >>Gebt die Quest Die Zirrusfliegenkönigin ab
     .target Elatrell Featherlight::251368
 step << Alliance
     .goto 2521,43.33,24.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falorne Fallwind::251371|r.
-    .turnin 92597 >>Gebt die Quest Lesen the Ley Lines ab
+    .turnin 92597 >>Gebt die Quest Die Leylinien lesen ab
     .target Falorne Fallwind::251371
 step
     #completewith Turn in Return to Rorian
     .itemcount 247840,1 -- Mining for Dummies
-    .train 2575 >>Benutzt |T4625105:0|t[Bergbau for Dummies] |cRXP_WARN_während ihr zum Questgeber geht|r.
+    .train 2575 >>Benutzt |T4625105:0|t[Bergbau für Dummies] |cRXP_WARN_während ihr zum Questgeber geht|r.
     .use 247840 -- Mining for Dummies
 step
     #completewith Turn in Return to Rorian
     .itemcount 247841,1 -- Wild Harvest
-    .train 2366 >>Benutzt |T4624731:0|t[Wild Ernten] |cRXP_WARN_während ihr zum Questgeber geht|r.
+    .train 2366 >>Benutzt |T4624731:0|t[Wilde Ernte] |cRXP_WARN_während ihr zum Questgeber geht|r.
     .use 247841 -- Wild Harvest
 step
     #completewith Turn in Return to Rorian
     .itemcount 247846,1 -- Pelt Collecting for Beginners
-    .train 8613 >>Benutzt |T4624731:0|t[Pelt Einsammeln for Beginners] |cRXP_WARN_während ihr zum Questgeber geht|r.
+    .train 8613 >>Benutzt |T4624731:0|t[Pelzjagd für Anfänger] |cRXP_WARN_während ihr zum Questgeber geht|r.
     .use 247846 -- Pelt Collecting for Beginners
 step << Warrior
     .money <0.02
@@ -586,63 +586,63 @@ step << Warrior
     .xp <4,1
     .isOnQuest 92469 -- Return to Rorian
     .goto 2521,43.66,24.14
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Blademaster Ren::251964|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Klingenmeisterin Ren::251964|r.
     .train 100 >>Erlernt |T132337:0|t[Sturmangriff]
     .train 772 >>Erlernt |T132155:0|t[Verwunden]
     .skipgossipid 136813,1
     .target Blademaster Ren::251964
 step << Warrior
     .goto 2521,43.66,24.14
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Blademaster Ren::251964|r.
-    .turnin 92532 >>Gebt die Quest The Krieger's Pfad ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Klingenmeisterin Ren::251964|r.
+    .turnin 92532 >>Gebt die Quest Der Pfad des Kriegers ab
     .target Blademaster Ren::251964
 step << Horde Hunter
     .money <0.02
     .xp <4,1
     .goto 2521,42.467,23.731
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tai'ree Fernsicht::251376|r
-    .train 13163 >>Erlernen |T132159:0|t[Aspekt des Affen]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tai'ree Farsight::251376|r
+    .train 13163 >>Erlernt |T132159:0|t[Aspekt des Affen]
     .train 1978 >>Erlernt |T132204:0|t[Schlangengift]
     .skipgossipid 136808
     .target Tai'ree Farsight::251376
 step << Horde
     #label Turn in Return to Rorian
     .goto 2521,42.07,23.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
     .turnin 92469,1 >>Gebt die Quest Rückkehr zu Rorian ab
-    .accept 92471 >>Akzeptiert die Quest Aetheen of the Gales -- Unlocks at 4
+    .accept 92471 >>Akzeptiert die Quest Aetheen von den Winden -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Horde Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
     .target Rorian the Dayseeker::251361
-    .turnin 92474 >>Gebt die Quest Fallen With Stil ab
+    .turnin 92474 >>Gebt die Quest Fallen mit Stil ab
 step << Horde Druid
     .money <0.02
     .xp <4,1
     .goto 2521,41.653,23.337
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Xyton Silverwind::251373|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Xyton Silberwind::251373|r.
     .train 8921 >>Erlernt |T136096:0|t[Mondfeuer]
     .train 774 >>Erlernt |T136081:0|t[Verjüngung]
     .skipgossipid 136805
     .target Xyton Silverwind::251373
 step << Horde
     .goto 2521,42.76,23.65
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aetheen of the Gales::251366|r.
-    .turnin 92471 >>Gebt die Quest Aetheen of the Gales ab
-    .accept 92470 >>Akzeptiert die Quest Besudeln Matriarch
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aetheen von den Winden::251366|r.
+    .turnin 92471 >>Gebt die Quest Aetheen von den Winden ab
+    .accept 92470 >>Akzeptiert die Quest Widerwärtige Matriarchin
     .target Aetheen of the Gales::251366
 step << Shaman
     .goto 2521,42.787,23.564
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windshaper Boro::251374|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windformer Boro::251374|r
     .turnin 92468 >>Gebt die Quest Ruf der Erde ab
     .target Windshaper Boro::251374
 step << Horde Shaman
     .money <0.01
     .xp <4,1
     .goto 2521,42.788,23.566
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windshaper Boro::251374|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Windformer Boro::251374|r.
     .train 8042 >>Erlernt |T136026:0|t[Erdschock]
     .target Windshaper Boro::251374
     .skipgossipid 136811
@@ -655,29 +655,29 @@ step << Alliance Hunter
     .money <0.02
     .xp <4,1
     .goto 2521,42.467,23.731
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tai'ree Fernsicht::251376|r
-    .train 13163 >>Erlernen |T132159:0|t[Aspekt des Affen]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tai'ree Farsight::251376|r
+    .train 13163 >>Erlernt |T132159:0|t[Aspekt des Affen]
     .train 1978 >>Erlernt |T132204:0|t[Schlangengift]
     .skipgossipid 136808
     .target Tai'ree Farsight::251376
 step << Alliance
     #label Turn in Return to Rorian
     .goto 2521,42.07,23.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
     .turnin 92469,1 >>Gebt die Quest Rückkehr zu Rorian ab
-    .accept 92471 >>Akzeptiert die Quest Aetheen of the Gales -- Unlocks at 4
+    .accept 92471 >>Akzeptiert die Quest Aetheen von den Winden -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Alliance Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
     .target Rorian the Dayseeker::251361
-    .turnin 92474 >>Gebt die Quest Fallen With Stil ab
+    .turnin 92474 >>Gebt die Quest Fallen mit Stil ab
 step << Alliance Druid
     .money <0.02
     .xp <4,1
     .goto 2521,41.653,23.337
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Xyton Silverwind::251373|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Xyton Silberwind::251373|r.
     .train 8921 >>Erlernt |T136096:0|t[Mondfeuer]
     .train 774 >>Erlernt |T136081:0|t[Verjüngung]
     .skipgossipid 136805
@@ -692,23 +692,23 @@ step << Alliance Mage
     .target Dorii Brightwhisper::251379
 step << Alliance
     .goto 2521,42.76,23.65
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aetheen of the Gales::251366|r.
-    .turnin 92471 >>Gebt die Quest Aetheen of the Gales ab
-    .accept 92470 >>Akzeptiert die Quest Besudeln Matriarch
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aetheen von den Winden::251366|r.
+    .turnin 92471 >>Gebt die Quest Aetheen von den Winden ab
+    .accept 92470 >>Akzeptiert die Quest Widerwärtige Matriarchin
     .target Aetheen of the Gales::251366
 step
     #optional
     #completewith AggressiveVendor
     #label Aggressive Encroachment
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valreaa Valewind::257551|r.
-    .accept 92473 >>Akzeptiert die Quest Aggressiv Übergriff
+    .accept 92473 >>Akzeptiert die Quest Aggressive Übergriffe
     .target Valreaa Valewind::257551
 step
     #completewith Aggressive Encroachment
     .train 2366,3 -- Herbalism Trained
     .goto 2521,42.76,24.5
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Uualia Suncrest::251537|r
-    .collect 277113,1 >>Kauft an |T133637:0|t[Lehrling's Herb Pouch]
+    .collect 277113,1 >>Kauft einen |T133637:0|t[Lehrlingskräuterbeutel]
     -- .macro Buy Herbalism Supplies,133637 >>/run local t={[277113]=1};local m=C_MerchantFrame;for i=1,(m.GetNumItems or GetMerchantNumItems)()do local k=tonumber(((m.GetItemLink or GetMerchantItemLink)(i)or""):match("item:(%d+)"));if t[k]then BuyMerchantItem(i,t[k]);t[k]=nil end end
     .target Uualia Suncrest::251537
 step
@@ -716,8 +716,8 @@ step
     .train 2575,3 -- Mining Trained
     .goto 2521,42.76,24.5
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Uualia Suncrest::251537|r
-    .collect 2901,1 >>Kauft a |T134708:0|t[Spitzhacke]
-    .collect 277115,1 >>Kauft an |T133635:0|t[Lehrling's Bergbau Pack]
+    .collect 2901,1 >>Kauft eine |T134708:0|t[Spitzhacke]
+    .collect 277115,1 >>Kauft einen |T133635:0|t[Lehrlingsbergbaurucksack]
     -- .macro Buy Mining Supplies,134708 >>/run local t={[2901]=1,[277115]=1};local m=C_MerchantFrame;for i=1,(m.GetNumItems or GetMerchantNumItems)()do local k=tonumber(((m.GetItemLink or GetMerchantItemLink)(i)or""):match("item:(%d+)"));if t[k]then BuyMerchantItem(i,t[k]);t[k]=nil end end
     .target Uualia Suncrest::251537
 step
@@ -725,9 +725,9 @@ step
     .train 8613,3 -- Skinning Trained
     .goto 2521,42.76,24.5
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Uualia Suncrest::251537|r
-    .collect 7005,1 >>Kauft a |T135637:0|t[Kürschnermesser]
-    .collect 277114,1 >>Kauft an |T133634:0|t[Lehrling's Kürschnerei Satchel]
-    .macro Buy Skinning Supplies,135637 >>Kauft Kürschnerei Vorräte
+    .collect 7005,1 >>Kauft ein |T135637:0|t[Kürschnermesser]
+    .collect 277114,1 >>Kauft ein |T133634:0|t[Lehrlingskürschnersäckchen]
+    .macro Buy Skinning Supplies,135637 >>Kauft Kürschnereibedarf
     .target Uualia Suncrest::251537
 step
     #label AggressiveVendor
@@ -736,36 +736,36 @@ step
     .vendor 251537 >>|cRXP_WARN_verkauft Schrott|r
     *Verkauft kein |T133970:0|t[Sehniges Fleisch] oder |T132889:0|t[Leinenstoff]. << Alliance
     .collect 2512,1200 << Hunter --Rough Arrow (1200)
-    .collect 159,20 >>Kauft |T132794:0|t[Refreshing Federn Wasser] << Druid/Mage/Priest/Warlock/Paladin
+    .collect 159,20 >>Kauft |T132794:0|t[Erfrischendes Quellwasser] << Druid/Mage/Priest/Warlock/Paladin
 step
     #requires Aggressive Encroachment
     .goto 2521,42.41,25.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valreaa Valewind::257551|r.
-    .accept 92473 >>Akzeptiert die Quest Aggressiv Übergriff
+    .accept 92473 >>Akzeptiert die Quest Aggressive Übergriffe
     .target Valreaa Valewind::257551
 step
     #optional
     #completewith Scrawny Usera
-    +Zieht den Reagenzbeutel manuell in den Reagenzbeutel-Platz. Ein Rechtsklick platziert ihn stattdessen in einen leeren allgemeinen Beutel-Platz.
+    +Zieht die Reagenzientasche manuell in den Reagenzientaschenplatz. Ein Rechtsklick platziert sie stattdessen in einen leeren allgemeinen Beutelplatz
 step
     #optional
     #completewith Scrawny Usera
     .train 2366,3 -- Herbalism Trained
-    .aura 2383 >>Benutzt |T133939:0|t[Kräutersuche], um nahegelegene Kräuter aufzuspüren.
-    +|cRXP_WARN_Ihr könnt unterwegs Kräuter sammeln, um für eine spätere Quest auf 20 Kräuterkunde zu kommen. Das ist optional, besonders zum Start, macht es also auf eigene Gefahr|r
+    .aura 2383 >>Benutzt |T133939:0|t[Kräutersuche], um nahegelegene Kräuter aufzuspüren
+    +|cRXP_WARN_Ihr könnt unterwegs Kräuter sammeln, um für eine spätere Quest auf 20 Kräuterkunde zu kommen. Das ist optional, besonders zum Launch, macht es also auf eigene Gefahr|r
     .usespell 2383
 step
     #optional
     #completewith Scrawny Usera
     .train 2656,3 -- Smelting Trained
-    .aura 2580 >>Benutzt |T136025:0|t[Mineraliensuche], um nahegelegene Erzvorkommen aufzuspüren.
-    +|cRXP_WARN_Ihr könnt unterwegs Erz abbauen, um für eine spätere Quest auf 20 Bergbau zu kommen. Das ist optional, besonders zum Start, macht es also auf eigene Gefahr|r
+    .aura 2580 >>Benutzt |T136025:0|t[Mineraliensuche], um nahegelegene Erzvorkommen aufzuspüren
+    +|cRXP_WARN_Ihr könnt unterwegs Erz abbauen, um für eine spätere Quest auf 20 Bergbau zu kommen. Das ist optional, besonders zum Launch, macht es also auf eigene Gefahr|r
     .usespell 2580
 step
     #optional
     #completewith Scrawny Usera
     .train 8613,3 -- Skinning Trained
-    +|cRXP_WARN_Ihr könnt unterwegs Häute abziehen, um für eine spätere Quest auf 20 Kürschnerei zu kommen. Das ist optional, besonders zum Start, macht es also auf eigene Gefahr|r
+    +|cRXP_WARN_Ihr könnt unterwegs kürschnern, um für eine spätere Quest auf 20 Kürschnerei zu kommen. Das ist optional, besonders zum Launch, macht es also auf eigene Gefahr|r
 step
     #label Scrawny Usera
     #loop
@@ -776,13 +776,13 @@ step
     .goto 2521,38.17,27.84,30,0
     .goto 2521,37.67,26.31,30,0
     .goto 2521,38.44,27.35,30,0
-    >>Tötet |cRXP_ENEMY_Bears::250926|r. Plündert sie für |T132136:0|t[|cRXP_LOOT_Scrawny Ursera Klaue|r].
+    >>Tötet |cRXP_ENEMY_Bären::250926|r. Plündert sie für |T132136:0|t[|cRXP_LOOT_Magere Urseraklaue|r].
     .complete 92473,1 --6/6 Scrawny Ursera Claw
     .mob Scrawny Ursera::250926
 step
     #optional
     #completewith next
-    >>Tötet |cRXP_ENEMY_Ursera Scavengers::250937|r.
+    >>Tötet |cRXP_ENEMY_Urseraplünderer::250937|r.
     .complete 92470,1 --8/8 Ursera Scavenger slain
     .mob Ursera Scavenger::250937
 step
@@ -790,7 +790,7 @@ step
     .goto 2521,37.36,24.63,30,0
     .goto 2521,35.88,23.31,10,0
     .goto 2521,35.65,26.06
-    >>Tötet |cRXP_ENEMY_Urs'anah::251115|r. Plündert sie für |T5840609:0|t[|cRXP_LOOT_Head of Urs'anah|r].
+    >>Tötet |cRXP_ENEMY_Urs'anah::251115|r. Plündert sie für |T5840609:0|t[|cRXP_LOOT_Kopf von Urs'anah|r].
     .complete 92470,2 --1/1 Head of Urs'anah
     --.macro Sit to Die Faster,134400 >>/sit
     .mob Urs'anah::251115
@@ -804,9 +804,9 @@ step
     .goto 2521,38.12,27.71,30,0
     .goto 2521,37.7,29.46,30,0
     .goto 2521,40.79,26.64,30,0
-    >>Tötet |cRXP_ENEMY_Ursera Scavengers::250937|r.
+    >>Tötet |cRXP_ENEMY_Urseraplünderer::250937|r.
     .complete 92470,1 --8/8 Ursera Scavenger slain
-    .macro Sit to Die Faster,134400 >>Setzt euch hin zum schnelleren Sterben
+    .macro Sit to Die Faster,134400 >>Setzt euch hin, um schneller zu sterben
     .mob Ursera Scavenger::250937
 step
     .isQuestComplete 92470 -- Foul Matriarch
@@ -817,7 +817,7 @@ step
     .goto 2521,35.71,25.7,30,0
     .subzone 16635 >>Sterbt und respawnt am Friedhof.
     *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
-    .macro Sit to Die Faster,134400 >>Setzt euch hin zum schnelleren Sterben
+    .macro Sit to Die Faster,134400 >>Setzt euch hin, um schneller zu sterben
     .target Spirit Healer::6491
 step
     #optional
@@ -825,12 +825,12 @@ step
     #label Turn in Foul Matriarch
     .subzoneskip 16635,1 -- Thendal Village
     .isQuestComplete 92470 -- Foul Matriarch
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aetheen of the Gales::251366|r.
-    .turnin 92470,1 >>Gebt die Quest Besudeln Matriarch ab << Warrior/Paladin
-    .turnin 92470,2 >>Gebt die Quest Besudeln Matriarch ab << Druid/Shaman/Priest/Warlock
-    .turnin 92470,3 >>Gebt die Quest Besudeln Matriarch ab << Mage
-    .turnin 92470,4 >>Gebt die Quest Besudeln Matriarch ab << Rogue
-    .turnin 92470,1 >>Gebt die Quest Besudeln Matriarch ab << Hunter
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aetheen von den Winden::251366|r.
+    .turnin 92470,1 >>Gebt die Quest Widerwärtige Matriarchin ab << Warrior/Paladin
+    .turnin 92470,2 >>Gebt die Quest Widerwärtige Matriarchin ab << Druid/Shaman/Priest/Warlock
+    .turnin 92470,3 >>Gebt die Quest Widerwärtige Matriarchin ab << Mage
+    .turnin 92470,4 >>Gebt die Quest Widerwärtige Matriarchin ab << Rogue
+    .turnin 92470,1 >>Gebt die Quest Widerwärtige Matriarchin ab << Hunter
 step
     #completewith Turn in Foul Matriarch
     #ignorecorpse
@@ -845,45 +845,45 @@ step
 step
     #requires Turn in Foul Matriarch
     .goto 2521,42.76,23.65
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aetheen of the Gales::251366|r.
-    .turnin 92470,1 >>Gebt die Quest Besudeln Matriarch ab << Warrior/Paladin
-    .turnin 92470,2 >>Gebt die Quest Besudeln Matriarch ab << Druid/Shaman/Priest/Warlock
-    .turnin 92470,3 >>Gebt die Quest Besudeln Matriarch ab << Mage
-    .turnin 92470,4 >>Gebt die Quest Besudeln Matriarch ab << Rogue
-    .turnin 92470,1 >>Gebt die Quest Besudeln Matriarch ab << Hunter
-    .accept 92472 >>Akzeptiert die Quest The Weiter Step
-    .accept 96638 >>Akzeptiert die Quest The Adventurer
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aetheen von den Winden::251366|r.
+    .turnin 92470,1 >>Gebt die Quest Widerwärtige Matriarchin ab << Warrior/Paladin
+    .turnin 92470,2 >>Gebt die Quest Widerwärtige Matriarchin ab << Druid/Shaman/Priest/Warlock
+    .turnin 92470,3 >>Gebt die Quest Widerwärtige Matriarchin ab << Mage
+    .turnin 92470,4 >>Gebt die Quest Widerwärtige Matriarchin ab << Rogue
+    .turnin 92470,1 >>Gebt die Quest Widerwärtige Matriarchin ab << Hunter
+    .accept 92472 >>Akzeptiert die Quest Der nächste Schritt
+    .accept 96638 >>Akzeptiert die Quest Der Abenteurer
     .target Aetheen of the Gales::251366
 step
     #optional
     #completewith next
     #label Aggressive Encroachment2
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valreaa Valewind::257551|r.
-    .turnin 92473,1 >>Gebt die Quest Aggressiv Übergriff ab
+    .turnin 92473,1 >>Gebt die Quest Aggressive Übergriffe ab
     .target Valreaa Valewind::257551
 step
     #completewith Aggressive Encroachment2
     .goto 2521,42.76,24.52
     .vendor 251537 >>|cRXP_WARN_verkauft Schrott|r
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T132889:0|t[Leinenstoff]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] oder |T132889:0|t[Linen Stoff]. << Horde
+    *Verkauft kein |T132832:0|t[Kleines Ei] oder |T132889:0|t[Leinenstoff]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
 step
     #requires Aggressive Encroachment2
     .goto 2521,42.41,25.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valreaa Valewind::257551|r.
-    .turnin 92473,1 >>Gebt die Quest Aggressiv Übergriff ab
+    .turnin 92473,1 >>Gebt die Quest Aggressive Übergriffe ab
     .target Valreaa Valewind::257551
 step
     #optional
     #completewith next
     #label Al'Aketh Thugs
-    *|cRXP_WARN_Legt|r |T135335:0|t[Abgenutztes Großschwert] an << Warrior/Paladin/Hunter
-    *|cRXP_WARN_Legt|r |T135145:0|t[Novice's Quarterstaff] an << Druid/Shaman/Priest/Warlock
-    *|cRXP_WARN_Legt|r |T135650:0|t[Späher Ranger's Dagger] an << Mage
-    *|cRXP_WARN_Legt|r |T133057:0|t[Peacekeeper's Pickhammer] an << Rogue
+    *|cRXP_WARN_Legt das|r |T135335:0|t[Abgenutzte Großschwert] an << Warrior/Paladin/Hunter
+    *|cRXP_WARN_Legt den|r |T135145:0|t[Stecken des Novizen] an << Druid/Shaman/Priest/Warlock
+    *|cRXP_WARN_Legt den|r |T135650:0|t[Dolch des Späherwaldläufers] an << Mage
+    *|cRXP_WARN_Legt den|r |T133057:0|t[Spitzhammer des Friedensbewahrers] an << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hanaa Nightwind::252095|r.
-    .accept 92544 >>Akzeptiert die Quest Al'Aketh Thugs
+    .accept 92544 >>Akzeptiert die Quest Schläger der Al'Aketh
     .target Hanaa Nightwind::252095
     .use 258882 << Warrior/Paladin -- Worn Greatsword
     .use 257282 << Druid/Shaman/Priest/Warlock -- Novice's Quarterstaff
@@ -892,17 +892,17 @@ step
     .use 258882 << Hunter -- Worn Greatsword
 step
     #completewith Al'Aketh Thugs
-    .goto 2521,38.31,30.17,100 >>Tötet unterwegs Mobs, falls ihr das tun könnt, ohne Zeit zu verlieren.
+    .goto 2521,38.31,30.17,100 >>Tötet unterwegs Mobs, falls ihr das ohne Zeitverlust könnt.
 step
     #requires Al'Aketh Thugs
     .goto 2521,38.31,30.17
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hanaa Nightwind::252095|r.
-    .accept 92544 >>Akzeptiert die Quest Al'Aketh Thugs
+    .accept 92544 >>Akzeptiert die Quest Schläger der Al'Aketh
     .target Hanaa Nightwind::252095
 step
     #optional
     #completewith next
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brutes::251145|r und |cRXP_ENEMY_Al'Aketh Neophytes::251448|r.
+    >>Tötet |cRXP_ENEMY_Schläger der Al'Aketh::251145|r und |cRXP_ENEMY_Neophyten der Al'Aketh::251448|r.
     .complete 92544,1 --|6/6 Al'Aketh Brute slain
     .mob +Al'Aketh Brute::251145
     .complete 92544,2 --|4/4 Al'Aketh Neophyte slain
@@ -921,7 +921,7 @@ step
 step
     #requires Malduko Cloudcrush
     .goto 2521,36.032,33.545
-    >>Tötet |cRXP_ENEMY_Malduko Cloudcrush::256935|r |cRXP_WARN_auf der Spitze des Tempels|r.
+    >>Tötet |cRXP_ENEMY_Malduko Cloudcrush::256935|r |cRXP_WARN_oben auf dem Tempel|r.
     .complete 92544,3 --|1/1 Malduko Cloudcrush slain
     .mob Malduko Cloudcrush::256935
 step << Horde
@@ -929,15 +929,15 @@ step << Horde
     .cooldown spell,1259686,>0,1 -- Skysight
     -- .aura 1270893,1800 --Charged
     .goto 2521,35.910,33.605
-    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_neben einer Elementaren Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
 step << Alliance
     .isOnQuest 92544 -- Al'Aketh Thugs
     .cooldown spell,1259705,>0,1 -- Read Ley Line
     .aura 1259691,600 --Attuned
     .goto 2521,35.57,33.84
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705
 step
     #hidewindow
@@ -956,8 +956,8 @@ step
     .goto 2521,37.3,32.89,40,0
     .goto 2521,37.16,34.72,40,0
     .goto 2521,38.08,35.01,40,0
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brutes::251145|r und |cRXP_ENEMY_Al'Aketh Neophytes::251448|r.
-    *|cRXP_WARN_Frischt|r |T236219:0|t[Leylinie erschließen] |cRXP_WARN_in der Nähe der Leylinie|r auf << Alliance
+    >>Tötet |cRXP_ENEMY_Schläger der Al'Aketh::251145|r und |cRXP_ENEMY_Neophyten der Al'Aketh::251448|r.
+    *|cRXP_WARN_Erneuert|r |T236219:0|t[Leylinie lesen] |cRXP_WARN_in der Nähe der Leylinie|r << Alliance
     .usespell 1259705
     .complete 92544,1 --|6/6 Al'Aketh Brute slain
     .mob +Al'Aketh Brute::251145
@@ -965,12 +965,12 @@ step
     .mob +Al'Aketh Neophyte::251448
 step
     #label Grind6
-    .xp 5+1740 >>Farmt bis Stufe 5 mit 1740+/2800 EP, um nach den Questabgaben im nächsten Dorf Stufe 6 zu erreichen und neue Zauber lernen zu können.
+    .xp 5+1740 >>Farmt bis Stufe 5 mit 1740+/2800xp, um nach den Questabgaben im nächsten Dorf Stufe 6 zu erreichen und neue Fähigkeiten erlernen zu können.
     -- Maybe only grind here if little XP is needed; otherwise, train abilities after the cave.
 step
     .goto 2521,38.32,30.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hanaa Nightwind::252095|r.
-    .turnin 92544 >>Gebt die Quest Al'Aketh Thugs ab
+    .turnin 92544 >>Gebt die Quest Schläger der Al'Aketh ab
     .target Hanaa Nightwind::252095
 
 -- ============================================================================
@@ -978,9 +978,9 @@ step
 -- ============================================================================
 
 step
-    #completewith SkybornePart1End
+    #completewith SkybornePart1PreEnd
     #hidewindow
-    +Possible Tornado Erschaffen Ort
+    +Möglicher Spawnpunkt für einen Tornado
     #icon |TInterface/Icons/Spell_Nature_Cyclone:0|t
     .pin 2521,50.27,76.45,Tornado
     .pin 2521,57.91,75.86,Tornado
@@ -1029,20 +1029,20 @@ step
 step
     #optional
     #completewith next
-    +|TInterface/cursor/crosshair/interact.blp:20|tSammelt |cRXP_PICK_Windstein-Kristalle|r unterwegs, um Gesundheits- und Mana-Heiltränke zu erhalten.
+    +|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Windstein-Kristalle|r unterwegs, um Gesundheits- und Mana-Heilmittel zu erhalten
     *|cRXP_WARN_Falls ihr einen Tornado seht, berührt ihn für 40% Bewegungsgeschwindigkeit. Schaden auszuteilen entfernt den Effekt|r.
 step
     .isOnQuest 92472 -- The Next Step
     #completewith VendorStep
     #label The Next Step
     #hidewindow
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Constable Aonda::251523|r.
-    .turnin 92472 >>Gebt die Quest The Weiter Step ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wachtmeisterin Aonda::251523|r.
+    .turnin 92472 >>Gebt die Quest Der nächste Schritt ab
     .target Constable Aonda::251523
 step
     #completewith The Next Step
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r unterwegs. Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r]
-    *|cRXP_WARN_Falls der Tornado-Geschwindigkeitspuffer aktiv ist oder ein Tornado sich in der Nähe befindet, tötet sie nicht.|r.
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r unterwegs. Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r]
+    *|cRXP_WARN_Falls der Tornado-Geschwindigkeitsbuff aktiv ist oder ein Tornado sich in der Nähe befindet, tötet sie nicht.|r.
     .collect 5469,8 -- Strider Meat
     .collect 6889,3 -- Small Egg
     -- .complete 92553,2 --8/8 Strider Meat
@@ -1056,9 +1056,9 @@ step << !Rogue !Warrior
     >>|cRXP_BUY_Kauft|r |T132815:0|t[Eiskalte Milch]|cRXP_BUY_ von ihr|r << Shaman/Druid/Priest/Warlock/Paladin/Mage
     >>|cRXP_WARN_Behaltet 2 Silber für eure Klassenzauber!|r << Shaman/Druid
     >>|cRXP_WARN_Behaltet 2 Silber für eure Klassenzauber!|r << Mage
-    .vendor 254358 >>|cRXP_WARN_Verkauft Trödel beim Verkäufer|r.
-    *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis], |T133972:0|t[Strider Fleisch], oder |T132889:0|t[Linen Stoff]. << Horde
+    .vendor 254358 >>|cRXP_WARN_Verkauft Müll|r.
+    *Verkauft nicht |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
+    *Verkauft nicht |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
 step << Rogue/Warrior
     #completewith The Next Step
@@ -1066,23 +1066,23 @@ step << Rogue/Warrior
     .goto 2521,44.67,45.19,10,0
     .goto 2521,44.78,45.05
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Belandiel Farflight::254360|r.
-    .vendor 254360 >>|cRXP_WARN_Verkauft Trödel beim Verkäufer|r.
-    *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis], |T133972:0|t[Strider Fleisch], oder |T132889:0|t[Linen Stoff]. << Horde
+    .vendor 254360 >>|cRXP_WARN_Verkauft Müll|r.
+    *Verkauft nicht |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
+    *Verkauft nicht |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .target Belandiel Farflight::254360
 step
     #requires The Next Step
     .isOnQuest 92472 -- The Next Step
     .goto 2521,45.67,45.51
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Constable Aonda::251523|r.
-    .turnin 92472 >>Gebt die Quest The Weiter Step ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wachtmeisterin Aonda::251523|r.
+    .turnin 92472 >>Gebt die Quest Der nächste Schritt ab
     .target Constable Aonda::251523
 step
     .goto 2521,45.67,45.51
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Constable Aonda::251523|r.
-    .accept 93461 >>Akzeptiert die Quest Welcome to Shen'dar Village << Alliance
-    .accept 92514 >>Akzeptiert die Quest Welcome to Shen'dar Village << Horde
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wachtmeisterin Aonda::251523|r.
+    .accept 93461 >>Akzeptiert die Quest Willkommen in Shen'dar << Alliance
+    .accept 92514 >>Akzeptiert die Quest Willkommen in Shen'dar << Horde
     .target Constable Aonda::251523
 step << Mage
     .money <0.02
@@ -1090,7 +1090,7 @@ step << Mage
     .xp <6,1
     .goto 2521,45.1,45.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dorii Brightwhisper::251379|r.
-    .train 143 >>Erlernen |T135812:0|t[Feuerball (Rang 2)]
+    .train 143 >>Erlernt |T135812:0|t[Feuerball (Rang 2)]
     .train 2136 >>Erlernt |T135807:0|t[Feuerschlag]
     -- .train 1296017 >>Train |T8188276:0|t[Comprehend Scroll]
     --  Comprehend Scroll early can be good,if you get scrolls and don't go polymorphed
@@ -1105,7 +1105,7 @@ step << Alliance
     .goto 2521,45.04,46.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rathiril Sunlance::251903|r.
     .complete 93461,1 --1/1 Speak with Rathiril Sunlance
-    .accept 92596 >>Akzeptiert die Quest The Hoch Order
+    .accept 92596 >>Akzeptiert die Quest Der Hohe Orden
     .target Rathiril Sunlance::251903
 step << Alliance
     .goto 2521,45.04,46.49
@@ -1121,8 +1121,8 @@ step << Alliance
 step << Alliance
     .goto 2521,44.98,46.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rathiril Sunlance::251903|r.
-    .turnin 92596 >>Gebt die Quest The Hoch Order ab
-    .accept 94413 >>Akzeptiert die Quest A Magical Affront
+    .turnin 92596 >>Gebt die Quest Der Hohe Orden ab
+    .accept 94413 >>Akzeptiert die Quest Ein magischer Affront
     .target Rathiril Sunlance::251903
 step << Alliance Rogue
     .money <0.02
@@ -1130,7 +1130,7 @@ step << Alliance Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Miriaan Mistblade::254087|r
-    .train 1757 >>Erlernen |T136189:0|t[Finsterer Stoß (Rang 2)]
+    .train 1757 >>Erlernt |T136189:0|t[Finsterer Stoß (Rang 2)]
     .train 1776 >>Erlernt |T132155:0|t[Solarplexus]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1139,7 +1139,7 @@ step << Alliance Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Miriaan Mistblade::254087|r
-    .train 1757 >> Erlernen |T136189:0|t[Finsterer Stoß (Rang 2)]
+    .train 1757 >> Erlernt |T136189:0|t[Finsterer Stoß (Rang 2)]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 -- step << Mage
@@ -1186,7 +1186,7 @@ step << Alliance
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.02,43.24
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Coriella Calmbreeze::254089|r.
-    .home >>Setzt euren Ruhestein in Shen'dar Village
+    .home >>Setzt euren Ruhestein in Shen'dar
     .bindlocation 16624
     .target Coriella Calmbreeze::254089
 
@@ -1198,7 +1198,7 @@ step << Horde
     .goto 2521,43.52,44.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Illaya Amberwind::251902|r.
     .complete 92514,1 --1/1 Speak with Illaya Amberwind
-    .accept 92595 >>Akzeptiert die Quest The Windshapers
+    .accept 92595 >>Akzeptiert die Quest Die Windformer
     .target Illaya Amberwind::251902
 step << Horde
     .goto 2521,43.52,44.78
@@ -1215,8 +1215,8 @@ step << Horde
 step << Horde
     .goto 2521,43.52,44.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Illaya Amberwind::251902|r.
-    .turnin 92595 >>Gebt die Quest The Windshapers ab
-    .accept 94411 >>Akzeptiert die Quest Meddlesome Mages
+    .turnin 92595 >>Gebt die Quest Die Windformer ab
+    .accept 94411 >>Akzeptiert die Quest Einmischende Magier
     .target Illaya Amberwind::251902
 step << Horde Shaman
     .money <0.01
@@ -1235,7 +1235,7 @@ step << Horde
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.02,43.24
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Coriella Calmbreeze::254089|r.
-    .home >>Setzt euren Ruhestein in Shen'dar Village
+    .home >>Setzt euren Ruhestein in Shen'dar
     .bindlocation 16624
     .target Coriella Calmbreeze::254089
 step << Horde Rogue
@@ -1244,7 +1244,7 @@ step << Horde Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Miriaan Mistblade::254087|r
-    .train 1757 >>Erlernen |T136189:0|t[Finsterer Stoß (Rang 2)]
+    .train 1757 >>Erlernt |T136189:0|t[Finsterer Stoß (Rang 2)]
     .train 1776 >>Erlernt |T132155:0|t[Solarplexus]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1253,7 +1253,7 @@ step << Horde Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Miriaan Mistblade::254087|r
-    .train 1757 >> Erlernen |T136189:0|t[Finsterer Stoß (Rang 2)]
+    .train 1757 >> Erlernt |T136189:0|t[Finsterer Stoß (Rang 2)]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 
@@ -1274,9 +1274,9 @@ step << Druid
     .xp <6,1
     .goto 2521,45.07,45.27,25,0
     .goto 2521,45.154,44.217
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Rasche Heilung::254081|r |cRXP_WARN_im Haus|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Swiftmend::254081|r |cRXP_WARN_im Haus|r.
     .train 467 >>Erlernt |T136104:0|t[Dornen]
-    .train 5177 >>Erlernen |T136006:0|t[Zorn (Rang 2)]
+    .train 5177 >>Erlernt |T136006:0|t[Zorn (Rang 2)]
     .skipgossipid 136805
     .target Naeluna Swiftmend::254081
 step << Hunter
@@ -1294,10 +1294,10 @@ step
     .goto 2521/2991,1750.100,3279.300,30,0
     .goto 2521,45.67,45.50
     -- *|cRXP_WARN_Equip the|r |T135645:0|t[Novice's Practice Wand] << Mage
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Constable Aonda::251523|r.
-    .turnin 93461 >>Gebt die Quest Welcome to Shen'dar Village ab << Alliance
-    .turnin 92514 >>Gebt die Quest Welcome to Shen'dar Village ab << Horde
-    .accept 92517 >>Akzeptiert die Quest The Criminal Element
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wachtmeisterin Aonda::251523|r.
+    .turnin 93461 >>Gebt die Quest Willkommen in Shen'dar ab << Alliance
+    .turnin 92514 >>Gebt die Quest Willkommen in Shen'dar ab << Horde
+    .accept 92517 >>Akzeptiert die Quest Das kriminelle Element
     .target Constable Aonda::251523
 
 --Class Trainer Backup
@@ -1326,9 +1326,9 @@ step << Druid
     .money <0.02
     .xp <6,1
     .goto 2521,45.154,44.217
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Rasche Heilung::254081|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Swiftmend::254081|r
     .train 467 >>Erlernt |T136104:0|t[Dornen]
-    .train 5177 >>Erlernen |T136006:0|t[Zorn (Rang 2)]
+    .train 5177 >>Erlernt |T136006:0|t[Zorn (Rang 2)]
     .skipgossipid 136805
     .target Naeluna Swiftmend::254081
 
@@ -1339,7 +1339,7 @@ step << Mage
     .xp <6,1
     .goto 2521,45.1,45.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dorii Brightwhisper::251379|r.
-    .train 143 >>Erlernen |T135812:0|t[Feuerball (Rang 2)]
+    .train 143 >>Erlernt |T135812:0|t[Feuerball (Rang 2)]
     .train 2136 >>Erlernt |T135807:0|t[Feuerschlag]
     -- .train 1296017 >>Train |T8188276:0|t[Comprehend Scroll]
     --  Comprehend Scroll early can be good,if you get scrolls and don't go polymorphed
@@ -1353,25 +1353,25 @@ step << Druid/Priest/Warlock/Mage
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,44.72,45.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Veena Vericloud::254358|r.
-    .collect 1179,5 >>|cRXP_BUY_Buy 5|r |T132815:0|t[Eiskalt Milk], |cRXP_BUY_or 10 if ihr könnt afford them|r
-    *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis], |T133972:0|t[Strider Fleisch], oder |T132889:0|t[Linen Stoff]. << Horde
+    .collect 1179,5 >>|cRXP_BUY_Kauft 5|r |T132815:0|t[Eiskalte Milch], |cRXP_BUY_oder 10, falls ihr sie euch leisten könnt|r
+    *Verkauft nicht |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
+    *Verkauft nicht |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
 step
     .goto 2521,44.47,44.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Teeri Wellwind::251906|r.
-    .accept 93319 >>Akzeptiert die Quest Bestohlen Windstones
-    .accept 92516 >>Akzeptiert die Quest Hippogryph Belästigung
+    .accept 93319 >>Akzeptiert die Quest Gestohlene Windsteine
+    .accept 92516 >>Akzeptiert die Quest Hippogryphenschikane
     .target Teeri Wellwind::251906
 step
     .goto 2521,44.68,44.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Indari Sunseam::251993|r.
-    .accept 92515 >>Akzeptiert die Quest The Problem With Prideclaws
+    .accept 92515 >>Akzeptiert die Quest Das Problem mit Rudelkrallen
     .target Indari Sunseam::251993
 step
     .goto 2521,44.88,44.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Taleen Shimmerthread::251991|r.
-    .accept 93951 >>Akzeptiert die Quest A Little Bella
+    .accept 93951 >>Akzeptiert die Quest Ein wenig Schönheit
     .target Taleen Shimmerthread::251991
 step << Shaman
     .money <0.0504
@@ -1382,7 +1382,7 @@ step << Shaman
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
     .goto 2521,44.790,44.168
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r
-    >>|cRXP_BUY_Buy und equip a|r |T135145:0|t[Wanderstecken]
+    >>|cRXP_BUY_Kauft und legt einen|r |T135145:0|t[Wanderstecken] an
     .collect 2495,1 --Collect Walking Stick (1)
     .target Tephri Thriceforged::257421
 step << Hunter
@@ -1404,7 +1404,7 @@ step << Warrior/Paladin
     .isQuestNotComplete 92517 -- The Criminal Element
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,44.8,44.18
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r und buy und equip a |T133053:0|t[Hölzerner Schlaghammer].
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r und kauft und legt einen |T133053:0|t[Hölzernen Schlaghammer] an.
     .collect 2493,1 -- Wooden Mallet
     .target Tephri Thriceforged::257421
 step << Rogue
@@ -1414,13 +1414,13 @@ step << Rogue
     .isQuestNotComplete 92517 -- The Criminal Element
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,44.8,44.18
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r und buy und equip a |T135321:0|t[Gladius].
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r und kauft und legt einen|T135321:0|t[Gladius] an.
     .collect 2488,1 -- Gladius
     .target Tephri Thriceforged::257421
 step
     .goto 2521,43.850,43.840
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r
-    .accept 92553 >>Akzeptiert die Quest Vorräte auffüllen the Larders
+    .accept 92553 >>Akzeptiert die Quest Die Vorratskammern auffüllen
     .addquestitem 6889,92553
     .addquestitem 5469,92553
     .target Zerril Softbreeze::251905
@@ -1431,7 +1431,7 @@ step -- for people who send the items over
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.851,43.848
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r
-    .turnin 92553 >>Gebt die Quest Vorräte auffüllen ab
+    .turnin 92553 >>Gebt die Quest Die Vorratskammern auffüllen ab
     .target Zerril Softbreeze::251905
 step
     .money <0.01
@@ -1442,7 +1442,7 @@ step
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.851,43.848
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r
-    .train 2550 >>Erlernen |T133971:0|t[Kochlehrling]
+    .train 2550 >>Erlernt |T133971:0|t[Kochlehrling]
     .skipgossipid 137551 --Train me.
     .target Zerril Softbreeze::251905
 step
@@ -1454,8 +1454,8 @@ step
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.86,43.85
     +Benutzt das |T132834:0|t[Kräutergebackenes Ei]-Makro unten, um so viele wie möglich herzustellen.
-    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst verstärkte Speisen gesendet habt|r.
-    *|cRXP_WARN_Die meisten Buff-Speisen gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Haltet beim Leveln eine hohe Uptime auf diesen Buff|r.
+    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst Buff-Food gesendet habt|r.
+    *|cRXP_WARN_Die meisten Buff-Foods gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Erhaltet diesen Buff beim Leveln möglichst aufrecht|r.
     *|cRXP_BUY_Kauft 5-20|r |T134059:0|t[Milde Gewürze] |cRXP_BUY_von|r |cRXP_FRIENDLY_Zerril Softbreeze|r |cRXP_WARN_falls ihr das nicht bereits getan habt|r.
     .skipgossipid 137550 --I would like to buy from you.
     *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
@@ -1470,9 +1470,9 @@ step
     .itemcount 6889,1 -- Small Egg
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.86,43.85
-    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um 1 Stück für den Erfahrungsbuff herzustellen.
-    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst verstärkte Speisen gesendet habt|r.
-    *|cRXP_WARN_Die meisten Buff-Speisen gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Haltet beim Leveln eine hohe Uptime auf diesen Buff|r.
+    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um 1 für den Erfahrungsbuff herzustellen.
+    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst Buff-Food gesendet habt|r.
+    *|cRXP_WARN_Die meisten Buff-Foods gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Erhaltet diesen Buff beim Leveln möglichst aufrecht|r.
     *|cRXP_BUY_Kauft 5-20|r |T134059:0|t[Milde Gewürze] |cRXP_BUY_von|r |cRXP_FRIENDLY_Zerril Softbreeze|r |cRXP_WARN_falls ihr das nicht bereits getan habt|r.
     .skipgossipid 137550 --I would like to buy from you.
     *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
@@ -1486,10 +1486,10 @@ step
     .train 2550,3 -- Cooking Trained
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.86,43.85
-    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um jedes Kleine Ei außer den 3 für Vorräte auffüllen reservierten herzustellen.
-    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst verstärkte Speisen gesendet habt|r.
+    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um jedes Kleine Ei anzufertigen, außer den 3, die für die Quest "Die Vorratskammern auffüllen" reserviert sind.
+    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst Buff-Food gesendet habt|r.
     *|cRXP_WARN_Behaltet mindestens 3 Kleine Eier für eine spätere Quest|r
-    *|cRXP_WARN_Die meisten Buff-Speisen gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Haltet beim Leveln eine hohe Uptime auf diesen Buff|r.
+    *|cRXP_WARN_Die meisten Buff-Foods gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Erhaltet diesen Buff beim Leveln möglichst aufrecht|r.
     *|cRXP_BUY_Kauft 5-20|r |T134059:0|t[Milde Gewürze] |cRXP_BUY_von|r |cRXP_FRIENDLY_Zerril Softbreeze|r |cRXP_WARN_falls ihr das nicht bereits getan habt|r.
     .skipgossipid 137550 --I would like to buy from you.
     *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
@@ -1502,7 +1502,7 @@ step << Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Miriaan Mistblade::254087|r
-    .train 1757 >>Erlernen |T136189:0|t[Finsterer Stoß (Rang 2)]
+    .train 1757 >>Erlernt |T136189:0|t[Finsterer Stoß (Rang 2)]
     .train 1776 >>Erlernt |T132155:0|t[Solarplexus]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1513,22 +1513,22 @@ step << Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Miriaan Mistblade::254087|r
-    .train 1757 >>Erlernen |T136189:0|t[Finsterer Stoß (Rang 2)]
+    .train 1757 >>Erlernt |T136189:0|t[Finsterer Stoß (Rang 2)]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 step
     #optional
     #completewith BadwindBennicA
-    >>Tötet |cRXP_ENEMY_Prideclaws::251245|r |cRXP_WARN_unterwegs|r. Plündert sie für die |T237416:0|t[|cRXP_LOOT_Prideclaw Pelts|r].
+    >>Tötet |cRXP_ENEMY_Rudelkrallen::251245|r |cRXP_WARN_unterwegs|r. Plündert sie für die |T237416:0|t[|cRXP_LOOT_Prachtkrallenpelze|r].
     *|cRXP_WARN_Priorisiert sie|r
     .complete 92515,1 --10/10 Prideclaw Pelt
     .mob Prideclaw::251245
 step
     #optional
     #completewith BadwindBennicA
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r |cRXP_WARN_unterwegs|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r].
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r |cRXP_WARN_unterwegs|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r].
     *|cRXP_WARN_Priorisiert sie|r
-    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Strider Fleisch und 3 Klein Eggs per Post zu schicken|r.
+    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Schreiterfleisch und 3 Kleinen Eier per Post zu schicken|r.
     .complete 92553,2 --8/8 Strider Meat
     .complete 92553,1 --3/3 Small Egg
     .mob +Galestrider::251661
@@ -1538,7 +1538,7 @@ step << Horde
     .goto 2521,46.9,38.84,25,0
     .goto 2521,46.37,37.85,25,0
     .goto 2521,45.76,39.31,25,0
-    >>Tötet |cRXP_ENEMY_High Order Apprentices::257521|r.
+    >>Tötet |cRXP_ENEMY_Lehrlinge des Hohen Ordens::257521|r.
     .complete 94411,1 --|6/6 High Order Apprentice defeated
     .mob High Order Apprentice::257521
 step << Horde
@@ -1547,12 +1547,12 @@ step << Horde
     .cooldown spell,1259686,>0,1 -- Skysight
     -- .aura 1270893,1800 --Charged
     .goto 2521,46.597,38.121
-    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_neben einer Elementaren Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
 step
     #optional
     #completewith BadwindBennicB
-    >>Tötet |cRXP_ENEMY_Highlands Bandits::251918|r. Plündert sie für |T5172975:0|t[|cRXP_LOOT_Pilfered Windstone|r].
+    >>Tötet |cRXP_ENEMY_Hochlandbanditen::251918|r. Plündert sie für die |T5172975:0|t[|cRXP_LOOT_Gestohlenen Windsteine|r].
     .complete 92517,1 --|10/10 Highlands Bandit slain
     .complete 93319,1 --|10/10 Pilfered Windstone
     .mob +Highlands Bandit::251918
@@ -1560,7 +1560,7 @@ step
     #optional
     #completewith next
     #label BadwindBennicA
-    >>Tötet |cRXP_ENEMY_"Badwind" Bennic::255534|r.
+    >>Tötet |cRXP_ENEMY_"Übelwind" Bennic::255534|r.
     .complete 92517,2 --|1/1 "Badwind" Bennic slain
     .mob "Badwind" Bennic::255534
 step
@@ -1576,8 +1576,8 @@ step << Alliance
     .cooldown spell,1259705,>0,1 -- Read Ley Line
     .aura 1259691,600 --Attuned
     .goto 2521,50.59,33.51,20,0
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705
 step
     #requires BadwindBennicA
@@ -1587,13 +1587,13 @@ step
     .goto 2521,49.59,34.3,20,0
     .goto 2521,50.4,33.49,30,0
     .goto 2521,50.680,34.214
-    >>Tötet |cRXP_ENEMY_"Badwind" Bennic::255534|r.
+    >>Tötet |cRXP_ENEMY_"Übelwind" Bennic::255534|r.
     .usespell 1259705
     .complete 92517,2 --|1/1 "Badwind" Bennic slain
     .mob "Badwind" Bennic::255534
 step
     #completewith next 
-    >>Tötet |cRXP_ENEMY_Highlands Bandits::251918|r. Plündert sie für |T5172975:0|t[|cRXP_LOOT_Pilfered Windstone|r].
+    >>Tötet |cRXP_ENEMY_Hochlandbanditen::251918|r. Plündert sie für |T5172975:0|t[|cRXP_LOOT_Gestohlene Windsteine|r].
     .complete 92517,1 --|10/10 Highlands Bandit slain
     .complete 93319,1 --|10/10 Pilfered Windstone
     .mob +Highlands Bandit::251918
@@ -1617,9 +1617,9 @@ step
     .isQuestComplete 93319 --Pilfered Windstones
     .subzoneskip 16674,1
     .subzone 16623 >>Sterbt und respawnt am Friedhof.
-    *|cRXP_WARN_Wenn ihr gerade dabei seid, die Höhle zu verlassen, und Pufferfutter wirkt, lauft hinaus und überspringt den Deathskip|r.
+    *|cRXP_WARN_Wenn ihr gerade dabei seid, die Höhle zu verlassen, und Buff-Food aktiv habt, lauft hinaus und überspringt den Deathskip|r.
     *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
-    .macro Sit to Die Faster,134400 >>Setzt euch hin zum schnelleren Sterben
+    .macro Sit to Die Faster,134400 >>Setzt euch hin, um schneller zu sterben
     .target Spirit Healer::6491
 step
     .isQuestComplete 92517 --The Criminal Element
@@ -1634,15 +1634,15 @@ step
 step
     #optional
     #completewith Pilfered Windstone Finish
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r].
-    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Strider Fleisch und 3 Klein Eggs per Post zu schicken|r.
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r].
+    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Schreiterfleisch und 3 Kleinen Eier per Post zu schicken|r.
     .complete 92553,2 --8/8 Strider Meat
     .complete 92553,1 --3/3 Small Egg
     .mob +Galestrider::251661
 step
     #optional
     #completewith Pilfered Windstone Finish
-    >>Tötet |cRXP_ENEMY_Prideclaws::251245|r. Plündert sie für |T237416:0|t[|cRXP_LOOT_Prideclaw Pelts|r].
+    >>Tötet |cRXP_ENEMY_Rudelkrallen::251245|r. Plündert sie für die |T237416:0|t[|cRXP_LOOT_Prachtkrallenpelze|r].
     .complete 92515,1 --10/10 Prideclaw Pelt
     .mob Prideclaw::251245
 step
@@ -1657,25 +1657,25 @@ step
     .goto 2521/2991,1466.700,3695.500,25,0
     .goto 2521/2991,1411.300,3716.800,25,0
     .goto 2521/2991,1413.000,3683.500,25,0
-    >>Tötet |cRXP_ENEMY_Highlands Bandits::251918|r. Plündert sie für |T5172975:0|t[|cRXP_LOOT_Pilfered Windstone|r].
+    >>Tötet |cRXP_ENEMY_Hochlandbanditen::251918|r. Plündert sie für |T5172975:0|t[|cRXP_LOOT_Gestohlene Windsteine|r].
     .complete 92517,1 --|10/10 Highlands Bandit slain
     .complete 93319,1 --|10/10 Pilfered Windstone
     .mob +Highlands Bandit::251918
 step
     #optional
     #completewith To Shendalar
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r |cRXP_WARN_unterwegs|r.
-    *Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r].
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r |cRXP_WARN_unterwegs|r.
+    *Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r].
     -- *|cRXP_WARN_While the Tornado speed buff is active, avoid killing them|r.
-    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Strider Fleisch und 3 Klein Eggs per Post zu schicken|r.
+    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Schreiterfleisch und 3 Kleinen Eier per Post zu schicken|r.
     .complete 92553,2 --8/8 Strider Meat
     .complete 92553,1 --3/3 Small Egg
     .mob +Galestrider::251661
 step
     #optional
     #completewith To Shendalar
-    >>Tötet |cRXP_ENEMY_Prideclaws::251245|r |cRXP_WARN_unterwegs|r.
-    *Plündert sie für |T237416:0|t[|cRXP_LOOT_Prideclaw Pelts|r].
+    >>Tötet |cRXP_ENEMY_Rudelkrallen::251245|r |cRXP_WARN_unterwegs|r.
+    *Plündert sie für |T237416:0|t[|cRXP_LOOT_Prachtkrallenpelze|r].
     -- *|cRXP_WARN_While the Tornado speed buff is active, avoid killing them|r.
     .complete 92515,1 --10/10 Prideclaw Pelt
     .mob Prideclaw::251245
@@ -1684,18 +1684,18 @@ step
     .isQuestComplete 94411 << Horde -- Meddlesome Mages
     .isQuestComplete 92517 << Alliance --The Criminal Element
     .goto 2521,43.86,43.85
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Zerril Softbreeze::251905|r und kauft 5 |T134059:0|t[Milde Gewürze].
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r und kauft 5 |T134059:0|t[Milde Gewürze].
     .vendor 251905 >>Verkauft Müll
     .collect 2678,5 -- Mild Spices
-    *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis], |T133972:0|t[Strider Fleisch], oder |T132889:0|t[Linen Stoff]. << Horde
+    *Verkauft nicht |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
+    *Verkauft nicht |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .target Zerril Softbreeze::251905
     .skipgossipid 137550
 step
     .goto 2521,43.850,43.840
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r
-    .train 2550 >>Erlernen |T133971:0|t[Kochlehrling]
+    .train 2550 >>Erlernt |T133971:0|t[Kochlehrling]
     .skipgossipid 137551
     .target Zerril Softbreeze::251905
 step -- for people who send the items over
@@ -1705,7 +1705,7 @@ step -- for people who send the items over
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.851,43.848
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r
-    .turnin 92553 >>Gebt die Quest Vorräte auffüllen ab
+    .turnin 92553 >>Gebt die Quest Die Vorratskammern auffüllen ab
     .target Zerril Softbreeze::251905
 step
     .isQuestTurnedIn 92553 -- Restocking the Larders
@@ -1715,8 +1715,8 @@ step
     .itemcount 6889,1 -- Small Egg
     .goto 2521,43.86,43.85
     +Benutzt das |T132834:0|t[Kräutergebackenes Ei]-Makro unten, um so viele wie möglich herzustellen.
-    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst verstärkte Speisen gesendet habt|r.
-    *|cRXP_WARN_Die meisten Buff-Speisen gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Haltet beim Leveln eine hohe Uptime auf diesen Buff|r.
+    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst Buff-Food gesendet habt|r.
+    *|cRXP_WARN_Die meisten Buff-Foods gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Erhaltet diesen Buff beim Leveln möglichst aufrecht|r.
     *|cRXP_BUY_Kauft 5-20|r |T134059:0|t[Milde Gewürze] |cRXP_BUY_von|r |cRXP_FRIENDLY_Zerril Softbreeze|r |cRXP_WARN_falls ihr das nicht bereits getan habt|r.
     .skipgossipid 137550 --I would like to buy from you.
     *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
@@ -1731,9 +1731,9 @@ step
     .itemcount 6889,1 -- Small Egg
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.86,43.85
-    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um 1 Stück für den Erfahrungsbuff herzustellen.
-    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst verstärkte Speisen gesendet habt|r.
-    *|cRXP_WARN_Die meisten Buff-Speisen gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Haltet beim Leveln eine hohe Uptime auf diesen Buff|r.
+    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um 1 für den Erfahrungsbuff herzustellen.
+    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst Buff-Food gesendet habt|r.
+    *|cRXP_WARN_Die meisten Buff-Foods gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Erhaltet diesen Buff beim Leveln möglichst aufrecht|r.
     *|cRXP_BUY_Kauft 5-20|r |T134059:0|t[Milde Gewürze] |cRXP_BUY_von|r |cRXP_FRIENDLY_Zerril Softbreeze|r |cRXP_WARN_falls ihr das nicht bereits getan habt|r.
     .skipgossipid 137550 --I would like to buy from you.
     *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
@@ -1747,10 +1747,10 @@ step
     .train 2550,3 -- Cooking Trained
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.86,43.85
-    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um jedes Kleine Ei außer den 3 für Vorräte auffüllen reservierten herzustellen.
-    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst verstärkte Speisen gesendet habt|r.
+    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um jedes Kleine Ei anzufertigen, außer den 3, die für die Quest "Die Vorratskammern auffüllen" reserviert sind.
+    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst Buff-Food gesendet habt|r.
     *|cRXP_WARN_Behaltet mindestens 3 Kleine Eier für eine spätere Quest|r
-    *|cRXP_WARN_Die meisten Buff-Speisen gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Haltet beim Leveln eine hohe Uptime auf diesen Buff|r.
+    *|cRXP_WARN_Die meisten Buff-Foods gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Erhaltet diesen Buff beim Leveln möglichst aufrecht|r.
     *|cRXP_BUY_Kauft 5-20|r |T134059:0|t[Milde Gewürze] |cRXP_BUY_von|r |cRXP_FRIENDLY_Zerril Softbreeze|r |cRXP_WARN_falls ihr das nicht bereits getan habt|r.
     .skipgossipid 137550 --I would like to buy from you.
     *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
@@ -1772,7 +1772,7 @@ step << Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Miriaan Mistblade::254087|r
-    .train 1757 >>Erlernen |T136189:0|t[Finsterer Stoß (Rang 2)]
+    .train 1757 >>Erlernt |T136189:0|t[Finsterer Stoß (Rang 2)]
     .train 1776 >>Erlernt |T132155:0|t[Solarplexus]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1798,7 +1798,7 @@ step << Warrior/Paladin
     .isNotOnQuest 93036 --Infiltrating the Cult
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,44.8,44.18
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r und buy und equip a |T133053:0|t[Hölzerner Schlaghammer].
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r und kauft und legt einen |T133053:0|t[Hölzernen Schlaghammer] an.
     .collect 2493,1 -- Wooden Mallet
     .target Tephri Thriceforged::257421
 
@@ -1810,7 +1810,7 @@ step << Rogue
     .isNotOnQuest 93036 --Infiltrating the Cult
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,44.8,44.18
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r und buy und equip a |T135321:0|t[Gladius].
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r und kauft und legt einen|T135321:0|t[Gladius] an.
     .collect 2488,1 -- Gladius
     .target Tephri Thriceforged::257421
 
@@ -1824,7 +1824,7 @@ step << Shaman
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
     .goto 2521,44.790,44.168
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r
-    >>|cRXP_BUY_Buy und equip a|r |T135145:0|t[Wanderstecken]
+    >>|cRXP_BUY_Kauft und legt einen|r |T135145:0|t[Wanderstecken] an
     .collect 2495,1 --Collect Walking Stick (1)
     .target Tephri Thriceforged::257421
 
@@ -1835,7 +1835,7 @@ step << Rogue/Warrior/Paladin/Shaman
     .itemcount 2835,1 --Rough Stone
     .goto 2521,44.89,44.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aedi Thriceforged::251913|r.
-    *|cRXP_WARN_Überspringt dies, wenn ihr zwei Handwerksfähigkeiten außer Schmiedekunst habt und beide behalten möchtet|r.
+    *|cRXP_WARN_Überspringt dies, wenn ihr zwei Berufe außer Schmiedekunst habt und beide behalten möchtet|r.
     .train 2018 >>Erlerne |T136241:0|t[Schmiedekunst]
     .target Aedi Thriceforged::251913
 step << Rogue/Warrior/Paladin/Shaman
@@ -1845,8 +1845,8 @@ step << Rogue/Warrior/Paladin/Shaman
     .itemcount 2835,1 --Rough Stone
     .train 2018,3 --Blacksmithing Trained
     +Öffnet |T136241:0|t[Schmiedekunst] und fertigt einen |T135248:0|t[Rauer Wetzstein] für eine scharfe Waffe oder einen |T135255:0|t[Rauer Gewichtsstein] für eine stumpfe Waffe an und wendet ihn an.
-    *These stones increase von Euch weapon damage.
-    *Verlernt Schmiedekunst danach, wenn ihr den Handwerksfähigkeits-Slot zurück haben möchtet.
+    *Diese Steine erhöhen euren Waffenschaden.
+    *Verlernt Schmiedekunst danach, falls ihr den Platz für einen anderen Beruf zurück haben möchtet.
     .usespell 2018
 
 -- step << Mage/Druid/Shaman/Priest/Warlock/Paladin/Rogue/Warrior
@@ -1866,7 +1866,7 @@ step << Shaman
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
     .goto 2521,44.790,44.168
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r
-    >>|cRXP_BUY_Buy und equip a|r |T135145:0|t[Wanderstecken]
+    >>|cRXP_BUY_Kauft und legt einen|r |T135145:0|t[Wanderstecken] an
     .collect 2495,1 --Collect Walking Stick (1)
     .target Tephri Thriceforged::257421
 
@@ -1899,9 +1899,9 @@ step << Druid
     .money <0.02
     .xp <6,1
     .goto 2521,45.154,44.217
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Rasche Heilung::254081|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Swiftmend::254081|r
     .train 467 >>Erlernt |T136104:0|t[Dornen]
-    .train 5177 >>Erlernen |T136006:0|t[Zorn (Rang 2)]
+    .train 5177 >>Erlernt |T136006:0|t[Zorn (Rang 2)]
     .skipgossipid 136805
     .target Naeluna Swiftmend::254081
 
@@ -1911,24 +1911,24 @@ step << Mage
     .xp <6,1
     .goto 2521,45.1,45.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dorii Brightwhisper::251379|r.
-    .train 143 >>Erlernen |T135812:0|t[Feuerball (Rang 2)]
+    .train 143 >>Erlernt |T135812:0|t[Feuerball (Rang 2)]
     .train 2136 >>Erlernt |T135807:0|t[Feuerschlag]
-    .train 1296017 >>Erlernen |T8188276:0|t[Comprehend Rolle]
+    .train 1296017 >>Erlernt |T8188276:0|t[Schriftrolle verstehen]
     .skipgossipid 136807,1
     .target Dorii Brightwhisper::251379
 step
     #label Turn in The Criminal Element
     .goto 2521,45.667,45.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Constable Aonda::251523|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wachtmeisterin Aonda::251523|r
     .target Constable Aonda::251523
-    .turnin 92517,3 >>Gebt die Quest The Criminal Element ab.
-    .accept 93036 >>Akzeptiert die Quest Infiltrieren the Cult.
+    .turnin 92517,3 >>Gebt die Quest Das kriminelle Element ab
+    .accept 93036 >>Akzeptiert die Quest Den Kult infiltrieren
 step
     .goto 2521,44.831,45.515
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sania Silverstream::251904|r
     .target Sania Silverstream::251904
-    .turnin 93036 >>Gebt die Quest Infiltrieren the Cult ab.
-    .accept 92529 >>Akzeptiert die Quest Falaath Village.
+    .turnin 93036 >>Gebt die Quest Den Kult infiltrieren ab
+    .accept 92529 >>Akzeptiert die Quest Falaath
 step
     .isOnQuest 92529 -- Falaath Village
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -1941,13 +1941,13 @@ step
     .isOnQuest 92529 --Falaath Village
     .goto 2521,44.71,45.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Veena Vericloud::254358|r
-    .vendor 254358 >>|cRXP_BUY_Kauft eine|r |T133634:0|t[Klein Brown Pouch] |cRXP_WARN_wenn ihr könnt.|r
-    *|cRXP_BUY_Buy|r more |T132382:0|t[Rauer Pfeils] << Hunter
+    .vendor 254358 >>|cRXP_BUY_Kauft einen|r |T133634:0|t[Kleiner brauner Beutel] |cRXP_WARN_wenn ihr könnt|r.
+    *|cRXP_BUY_Kauft|r mehr |T132382:0|t[Raue Pfeile] << Hunter
     *|cRXP_BUY_Kauft maximal 10|r |T132815:0|t[Eiskalte Milch] |cRXP_BUY_von ihr|r << Mage/Druid/Shaman/Priest/Warlock/Paladin
-    *|cRXP_WARN_Wenn ihr Taschen anlegt, stellt sicher, dass euer Reagent Tasche im dafür vorgesehenen Reagent-Tasche-Platz steckt|r.
-    .collect 2946,1 >>|cRXP_BUY_Buy a|r |T135641:0|t[Ausbalancierter Wurfdolch]. << Rogue/Warrior
-    *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis], |T133972:0|t[Strider Fleisch], oder |T132889:0|t[Linen Stoff]. << Horde
+    *|cRXP_WARN_Wenn ihr Taschen ausrüstet, stellt sicher, dass sich eure Reagenzientasche im dedizierten Reagenzientaschenplatz befindet|r.
+    .collect 2946,1 >>|cRXP_BUY_Kauft einen|r |T135641:0|t[Ausbalancierter Wurfdolch]. << Rogue/Warrior
+    *Verkauft nicht |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Alliance
+    *Verkauft nicht |T132832:0|t[Kleines Ei], |T133972:0|t[Schreiterfleisch], oder |T132889:0|t[Leinenstoff]. << Horde
     .target Veena Vericloud::254358
 step
     .isOnQuest 92529 -- Falaath Village
@@ -1960,10 +1960,10 @@ step
 step
     .goto 2521,45.412,53.485,20,0
     .goto 2521,46.880,56.242
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Missionary Jasaan::257065|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Missionar Jasaan::257065|r
     .target Missionary Jasaan::257065
-    .turnin 92529 >>Gebt die Quest Falaath Village ab.
-    .accept 92528 >>Akzeptiert die Quest Among the Faithful.
+    .turnin 92529 >>Gebt die Quest Falaath ab
+    .accept 92528 >>Akzeptiert die Quest Inmitten der Gläubigen
     .use 2454 << Warrior/Rogue -- Elixir of Minor Strength
 step
     .isOnQuest 92528 -- Among the Faithful
@@ -1977,12 +1977,12 @@ step << Horde
     .cooldown spell,1259686,>0,1 -- Skysight
     -- .aura 1270893,1800 --Charged
     .goto 2521,48.497,55.827
-    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_neben einer Elementaren Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
 step
     #completewith next
     #label plans
-    >>Falls ein anderer Spieler gerade die |cRXP_PICK_Wardrobe|r benutzt hat, muss deren Dialog beendet sein, bevor eurer starten kann. Falls kein Dialog angezeigt wird, wenn ihr klickt, wartet einen Moment und versucht es erneut.
+    >>Falls ein anderer Spieler gerade den |cRXP_PICK_Kleiderschrank|r benutzt hat, |cRXP_WARN_muss deren Dialog beendet sein, bevor eurer starten kann|r. Falls kein Dialog angezeigt wird, wenn ihr klickt, wartet einen Moment und versucht es erneut.
     .complete 92528,1 --1/1 Learn about the cultists' plans
 step
     #completewith plans
@@ -1992,25 +1992,25 @@ step
     .goto 2521,49.06,53.48,10,0
     .goto 2521,48.76,53.68,10,0
     .goto 2521,48.85,53.91
-    .gossipoption 136768 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Wardrobe|r |cRXP_WARN_auf der zweiten Etage.|r
-    *Make sure |cRXP_FRIENDLY_Lorthuna|r und |cRXP_FRIENDLY_Aanders|r are talking before moving on.
-    *Falls nicht, klickt weiter auf den |cRXP_PICK_Wardrobe|r.
+    .gossipoption 136768 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Kleiderschrank|r |cRXP_WARN_auf der zweiten Etage|r.
+    *Stellt sicher, dass |cRXP_FRIENDLY_Lorthuna|r und |cRXP_FRIENDLY_Aanders|r reden bevor ihr weitermacht.
+    *Falls nicht, klickt weiter auf den |cRXP_PICK_Kleiderschrank|r.
     .timer 13,RP
     .skipgossipid 136768
 step
     #requires plans
     .goto 2521,48.85,53.91
-    >>|cRXP_WARN_Wartet auf die Questvergabe, bevor ihr den Deathskip durchführt.|r
-    *Wenn ihr |cRXP_FRIENDLY_Lorthuna|r und |cRXP_FRIENDLY_Aanders|r reden seht, |cRXP_WARN_könnt ihr diesen Schritt auf eigenes Risiko manuell überspringen, um zusätzliche Zeit zu sparen.|r Wenn ihr keinen Dialog seht, klickt weiter auf den |cRXP_PICK_Wardrobe|r.
+    >>|cRXP_WARN_Wartet auf den Questfortschritt, bevor ihr den Deathskip durchführt|r.
+    *Wenn ihr |cRXP_FRIENDLY_Lorthuna|r und |cRXP_FRIENDLY_Aanders|r reden seht, |cRXP_WARN_könnt ihr diesen Schritt auf eigenes Risiko manuell überspringen, um zusätzliche Zeit zu sparen|r. Wenn ihr keinen Dialog seht, klickt weiter auf den |cRXP_PICK_Kleiderschrank|r.
     .complete 92528,1 --1/1 Learn about the cultists' plans
     .skipgossipid 136768
 step
     .isOnQuest 92528 --Among the Faithful
     .subzoneskip 16636,1 
     .goto 2521/2991,1562.200,2952.000
-    *Vergewissert euch, dass |cRXP_FRIENDLY_Lorthuna|r und |cRXP_FRIENDLY_Aanders|r reden, bevor ihr weitermacht. Falls nicht, klickt weiter auf den |cRXP_PICK_Wardrobe|r.
-    .aura -1254832 >>|cRXP_WARN_Rechtsklick|r |T606549:0|t[Mal von Akir] |cRXP_WARN_oder benutzt das Makro (im Aktiv Gegenstände Frame), um es zu entfernen.|r
-    .macro Remove Mark of Akir,606549 >>Entfernt das Mal von Akir.
+    *Stellt sicher, dass |cRXP_FRIENDLY_Lorthuna|r und |cRXP_FRIENDLY_Aanders|r reden, bevor ihr weitermacht. Falls nicht, klickt weiter auf den |cRXP_PICK_Kleiderschrank|r.
+    .aura -1254832 >>|cRXP_WARN_Rechtsklickt|r |T606549:0|t[Mal von Akir] |cRXP_WARN_oder benutzt das Makro (im Aktive-Gegenstände-Fenster), um es zu entfernen|r.
+    .macro Remove Mark of Akir,606549 >>Entfernt Mal von Akir
     .skipgossipid 136768
 step
     .isOnQuest 92528 --Among the Faithful
@@ -2039,21 +2039,21 @@ step
 --     .usespell 1259416
 step
     .goto 2521/2991,1716.200,3380.100,25,0
-    .goto 2521/2991,1703.900,3310.000,25,0
+    -- .goto 2521/2991,1703.900,3310.000,25,0
     .goto 2521,45.67,45.50
-    *Springt auf die Ecke des hölzernen Bretts oder betretet einfach das Haus von der Seite.
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Constable Aonda::251523|r.
-    .turnin 92528,1 >>Gebt die Quest Among the Faithful ab. << Mage/Druid/Shaman/Priest/Warlock
-    .turnin 92528,2 >>Gebt die Quest Among the Faithful ab. << Warrior/Rogue/Palsadin
-    .turnin 92528,3 >>Gebt die Quest Among the Faithful ab. << Hunter
-    .accept 92550 >>Akzeptiert die Quest Verwüstung in the Highlands.
-    .accept 93926 >>Akzeptiert die Quest The Die Westwacht.
+    *Springt auf die Ecke des Holzbretts oder betretet das Haus einfach von der Seite.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wachtmeisterin Aonda::251523|r.
+    .turnin 92528,1 >>Gebt die Quest Inmitten der Gläubigen ab << Mage/Druid/Shaman/Priest/Warlock
+    .turnin 92528,2 >>Gebt die Quest Inmitten der Gläubigen ab << Warrior/Rogue/Palsadin
+    .turnin 92528,3 >>Gebt die Quest Inmitten der Gläubigen ab << Hunter
+    .accept 92550 >>Akzeptiert die Quest Verwüstung im Hochland
+    .accept 93926 >>Akzeptiert die Quest Die Westwacht
     .target Constable Aonda::251523
 step
     .goto 2521,45.25,45.18
-    *|cRXP_WARN_Legt an|r |T454058:0|t[Fleckliger Ritualdolch] << Mage/Priest/Warlock
-    *|cRXP_WARN_Legt an|r |T7789512:0|t[Gekrümmter Krummsäbel] << Warrior/Rogue/Paladin
-    *|cRXP_WARN_Legt an|r |T135493:0|t[Windgepeitschter Kurzbogen] << Hunter
+    *|cRXP_WARN_Legt den|r |T454058:0|t[Fleckliger Ritualdolch] an << Mage/Priest/Warlock
+    *|cRXP_WARN_Legt den|r |T7789512:0|t[Gekrümmten Krummsäbel] an << Warrior/Rogue/Paladin
+    *|cRXP_WARN_Legt den|r |T135493:0|t[Windgepeitschten Kurzbogen] an << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Danarii Bellowveil::252172|r.
     .accept 92551 >>Akzeptiert die Quest Gestohlene Versorgungsgüter
     .target Danarii Bellowveil::252172
@@ -2076,8 +2076,8 @@ step << Horde Shaman
     .target Aarnor Galestrike::254082
 step
     .goto 2521,43.37,45.86
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Beute Verfügbar: Vulgara the Unersättlich!|r
-    .accept 93318 >>Akzeptiert die Quest WANTED: Vulgara the Unersättlich
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Kopfgeld verfügbar: Vulgara der Unersättliche!|r
+    .accept 93318 >>Akzeptiert die Quest GESUCHT: Vulgara der Unersättliche
     .target Bounty Available: Vulgara the Insatiable!
 -- step
 --     .goto 2521,43.073,46.306
@@ -2091,43 +2091,44 @@ step
     .goto 2521,43.073,46.306
     .money <0.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naleeia Tattermend::257018|r.
-    .train 3273 >>Erlernen Erste Hilfe
+    .train 3273 >>Erlernt Erste Hilfe
     .skipgossipid 137555
     .target Naleeia Tattermend::257018
 step
     #optional
     #completewith VulgarasHeadA
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r].
-    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Strider Fleisch und 3 Klein Eggs per Post zu schicken|r.
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r].
+    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Schreiterfleisch und 3 Kleinen Eier per Post zu schicken|r.
     .complete 92553,2 --8/8 Strider Meat
     .complete 92553,1 --3/3 Small Egg
     .mob +Galestrider::251661
 step
     #optional
     #completewith VulgarasHeadA
-    >>Tötet |cRXP_ENEMY_Prideclaws::251245|r. Plündert sie für |T237416:0|t[|cRXP_LOOT_Prideclaw Pelts|r].
+    >>Tötet |cRXP_ENEMY_Rudelkrallen::251245|r. Plündert sie für die |T237416:0|t[|cRXP_LOOT_Prachtkrallenpelze|r].
     .complete 92515,1 --10/10 Prideclaw Pelt
     .mob Prideclaw::251245
 step
     #label VulgarasHeadA
     .itemcount 255663,<1 --Windstones
-    .goto 2521/2991,1821.700,3268.300,20,0
-    .goto 2521/2991,1810.800,3220.500,20,0
+    --.goto 2521/2991,1821.700,3268.300,20,0
+    --.goto 2521/2991,1810.800,3220.500,20,0
     .goto 2521,42.75,52.68
-    >>Tötet |cRXP_ENEMY_Vulgara::254589|r |cRXP_WARN_(Stufe 8 Elite)|r auf dem Berg. Plündert es für |T4218759:0|t[|cRXP_LOOT_Vulgara's Kopf|r].
-    *|cRXP_WARN_Tötet es solo, findet eine Gruppe oder überspringt die Quest|r.
-    *|cRXP_WARN_Benutzt nicht|r |T132845:0|t[Luftwandeln] |cRXP_WARN_während dieses Schritts. Ihr werdet ihn in Kürze benötigen|r.
+    >>Tötet |cRXP_ENEMY_Vulgara::254589|r |cRXP_WARN_(Stufe 8 Elite)|r auf dem Berg. Plündert ihn für |T4218759:0|t[|cRXP_LOOT_Vulgaras Kopf|r].
+    *|cRXP_WARN_Tötet ihn allein, findet eine Gruppe oder überspringt die Quest|r.
+    *|cRXP_WARN_Benutzt|r |T132845:0|t[Luftwandeln] |cRXP_WARN_nicht während dieses Schritts. Ihr werdet es gleich benötigen|r.
+    *|cRXP_WARN_Benutzt|r |T1029587:0|t[Himmelssicht] |cRXP_WARN_, falls ihr etwas Strecke gutmachen müsst.|r
     .complete 93318,1 --1/1 Vulgara's Head
     .mob Vulgara::254589
 step
     #label VulgarasHeadA
     .itemcount 255663,1 --Windstones
-    .goto 2521/2991,1821.700,3268.300,20,0
-    .goto 2521/2991,1810.800,3220.500,20,0
+    --.goto 2521/2991,1821.700,3268.300,20,0
+    --.goto 2521/2991,1810.800,3220.500,20,0
     .goto 2521,42.75,52.68
-    >>Tötet |cRXP_ENEMY_Vulgara::254589|r |cRXP_WARN_(Stufe 8 Elite)|r auf dem Berg. Plündert es für |T4218759:0|t[|cRXP_LOOT_Vulgara's Kopf|r].
-    *|cRXP_WARN_Benutzt eure Windstones, um es solo zu erledigen, findet eine Gruppe oder überspringt die Quest|r.
-    *|cRXP_WARN_Benutzt nicht|r |T132845:0|t[Luftwandeln] |cRXP_WARN_während dieses Schritts. Ihr werdet ihn in Kürze benötigen|r.
+    >>Tötet |cRXP_ENEMY_Vulgara::254589|r |cRXP_WARN_(Stufe 8 Elite)|r auf dem Berg. Plündert ihn für |T4218759:0|t[|cRXP_LOOT_Vulgaras Kopf|r].
+    *|cRXP_WARN_Benutzt eure Windsteine als Hilfe ihn allein zu töten, findet eine Gruppe oder überspringt die Quest|r.
+    *|cRXP_WARN_Benutzt|r |T132845:0|t[Luftwandeln] |cRXP_WARN_nicht während dieses Schritts. Ihr werdet es gleich benötigen|r.
     .use 255663 --Windstones
     .complete 93318,1 --1/1 Vulgara's Head
     .mob Vulgara::254589
@@ -2139,23 +2140,23 @@ step
     .goto 2521/2991,1841.700,2967.000,10,0
     .goto 2521/2991,1655.100,2955.400
     .cooldown spell,1259416,>0,1 --Walk on Air
-    .cast 1259416 >>Springt und benutzt |T132845:0|t[Luftwandeln], um zu Falaath Village hinunter zu gleiten.
+    .cast 1259416 >>Springt und benutzt |T132845:0|t[Luftwandeln], um zu Falaath hinunter zu gleiten.
     .usespell 1259416
 step
     #optional
     #completewith CommanderCyclasHeadA
-    >>Tötet |cRXP_ENEMY_Living Blitzschlag::251662|r.
-    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Living Blitzschlag|r nutzen eine Fähigkeit ähnlich wie Donnerknall, die dreifachen Nahkampfschaden in einem einzigen Treffer verursacht|r.
+    >>Tötet |cRXP_ENEMY_Lebendiger Blitz::251662|r.
+    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Lebendiger Blitz|r nutzen eine Fähigkeit ähnlich wie Donnerknall, die dreifachen Nahkampfschaden in einem einzigen Treffer verursacht|r.
     .complete 92550,2 --4/4 Living Lightning slain
     .mob Living Lightning::251662
 step
     #optional
     #completewith CommanderCyclasHeadA
-    >>Tötet |cRXP_ENEMY_Al'Aketh Stormcallers::252068|r. Plündert sie für |T133647:0|t[|cRXP_LOOT_Stolen Shen'dar Vorräte|r].
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Stormcallers|r wirkt|r |T136014:0|t[Blitzschlagwolke]. |cRXP_WARN_Bewegt euch aus der Wolke, ohne nahe Feinde anzulocken|r.
-    >>|TInterface/cursor/crosshair/interact.blp:16|tKlickt |cRXP_PICK_Versorgungsschätze|r.
-    *|cRXP_WARN_Betretet das Haus vorsichtig. Zieht|r |cRXP_ENEMY_Living Blitzschlag|r |cRXP_WARN_und|r |cRXP_ENEMY_Al'Aketh Stormcallers|r |cRXP_WARN_separat|r.
-    *Benutzt Windstones von Euch nach Bedarf, um Gesundheit und Mana wiederherzustellen.
+    >>Tötet |cRXP_ENEMY_Sturmrufer der Al'Aketh::252068|r. Plündert sie für die |T133647:0|t[|cRXP_LOOT_Gestohlenen Vorräte der Shen'dar|r].
+    *|cRXP_WARN_|cRXP_ENEMY_Sturmrufer der Al'Aketh|r wirken|r |T136014:0|t[Blitzschlagwolke]. |cRXP_WARN_Bewegt euch aus der Wolke, ohne naheliegende Gegner anzulocken|r.
+    >>|TInterface/cursor/crosshair/interact.blp:16|tKlickt auf die |cRXP_PICK_Vorratskisten|r.
+    *|cRXP_WARN_Betretet vorsichtig das Haus. Pullt|r |cRXP_ENEMY_Lebendiger Blitz|r |cRXP_WARN_und|r |cRXP_ENEMY_Sturmrufer der Al'Aketh|r |cRXP_WARN_separat|r.
+    *Benutzt eure Windsteine nach Bedarf, um Gesundheit und Mana wiederherzustellen.
     .complete 92550,1 --6/6 Al'Aketh Stormcaller slain
     .complete 92551,1 --10/10 Stolen Shen'dar Supplies
     .mob +Al'Aketh Stormcaller::252068
@@ -2166,7 +2167,7 @@ step
     .goto 2521/2991,1487.900,2919.900,30,0
     .goto 2521/2991,1467.300,2875.700,30,0
     .goto 2521,50.38,56.93
-    >>Tötet |cRXP_ENEMY_Commander Cyclas::251966|r. Plündert sie für |T134161:0|t[|cRXP_LOOT_Commander Cyclas's Kopf|r].
+    >>Tötet |cRXP_ENEMY_Kommandant Cyclas::251966|r. Plündert ihn für |T134161:0|t[|cRXP_LOOT_Kopf von Kommandant Cyclas|r].
     .complete 92550,3 --1/1 Commander Cyclas's Head
     .mob Commander Cyclas::251966
 step
@@ -2184,28 +2185,28 @@ step
 step
     #optional
     #completewith next
-    >>Tötet |cRXP_ENEMY_Living Blitzschlag::251662|r.
-    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Living Blitzschlag|r nutzen eine Fähigkeit ähnlich wie Donnerknall, die dreifachen Nahkampfschaden in einem einzigen Treffer verursacht|r.
+    >>Tötet |cRXP_ENEMY_Lebendiger Blitz::251662|r.
+    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Lebendiger Blitz|r nutzen eine Fähigkeit ähnlich wie Donnerknall, die dreifachen Nahkampfschaden in einem einzigen Treffer verursacht|r.
     .complete 92550,2 --4/4 Living Lightning slain
     .mob Living Lightning::251662
 step
-    >>Tötet |cRXP_ENEMY_Al'Aketh Stormcallers::252068|r. Plündert sie für |T133647:0|t[|cRXP_LOOT_Stolen Shen'dar Vorräte|r].
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Stormcallers|r wirkt|r |T136014:0|t[Blitzschlagwolke]. |cRXP_WARN_Bewegt euch aus der Wolke, ohne nahe Feinde anzulocken|r.
-    >>|TInterface/cursor/crosshair/interact.blp:16|tKlickt |cRXP_PICK_Versorgungsschätze|r.
+    >>Tötet |cRXP_ENEMY_Sturmrufer der Al'Aketh::252068|r. Plündert sie für die |T133647:0|t[|cRXP_LOOT_Gestohlenen Vorräte der Shen'dar|r].
+    *|cRXP_WARN_|cRXP_ENEMY_Sturmrufer der Al'Aketh|r wirken|r |T136014:0|t[Blitzschlagwolke]. |cRXP_WARN_Bewegt euch aus der Wolke, ohne naheliegende Gegner anzulocken|r.
+    >>|TInterface/cursor/crosshair/interact.blp:16|tKlickt auf die |cRXP_PICK_Vorratskisten|r.
     .complete 92550,1 --6/6 Al'Aketh Stormcaller slain
     .complete 92551,1 --10/10 Stolen Shen'dar Supplies
     .mob +Al'Aketh Stormcaller::252068
 step
     #label LivingLightningA
-    >>Tötet |cRXP_ENEMY_Living Blitzschlag::251662|r.
-    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Living Blitzschlag|r nutzen eine Fähigkeit ähnlich wie Donnerknall, die dreifachen Nahkampfschaden in einem einzigen Treffer verursacht|r.
+    >>Tötet |cRXP_ENEMY_Lebendiger Blitz::251662|r.
+    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Lebendiger Blitz|r nutzen eine Fähigkeit ähnlich wie Donnerknall, die dreifachen Nahkampfschaden in einem einzigen Treffer verursacht|r.
     .complete 92550,2 --4/4 Living Lightning slain
     .mob Living Lightning::251662
-step
+step << Alliance
     .isOnQuest 93926 --The Western Watch
     .isQuestNotComplete 93926 --The Western Watch
     #completewith next
-    .subzone 17674 >>Sterbt am genauen Ort, der durch den Pfeil angezeigt wird, und respawnt dann auf dem Friedhof.
+    .subzone 17674 >>Sterbt am genauen Ort, der durch den Pfeil angezeigt wird, und belebt euch dann beim Friedhof wieder.
     .skipgossipid 136768
     .skipgossipid 96031
     .skipgossipid 98031
@@ -2216,9 +2217,9 @@ step << Horde
     .cooldown spell,1259686,>0,1 -- Skysight
     -- .aura 1270893,1800 --Charged
     .goto 2521,48.497,55.827
-    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_neben einer Elementaren Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
-    *|cRXP_WARN_Ihr könnt durch Gegner rennen, um den Buff zu bekommen, da wir in Kürze Deathskip machen. Zu früh zu sterben, bevor ihr ihn bekommt, ist nur leicht suboptimal|r.
+    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    *|cRXP_WARN_Ihr könnt durch Gegner rennen, um den Buff zu bekommen, da wir in Kürze deathskippen. Zu sterben, bevor ihr ihn bekommt, ist nur leicht suboptimal|r.
 step << Alliance
     .isOnQuest 93926 --The Western Watch
     .isQuestNotComplete 93926 --The Western Watch
@@ -2226,9 +2227,9 @@ step << Alliance
     .aura 1259691,1200 --Attuned
     .goto 2521/2991,1571.300,2805.200,30,0
     .goto 2521/2991,1543.500,2787.400
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
-    *|cRXP_WARN_Ihr könnt durch Gegner rennen, um den Buff zu bekommen, da wir in Kürze Deathskip machen. Zu früh zu sterben, bevor ihr ihn bekommt, ist nur leicht suboptimal|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    *|cRXP_WARN_Ihr könnt durch Gegner rennen, um den Buff zu bekommen, da wir in Kürze deathskippen. Zu sterben, bevor ihr ihn bekommt, ist nur leicht suboptimal|r.
     .usespell 1259705
 step
     .isOnQuest 93926 --The Western Watch
@@ -2236,7 +2237,7 @@ step
     #loop
     .goto 2521/2991,1552.300,2838.300,10,0
     .goto 2521/2991,1586.100,2809.100,10,0
-    .subzone 17674 >>Sterbt am genauen Ort, der durch den Pfeil angezeigt wird, und respawnt dann auf dem Friedhof.
+    .subzone 17674 >>Sterbt am genauen Ort, der durch den Pfeil angezeigt wird, und belebt euch dann beim Friedhof wieder.
     .skipgossipid 136768
     .skipgossipid 96031
     .skipgossipid 98031
@@ -2248,39 +2249,39 @@ step
     .showwhiledead
     .goto 2521/2991,1993.600,2589.900
     .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Geistheiler::6491|r.
-    *|cRXP_WARN_Beim Respawn könntet ihr von|r Prideclaws::251245|cRXP_ENEMY_ angegriffen werden|r.
+    *|cRXP_WARN_Beim Respawn könntet ihr von|r Rudelkrallen::251245|cRXP_ENEMY_ angegriffen werden|r.
     .skipgossipid 96031
     .skipgossipid 98031
     .target Spirit Healer::6491
 step
     #optional
     #completewith Bloody Note
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r].
-    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Strider Fleisch und 3 Klein Eggs per Post zu schicken|r.
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r].
+    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Schreiterfleisch und 3 Kleinen Eier per Post zu schicken|r.
     .complete 92553,2 --8/8 Strider Meat
     .complete 92553,1 --3/3 Small Egg
     .mob +Galestrider::251661
 step
     #optional
     #completewith Bloody Note
-    >>Tötet |cRXP_ENEMY_Prideclaws::251245|r. Plündert sie für |T237416:0|t[|cRXP_LOOT_Prideclaw Pelts|r].
+    >>Tötet |cRXP_ENEMY_Rudelkrallen::251245|r. Plündert sie für die |T237416:0|t[|cRXP_LOOT_Prachtkrallenpelze|r].
     .complete 92515,1 --10/10 Prideclaw Pelt
     .mob Prideclaw::251245
 step
     .goto 2521,42.32,62.03
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Peacekeeper Vaaniel::252155|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Friedensbewahrer Vaaniel::252155|r.
     .complete 93926,1 --1/1 Check in on the Western Watchtower in the Shen'dar Highlands
     .target Peacekeeper Vaaniel::252155
 step
     .goto 2521,42.33,62.01
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Peacekeeper Vaaniel::252155|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Friedensbewahrer Vaaniel::252155|r
     .turnin 93926 >>Gebt die Quest Die Westwacht ab
-    .accept 93927 >>Akzeptiert die Quest A Lahmy Request
+    .accept 93927 >>Akzeptiert die Quest Eine letzte Bitte
     .target Peacekeeper Vaaniel::252155
 step
     #label Bloody Note
     .goto 2521,42.38,62.07
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Blutiger Hinweis|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Blutige Notiz|r.
     *|cRXP_WARN_Haltet einen Inventarplatz frei|r.
     .complete 93927,1 --1/1 Collect and read the note
 step
@@ -2291,12 +2292,12 @@ step
 step
     .goto 2521,41.12,64.09
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Raani Windgazer|r\n |cRXP_WARN_aus der Ferne|r.
-    *|cRXP_WARN_Behaltet einen Taschenplatz frei|r.
+    *|cRXP_WARN_Haltet einen Inventarplatz frei|r.
     .complete 93927,3 --1/1 Raani's Favorite Feather
 step
     #label Skypriest Aanders
     .goto 2521,41.08,64.39
-    >>Erklimmt die Wendeltreppe, dann tötet |cRXP_ENEMY_Skypriest Aanders::256966|r |cRXP_WARN_oben auf dem Turm|r.
+    >>Geht die Wendeltreppe hinauf, dann tötet |cRXP_ENEMY_Himmelspriester Aanders::256966|r |cRXP_WARN_oben auf dem Turm|r.
     .complete 93927,2 --1/1 Skypriest Aanders slain
     .mob Skypriest Aanders::256966
 step
@@ -2312,26 +2313,26 @@ step
     .cooldown spell,1259416,>0,1 -- Walk on Air
     .goto 2521/2991,1973.600,2682.800,20,0
     .goto 2521/2991,1987.800,2722.400
-    .cast 1259416 >>|cRXP_WARN_Benutzt nicht|r |T132845:0|t[Luftwandeln] |cRXP_WARN_während ihr auf dem Turm lauft oder springt. Speichert es auf, bis ihr den Berg erreicht|r.
+    .cast 1259416 >>|cRXP_WARN_Benutzt nicht|r |T132845:0|t[Luftwandeln] |cRXP_WARN_während ihr lauft oder vom Turm springt. Bewahrt es auf, bis ihr den Berg erreicht|r.
     .usespell 1259416
 step
     #requires RiverJump
     #completewith HippoDown
-    >>Tötet |cRXP_ENEMY_Prideclaws::251245|r. Plündert sie für |T237416:0|t[|cRXP_LOOT_Prideclaw Pelts|r].
+    >>Tötet |cRXP_ENEMY_Rudelkrallen::251245|r. Plündert sie für die |T237416:0|t[|cRXP_LOOT_Prachtkrallenpelze|r].
     .complete 92515,1 --10/10 Prideclaw Pelt
     .mob Prideclaw::251245
 step
     #requires RiverJump
     #completewith HippoDown
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r].
-    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Strider Fleisch und 3 Klein Eggs per Post zu schicken|r.
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r].
+    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Schreiterfleisch und 3 Kleinen Eier per Post zu schicken|r.
     .complete 92553,2 --8/8 Strider Meat
     .complete 92553,1 --3/3 Small Egg
     .mob +Galestrider::251661
 step
     #requires RiverJump
     #completewith Hyslain
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Hippogryph Downs|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Hippogryphendaunen|r.
     .complete 93951,1 --|8/8 Hippogryph Down
 step
     #requires RiverJump
@@ -2344,9 +2345,9 @@ step
     .goto 2521/2991,2247.400,2828.700,40,0
     .goto 2521/2991,2192.200,2766.600,40,0
     .goto 2521/2991,2139.800,2794.900,40,0
-    >>Tötet |cRXP_ENEMY_Hippogryph Youths::251291|r.
-    *|cRXP_WARN_Plündert sie für wertvollen Vendorabfall um Waffenupgrades und Klassentraining zahlen zu können|r.
-    *|cRXP_WARN_Hippogryphs are extremely fast. Tut nicht rely on outrunning them if things get dangerous|r.
+    >>Tötet |cRXP_ENEMY_Junger Hippogryph::251291|r.
+    *|cRXP_WARN_Plündert sie für wertvollen Müll (graue Items), um Waffenupgrades und Klassenfähigkeiten kaufen zu können|r.
+    *|cRXP_WARN_Hippogryphen sind extrem schnell. Setzt nicht auf das Wegrennen, wenn es gefährlich wird|r.
     .complete 92516,1 --|8/8 Hippogryph Youth slain
     .mob +Hippogryph Youth::251291
 step
@@ -2363,24 +2364,24 @@ step
     +1
 step
     #completewith next
-    >>Tötet |cRXP_ENEMY_Hippogryph Protectors::251284|r und |cRXP_ENEMY_Hippogryph Matriarch::251261|r.
-    *|cRXP_WARN_Plündert sie für wertvollen Vendorabfall um Waffenupgrades und Klassentraining zahlen zu können|r.
-    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Matriarch::251261|r|r
-    *|cRXP_WARN_Hippogryphs are extremely fast. Tut nicht rely on outrunning them if things get dangerous|r.
+    >>Tötet |cRXP_ENEMY_Hippogryphenbeschützer::251284|r und die |cRXP_ENEMY_Hippogryphenmatriarchin::251261|r.
+    *|cRXP_WARN_Plündert sie für wertvollen Müll (graue Items), um Waffenupgrades und Klassenfähigkeiten kaufen zu können|r.
+    *|cRXP_WARN_Priorisiert die |cRXP_ENEMY_Matriarchin::251261|r|r
+    *|cRXP_WARN_Hippogryphen sind extrem schnell. Setzt nicht auf das Wegrennen, wenn es gefährlich wird|r.
     .complete 92516,2 --|6/6 Hippogryph Protector slain
     .mob +Hippogryph Protector::251284
     .complete 92516,3 --|1/1 Hippogryph Matriarch slain
     .mob +Hippogryph Matriarch::251261
 step
     #label HippoDown
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Hippogryph Downs|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Hippogryphendaunen|r.
     .complete 93951,1 --|8/8 Hippogryph Down
 step
     #label MatriProtec
-    >>Tötet |cRXP_ENEMY_Hippogryph Protectors::251284|r und |cRXP_ENEMY_Hippogryph Matriarch::251261|r.
-    *|cRXP_WARN_Plündert sie für wertvollen Vendorabfall um Waffenupgrades und Klassentraining zahlen zu können|r.
-    *|cRXP_WARN_Priorisiert |cRXP_ENEMY_Matriarch::251261|r|r
-    *|cRXP_WARN_Hippogryphs are extremely fast. Tut nicht rely on outrunning them if things get dangerous|r.
+    >>Tötet |cRXP_ENEMY_Hippogryphenbeschützer::251284|r und die |cRXP_ENEMY_Hippogryphenmatriarchin::251261|r.
+    *|cRXP_WARN_Plündert sie für wertvollen Müll (graue Items), um Waffenupgrades und Klassenfähigkeiten kaufen zu können|r.
+    *|cRXP_WARN_Priorisiert die |cRXP_ENEMY_Matriarchin::251261|r|r
+    *|cRXP_WARN_Hippogryphen sind extrem schnell. Setzt nicht auf das Wegrennen, wenn es gefährlich wird|r.
     .complete 92516,2 --|6/6 Hippogryph Protector slain
     .mob +Hippogryph Protector::251284
     .complete 92516,3 --|1/1 Hippogryph Matriarch slain
@@ -2389,7 +2390,7 @@ step
 step << Alliance
     #optional
     #completewith next
-    >>Tötet |cRXP_ENEMY_Windshaper Novice Seers::257532|r.
+    >>Tötet |cRXP_ENEMY_Sehernovizen der Windformer::257532|r.
     .usespell 1259705
     .complete 94413,1 --6/6 Windshaper Novice Seer defeated
     .mob Windshaper Novice Seer::257532
@@ -2399,43 +2400,43 @@ step << Alliance
     .cooldown spell,1259705,>0,1 -- Read Ley Line
     .aura 1259691,300 --Attuned
     .goto 2521,39,47.37
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705
 step << Alliance
     #loop
     .goto 2521/2991,2069.300,3148.300,30,0
     .goto 2521/2991,2014.700,3206.600,40,0
     .goto 2521/2991,2137.300,3225.600,60,0
-    >>Tötet |cRXP_ENEMY_Windshaper Novice Seers::257532|r.
+    >>Tötet |cRXP_ENEMY_Sehernovizen der Windformer::257532|r.
     .usespell 1259705
     .complete 94413,1 --6/6 Windshaper Novice Seer defeated
     .mob Windshaper Novice Seer::257532
 step
     #completewith Turn in The Adventurer
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r].
-    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Strider Fleisch und 3 Klein Eggs per Post zu schicken|r.
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r].
+    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Schreiterfleisch und 3 Kleinen Eier per Post zu schicken|r.
     .complete 92553,2 --8/8 Strider Meat
     .complete 92553,1 --3/3 Small Egg
     .mob +Galestrider::251661
 step
     #completewith Turn in The Adventurer
-    >>Tötet |cRXP_ENEMY_Prideclaws::251245|r. Plündert sie für |T237416:0|t[|cRXP_LOOT_Prideclaw Pelts|r].
+    >>Tötet |cRXP_ENEMY_Rudelkrallen::251245|r. Plündert sie für die |T237416:0|t[|cRXP_LOOT_Prachtkrallenpelze|r].
     .complete 92515,1 --10/10 Prideclaw Pelt
     .mob Prideclaw::251245
 step
     #label Turn in The Adventurer
     .goto 2521,41.67,44.79
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r.
-    .turnin 96638 >>Gebt die Quest The Adventurer ab.
+    .turnin 96638 >>Gebt die Quest Der Abenteurer ab
     .target Raan Wildwind::263664
-    .accept 96101 >>Akzeptiert die Quest Die weite Wildnis.
+    .accept 96101 >>Akzeptiert die Quest Die große weite Welt
 step
     .goto 2521,41.67,44.79
-    >>Klickt das Makro in der 'Aktive Gegenstände'-Leiste zum Sitzen.
+    >>Klickt das Makro im Aktive-Gegenstände-Fenster zum Sitzen.
     .complete 96101,1 --1/1 Use the /sit emote near the campfire
     .macro Sit,134400 >>Sitzen
-    .timer 59,Zeit until completion 1
+    .timer 59,Zeit bis Abschluss 1
 step << Alliance
     .aura -1289723
     .train 3273,3 -- First Aid Trained
@@ -2443,10 +2444,10 @@ step << Alliance
     .train 2550,3 -- Cooking Trained
     .itemcount 2672,1 --Stringy Wolf Meat
     >>|cRXP_WARN_Bewegt euch nicht und springt nicht, bis die Quest abgeschlossen ist|r.
-    *|cRXP_WARN_Benutzt die Makros im "Aktiv Gegenstände Frame" zum Herstellen|r |T133685:0|t[Linen Bandages] und |T133974:0|t[Verkohltes Wolfsfleisch] für spätere Quests.
-    *Ihr könnt handwerken und neu buffen, ohne Questfortschritt zu verlieren. Esst hier Bufffood, um 5% mehr Erfahrung von Kills zu erhalten. Räumt währenddessen eure Taschen auf.
+    *|cRXP_WARN_Benutzt die Makros im "Aktive-Gegenstände-Fenster", um|r |T133685:0|t[Leinenverbände] und |T133974:0|t[Verkohltes Wolfsfleisch] für spätere Quests herzustellen.
+    *Ihr könnt hier herstellen und euch erneut buffen, ohne dass ihr Questfortschritt verliert. Esst hier Buff-Food, um 5% mehr Erfahrung durch Kills zu erhalten. Räumt eure Taschen auf, während ihr herstellt oder esst.
     .complete 96101,2 --Gain the Boosted Rest buff
-    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal drücken|r.
+    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
     .macro First Aid,135966 >>Erste Hilfe
     .macro Cooking,133971 >>Kochkunst
 step
@@ -2454,29 +2455,29 @@ step
     .train 3273,3 -- First Aid Trained
     .itemcount 2589,20 -- Linen Cloth
     >>|cRXP_WARN_Bewegt euch nicht und springt nicht, bis die Quest abgeschlossen ist|r.
-    *|cRXP_WARN_Drückt das Makro im "Aktiv Gegenstände Frame" zum Herstellen|r |T133685:0|t[Linen Bandages] für eine spätere Quest.
-    *Ihr könnt handwerken und neu buffen, ohne Questfortschritt zu verlieren. Esst hier Bufffood, um 5% mehr Erfahrung von Kills zu erhalten. Räumt währenddessen eure Taschen auf.
+    *|cRXP_WARN_Drückt das Makro im "Aktive-Gegenstände-Fenster", um|r |T133685:0|t[Leinenverbände] für eine spätere Quest herzustellen.
+    *Ihr könnt hier herstellen und euch erneut buffen, ohne dass ihr Questfortschritt verliert. Esst hier Buff-Food, um 5% mehr Erfahrung durch Kills zu erhalten. Räumt eure Taschen auf, während ihr herstellt oder esst.
     .complete 96101,2 --Gain the Boosted Rest buff
-    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal drücken|r.
+    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
     .macro First Aid,135966 >>Erste Hilfe
 step << Alliance
     .aura -1289723
     .train 2550,3 -- Cooking Trained
     .itemcount 2672,1 --Stringy Wolf Meat
     >>|cRXP_WARN_Bewegt euch nicht und springt nicht, bis die Quest abgeschlossen ist|r.
-    *|cRXP_WARN_Drückt das Makro im "Aktiv Gegenstände Frame" zum Herstellen|r |T133974:0|t[Verkohltes Wolfsfleisch] für eine spätere Quest|r
-    *Ihr könnt handwerken und neu buffen, ohne Questfortschritt zu verlieren. Esst hier Bufffood, um 5% mehr Erfahrung von Kills zu erhalten. Räumt währenddessen eure Taschen auf.
+    *|cRXP_WARN_Drückt das Makro im "Aktive-Gegenstände-Fenster", um|r |T133974:0|t[Verkohltes Wolfsfleisch] für eine spätere Quest herzustellen|r
+    *Ihr könnt hier herstellen und euch erneut buffen, ohne dass ihr Questfortschritt verliert. Esst hier Buff-Food, um 5% mehr Erfahrung durch Kills zu erhalten. Räumt eure Taschen auf, während ihr herstellt oder esst.
     .complete 96101,2 --Gain the Boosted Rest buff
-    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal drücken|r.
+    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
     .macro Cooking,133971 >>Kochkunst
 step
     .aura -1289723
     >>|cRXP_WARN_Bewegt euch nicht und springt nicht, bis die Quest abgeschlossen ist|r.
-    *Ihr könnt handwerken und neu buffen, ohne Questfortschritt zu verlieren. Esst hier Bufffood, um 5% mehr Erfahrung von Kills zu erhalten. Räumt währenddessen eure Taschen auf.
+    *Ihr könnt hier herstellen und euch erneut buffen, ohne dass ihr Questfortschritt verliert. Esst hier Buff-Food, um 5% mehr Erfahrung durch Kills zu erhalten. Räumt eure Taschen auf, während ihr herstellt oder esst.
     .complete 96101,2 --Gain the Boosted Rest buff
 step
     .aura 1289723
-    >>Der Prozess wurde abgebrochen. Benutzt das SIT-Makro erneut, um es neu zu starten.
+    >>Der Prozess wurde abgebrochen. Benutzt das SITZ-Makro erneut, um es neu zu starten.
     *|cRXP_WARN_Bewegt euch nicht und springt nicht, bis die Quest abgeschlossen ist|r.
     .complete 96101,2 --Gain the Boosted Rest buff
     -- .timer 59,Time until completion 2
@@ -2487,38 +2488,38 @@ step << Alliance
     .train 2550,3 -- Cooking Trained
     .itemcount 2672,1 --Stringy Wolf Meat
     >>|cRXP_WARN_Bewegt euch nicht und springt nicht, bis die Quest abgeschlossen ist|r.
-    *|cRXP_WARN_Benutzt die Makros in der 'Aktive Gegenstände-Leiste' um Folgendes herzustellen:|r |T133685:0|t[Linen Bandages] und |T133974:0|t[Verkohltes Wolfsfleisch] für spätere Quests.
-    *Ihr könnt handwerken und neu buffen, ohne Questfortschritt zu verlieren. Esst hier Bufffood, um 5% mehr Erfahrung von Kills zu erhalten. Räumt währenddessen eure Taschen auf.
+    *|cRXP_WARN_Benutzt die Makros im "Aktive-Gegenstände-Fenster", um|r |T133685:0|t[Leinenverbände] und |T133974:0|t[Verkohltes Wolfsfleisch] für spätere Quests herzustellen.
+    *Ihr könnt hier herstellen und euch erneut buffen, ohne dass ihr Questfortschritt verliert. Esst hier Buff-Food, um 5% mehr Erfahrung durch Kills zu erhalten. Räumt eure Taschen auf, während ihr herstellt oder esst.
     .complete 96101,2 --Gain the Boosted Rest buff
-    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal drücken|r.
+    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
     .macro First Aid,135966 >>Erste Hilfe
     .macro Cooking,133971 >>Kochkunst
 step
     .train 3273,3 -- First Aid Trained
     .itemcount 2589,20 -- Linen Cloth
     >>|cRXP_WARN_Bewegt euch nicht und springt nicht, bis die Quest abgeschlossen ist|r.
-    *|cRXP_WARN_Drückt das Makro im "Aktiv Gegenstände Frame" zum Herstellen|r |T133685:0|t[Linen Bandages] für eine spätere Quest.
-    *Ihr könnt handwerken und neu buffen, ohne Questfortschritt zu verlieren. Esst hier Bufffood, um 5% mehr Erfahrung von Kills zu erhalten. Räumt währenddessen eure Taschen auf.
+    *|cRXP_WARN_Drückt das Makro im "Aktive-Gegenstände-Fenster", um|r |T133685:0|t[Leinenverbände] für eine spätere Quest herzustellen.
+    *Ihr könnt hier herstellen und euch erneut buffen, ohne dass ihr Questfortschritt verliert. Esst hier Buff-Food, um 5% mehr Erfahrung durch Kills zu erhalten. Räumt eure Taschen auf, während ihr herstellt oder esst.
     .complete 96101,2 --Gain the Boosted Rest buff
-    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal drücken|r.
+    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
     .macro First Aid,135966 >>Erste Hilfe
 step << Alliance
     .train 2550,3 -- Cooking Trained
     .itemcount 2672,1 --Stringy Wolf Meat
     >>|cRXP_WARN_Bewegt euch nicht und springt nicht, bis die Quest abgeschlossen ist|r.
-    *|cRXP_WARN_Drückt das Makro im "Aktiv Gegenstände Frame" zum Herstellen|r |T133974:0|t[Verkohltes Wolfsfleisch] für eine spätere Quest|r
-    *Ihr könnt handwerken und neu buffen, ohne Questfortschritt zu verlieren. Esst hier Bufffood, um 5% mehr Erfahrung von Kills zu erhalten. Räumt währenddessen eure Taschen auf.
+    *|cRXP_WARN_Drückt das Makro im "Aktive-Gegenstände-Fenster", um|r |T133974:0|t[Verkohltes Wolfsfleisch] für eine spätere Quest herzustellen|r
+    *Ihr könnt hier herstellen und euch erneut buffen, ohne dass ihr Questfortschritt verliert. Esst hier Buff-Food, um 5% mehr Erfahrung durch Kills zu erhalten. Räumt eure Taschen auf, während ihr herstellt oder esst.
     .complete 96101,2 --Gain the Boosted Rest buff
     *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
     .macro Cooking,133971 >>Kochkunst
 step
     >>|cRXP_WARN_Bewegt euch nicht und springt nicht, bis die Quest abgeschlossen ist|r.
-    *Ihr könnt handwerken und neu buffen, ohne Questfortschritt zu verlieren. Esst hier Bufffood, um 5% mehr Erfahrung von Kills zu erhalten. Räumt währenddessen eure Taschen auf.
+    *Ihr könnt hier herstellen und euch erneut buffen, ohne dass ihr Questfortschritt verliert. Esst hier Buff-Food, um 5% mehr Erfahrung durch Kills zu erhalten. Räumt eure Taschen auf, während ihr herstellt oder esst.
     .complete 96101,2 --Gain the Boosted Rest buff
 step
     .goto 2521,41.67,44.79
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r.
-    .turnin 96101 >>Gebt die Quest Die weite Wildnis ab
+    .turnin 96101 >>Gebt die Quest Die große weite Welt ab
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -2527,7 +2528,7 @@ step
     .train 1230161,1 --Lodestone
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 97970 >>Akzeptiert die Quest Lager aufschlagen 101: Bergbau
+    .accept 97970 >>Akzeptiert Grundlagen des Zeltens: Bergbau
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -2536,13 +2537,13 @@ step
     .train 1229517,1 --Camp Chair
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 97971 >>Akzeptiert die Quest Lager aufschlagen 101: Kürschnerei
+    .accept 97971 >>Akzeptiert Grundlagen des Zeltens: Kürschnerei
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 96646 >>Akzeptiert die Quest Lager aufschlagen 101: Kochkunst
+    .accept 96646 >>Akzeptiert die QuestGrundlagen des Zeltens: Kochkunst
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -2551,7 +2552,7 @@ step
     .train 1229705,1 --Incense Candle
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 97968 >>Akzeptiert die Quest Lager aufschlagen 101: Kräuterkunde
+    .accept 97968 >>Akzeptiert Grundlagen des Zeltens : Kräuterkunde
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -2560,7 +2561,7 @@ step
     .train 1230117,1 --First Aid Kit
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 97965 >>Akzeptiert die Quest Lager aufschlagen 101: Erste Hilfe
+    .accept 97965 >>Akzeptiert Grundlagen des Zeltens: Erste Hilfe
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -2568,7 +2569,7 @@ step
     .train 1229745,1 --Fish Bowl
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 97967 >>Akzeptiert die Quest Lager aufschlagen 101: Angeln
+    .accept 97967 >>Akzeptiert Grundlagen des Zeltens: Angeln
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -2576,7 +2577,7 @@ step
     .train 1230564,1 --Mana Well
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 97963 >>Akzeptiert die Quest Lager aufschlagen 101: Alchemie
+    .accept 97963 >>Akzeptiert die Quest Grundlagen des Zeltens: Alchimie
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -2584,7 +2585,7 @@ step
     .train 1230171,1 --Sharpening Wheel
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 97964 >>Akzeptiert die Quest Lager aufschlagen 101: Schmiedekunst
+    .accept 97964 >>Akzeptiert die Quest Grundlagen des Zeltens: Schmiedekunst
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -2593,7 +2594,7 @@ step
     .train 1229504,1 --Faction Banner << Horde
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 97973 >>Akzeptiert die Quest Lager aufschlagen 101: Schneiderei
+    .accept 97973 >>Akzeptiert die Quest Grundlagen des Zeltens: Schneiderei
     .target Raan Wildwind::263664
 step
     .subzoneskip 16624,1 -- Shen'dar Village
@@ -2601,7 +2602,7 @@ step
     .train 1230643,1 --Enchanted Lute
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 98286 >>Akzeptiert die Quest Lager aufschlagen 101: Verzauberkunst
+    .accept 98286 >>Akzeptiert die Quest Grundlagen des Zeltens: Verzauberkunst
     .target Raan Wildwind::263664
 step
     .train 2108,3 -- Leatherworking Trained
@@ -2609,16 +2610,16 @@ step
     .train 1229432,1 --Camp Tent
     .goto 2521,41.658,44.784
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Raan Wildwind::263664|r
-    .accept 97969 >>Akzeptiert die Quest Lager aufschlagen 101: Lederverarbeitung
+    .accept 97969 >>Akzeptiert die Quest Grundlagen des Zeltens: Lederverarbeitung
     .target Raan Wildwind::263664
 step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .train 3273,3 -- First Aid Trained
     .skill firstaid,<3,1 --First Aid skill 10 or higher
     .goto 2521,43.08,46.31
-    >>Drückt das Makro im "Aktiv Gegenstände Frame", um |T133685:0|t[Linen Bandages] herzustellen.
+    >>Drückt das Makro im "Aktive-Gegenstände-Fenster", um |T133685:0|t[Leinenverbände] herzustellen.
     *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr nicht genug Leinenstoff übrig habt|r.
-    .complete 97965,1 >>Fertig Lager aufschlagen 101: Erste Hilfe
+    .complete 97965,1 >>Schließt Grundlagen des Zeltens: Erste Hilfe ab
     *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
     .macro First Aid,135966 >>Erste Hilfe
 step
@@ -2632,19 +2633,19 @@ step
     +1
 step
     #completewith next
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r].
-    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Strider Fleisch und 3 Klein Eggs per Post zu schicken|r.
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r].
+    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Schreiterfleisch und 3 Kleinen Eier per Post zu schicken|r.
     .complete 92553,2 --8/8 Strider Meat
     .complete 92553,1 --3/3 Small Egg
     .mob +Galestrider::251661
 step
-    >>Tötet |cRXP_ENEMY_Prideclaws::251245|r. Plündert sie für |T237416:0|t[|cRXP_LOOT_Prideclaw Pelts|r].
+    >>Tötet |cRXP_ENEMY_Rudelkrallen::251245|r. Plündert sie für die |T237416:0|t[|cRXP_LOOT_Prachtkrallenpelze|r].
     .complete 92515,1 --10/10 Prideclaw Pelt
     .mob Prideclaw::251245
 step
     #label FinishFood
-    >>Tötet |cRXP_ENEMY_Galestriders::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Strider Fleisch|r] und |T132832:0|t[|cRXP_LOOT_Small Eggs|r].
-    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Strider Fleisch und 3 Klein Eggs per Post zu schicken|r.
+    >>Tötet |cRXP_ENEMY_Windschreiter::251661|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Schreiterfleisch|r] und |T132832:0|t[|cRXP_LOOT_Kleine Eier|r].
+    *|cRXP_WARN_Überspringt diesen Schritt, wenn ihr plant, euch selbst alle 8 Schreiterfleisch und 3 Kleinen Eier per Post zu schicken|r.
     .complete 92553,2 --8/8 Strider Meat
     .complete 92553,1 --3/3 Small Egg
     .mob +Galestrider::251661
@@ -2654,7 +2655,7 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .goto 2521,43.08,46.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naleeia Tattermend::257018|r |cRXP_WARN_im Inneren des Turms|r.
-    .turnin 97965 >>Gebt die Quest Lager aufschlagen 101: Erste Hilfe ab
+    .turnin 97965 >>Gebt die Quest Grundlagen des Zeltens: Erste Hilfe ab
     .target Naleeia Tattermend::257018
 step
     .train 7620,3 -- Fishing Trained
@@ -2662,7 +2663,7 @@ step
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,45.03,48.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Fenn Fairweather::251992|r
-    .turnin 97967 >>Gebt die Quest Lager aufschlagen 101: Angeln ab
+    .turnin 97967 >>Gebt die Quest Grundlagen des Zeltens: Angeln ab
     .target Fenn Fairweather::251992
 step << Horde Shaman
     .money <0.10
@@ -2677,16 +2678,16 @@ step
     .isQuestComplete 92516 --Hippogryph Harassment
     .goto 2521,43.0,43.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Halassa Fernbreeze::257021|r.
-    .turnin 97968 >>Gebt die Quest Lager aufschlagen 101: Kräuterkunde ab
+    .turnin 97968 >>Gebt die Quest Grundlagen des Zeltens: Kräuterkunde ab
     .target Halassa Fernbreeze::257021
 step << Rogue
     .money <0.04
     .xp <8,1
     .goto 2521,43.15,43.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Miriaan Mistblade::254087|r
-    *|cRXP_WARN_Tut dies nicht use|r |T132845:0|t[Gehen on Luft] |cRXP_WARN_during this step|r.
-    .train 5277 >>Erlernen |T136205:0|t[Entrinnen]
-    .train 6760 >>Erlernen |T132292:0|t[Ausweiden (Rang 2)]
+    *|cRXP_WARN_Benutzt nicht |r |T132845:0|t[Luftwandeln] |cRXP_WARN_während dieses Schritts|r.
+    .train 5277 >>Erlernt |T136205:0|t[Entrinnen]
+    .train 6760 >>Erlernt |T132292:0|t[Ausweiden (Rang 2)]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 step
@@ -2695,7 +2696,7 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .goto 2521,43.25,43.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Nasalanna Windsinger::257020|r
-    .turnin 98286 >>Gebt die Quest Lager aufschlagen 101: Verzauberkunst ab
+    .turnin 98286 >>Gebt die Quest Grundlagen des Zeltens: Verzauberkunst ab
     .target Nasalanna Windsinger::257020
 step
     .train 8613,3 -- Skinning Trained
@@ -2703,16 +2704,16 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .goto 2521,43.3,43.37
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mendalass Tattermend::257024|r
-    .turnin 97971 >>Gebt die Quest Lager aufschlagen 101: Kürschnerei ab
+    .turnin 97971 >>Gebt die Quest Grundlagen des Zeltens: Kürschnerei ab
     .target Mendalass Tattermend::257024
 step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .isQuestComplete 92553 -- Restocking the Larders
     .goto 2521,43.851,43.848
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r und buy 5 |T134059:0|t[Milde Gewürze]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r und kauft 5 |T134059:0|t[Milde Gewürze].
     .vendor 251905 >>Verkauft Müll
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .collect 2678,5 -- Mild Spices
     .skipgossipid 137550
@@ -2722,7 +2723,7 @@ step
     .isQuestComplete 92553 -- Restocking the Larders
     .goto 2521,43.851,43.848
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r
-    .turnin 92553 >>Gebt die Quest Vorräte auffüllen ab
+    .turnin 92553 >>Gebt die Quest Die Vorratskammern auffüllen ab
     .target Zerril Softbreeze::251905
 step
     .train 2550,3 -- Cooking Trained
@@ -2730,17 +2731,18 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .goto 2521,43.851,43.848
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zerril Softbreeze::251905|r
-    .turnin 96646 >>Gebt die Quest Lager aufschlagen 101: Kochkunst ab
+    .turnin 96646 >>Gebt die Quest Grundlagen des Zeltens: Kochkunst ab
     .target Zerril Softbreeze::251905
 step
     .isQuestTurnedIn 92553 -- Restocking the Larders
     .isQuestComplete 92516 -- Hippogryph Harassment
     .train 2550,3 -- Cooking Trained
     .itemcount 6889,1 -- Small Egg
+    .itemcount 2678,1 -- Mild Spices
     .goto 2521,43.86,43.85
     +Benutzt das |T132834:0|t[Kräutergebackenes Ei]-Makro unten, um so viele wie möglich herzustellen.
-    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst verstärkte Speisen gesendet habt|r.
-    *|cRXP_WARN_Die meisten Buff-Speisen gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Haltet beim Leveln eine hohe Uptime auf diesen Buff|r.
+    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst Buff-Food gesendet habt|r.
+    *|cRXP_WARN_Die meisten Buff-Foods gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Erhaltet diesen Buff beim Leveln möglichst aufrecht|r.
     *|cRXP_BUY_Kauft 5-20|r |T134059:0|t[Milde Gewürze] |cRXP_BUY_von|r |cRXP_FRIENDLY_Zerril Softbreeze|r |cRXP_WARN_falls ihr das nicht bereits getan habt|r.
     .skipgossipid 137550 --I would like to buy from you.
     *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
@@ -2752,27 +2754,29 @@ step
     .train 2550,3 -- Cooking Trained
     .itemcount 6888,<1 -- Herb Baked Egg
     .itemcount 6889,1 -- Small Egg
+    .itemcount 2678,1 -- Mild Spices
     .goto 2521,43.86,43.85
-    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um 1 Stück für den Erfahrungsbuff herzustellen.
-    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst verstärkte Speisen gesendet habt|r.
-    *|cRXP_WARN_Die meisten Buff-Speisen gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Haltet beim Leveln eine hohe Uptime auf diesen Buff|r.
+    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um 1 für den Erfahrungsbuff herzustellen.
+    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst Buff-Food gesendet habt|r.
+    *|cRXP_WARN_Die meisten Buff-Foods gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Erhaltet diesen Buff beim Leveln möglichst aufrecht|r.
     *|cRXP_BUY_Kauft 5-20|r |T134059:0|t[Milde Gewürze] |cRXP_BUY_von|r |cRXP_FRIENDLY_Zerril Softbreeze|r |cRXP_WARN_falls ihr das nicht bereits getan habt|r.
     .skipgossipid 137550 --I would like to buy from you.
-    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal drücken|r.
+    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
     .macro Herb Baked Egg,132834 >>Kräutergebackenes Ei
 step
     .isOnQuest 92553 -- Restocking the Larders
     .isQuestComplete 92516 -- Hippogryph Harassment
     .train 2550,3 -- Cooking Trained
     .itemcount 6889,>3 -- Small Egg
+    .itemcount 2678,1 -- Mild Spices
     .goto 2521,43.86,43.85
-    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um jedes Kleine Ei außer den 3 für Vorräte auffüllen reservierten herzustellen.
-    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst verstärkte Speisen gesendet habt|r.
+    +Benutzt das unten stehende |T132834:0|t[Kräutergebackenes Ei]-Makro, um jedes Kleine Ei anzufertigen, außer den 3, die für die Quest "Die Vorratskammern auffüllen" reserviert sind.
+    *|cRXP_WARN_Überspringt diesen Schritt, falls ihr euch selbst Buff-Food gesendet habt|r.
     *|cRXP_WARN_Behaltet mindestens 3 Kleine Eier für eine spätere Quest|r
-    *|cRXP_WARN_Die meisten Buff-Speisen gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Haltet beim Leveln eine hohe Uptime auf diesen Buff|r.
+    *|cRXP_WARN_Die meisten Buff-Foods gewähren 5% erhöhte Erfahrung durch Kills für 15 Minuten. Erhaltet diesen Buff beim Leveln möglichst aufrecht|r.
     *|cRXP_BUY_Kauft 5-20|r |T134059:0|t[Milde Gewürze] |cRXP_BUY_von|r |cRXP_FRIENDLY_Zerril Softbreeze|r |cRXP_WARN_falls ihr das nicht bereits getan habt|r.
     .skipgossipid 137550 --I would like to buy from you.
-    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal drücken|r.
+    *|cRXP_WARN_Ihr müsst das Makro möglicherweise zweimal auslösen|r.
     .macro Herb Baked Egg,132834 >>Kräutergebackenes Ei
 step
     .train 2259,3 -- Alchemy Trained
@@ -2780,21 +2784,21 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .goto 2521,43.7,43.43
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Nyassa Swiftdraught::257019|r
-    .turnin 97963 >>Gebt die Quest Lager aufschlagen 101: Alchemie ab
+    .turnin 97963 >>Gebt die Quest Grundlagen des Zeltens: Alchimie ab
     .target Nyassa Swiftdraught::257019
 step
     #label A Little Beauty
     .goto 2521,44.873,44.187
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Taleen Shimmerthread::251991|r
     .target Taleen Shimmerthread::251991
-    .turnin 93951 >>Gebt die Quest A Little Bella ab
+    .turnin 93951 >>Gebt die Quest Ein wenig Schönheit ab
 step
     .train 3908,3 -- Tailoring Trained
     .isQuestComplete 97973 -- Camping 101: Tailoring
     .isQuestComplete 92516 -- Hippogryph Harassment
     .goto 2521,44.88,44.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Taleen Shimmerthread::251991|r
-    .turnin 97973 >>Gebt die Quest Lager aufschlagen 101: Schneiderei ab
+    .turnin 97973 >>Gebt die Quest Grundlagen des Zeltens: Schneiderei ab
     .target Taleen Shimmerthread::251991
 step << Shaman/Druid
     .money <0.0504
@@ -2805,7 +2809,7 @@ step << Shaman/Druid
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
     .goto 2521,44.790,44.168
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r
-    >>|cRXP_BUY_Buy und equip a|r |T135145:0|t[Wanderstecken]
+    >>|cRXP_BUY_Kauft und legt einen|r |T135145:0|t[Wanderstecken] an
     .collect 2495,1 --Collect Walking Stick (1)
     .target Tephri Thriceforged::257421
 step
@@ -2814,7 +2818,7 @@ step
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,44.790,44.168
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tephri Thriceforged::257421|r.
-    .vendor 257421 >>Reparieren von Euch equipment.
+    .vendor 257421 >>Repariert eure Ausrüstung.
     .target Tephri Thriceforged::257421
 step
     .train 2018,3 -- Blacksmithing Trained
@@ -2822,7 +2826,7 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .goto 2521,44.89,44.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aedi Thriceforged::251913|r
-    .turnin 97964 >>Gebt die Quest Lager aufschlagen 101: Schmiedekunst ab
+    .turnin 97964 >>Gebt die Quest Grundlagen des Zeltens: Schmiedekunst ab
     .target Aedi Thriceforged::251913
 step
     .train 2575,3 -- Mining Trained
@@ -2830,7 +2834,7 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .goto 2521,44.77,44.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Messana Crestwind::257022|r
-    .turnin 97970 >>Gebt die Quest Lager aufschlagen 101: Bergbau ab
+    .turnin 97970 >>Gebt die Quest Grundlagen des Zeltens: Bergbau ab
     .target Messana Crestwind::257022
 step
     .isQuestComplete 92515 -- The Problem With Prideclaws
@@ -2838,32 +2842,32 @@ step
     .goto 2521,44.686,44.518
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Indari Sunseam::251993|r
     .target Indari Sunseam::251993
-    .turnin 92515 >>Gebt die Quest Das Problem mit den Stolzkrallen ab
+    .turnin 92515 >>Gebt die Quest Das Problem mit Rudelkrallen ab
 step
     .train 2108,3 -- Leatherworking Trained
     .isQuestComplete 97969 -- Camping 101: Leatherworking
     .isQuestComplete 92516 -- Hippogryph Harassment
     .goto 2521,44.69,44.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Indari Sunseam::251993|r
-    .turnin 97969 >>Gebt die Quest Lager aufschlagen 101: Lederverarbeitung ab
+    .turnin 97969 >>Gebt die Quest Grundlagen des Zeltens: Lederverarbeitung ab
     .target Indari Sunseam::251993
 step
     .goto 2521,44.465,44.966
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Teeri Wellwind::251906|r
     .target Teeri Wellwind::251906
-    .turnin 92516 >>Gebt die Quest Hippogryphen-Belästigung ab
+    .turnin 92516 >>Gebt die Quest Hippogryphenschikane ab
     .turnin 93319 >>Gebt die Quest Gestohlene Windsteine ab
 step
     .subzoneskip 16624,1 -- Shen'dar Village
     .isQuestComplete 92550 -- Havoc in the Highlands
     .goto 2521,44.71,45.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Veena Vericloud::254358|r
-    .vendor 254358 >>Verkauft Müll. |cRXP_BUY_Kauft bis zu drei|r |T133634:0|t[Kleiner brauner Beutel] |cRXP_BUY_nach Bedarf|r.
+    .vendor 254358 >>Verkauft Müll. |cRXP_BUY_Kauft bis zu drei|r |T133634:0|t[Kleine braune Beutel] |cRXP_BUY_nach Bedarf|r.
     *|cRXP_BUY_Kauft|r |T132815:0|t[Eiskalte Milch] |cRXP_BUY_von ihm|r << Druid/Mage/Priest/Warlock/Paladin
     *|cRXP_BUY_Kaufe|r |T132382:0|t[Scharfe Pfeile] << Hunter
-    *|cRXP_WARN_Wenn ihr Taschen anlegt, stellt sicher, dass euer Reagent Tasche im dafür vorgesehenen Reagent-Tasche-Platz steckt|r.
+    *|cRXP_WARN_Wenn ihr Taschen ausrüstet, stellt sicher, dass sich eure Reagenzientasche im dedizierten Reagenzientaschenplatz befindet|r.
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     .collect 2515,1000 << Hunter --Sharp Arrows (1000)
     .target Veena Vericloud::254358
 step << Warrior
@@ -2874,8 +2878,8 @@ step << Warrior
     .xp <8,1
     .goto 2521,44.95,45.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Corsan Earthrazer::254088|r
-    .train 284 >> Erlernen |T132282:0|t[Heldenhafter Stoß (Rang 2)]
-    .train 1715 >> Erlernen |T132316:0|t[Kniesehne]
+    .train 284 >> Erlernt |T132282:0|t[Heldenhafter Stoß (Rang 2)]
+    .train 1715 >> Erlernt |T132316:0|t[Kniesehne]
     .train 6343 >> Erlernt |T136105:0|t[Donnerknall]
     .skipgossipid 136813
     .target Corsan Earthrazer::254088
@@ -2884,15 +2888,15 @@ step
     .goto 2521,45.234,45.186
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Danarii Bellowveil::252172|r
     .target Danarii Bellowveil::252172
-    .turnin 93318,1 >>Gebt die Quest GESUCHT: Vulgara die Unersättliche ab
+    .turnin 93318,1 >>Gebt die Quest GESUCHT: Vulgara der Unersättliche ab
 step << Druid
     .money <0.04
     .subzoneskip 16624,1 -- Shen'dar Village
     .xp <8,1
     .goto 2521,45.153,44.225
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Rasche Heilung::254081|r.
-    .train 339 >>Erlernen |T136100:0|t[Wucherwurzeln]
-    .train 5186 >>Erlernen |T136041:0|t[Heilende Berührung (Rang 2)]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Swiftmend::254081|r.
+    .train 339 >>Erlernt |T136100:0|t[Wucherwurzeln]
+    .train 5186 >>Erlernt |T136041:0|t[Heilende Berührung (Rang 2)]
     .skipgossipid 136805
     .target Naeluna Swiftmend::254081
 step << Hunter
@@ -2900,12 +2904,13 @@ step << Hunter
     .xp <8,1
     .goto 2521,45.263,44.236
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elayaa Easewind::254084|r.
-    .train 5116 >>Erlernen |T135860:0|t[Erschütternder Schuss]
+    .train 5116 >>Erlernt |T135860:0|t[Erschütternder Schuss]
     .train 3127 >>Erlernt |T132269:0|t[Parieren]
-    .train 14260 >>Erlernen |T132223:0|t[Raptorstoß (Rang 2)]
+    .train 14260 >>Erlernt |T132223:0|t[Raptorstoß (Rang 2)]
     .skipgossipid 136808
     .target Elayaa Easewind::254084
 step
+    #label SkybornePart1PreEnd
     .goto 2521,45.24,45.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Danarii Bellowveil::252172|r.
     .turnin 92551 >>Gebt die Quest Gestohlene Versorgungsgüter ab
@@ -2913,20 +2918,20 @@ step
 step
     #label SkybornePart1End
     .goto 2521,45.67,45.50
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Constable Aonda::251523|r.
-    .turnin 92550,3 >>Gebt die Quest Verwüstung in den Hochlanden ab
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wachtmeisterin Aonda::251523|r.
+    .turnin 92550,3 >>Gebt die Quest Verwüstung im Hochland ab
     .turnin 93927 >>Gebt die Quest Eine letzte Bitte ab
-    .accept 92701 >>Akzeptiert die Quest An Valanaar << Alliance
-    .accept 92579 >>Akzeptiert die Quest An Valanaar << Horde
-    .accept 93948 >>Akzeptiert die Quest Bringt das Siegel
+    .accept 92701 >>Akzeptiert die Quest Nach Valanaar << Alliance
+    .accept 92579 >>Akzeptiert die Quest Nach Valanaar << Horde
+    .accept 93948 >>Akzeptiert die Quest Überbringt das Siegel
     .target Constable Aonda::251523
 step << Mage
     .money <0.06
     .xp <8,1
     .goto 2521,45.1,45.86
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Shenaan Spellwind::254086|r
-    .train 5143 >> Erlernen |T136096:0|t[Arkane Geschosse]
-    .train 205 >> Erlernen |T135846:0|t[Frostblitz (Rang 2)]
+    .train 5143 >> Erlernt |T136096:0|t[Arkane Geschosse]
+    .train 205 >> Erlernt |T135846:0|t[Frostblitz (Rang 2)]
     .train 118 >> Erlernt |T136071:0|t[Verwandlung]
     .skipgossipid 136807
     .target Shenaan Spellwind::254086
@@ -2935,7 +2940,7 @@ step << Mage
     .xp <8,1
     .goto 2521,45.1,45.86
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Shenaan Spellwind::254086|r
-    .train 5143 >> Erlernen |T136096:0|t[Arkane Geschosse]
+    .train 5143 >> Erlernt |T136096:0|t[Arkane Geschosse]
     -- .train 205 >> Train |T135846:0|t[Frostbolt (Rank 2)]
     -- .train 118 >> Train |T136071:0|t[Polymorph]
     .skipgossipid 136807
@@ -2943,7 +2948,7 @@ step << Mage
 step << Alliance
     .goto 2521,44.979,46.365
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rathiril Sunlance::251903|r.
-    .turnin 94413 >>Gebt die Quest Eine magische Frechheit ab
+    .turnin 94413 >>Gebt die Quest Ein magischer Affront ab
     .target Rathiril Sunlance::251903
 ]])
 --Skyborne leveling guide: Part 2
@@ -2951,9 +2956,9 @@ RXPGuides.RegisterGuide([[
 #forever
 #disabledungeons
 #version 1
-#name 9-13 Zephras Isle V2
-#displayname 9-13 Skyborne << Alliance
-#displayname 9-12 Skyborne << Horde
+#name 9-13 Die Insel Zephras V2
+#displayname 9-13 Himmelsgeborene << Alliance
+#displayname 9-12 Himmelsgeborene << Horde
 #group RestedXP Forever Route (A) << Alliance
 #group RestedXP Forever Route (H) << Horde
 #subgroup Schnellste Route 1-20 << Alliance
@@ -2967,13 +2972,13 @@ RXPGuides.RegisterGuide([[
 step
     #optional
     .isQuestAvailable 92550,93927 --Havoc in the Highlands; A Last Request
-    +|cRXP_WARN_Schließt den 1-9 Skyborne-Guide ab, bevor ihr weitermacht. Dieser Guide erfordert die Quests aus Teil 1|r.
-    .clicknext RestedXP Forever Guide (A)\1-9 Zephras Isle >>KLICKT HIER FÜR DEN 1-9 SKYBORNE LEITFADEN << Alliance
-    .clicknext RestedXP Forever Guide (H)\1-9 Zephras Isle >>KLICKT HIER FÜR DEN 1-9 SKYBORNE LEITFADEN << Horde
+    +|cRXP_WARN_Schließt den 1-9 Himmelsgeborene-Guide ab, bevor ihr weitermacht. Dieser Guide erfordert die Quests aus Teil 1|r.
+    .clicknext RestedXP Forever Guide (A)\1-9 Zephras Isle >>HIER KLICKEN FÜR DEN 1-9 SKYBORNE-ROUTE << Alliance
+    .clicknext RestedXP Forever Guide (H)\1-9 Zephras Isle >>HIER KLICKEN FÜR DIE 1-9 HIMMELSGEBORENE-ROUTE << Horde
 step
     #completewith LeaveZephrasIsle
     #hidewindow
-    +Possible Tornado Erschaffen Ort
+    +Möglicher Spawnpunkt für einen Tornado
     #icon |TInterface/Icons/Spell_Nature_Cyclone:0|t
     .pin 2521,50.27,76.45,Tornado
     .pin 2521,57.91,75.86,Tornado
@@ -3021,15 +3026,15 @@ step
     .use 255663 --Windstones
 step
     .goto 2521,45.67,45.50
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Constable Aonda::251523|r.
-    .accept 92701 >>Akzeptiert die Quest An Valanaar << Alliance
-    .accept 92579 >>Akzeptiert die Quest An Valanaar << Horde
-    .accept 93948 >>Akzeptiert die Quest Bringt das Siegel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wachtmeisterin Aonda::251523|r.
+    .accept 92701 >>Akzeptiert die Quest Nach Valanaar << Alliance
+    .accept 92579 >>Akzeptiert die Quest Nach Valanaar << Horde
+    .accept 93948 >>Akzeptiert die Quest Überbringt das Siegel
     .target Constable Aonda::251523
 step
     #completewith LeaveZephrasIsle
     #hidewindow
-    +Windstones
+    +Windsteine
     .use 255663 --Windstones
 --here maybe duplicate trainer steps for low silver cases
 
@@ -3039,7 +3044,7 @@ step
     .subzoneskip 16624,1 -- Shen'dar Village
     .cooldown spell,1259416,>0,1 -- Walk on Air
     .goto 2521,49.4,58.76
-    .cast 1259416 >>Springt vom Berg ab und benutzt |T132845:0|t[Luftwandeln], um zum Wegpunkt-Ort zu fliegen.
+    .cast 1259416 >>Springt vom Berg ab und benutzt |T132845:0|t[Luftwandeln], um zum Wegpunkt zu fliegen.
     .usespell 1259416
 step
     .train 7620,3 -- Fishing Trained
@@ -3047,7 +3052,7 @@ step
     .isQuestComplete 92550 -- Havoc in the Highlands
     .goto 2521,45.03,48.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Fenn Fairweather::251992|r
-    .turnin 97967 >>Gebt die Quest Lager aufschlagen 101: Angeln ab
+    .turnin 97967 >>Gebt die Quest Grundlagen des Zeltens: Angeln ab
     .target Fenn Fairweather::251992
 step
 	.isOnQuest 93948 -- Deliver the Signet
@@ -3056,9 +3061,9 @@ step
     .goto 2521,49.4,58.76
     .subzone 16626 >>Sterbt exakt am Wegpunkt
     *|cRXP_WARN_Benutzt das Sitzmakro im Kampf, um schneller zu sterben|r.
-    *|cRXP_WARN_Andernfalls könntet ihr zu einem anderen Friedhof gebracht werden|r
+    *|cRXP_WARN_Sonst könntet ihr zu einem anderen Friedhof gebracht werden|r
     *|cRXP_WARN_Seid vorsichtig, wenn ihr direkt durch das Feld geht; ihr könnt leicht sterben|r.
-    .macro Sit to Die Faster,134400 >>Setzt euch hin zum schnelleren Sterben
+    .macro Sit to Die Faster,134400 >>Setzt euch hin, um schneller zu sterben
 step
     #ignorecorpse
     .subzoneskip 16626,1 -- Gustberry Lowlands
@@ -3099,11 +3104,11 @@ step << Alliance Hunter
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.82
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7810733:0|t[Zephrali Verbeugen]
+    >>|cRXP_BUY_Kauft und legt einen|r |T7810733:0|t[Bogen der Zephrali] an
     .collect 277110,1 --Collect Zephrali Bow
-    .vendor 271465 >>Händler trash und repair if needed
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -3112,7 +3117,7 @@ step << Alliance Hunter
     #completewith Deliver the Signet
     .xp <9,1
     .itemcount 277110,1 --Zephrali Bow
-    .equip 18,277110 >>|cRXP_WARN_Legt|r |T7810733:0|t[Bogen der Zephrali] an.
+    .equip 18,277110 >>|cRXP_WARN_Legt den|r |T7810733:0|t[Bogen der Zephrali] an.
     .use 277110 --Zephrali Bow
 step << Alliance Warrior/Alliance Paladin
     .xp <9,1
@@ -3123,11 +3128,11 @@ step << Alliance Warrior/Alliance Paladin
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.28
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7792097:0|t[Zermalmer der Zephrali].
+    >>|cRXP_BUY_Kauft und legt einen|r |T7792097:0|t[Zermalmer der Zephrali] an.
     .collect 277106,1 --Zephrali Smasher
-    .vendor 271465 >>Händler trash und repair if needed.
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt.
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -3136,7 +3141,7 @@ step << Alliance Warrior/Alliance Paladin
     #completewith Deliver the Signet
     .xp <9,1
     .itemcount 277106,1 --Zephrali Smasher
-    .equip 16,277106 >>|cRXP_WARN_Legt|r |T7792097:0|t[Zermalmer der Zephrali] an.
+    .equip 16,277106 >>|cRXP_WARN_Legt den|r |T7792097:0|t[Zermalmer der Zephrali] an.
     .use 277106 --Zephrali Smasher
 step << Alliance Shaman/Alliance Druid
     .xp <9,1
@@ -3147,7 +3152,7 @@ step << Alliance Shaman/Alliance Druid
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.48
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7798447:0|t[Großstab der Zephrali].
+    >>|cRXP_BUY_Kauft und legt einen|r |T7798447:0|t[Großstab der Zephrali] an.
     .collect 277109,1 --Zephrali Greatstaff
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -3156,7 +3161,7 @@ step << Alliance Shaman/Alliance Druid
     #completewith Deliver the Signet
     .xp <9,1
     .itemcount 277109,1 --Zephrali Greatstaff
-    .equip 16,277109 >>|cRXP_WARN_Anlegen|r |T7798447:0|t[Großstab der Zephrali].
+    .equip 16,277109 >>|cRXP_WARN_Legt den|r |T7798447:0|t[Großstab der Zephrali] an.
     .use 277109 --Zephrali Greatstaff
 step << Alliance Rogue
     .xp <9,1
@@ -3167,12 +3172,12 @@ step << Alliance Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.35
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip |r |T7791298:0|t[Zephrali Keulen].
-    *Kauft zwei, wenn ihr euch sie leisten könnt und es noch nicht getan habt. Hebt das zweite auf, bis ihr zwei Waffen führen könnt.
+    >>|cRXP_BUY_Kauft und legt |r |T7791298:0|t[Knüppel der Zephrali] an.
+    *Kauft zwei, wenn ihr euch sie leisten könnt und es noch nicht getan habt. Hebt Nummer zwei auf, bis ihr beidhändig Waffen führen könnt.
     .collect 277107,1 --Zephrali Bludgeon
-    .vendor 271465 >>Händler trash und repair if needed.
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt.
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -3181,7 +3186,7 @@ step << Alliance Rogue
     #completewith Deliver the Signet
     .xp <9,1
     .itemcount 277107,1 --Zephrali Bludgeon
-    .equip 16,277107 >>|cRXP_WARN_Legt|r |T7791298:0|t[Knüppel der Zephrali] an.
+    .equip 16,277107 >>|cRXP_WARN_Legt den|r |T7791298:0|t[Knüppel der Zephrali] an.
     .use 277107 --Zephrali Bludgeon
 -- step << Mage/Priest/Warlock
 --     .xp <9,1
@@ -3203,9 +3208,9 @@ step
     .goto 2521,60.6,73.16,10,0
     .goto 2521,60.640,72.664
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Nyalah Brightfire::257006|r.
-    *|cRXP_WARN_Falls ihr einen Tornado entdeckt, nähert euch ihm, um 40% erhöhte Bewegungsgeschwindigkeit für 5 Minuten zu erhalten. Der Effekt endet, wenn ihr Schaden verursacht.|r
+    *|cRXP_WARN_Falls ihr einen Tornado entdeckt, nähert euch ihm, um 40% erhöhte Bewegungsgeschwindigkeit für 5 Minuten zu erhalten. Der Effekt endet, wenn ihr Schaden verursacht|r.
     .target Nyalah Brightfire::257006
-    .accept 93317 >>Akzeptiert die Quest Krebssaison
+    .accept 93317 >>Akzeptiert die Quest Krabbensaison
     .skipgossipid 96031
     .skipgossipid 98031
 step
@@ -3236,7 +3241,7 @@ step
     .goto 2521,61.95,72.84,10,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Alvarion Windfield::252448|r |cRXP_WARN_im zweiten Stock|r.
     .target Alvarion Windfield::252448
-    .accept 92679 >>Akzeptiert die Quest Blutzehnt
+    .accept 92679 >>Akzeptiert die Quest Blutzoll
 step
     #completewith Accept Blood Tithe
     .goto 2521,62.096,73.339,20 >>Geh nach oben
@@ -3245,12 +3250,12 @@ step
     .goto 2521,62.096,73.339
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Alvarion Windfield::252448|r |cRXP_WARN_im zweiten Stock|r.
     .target Alvarion Windfield::252448
-    .accept 92679 >>Akzeptiert die Quest Blutzehnt
+    .accept 92679 >>Akzeptiert die Quest Blutzoll
 step << Alliance
     #optional
     #completewith BuggedAcceptedA
     .isNotOnQuest 93949 --Bugged
-    +|cRXP_WARN_Benutzt nicht|r |T132845:0|t[Luftwandeln] |cRXP_WARN_bis ihr die Quest Bugged akzeptiert|r.
+    +|cRXP_WARN_Benutzt|r |T132845:0|t[Luftwandeln] |cRXP_WARN_nicht bis ihr die Quest "Geplagt" akzeptiert|r.
 step << Horde
     .isNotOnQuest 94484 --Unnerving Silence
     .subzoneskip 16638,1 --Valanaar
@@ -3273,26 +3278,26 @@ step << Alliance
     .goto 2521,63.33,73.65,15,0
     .goto 2521,63.9,74.16
     *Geht über den Hügel.
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_in der Nähe der Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe der Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705 --Read Ley Line
 step
     .goto 2521,63.973,75.095
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lotheluum Starbreeze::252359|r.
-    .accept 94484 >>Akzeptiert die Quest Unnerving Stille
+    .accept 94484 >>Akzeptiert die Quest Unangenehme Stille
     .target Lotheluum Starbreeze::252359
 step << Horde
     .goto 2521,65.956,74.309
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ealaane Nimbuswalker::259012|r.
-    .accept 94896 >>Akzeptiert die Quest Hilfe For The Refugees.
-    .accept 94897 >>Akzeptiert die Quest Das Schicksal eines Geliebten.
+    .accept 94896 >>Akzeptiert die Quest Hilfe für die Flüchtlinge
+    .accept 94897 >>Akzeptiert die Quest Das Schicksal eines Geliebten
     .target Ealaane Nimbuswalker::259012
 step
     #optional
     #completewith next
     #label DeliverTheSignetA
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talaanis Shadowsong::252476|r.
-    .turnin 93948 >>Gebt die Quest Deliver the Signet ab
+    .turnin 93948 >>Gebt die Quest Überbringt das Siegel ab
     .target Talaanis Shadowsong::252476
 step
     #completewith DeliverTheSignetA
@@ -3303,23 +3308,23 @@ step
     .goto 2521,66.31,77.08,5,0
     .goto 2521,66,76.57,8,0
     .goto 2521,66.19,76.22,8,0
-    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm.
+    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm
 step
     #requires DeliverTheSignetA
     #label Deliver the Signet
     .goto 2521,66.17,76.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talaanis Shadowsong::252476|r.
-    .turnin 93948 >>Gebt die Quest Deliver the Signet ab
+    .turnin 93948 >>Gebt die Quest Überbringt das Siegel ab
     .target Talaanis Shadowsong::252476
 step
     #label BuggedAcceptedA
     .goto 2521,66.18,76.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valennia Stormfist::252383|r.
-    .turnin 92701 >>Gebt die Quest To Valanaar in Valanaar ab << Alliance
-    .turnin 92579,3 >>Gebt die Quest To Valanaar in Valanaar ab << Horde
-    .accept 92699 >>Akzeptiert die Quest The Supreme Magister << Alliance
-    .accept 92700 >>Akzeptiert die Quest The Grand Skyseer << Horde
-    .accept 93949 >>Akzeptiert die Quest Bugged << Alliance
+    .turnin 92701 >>Gebt die Quest Nach Valanaar ab << Alliance
+    .turnin 92579,3 >>Gebt die Quest Nach Valanaar ab << Horde
+    .accept 92699 >>Akzeptiert die Quest Der oberste Magister << Alliance
+    .accept 92700 >>Akzeptiert die Quest Die hohe Himmelseherin << Horde
+    .accept 93949 >>Akzeptiert die Quest Geplagt << Alliance
     .target Valennia Stormfist::252383
 
 -- ============================================================================
@@ -3332,30 +3337,30 @@ step << Alliance
     .goto 2521,66.47,76.68,10,0
     .goto 2521,66.63,79.94
     .cast 1259416 >>Springt vom Baum und benutzt |T132845:0|t[Luftwandeln], um zum Questgeber zu fliegen.
-    *|cRXP_WARN_Falls ihr es richtig timed, könnt ihr es in der Luft abbrechen, um im Gebäude zu landen.|r
+    *|cRXP_WARN_Falls ihr es richtig timet, könnt ihr es in der Luft abbrechen, um im Gebäude zu landen|r
     .usespell 1259416
-    .macro Cancel Walk on Air,132845 >>Abbrechen Gehen on Luft
+    .macro Cancel Walk on Air,132845 >>Brecht Luftwandeln ab
 step << Alliance
     #completewith Unwelcome Visitors
     .aura 1258510
-    >>Tötet |cRXP_ENEMY_Skyhoppers::251314|r.
+    >>Tötet |cRXP_ENEMY_Himmelshüpfer::251314|r.
     .complete 93949,1 --8/8 Enchanted Skyhopper Exterminated
     .mob Skyhopper::251314
 step << Alliance
     .goto 2521,66.63,79.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale::252475|r.
-    .turnin 92699 >>Gebt die Quest The Supreme Magister ab
+    .turnin 92699 >>Gebt die Quest Der oberste Magister ab
     .target Elaadrin Evengale::252475
 step << Alliance
     .goto 2521,66.26,79.89
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dondallion Die Wisperwind::253204|r.
-    .accept 92727 >>Akzeptiert die Quest The Fehlt Scholar
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dondallion Whisperwind::253204|r.
+    .accept 92727 >>Akzeptiert die Quest Der vermisste Gelehrte
     .target Dondallion Whisperwind::253204
 step << Alliance
     #label Unwelcome Visitors
     .goto 2521,66.35,79.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Iaadaria Bitterwind::253004|r.
-    .accept 92741 >>Akzeptiert die Quest Unwelcome Besucher
+    .accept 92741 >>Akzeptiert die Quest Unwillkommene Besucher
     .target Iaadaria Bitterwind::253004
 step << Alliance
     .isOnQuest 92727 -- The Missing Scholar
@@ -3374,11 +3379,11 @@ step << Alliance
     .target Spirit Healer::6491
 step << Alliance
     .goto 2521,53.33,72.15
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Bloodstained Satchel::581822|r
-    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen.|r
-    *Achtet auf |cRXP_ENEMY_Ornery Galestrider::251707|r.
-    .turnin 92727 >>Gebt die Quest The Fehlt Scholar ab
-    .accept 92849 >>Akzeptiert die Quest The Fehlt Scholar
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Blutbefleckter Beutel::581822|r
+    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen|r.
+    *Achtet auf den |cRXP_ENEMY_Störrischer Windschreiter::251707|r.
+    .turnin 92727 >>Gebt die Quest Der vermisste Gelehrte ab
+    .accept 92849 >>Akzeptiert die Quest Der vermisste Gelehrte
     .target Bloodstained Satchel::581822
     .mob Ornery Galestrider::251707
 step << Alliance
@@ -3388,17 +3393,17 @@ step << Alliance
     .goto 2521,49.9,66.42,30,0
     .goto 2521,49.75,65.9,30,0
     .goto 2521,50.7,65.36
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_FRIENDLY_Fillion Flamebreeze::253002|r |cRXP_WARN_in der Höhle|r.
-    *|cRXP_WARN_Weicht den Vögeln aus und klickt Fillion außer Kampf an, oder werdet ihr nach draußen teleportiert|r.
-    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen.|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_FRIENDLY_Fillion Flamebreeze::253002|r |cRXP_WARN_in der Höhle|r.
+    *|cRXP_WARN_Weicht den Vögeln aus und klickt Fillion außerhalb des Kampfes an, oder werdet ihr nach draußen teleportiert|r.
+    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen|r.
     .complete 92849,1 --1/1 Find Fillion Flamebreeze
 step << Alliance
     .subzoneskip 16672,1 -- Shriekling Den
     .isOnQuest 92849 -- The Missing Scholar
     .isQuestNotComplete 92849 -- The Missing Scholar
     .goto 2521,50.7,65.36
-    .aura 1258429 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_FRIENDLY_Fillion Flamebreeze::253002|r |cRXP_WARN_in der Höhle|r.
-    *|cRXP_WARN_Weicht den Vögeln aus und klickt Fillion außer Kampf an, oder werdet ihr nach draußen teleportiert|r.
+    .aura 1258429 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_FRIENDLY_Fillion Flamebreeze::253002|r |cRXP_WARN_in der Höhle|r.
+    *|cRXP_WARN_Weicht den Vögeln aus und klickt Fillion außerhalb des Kampfes an, oder werdet ihr nach draußen teleportiert|r.
     .skipgossipid 136430
     .target Fillion Flamebreeze::253002
 step << Alliance
@@ -3408,9 +3413,9 @@ step << Alliance
     .goto 2521,51.03,67.15,15,0
     .goto 2521,51.55,69.2,35,0
     .goto 2521,52.08,69.41
-    >>Tragt |cRXP_FRIENDLY_Fillion Flamebreeze::253281|r zur Sicherheit.
-    *|cRXP_WARN_Weicht den Vögeln aus und klickt Fillion außer Kampf an, oder werdet ihr nach draußen teleportiert|r.
-    *|cRXP_WARN_Wenn ein Vogel euch angreift, hebt die Aura |T236440:0|t[Retten Fillion Flamebreeze] auf, um nicht nach draußen teleportiert zu werden|r.
+    >>Tragt |cRXP_FRIENDLY_Fillion Flamebreeze::253281|r in Sicherheit.
+    *|cRXP_WARN_Weicht den Vögeln aus und klickt Fillion außerhalb des Kampfes an, oder werdet ihr nach draußen teleportiert|r.
+    *|cRXP_WARN_Wenn ein Vogel euch angreift, hebt die Buff-Aura |T236440:0|t[Fillion Flamebreeze retten] auf, um nicht nach draußen teleportiert zu werden|r.
     .complete 92849,2 --1/1 Carry Fillion Flamebreeze to safety while avoiding enemies
     .skipgossipid 136430
     .mob Shriekling Fledgling::253282
@@ -3419,8 +3424,8 @@ step << Alliance
     .goto 2521,52.064,69.396
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Fillion Flamebreeze::253284|r.
     .target Fillion Flamebreeze::253284
-    .turnin 92849 >>Gebt die Quest The Fehlt Scholar 1 ab
-    .accept 92850 >>Akzeptiert die Quest The Fehlt Scholar 2
+    .turnin 92849 >>Gebt die Quest Der vermisste Gelehrte ab 1
+    .accept 92850 >>Akzeptiert die Quest Der vermisste Gelehrte 2
 -- step << Alliance
 --     #completewith next
 --     #label Shriekling Matriarch
@@ -3442,12 +3447,12 @@ step << Alliance
     .aura 1259691,600 --Attuned
     .goto 2521,52.49,65.97,30,0
     .goto 2521,52.48,66.04
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705
 step << Alliance
     .goto 2521,52.02,65.51
-    >>Tötet |cRXP_ENEMY_Shriekling Matriarch::253283|r. Plündert sie für |T6119035:0|t[|cRXP_LOOT_Shriekling Matriarch's Kopf|r].
+    >>Tötet |cRXP_ENEMY_Kreischlingmatriarchin::253283|r. Plündert sie für |T6119035:0|t[|cRXP_LOOT_Kopf der Kreischlingmatriarchin|r].
     .complete 92850,1 --1/1 Shriekling Matriarch's Head
     .mob Shriekling Matriarch::253283
 step << Alliance
@@ -3459,7 +3464,7 @@ step << Alliance
     .goto 2521,51.31,68.99,25 >>Verlasst die Höhle
 step << Alliance
     #completewith FindAameliaWindfieldA
-    >>Tötet |cRXP_ENEMY_Windsong Crawlers::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsong Kriecher Fleisch|r].
+    >>Tötet |cRXP_ENEMY_Windweisenkriecher::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsongkriecherfleisch|r].
     .complete 93317,1 --6/6 Windsong Crawler Meat
     .mob Windsong Crawler::254588
     .skipgossipid 98031
@@ -3482,30 +3487,31 @@ step << Horde
     .goto 2521,61.491,76.893 << !Hunter
     .cast 1259416 >>Springt vom Turm ab und benutzt |T132845:0|t[Luftwandeln], um zu den Wegpunkten zu fliegen.
     .usespell 1259416
-    .macro Cancel Walk on Air,132845 >>Abbrechen Gehen on Luft
--- step << Horde Hunter
---     .goto 2521,63.027,77.807
---     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Antelariaa Cloudgaze::252390|r.
---     >>|cRXP_BUY_Buy|r 600 |T132382:0|t[Rough Arrows]
---     .collect 2512,600 --Rough Arrow (600)
---     .target Antelariaa Cloudgaze::252390
+    .macro Cancel Walk on Air,132845 >>Brecht Luftwandeln ab
+step << Horde Hunter
+    .goto 2521,63.027,77.807
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Antelariaa Cloudgaze::252390|r.
+    >>|cRXP_BUY_Buy|r 400 |T132382:0|t[Rauer Pfeils] und 1000 |T132382:0|t[Scharfer Pfeils]
+    .collect 2512,400 --Rough Arrow (400)
+    .collect 2515,1000 --Sharp Arrow (1000)
+    .target Antelariaa Cloudgaze::252390
 step << Horde
     .goto 2521,61.491,76.893,15,0
     .goto 2521,59.349,77.930,45,0
     .goto 2521,59.154,79.783
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ayessa Dawnsinger::251968|r.
-    .turnin 92700 >>Gebt die Quest The Grand Skyseer ab
-    .accept 92708 >>Akzeptiert die Quest A Grand Adventure
+    .turnin 92700 >>Gebt die Quest Die hohe Himmelseherin ab
+    .accept 92708 >>Akzeptiert die Quest Ein großes Abenteuer
     .timer 75,Rollenspiel-Dauer
-    .accept 93735 >>Akzeptiert die Quest The Kaputt Konstrukt 1
+    .accept 93735 >>Akzeptiert die Quest Das kaputte Konstrukt 1
     .target Ayessa Dawnsinger::251968
 step << Horde
     .isOnQuest 93735 -- A Grand Adventure
     .cooldown spell,1259686,>0,1 -- Skysight
     -- .aura 1270893,1800 --Charged
     .goto 2521,59.154,79.783
-    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_neben einer Elementaren Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
 -- step << Horde
 --     .goto 2521,58.128,78.307
 --     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Endaria Mistgaze::254344|r.
@@ -3520,10 +3526,10 @@ step << Horde Hunter
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.82
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7810733:0|t[Zephrali Verbeugen]
+    >>|cRXP_BUY_Kauft und legt einen|r |T7810733:0|t[Bogen der Zephrali] an
     .collect 277110,1 --Collect Zephrali Bow
-    .vendor 271465 >>Händler trash und repair if needed
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -3532,7 +3538,7 @@ step << Horde Hunter
     #completewith LeavingValanaarA
     .xp <9,1
     .itemcount 277110,1 --Zephrali Bow
-    .equip 18,277110 >>|cRXP_WARN_Legt|r |T7810733:0|t[Bogen der Zephrali] an.
+    .equip 18,277110 >>|cRXP_WARN_Legt den|r |T7810733:0|t[Bogen der Zephrali] an.
     .use 277110 --Zephrali Bow
 step << Horde Warrior
     .xp <9,1
@@ -3543,10 +3549,10 @@ step << Horde Warrior
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.28
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7792097:0|t[Zermalmer der Zephrali].
+    >>|cRXP_BUY_Kauft und legt einen|r |T7792097:0|t[Zermalmer der Zephrali] an.
     .collect 277106,1 --Zephrali Smasher
-    .vendor 271465 >>Händler trash und repair if needed.
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt.
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -3555,7 +3561,7 @@ step << Horde Warrior
     #completewith LeavingValanaarA
     .xp <9,1
     .itemcount 277106,1 --Zephrali Smasher
-    .equip 16,277106 >>|cRXP_WARN_Legt|r |T7792097:0|t[Zermalmer der Zephrali] an.
+    .equip 16,277106 >>|cRXP_WARN_Legt den|r |T7792097:0|t[Zermalmer der Zephrali] an.
     .use 277106 --Zephrali Smasher
 step << Horde Shaman/Horde Druid
     .xp <9,1
@@ -3566,11 +3572,11 @@ step << Horde Shaman/Horde Druid
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.48
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7798447:0|t[Großstab der Zephrali].
+    >>|cRXP_BUY_Kauft und legt einen|r |T7798447:0|t[Großstab der Zephrali] an.
     .collect 277109,1 --Zephrali Greatstaff
-    .vendor 271465 >>Händler trash und repair if needed.
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt.
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -3579,7 +3585,7 @@ step << Horde Shaman/Horde Druid
     #completewith LeavingValanaarA
     .xp <9,1
     .itemcount 277109,1 --Zephrali Greatstaff
-    .equip 16,277109 >>|cRXP_WARN_Anlegen|r |T7798447:0|t[Großstab der Zephrali].
+    .equip 16,277109 >>|cRXP_WARN_Legt den|r |T7798447:0|t[Großstab der Zephrali] an.
     .use 277109 --Zephrali Greatstaff
 step << Horde Rogue
     .xp <9,1
@@ -3589,10 +3595,10 @@ step << Horde Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.35
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip |r |T7791298:0|t[Zephrali Keulen].
-    *Kauft zwei, wenn ihr könnt
-    .vendor 271465 >>Händler trash und repair if needed.
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    >>|cRXP_BUY_Kauft und legt |r |T7791298:0|t[Knüppel der Zephrali] an.
+    *Kauft zwei, falls ihr könnt
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt.
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -3601,7 +3607,7 @@ step << Horde Rogue
     #completewith LeavingValanaarA
     .xp <9,1
     .itemcount 277107,1 --Zephrali Bludgeon
-    .equip 16,277107 >>|cRXP_WARN_Legt|r |T7791298:0|t[Knüppel der Zephrali] an.
+    .equip 16,277107 >>|cRXP_WARN_Legt den|r |T7791298:0|t[Knüppel der Zephrali] an.
     .use 277107 --Zephrali Bludgeon
 -- step << Horde
 --     .train 2366,3 -- Herbalism Trained
@@ -3617,11 +3623,11 @@ step << Hunter Horde
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.82
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7810733:0|t[Zephrali Verbeugen]
+    >>|cRXP_BUY_Kauft und legt einen|r |T7810733:0|t[Bogen der Zephrali] an
     .collect 277110,1 --Collect Zephrali Bow
-    .vendor 271465 >>Händler trash und repair if needed
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -3630,8 +3636,8 @@ step << Horde
     .goto 2521,59.064,72.989
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Riaani Nightwind::256083|r.
     .target Riaani Nightwind::256083
-    .turnin 93735 >>Gebt die Quest The Kaputt Konstrukt 1 ab
-    .accept 93737 >>Akzeptiert die Quest The Kaputt Konstrukt 2
+    .turnin 93735 >>Gebt die Quest Das kaputte Konstrukt ab 1
+    .accept 93737 >>Akzeptiert die Quest Das kaputte Konstrukt 2
     .complete 93737,1 --|1/1 Listen to what Riaani Nightwind has to say
 -- step << Horde
 --     .goto 2521,59.265,79.977
@@ -3648,7 +3654,7 @@ step << Horde
     #completewith next
     #label BrokenConstructA
     #hidewindow
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Konstrukt Teile|r |cRXP_WARN_in der Höhle auf der unteren Ebene|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Konstruktteile|r |cRXP_WARN_in der Höhle auf der unteren Ebene|r.
     .complete 93737,2 --|1/1 Obtain Crystallized lightning from the Shriekling Cave
 step << Horde
     #completewith BrokenConstructA
@@ -3662,14 +3668,14 @@ step << Horde
     .goto 2521,52.933,66.084,15,0
     .goto 2521,53.201,65.424,15,0
     .goto 2521,52.752,64.732,15,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Konstrukt Teile|r |cRXP_WARN_in der Höhle auf der unteren Ebene|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Konstruktteile|r |cRXP_WARN_in der Höhle auf der unteren Ebene|r.
     .complete 93737,2 --|1/1 Obtain Crystallized lightning from the Shriekling Cave
 
 step << Horde
     #completewith next
     #label BrokenConstructB
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aamelia Windfield::252800|r.
-    *|cRXP_WARN_Sie könnte sich während eines Rollenspiels zwischen Orten bewegen. Wartet am Wegpunkt-Ort|r.
+    *|cRXP_WARN_Sie könnte sich während einer Rollenspielsequenz zwischen Orten bewegen. Wartet am Wegpunkt|r.
     .complete 92679,1 --1/1 Find Aamelia Windfield
     .target Aamelia Windfield::252800
 step << Horde
@@ -3686,22 +3692,22 @@ step
     .goto 2521,46.71,81.94
     --fix loop later
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aamelia Windfield::252800|r.
-    *|cRXP_WARN_Sie könnte sich während einer Rollenspielsequenz zwischen Orten bewegen.|r
-    *|cRXP_WARN_Sucht nach ihr aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort.|r
-    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen.|r
-    *|cRXP_WARN_Wenn ihr durch den Obstgarten geht, passt auf versteckte Banditen auf|r.
+    *|cRXP_WARN_Sie könnte sich während einer Rollenspielsequenz zwischen Orten bewegen|r.
+    *|cRXP_WARN_Sucht nach ihr aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort|r.
+    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen|r.
+    *|cRXP_WARN_Falls ihr durch den Obstgarten geht, passt auf versteckte Banditen auf|r.
     .complete 92679,1 --1/1 Find Aamelia Windfield
     .target Aamelia Windfield::252800
 step
     --fix loop later
     .goto 2521,46.71,81.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aamelia Windfield::252800|r.
-    *|cRXP_WARN_Sie könnte sich während eines Rollenspiels zwischen Orten bewegen|r.
-    *|cRXP_WARN_Sucht sie aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort|r.
-    .turnin 92679 >>Gebt die Quest Blutzehnt ab
+    *|cRXP_WARN_Sie könnte sich während einer Rollenspielsequenz zwischen Orten bewegen|r.
+    *|cRXP_WARN_Sucht nach ihr aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort|r.
+    .turnin 92679 >>Gebt die Quest Blutzoll ab
     .accept 92682 >>Akzeptiert die Quest Macht Euch nützlich
-    .accept 92684 >>Akzeptiert die Quest Ornery Ornery Galestriders
-    .accept 92683 >>Akzeptiert die Quest Flutterfly Staub
+    .accept 92684 >>Akzeptiert die Quest Störrische störrische Windschreiter
+    .accept 92683 >>Akzeptiert die Quest Flatterfliegenstaub
     .target Aamelia Windfield::252800
 -- step << Alliance
 --     .isOnQuest 92682 -- Make Yourself Useful
@@ -3719,9 +3725,9 @@ step
     -- .goto 2521,48.08,80.63,30,0
     -- .goto 2521,47.43,79.26,30,0
     .goto 2521,46.26,78.04
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Reife Sturmäpfel|r.
-    >>Tötet |cRXP_ENEMY_Hungry Bandits::252802|r |cRXP_WARN_(stealthed)|r.
-    *Jäger-Tipps: Drückt wiederholt Tab, um sie früh anzuvisieren, benutzt Mal des Jägers auf ihnen, damit ihr weglaufen und sie von weiter weg treffen könnt. << Hunter
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Reifen Sturmäpfel|r.
+    >>Tötet |cRXP_ENEMY_Hungrige Banditen::252802|r |cRXP_WARN_(verstohlen)|r.
+    *Jäger-Tipps: Drückt wiederholt Tab, um sie früh anzuvisieren und benutzt Mal des Jägers auf sie, damit ihr weglaufen und sie von weiter weg treffen könnt. << Hunter
     .complete 92682,1 --10/10 Ripe Stormapple
     .complete 92682,2 --5/5 Hungry Bandit slain
     .mob +Hungry Bandit::252802
@@ -3730,23 +3736,23 @@ step << Horde
     .cooldown spell,1259686,>0,1 -- Skysight
     -- .aura 1270893,1800 --Charged
     .goto 2521,48.416,80.537
-    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_neben einer Elementaren Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
 step
     #optional
     #completewith WhatIsMyPurposeA
-    >>Tötet |cRXP_ENEMY_Ornery Galestriders::251707|r. Plündert sie für |T2066012:0|t[|cRXP_LOOT_Lowlands Galestrider Tenderloins|r].
-    *|cRXP_WARN_Seid vorsichtig|r. |cRXP_ENEMY_Ornery Galestriders|r |cRXP_WARN_benutzen|r |T132156:0|t[Staubwolke] |cRXP_WARN_um die Trefferquote von Euch zu reduzieren|r.
+    >>Tötet |cRXP_ENEMY_Störrische Windschreiter::251707|r. Plündert sie für |T2066012:0|t[|cRXP_LOOT_Tieflandwindschreiterfilets|r].
+    *|cRXP_WARN_Seid vorsichtig|r. |cRXP_ENEMY_Störrische Windschreiter|r |cRXP_WARN_benutzen|r |T132156:0|t[Staubwolke] |cRXP_WARN_um eure Trefferchance zu reduzieren|r.
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
     #optional
     #completewith WhatIsMyPurposeA
-    >>Benutzt wiederholt den |T537768:0|t[Flatterfliegenklatsche] auf den |cRXP_ENEMY_Flutterflies::251622|r.
-    >>|TInterface/cursor/crosshair/interact.blp:16|tKlickt auf |cRXP_PICK_Flutterfly Staub|r.
-    *|cRXP_WARN_Falls ein Flutterfly nicht wegfliegt, benutzt die Klatsche noch einmal auf ihm.|r << !Mage !Druid
-    *|cRXP_WARN_Wirkt wiederholt|r |T136071:0|t[Verwandlung] |cRXP_WARN_und benutzt die Klatsche auf demselben Flutterfly für zusätzlichen Staub|r. << Mage
-    *|cRXP_WARN_Wirkt|r |T136100:0|t[Wucherwurzeln] |cRXP_WARN_und benutzt die Klatsche auf demselben Flutterfly für zusätzlichen Staub|r. << Druid
+    >>Benutzt wiederholt die |T537768:0|t[Flatterfliegenklatsche] auf die |cRXP_ENEMY_Flatterfliegen::251622|r
+    >>|TInterface/cursor/crosshair/interact.blp:16|tKlickt auf den |cRXP_PICK_Flatterfliegenstaub|r.
+    *|cRXP_WARN_Falls eine Flatterfliege nicht wegfliegt, benutzt die Klatsche noch einmal auf sie|r << !Mage !Druid
+    *|cRXP_WARN_Wirkt wiederholt|r |T136071:0|t[Verwandlung] |cRXP_WARN_und benutzt die Klatsche auf derselben Flatterfliege für zusätzlichen Staub|r. << Mage
+    *|cRXP_WARN_Wirkt|r |T136100:0|t[Wucherwurzeln] |cRXP_WARN_und benutzt die Klatsche auf derselben Flatterfliege für zusätzlichen Staub|r. << Druid
     .complete 92683,1 --5/5 Flutterfly Dust
     .mob Flutterfly::251622
     .use 253666 -- Flutterfly Swatter
@@ -3755,8 +3761,8 @@ step
     #loop
     .goto 2521,49.085,78.358,12,0
     .goto 2521,48.621,78.385,12,0
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Malfunctioning Wirbelsturm Konstrukt::250929|r.
-    .accept 92698 >>Akzeptiert die Quest What Is My Purpose?
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Fehlerhaftes Wirbelsturmkonstrukt::250929|r.
+    .accept 92698 >>Akzeptiert die Quest Was ist meine Funktion?
     .target Malfunctioning Cyclone Construct::250929
 
 
@@ -3777,23 +3783,23 @@ step
 step
     #optional
     #completewith next
-    >>Tötet |cRXP_ENEMY_Ornery Galestriders::251707|r. Plündert sie für |T2066012:0|t[|cRXP_LOOT_Lowlands Galestrider Tenderloins|r].
-    *|cRXP_WARN_Seid vorsichtig|r. |cRXP_ENEMY_Ornery Galestriders|r |cRXP_WARN_benutzen|r |T132156:0|t[Staubwolke] |cRXP_WARN_um die Trefferquote von Euch zu reduzieren|r.
+    >>Tötet |cRXP_ENEMY_Störrische Windschreiter::251707|r. Plündert sie für |T2066012:0|t[|cRXP_LOOT_Tieflandwindschreiterfilets|r].
+    *|cRXP_WARN_Seid vorsichtig|r. |cRXP_ENEMY_Störrische Windschreiter|r |cRXP_WARN_benutzen|r |T132156:0|t[Staubwolke] |cRXP_WARN_um eure Trefferchance zu reduzieren|r.
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
-    >>Benutzt wiederholt den |T537768:0|t[Flatterfliegenklatsche] auf den |cRXP_ENEMY_Flutterflies::251622|r.
-    >>|TInterface/cursor/crosshair/interact.blp:16|tKlickt auf |cRXP_PICK_Flutterfly Staub|r.
-    *|cRXP_WARN_Falls ein Flutterfly nicht wegfliegt, benutzt die Klatsche noch einmal auf ihm.|r << !Mage !Druid
-    *|cRXP_WARN_Wirkt wiederholt|r |T136071:0|t[Verwandlung] |cRXP_WARN_und benutzt die Klatsche auf demselben Flutterfly für zusätzlichen Staub|r. << Mage
-    *|cRXP_WARN_Wirkt|r |T136100:0|t[Wucherwurzeln] |cRXP_WARN_und benutzt die Klatsche auf demselben Flutterfly für zusätzlichen Staub|r. << Druid
+    >>Benutzt wiederholt die |T537768:0|t[Flatterfliegenklatsche] auf die |cRXP_ENEMY_Flatterfliegen::251622|r
+    >>|TInterface/cursor/crosshair/interact.blp:16|tKlickt auf den |cRXP_PICK_Flatterfliegenstaub|r.
+    *|cRXP_WARN_Falls eine Flatterfliege nicht wegfliegt, benutzt die Klatsche noch einmal auf sie|r << !Mage !Druid
+    *|cRXP_WARN_Wirkt wiederholt|r |T136071:0|t[Verwandlung] |cRXP_WARN_und benutzt die Klatsche auf derselben Flatterfliege für zusätzlichen Staub|r. << Mage
+    *|cRXP_WARN_Wirkt|r |T136100:0|t[Wucherwurzeln] |cRXP_WARN_und benutzt die Klatsche auf derselben Flatterfliege für zusätzlichen Staub|r. << Druid
     .complete 92683,1 --5/5 Flutterfly Dust
     .mob Flutterfly::251622
     .use 253666 -- Flutterfly Swatter
 step
     #label GalestriderTenderloinA
-    >>Tötet |cRXP_ENEMY_Ornery Galestriders::251707|r. Plündert sie für |T2066012:0|t[|cRXP_LOOT_Lowlands Galestrider Tenderloins|r].
-    *|cRXP_WARN_Seid vorsichtig|r. |cRXP_ENEMY_Ornery Galestriders|r |cRXP_WARN_benutzen|r |T132156:0|t[Staubwolke] |cRXP_WARN_um die Trefferquote von Euch zu reduzieren|r.
+    >>Tötet |cRXP_ENEMY_Störrische Windschreiter::251707|r. Plündert sie für |T2066012:0|t[|cRXP_LOOT_Tieflandwindschreiterfilets|r].
+    *|cRXP_WARN_Seid vorsichtig|r. |cRXP_ENEMY_Störrische Windschreiter|r |cRXP_WARN_benutzen|r |T132156:0|t[Staubwolke] |cRXP_WARN_um eure Trefferchance zu reduzieren|r.
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -3802,13 +3808,13 @@ step
     .goto 2521,47.511,78.490,40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aamelia Windfield::252800|r.
     *|cRXP_WARN_Falls ein Tornado in der Nähe ist, benutzt ihn für schnelleres Reisen|r.
-    *|cRXP_WARN_Sie könnte sich während einer Rollenspielsequenz zwischen Orten bewegen.|r
-    *|cRXP_WARN_Sucht nach ihr aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort.|r
-    .turnin 92682 >>Gebt die Quest Macht Euch nützlich ab.
-    .turnin 92684,3 >>Gebt die Quest Ornery Ornery Galestriders ab.
-    .turnin 92698 >>Gebt die Quest What Is My Purpose? ab.
-    .turnin 92683 >>Gebt die Quest Flutterfly Staub ab.
-    .accept 92685 >>Akzeptiert die Quest The Hills Have Augen.
+    *|cRXP_WARN_Sie könnte sich während einer Rollenspielsequenz zwischen Orten bewegen|r.
+    *|cRXP_WARN_Sucht nach ihr aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort|r.
+    .turnin 92682 >>Gebt die Quest Macht Euch nützlich ab
+    .turnin 92684,3 >>Gebt die Quest Störrische störrische Windschreiter ab
+    .turnin 92698 >>Gebt die Quest Was ist meine Funktion? ab
+    .turnin 92683 >>Gebt die Quest Flatterfliegenstaub ab
+    .accept 92685 >>Akzeptiert die Quest Die Hügel der Augen
     .target Aamelia Windfield::252800
 
 -- ============================================================================
@@ -3825,15 +3831,15 @@ step << Horde Shaman
     .xp 10 >>Farmt bis Stufe 10
 step << Horde Shaman
     #completewith next
-    .hs >>Benutzt euren Ruhestein zum Valanaar
+    .hs >>Ruhestein nach Valanaar
     .cooldown item,6948,>0 --Hearthstone
 step << Horde Shaman
     .isQuestAvailable 97243 -- Deliver the News
     -- .subzoneskip 16638,1 -- Valanaar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Donaal Downbreeze::255940|r.
     .vendor 255940 >>Verkauft Müll
-    .collect 1179,20 >>Kauft |T132815:0|t[Eiskalt Milk] << Mage/Druid/Priest/Warlock/Paladin/Hunter/Shaman
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    .collect 1179,20 >>Kauft |T132815:0|t[Eiskalte Milch] << Mage/Druid/Priest/Warlock/Paladin/Hunter/Shaman
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .target Donaal Downbreeze::255940
     .goto 2521,62.180,72.616
@@ -3877,7 +3883,7 @@ step << Horde Shaman
     .target Spirit Healer::6491
 step << Horde Shaman
     .goto 2521,64.380,63.586
-    >>Tötet |cRXP_ENEMY_Skypriest Faladiel::268602|r. Plündert sie für |T839910:0|t[|cRXP_LOOT_Faladiel's Herz|r].
+    >>Tötet |cRXP_ENEMY_Himmelspriester Faladiel::268602|r. Plündert ihn für |T839910:0|t[|cRXP_LOOT_Faladiels Herz|r].
     .complete 97244,1 --|1/1 Faladiel's Heart
     .mob Skypriest Faladiel::268602
 step << Horde Shaman
@@ -3916,25 +3922,25 @@ step << Alliance
     .cooldown spell,1259705,>0,1 -- Read Ley Line
     .aura 1259691,600 --Attuned
     .goto 2521,45.73,80.86
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705
 step
     #completewith next
     #label Bandit Highwaymen
-    *|cRXP_WARN_Legt|r den |T7791298:0|t[Flatterfliegenklatsche] an, falls ihr nicht den |T7791298:0|t[Knüppel der Zephrali] habt. << Rogue
-    >>Tötet |cRXP_ENEMY_Bandit Highwaymen::252820|r. Plündert sie für |T133693:0|t[|cRXP_LOOT_Blood-Stained Räuber Masks|r].
-    *|cRXP_WARN_Achtet|r auf getarnte Feinde im Apfelgarten.
+    *|cRXP_WARN_Legt die|r |T7791298:0|t[Flatterfliegenklatsche] an, falls ihr nicht den |T7791298:0|t[Knüppel der Zephrali] habt. << Rogue
+    >>Tötet |cRXP_ENEMY_Banditenstraßenräuber::252820|r. Plündert sie für die |T133693:0|t[|cRXP_LOOT_Blutbefleckten Banditenmasken|r].
+    *|cRXP_WARN_Achtet auf getarnte Gegner im Apfelgarten|r.
     .complete 92685,1 --7/7 Blood-Stained Bandit Mask
-    .mob Bandit Highwaymen::252820
+    .mob Bandit Highwayman::252820
     .use 263329 << Rogue -- Flutterfly Swatter
 step
     #completewith Bandit Highwaymen
-    .goto 2521,44.81,74.4,30 >>Macht euch euren Weg den Berg hinauf.
-    *|cRXP_WARN_Falls ihr einen Tornado seht, benutzt ihn für schnellere Reisen.|r
+    .goto 2521,44.81,74.4,30 >>Geht den Berg hinauf
+    *|cRXP_WARN_Falls ihr einen Tornado seht, benutzt ihn für schnelleres Reisen|r.
 step << Horde
     #completewith next
-    >>|TInterface/cursor/crosshair/interact.blp:20|tSammelt |cRXP_PICK_Konstrukt-Teile|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Konstruktteile|r.
     .complete 93737,4 --|1/1 Obtain Air Construct Core from the Bandit Camp
 step
     #requires Bandit Highwaymen
@@ -3942,20 +3948,20 @@ step
     .goto 2521,45.615,72.361,35,0
     .goto 2521,43.551,74.999,35,0
     -- .goto 2521,45.760,78.419,35,0
-    >>Tötet |cRXP_ENEMY_Bandit Highwaymen::252820|r. Plündert sie für |T133693:0|t[|cRXP_LOOT_Blood-Stained Räuber Masks|r].
+    >>Tötet |cRXP_ENEMY_Banditenstraßenräuber::252820|r. Plündert sie für die |T133693:0|t[|cRXP_LOOT_Blutbefleckten Banditenmasken|r].
     .complete 92685,1 --7/7 Blood-Stained Bandit Mask
-    .mob Bandit Highwaymen::252820
+    .mob Bandit Highwayman::252820
 step << Horde
     #loop
     .goto 2521,45.615,72.361,35,0
     .goto 2521,43.551,74.999,35,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tSammelt |cRXP_PICK_Konstrukt-Teile|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Konstruktteile|r.
     .complete 93737,4 --|1/1 Obtain Air Construct Core from the Bandit Camp
 step << Horde Shaman
     .goto 2521,42.393,68.887
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Kuramaa's Stump|r.
-    >>Tötet |cRXP_ENEMY_Kuramaa::268605|r. Plündert sie für |T3549050:0|t[|cRXP_LOOT_Kuramaa's Maske|r].
-    *|cRXP_WARN_Er wirft euch zurück und nimmt zusätzlichen Feuerschaden.|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Kuramaas Baumstumpf|r.
+    >>Tötet |cRXP_ENEMY_Kuramaa::268605|r. Plündert ihn für |T3549050:0|t[|cRXP_LOOT_Kuramaas Maske|r].
+    *|cRXP_WARN_Er stößt euch zurück und nimmt zusätzlichen Feuerschaden|r.
     .complete 97245,1 --|1/1 Kuramaa's Mask
     .mob Kuramaa::268605
     .usespell 8024
@@ -3967,10 +3973,10 @@ step
 step
     #completewith next
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aamelia Windfield::252800|r.
-    *|cRXP_WARN_Sie könnte sich während einer Rollenspielsequenz zwischen Orten bewegen.|r
-    *|cRXP_WARN_Sucht nach ihr aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort.|r
-    .turnin 92685 >>Gebt die Quest The Hills Have Augen ab.
-    .accept 92693 >>Akzeptiert die Quest Stand Our Ground << Alliance
+    *|cRXP_WARN_Sie könnte sich während einer Rollenspielsequenz zwischen Orten bewegen|r.
+    *|cRXP_WARN_Sucht nach ihr aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort|r.
+    .turnin 92685 >>Gebt die Quest Die Hügel der Augen ab
+    .accept 92693 >>Akzeptiert die Quest Standhaft bleiben << Alliance
     .target Aamelia Windfield::252800
 step
     .isOnQuest 92685 -- The Hills Have Eyes
@@ -3979,23 +3985,23 @@ step
     .goto 2521,43.84,75.53,30,0
     .goto 2521,44.06,76.19,15,0
     .goto 2521,47.511,78.490
-    .cast 1259416 >>Springt vom Berg ab und benutzt |T132845:0|t[Luftwandeln] |cRXP_WARN_in der Luft|r, um zum Wegpunkt-Ort zu fliegen.
+    .cast 1259416 >>Springt vom Berg ab und benutzt |T132845:0|t[Luftwandeln] |cRXP_WARN_in der Luft|r , um zum Wegpunkt zu fliegen.
     .usespell 1259416
 step
     #loop
     .goto 2521,46.71,81.94,30,0
     .goto 2521,47.511,78.490,30,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aamelia Windfield::252800|r.
-    *|cRXP_WARN_Sie könnte sich während eines Rollenspiels zwischen Orten bewegen|r.
-    *|cRXP_WARN_Sucht sie aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort|r.
-    *Ihr könnt vom Berg abspringen und |T132845:0|t[Luftwandeln] |cRXP_WARN_in der Luft|r benutzen, um zum Wegpunkt-Ort zu fliegen.
-    *|cRXP_WARN_Passt|r auf getarnte Banditen unterwegs auf.
-    .turnin 92685 >>Gebt die Quest The Hills Have Augen ab.
-    .accept 92693 >>Akzeptiert die Quest Stehen Our Ground. << Alliance
+    *|cRXP_WARN_Sie könnte sich während einer Rollenspielsequenz zwischen Orten bewegen|r.
+    *|cRXP_WARN_Sucht nach ihr aus der Ferne oder folgt ihrem Dialog; der Pfeil markiert nur einen ungefähren Ort|r.
+    *Ihr könnt vom Berg abspringen und |T132845:0|t[Luftwandeln] |cRXP_WARN_in der Luft benutzen|r , um zum Wegpunkt zu fliegen.
+    *|cRXP_WARN_Passt auf verstohlene Banditen unterwegs auf|r.
+    .turnin 92685 >>Gebt die Quest Die Hügel der Augen ab
+    .accept 92693 >>Akzeptiert die Quest Standhaft bleiben << Alliance
     .target Aamelia Windfield::252800
 step << Alliance
     .goto 2521,46.71,81.94
-    >>Kehrt zum Haupt-Ort von |cRXP_FRIENDLY_Aamelia Windfield's::252800|r zurück und sprecht mit ihr.
+    >>Kehrt zum Haupt-Ort von |cRXP_FRIENDLY_Aamelia Windfield::252800|r zurück und sprecht mit ihr.
     .complete 92693,1 --1/1 Speak with Aamelia Windfield
     .timer 75,Rollenspiel-Dauer
     .target Aamelia Windfield::252800
@@ -4003,31 +4009,31 @@ step << Alliance
 step << Alliance
     .goto 2521,47.51,78.44
     >>Folgt |cRXP_FRIENDLY_Aamelia Windfield::252800|r. Wartet auf das Rollenspiel.
-    *Wenn Aamelia stehen bleibt, stellt ein Lagerfeuer auf, falls ihr eines habt und keiner in der Nähe ist. Beginnt zu kochen für Fertigkeitspunkte.
-    *|cRXP_WARN_Gebt die Quest ab sofort nach dem Abschluss. Aamelia wird bald danach weglaufen|r.
+    *Wenn Aamelia stehen bleibt, stellt ein Lagerfeuer auf, falls ihr eins habt und keins in der Nähe ist. Beginnt zu kochen für Fertigkeitspunkte.
+    *|cRXP_WARN_Gebt die Quest sofort nach dem Abschluss ab. Aamelia wird direkt danach weglaufen|r.
     .complete 92693,2 --1/1 Follow Aamelia and make your final stand
     .use 279981 -- Basic Campfire Kit
 step << Alliance
     .goto 2521,47.51,78.44
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aamelia Windfield::252800|r.
-    *|cRXP_WARN_Gebt die Quest sofort ab; Aamelia wird bald zu ihrem ursprünglichen Ort zurückkehren|r.
-    .turnin 92693 >>Gebt die Quest Stand Our Ground ab
-    .accept 92703 >>Akzeptiert die Quest Deliver the Neues
+    *|cRXP_WARN_Gebt die Quest sofort ab; Aamelia wird gleich zu ihrem ursprünglichen Ort zurückkehren|r.
+    .turnin 92693 >>Gebt die Quest Standhaft bleiben ab
+    .accept 92703 >>Akzeptiert die Quest Überbringung der Neuigkeiten
     .target Aamelia Windfield::252800
 step << Horde
     .isOnQuest 92703 -- Deliver the News
     .goto 2521,48.445,80.591
     .cooldown spell,1259686,>0,1 -- Skysight
     -- .aura 1270893,1800 --Charged
-    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_neben einer Elementaren Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
 step << Horde !Shaman
     #ignorecorpse
     .isOnQuest 92703 --Deliver the News
     .showwhiledead
     .goto 2521,48.823,83.150,-1
     .goto 2521,54.99,68.14,-1
-    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSterbt und sprecht dann mit dem |cRXP_FRIENDLY_Spirit Heilung::6491|r.
+    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSterbt und sprecht dann mit dem |cRXP_FRIENDLY_Geistheiler::6491|r.
     .skipgossipid 96031
     .skipgossipid 98031
     .target Spirit Healer::6491
@@ -4039,7 +4045,7 @@ step << Horde !Shaman
 step << Alliance
     .isQuestAvailable 92703 -- Deliver the News
     .subzoneskip 16638 -- Valanaar
-    .hs >>Benutzt euren Ruhestein zum Valanaar
+    .hs >>Ruhestein nach Valanaar
     .cooldown item,6948,>0 --Hearthstone
 -- step << Alliance
 --     #completewith Turn in The Missing Scholar
@@ -4056,12 +4062,12 @@ step << Alliance/Horde Hunter
     .isQuestAvailable 92703 -- Deliver the News
     -- .subzoneskip 16638,1 -- Valanaar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Donaal Downbreeze::255940|r.
-    *|cRXP_BUY_Kauft|r |T134534:0|t[Waldpilzkappe] |cRXP_BUY_von ihm|r. |cRXP_BUY_Ihr werdet dies später verwenden um euer Haustier zu füttern|r << Hunter
+    *|cRXP_BUY_Kauft|r |T134534:0|t[Waldpilzkappe] |cRXP_BUY_von ihm|r. |cRXP_BUY_Ihr werdet diese später verwenden, um euren Begleiter zu füttern|r << Hunter
     .vendor 255940 >>Verkauft Müll
-    .collect 1179,20 >>Kauft |T132815:0|t[Eiskalt Milk] << Mage/Druid/Priest/Warlock/Paladin/Hunter
+    .collect 1179,20 >>Kauft |T132815:0|t[Eiskalte Milch] << Mage/Druid/Priest/Warlock/Paladin/Hunter
     .collect 4604,5 << Hunter -- Forest Mushroom
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .target Donaal Downbreeze::255940
     .goto 2521,62.180,72.616
@@ -4080,7 +4086,7 @@ step << Horde Shaman
     .timer 35,Rollenspiel-Dauer
 step << Horde Shaman
     .goto 2521,51.265,85.927
-    >>Wartet auf das Rollenspiel. Benutzt |T135432:0|t[Fackel of Ewige Flamme] auf |cRXP_PICK_Feuerschale der Opfergabe|r.
+    >>Wartet auf das Rollenspiel. Benutzt die |T135432:0|t[Fackel der ewigen Flamme] auf die brennende |cRXP_PICK_Kohlenpfanne der Opfergabe|r.
     .complete 97257,1 --|1/1 Complete the Ritual with Olariaan
     .use 277329 -- Torch of Eternal Flame
 step << Horde Shaman
@@ -4111,8 +4117,8 @@ step << Horde !Hunter
     .isOnQuest 92703 --Deliver the News
     .goto 2521,58.986,75.460
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Railee Thriceforged::257422|r.
-    .vendor 257422 >>|cRXP_WARN_Vendor und repair if needed|r.
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch].
+    .vendor 257422 >>|cRXP_WARN_Verkauft und repariert falls nötig|r.
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch].
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .target Railee Thriceforged::257422
 
@@ -4127,34 +4133,34 @@ step
     .goto 2521,62.05,73.09,8,0
     .goto 2521,62.11,73.33
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Alvarion Windfield::252448|r |cRXP_WARN_im zweiten Stock|r.
-    .turnin 92703,1 >>Gebt die Quest Deliver the Neues ab << Warrior/Shaman/Paladin
-    .turnin 92703,2 >>Gebt die Quest Deliver the Neues ab << Druid/Priest
-    .turnin 92703,3 >>Gebt die Quest Deliver the Neues ab << Rogue
-    .turnin 92703 >>Gebt die Quest Deliver the Neues ab << Hunter/Mage/Warlock
+    .turnin 92703,1 >>Gebt die Quest Überbringung der Neuigkeiten ab << Warrior/Shaman/Paladin
+    .turnin 92703,2 >>Gebt die Quest Überbringung der Neuigkeiten ab << Druid/Priest
+    .turnin 92703,3 >>Gebt die Quest Überbringung der Neuigkeiten ab << Rogue
+    .turnin 92703 >>Gebt die Quest Überbringung der Neuigkeiten ab << Hunter/Mage/Warlock
     .target Alvarion Windfield::252448
 step << Warrior/Shaman/Paladin
     #completewith Accept Catching Wind
     .itemcount 277106,<1 << Warrior/Paladin --Zephrali Smasher
     .itemcount 277109,<1 << Shaman --Zephrali Greatstaff
-    .equip 16,263312 >>|cRXP_WARN_Legt|r |T134435:0|t[Schaufeln] an.
+    .equip 16,263312 >>|cRXP_WARN_Legt die|r |T134435:0|t[Pflanzschaufel] an.
     .use 263312 --Planting Shovel
 step << Druid/Priest
     #completewith Accept Catching Wind
     .itemcount 277109,<1 << Druid --Zephrali Greatstaff
     .itemcount 277108,<1 << Priest --Zephrali Knife
-    .equip 16,263314 >>|cRXP_WARN_Legt|r |T133057:0|t[Latthammer] an.
+    .equip 16,263314 >>|cRXP_WARN_Legt den|r |T133057:0|t[Latthammer] an.
     .use 263314 --Roofing Hammer
 step << Rogue
     #completewith Accept Catching Wind
     .itemcount 277107,<1 --Zephrali Bludgeon
-    .equip 16,263313 >>|cRXP_WARN_Legt|r |T134520:0|t[Treuer Schraubenschlüssel] an.
+    .equip 16,263313 >>|cRXP_WARN_Legt den|r |T134520:0|t[Treuer Schraubenschlüssel] an.
     .use 263313 --Trusty Wrench
 step << Alliance
     #completewith Turn in The Missing Scholar
     .aura 1258510
-    >>Tötet |cRXP_ENEMY_Skyhoppers::251314|r.
-    *|cRXP_WARN_Falls ihr einen Tornado findet, berührt ihn um seinen Geschwindigkeit-Buff zu erhalten|r.
-    *|cRXP_WARN_Solange die Tornado-Geschwindigkeitsverstärkung aktiv ist, vermeidet sie zu töten|r.
+    >>Tötet |cRXP_ENEMY_Himmelshüpfer::251314|r.
+    *|cRXP_WARN_Falls ihr einen Tornado findet, berührt ihn, um seinen Geschwindigkeitsbuff zu erhalten|r.
+    *|cRXP_WARN_Vermeidet es, sie zu töten, während der Tornado-Geschwindigkeitsbuff aktiv ist|r.
     .complete 93949,1 --|8/8 Enchanted Skyhopper Exterminated
     .mob Skyhopper::251314
 -- step << Mage/Priest/Warlock
@@ -4177,22 +4183,22 @@ step << Mage
     .goto 2521,62.887,77.324
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Belann Windwood::256507|r.
     .target Belann Windwood::256507
-    .accept 93791 >>Akzeptiert und sprecht mit Belann
-    .turnin 93791 >>Gebt die Quest ab und sprecht mit Belann
-    .accept 93797 >>Akzeptiert die Quest Boughs in the Wind
+    .accept 93791 >>Akzeptiert die Quest Sprecht mit Belann
+    .turnin 93791 >>Gebt die Quest Sprecht mit Belann ab
+    .accept 93797 >>Akzeptiert die Quest Zweige im Wind
 step << Warrior
     .goto 2521,59.889,72.869
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seena Skybreaker::252377|r.
     .target Seena Skybreaker::252377
-    .accept 94003 >>Akzeptiert die Quest Die Himmelsbrecher Bollwerk
+    .accept 94003 >>Akzeptiert die Quest Das Bollwerk der Himmelsbrecher
 step << Warrior
     .money <0.12
     .xp <10,1
     .goto 2521,59.55,73.3,25,0
     .goto 2521,59.89,72.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seena Skybreaker::252377|r.
-    .train 6546 >>Erlernen |T132155:0|t[Verwunden (Rang 2)]
-    .train 2687 >>Erlernen |T132277:0|t[Blutrausch]
+    .train 6546 >>Erlernt |T132155:0|t[Verwunden (Rang 2)]
+    .train 2687 >>Erlernt |T132277:0|t[Blutrausch]
     .skipgossipid 136813
     .target Seena Skybreaker::252377
 step << Warrior/Paladin
@@ -4203,11 +4209,11 @@ step << Warrior/Paladin
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.28
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7792097:0|t[Zermalmer der Zephrali].
+    >>|cRXP_BUY_Kauft und legt einen|r |T7792097:0|t[Zermalmer der Zephrali] an.
     .collect 277106,1 --Zephrali Smasher
-    .vendor 271465 >>Händler trash und repair if needed.
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt.
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -4217,7 +4223,7 @@ step << Warrior/Paladin
     #completewith Learn << Horde
     .xp <9,1
     .itemcount 277106,1 --Zephrali Smasher
-    .equip 16,277106 >>|cRXP_WARN_Legt|r |T7792097:0|t[Zermalmer der Zephrali] an.
+    .equip 16,277106 >>|cRXP_WARN_Legt den|r |T7792097:0|t[Zermalmer der Zephrali] an.
     .use 277106 --Zephrali Smasher
 step << Shaman/Druid
     .xp <9,1
@@ -4227,11 +4233,11 @@ step << Shaman/Druid
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.48
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7798447:0|t[Großstab der Zephrali].
+    >>|cRXP_BUY_Kauft und legt einen|r |T7798447:0|t[Großstab der Zephrali] an.
     .collect 277109,1 --Zephrali Greatstaff
-    .vendor 271465 >>Händler trash und repair if needed. << Druid
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt. << Druid
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde Druid
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde Druid
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r. << Druid
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -4267,12 +4273,12 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.35
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7791298:0|t[Zephrali Keulen].
-    *Kauft zwei, wenn ihr euch sie leisten könnt und es noch nicht getan habt. Hebt das zweite auf, bis ihr zwei Waffen führen könnt.
+    >>|cRXP_BUY_Kauft und legt einen|r |T7791298:0|t[Knüppel der Zephrali] an.
+    *Kauft zwei, wenn ihr euch sie leisten könnt und es noch nicht getan habt. Hebt Nummer zwei auf, bis ihr beidhändig Waffen führen könnt.
     .collect 277107,1 --Zephrali Bludgeon
-    .vendor 271465 >>Händler trash und repair if needed.
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt.
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -4282,7 +4288,7 @@ step << Rogue
     #completewith Learn << Horde
     .xp <9,1
     .itemcount 277107,1 --Zephrali Bludgeon
-    .equip 16,277107 >>|cRXP_WARN_Legt|r |T7791298:0|t[Knüppel der Zephrali] an.
+    .equip 16,277107 >>|cRXP_WARN_Legt den|r |T7791298:0|t[Knüppel der Zephrali] an.
     .use 277107 --Zephrali Bludgeon
 step << Hunter
     .goto 2521,59.55,73.3,25,0
@@ -4295,8 +4301,8 @@ step << Hunter
     .xp <10,1
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Quel'ana Quickgale::252389|r.
-    .train 13165 >>Erlernen |T136076:0|t[Aspekt des Falken]
-    .train 13549 >>Erlernen |T132204:0|t[Schlangengift (Rang 2)]
+    .train 13165 >>Erlernt |T136076:0|t[Aspekt des Falken]
+    .train 13549 >>Erlernt |T132204:0|t[Schlangenbiss (Rang 2)]
     .skipgossipid 136808
     .target Quel'ana Quickgale::252389
 step << Hunter
@@ -4307,11 +4313,11 @@ step << Hunter
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.82
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7810733:0|t[Zephrali Verbeugen]
+    >>|cRXP_BUY_Kauft und legt einen|r |T7810733:0|t[Bogen der Zephrali] an
     .collect 277110,1 --Collect Zephrali Bow
-    .vendor 271465 >>Händler trash und repair if needed
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -4321,7 +4327,7 @@ step << Hunter
     #completewith Learn << Horde
     .xp <9,1
     .itemcount 277110,1 --Zephrali Bow
-    .equip 18,277110 >>|cRXP_WARN_Legt|r |T7810733:0|t[Bogen der Zephrali] an.
+    .equip 18,277110 >>|cRXP_WARN_Legt den|r |T7810733:0|t[Bogen der Zephrali] an.
     .use 277110 --Zephrali Bow
 step << Horde Druid
     .subzoneskip 16638,1 -- Valanaar
@@ -4333,7 +4339,7 @@ step << Horde Druid
 step << Horde Druid
     .goto 2521,63.983,75.093
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lotheluum Starbreeze::252359|r.
-    .accept 94006 >>Akzeptiert die Quest The Great Ursera Willenskraft
+    .accept 94006 >>Akzeptiert die Quest Der große Urserageist
     .target Lotheluum Starbreeze::252359
 step << Alliance Druid
     .xp <10,1
@@ -4347,18 +4353,18 @@ step << Alliance Druid
     .xp <10,1
     .goto 2521,63.983,75.093
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lotheluum Starbreeze::252359|r.
-    .accept 94006 >>Akzeptiert die Quest The Great Ursera Willenskraft
+    .accept 94006 >>Akzeptiert die Quest Der große Urserageist
     .target Lotheluum Starbreeze::252359
 step << Druid
     .money <0.12
     .xp <10,1
     .goto 2521,63.983,75.093
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lotheluum Starbreeze::252359|r.
-    .train 16689 >>Erlernen |T136063:0|t[Griff der Natur]
+    .train 16689 >>Erlernt |T136063:0|t[Griff der Natur]
     -- .train 99 >>Train |TInterface/Icons/Ability_Druid_DemoralizingRoar:0|t[Demoralizing Roar]
-    .train 1058 >>Erlernen |T136081:0|t[Verjüngung (Rang 2)]
-    .train 5232 >>Erlernen |T136078:0|t[Mal der Wildnis (Rang 2)]
-    .train 8924 >>Erlernen |T136096:0|t[Mondfeuer (Rang 2)]
+    .train 1058 >>Erlernt |T136081:0|t[Verjüngung (Rang 2)]
+    .train 5232 >>Erlernt |T136078:0|t[Mal der Wildnis (Rang 2)]
+    .train 8924 >>Erlernt |T136096:0|t[Mondfeuer (Rang 2)]
     .skipgossipid 140781
     .target Lotheluum Starbreeze::252359
 
@@ -4378,20 +4384,20 @@ step << Mage
     .xp <10,1
     .goto 2521,65.91,80.58
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anathamaas Aetherwind::252373|r
-    .train 168 >>Erlernen |T135843:0|t[Frostschadenrüstung]
-    .train 122 >>Erlernen |T135848:0|t[Frostschadennova]
-    .train 5504 >>Erlernen |T132794:0|t[Wasser herbeizaubern]
+    .train 168 >>Erlernt |T135843:0|t[Frostrüstung]
+    .train 122 >>Erlernt |T135848:0|t[Frostnova]
+    .train 5504 >>Erlernt |T132794:0|t[Wasser herbeizaubern]
     -- .train 587 >>Train |T133952:0|t[Conjure Food]
-    .train 5505 >>Erlernen |T132794:0|t[Wasser herbeizaubern (Rang 2)]
+    .train 5505 >>Erlernt |T132794:0|t[Wasser herbeizaubern (Rang 2)]
     .skipgossipid 136807
     .target Anathamaas Aetherwind::252373
 step << Alliance
     #label Turn in The Missing Scholar
-    *Tragt in jeder Hand |T134520:0|t[Treuer Schraubenschlüssel] |cRXP_WARN_und|r |T7791298:0|t[Flatterfliegenklatsche] |cRXP_WARN_wenn ihr nicht die|r |T7791298:0|t[Knüppel der Zephrali] |cRXP_WARN_habt|r.<< Rogue
+    *Tragt beidhändig den |T134520:0|t[Treuen Schraubenschlüssel] |cRXP_WARN_und die|r |T7791298:0|t[Flatterfliegenklatsche] |cRXP_WARN_, wenn ihr nicht den|r |T7791298:0|t[Knüppel der Zephrali] |cRXP_WARN_habt|r.<< Rogue
     .goto 2521,66.21,79.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Fillion Flamebreeze::253284|r.
-    .turnin 92850 >>Gebt die Quest Die verschwundene Gelehrte 2 ab
-    .accept 99260 >>Akzeptiert die Quest Fillion's Mission
+    .turnin 92850 >>Gebt die Quest Der vermisste Gelehrte ab 2
+    .accept 99260 >>Akzeptiert die Quest Fillions Mission
     .target Fillion Flamebreeze::253284
     .use 263313 << Rogue -- Trusty Wrench
     .use 263329 << Rogue -- Flutterfly Swatter
@@ -4400,9 +4406,9 @@ step << Alliance
     #completewith Accept Catching Wind
     .subzoneskip 16638,1 -- Valanaar
     .aura 1258510
-    >>Tötet |cRXP_ENEMY_Skyhoppers::251314|r.
-    *|cRXP_WARN_Falls ihr einen Tornado findet, berührt ihn, um seine Geschwindigkeitsverstärkung zu erhalten|r.
-    *|cRXP_WARN_Vermeidet es, sie zu töten, während die Tornado-Geschwindigkeit aktiv ist|r.
+    >>Tötet |cRXP_ENEMY_Himmelshüpfer::251314|r.
+    *|cRXP_WARN_Falls ihr einen Tornado findet, berührt ihn, um seinen Geschwindigkeitsbuff zu erhalten|r.
+    *|cRXP_WARN_Vermeidet es, sie zu töten, während der Tornado-Geschwindigkeitsbuff aktiv ist|r.
     .complete 93949,1 --|8/8 Enchanted Skyhopper Exterminated
     .mob Skyhopper::251314
 -- step << Rogue
@@ -4416,8 +4422,8 @@ step << Alliance
     .goto 2521,66.627,79.942
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale::252475|r.
     .target Elaadrin Evengale::252475
-    .turnin 99260 >>Gebt die Quest Fillion's Mission ab
-    .accept 92840 >>Akzeptiert die Quest Ein gefangener Wind
+    .turnin 99260 >>Gebt die Quest Fillions Mission ab
+    .accept 92840 >>Akzeptiert die Quest Windfang
 
 -- ============================================================================
 -- Horde Hunter: Taming the Beast 1
@@ -4429,7 +4435,7 @@ step << Horde Hunter
     .goto 2521,51.968,73.084,35,0
     .goto 2521,53.126,73.502,20,0
     .goto 2521,51.268,69.758,35,0
-    .use 267272 >>|cRXP_WARN_Benutzt von Euch|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf|r |cRXP_ENEMY_Windweise Kriecher::254588|r |cRXP_WARN_auf maximale Reichweite|r.
+    .use 267272 >>|cRXP_WARN_Benutzt eure|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf einen|r |cRXP_ENEMY_Windweisenkriecher::254588|r |cRXP_WARN_auf maximaler Reichweite|r.
     .complete 94978,1 --Tame a Windsong Crawler
     .mob Windsong Crawler::254588
 step << Horde Hunter
@@ -4441,14 +4447,14 @@ step << Horde Hunter
 step << Horde Hunter
     #optional
     #completewith next
-    +|cRXP_WARN_Entlasst euren |cRXP_ENEMY_Windsong Kriecher::254588|r, indem ihr mit der rechten Maustaste auf seinen Einheitenrahmen klickt und 'Entlassen' wählt, andernfalls könnt ihr keinen|r |cRXP_ENEMY_Ornery Galestrider::251707|r zähmen
-    *|cRXP_WARN_Passt auf; es wird euch angreifen, wenn es freigegeben wird|r.
+    +|cRXP_WARN_Gebt euren |cRXP_ENEMY_Windweisenkriecher::254588|r frei, indem ihr auf sein Einheitenfenster rechtsklickt und auf Freigeben klickt, sonst könnt ihr keinen|r Störrischen Windschreiter::251707|cRXP_ENEMY_ zähmen|r
+    *|cRXP_WARN_Passt auf; er wird euch angreifen, wenn er freigegeben wird|r.
 step << Horde Hunter
     #loop
     .goto 2521,60.905,69.414,35,0
     .goto 2521,58.339,68.476,35,0
     .goto 2521,53.799,72.161,35,0
-    .use 267298 >>|cRXP_WARN_Benutzt von Euch|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf|r |cRXP_ENEMY_Ornery Galestrider::251707|r |cRXP_WARN_auf maximale Reichweite|r.
+    .use 267298 >>|cRXP_WARN_Benutzt eure|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf einen|r |cRXP_ENEMY_Störrischen Windschreiter::251707|r |cRXP_WARN_auf maximale Reichweite|r.
     .complete 94979,1 --Tame an Ornery Galestrider
     .mob Ornery Galestrider::251707
 step << Horde Hunter
@@ -4460,8 +4466,8 @@ step << Horde Hunter
 step << Horde Hunter
     #optional
     #completewith next
-    +|cRXP_WARN_Gebt von Euch|cRXP_ENEMY_ Ornery Galestrider::251707|r frei durch Rechtsklick auf seinen Einheitenrahmen und Klick auf Freigeben, andernfalls könnt ihr nicht zähmen|r |cRXP_ENEMY_Vuldren::250874|r
-    *|cRXP_WARN_Passt auf; es wird euch angreifen, wenn es freigegeben wird|r.
+    +|cRXP_WARN_Gebt euren |cRXP_ENEMY_Störrischen Windschreiter::251707|r frei, indem ihr auf sein Einheitenfenster rechtsklickt und auf Freigeben klickt, sonst könnt ihr keinen|r Vuldren::250874|cRXP_ENEMY_ zähmen|r
+    *|cRXP_WARN_Passt auf; er wird euch angreifen, wenn er freigegeben wird|r.
 step << Horde Hunter
     #loop
     --.goto 2521,56.946,67.887,35,0
@@ -4470,7 +4476,7 @@ step << Horde Hunter
     .goto 2521,53.021,81.568,25,0
     .goto 2521,51.647,80.140,25,0
     .goto 2521,48.981,82.669,35,0
-    .use 264163 >> |cRXP_WARN_Benutzt von Euch|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf|r |cRXP_ENEMY_Vuldren::250874|r |cRXP_WARN_auf maximale Reichweite|r.
+    .use 264163 >> |cRXP_WARN_Benutzt eure|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf einen|r |cRXP_ENEMY_Vuldren::250874|r |cRXP_WARN_auf maximale Reichweite|r.
     .complete 94013,1 --Tame a Vuldren
     .mob Vuldren::250874
 step << Horde Hunter
@@ -4488,8 +4494,8 @@ step << Horde Hunter
     .xp <10,1
     .goto 2521,59.605,72.527
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Quel'dora Quickgale::254411|r.
-    .train 4195 >>Erlernen |T136112:0|t[Große Ausdauer]
-    .train 24547 >>Erlernen |T136094:0|t[Natürliche Rüstung]
+    .train 4195 >>Erlernt |T136112:0|t[Große Ausdauer]
+    .train 24547 >>Erlernt |T136094:0|t[Natürliche Rüstung]
     .skipgossipid 97876
     .target Quel'dora Quickgale::254411
 step << Horde Hunter
@@ -4497,8 +4503,8 @@ step << Horde Hunter
     -- .goto 2521,60.905,69.414,35,0
     -- .goto 2521,58.339,68.476,35,0
     -- .goto 2521,53.799,72.161,35,0
-    >>|cRXP_WARN_Wirkt|r |T132164:0|t[Wildtier zähmen] |cRXP_WARN_auf|cRXP_ENEMY_ Windweise Kriecher::254588|r um es zu zähmen|r -- .tame 1997
-    *|cRXP_WARN_HINWEIS:|r Falls alle Krabben tot sind, könnt ihr auch |cRXP_ENEMY_Ornery Galestrider::251707|r zähmen, bis ihr eine Krabbe findet.
+    >>|cRXP_WARN_Wirkt|r |T132164:0|t[Wildtier zähmen] |cRXP_WARN_auf einen |cRXP_ENEMY_ Windweisenkriecher::254588|r um ihn zu zähmen|r -- .tame 1997
+    *|cRXP_WARN_HINWEIS:|r Falls alle Kriecher tot sind, könnt ihr auch einen |cRXP_ENEMY_Störrischen Windschreiter::251707|r zähmen, bis ihr einen Kriecher findet.
     .train 2981 >> |cRXP_WARN_Greift mobs mit ihm an um|r |T132140:0|t[Klaue (Rang 2)] zu lernen
     .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_Hier Klicken für mehr Infos bezüglich Pet Training|r
 	.mob Windsong Crawler::254588
@@ -4506,8 +4512,8 @@ step << Horde Hunter
     .isOnQuest 93317 --Crab Season
     .goto 2521,58.986,75.460
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Railee Thriceforged::257422|r.
-    .vendor 257422 >>|cRXP_WARN_Vendor und repair if needed|r.
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch].
+    .vendor 257422 >>|cRXP_WARN_Verkauft und repariert falls nötig|r.
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch].
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .target Railee Thriceforged::257422
 
@@ -4520,20 +4526,20 @@ step << Alliance
     .isOnQuest 92840 -- Catching Wind
     .subzoneskip 16638,1 -- Valanaar
     .goto 2521,67.41,80.46
-    .subzone 16626 >>Springt von der Klippe herab und erscheint beim |cRXP_FRIENDLY_Spirit Heilung::6491|r erneut.
+    .subzone 16626 >>Springt von der Klippe und belebt euch beim |cRXP_FRIENDLY_Geistheiler::6491|r wieder.
 step << Alliance
     #ignorecorpse
     .subzoneskip 16626,1 -- Gustberry Lowlands
     .isOnQuest 92840 -- Catching Wind
     .showwhiledead
     .goto 2521,54.99,68.14
-    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Spirit Heilung::6491|r.
+    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Geistheiler::6491|r.
     .skipgossipid 96031
     .skipgossipid 98031
     .target Spirit Healer::6491
 step << Alliance !Hunter
     #completewith Protect the Index
-    >>Tötet |cRXP_ENEMY_Windsong Crawlers::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsong Kriecher Fleisch|r].
+    >>Tötet |cRXP_ENEMY_Windweisenkriecher::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsongkriecherfleisch|r].
     .complete 93317,1 --6/6 Windsong Crawler Meat
     .mob Windsong Crawler::254588
     .skipgossipid 98031
@@ -4542,7 +4548,7 @@ step << Alliance Hunter
     #completewith Protect the Index
     .goto 2521,51.56,71.28,40,0
     .goto 2521,50.94,69.46,40,0
-    .use 267272 >> |cRXP_WARN_Benutzt von Euch|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf|r |cRXP_ENEMY_Windweise Kriecher::254588|r |cRXP_WARN_auf maximale Reichweite|r.
+    .use 267272 >> |cRXP_WARN_Benutzt eure|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf einen|r |cRXP_ENEMY_Windweisenkriecher::254588|r |cRXP_WARN_auf maximaler Reichweite|r.
     -- *|cRXP_WARN_Be careful while Resurrection Sickness is active|r.
     .complete 94978,1 --Tame a Windsong Crawler
     .mob Windsong Crawler::254588
@@ -4554,7 +4560,7 @@ step << Alliance
     .goto 2521,48.83,73.54,30,0
     .goto 2521,47.16,72.34,30,0
     .goto 2521,46.55,71.7,30,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     .complete 92840,1 --|6/6 Gather Data on Elemental Currents
     .use 254584 -- Index Esoteria
     .mob Windshaper Elementalist
@@ -4562,7 +4568,7 @@ step << Alliance
 step << Alliance
     #completewith Protect the Index
     .goto 2521,46.52,70.33,30 >>Geht um den Berg.
-    *|cRXP_WARN_Falls ein Tornado in der Nähe ist, berührt ihn, um 40 % erhöhte Bewegungsgeschwindigkeit für 5 Minuten zu erhalten. Schadensverursachung entfernt den Effekt|r.
+    *|cRXP_WARN_Falls ein Tornado in der Nähe ist, berührt ihn, um 40 % erhöhte Bewegungsgeschwindigkeit für 5 Minuten zu erhalten. Schaden auszuteilen entfernt den Effekt|r.
     -- *|cRXP_WARN_Do not use|r |T132845:0|t[Walk on Air] |cRXP_WARN_during this step|r.
 step << Alliance
     #requires Protect the Index
@@ -4572,7 +4578,7 @@ step << Alliance
     .goto 2521,48.25,69,20,0
     .goto 2521,48.68,69.06,20,0
     .goto 2521,48.13,70.15,20,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kristalle|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kristalle|r
     -- *|cRXP_WARN_Do not use|r |T132845:0|t[Walk on Air] |cRXP_WARN_during this step|r.
     .complete 92840,1 --|6/6 Gather Data on Elemental Currents
     .use 254584 -- Index Esoteria
@@ -4580,7 +4586,7 @@ step << Alliance
     .mob Windshaper Guardian
 step << Mage
     .goto 2521,48.59,67.77
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Branch|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Zweig|r.
     .complete 93797,1 --1/1 Wind-Infused Bough
 step << Alliance Hunter
     .isOnQuest 94978 -- Taming the Beast
@@ -4591,7 +4597,7 @@ step << Alliance Hunter
     .goto 2521,52.05,71.71,40,0
     .goto 2521,51.82,72.95,40,0
     .goto 2521,52.81,75.82,40,0
-    .use 267272 >>|cRXP_WARN_Benutzt von Euch|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf|r |cRXP_ENEMY_Windweise Kriecher::254588|r |cRXP_WARN_auf maximale Reichweite|r.
+    .use 267272 >>|cRXP_WARN_Benutzt eure|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf einen|r |cRXP_ENEMY_Windweisenkriecher::254588|r |cRXP_WARN_auf maximaler Reichweite|r.
     .complete 94978,1 --Tame a Windsong Crawler
     .mob Windsong Crawler::254588
 step
@@ -4600,7 +4606,7 @@ step
     .isQuestComplete 94978 << Hunter -- Taming the Beast
     .isQuestComplete 93797 << Mage
     .goto 2521/2991,1525.300,2372.000
-    .subzone 16626 >>Sterbt und erscheint beim |cRXP_FRIENDLY_Spirit Heilung::6491|r erneut.
+    .subzone 16626 >>Sterbt und belebt euch beim |cRXP_FRIENDLY_Geistheiler::6491|r wieder.
 step
     .isQuestComplete 92840 -- Catching Wind
     .isQuestComplete 94978 << Hunter -- Taming the Beast
@@ -4609,15 +4615,15 @@ step
     .subzoneskip 16626,1 --Gustberry Lowlands
     .showwhiledead
     .goto 2521,54.99,68.14
-    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Spirit Heilung::6491|r.
+    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Geistheiler::6491|r.
     .skipgossipid 96031
     .skipgossipid 98031
     .target Spirit Healer::6491
 step << Alliance Hunter/Alliance Mage
     #completewith SkyhopperMultiClass
-    >>Tötet |cRXP_ENEMY_Skyhoppers::251314|r.
+    >>Tötet |cRXP_ENEMY_Himmelshüpfer::251314|r.
     *|cRXP_WARN_Falls ihr einen Tornado findet, berührt ihn, um seinen Geschwindigkeitsbuff zu erhalten|r.
-    *|cRXP_WARN_Vermeidet es, sie zu töten, während die Tornado-Geschwindigkeit aktiv ist|r.
+    *|cRXP_WARN_Vermeidet es, sie zu töten, während der Tornado-Geschwindigkeitsbuff aktiv ist|r.
     .complete 93949,1 --|8/8 Enchanted Skyhopper Exterminated
     .mob Skyhopper::251314
 step << Alliance Hunter
@@ -4629,14 +4635,14 @@ step << Alliance Hunter
 step << Alliance Hunter
     #optional
     #completewith next
-    +|cRXP_WARN_Entlasst euren |cRXP_ENEMY_Windsong Kriecher::254588|r, indem ihr mit der rechten Maustaste auf seinen Einheitenrahmen klickt und 'Entlassen' wählt, andernfalls könnt ihr keinen|r |cRXP_ENEMY_Ornery Galestrider::251707|r zähmen
-    *|cRXP_WARN_Passt auf; es wird euch angreifen, wenn es freigegeben wird|r.
+    +|cRXP_WARN_Gebt euren |cRXP_ENEMY_Windweisenkriecher::254588|r frei, indem ihr auf sein Einheitenfenster rechtsklickt und auf Freigeben klickt, sonst könnt ihr keinen|r Störrischen Windschreiter::251707|cRXP_ENEMY_ zähmen|r
+    *|cRXP_WARN_Passt auf; er wird euch angreifen, wenn er freigegeben wird|r.
 step << Alliance Hunter
     #loop
     .goto 2521,60.905,69.414,35,0
     .goto 2521,58.339,68.476,35,0
     .goto 2521,53.799,72.161,35,0
-    .use 267298 >>|cRXP_WARN_Benutzt von Euch|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf|r |cRXP_ENEMY_Ornery Galestrider::251707|r |cRXP_WARN_auf maximale Reichweite|r.
+    .use 267298 >>|cRXP_WARN_Benutzt eure|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf einen|r |cRXP_ENEMY_Störrischen Windschreiter::251707|r |cRXP_WARN_auf maximale Reichweite|r.
     .complete 94979,1 --Tame an Ornery Galestrider
     .mob Ornery Galestrider::251707
 step << Alliance Hunter
@@ -4655,15 +4661,15 @@ step << Alliance Hunter
 step << Alliance Hunter
     #optional
     #completewith next
-    +|cRXP_WARN_Gebt von Euch|cRXP_ENEMY_ Ornery Galestrider::251707|r frei durch Rechtsklick auf seinen Einheitenrahmen und Klick auf Freigeben, andernfalls könnt ihr nicht zähmen|r |cRXP_ENEMY_Vuldren::250874|r
-    *|cRXP_WARN_Passt auf; es wird euch angreifen, wenn es freigegeben wird|r.
+    +|cRXP_WARN_Gebt euren |cRXP_ENEMY_Störrischen Windschreiter::251707|r frei, indem ihr auf sein Einheitenfenster rechtsklickt und auf Freigeben klickt, sonst könnt ihr keinen|r Vuldren::250874|cRXP_ENEMY_ zähmen|r
+    *|cRXP_WARN_Passt auf; er wird euch angreifen, wenn er freigegeben wird|r.
 step << Alliance Hunter
     .isOnQuest 94013 --Taming the Beast
     .isQuestNotComplete 94013 --Taming the Beast
     .subzoneskip 16638,1
     #label SkyhopperMultiClass
     .goto 2521,57.11,74.49
-    .subzone 16626 >> Betretet Gustberry Lowlands
+    .subzone 16626 >> Betretet Böenbeerentiefland
 step << Alliance Hunter
     #loop
     .goto 2521,54.23,75,40,0
@@ -4675,15 +4681,15 @@ step << Alliance Hunter
     .goto 2521,54.322,75.080,35,0
     .goto 2521,51.925,80.458,35,0
     .goto 2521,52.920,81.509,35,0
-    .use 264163 >>|cRXP_WARN_Benutzt von Euch|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf|r |cRXP_ENEMY_Vuldren::250874|r |cRXP_WARN_auf maximale Reichweite|r.
+    .use 264163 >>|cRXP_WARN_Benutzt eure|r |T132164:0|t[Zähmerrute] |cRXP_WARN_auf einen|r |cRXP_ENEMY_Vuldren::250874|r |cRXP_WARN_auf maximale Reichweite|r.
     .complete 94013,1 --Tame a Vuldren
     .mob Vuldren::250874
     .mob Vuldren Alpha::250874
 step << Alliance Hunter
     #completewith next
-    >>Tötet |cRXP_ENEMY_Skyhoppers::251314|r.
+    >>Tötet |cRXP_ENEMY_Himmelshüpfer::251314|r.
     *|cRXP_WARN_Falls ihr einen Tornado findet, berührt ihn, um seinen Geschwindigkeitsbuff zu erhalten|r.
-    *|cRXP_WARN_Vermeidet es, sie zu töten, während die Tornado-Geschwindigkeit aktiv ist|r.
+    *|cRXP_WARN_Vermeidet es, sie zu töten, während der Tornado-Geschwindigkeitsbuff aktiv ist|r.
     .complete 93949,1 --|8/8 Enchanted Skyhopper Exterminated
     .mob Skyhopper::251314
 step << Alliance Hunter
@@ -4701,8 +4707,8 @@ step << Alliance Hunter
     .xp <10,1
     .goto 2521,59.605,72.527
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Quel'dora Quickgale::254411|r.
-    .train 4195 >>Erlernen |T136112:0|t[Große Ausdauer]
-    .train 24547 >>Erlernen |T136094:0|t[Natürliche Rüstung]
+    .train 4195 >>Erlernt |T136112:0|t[Große Ausdauer]
+    .train 24547 >>Erlernt |T136094:0|t[Natürliche Rüstung]
     .skipgossipid 97876
     .target Quel'dora Quickgale::254411
 step << Alliance Hunter
@@ -4710,8 +4716,8 @@ step << Alliance Hunter
     .goto 2521,60.905,69.414,35,0
     .goto 2521,58.339,68.476,35,0
     .goto 2521,53.799,72.161,35,0
-    >>|cRXP_WARN_Wirkt|r |T132164:0|t[Wildtier zähmen] |cRXP_WARN_auf|cRXP_ENEMY_ Windweise Kriecher::254588|r um es zu zähmen|r -- .tame 1997
-    *|cRXP_WARN_HINWEIS:|r Falls alle Krabben tot sind, könnt ihr auch |cRXP_ENEMY_Ornery Galestrider::251707|r zähmen, bis ihr eine Krabbe findet.
+    >>|cRXP_WARN_Wirkt|r |T132164:0|t[Wildtier zähmen] |cRXP_WARN_auf einen |cRXP_ENEMY_ Windweisenkriecher::254588|r um ihn zu zähmen|r -- .tame 1997
+    *|cRXP_WARN_HINWEIS:|r Falls alle Kriecher tot sind, könnt ihr auch einen |cRXP_ENEMY_Störrischen Windschreiter::251707|r zähmen, bis ihr einen Kriecher findet.
     .train 2981 >> |cRXP_WARN_Greift mobs mit ihm an um|r |T132140:0|t[Klaue (Rang 2)] zu lernen
     .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_Hier Klicken für mehr Infos bezüglich Pet Training|r
 	.mob Windsong Crawler::254588
@@ -4719,7 +4725,7 @@ step << Mage
     #label SkyhopperMultiClass
     .goto 2521,62.89,77.44
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Belann Windwood::256507|r.
-    .turnin 93797 >>Gebt die Quest Boughs in the Wind ab
+    .turnin 93797 >>Gebt die Quest Zweige im Wind ab
     .target Belann Windwood::256507
 step << Mage
     #loop
@@ -4732,7 +4738,7 @@ step << Mage
     .goto 2521,64.18,78.18,30,0
     .goto 2521,63.19,79.17,30,0
     .goto 2521,64.36,80.69,30,0
-    >>Tötet |cRXP_ENEMY_Skyhoppers::251314|r.
+    >>Tötet |cRXP_ENEMY_Himmelshüpfer::251314|r.
     .complete 93949,1 --|8/8 Enchanted Skyhopper Exterminated
     .mob Skyhopper::251314
 -- step << Alliance !Hunter
@@ -4756,7 +4762,7 @@ step << Alliance !Mage/Alliance !Hunter
     .goto 2521,63.8,78.01,30,0
     .goto 2521,63.16,78.97,30,0
     .goto 2521,65.37,78.53,40,0
-    >>Tötet |cRXP_ENEMY_Skyhoppers::251314|r.
+    >>Tötet |cRXP_ENEMY_Himmelshüpfer::251314|r.
     .complete 93949,1 --|8/8 Enchanted Skyhopper Exterminated
     .mob Skyhopper::251314
 
@@ -4829,7 +4835,7 @@ step << Horde Druid
     .goto 2521,65.378,74.886,20,0
     .goto 2521,65.424,71.472,35,0
     .goto 2521,65.905,68.024
-    .subzone 16626 >>Folgt dem Ausgang aus Valanaar
+    .subzone 16626 >>Folgt dem Weg aus Valanaar raus
 step << Horde Druid
     .isOnQuest 94006 -- The Great Ursera Spirit
     .cooldown spell,1259416,>0,1 -- Walk on Air
@@ -4840,7 +4846,7 @@ step << Horde Druid
 step << Horde Druid
     .goto 2521,69.782,61.609
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Urs'endris::255853|r.
-    .turnin 94006 >>Gebt die Quest The Great Ursera Willenskraft ab
+    .turnin 94006 >>Gebt die Quest Der große Urserageist ab
     .accept 94638 >>Akzeptiert die Quest Stärke und Gnade
     .target Urs'endris::255853
 step << Horde Druid
@@ -4848,19 +4854,19 @@ step << Horde Druid
     .cooldown spell,1259686,>0,1 -- Skysight
     -- .aura 1270893,1800 --Charged
     .goto 2521,69.782,61.609
-    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_neben einer Elementaren Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erlangen.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
+    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
 step << Horde Druid
     #completewith next
     .goto 2521,59.59,66.7,30,0
-    >>Tötet |cRXP_ENEMY_Windsong Crawlers::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsong Kriecher Fleisch|r].
+    >>Tötet |cRXP_ENEMY_Windweisenkriecher::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsongkriecherfleisch|r].
     .complete 93317,1 --6/6 Windsong Crawler Meat
 step << Horde
     .goto 2521,59.528,66.902,30,0 << Druid
     .goto 2521,56.81,61.11
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Fendaal Windstone::273017|r.
-    *|cRXP_WARN_Falls ein Tornado in der Nähe ist, berührt ihn, um 40 % erhöhte Bewegungsgeschwindigkeit für 5 Minuten zu erhalten. Schadensverursachung entfernt den Effekt|r.
-    .accept 98512 >>Akzeptiert die Quest Al'Aketh Assassins.
+    *|cRXP_WARN_Falls ein Tornado in der Nähe ist, berührt ihn, um 40 % erhöhte Bewegungsgeschwindigkeit für 5 Minuten zu erhalten. Schaden auszuteilen entfernt den Effekt|r.
+    .accept 98512 >>Akzeptiert die Quest Auftragsmörder der Al'Aketh
     .target Fendaal Windstone::273017
 step << Horde
     #loop
@@ -4868,14 +4874,14 @@ step << Horde
     .goto 2521,54.58,60.52,35,0
     .goto 2521,55.93,60.3,35,0
     .goto 2521,56.04,59.08,35,0
-    >>Tötet |cRXP_ENEMY_Al'Aketh Assassins::254626|r.
-    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Al'Aketh Assassins|r benutzen|r |T132357:0|t[Zerschmettern] |cRXP_WARN_, um euch niederzuschlagen, und|r |T136189:0|t[Finsterer Stoß] |cRXP_WARN_neben ihren Nahkampfangriffen|r.
+    >>Tötet |cRXP_ENEMY_Auftragsmörder der Al'Aketh::254626|r.
+    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Auftragsmörder der Al'Aketh|r benutzen|r |T132357:0|t[Zerschmettern] |cRXP_WARN_, um euch zu Boden zu werfen, und|r |T136189:0|t[Finsterer Stoß] |cRXP_WARN_zusätzlich zu ihren Nahkampfangriffen|r.
     .complete 98512,1 --10/10 Al'Aketh Assassin slain
     .mob Al'Aketh Assassin::254626
 step << Horde
     .goto 2521,56.80,61.10
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Fendaal Windstone::273017|r.
-    .turnin 98512 >>Gebt die Quest Al'Aketh Assassins ab.
+    .turnin 98512 >>Gebt die Quest Auftragsmörder der Al'Aketh ab
     .target Fendaal Windstone::273017
 step << Horde Druid
     .goto 2521,54.284,65.803
@@ -4890,8 +4896,8 @@ step << Horde
     .goto 2521,52.49,57.3,35,0
     .goto 2521,53.55,55.55,35,0
     .goto 2521,54.3,57.94,35,0
-    >>Tötet |cRXP_ENEMY_Windsong Crawlers::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsong Kriecher Fleisch|r].
-    *|cRXP_WARN_HINWEIS:|r Diese Quest ist |cRXP_WARN_OPTIONAL|r. Überspringt diesen Schritt, wenn die Krabben zu sehr umstritten sind.
+    >>Tötet |cRXP_ENEMY_Windweisenkriecher::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsongkriecherfleisch|r].
+    *|cRXP_WARN_HINWEIS:|r Diese Quest ist |cRXP_WARN_OPTIONAL|r. Überspringt diesen Schritt, wenn die Kriecher zu sehr umstritten sind.
     .complete 93317,1 --6/6 Windsong Crawler Meat
 step << Horde
     .subzoneskip 16625,1 -- Windsong Lake
@@ -4899,8 +4905,8 @@ step << Horde
     .goto 2521,52.790,57.628
     .cooldown spell,1259686,>0,1 -- Skysight
     -- .aura 1270893,1800 --Charged
-    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementare Konvergenz|r, um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] zu erhalten.
-    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Geladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sekunden|r.
+    .cast 1259686 >>Benutzt |T1029587:0|t[Himmelssicht] |cRXP_WARN_in der Nähe einer Elementarkonvergenz|r , um |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] zu erhalten.
+    *Während |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Aufgeladen] aktiv ist, erhöht |T1029587:0|t[Himmelssicht] die Bewegungs- und Reitgeschwindigkeit um |cRXP_WARN_30% für 30 Sek.|r.
 step << Horde
     --@THIDDI: Not sure if worth it.
     #loop
@@ -4913,7 +4919,7 @@ step << Horde
     .goto 2521,49.511,45.931,35,0
     .goto 2521,49.917,44.806,35,0
     .goto 2521,50.642,44.296,35,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tSammelt |cRXP_PICK_Konstrukt-Teile|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Konstruktteile|r.
     .complete 93737,3 --|1/1 Obtain Enchanted Gyrozephyr from Windsong Lake
     .mob Windsong Crawler::254588
 step << Horde Druid
@@ -4929,7 +4935,7 @@ step << Horde Druid
     .goto 2521,69.803,61.660
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Urs'endris::255853|r.
     .target Urs'endris::255853
-    .turnin 94638 >>Gebt die Quest Stärke and Gnade ab.
+    .turnin 94638 >>Gebt die Quest Stärke und Gnade ab
 
 -- ============================================================================
 -- Alliance: Branch
@@ -4939,7 +4945,7 @@ step << Alliance
     .isOnQuest 92840 --Catching Wind
     .goto 2521,65.47,80.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Daeann Steelwind::252479|r.
-    .vendor 252479 >>|cRXP_WARN_Vendor trash und repair|r.
+    .vendor 252479 >>|cRXP_WARN_Verkauft Müll und repariert|r.
     .skipgossipid 137531
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch].
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
@@ -4947,25 +4953,25 @@ step << Alliance
 step << Alliance
     .goto 2521,66.63,79.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale::252475|r.
-    .turnin 92840 >>Gebt die Quest Ein gefangener Wind ab.
-    .accept 92834 >>Akzeptiert die Quest Avenged Tenfold.
+    .turnin 92840 >>Gebt die Quest Windfang ab
+    .accept 92834 >>Akzeptiert die Quest Zehnfache Vergeltung
     .accept 92860 >>Akzeptiert die Quest In Service of Zephras.
     .target Elaadrin Evengale::252475
 step << Alliance
     .isQuestAvailable 93320 --Tower Defense
     .goto 2521,66.63,79.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale::252475|r.
-    .accept 92709 >>Akzeptiert die Quest A Grand Adventure
+    .accept 92709 >>Akzeptiert die Quest Ein großes Abenteuer
     .target Elaadrin Evengale::252475
 step << Alliance
     #optional
     #completewith next
     #label Service of Zephras
-    *|cRXP_WARN_Legt den|r |T7810733:0|t[Bogen der Stunden] an. << Hunter
+    *|cRXP_WARN_Legt den|r |T7810733:0|t[Bogen der Stunden] an << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valennia Stormfist::252383|r.
     .turnin 92860 >>Gebt die Quest In Service of Zephras ab.
-    .turnin 93949 >>Gebt die Quest Bugged ab.
-    .accept 93320 >>Akzeptiert die Quest Turmverteidigung.
+    .turnin 93949 >>Gebt die Quest Geplagt ab
+    .accept 93320 >>Akzeptiert die Quest Turmverteidigung
     .disablecheckbox
     .target Valennia Stormfist::252383
     .use 263404 << Hunter -- Bow of Hours
@@ -4980,15 +4986,15 @@ step << Alliance
     .goto 2521,66.31,77.08,5,0
     .goto 2521,66,76.57,8,0
     .goto 2521,66.19,76.22,8,0
-    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm.
-    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen.|r
+    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm
+    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen|r.
 step << Alliance
     #requires Service of Zephras
     .goto 2521,66.18,76.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valennia Stormfist::252383|r.
     .turnin 92860 >>Gebt die Quest In Service of Zephras ab.
-    .turnin 93949 >>Gebt die Quest Bugged ab.
-    .accept 93320 >>Akzeptiert die Quest Turmverteidigung.
+    .turnin 93949 >>Gebt die Quest Geplagt ab
+    .accept 93320 >>Akzeptiert die Quest Turmverteidigung
     .target Valennia Stormfist::252383
 step << Alliance !Druid
     .isNotOnQuest 94896 -- Aid For The Refugees
@@ -4997,14 +5003,14 @@ step << Alliance !Druid
     .cooldown spell,1259416,>0,1 -- Walk on Air
     .goto 2521,66.47,76.64,10,0
     .goto 2521,65.36,71.79
-    .cast 1259416 >>Springt vom Baum ab und benutzt |T132845:0|t[Luftwandeln], um zum Waypoint-Ort zu fliegen.
+    .cast 1259416 >>Springt vom Baum ab und benutzt |T132845:0|t[Luftwandeln], um zum Wegpunkt zu fliegen.
     .usespell 1259416
 step << Alliance
     .goto 2521,65.956,74.309
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ealaane Nimbuswalker::259012|r.
-    *|cRXP_WARN_Tut dies nicht use|r |T132845:0|t[Gehen on Luft] |cRXP_WARN_during this step|r. << Druid
-    .accept 94896 >>Akzeptiert die Quest Hilfe For The Refugees.
-    .accept 94897 >>Akzeptiert die Quest Das Schicksal eines Geliebten.
+    *|cRXP_WARN_Benutzt nicht |r |T132845:0|t[Luftwandeln] |cRXP_WARN_während dieses Schritts|r. << Druid
+    .accept 94896 >>Akzeptiert die Quest Hilfe für die Flüchtlinge
+    .accept 94897 >>Akzeptiert die Quest Das Schicksal eines Geliebten
     .target Ealaane Nimbuswalker::259012
 step << Alliance !Druid
     .isOnQuest 94897 -- The Fate of a Loved One
@@ -5012,16 +5018,16 @@ step << Alliance !Druid
     .cooldown spell,1259705,>0,1 -- Read Ley Line
     .aura 1259691,1800 --Attuned
     .goto 2521,64,74.06
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705
 step << Alliance
     #completewith next
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brawlers::270201|r.
-    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Al'Aketh Windstone Charms|r].
+    >>Tötet |cRXP_ENEMY_Muskelprotze der Al'Aketh::270201|r.
+    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Windsteinamulette der Al'Aketh|r].
    *|cRXP_WARN_Ihr werdet hier Fortschritt machen, aber die Quest wahrscheinlich später an einem anderen Ort abschließen|r.
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Betäubt ihre Heilzauber, falls ihr könnt|r. << !Rogue
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilzauber zu betäuben, bevor sie wirken, falls ihr sie nicht töten könnt|r. << Rogue
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Betäubt ihre Heilzauber, falls ihr könnt|r. << !Rogue
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilzauber zu betäuben, falls ihr sie nicht töten könnt bevor sie wirken|r. << Rogue
     .complete 92834,1 --10/10 Al'Aketh Windstone Charm
     .mob Al'Aketh Healer::254596
     .mob Al'Aketh Brawler::270201
@@ -5035,16 +5041,16 @@ step << Alliance
     .goto 2521,69.64,67.07
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yorana Windyreed::252378|r.
     *|cRXP_WARN_Falls ein Tornado in der Nähe ist, benutzt ihn für schnelleres Reisen|r.
-    .turnin 93320,1 >>Gebt die Quest Turmverteidigung ab. << Rogue/Hunter/Druid/Shaman
-    .turnin 93320,2 >>Gebt die Quest Turmverteidigung ab. << Mage/Priest/Warlock
-    .turnin 93320,3 >>Gebt die Quest Turmverteidigung ab. << Warrior/Paladin
-    .accept 92642 >>Akzeptiert die Quest Logistics stören.
-    .accept 92645 >>Akzeptiert die Quest Zerbrechen the Zackschnabel.
+    .turnin 93320,1 >>Gebt die Quest Turmverteidigung ab << Rogue/Hunter/Druid/Shaman
+    .turnin 93320,2 >>Gebt die Quest Turmverteidigung ab << Mage/Priest/Warlock
+    .turnin 93320,3 >>Gebt die Quest Turmverteidigung ab << Warrior/Paladin
+    .accept 92642 >>Akzeptiert die Quest Störung der Logistik
+    .accept 92645 >>Akzeptiert die Quest Die Brecherin brechen
     .target Yorana Windyreed::252378
 step << Alliance !Druid
     #completewith Commander Belguilos2
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brawlers::270201|r, |cRXP_ENEMY_Al'Aketh Preachers::253195|r, und |cRXP_ENEMY_Al'Aketh Pillagers::253511|r.
-    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Al'Aketh Windstone Charms|r].
+    >>Tötet |cRXP_ENEMY_Muskelprotze der Al'Aketh::270201|r, |cRXP_ENEMY_Prediger der Al'Aketh::253195|r, und |cRXP_ENEMY_Plünderer der Al'Aketh::253511|r.
+    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Windsteinamulette der Al'Aketh|r].
    *|cRXP_WARN_Ihr werdet hier Fortschritt machen, aber die Quest wahrscheinlich später an einem anderen Ort abschließen|r.
     .complete 92834,1 --10/10 Al'Aketh Windstone Charm
     .mob Al'Aketh Brawler::270201
@@ -5053,9 +5059,9 @@ step << Alliance !Druid
 step << Alliance !Druid
     #optional
     #completewith Commander Belguilos2
-    >>Tötet |cRXP_ENEMY_Al'Aketh Healers::254596|r und |cRXP_ENEMY_Al'Aketh Brawlers::270201|r.
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Betäubt ihre Heilungen, wenn ihr könnt|r. << !Rogue
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilungen zu unterbrechen, falls ihr sie nicht töten könnt, bevor sie zaubern|r. << Rogue
+    >>Tötet |cRXP_ENEMY_Heiler der Al'aketh::254596|r und |cRXP_ENEMY_Muskelprotze der Al'Aketh::270201|r.
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Betäubt ihre Heilzauber, falls ihr könnt|r. << !Rogue
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilzauber zu betäuben, falls ihr sie nicht töten könnt bevor sie wirken|r. << Rogue
     .complete 92642,1 --4/4 Al'Aketh Healer slain
     .mob +Al'Aketh Healer::254596
     .complete 92642,2 --8/8 Al'Aketh Brawler slain
@@ -5065,13 +5071,13 @@ step << Alliance !Druid
     .goto 2521,65.71,65.59,30,0
     .goto 2521,65.84,65.02,15,0
     .goto 2521,65.58,65.63
-    >>Tötet |cRXP_ENEMY_Commander Belguilos::252666|r |cRXP_WARN_auf der zweiten Etage im Haus|r.
+    >>Tötet |cRXP_ENEMY_Kommandantin Belguilos::252666|r |cRXP_WARN_auf der zweiten Etage im Haus|r.
     .complete 92645,1 --1/1 Commander Belguilos slain
     .mob Commander Belguilos::252666
 step << Alliance !Druid
     #completewith next
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brawlers::270201|r, |cRXP_ENEMY_Al'Aketh Preachers::253195|r, und |cRXP_ENEMY_Al'Aketh Pillagers::253511|r.
-    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Al'Aketh Windstone Charms|r].
+    >>Tötet |cRXP_ENEMY_Muskelprotze der Al'Aketh::270201|r, |cRXP_ENEMY_Prediger der Al'Aketh::253195|r, und |cRXP_ENEMY_Plünderer der Al'Aketh::253511|r.
+    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Windsteinamulette der Al'Aketh|r].
    *|cRXP_WARN_Ihr werdet hier Fortschritt machen, aber die Quest wahrscheinlich später an einem anderen Ort abschließen|r.
     .complete 92834,1 --10/10 Al'Aketh Windstone Charm
     .mob Al'Aketh Brawler::270201
@@ -5084,9 +5090,9 @@ step << Alliance !Druid
     .goto 2521,64.46,66.11,40,0
     .goto 2521,64.71,67.65,40,0
     .goto 2521,66.59,67.5,40,0
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brawlers::270201|r und |cRXP_ENEMY_Al'Aketh Healers::254596|r.
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Betäubt ihre Heilzauber, falls ihr könnt|r. << !Rogue
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilzauber zu betäuben, bevor sie wirken, falls ihr sie nicht töten könnt|r. << Rogue
+    >>Tötet |cRXP_ENEMY_Muskelprotze der Al'aketh::270201|r und |cRXP_ENEMY_Heiler der Al'aketh::254596|r.
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Betäubt ihre Heilzauber, falls ihr könnt|r. << !Rogue
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilzauber zu betäuben, falls ihr sie nicht töten könnt bevor sie wirken|r. << Rogue
     .complete 92642,1 --4/4 Al'Aketh Healer slain
     .mob +Al'Aketh Healer::254596
     .complete 92642,2 --8/8 Al'Aketh Brawler slain
@@ -5105,21 +5111,21 @@ step << Alliance Druid
     .goto 2521,69.782,61.609
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Urs'endris::255853|r.
     .target Urs'endris::255853
-    .turnin 94006 >>Gebt die Quest The Great Ursera Willenskraft ab.
-    .accept 94638 >>Akzeptiert die Quest Stärke und Gnade.
+    .turnin 94006 >>Gebt die Quest Der große Urserageist ab
+    .accept 94638 >>Akzeptiert die Quest Stärke und Gnade
 step << Alliance Druid
     .subzoneskip 16593,1
     .isOnQuest 92645 --Breaking the Breaker
     .cooldown spell,1259705,>0,1 -- Read Ley Line
     .aura 1259691,1800 --Attuned
     .goto 2521,69.08,61.98
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705
 step << Alliance Druid
     #completewith Commander Belguilos Druid2
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brawlers::270201|r, |cRXP_ENEMY_Al'Aketh Preachers::253195|r, und |cRXP_ENEMY_Al'Aketh Pillagers::253511|r.
-    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Al'Aketh Windstone Charms|r].
+    >>Tötet |cRXP_ENEMY_Muskelprotze der Al'Aketh::270201|r, |cRXP_ENEMY_Prediger der Al'Aketh::253195|r, und |cRXP_ENEMY_Plünderer der Al'Aketh::253511|r.
+    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Windsteinamulette der Al'Aketh|r].
    *|cRXP_WARN_Ihr werdet hier Fortschritt machen, aber die Quest wahrscheinlich später an einem anderen Ort abschließen|r.
     .complete 92834,1 --10/10 Al'Aketh Windstone Charm
     .mob Al'Aketh Brawler::270201
@@ -5128,9 +5134,9 @@ step << Alliance Druid
 step << Alliance Druid
     #optional
     #completewith Commander Belguilos Druid2
-    >>Tötet |cRXP_ENEMY_Al'Aketh Healers::254596|r und |cRXP_ENEMY_Al'Aketh Brawlers::270201|r.
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Betäubt ihre Heilzauber, falls ihr könnt|r. << !Rogue
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilzauber zu betäuben, bevor sie wirken, falls ihr sie nicht töten könnt|r. << Rogue
+    >>Tötet |cRXP_ENEMY_Heiler der Al'aketh::254596|r und |cRXP_ENEMY_Muskelprotze der Al'Aketh::270201|r.
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Betäubt ihre Heilzauber, falls ihr könnt|r. << !Rogue
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilzauber zu betäuben, falls ihr sie nicht töten könnt bevor sie wirken|r. << Rogue
     .complete 92642,1 --4/4 Al'Aketh Healer slain
     .mob +Al'Aketh Healer::254596
     .complete 92642,2 --8/8 Al'Aketh Brawler slain
@@ -5141,24 +5147,24 @@ step << Alliance Druid
     #optional
     #completewith next
     #label Commander Belguilos Druid
-    >>Tötet |cRXP_ENEMY_Rittmeister Belguilos::252666|r |cRXP_WARN_auf der zweiten Etage im Haus|r.
+    >>Tötet |cRXP_ENEMY_Kommandantin Belguilos::252666|r |cRXP_WARN_auf der zweiten Etage im Haus|r.
     .complete 92645,1 --1/1 Commander Belguilos slain
     .mob Commander Belguilos::252666
 step << Alliance Druid
     #completewith Commander Belguilos Druid
-    .goto 2521,67.39,63.3,15 >>Geht über den Berg.
+    .goto 2521,67.39,63.3,15 >>Geht über den Berg
 step << Alliance Druid
     #requires Commander Belguilos Druid
     #label Commander Belguilos Druid2
     .goto 2521,65.31,65.33,20,0
     .goto 2521,65.58,65.63
-    >>Tötet |cRXP_ENEMY_Rittmeister Belguilos::252666|r |cRXP_WARN_auf der zweiten Etage im Haus|r.
+    >>Tötet |cRXP_ENEMY_Kommandantin Belguilos::252666|r |cRXP_WARN_auf der zweiten Etage im Haus|r.
     .complete 92645,1 --1/1 Commander Belguilos slain
     .mob Commander Belguilos::252666
 step << Alliance Druid
     #completewith next
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brawlers::270201|r, |cRXP_ENEMY_Al'Aketh Preachers::253195|r, und |cRXP_ENEMY_Al'Aketh Pillagers::253511|r.
-    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Al'Aketh Windstone Charms|r].
+    >>Tötet |cRXP_ENEMY_Muskelprotze der Al'Aketh::270201|r, |cRXP_ENEMY_Prediger der Al'Aketh::253195|r, und |cRXP_ENEMY_Plünderer der Al'Aketh::253511|r.
+    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Windsteinamulette der Al'Aketh|r].
    *|cRXP_WARN_Ihr werdet hier Fortschritt machen, aber die Quest wahrscheinlich später an einem anderen Ort abschließen|r.
     .complete 92834,1 --10/10 Al'Aketh Windstone Charm
     .mob Al'Aketh Brawler::270201
@@ -5171,9 +5177,9 @@ step << Alliance Druid
     .goto 2521,64.46,66.11,40,0
     .goto 2521,64.71,67.65,40,0
     .goto 2521,66.59,67.5,40,0
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brawlers::270201|r und |cRXP_ENEMY_Al'Aketh Healers::254596|r.
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Betäubt ihre Heilzauber, falls ihr könnt|r. << !Rogue
-    *|cRXP_WARN_|cRXP_ENEMY_Al'Aketh Healers|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilzauber zu betäuben, bevor sie wirken, falls ihr sie nicht töten könnt|r. << Rogue
+    >>Tötet |cRXP_ENEMY_Muskelprotze der Al'aketh::270201|r und |cRXP_ENEMY_Heiler der Al'aketh::254596|r.
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Betäubt ihre Heilzauber, falls ihr könnt|r. << !Rogue
+    *|cRXP_WARN_|cRXP_ENEMY_Heiler der Al'Aketh|r können sich selbst oder andere heilen. Sammelt Energie, um ihre Heilzauber zu betäuben, falls ihr sie nicht töten könnt bevor sie wirken|r. << Rogue
     .complete 92642,1 --4/4 Al'Aketh Healer slain
     .mob +Al'Aketh Healer::254596
     .complete 92642,2 --8/8 Al'Aketh Brawler slain
@@ -5183,21 +5189,21 @@ step << Alliance Druid
 step << Alliance
     .goto 2521,69.61,67.10
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yorana Windyreed::252378|r.
-    .turnin 92645,1 >>Gebt die Quest Zerbrechen the Zackschnabel ab. << Rogue/Hunter/Druid/Shaman
-    .turnin 92645,2 >>Gebt die Quest Zerbrechen the Zackschnabel ab. << Mage/Priest/Warlock
-    .turnin 92645,3 >>Gebt die Quest Zerbrechen the Zackschnabel ab. << Warrior/Paladin
-    .turnin 92642 >>Gebt die Quest Stören Logistics ab.
-    .accept 92880 >>Akzeptiert die Quest Zurückkehren to Valanaar.
+    .turnin 92645,1 >>Gebt die Quest Die Brecherin brechen ab << Rogue/Hunter/Druid/Shaman
+    .turnin 92645,2 >>Gebt die Quest Die Brecherin brechen ab << Mage/Priest/Warlock
+    .turnin 92645,3 >>Gebt die Quest Die Brecherin brechen ab << Warrior/Paladin
+    .turnin 92642 >>Gebt die Quest Störung der Logistik ab
+    .accept 92880 >>Akzeptiert die Quest Rückkehr nach Valanaar
     .target Yorana Windyreed::252378
 step << Alliance
     #optional
     #completewith next
     #label Return to Valanaar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valennia Stormfist::252383|r.
-    .turnin 92880,1 >>Gebt die Quest Zurückkehren to Valanaar ab. << Warrior/Paladin
-    .turnin 92880,2 >>Gebt die Quest Zurückkehren to Valanaar ab. << Rogue -- Quickblade's Dagger
-    .turnin 92880,3 >>Gebt die Quest Zurückkehren to Valanaar ab. << Hunter/Mage/Druid/Priest/Warlock
-    .accept 92881 >>Akzeptiert die Quest The Hoch Elder's Request.
+    .turnin 92880,1 >>Gebt die Quest Rückkehr nach Valanaar ab << Warrior/Paladin
+    .turnin 92880,2 >>Gebt die Quest Rückkehr nach Valanaar ab << Rogue -- Quickblade's Dagger
+    .turnin 92880,3 >>Gebt die Quest Rückkehr nach Valanaar ab << Hunter/Mage/Druid/Priest/Warlock
+    .accept 92881 >>Akzeptiert die Quest Das Gesuch des Hochältesten
     .target Valennia Stormfist::252383
 step << Alliance
     #completewith Return to Valanaar
@@ -5209,22 +5215,22 @@ step << Alliance
     .goto 2521,66.31,77.08,5,0
     .goto 2521,66,76.57,8,0
     .goto 2521,66.19,76.22,8,0
-    .goto 2521,66.44,76.4,5 >>Geht um den Berg herum und klettert dann den Turm hinauf.
+    .goto 2521,66.44,76.4,5 >>Geht um den Berg herum und klettert dann den Turm hinauf
     *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen|r.
 step << Alliance
     #requires Return to Valanaar
     .goto 2521,66.20,76.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valennia Stormfist::252383|r.
-    .turnin 92880,1 >>Gebt die Quest Zurückkehren to Valanaar ab. << Alliance Warrior/Alliance Paladin
-    .turnin 92880,2 >>Gebt die Quest Zurückkehren to Valanaar ab. << Alliance Rogue -- Quickblade's Dagger
-    .turnin 92880,3 >>Gebt die Quest Zurückkehren to Valanaar ab. << Alliance Hunter/Alliance Mage/Alliance Druid/Alliance Priest/Alliance Warlock
-    .accept 92881 >>Akzeptiert die Quest The Hoch Elder's Request.
+    .turnin 92880,1 >>Gebt die Quest Rückkehr nach Valanaar ab << Alliance Warrior/Alliance Paladin
+    .turnin 92880,2 >>Gebt die Quest Rückkehr nach Valanaar ab << Alliance Rogue -- Quickblade's Dagger
+    .turnin 92880,3 >>Gebt die Quest Rückkehr nach Valanaar ab << Alliance Hunter/Alliance Mage/Alliance Druid/Alliance Priest/Alliance Warlock
+    .accept 92881 >>Akzeptiert die Quest Das Gesuch des Hochältesten
     .target Valennia Stormfist::252383
 step << Alliance
     .goto 2521,66.17,76.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talaanis Shadowsong::252476|r.
-    .turnin 92881 >>Gebt die Quest The Hoch Elder's Request ab.
-    .accept 92643 >>Akzeptiert die Quest The Turncoat.
+    .turnin 92881 >>Gebt die Quest Das Gesuch des Hochältesten ab
+    .accept 92643 >>Akzeptiert die Quest Der Abtrünnige
     .target Talaanis::252476
 
 -- ============================================================================
@@ -5238,7 +5244,7 @@ step << Alliance
     .goto 2521,66.47,76.61,8,0
     .goto 2521,66.31,76.18,15,0
     .goto 2521,63.14,76.9
-    .cast 1259416 >>Springt vom Baum ab und benutzt |T132845:0|t[Luftwandeln], um zum Waypoint-Ort zu fliegen.
+    .cast 1259416 >>Springt vom Baum ab und benutzt |T132845:0|t[Luftwandeln], um zum Wegpunkt zu fliegen.
     .usespell 1259416
 step << Alliance
     .subzoneskip 16638,1 -- Valanaar
@@ -5248,7 +5254,7 @@ step << Alliance
     .goto 2521,62.9,77.44,10,0
     .goto 2521,63.96,74.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Belann Windwood::256507|r |cRXP_WARN_im Haus|r.
-    .vendor 256507 >>Händler trash und repair if needed
+    .vendor 256507 >>Verkauft Müll und repariert, falls benötigt
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch].
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .target Belann Windwood::256507
@@ -5262,11 +5268,11 @@ step << Hunter Alliance
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.82
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7810733:0|t[Zephrali Verbeugen]
+    >>|cRXP_BUY_Kauft und legt einen|r |T7810733:0|t[Bogen der Zephrali] an
     .collect 277110,1 --Collect Zephrali Bow
-    .vendor 271465 >>Händler trash und repair if needed
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -5275,7 +5281,7 @@ step << Hunter Alliance
     #completewith secluded house
     .xp <9,1
     .itemcount 277110,1 --Zephrali Bow
-    .equip 18,277110 >>|cRXP_WARN_Legt|r |T7810733:0|t[Bogen der Zephrali] an.
+    .equip 18,277110 >>|cRXP_WARN_Legt den|r |T7810733:0|t[Bogen der Zephrali] an.
     .use 277110 --Zephrali Bow
 step << Warrior Alliance/Paladin Alliance
     .xp <9,1
@@ -5286,11 +5292,11 @@ step << Warrior Alliance/Paladin Alliance
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.28
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7792097:0|t[Zermalmer der Zephrali].
+    >>|cRXP_BUY_Kauft und legt einen|r |T7792097:0|t[Zermalmer der Zephrali] an.
     .collect 277106,1 --Zephrali Smasher
-    .vendor 271465 >>Händler trash und repair if needed.
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt.
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -5299,7 +5305,7 @@ step << Warrior Alliance/Paladin Alliance
     #completewith secluded house
     .xp <9,1
     .itemcount 277106,1 --Zephrali Smasher
-    .equip 16,277106 >>|cRXP_WARN_Legt|r |T7792097:0|t[Zermalmer der Zephrali] an.
+    .equip 16,277106 >>|cRXP_WARN_Legt den|r |T7792097:0|t[Zermalmer der Zephrali] an.
     .use 277106 --Zephrali Smasher
 step << Rogue Alliance
     .xp <9,1
@@ -5310,12 +5316,12 @@ step << Rogue Alliance
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.35
     .goto 2521,59.395,75.730
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Falfaan Halfwind::271465|r |cRXP_WARN_im Haus|r.
-    >>|cRXP_BUY_Buy und equip a|r |T7791298:0|t[Zephrali Keulen].
-    *Kauft zwei, wenn ihr sie euch leisten könnt und noch nicht getan habt. Bewahrt das zweite für später auf, wenn ihr zweihändig kämpfen könnt.
+    >>|cRXP_BUY_Kauft und legt einen|r |T7791298:0|t[Knüppel der Zephrali] an.
+    *Kauft zwei, wenn ihr euch sie leisten könnt und es noch nicht getan habt. Hebt Nummer zwei auf, bis ihr beidhändig Waffen führen könnt.
     .collect 277107,1 --Zephrali Bludgeon
-    .vendor 271465 >>Händler trash und repair if needed.
+    .vendor 271465 >>Verkauft Müll und repariert, falls benötigt.
     *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 141556
     .target Falfaan Halfwind::271465
@@ -5324,7 +5330,7 @@ step << Rogue Alliance
     #completewith secluded house
     .xp <9,1
     .itemcount 277107,1 --Zephrali Bludgeon
-    .equip 16,277107 >>|cRXP_WARN_Legt|r |T7791298:0|t[Knüppel der Zephrali] an.
+    .equip 16,277107 >>|cRXP_WARN_Legt den|r |T7791298:0|t[Knüppel der Zephrali] an.
     .use 277107 --Zephrali Bludgeon
 -- step << Alliance
 --     .subzoneskip 16638,1 -- Valanaar
@@ -5442,7 +5448,7 @@ step << Alliance
     -- .goto 2521,66.49,76.65,8,0
     .goto 2521,68.84,78.42,-1
     .goto 2521,60.74,78.02,-1
-    .subzone 16626 >>Springt von der Klippe herab und erscheint beim |cRXP_FRIENDLY_Spirit Heilung::6491|r erneut.
+    .subzone 16626 >>Springt von der Klippe und belebt euch beim |cRXP_FRIENDLY_Geistheiler::6491|r wieder.
 step << Alliance
     #ignorecorpse
     .subzoneskip 16626,1 -- Gustberry Lowlands
@@ -5450,7 +5456,7 @@ step << Alliance
     .isQuestAvailable 98512 --Al'Aketh Assassins
     .showwhiledead
     .goto 2521,54.99,68.14
-    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Spirit Heilung::6491|r.
+    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Geistheiler::6491|r.
     .skipgossipid 96031
     .skipgossipid 98031
     .target Spirit Healer::6491
@@ -5458,51 +5464,51 @@ step << Alliance
     #label Al'Aketh Assassins Equip Reminder
     .goto 2521,56.81,61.11
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Fendaal Windstone::273017|r.
-    *|cRXP_WARN_Falls ein Tornado in der Nähe ist, berührt ihn, um 40 % erhöhte Bewegungsgeschwindigkeit für 5 Minuten zu erhalten. Schadensverursachung entfernt den Effekt|r.
-    *|cRXP_WARN_Legt|r |T7792097:0|t[Gewetzter Großhammer] an, falls ihr nicht |T7792097:0|t[Zermalmer der Zephrali] habt. << Paladin
-    *|cRXP_WARN_Legt|r |T7798447:0|t[Ausbalancierter Bauernstecken] an, falls ihr nicht |T7792229:0|t[Messer der Zephrali] habt. << Priest/Warlock/Mage
-    *|cRXP_WARN_Legt|r |TInterface/Icons/inv_knife_1h_skybornec60_b_01:0|t[Quickblade's Dagger] an, falls ihr nicht |T7791298:0|t[Knüppel der Zephrali] habt. << Rogue
-    .accept 98512 >>Akzeptiert die Quest Al'Aketh Assassins.
+    *|cRXP_WARN_Falls ein Tornado in der Nähe ist, berührt ihn, um 40 % erhöhte Bewegungsgeschwindigkeit für 5 Minuten zu erhalten. Schaden auszuteilen entfernt den Effekt|r.
+    *|cRXP_WARN_Legt den|r |T7792097:0|t[Gewetzten Großhammer] an, falls ihr keinen |T7792097:0|t[Zermalmer der Zephrali] habt. << Paladin
+    *|cRXP_WARN_Legt den|r |T7798447:0|t[Ausbalancierten Bauernstecken] an, falls ihr kein |T7792229:0|t[Messer der Zephrali] habt. << Priest/Warlock/Mage
+    *|cRXP_WARN_Legt den|r |TInterface/Icons/inv_knife_1h_skybornec60_b_01:0|t[Dolch der Schnellklinge] an, falls ihr keinen |T7791298:0|t[Knüppel der Zephrali] habt. << Rogue
+    .accept 98512 >>Akzeptiert die Quest Auftragsmörder der Al'Aketh
     .target Fendaal Windstone::273017
 step << Alliance
     #optional
     #completewith Fendaal Windstone
-    >>Tötet |cRXP_ENEMY_Al'Aketh Assassins::254626|r.
-    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Al'Aketh Assassins|r benutzen|r |T132357:0|t[Zerschmettern] |cRXP_WARN_, um euch niederzuschlagen, und|r |T136189:0|t[Finsterer Stoß] |cRXP_WARN_neben ihren Nahkampfangriffen|r.
+    >>Tötet |cRXP_ENEMY_Auftragsmörder der Al'Aketh::254626|r.
+    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Auftragsmörder der Al'Aketh|r benutzen|r |T132357:0|t[Zerschmettern] |cRXP_WARN_, um euch zu Boden zu werfen, und|r |T136189:0|t[Finsterer Stoß] |cRXP_WARN_zusätzlich zu ihren Nahkampfangriffen|r.
     .complete 98512,1 --10/10 Al'Aketh Assassin slain
-    .mob Al'Aketh Assassin::254626
+    .mob Al'Aketh Assassin::254626s
 step << Alliance
     #label secluded house
     .goto 2521,56.13,60.26
     >>Folgt dem Pfeil
-    -- *|cRXP_WARN_Be careful while Resurrection Sickness is active|r.
+    *|cRXP_WARN_Wartet, falls die Wiederbelebungsnachwirkungen noch aktiv sind|r.
     .complete 92643,1 --1/1 Find the secluded house in Shen'dar Highlands
 step << Alliance
     .goto 2521,56.05,58.79
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Toten Kultist|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Toten Kultisten|r.
     .complete 92643,2 --1/1 Find the Al'Aketh Turncoat
     .target Dead Cultist::253372
 step << Alliance
     #label Fendaal Windstone
     .goto 2521,56.043,58.785
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dead Kultist::253372|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Toter Kultist::253372|r.
     .target Dead Cultist::253372
-    .turnin 92643 >>Gebt die Quest The Turncoat ab.
-    .accept 92644 >>Akzeptiert die Quest Unfortunate Neues.
+    .turnin 92643 >>Gebt die Quest Der Abtrünnige ab
+    .accept 92644 >>Akzeptiert die Quest Bedauerliche Neuigkeiten
 step << Alliance
     #loop
     .goto 2521,55.27,59.58,35,0
     .goto 2521,54.58,60.52,35,0
     .goto 2521,55.93,60.3,35,0
     .goto 2521,56.04,59.08,35,0
-    >>Tötet |cRXP_ENEMY_Al'Aketh Assassins::254626|r.
-    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Al'Aketh Assassins|r benutzen|r |T132357:0|t[Zerschmettern] |cRXP_WARN_, um euch niederzuschlagen, und|r |T136189:0|t[Finsterer Stoß] |cRXP_WARN_neben ihren Nahkampfangriffen|r.
+    >>Tötet |cRXP_ENEMY_Auftragsmörder der Al'Aketh::254626|r.
+    *|cRXP_WARN_Seid vorsichtig: |cRXP_ENEMY_Auftragsmörder der Al'Aketh|r benutzen|r |T132357:0|t[Zerschmettern] |cRXP_WARN_, um euch zu Boden zu werfen, und|r |T136189:0|t[Finsterer Stoß] |cRXP_WARN_zusätzlich zu ihren Nahkampfangriffen|r.
     .complete 98512,1 --10/10 Al'Aketh Assassin slain
     .mob Al'Aketh Assassin::254626
 step << Alliance
     .goto 2521,56.80,61.10
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Fendaal Windstone::273017|r.
-    .turnin 98512 >>Gebt die Quest Al'Aketh Assassins ab.
+    .turnin 98512 >>Gebt die Quest Auftragsmörder der Al'Aketh ab
     .target Fendaal Windstone::273017
 step << Alliance Druid
     .goto 2521,54.284,65.803
@@ -5519,11 +5525,11 @@ step << Alliance Druid
     .goto 2521,69.803,61.660
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Urs'endris::255853|r.
     .target Urs'endris::255853
-    .turnin 94638 >>Gebt die Quest Stärke and Gnade ab.
+    .turnin 94638 >>Gebt die Quest Stärke und Gnade ab
 step << Alliance Druid
     #completewith Windsong Crawler Meat Druid2
-    >>Tötet |cRXP_ENEMY_Al'Aketh Brawlers::270201|r, |cRXP_ENEMY_Al'Aketh Preachers::253195|r und |cRXP_ENEMY_Al'Aketh Pillagers::253511|r |cRXP_WARN_auf dem Weg|r.
-    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Al'Aketh Windstone Charms|r].
+    >>Tötet |cRXP_ENEMY_Muskelprotze der Al'Aketh::270201|r, |cRXP_ENEMY_Prediger der Al'Aketh::253195|r und |cRXP_ENEMY_Plünderer der Al'Aketh::253511|r |cRXP_WARN_auf dem Weg|r.
+    *Plündert sie für |T1379232:0|t[|cRXP_LOOT_Windsteinamulette der Al'Aketh|r].
    *|cRXP_WARN_Ihr werdet hier Fortschritt machen, aber die Quest wahrscheinlich später an einem anderen Ort abschließen|r.
     .complete 92834,1 --10/10 Al'Aketh Windstone Charm
     .mob Al'Aketh Brawler::270201
@@ -5534,14 +5540,14 @@ step << Alliance Druid
     #completewith next
     #label Windsong Crawler Meat Druid
     .goto 2521,59.59,66.7,30,0
-    >>Tötet |cRXP_ENEMY_Windweise-Kriecher::254588|r |cRXP_WARN_auf dem Weg|r. Beutet sie aus für |T133972:0|t[|cRXP_LOOT_Windweise-Kriecher-Fleisch|r].
+    >>Tötet |cRXP_ENEMY_Windweisenkriecher::254588|r |cRXP_WARN_auf dem Weg|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsongkriecherfleisch|r].
     .complete 93317,1 --6/6 Windsong Crawler Meat
     .mob Windsong Crawler::254588
 step << Alliance Druid
     #completewith Windsong Crawler Meat Druid
     #label Windsong Crawler Meat Druid2
-    .goto 2521,57.25,60.92,50 >>Geht um die Berge herum.
-    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen.|r
+    .goto 2521,57.25,60.92,50 >>Geht um die Berge herum
+    *|cRXP_WARN_Falls ein Tornado vorhanden ist, benutzt ihn für schnelleres Reisen|r.
 step << Alliance Druid
     #requires Windsong Crawler Meat Druid
     #loop
@@ -5551,7 +5557,7 @@ step << Alliance Druid
     .goto 2521,52.49,57.3,35,0
     .goto 2521,53.55,55.55,35,0
     .goto 2521,54.3,57.94,35,0
-    >>Tötet |cRXP_ENEMY_Windsong Crawlers::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsong Kriecher Fleisch|r].
+    >>Tötet |cRXP_ENEMY_Windweisenkriecher::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsongkriecherfleisch|r].
     .complete 93317,1 --6/6 Windsong Crawler Meat
     .mob Windsong Crawler::254588
 step << Alliance
@@ -5563,7 +5569,7 @@ step << Alliance
     .goto 2521,52.49,57.3,35,0
     .goto 2521,53.55,55.55,35,0
     .goto 2521,54.3,57.94,35,0
-    >>Tötet |cRXP_ENEMY_Windsong Crawlers::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsong Kriecher Fleisch|r].
+    >>Tötet |cRXP_ENEMY_Windweisenkriecher::254588|r. Plündert sie für |T133972:0|t[|cRXP_LOOT_Windsongkriecherfleisch|r].
     .complete 93317,1 --6/6 Windsong Crawler Meat
     .mob Windsong Crawler::254588
 
@@ -5580,7 +5586,7 @@ step << Alliance
     .goto 2521,57.17,55.26,40,0
     .goto 2521,57.86,54.69,40,0
     .goto 2521,58.61,52.77,30 >>Geht am Wasserfall vorbei und um den Berg herum.
-    *|cRXP_WARN_Falls ihr einen Tornado seht, benutzt ihn für schnellere Reisen.|r
+    *|cRXP_WARN_Falls ihr einen Tornado seht, benutzt ihn für schnelleres Reisen|r.
 -- step << Horde
 --     .isQuestAvailable 93159 -- The Strange Hermit
 --     .subzoneskip 16631 -- Shadowgale Forest
@@ -5611,7 +5617,7 @@ step << Alliance
 
 step << Warrior
     .goto 2521,56.56,50.36
-    >>Tötet |cRXP_ENEMY_Zaal Sturmschild::257196|r. Plündert sie für |T134959:0|t[|cRXP_LOOT_Skybreaker Bollwerk|r].
+    >>Tötet |cRXP_ENEMY_Zaal Stormshield::257196|r. Plündert ihn für das |T134959:0|t[|cRXP_LOOT_Bollwerk der Himmelsbrecher|r].
     .complete 94003,1 --|1/1 Skybreaker Bulwark
     .mob Zaal Stormshield::257196
 
@@ -5625,8 +5631,8 @@ step << Warrior
 --     .usespell 1259705
 step << Alliance
     #completewith Learn
-    >>Tötet |cRXP_ENEMY_Shadowgale Shrieklings::256092|r.
-    *Plündert sie für |T1508517:0|t[|cRXP_LOOT_Shriekling Krallen|r].
+    >>Tötet |cRXP_ENEMY_Schattenwindkreischlinge::256092|r.
+    *Plündert sie für |T1508517:0|t[|cRXP_LOOT_Kreischlingskrallen|r].
     .complete 92741,1 --8/8 Shriekling Talons
     .mob Shadowgale Shriekling::256092
 step << Alliance
@@ -5636,16 +5642,16 @@ step << Alliance
 step << Horde Druid
     #completewith next
     .goto 2521,59.414,66.946,25,0
-    .goto 2521,58.920,55.010,30,0 >>Geht um den Berg herum.
+    .goto 2521,58.920,55.010,30,0 >>Geht um den Berg.
 step
     #label Learn
     .goto 2521,53.95,38.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Strange Hermit::251684|r.
-    .accept 93159 >>Akzeptiert die Quest The Strange Hermit.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seltsamer Einsiedler::251684|r.
+    .accept 93159 >>Akzeptiert die Quest Der seltsame Einsiedler
     .complete 93159,1 --1/1 Learn more about the Strange Hermit
-    .turnin 93159 >>Gebt die Quest The Strange Hermit ab.
-    .accept 93160 >>Akzeptiert die Quest The Forest's Beute
-    .accept 93172 >>Akzeptiert die Quest Befreit the Hollows
+    .turnin 93159 >>Gebt die Quest Der seltsame Einsiedler ab
+    .accept 93160 >>Akzeptiert die Quest Die Schätze des Waldes
+    .accept 93172 >>Akzeptiert die Quest Die Hüllen befreien
     .target Strange Hermit::251684
     .skipgossipid 135787
     .skipgossipid 135786
@@ -5655,8 +5661,8 @@ step
     .train 4036,3 -- Engineering Trained
     .train 1230656,1 --Reagent Bot
     .goto 2521,53.95,38.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Strange Hermit::251684|r.
-    .accept 98285 >>Akzeptiert die Quest Lager aufschlagen 101: Ingenieurskunst.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seltsamer Einsiedler::251684|r.
+    .accept 98285 >>Akzeptiert die Quest Grundlagen des Zeltens: Ingenieurskunst
     .target Strange Hermit::251684
     .skipgossipid 135787
     .skipgossipid 135786
@@ -5664,12 +5670,12 @@ step
     .skipgossipid 135784 -- no
 step
     #completewith Abandoned Belongings1
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Seeds|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Samen|r
     .complete 93160,1 --8/8 Zephyrseed
 step << Alliance
     #completewith Abandoned Belongings1
-    >>Tötet |cRXP_ENEMY_Shadowgale Shrieklings::256092|r.
-    *Plündert sie für |T1508517:0|t[|cRXP_LOOT_Shriekling Krallen|r].
+    >>Tötet |cRXP_ENEMY_Schattenwindkreischlinge::256092|r.
+    *Plündert sie für |T1508517:0|t[|cRXP_LOOT_Kreischlingskrallen|r].
     .complete 92741,1 --8/8 Shriekling Talons
     .mob Shadowgale Shriekling::256092
 step
@@ -5682,15 +5688,15 @@ step
     --@THIDDI: Not sure if worth it (Wind Hollow Essence).
     #completewith Resaan's Heirloom
     -- >>Kill |cRXP_ENEMY_Wind Hollows::251676|r. Loot them for |T2576094:0|t[|cRXP_LOOT_Wind Hollow Essence|r]. << Horde
-    >>Tötet |cRXP_ENEMY_Wind Hollows::251676|r.
+    >>Tötet |cRXP_ENEMY_Windhülle::251676|r.
     .complete 93172,1 --10/10 Wind Hollow freed
     -- .complete 93736,1 << Horde --10/10 Wind Hollow Essence
     .mob +Wind Hollow::251676
 step
     #optional
     #completewith Resaan's Heirloom
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kisten|r.
-    *|cRXP_WARN_HINWEIS:|r Diese Quest ist optional. Ihr könnt sie überspringen, wenn zu viele Spieler sie durchführen. << Horde
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kisten|r
+    *|cRXP_WARN_HINWEIS:|r Diese Quest ist optional. Ihr könnt sie überspringen, wenn zu viele Spieler konkurrieren. << Horde
     .complete 94896,1 --8/8 Abandoned Belongings
 step
     #label Resaan's Heirloom
@@ -5699,20 +5705,20 @@ step
     .goto 2521,57.25,33.37,25,0
     .goto 2521,57.23,33.4,25,0
     .goto 2521,57.04,29.36
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Resaan Nimbuswalker|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Resaan Nimbuswalker|r
     .complete 94897,1 --1/1 Resaan's Heirloom
     .skipgossipid 138670
     .target Resaan Nimbuswalker::259013
 step << Alliance
     #optional
     #completewith Abandoned BelongingsZ
-    >>Tötet |cRXP_ENEMY_Wind Hollows::251676|r.
+    >>Tötet |cRXP_ENEMY_Windhülle::251676|r.
     .complete 93172,1 --10/10 Wind Hollow freed
     .mob Wind Hollow::251676
 step << Alliance
     #optional
     #completewith Abandoned BelongingsZ
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kisten|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kisten|r
     .complete 94896,1 --8/8 Abandoned Belongings
 step << Alliance
     #label Abandoned BelongingsZ
@@ -5732,8 +5738,8 @@ step << Alliance
     .goto 2521,59.06,31.69,30,0
     .goto 2521,59.15,32.25,30,0
     .goto 2521,59.1,33.38
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705
 step
     #completewith Wind Hollow
@@ -5759,55 +5765,55 @@ step
     --@THIDDI: Not sure if worth it (Wind Hollow Essence).
     #completewith next
     -- >>Kill |cRXP_ENEMY_Wind Hollows::251676|r. Loot them for |T2576094:0|t[|cRXP_LOOT_Wind Hollow Essence|r]. << Horde
-    >>Tötet |cRXP_ENEMY_Wind Hollows::251676|r.
+    >>Tötet |cRXP_ENEMY_Windhülle::251676|r.
     .complete 93172,1 --10/10 Wind Hollow freed
     -- .complete 93736,1 << Horde--10/10 Wind Hollow Essence
     .mob +Wind Hollow::251676
 step
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kisten|r.
-    *|cRXP_WARN_HINWEIS:|r Diese Quest ist optional. Ihr könnt sie überspringen, wenn zu viele Spieler sie durchführen. << Horde
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kisten|r
+    *|cRXP_WARN_HINWEIS:|r Diese Quest ist optional. Ihr könnt sie überspringen, wenn zu viele Spieler konkurrieren. << Horde
     .complete 94896,1 --8/8 Abandoned Belongings
 step
     --@THIDDI: Not sure if worth it (Wind Hollow Essence).
     #label Wind Hollow
     -- >>Kill |cRXP_ENEMY_Wind Hollows::251676|r. Loot them for |T2576094:0|t[|cRXP_LOOT_Wind Hollow Essence|r]. << Horde
-    >>Tötet |cRXP_ENEMY_Wind Hollows::251676|r.
+    >>Tötet |cRXP_ENEMY_Windhülle::251676|r.
     .complete 93172,1 --10/10 Wind Hollow freed
     -- .complete 93736,1 << Horde --10/10 Wind Hollow Essence
     .mob +Wind Hollow::251676
 step << Alliance
     #completewith Unnerving Silence
-    >>Tötet |cRXP_ENEMY_Shadowgale Shrieklings::256092|r.
-    *Plündert sie für |T1508517:0|t[|cRXP_LOOT_Shriekling Krallen|r].
+    >>Tötet |cRXP_ENEMY_Schattenwindkreischlinge::256092|r.
+    *Plündert sie für |T1508517:0|t[|cRXP_LOOT_Kreischlingskrallen|r].
     .complete 92741,1 --8/8 Shriekling Talons
     .mob Shadowgale Shriekling::256092
 step
     #completewith Unnerving Silence
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Seeds|r |cRXP_WARN_besonders um Bäume herum|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Samen|r |cRXP_WARN_besonders um Bäume herum|r.
     .complete 93160,1 --8/8 Zephyrseed
 step
     .goto 2521,61.76,39.14
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elegael Thornpaw::257944|r.
     .target Elegael Thornpaw::257944
-    .turnin 94484 >>Gebt die Quest Unnerving Stille ab
-    .accept 94485 >>Akzeptiert die Quest Tränen of the Lady
-    .accept 94486 >>Akzeptiert die Quest Feders for Binden
-    .accept 94487 >>Akzeptiert die Quest Unwanted and Unwürdig
+    .turnin 94484 >>Gebt die Quest Unangenehme Stille ab
+    .accept 94485 >>Akzeptiert die Quest Die Tränen einer Dame
+    .accept 94486 >>Akzeptiert die Quest Verbindende Federn
+    .accept 94487 >>Akzeptiert die Quest Ungewollt und unwürdig
 step
     #optional
     #completewith Unnerving Silence
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Riss-Moos|r |cRXP_WARN_auf Bäumen|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Damentränenmoos|r |cRXP_WARN_auf Bäumen|r.
     .complete 94485,1 --8/8 Lady's Tear Moss
 step
     #optional
     #completewith Unnerving Silence
-    >>Tötet |cRXP_ENEMY_Shadowgale Shrieklings::256092|r. Plündert sie für |T132927:0|t[|cRXP_LOOT_Pristine Shriekling Feders|r].
+    >>Tötet |cRXP_ENEMY_Schattenwindkreischlinge::256092|r. Plündert sie für |T132927:0|t[|cRXP_LOOT_Makellose Kreischlingsfedern|r].
     .complete 94486,1 --20/20 Pristine Shriekling Feathers
     .mob Shadowgale Shriekling::256092
 step << Alliance
     #completewith next
-    >>Tötet |cRXP_ENEMY_Al'Aketh Footsoldiers::252665|r und |cRXP_ENEMY_Al'Aketh Stormchasers::252664|r.
-    *Plündert sie für |T4622283:0|t[|cRXP_LOOT_Bloody Heirlooms|r] und |T1379232:0|t[|cRXP_LOOT_Al'Aketh Windstone Charms|r].
+    >>Tötet |cRXP_ENEMY_Fußsoldaten der Al'Aketh::252665|r und |cRXP_ENEMY_Sturmjäger der Al'Aketh::252664|r.
+    *Plündert sie für |T4622283:0|t[|cRXP_LOOT_Blutige Erbstücke|r] und |T1379232:0|t[|cRXP_LOOT_Windsteinamulette der Al'Aketh|r].
     .complete 94487,1 --10/10 Bloody Heirloom
     .complete 92834,1 --10/10 Al'Aketh Windstone Charm
     .mob Al'Aketh Footsoldier::252665
@@ -5815,7 +5821,7 @@ step << Alliance
 step
     .goto 2521,63.80,36.03
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Vayn Moongaze::254151|r.
-    .accept 93165 >>Akzeptiert die Quest Gnade Falls on Deaf Ohren
+    .accept 93165 >>Akzeptiert die Quest Unerhörte Gnade
     .target Vayn Moongaze::254151
 step
     #label Unnerving Silence
@@ -5829,12 +5835,12 @@ step
     .goto 2521,64.14,39.18,40,0
     .goto 2521,65.7,36.82,40,0
     .goto 2521,65.63,35.57,40,0
-    >>Tötet |cRXP_ENEMY_Al'Aketh Footsoldiers::252665|r und |cRXP_ENEMY_Al'Aketh Stormchasers::252664|r.
-    *Plündert sie für |T4622283:0|t[|cRXP_LOOT_Bloody Heirlooms|r], |T133856:0|t[|cRXP_LOOT_Al'Aketh Kultist's Ohren|r] und |T1379232:0|t[|cRXP_LOOT_Al'Aketh Windstone Charms|r]. << Alliance
-    *Plündert sie für |T4622283:0|t[|cRXP_LOOT_Bloody Heirlooms|r]. << Horde
+    >>Tötet |cRXP_ENEMY_Fußsoldaten der Al'Aketh::252665|r und |cRXP_ENEMY_Sturmjäger der Al'Aketh::252664|r.
+    *Plündert sie für |T4622283:0|t[|cRXP_LOOT_Blutige Erbstücke|r], |T133856:0|t[|cRXP_LOOT_Ohren von Al'Aketh-Kultisten|r] und |T1379232:0|t[|cRXP_LOOT_Windsteinamulette der Al'Aketh|r]. << Alliance
+    *Plündert sie für |T4622283:0|t[|cRXP_LOOT_Blutige Erbstücke|r]. << Horde
     .complete 94487,1 --10/10 Bloody Heirloom
     .complete 92834,1 << Alliance --10/10 Al'Aketh Windstone Charm
-    .complete 93165,1 << Alliance --10/10 Al'Aketh Cultist's Ear
+    .complete 93165,1 << Alliance --5/5 Al'Aketh Cultist's Ear
     .mob Al'Aketh Footsoldier::252665
     .mob Al'Aketh Stormchaser::252664
 step
@@ -5865,38 +5871,38 @@ step
     --@THIDDI: Not sure if worth it (Pristine Shriekling Feathers).
     #completewith ToHermit << Alliance
     #completewith ForestHollowsB << Horde
-    >>Tötet |cRXP_ENEMY_Shadowgale Shrieklings::256092|r.
-    *Plündert sie für |T1508517:0|t[|cRXP_LOOT_Shriekling Krallen|r] und |T132927:0|t[|cRXP_LOOT_Pristine Shriekling Feders|r]. << Alliance
-    *Plündert sie für |T132927:0|t[|cRXP_LOOT_Pristine Shriekling Feders|r].
+    >>Tötet |cRXP_ENEMY_Schattenwindkreischlinge::256092|r.
+    *Plündert sie für |T1508517:0|t[|cRXP_LOOT_Kreischlingskrallen|r] und |T132927:0|t[|cRXP_LOOT_Makellose Kreischlingsfedern|r]. << Alliance
+    *Plündert sie für die |T132927:0|t[|cRXP_LOOT_Makellosen Kreischlingsfedern|r].
     .complete 92741,1 << Alliance --8/8 Shriekling Talons
     .complete 94486,1 --20/20 Pristine Shriekling Feathers
     .mob +Shadowgale Shriekling::256092
 step << Alliance
     #completewith ToHermit
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Seeds|r |cRXP_WARN_besonders um Bäume herum|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Samen|r |cRXP_WARN_besonders um Bäume herum|r.
     .complete 93160,1 --8/8 Zephyrseed
 step << Alliance
     #optional
     #completewith ToHermit
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Riss-Moos|r |cRXP_WARN_auf Bäumen|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Damentränenmoos|r |cRXP_WARN_auf Bäumen|r.
     .complete 94485,1 --8/8 Lady's Tear Moss
 step << Horde
     #optional
     #completewith ForestHollowsB
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Riss-Moos|r |cRXP_WARN_auf Bäumen|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Damentränenmoos|r |cRXP_WARN_auf Bäumen|r.
     .complete 94485,1 --8/8 Lady's Tear Moss
 step << Horde
     #label ForestHollowsA
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Seeds|r |cRXP_WARN_besonders um Bäume herum|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Samen|r |cRXP_WARN_besonders um Bäume herum|r.
     .complete 93160,1 --8/8 Zephyrseed
 step << Horde
     #label ForestHollowsB
     .goto 2521,53.97,38.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Strange Hermit::251684|r.
-    .turnin 93160 >>Gebt die Quest The Forest's Beute ab
-    .turnin 93172,1 >>Gebt die Quest Befreit the Hollows ab << Rogue/Hunter/Druid/Shaman
-    .turnin 93172,2 >>Gebt die Quest Befreit the Hollows ab << Mage/Priest/Warlock
-    .turnin 93172,3 >>Gebt die Quest Befreit the Hollows ab << Warrior/Paladin
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seltsamer Einsiedler::251684|r.
+    .turnin 93160 >>Gebt die Quest Die Schätze des Waldes ab
+    .turnin 93172,1 >>Gebt die Quest Die Hüllen befreien ab << Rogue/Hunter/Druid/Shaman
+    .turnin 93172,2 >>Gebt die Quest Die Hüllen befreien ab << Mage/Priest/Warlock
+    .turnin 93172,3 >>Gebt die Quest Die Hüllen befreien ab << Warrior/Paladin
     .target Strange Hermit::251684
 -- step << Alliance
 --     --@THIDDI: Not sure if worth it (Pristine Shriekling Feathers).
@@ -5909,18 +5915,18 @@ step << Horde
 step << Alliance
     #label ToHermit
     .goto 2521,53.97,38.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Strange Hermit::251684|r.
-    .turnin 93160 >>Gebt die Quest The Forest's Beute ab
-    .turnin 93172,1 >>Gebt die Quest Befreit the Hollows ab << Rogue/Hunter/Druid/Shaman
-    .turnin 93172,2 >>Gebt die Quest Befreit the Hollows ab << Mage/Priest/Warlock
-    .turnin 93172,3 >>Gebt die Quest Befreit the Hollows ab << Warrior/Paladin
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seltsamer Einsiedler::251684|r.
+    .turnin 93160 >>Gebt die Quest Die Schätze des Waldes ab
+    .turnin 93172,1 >>Gebt die Quest Die Hüllen befreien ab << Rogue/Hunter/Druid/Shaman
+    .turnin 93172,2 >>Gebt die Quest Die Hüllen befreien ab << Mage/Priest/Warlock
+    .turnin 93172,3 >>Gebt die Quest Die Hüllen befreien ab << Warrior/Paladin
     .target Strange Hermit::251684
 step
     .train 4036,3 -- Engineering Trained
     .isQuestComplete 98285 -- Camping 101: Engineering
     .goto 2521,53.97,38.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Strange Hermit::251684|r.
-    .turnin 98285 >>Gebt die Quest Lager aufschlagen 101: Ingenieurskunst ab.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seltsamer Einsiedler::251684|r.
+    .turnin 98285 >>Gebt die Quest Grundlagen des Zeltens: Ingenieurskunst ab
     .target Strange Hermit::251684
 step
     #hidewindow
@@ -5939,35 +5945,35 @@ step
     #optional
     --@THIDDI: Not sure if worth it (Pristine Shriekling Feathers).
     #completewith next
-    >>Tötet |cRXP_ENEMY_Shadowgale Shrieklings::256092|r. Plündert sie für |T1508517:0|t[|cRXP_LOOT_Shriekling Krallen|r] und |T132927:0|t[|cRXP_LOOT_Pristine Shriekling Feders|r]. << Alliance
-    >>Tötet |cRXP_ENEMY_Shadowgale Shrieklings::256092|r. Plündert sie für |T132927:0|t[|cRXP_LOOT_Pristine Shriekling Feders|r].
+    >>Tötet |cRXP_ENEMY_Schattenwindkreischlinge::256092|r. Plündert sie für |T1508517:0|t[|cRXP_LOOT_Kreischlingskrallen|r] und |T132927:0|t[|cRXP_LOOT_Makellose Kreischlingsfedern|r]. << Alliance
+    >>Tötet |cRXP_ENEMY_Schattenwindkreischlinge::256092|r. Plündert sie für |T132927:0|t[|cRXP_LOOT_Makellose Kreischlingsfedern|r].
     .complete 92741,1 << Alliance --8/8 Shriekling Talons
     .complete 94486,1 --20/20 Pristine Shriekling Feathers
     .mob +Shadowgale Shriekling::256092
 step
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Riss-Moos|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Damentränenmoos|r
     .complete 94485,1 --8/8 Lady's Tear Moss
 step
     --@THIDDI: Not sure if worth it (Pristine Shriekling Feathers).
     #label Pristine Shriekling Feathers
-    >>Tötet |cRXP_ENEMY_Shadowgale Shrieklings::256092|r. Plündert sie für |T1508517:0|t[|cRXP_LOOT_Shriekling Krallen|r] und |T132927:0|t[|cRXP_LOOT_Pristine Shriekling Feders|r]. << Alliance
-    >>Tötet |cRXP_ENEMY_Shadowgale Shrieklings::256092|r. Plündert sie für |T132927:0|t[|cRXP_LOOT_Pristine Shriekling Feders|r].
+    >>Tötet |cRXP_ENEMY_Schattenwindkreischlinge::256092|r. Plündert sie für |T1508517:0|t[|cRXP_LOOT_Kreischlingskrallen|r] und |T132927:0|t[|cRXP_LOOT_Makellose Kreischlingsfedern|r]. << Alliance
+    >>Tötet |cRXP_ENEMY_Schattenwindkreischlinge::256092|r. Plündert sie für |T132927:0|t[|cRXP_LOOT_Makellose Kreischlingsfedern|r].
     .complete 92741,1 << Alliance --8/8 Shriekling Talons
     .complete 94486,1 --20/20 Pristine Shriekling Feathers
     .mob +Shadowgale Shriekling::256092
 step
     .goto 2521,61.76,39.13
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elegael Thornpaw::257944|r.
-    .turnin 94485 >>Gebt die Quest Tränen of the Lady ab
-    .turnin 94487 >>Gebt die Quest Unwanted and Unwürdig ab
-    .turnin 94486 >>Gebt die Quest Feders for Binden ab
-    .accept 94488 >>Akzeptiert die Quest The Ties That Binden
-    .accept 94489 >>Akzeptiert die Quest The Wounds of Verrat
+    .turnin 94485 >>Gebt die Quest Die Tränen einer Dame ab
+    .turnin 94487 >>Gebt die Quest Ungewollt und unwürdig ab
+    .turnin 94486 >>Gebt die Quest Verbindende Federn ab
+    .accept 94488 >>Akzeptiert die Quest Blutsbande
+    .accept 94489 >>Akzeptiert die Quest Der Schmerz des Verrats
     .target Elegael Thornpaw::257944
 step
     .isQuestAvailable 94490 -- Ripped Missive
     .goto 2521,65.54,36.3
-    >>Tötet |cRXP_ENEMY_Commander Haalien::253622|r. Plündert sie für |T134161:0|t[|cRXP_LOOT_Severed Kopf|r] und |T135332:0|t[|cRXP_LOOT_Ripped Missive|r].
+    >>Tötet |cRXP_ENEMY_Kommandant Haalien::253622|r. Plündert ihn für |T134161:0|t[|cRXP_LOOT_Kommandant Haaliens abgetrennter Kopf|r] und |T135332:0|t[|cRXP_LOOT_Zerfetztes Schreiben|r].
     .complete 94488,1 --1/1 Commander Haalien's Severed Head
     .mob Commander Haalien::253622
     .collect 265476,1 -- Ripped Missive
@@ -5985,16 +5991,16 @@ step << Horde
     .goto 2521,64.14,39.18,40,0
     .goto 2521,65.7,36.82,40,0
     .goto 2521,65.63,35.57,40,0
-    >>Tötet |cRXP_ENEMY_Al'Aketh Footsoldiers::252665|r und |cRXP_ENEMY_Al'Aketh Stormchasers::252664|r.
-    *Plündert sie für |T133856:0|t[|cRXP_LOOT_Al'Aketh Kultist's Ohren|r].
-    .complete 93165,1 --10/10 Al'Aketh Cultist's Ear
+    >>Tötet |cRXP_ENEMY_Fußsoldaten der Al'Aketh::252665|r und |cRXP_ENEMY_Sturmjäger der Al'Aketh::252664|r.
+    *Plündert sie für die |T133856:0|t[|cRXP_LOOT_Ohren der Al'Aketh-Kultisten|r].
+    .complete 93165,1 --5/5 Al'Aketh Cultist's Ear
     .mob Al'Aketh Footsoldier::252665
     .mob Al'Aketh Stormchaser::252664
 step << Alliance
     #completewith next
     .itemcount 265476,1
-    >>Benutzt die |T134332:0|t[Ripped Missive] in den Taschen von Euch, um die Quest zu beginnen.
-    .accept 94490 >>Akzeptiert die Quest Ripped Missive
+    >>Benutzt das |T134332:0|t[Zerfetzte Schreiben] in euren Taschen, um die Quest zu beginnen.
+    .accept 94490 >>Akzeptiert die Quest Zerfetztes Schreiben
     .use 265476 -- Ripped Missive
 step
     #optional
@@ -6003,15 +6009,15 @@ step
     .goto 2521,63.75,36.44,30,0
     .goto 2521,63.80,36.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Vayn Moongaze::254151|r |cRXP_WARN_am Eingang der Höhle|r.
-    .turnin 93165,1 >>Gebt die Quest Gnade Falls on Deaf Ohren ab << Rogue/Hunter/Druid/Shaman
-    .turnin 93165,2 >>Gebt die Quest Gnade Falls on Deaf Ohren ab << Mage/Priest/Warlock
-    .turnin 93165,3 >>Gebt die Quest Gnade Falls on Deaf Ohren ab << Warrior/Paladin
+    .turnin 93165,1 >>Gebt die Quest Unerhörte Gnade ab << Rogue/Hunter/Druid/Shaman
+    .turnin 93165,2 >>Gebt die Quest Unerhörte Gnade ab << Mage/Priest/Warlock
+    .turnin 93165,3 >>Gebt die Quest Unerhörte Gnade ab << Warrior/Paladin
     .target Vayn Moongaze::254151
 step << Alliance
     .goto 2521,63.80,36.00
     .itemcount 265476,1
-    >>Benutzt die |T134332:0|t[Ripped Missive] in den Taschen von Euch, um die Quest zu beginnen.
-    .accept 94490 >>Akzeptiert die Quest Ripped Missive
+    >>Benutzt das |T134332:0|t[Zerfetzte Schreiben] in euren Taschen, um die Quest zu beginnen.
+    .accept 94490 >>Akzeptiert die Quest Zerfetztes Schreiben
     .use 265476 -- Ripped Missive
 step
     .goto 2521,63.93,33.76,20,0
@@ -6021,7 +6027,7 @@ step
     .goto 2521,64,31.97,15,0
     .goto 2521,64.52,31.88,15,0
     .goto 2521,64.25,31.93
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Druids|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Druiden|r
     .complete 94489,1,2 --7/7 Injured Druids healed
     .target Neyasteel Mossmender::258275
     .target Bryaes Galechaser::258277
@@ -6034,7 +6040,7 @@ step
     .goto 2521,66.13,32.18,15,0
     .goto 2521,65.79,33,15,0
     .goto 2521,65.93,33.55
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Druids|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Druiden|r.
     .complete 94489,1,4 --7/7 Injured Druids healed
     .target Mithraless Sterngale::258288
     .target Baeo Sharpstrike::258289
@@ -6042,21 +6048,21 @@ step
     #loop
     .goto 2521,64.98,34.96,10,0
     .goto 2521,64.51,34.89,10,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Druids|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Druiden|r
     .complete 94489,1,7 --7/7 Injured Druids healed
     .target Nayeela Snarlfang::258138
     .target Telenos Leafwhisper::258137
     .target Naaleos Leafwhisper::258134
 step
     .goto 2521,64.49,34.74
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Jorel Windsinger|r |cRXP_WARN_in der Höhle|r.
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Jorel Windsinger|r |cRXP_WARN_in der Höhle|r.
     .complete 94489,2 --1/1 Find Jorel Windsinger
     .skipgossipid 137859
     .target Jorel Windsinger::258130
 step << Horde
     .itemcount 265476,1
-    >>Benutzt die |T134332:0|t[Ripped Missive] in den Taschen von Euch, um die Quest zu beginnen.
-    .accept 94490 >>Akzeptiert die Quest Ripped Missive
+    >>Benutzt das |T134332:0|t[Zerfetzte Schreiben] in euren Taschen, um die Quest zu beginnen.
+    .accept 94490 >>Akzeptiert die Quest Zerfetztes Schreiben
     .use 265476 -- Ripped Missive
 step
     #optional
@@ -6064,7 +6070,7 @@ step
     #label Wounds of Betrayal
     .goto 2521,63.93,34.5,15,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elegael Thornpaw::257944|r.
-    .turnin 94489 >>Gebt die Quest The Wounds of Verrat ab
+    .turnin 94489 >>Gebt die Quest Der Schmerz des Verrats ab
     .target Elegael Thornpaw::257944
 step
     #completewith Wounds of Betrayal
@@ -6073,13 +6079,13 @@ step
     #requires Wounds of Betrayal
     .goto 2521,61.77,39.14
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elegael Thornpaw::257944|r.
-    .turnin 94489 >>Gebt die Quest The Wounds of Verrat ab
-    .turnin 94490 >>Gebt die Quest Ripped Missive ab
-    .turnin 94488 >>Gebt die Quest The Ties That Binden ab
-    .accept 94491 >>Akzeptiert die Quest The Schicksal of the Den
+    .turnin 94489 >>Gebt die Quest Der Schmerz des Verrats ab
+    .turnin 94490 >>Gebt die Quest Zerfetztes Schreiben ab
+    .turnin 94488 >>Gebt die Quest Blutsbande ab
+    .accept 94491 >>Akzeptiert die Quest Das Schicksal der Höhle
     .target Elegael Thornpaw::257944
 step << Horde
-    .abandon 93165 >>Brecht die Quest Gnade Falls on Deaf Ohren ab
+    .abandon 93165 >>Brecht die Quest Unerhörte Gnade ab
 
 -- ============================================================================
 -- City
@@ -6089,7 +6095,7 @@ step
     .isOnQuest 94491 << Alliance -- The Fate of the Den
     .isOnQuest 94896 << Horde -- Aid For The Refugees
     -- .subzoneskip 16631,1 -- Shadowgale Forest
-    .hs >>Benutzt euren Ruhestein zum Valanaar
+    .hs >>Ruhestein nach Valanaar
     .cooldown item,6948,>0 --Hearthstone
     .use 6948 -- Hearthstone
 
@@ -6099,8 +6105,8 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Donaal Downbreeze::255940|r.
     .vendor 255940 >>Verkauft Müll
     .collect 1179,20 << Mage/Druid/Shaman/Priest/Warlock/Paladin -- Ice Cold Milk
-    *Nicht sell |T133970:0|t[Stringy Fleisch], |T132832:0|t[Kleines Eis], oder |T133972:0|t[Strider Fleisch]. << Alliance
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch]. << Horde
+    *Verkauft kein |T133970:0|t[Sehniges Fleisch], |T132832:0|t[Kleines Ei], oder |T133972:0|t[Schreiterfleisch]. << Alliance
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch]. << Horde
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .skipgossipid 137078
     .target Donaal Downbreeze::255940
@@ -6113,7 +6119,7 @@ step << Alliance Warrior
     .goto 2521,59.886,72.863
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seena Skybreaker::252377|r.
     .target Seena Skybreaker::252377
-    .turnin 94003 >>Gebt die Quest Die Himmelsbrecher Bollwerk ab
+    .turnin 94003 >>Gebt die Quest Das Bollwerk der Himmelsbrecher ab
 -- step << Alliance Rogue
 --     .goto 2521,59.9,72.48
 --     *|cRXP_WARN_Use the Interact Key through the Wall|r
@@ -6139,7 +6145,7 @@ step << Alliance Hunter
     .xp <12,1
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Quel'ana Quickgale::252389|r.
-    .train 14281 >>Erlernen |T132218:0|t[Arkaner Schuss (Rang 2)]
+    .train 14281 >>Erlernt |T132218:0|t[Arkaner Schuss (Rang 2)]
     .target Quel'ana Quickgale::252389
 step << Alliance Warrior
     .money <0.3
@@ -6148,31 +6154,31 @@ step << Alliance Warrior
     .xp <12,1
     .goto 2521,59.89,72.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seena Skybreaker::252377|r.
-    .train 5242 >>Erlernen |T132333:0|t[Schlachtruf (Rang 2)]
+    .train 5242 >>Erlernt |T132333:0|t[Schlachtruf (Rang 2)]
     .train 7384 >>Erlernt |T132223:0|t[Überwältigen]
-    .train 72 >>Erlernen |T132357:0|t[Schildhieb]
+    .train 72 >>Erlernt |T132357:0|t[Schildhieb]
     .skipgossipid 136813
     .target Seena Skybreaker::252377
 step << Alliance Hunter/Alliance Rogue/Alliance Warrior
     .goto 2521,60.64,72.94,8,0
     .goto 2521,60.64,72.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Nyalah Brightfire::257006|r |cRXP_WARN_im Haus|r.
-    .turnin 93317 >>Gebt die Quest Krebs Season ab
+    .turnin 93317 >>Gebt die Quest Krabbensaison ab
     .target Nyalah Brightfire::257006
 step << Alliance
     .goto 2521,63.55,73.45,25,0
     .goto 2521,63.99,75.09
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lotheluum Starbreeze::252359|r.
-    .turnin 94491 >>Gebt die Quest The Schicksal of the Den ab
+    .turnin 94491 >>Gebt die Quest Das Schicksal der Höhle ab
     .target Lotheluum Starbreeze::252359
 step << Alliance Druid
     .money <0.16
     .subzoneskip 16638,1 -- Valanaar
     .xp <12,1
     .goto 2521,45.153,44.225
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Rasche Heilung::254081|r.
-    .train 5229 >>Erlernen |T132126:0|t[Wutanfall]
-    .train 8936 >>Erlernen |T136085:0|t[Nachwachsen]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naeluna Swiftmend::254081|r.
+    .train 5229 >>Erlernt |T132126:0|t[Wutanfall]
+    .train 8936 >>Erlernt |T136085:0|t[Nachwachsen]
     .target Naeluna Swiftmend::254081
 
 -- ============================================================================
@@ -6182,38 +6188,38 @@ step << Horde
     .goto 2521,63.989,75.090
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lotheluum Starbreeze::252359|r.
     .target Lotheluum Starbreeze::252359
-    .turnin 94491 >>Gebt die Quest The Schicksal of the Den ab
+    .turnin 94491 >>Gebt die Quest Das Schicksal der Höhle ab
 step << Horde
     #optional
     .isQuestComplete 94896 --Aid For The Refugees
     .goto 2521,65.95,74.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ealaane Nimbuswalker::259012|r.
-    .turnin 94896 >>Gebt die Quest Hilfe For The Refugees ab
-    .turnin 94897 >>Gebt die Quest The Schicksal of a Geliebt Eins ab
+    .turnin 94896 >>Gebt die Quest Hilfe für die Flüchtlinge ab
+    .turnin 94897 >>Gebt die Quest Das Schicksal eines Geliebten ab
     .target Ealaane Nimbuswalker::259012
 step << Horde
     .goto 2521,65.95,74.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ealaane Nimbuswalker::259012|r.
-    .turnin 94897 >>Gebt die Quest The Schicksal of a Geliebt Eins ab
+    .turnin 94897 >>Gebt die Quest Das Schicksal eines Geliebten ab
     .target Ealaane Nimbuswalker::259012
 step << Horde
     #optional
-    .abandon 94896 >>Brecht die Quest Hilfe For The Refugees ab
+    .abandon 94896 >>Brecht die Quest Hilfe für die Flüchtlinge ab
 step << Alliance
     .goto 2521,65.95,74.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ealaane Nimbuswalker::259012|r.
-    .turnin 94896 >>Gebt die Quest Hilfe For The Refugees ab
-    .turnin 94897 >>Gebt die Quest The Schicksal of a Geliebt Eins ab
+    .turnin 94896 >>Gebt die Quest Hilfe für die Flüchtlinge ab
+    .turnin 94897 >>Gebt die Quest Das Schicksal eines Geliebten ab
     .target Ealaane Nimbuswalker::259012
 step << Alliance
     #optional
     #completewith next
     #label Unfortunate News
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talaanis Shadowsong::252476|r.
-    .turnin 92644,1 >>Gebt die Quest Unfortunate Neues ab << Rogue/Hunter/Druid/Shaman
-    .turnin 92644,2 >>Gebt die Quest Unfortunate Neues ab << Mage/Priest/Warlock
-    .turnin 92644,3 >>Gebt die Quest Unfortunate Neues ab << Warrior/Paladin
-    .accept 94568 >>Akzeptiert die Quest The Cult's True Plans
+    .turnin 92644,1 >>Gebt die Quest Bedauerliche Neuigkeiten ab << Rogue/Hunter/Druid/Shaman
+    .turnin 92644,2 >>Gebt die Quest Bedauerliche Neuigkeiten ab << Mage/Priest/Warlock
+    .turnin 92644,3 >>Gebt die Quest Bedauerliche Neuigkeiten ab << Warrior/Paladin
+    .accept 94568 >>Akzeptiert die Quest Die wahren Pläne des Kults
     .disablecheckbox
     .target Talaanis Shadowsong::252476
 step << Alliance
@@ -6225,15 +6231,15 @@ step << Alliance
     .goto 2521,66.31,77.08,5,0
     .goto 2521,66,76.57,8,0
     .goto 2521,66.19,76.22,8,0
-    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm.
+    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm
 step << Alliance
     #requires Unfortunate News
     .goto 2521,66.17,76.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talaanis Shadowsong::252476|r.
-    .turnin 92644,1 >>Gebt die Quest Unfortunate Neues ab << Rogue/Hunter/Druid/Shaman
-    .turnin 92644,2 >>Gebt die Quest Unfortunate Neues ab << Mage/Priest/Warlock
-    .turnin 92644,3 >>Gebt die Quest Unfortunate Neues ab << Warrior/Paladin
-    .accept 94568 >>Akzeptiert die Quest The Cult's True Plans
+    .turnin 92644,1 >>Gebt die Quest Bedauerliche Neuigkeiten ab << Rogue/Hunter/Druid/Shaman
+    .turnin 92644,2 >>Gebt die Quest Bedauerliche Neuigkeiten ab << Mage/Priest/Warlock
+    .turnin 92644,3 >>Gebt die Quest Bedauerliche Neuigkeiten ab << Warrior/Paladin
+    .accept 94568 >>Akzeptiert die Quest Die wahren Pläne des Kults
     .target Talaanis Shadowsong::252476
 step << Alliance
     #optional
@@ -6258,7 +6264,7 @@ step << Alliance
 step << Alliance
     .goto 2521,66.17,76.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talaanis Shadowsong::252476|r |cRXP_WARN_neben euch|r.
-    .turnin 94568 >>Gebt die Quest The Cult's True Plans ab
+    .turnin 94568 >>Gebt die Quest Die wahren Pläne des Kults ab
     .accept 92640 >>Akzeptiert die Quest Verzweifelte Zeiten
     .target Talaanis Shadowsong::252476
 step << Alliance
@@ -6274,7 +6280,7 @@ step << Alliance
     .cooldown spell,1259416,>0,1 -- Walk on Air
     .goto 2521,66.49,76.64,8,0
     .goto 2521,63.33,78.16
-    .cast 1259416 >>Springt vom Baum ab und benutzt |T132845:0|t[Luftwandeln], um zum Waypoint-Ort zu fliegen.
+    .cast 1259416 >>Springt vom Baum ab und benutzt |T132845:0|t[Luftwandeln], um zum Wegpunkt zu fliegen.
     .usespell 1259416
 step << Alliance
     .goto 2521,63.33,78.16,30,0
@@ -6295,7 +6301,7 @@ step << Alliance
     .goto 2521,63.35,78.58,30,0
     .goto 2521,66.34,79.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Iaadaria Bitterwind::253004|r.
-    .turnin 92741 >>Gebt die Quest Unwelcome Besucher ab
+    .turnin 92741 >>Gebt die Quest Unwillkommene Besucher ab
     .target Iaadaria Bitterwind::253004
 step << Alliance
     .goto 2521,66.54,79.89
@@ -6307,20 +6313,20 @@ step << Alliance
 step << Alliance
     .goto 2521,66.628,79.936
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale::252475|r.
-    .turnin 92834,1 >>Gebt die Quest Avenged Tenfold ab << Rogue/Hunter/Druid/Shaman
-    .turnin 92834,2 >>Gebt die Quest Avenged Tenfold ab << Mage/Priest/Warlock
-    .turnin 92834,3 >>Gebt die Quest Avenged Tenfold ab << Warrior/Paladin
-    .turnin -92709 >>Gebt die Quest A Grand Adventure ab
+    .turnin 92834,1 >>Gebt die Quest Zehnfache Vergeltung ab << Rogue/Hunter/Druid/Shaman
+    .turnin 92834,2 >>Gebt die Quest Zehnfache Vergeltung ab << Mage/Priest/Warlock
+    .turnin 92834,3 >>Gebt die Quest Zehnfache Vergeltung ab << Warrior/Paladin
+    .turnin -92709 >>Gebt die Quest Ein großes Abenteuer ab
     .target Elaadrin Evengale::252475
 step << Alliance Mage
     .money <0.24
     .xp <12,1
     .goto 2521,65.91,80.58
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anathamaas Aetherwind::252373|r.
-    .train 145 >>Erlernen |T135812:0|t[Feuerball (Rang 3)]
-    .train 604 >>Erlernen |T136006:0|t[Magie dämpfen]
+    .train 145 >>Erlernt |T135812:0|t[Feuerball (Rang 3)]
+    .train 604 >>Erlernt |T136006:0|t[Magie dämpfen]
     -- .train 597 >>Train |T133952:0|t[Conjure Food (Rank 2)]
-    .train 130 >>Erlernen |T135992:0|t[Langsamer Fallen]
+    .train 130 >>Erlernt |T135992:0|t[Langsamer Fall]
     .skipgossipid 136807
     .target Anathamaas Aetherwind::252373
 step << Alliance
@@ -6345,7 +6351,7 @@ step << Alliance
     .goto 2521,66.31,77.08,5,0
     .goto 2521,66,76.57,8,0
     .goto 2521,66.19,76.22,8,0
-    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm.
+    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm
 step << Alliance
     #requires Prepare for Battle
     .goto 2521,66.18,76.65
@@ -6363,7 +6369,7 @@ step << Alliance
     .goto 2521,66.49,76.64,8,0
     .goto 2521,66.39,76.26,10,0
     .goto 2521,63.9,74.16
-    .cast 1259416 >>Springt vom Baum ab und benutzt |T132845:0|t[Luftwandeln], um zum Waypoint-Ort zu fliegen.
+    .cast 1259416 >>Springt vom Baum ab und benutzt |T132845:0|t[Luftwandeln], um zum Wegpunkt zu fliegen.
     .usespell 1259416
 step << Alliance
     .subzoneskip 16638,1 -- Valanaar
@@ -6371,8 +6377,8 @@ step << Alliance
     .cooldown spell,1259705,>0,1 -- Read Ley Line
     .aura 1259691,1800 --Attuned
     .goto 2521,63.9,74.16
-    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie erschließen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erlangen.
-    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie erschließen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
+    .cast 1259705 >>Benutzt |T236219:0|t[Leylinie lesen] |cRXP_WARN_nahe einer Leylinie|r, um |T135737:0|t[Eingestimmt] zu erhalten.
+    *Während |T135737:0|t[Eingestimmt] aktiv ist, erhöht |T236219:0|t[Leylinie lesen] die passive Mana- und Gesundheitsregeneration um |cRXP_WARN_100% für 15 Sek.|r.
     .usespell 1259705
 step << Alliance
     .goto 2521,63.99,74.1,40,0
@@ -6387,7 +6393,7 @@ step << Alliance !Hunter !Rogue !Warrior
     .goto 2521,60.64,72.94,8,0
     .goto 2521,60.64,72.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Nyalah Brightfire::257006|r |cRXP_WARN_im Haus|r.
-    .turnin 93317 >>Gebt die Quest Krebssaison ab
+    .turnin 93317 >>Gebt die Quest Krabbensaison ab
     .target Nyalah Brightfire::257006
 
 -- ============================================================================
@@ -6397,14 +6403,14 @@ step << Alliance !Hunter !Rogue !Warrior
 step << Alliance
     .goto 2521,61.15,70.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valennia Stormfist|r.
-    .accept 92947 >>Akzeptiert die Quest Making Our Bewegen
+    .accept 92947 >>Akzeptiert die Quest Unser Aufbruch
     .target Valennia Stormfist
 step << Alliance
     #completewith next
     #label Al'Aketh Guardian
     .goto 2521,59.58,66.41,30,0
     .goto 2521,58.98,60.8,30,0
-    >>Tötet |cRXP_ENEMY_Al'Aketh Wächter|r.
+    >>Tötet |cRXP_ENEMY_Wächter der Al'Aketh|r.
     .complete 92947,1 --8/8 Al'Aketh Guardian slain
     .complete 92947,2 --8/8 Al'Aketh Spiritcaller slain
     .complete 92947,3 --8/8 Al'Aketh Blademaster slain
@@ -6446,7 +6452,7 @@ step << Alliance
     .goto 2521,63.79,50.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hyusaa Quickbreeze|r.
     .complete 92947,4 --1/1 Report to Hyusaa Quickbreeze
-    .turnin 92947 >>Gebt die Quest Making Our Bewegen ab
+    .turnin 92947 >>Gebt die Quest Unser Aufbruch ab
     .accept 93958 >>Akzeptiert die Quest Das Innere Sanktum
     .target Hyusaa Quickbreeze
 step << Alliance
@@ -6459,7 +6465,7 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valennia Stormfist::253590|r.
     .target Valennia Stormfist::253590
     .turnin 93958 >>Gebt die Quest Das Innere Sanktum ab
-    .accept 93835 >>Akzeptiert die Quest Confront Lorthuna
+    .accept 93835 >>Akzeptiert die Quest Konfrontiert Lorthuna
     .disablecheckbox
 step << Alliance
     #completewith The Inner Sanctum
@@ -6470,31 +6476,34 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Valennia Stormfist::253590|r.
     .target Valennia Stormfist::253590
     .turnin 93958 >>Gebt die Quest Das Innere Sanktum ab
-    .accept 93835 >>Akzeptiert die Quest Confront Lorthuna
+    .accept 93835 >>Akzeptiert die Quest Konfrontiert Lorthuna
 step << Alliance
     .subzoneskip 16679,1
     .goto 2521,65.55,50.35
-    .subzone 16630 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .subzone 16630 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step << Alliance
     .subzoneskip 16630,1
     .goto 2521,69.11,51.19,10,0
     .goto 2521,69.6,51.64,10,0
     .goto 2521,70.04,51.63,10,0
     .goto 2521,71.24,51.04,10,0
-    .goto 2521,74.17,52.57,290 >>Geht um das Plateau und nehmt den Windstrom zu |cRXP_FRIENDLY_Elaadrin Evengale|r
+    .goto 2521,74.17,52.57,200 >>Geht um das Plateau und nehmt den Windstrom zu |cRXP_FRIENDLY_Elaadrin Evengale|r
     *|cRXP_WARN_Wenn der Windstrom nicht aktiv ist, wartet, bis er erscheint|r
 step << Alliance
     .subzoneskip 16630,1
     #completewith next
-    .gossipoption 137230 >>Sprecht mit |cRXP_FRIENDLY_Elaadrin Evengale|r, um das Ereignis zu beginnen.
+    .goto 2521/2991,106.100,3007.100,0
+    .goto 2521/2991,106.100,3007.100,30
+    >>|cRXP_WARN_Ein anderer Spieler könnte das Ereignis bereits gestartet haben. Falls es bereits läuft, überspringt diesen Schritt|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale|r, um das Ereignis zu beginnen, falls es noch nicht begonnen hat.
+    .gossipoption 137230
     .timer 117,RP
-    *|cRXP_WARN_Ein anderer Spieler könnte es bereits gestartet haben|r
     .target Elaadrin Evengale
 step << Alliance
     .goto 2521,74.16,52.54,25,0
     .goto 2521,74.48,53.92,25,0
     .goto 2521,75.07,53.15
-    >>Folgt |cRXP_FRIENDLY_Elaadrin Evengale|r. Tötet |cRXP_ENEMY_Baron Anvillaxx|r und die |cRXP_ENEMY_Malevolent Storms|r, die angreifen.
+    >>Folgt |cRXP_FRIENDLY_Elaadrin Evengale|r. Tötet |cRXP_ENEMY_Herzog Anvillaxx|r und die |cRXP_ENEMY_Bösartiger Sturm|r , die angreifen.
     .complete 93835,1 --1/1 Confront Lorthuna
     .skipgossipid 137230
     .mob Baron Anvillaxx
@@ -6502,19 +6511,19 @@ step << Alliance
 step << Alliance
     .goto 2521,75.09,53.25
     .subzoneskip 16630,1
-    .subzone 16638 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .subzone 16638 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step << Alliance
     .goto 2521,66.63,79.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale|r.
-    .turnin 93835 >>Gebt die Quest Confront Lorthuna ab
-    .accept 94369 >>Akzeptiert die Quest The Schicksal of Zephras
+    .turnin 93835 >>Gebt die Quest Konfrontiert Lorthuna ab
+    .accept 94369 >>Akzeptiert die Quest Das Schicksal Zephras'
     .target Elaadrin Evengale
 step << Alliance
     #completewith next
     #label Fate of Zephras
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talaanis Shadowsong|r.
     .complete 94369,1 --1/1 Speak with Talaanis Shadowsong
-    .turnin 94369 >>Gebt die Quest The Schicksal of Zephras ab
+    .turnin 94369 >>Gebt die Quest Das Schicksal Zephras' ab
     .accept 93089 >>Akzeptiert die Quest What Comes Weiter
     .target Talaanis Shadowsong
 step << Alliance
@@ -6528,13 +6537,13 @@ step << Alliance
     .goto 2521,66.31,77.08,5,0
     .goto 2521,66,76.57,8,0
     .goto 2521,66.19,76.22,8,0
-    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm.
+    .goto 2521,66.44,76.4,5 >>Klettert auf den Turm
 step << Alliance
     #requires Fate of Zephras
     .goto 2521,66.18,76.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talaanis Shadowsong|r.
     .complete 94369,1 --|1/1 Speak with Talaanis Shadowsong
-    .turnin 94369 >>Gebt die Quest The Schicksal of Zephras ab
+    .turnin 94369 >>Gebt die Quest Das Schicksal Zephras' ab
     .accept 93089 >>Akzeptiert die Quest What Comes Weiter
     .target Talaanis Shadowsong
 step << Alliance
@@ -6548,23 +6557,27 @@ step << Alliance
     .goto 2521,66.63,79.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale|r.
     .turnin 93089 >>Gebt die Quest What Comes Weiter ab
-    .accept 94946 >>Akzeptiert die Quest The Magical Hauptstädte of Dalaran
+    .accept 94946 >>Akzeptiert die Quest Die magische Stadt Dalaran
     .target Elaadrin Evengale
+--Discovery
+-- step << Alliance
+--     .goto 2521,66.63,79.94
+--     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Elaadrin Evengale|r.
+--     .accept 92709 >>Accept A Grand Adventure
+--     .timer 70, Talk RP
+--     .target Elaadrin Evengale
+-- step << Alliance
+--     *Return |cRXP_FRIENDLY_Elaadrin Evengale|r early enough to reach her before the timer ends.
+--     .complete 92709,1 --1/1 Listen to Elaadrin
+--     .mob skyhopper
 step << Alliance
+    .isQuestComplete 92709
     .goto 2521,66.63,79.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale|r.
-    .accept 92709 >>Akzeptiert die Quest A Grand Adventure
-    .timer 70,Sprechen RP
+    .turnin 92709 >>Gebt die Quest Ein großes Abenteuer ab
     .target Elaadrin Evengale
-step << Alliance
-    *Kehrt früh genug zu |cRXP_FRIENDLY_Elaadrin Evengale|r zurück, um sie zu erreichen, bevor der Timer abläuft.
-    .complete 92709,1 --1/1 Listen to Elaadrin
-    .mob skyhopper
-step << Alliance
-    .goto 2521,66.63,79.94
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Elaadrin Evengale|r.
-    .turnin 92709 >>Gebt die Quest A Grand Adventure ab
-    .target Elaadrin Evengale
+
+
 --UNUSED likely train in sw/og because of portal from quest before takes you near zeppelin
 
 -- step << Warrior
@@ -6619,41 +6632,41 @@ step << Alliance
 --     .xp <14,1
 
 step << Horde
-    >>Brecht alle verbleibenden "Lager aufschlagen 101"-Quests ab
-    *Klickt das Makro im Aktiv Gegenstände-Fenster, um sie alle auf einmal abzubrechen.
-    .abandon 97970 >>Brecht die Quest Lager aufschlagen 101: Bergbau ab
-    .abandon 97971 >>Brecht die Quest Lager aufschlagen 101: Kürschnerei ab
-    .abandon 96646 >>Brecht die Quest Lager aufschlagen 101: Kochkunst ab
-    .abandon 97968 >>Brecht die Quest Lager aufschlagen 101: Kräuterkunde ab
-    .abandon 97965 >>Brecht die Quest Lager aufschlagen 101: Erste Hilfe ab
-    .abandon 97967 >>Brecht die Quest Lager aufschlagen 101: Angeln ab
-    .abandon 97963 >>Brecht die Quest Lager aufschlagen 101: Alchemie ab
-    .abandon 97964 >>Brecht die Quest Lager aufschlagen 101: Schmiedekunst ab
-    .abandon 97973 >>Brecht die Quest Lager aufschlagen 101: Schneiderei ab
-    .abandon 98286 >>Brecht die Quest Lager aufschlagen 101: Verzauberkunst ab
-    .abandon 97969 >>Brecht die Quest Lager aufschlagen 101: Lederverarbeitung ab
-    .abandon 98285 >>Brecht die Quest Lager aufschlagen 101: Ingenieurskunst ab
-    .abandon 93318 >>Brecht die Quest WANTED: Vulgara the Unersättlich ab
-    .macro Abandon 101,130722 >>Brecht die Quest 101 ab
+    >>Brecht alle verbleibenden "Grundlagen des Zeltens"-Quests ab.
+    *Klickt das Makro im Aktive-Gegenstände-Fenster, um sie alle auf einmal abzubrechen.
+    .abandon 97970 >>Brecht die Quest Grundlagen des Zeltens: Bergbau ab
+    .abandon 97971 >>Brecht die Quest Grundlagen des Zeltens: Kürschnerei ab
+    .abandon 96646 >>Brecht die Quest Grundlagen des Zeltens: Kochen ab
+    .abandon 97968 >>Brecht die Quest Grundlagen des Zeltens: Kräuterkunde ab
+    .abandon 97965 >>Brecht die Quest Grundlagen des Zeltens: Erste Hilfe ab
+    .abandon 97967 >>Brecht die Quest Grundlagen des Zeltens: Angeln ab
+    .abandon 97963 >>Brecht die Quest Grundlagen des Zeltens: Alchimie ab
+    .abandon 97964 >>Brecht die Quest Grundlagen des Zeltens: Schmiedekunst ab
+    .abandon 97973 >>Brecht die Quest Grundlagen des Zeltens: Schneiderei ab
+    .abandon 98286 >>Brecht die Quest Grundlagen des Zeltens: Verzauberkunst ab
+    .abandon 97969 >>Brecht die Quest Grundlagen des Zeltens: Lederverarbeitung ab
+    .abandon 98285 >>Brecht die Quest Grundlagen des Zeltens: Ingenieurskunst ab
+    .abandon 93318 >>Brecht die Quest GESUCHT: Vulgara der Unersättliche ab
+    .macro Abandon 101,130722 >>Brecht die Grundlagen-des-Zeltens-Quests ab
 step << Alliance
     #completewith Magical City of Dalaran
-    >>Brecht alle verbleibenden "Lager aufschlagen 101"-Quests ab
-    *Klickt das Makro im Aktiv Gegenstände-Fenster, um sie alle auf einmal abzubrechen.
-    .abandon 97970 >>Brecht die Quest Lager aufschlagen 101: Bergbau ab
-    .abandon 97971 >>Brecht die Quest Lager aufschlagen 101: Kürschnerei ab
-    .abandon 96646 >>Brecht die Quest Lager aufschlagen 101: Kochkunst ab
-    .abandon 97968 >>Brecht die Quest Lager aufschlagen 101: Kräuterkunde ab
-    .abandon 97965 >>Brecht die Quest Lager aufschlagen 101: Erste Hilfe ab
-    .abandon 97967 >>Brecht die Quest Lager aufschlagen 101: Angeln ab
-    .abandon 97963 >>Brecht die Quest Lager aufschlagen 101: Alchemie ab
-    .abandon 97964 >>Brecht die Quest Lager aufschlagen 101: Schmiedekunst ab
-    .abandon 97973 >>Brecht die Quest Lager aufschlagen 101: Schneiderei ab
-    .abandon 98286 >>Brecht die Quest Lager aufschlagen 101: Verzauberkunst ab
-    .abandon 97969 >>Brecht die Quest Lager aufschlagen 101: Lederverarbeitung ab
-    .abandon 98285 >>Brecht die Quest Lager aufschlagen 101: Ingenieurskunst ab
-    .abandon 93318 >>Brecht die Quest WANTED: Vulgara the Unersättlich ab
-    .abandon 92709 >>Brecht die Quest A Grand Adventure ab
-    .macro Abandon 101,130722 >>Brecht die Quest 101 ab
+    >>Brecht alle verbleibenden "Grundlagen des Zeltens"-Quests ab.
+    *Klickt das Makro im Aktive-Gegenstände-Fenster, um sie alle auf einmal abzubrechen.
+    .abandon 97970 >>Brecht die Quest Grundlagen des Zeltens: Bergbau ab
+    .abandon 97971 >>Brecht die Quest Grundlagen des Zeltens: Kürschnerei ab
+    .abandon 96646 >>Brecht die Quest Grundlagen des Zeltens: Kochen ab
+    .abandon 97968 >>Brecht die Quest Grundlagen des Zeltens: Kräuterkunde ab
+    .abandon 97965 >>Brecht die Quest Grundlagen des Zeltens: Erste Hilfe ab
+    .abandon 97967 >>Brecht die Quest Grundlagen des Zeltens: Angeln ab
+    .abandon 97963 >>Brecht die Quest Grundlagen des Zeltens: Alchimie ab
+    .abandon 97964 >>Brecht die Quest Grundlagen des Zeltens: Schmiedekunst ab
+    .abandon 97973 >>Brecht die Quest Grundlagen des Zeltens: Schneiderei ab
+    .abandon 98286 >>Brecht die Quest Grundlagen des Zeltens: Verzauberkunst ab
+    .abandon 97969 >>Brecht die Quest Grundlagen des Zeltens: Lederverarbeitung ab
+    .abandon 98285 >>Brecht die Quest Grundlagen des Zeltens: Ingenieurskunst ab
+    .abandon 93318 >>Brecht die Quest GESUCHT: Vulgara der Unersättliche ab
+    .abandon 92709 >>Brecht die Quest Ein großes Abenteuer ab
+    .macro Abandon 101,130722 >>Brecht die Grundlagen-des-Zeltens-Quests ab
 
 -- ============================================================================
 -- Alliance Discovery
@@ -6684,10 +6697,10 @@ step << Alliance
 step << Alliance
     #optional
     #completewith next
-    +|cRXP_WARN_Der Zeppelin kann zu jeder Zeit während seines 6-Minuten-Zyklus ankommen. Während ihr wartet, erledigt die folgenden Aufgaben:|r
-    *Händler trash und repair von Euch gear.
-    *Kocht Essen und erhaltet Lagerfeuer-Boni für später.
-    *Rüstet upgrades und select talents. aus
+    +|cRXP_WARN_Der Zeppelin kann zu jeder Zeit während seines 6-Minuten-Zyklus ankommen. Während ihr wartet, erledigt das Folgende:|r
+    *Verkauft Müll und repariert eure Ausrüstung.
+    *Kocht Essen und erhaltet Lagerfeuer-Buffs für später.
+    *Rüstet Verbesserungen aus und wählt Talente.
 step << Alliance
     #optional
     #completewith next
@@ -6696,8 +6709,7 @@ step << Alliance
     -- .goto 2521,65.44,80.46,15,0
     -- .goto 2521,65.25,81.64,25,0
     *|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
-    -- .turnin -94946 >>Turn in The Magical City of Dalaran
-    .accept 94947 >>Akzeptiert die Quest Welcome to Azeroth
+    .accept 94947 >>Akzeptiert die Quest Willkommen in Azeroth
     .skipgossipid 137530
     .target Denaaris Stargale::259084
 step << Alliance
@@ -6708,31 +6720,38 @@ step << Alliance
     .zone 1424 >>Nehmt den Zeppelin nach Dalaran
 step << Alliance
     #requires Magical City of Dalaran
+    .isQuestComplete 94946
     .goto 1416/0,438.93,448.88
-    >>|cRXP_WARN_Springt nicht früh vom Zeppelin ab, da ihr von der Plattform gestoßen werden könnt.|r
+    >>|cRXP_WARN_Springt nicht früh vom Zeppelin ab, da ihr von der Plattform gestoßen werden könnt|r.
     *|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
     .target Denaaris Stargale::259084
-    -- .turnin -94946 >>Turn in The Magical City of Dalaran
-    .accept 94947 >>Akzeptiert die Quest Welcome to Azeroth
+    .turnin 94946 >>Gebt die Quest Die magische Stadt Dalaran ab
+step << Alliance
+    #requires Magical City of Dalaran
+    .goto 1416/0,438.93,448.88
+    >>|cRXP_WARN_Springt nicht zu früh vom Zeppelin ab, da ihr möglicherweise vom Podium heruntergestoßen werdet|r.
+    *|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
+    .target Denaaris Stargale::259084
+    .accept 94947 >>Akzeptiert die Quest Willkommen in Azeroth
 step << Alliance Druid
     .goto 1416/0,385.700,385.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Ansirem Runeweaver::2543|r.
-    .accept 94912 >>Akzeptiert die Quest Child of Naturschaden
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Erzmagier Ansirem Runeweaver::2543|r.
+    .accept 94912 >>Akzeptiert die Quest Kind der Natur
     .target Archmage Ansirem Runeweaver::2543
 step << Alliance
     .goto 1416/0,445.93,450.00
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 94947,1 --Take the Skyborne Portal to Stormwind
 step << Alliance Druid
     .goto 1453/0,1100.200,-8776.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sheldras Moontree::5504|r
     .target Sheldras Moontree::5504
-    .turnin 94912 >>Gebt die Quest Child of Naturschaden ab
+    .turnin 94912 >>Gebt die Quest Kind der Natur ab
     .accept 94914 >>Akzeptiert die Quest Moonglade
 step << Alliance Hunter
     .goto 1453/0,765.700,-8804.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Catherine Leland::5494|r
-    >>|cRXP_BUY_Kauft eins|r |T134335:0|t[Glänzendes Schmuckstück] |cRXP_BUY_und drei|r |T134324:0|t[Nachtkriecher] |cRXP_BUY_von ihr. Dies ist für eine 900XP-Quest|r
+    >>|cRXP_BUY_Kauft ein|r |T134335:0|t[Glänzendes Schmuckstück] |cRXP_BUY_und drei|r |T134324:0|t[Nachtkriecher] |cRXP_BUY_von ihr. Dies ist für eine 900xp Quest|r
     .collect 6529,1,95065,1 --|1/1 Shiny Bauble
     .collect 6530,3,95065,1 --|3/3 Nightcrawlers
     .target Catherine Leland::5494
@@ -6742,7 +6761,7 @@ step << Alliance Hunter
     .goto 1453/0,596.400,-8831.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thurman Mullby::1285|r
     >>|cRXP_BUY_Kauft ein|r |T135435:0|t[Einfaches Holz] |cRXP_BUY_und ein|r |T135237:0|t[Feuerstein und Zunder] |cRXP_BUY_von ihm|r
-    >>|cRXP_WARN_Dies wird verwendet, um|r |T135805:0|t[Basic Campfires] |cRXP_WARN_auf Booten zu entfachen und Eure|r |T133971:0|t[Kochkunst] |cRXP_WARN_-Fähigkeit ohne Zeitverlust zu leveln|r
+    >>|cRXP_WARN_Das wird verwendet, um|r |T135805:0|t[Einfache Lagerfeuer] |cRXP_WARN_auf Booten oder Straßenbahnen zu erstellen, um eure|r |T133971:0|t[Kochkunst] |cRXP_WARN_ohne Zeitverlust zu skillen|r
     >>|cRXP_WARN_Ihr benötigt 50|r |T133971:0|t[Kochkunst] |cRXP_WARN_für eine spätere Quest im Dämmerwald|r
     .collect 4470,1 --Simple Wood (1)
     .collect 4471,1 --Flint and Tinder (1)
@@ -6751,11 +6770,11 @@ step << Alliance Hunter
     #ah
     .skill cooking,50,1 --XX Shows if cooking skill is <50
     .goto 1453/0,660.28,-8814.55
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Auctioneer Jaxon::15659|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Auktionator Jaxon::15659|r
     >>|cRXP_BUY_Kauft|r |T133970:0|t|cRXP_LOOT_[Brocken Eberfleisch]|r |cRXP_BUY_und/oder|r |T133970:0|t|cRXP_LOOT_[Sehniges Wolfsfleisch]|r |cRXP_BUY_um eure|r |T133971:0|t[Kochkunst] |cRXP_BUY_später zu skillen|r
     >>|cRXP_WARN_Ihr braucht 50|r |T133971:0|t[Kochkunst]|cRXP_WARN_ für eine spätere Quest in Dunkelhain.|r
     >>|cRXP_WARN_Falls ihr das nicht wollt oder könnt, überspringt diesen Schritt|r
-    >>|cRXP_BUY_Kauft die folgenden Gegenstände für schnellere Abgaben in Westfall und Dunkelküste gleich:|r
+    >>|cRXP_BUY_Kauft die folgenden Gegenstände für schnellere Abgaben bald in Westfall und Dunkelküste |r
     >>|T133972:0|t[Schreiterfleisch]
     >>|T133912:0|t[Dunkelküstenbarsch]
     >>|T133970:0|t|cRXP_LOOT_[Brocken Eberfleisch]|r
@@ -6772,9 +6791,9 @@ step << Alliance Hunter
     #optional
     .skill cooking,<50,1 --XX Shows if cooking skill is 50+
     .goto 1453/0,660.28,-8814.55
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Auctioneer Jaxon::15659|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Auktionator Jaxon::15659|r
     >>|cRXP_WARN_Falls ihr das nicht wollt oder könnt, überspringt diesen Schritt|r
-    >>|cRXP_BUY_Kauft die folgenden Gegenstände für schnellere Abgaben in Westfall und Dunkelküste gleich:|r
+    >>|cRXP_BUY_Kauft die folgenden Gegenstände für schnellere Abgaben bald in Westfall und Dunkelküste |r
     >>|T133972:0|t[Schreiterfleisch]
     >>|T133912:0|t[Dunkelküstenbarsch]
     .collect 5469,5,2178,1 -- Strider Meat (5)
@@ -6815,11 +6834,11 @@ step << Alliance
     .goto 1453/0,527.700,-8703.500,20,0
     .goto 1453/0,552.600,-8656.900,20,0
     .goto 1453/0,332.000,-8443.101
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Highlord Bolvar Fordragon::1748|r |cRXP_WARN_im Keep|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hochlord Bolvar Fordragon::1748|r |cRXP_WARN_in der Burg|r.
     .target Highlord Bolvar Fordragon::1748
-    .turnin 94947 >>Gebt die Quest Welcome to Azeroth ab
-    .accept 93963 >>Akzeptiert die Quest Exploring the Allianz
-    .accept 98021 >>Akzeptiert die Quest Journey to Späherkuppe << !Hunter
+    .turnin 94947 >>Gebt die Quest Willkommen in Azeroth ab
+    .accept 93963 >>Akzeptiert die Quest Erkundung der Allianz
+    .accept 98021 >>Akzeptiert die Quest Reise zur Späherkuppe << !Hunter
 
 
 
@@ -6831,16 +6850,16 @@ step << Alliance
 --    .target Randal Emerson::275491
 step << Alliance Hunter
     .goto 1453/0,1269.100,-8540.601
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gilbert Grau::267118|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gilbert Gray::267118|r
     .target Gilbert Gray::267118
-    .accept 95065 >>Akzeptiert die Quest Fishin' Zeit
-    .turnin 95065 >>Gebt die Quest Fishin' Zeit ab
+    .accept 95065 >>Akzeptiert die Quest Zeit zu fischen
+    .turnin 95065 >>Gebt die Quest Zeit zu fischen ab
 step << Alliance Hunter
     #optional
     #label DarkshoreCook1
     #completewith DarkshoreBoat
     >>|cRXP_WARN_Auf dem Boot, wenn es gerade angekommen ist, oder am Dock, wenn das Boot gerade abgefahren ist:|r
-    .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Kochfeuerstelle] |cRXP_WARN_(in eurem Berufsbuch)|r
+    .cast 818 >>|cRXP_WARN_Erstellt ein|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(in eurem Berufe-Buch)|r
     .usespell 818
     .zoneskip Darkshore
     .itemcount 769,1 --Chunk of Boar Meat (1+)
@@ -6854,7 +6873,7 @@ step << Alliance Hunter
     #label DarkshoreCook2
     #completewith DarkshoreBoat
     >>|cRXP_WARN_Auf dem Boot, wenn es gerade angekommen ist, oder am Dock, wenn das Boot gerade abgefahren ist:|r
-    .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Kochfeuerstelle] |cRXP_WARN_(in eurem Berufsbuch)|r
+    .cast 818 >>|cRXP_WARN_Erstellt ein|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(in eurem Berufe-Buch)|r
     .usespell 818
     .zoneskip Darkshore
     .itemcount 769,<1 --Chunk of Boar Meat (<1)
@@ -6868,7 +6887,7 @@ step << Alliance Hunter
     #label DarkshoreCook3
     #completewith DarkshoreBoat
     >>|cRXP_WARN_Auf dem Boot, wenn es gerade angekommen ist, oder am Dock, wenn das Boot gerade abgefahren ist:|r
-    .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Kochfeuerstelle] |cRXP_WARN_(in eurem Berufsbuch)|r
+    .cast 818 >>|cRXP_WARN_Erstellt ein|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(in eurem Berufe-Buch)|r
     .usespell 818
     .zoneskip Darkshore
     .itemcount 769,1 --Chunk of Boar Meat (1+)
@@ -6937,12 +6956,12 @@ step << Horde
     .isQuestComplete 93317 -- Crab Season
     .goto 2521,60.64,72.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Nyalah Brightfire::257006|r |cRXP_WARN_im Haus|r.
-    .turnin 93317 >>Gebt die Quest Krebs Season ab
+    .turnin 93317 >>Gebt die Quest Krabbensaison ab
     .target Nyalah Brightfire::257006
 step << Horde Warrior
     .goto 2521,59.886,72.863
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seena Skybreaker::252377|r.
-    .turnin 94003 >>Gebt die Quest Die Himmelsbrecher Bollwerk ab
+    .turnin 94003 >>Gebt die Quest Das Bollwerk der Himmelsbrecher ab
     .target Seena Skybreaker::252377
 step << Horde Warrior
     .money <0.3
@@ -6953,9 +6972,9 @@ step << Horde Warrior
     .xp <12,1
     .goto 2521,59.89,72.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seena Skybreaker::252377|r.
-    .train 5242 >>Erlernen |T132333:0|t[Schlachtruf (Rang 2)]
+    .train 5242 >>Erlernt |T132333:0|t[Schlachtruf (Rang 2)]
     .train 7384 >>Erlernt |T132223:0|t[Überwältigen]
-    .train 72 >>Erlernen |T132357:0|t[Schildhieb]
+    .train 72 >>Erlernt |T132357:0|t[Schildhieb]
     .skipgossipid 136813
     .target Seena Skybreaker::252377
 step << Horde Warrior
@@ -6967,9 +6986,9 @@ step << Horde Warrior
     .xp <14,1
     .goto 2521,59.89,72.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Seena Skybreaker::252377|r.
-    .train 1160 >>Erlernen |Tinterface/icons/ability_warrior_warcry.blp:0|t[Demoralisierender Ruf]
-    .train 6572 >>Erlernen |Tinterface/icons/ability_warrior_revenge.blp:0|t[Rache]
-    .train 1310185 >>Erlernen |T136031:0|t[Taktiker]
+    .train 1160 >>Erlernt |Tinterface/icons/ability_warrior_warcry.blp:0|t[Demoralisierender Ruf]
+    .train 6572 >>Erlernt |Tinterface/icons/ability_warrior_revenge.blp:0|t[Rache]
+    .train 1310185 >>Erlernt |T136031:0|t[Taktiker]
     .skipgossipid 136813
     .target Seena Skybreaker::252377
 step << Horde Rogue
@@ -6986,20 +7005,20 @@ step << Horde
     .isQuestComplete 93737 -- The Broken Construct
     .goto 2521,59.066,72.987
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Riaani Nightwind::256083|r.
-    .turnin 93737 >>Gebt die Quest The Kaputt Konstrukt ab
+    .turnin 93737 >>Gebt die Quest Das kaputte Konstrukt ab
     .target Riaani Nightwind::256083
 step << Horde
     #optional
     .isQuestTurnedIn 93737 -- The Broken Construct
     .goto 2521,59.066,72.987
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Riaani Nightwind::256083|r.
-    .accept 93738 >>Akzeptiert die Quest The Kaputt Konstrukt
+    .accept 93738 >>Akzeptiert die Quest Das kaputte Konstrukt
     .target Riaani Nightwind::256083
 step << Horde
     .goto 2521,58.986,75.460
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Railee Thriceforged::257422|r.
-    .vendor 257422 >>|cRXP_WARN_Vendor und repair if needed|r.
-    *Nicht sell |T132832:0|t[Kleines Eis] und |T133972:0|t[Strider Fleisch].
+    .vendor 257422 >>|cRXP_WARN_Verkauft und repariert falls nötig|r.
+    *Verkauft nicht |T132832:0|t[Kleines Ei] und |T133972:0|t[Schreiterfleisch].
     *|cRXP_WARN_Wir brauchen sie später für Kochkunst|r.
     .target Railee Thriceforged::257422
 step << Horde
@@ -7007,24 +7026,24 @@ step << Horde
     .isQuestComplete 93736 -- Unwelcome Spirits
     .goto 2521,58.128,78.307
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Endaria Mistgaze::254344|r.
-    .turnin 93736 >>Gebt die Quest Unwelcome Geister ab
+    .turnin 93736 >>Gebt die Quest Unerwünschte Geister ab
     .target Endaria Mistgaze::254344
 step << Horde
     #optional
     .isOnQuest 93738 --The Broken Construct
     .goto 2521,59.149,79.773
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ayessa Dawnsinger::251968|r.
-    .turnin 93738 >>Gebt die Quest The Kaputt Konstrukt ab
+    .turnin 93738 >>Gebt die Quest Das kaputte Konstrukt ab
     .target Ayessa Dawnsinger::251968
 step << Horde
     #optional
     .isQuestComplete 92708 -- A Grand Adventure
     .goto 2521,59.154,79.789
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ayessa Dawnsinger::251968|r.
-    .turnin 92708 >>Gebt die Quest A Grand Adventure ab
+    .turnin 92708 >>Gebt die Quest Ein großes Abenteuer ab
     .target Ayessa Dawnsinger::251968
 step << Horde
-    .abandon 92708 >>Brecht die Quest A Grand Adventure ab
+    .abandon 92708 >>Brecht die Quest Ein großes Abenteuer ab
 step << Horde
     #label LeaveZephrasIsle
     .zoneskip 2521,1 -- Zephras Isle
@@ -7033,25 +7052,25 @@ step << Horde
     .zone 1412 >>Nehmt das Luftschiff nach |cRXP_PICK_Mulgore|r.
 step << Horde Druid Skyborne
     .goto 1412/1,423.400,-659.000
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Muln Erdenwut::259118|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Muln Earthfury::259118|r.
     .target Muln Earthfury::259118
-    .accept 94911 >>Akzeptiert die Quest Child of Naturschaden
+    .accept 94911 >>Akzeptiert die Quest Kind der Natur
 step << Horde
     .goto 1412/1,426.100,-658.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Alaana Stormwalker::259119|r.
-    .accept 95350 >>Akzeptiert die Quest Welcome to Azeroth
+    .accept 95350 >>Akzeptiert die Quest Willkommen in Azeroth
     .target Alaana Stormwalker::259119
 step << Horde
     #ignorecorpse
     .isOnQuest 95350 --Welcome to Azeroth
     .subzoneskip 17045,1 -- Skywatcher Plateau
     .goto 1412/1,323.300,-731.200
-    .subzone 1638 >>Springt von der Klippe herab und erscheint beim |cRXP_FRIENDLY_Spirit Heilung::6491|r erneut.
+    .subzone 1638 >>Springt von der Klippe und belebt euch beim |cRXP_FRIENDLY_Geistheiler::6491|r wieder.
 step << Horde
     .isOnQuest 95350 --Welcome to Azeroth
     .subzoneskip 1638,1
     .goto 1456/1,-74.900,-981.700
-    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Spirit Heilung::6491|r.
+    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit dem |cRXP_FRIENDLY_Geistheiler::6491|r.
     .skipgossipid 96031
     .skipgossipid 98031
     .target Spirit Healer::6491
@@ -7060,7 +7079,7 @@ step << Horde Druid Skyborne
     #label ChildOfNatureA
     #hidewindow
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Turak Runetotem::3033|r.
-    .turnin 94911 >>Gebt die Quest Child of Naturschaden ab
+    .turnin 94911 >>Gebt die Quest Kind der Natur ab
     .accept 94913 >>Akzeptiert die Quest Moonglade
     .target Turak Runetotem::3033
 step << Horde Druid Skyborne
@@ -7082,7 +7101,7 @@ step << Horde Druid Skyborne
     #requires ChildOfNatureC
     .goto 1456/1,-281.500,-1039.900
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Turak Runetotem::3033|r.
-    .turnin 94911 >>Gebt die Quest Child of Naturschaden ab
+    .turnin 94911 >>Gebt die Quest Kind der Natur ab
     .accept 94913 >>Akzeptiert die Quest Moonglade
     .target Turak Runetotem::3033
 step << Horde Druid Skyborne
@@ -7133,7 +7152,7 @@ step << Horde
     .target Tal::2995
 step << Horde
     .goto 1454/1,-4439.41,1633.87--c:Orgrimmar,54.10,68.42
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Innkeeper Gryshka::6929|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gastwirtin Gryshka::6929|r
     .home >> Setzt euren Ruhestein nach Orgrimmar
 	.target Innkeeper Gryshka::6929
     .bindlocation 1637
@@ -7142,18 +7161,18 @@ step << Horde
     .goto 1454/1,-4460.000,1598.600
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thatog::268701|r
     >>|cRXP_WARN_Er ist oben im Gebäude|r
-    .accept 97246 >>Akzeptiert die Quest Meal Appeal
+    .accept 97246 >>Akzeptiert die Quest Mahlzeit oder Spielzeit
     .target Thatog::268701
 step << Horde
     .goto 1454/1,-4482.600,1775.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Borstan::3368|r
-    .turnin 97246 >>Gebt die Quest Meal Appeal ab
-    .accept 97249 >>Akzeptiert die Quest Favorite Essen
+    .turnin 97246 >>Gebt die QuestMahlzeit oder Spielzeit ab
+    .accept 97249 >>Akzeptiert die Quest Lieblingsessen
     .target Borstan::3368
 step << Horde
     .goto 1454/1,-4466.800,1954.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kor'geld::3348|r
-    .accept 97242 >>Akzeptiert die Quest Yelmak's Medley
+    .accept 97242 >>Akzeptiert die Quest Yelmaks Mischmasch
     .target Kor'geld::3348
 step << Horde
     #completewith next
@@ -7169,7 +7188,7 @@ step << Horde
     .goto 1454/1,-4667.400,1997.000,20,0
     .goto 1454/1,-4609.800,2013.500,20,0
     .goto 1454/1,-4630.600,1968.100,20,0
-    >>Plündert die |cRXP_PICK_Handful of Cattails|r und |cRXP_PICK_Speargrass Cuttings|r im Wasser
+    >>Plündert die |cRXP_PICK_Handvoll Rohrkolben|r und |cRXP_PICK_Speergrasstecklinge|r im Wasser
     .complete 97242,1 --|2/2 Handful of Cattails
     .complete 97242,2 --|4/4 Speargrass Cuttings
 step << Horde Hunter
@@ -7200,45 +7219,45 @@ step << Horde Warrior
 step << Horde
     .goto 1454/1,-4466.900,1954.500
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kor'geld::3348|r
-    .turnin 97242 >>Gebt die Quest Yelmak's Medley ab
+    .turnin 97242 >>Gebt die Quest Yelmaks Mischmasch ab
     .target Kor'geld::3348
 step << Horde
     .goto 1454/1,-4477.900,1964.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yelmak::3347|r
-    >>|cRXP_WARN_Ihr müsst möglicherweise etwa 10 Sek. warten, bevor ihr diese Quest akzeptieren könnt|r
-    .accept 97275 >>Akzeptiert die Quest Whuut's the Rausch
+    >>|cRXP_WARN_Ihr müsst möglicherweise etwa 10 Sek. warten, bevor ihr diese Quest annehmen könnt|r
+    .accept 97275 >>Akzeptiert die Quest Whuut Ding will Weile haben
     .target Yelmak::3347
 step << Horde
     .goto 1454/1,-4463.000,1966.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Whuut::11046|r
-    .turnin 97275 >>Gebt die Quest Whuut's the Rausch ab
+    .turnin 97275 >>Gebt die Quest Whuut Ding will Weile haben ab
     .target Whuut::11046
 step << Horde
     .goto 1454/1,-4193.400,2001.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Migi::268682|r
-    .turnin 97249 >>Gebt die Quest Favorite Essen ab
+    .turnin 97249 >>Gebt die Quest Lieblingsessen ab
     .target Migi::268682
 step << Horde
     .goto 1454/1,-4205.800,2007.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thra::268684|r
-    .accept 97326 >>Akzeptiert die Quest Felsen to Rests
+    .accept 97326 >>Akzeptiert die Quest Felsen zum Faulenzen
     .target Thra::268684
 step << Horde
     .isOnQuest 97326 -- Rocks to Rests
     .goto 1454/1,-4293.600,1949.900
     >>Plündert die orangenen |cRXP_PICK_Felsen|r |cRXP_WARN_auf dem Boden|r
-    >>|cRXP_WARN_Überspringt diese Quest, falls es viel Konkurrenz gibt! Es gibt nicht so viele |cRXP_PICK_Felsen|r und sie respawnen nicht schnell|r
+    >>|cRXP_WARN_Überspringt diese Quest, wenn es viel Konkurrenz gibt! Es gibt nicht so viele |cRXP_PICK_Felsen|r und sie erscheinen nicht schnell wieder|r
     .complete 97326,1 --|8/8 Smooth Boulder
 step << Horde
     .isQuestComplete 97326 -- Rocks to Rests
     .goto 1454/1,-4205.900,2007.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thra::268684|r
-    .turnin 97326 >>Gebt die Quest Felsen to Rests ab
+    .turnin 97326 >>Gebt die Quest Felsen zum Faulenzen ab
     .target Thra::268684
 step << Horde
     .goto 1454/1,-4126.300,1920.100
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thrall::4949|r.
-    .turnin 95350 >>Gebt die Quest Welcome to Azeroth ab
+    .turnin 95350 >>Gebt die Quest Willkommen in Azeroth ab
     .accept 98024 >>Akzeptiert die Quest Reise nach Crossroads
     --.accept 93739 >>Accept Exploring the Horde
     --.accept 5726 >>Accept Hidden Enemies
@@ -7248,7 +7267,7 @@ step << Horde
 step << Horde
     .goto 1454/1,-4126.300,1920.100
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thrall::4949|r.
-    .turnin 95350 >>Gebt die Quest Welcome to Azeroth ab
+    .turnin 95350 >>Gebt die Quest Willkommen in Azeroth ab
     .accept 98024 >>Akzeptiert die Quest Reise nach Crossroads
     --.accept 93739 >>Accept Exploring the Horde
     .accept 5726 >>Akzeptiert die Quest Verborgene Feinde
@@ -7330,10 +7349,10 @@ step << Horde Hunter
     .target Takrin Pathseeker::3336
 step << Horde Hunter
     #completewith next
-    .subzone 379 >> Reist zur Fernwacht
+    .subzone 379 >> Reist zum Farwatch-Posten
 step << Horde Hunter
     .goto 1413/1,-3687.11,303.14
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kargal Die Kriegsnarbe::3337|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kargal Battlescar::3337|r
     .turnin 840 >>Gebt die Quest Freiwilliger der Horde ab
     .accept 842 >>Akzeptiert die Quest Crossroads-Wehrpflicht
     .target Kargal Battlescar::3337
@@ -7347,30 +7366,30 @@ step << Horde !Hunter
 step << Horde !Hunter
     .xp >13,1
     .goto 1420/0,254.600,2225.800
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Terrence::1738|r
-    .accept 96895 >>Akzeptiert die Quest The Argent Kontaktaufnahme
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Todeswache Terrence::1738|r
+    .accept 96895 >>Akzeptiert die Quest Der Argentumabgesandte
     .target Deathguard Terrence::1738
 step << Horde !Hunter
     #label DeliverytoSPF
     .xp >13,1
     .goto 1420/0,346.94,2258.950
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothecary Johaan::1518|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apotheker Johaan::1518|r
     .accept 445 >>Akzeptiert die Quest Lieferung in den Silberwald
     .target Apothecary Johaan::1518
 step << Horde !Hunter
     .xp >13,1
     .goto 1420/0,54.600,1996.600
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hadric Harlson::267009|r
-    .turnin 96895 >>Gebt die Quest The Argent Kontaktaufnahme ab
-    .accept 96897 >>Akzeptiert die Quest The Cult of the Verdammt
-    .accept 96898 >>Akzeptiert die Quest Remnants of Krieg
+    .turnin 96895 >>Gebt die Quest Der Argentumabgesandte ab
+    .accept 96897 >>Akzeptiert die Quest Der Kult der Verdammten
+    .accept 96898 >>Akzeptiert die Quest Überreste des Krieges
     .target Hadric Harlson::267009
 step << Horde !Hunter
     .isOnQuest 96897,96898 -- The Cult of the Damned / Remnants of War
     .goto 1420/0,-130.500,1907.800
-    >>Tötet |cRXP_ENEMY_Dark Enforcers::275437|r und |cRXP_ENEMY_Dark Neophytes|r. Plündert sie für |cRXP_LOOT_Necrotic Kristallfragmente|r
-    >>|cRXP_LOOT_Necrotic Kristallfragmente|r |cRXP_WARN_can also be looted auf dem Boden|r
-    >>|cRXP_WARN_Passt auf! Diese Kreaturen schlagen hart zu. |cRXP_ENEMY_Dark Enforcers::275437|r haben auch eine sofort wirkende Fähigkeit, die 50-70 Schaden verursacht|r
+    >>Tötet |cRXP_ENEMY_Dunkler Vollstrecker::275437|r und |cRXP_ENEMY_Dunkler Neophyt|r. Plündert sie für |cRXP_LOOT_Nekrotisches Kristallfragment|r
+    >>|cRXP_LOOT_Nekrotische Kristallfragmente|r |cRXP_WARN_können auch vom Boden gelootet werden|r
+    >>|cRXP_WARN_Passt auf! Diese Mobs schlagen hart zu. |cRXP_ENEMY_Dunkler Vollstrecker::275437|r haben auch eine sofort wirkende Fähigkeit mit 50-70 Schaden|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer::275437
     .complete 96897,1 --|8/8 Dark Neophyte slain
@@ -7381,8 +7400,8 @@ step << Horde !Hunter
     .isQuestComplete 96898 -- Remnants of War
     .goto 1420/0,54.500,1996.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hadric Harlson::267009|r
-    .turnin 96897 >>Gebt die Quest The Cult of the Verdammt ab
-    .turnin 96898 >>Gebt die Quest Remnants of Krieg ab
+    .turnin 96897 >>Gebt die Quest Der Kult der Verdammten ab
+    .turnin 96898 >>Gebt die Quest Überreste des Krieges ab
     --.accept 96899 >>Accept Bandarion Keep
     .target Hadric Harlson::267009
 step << Horde !Hunter
@@ -7403,8 +7422,8 @@ step << Horde !Hunter
     #ah
     .zoneskip Undercity,1
     .goto 1458/0,224.300,1648.200
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Auctioneer Cain::15682|r
-    >>|cRXP_BUY_Kauft drei|r |T133884:0|t[Murloc Augen] |cRXP_BUY_vom Auktionshaus|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Auktionator Cain::15682|r
+    >>|cRXP_BUY_Kauft drei|r |T133884:0|t[Murlocaugen] |cRXP_BUY_vom Auktionshaus|r
     >>|cRXP_WARN_Überspringt dies, wenn ihr wollt, es spart nur wenig Zeit|r
     .collect 730,3,91920,1 --Collect Murloc Eyes (x3)
     .target Auctioneer Cain::15682

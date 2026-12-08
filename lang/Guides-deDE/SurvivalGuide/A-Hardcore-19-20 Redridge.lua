@@ -52,7 +52,7 @@ step << Hunter
     #completewith ExitSW
     .goto StormwindClassic,49.990,57.641
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Frederick Stover|r
-    >>|cRXP_BUY_Buy a|r |T135489:0|t[Schwerer Doppelbogen]
+    >>|cRXP_BUY_Kauft einen|r |T135489:0|t[Schweren Doppelbogen]
     .collect 3027,1 -- Heavy Recurve Bow (1)
     .target Frederick Stover
     .money <0.6722
@@ -62,7 +62,7 @@ step << Hunter
     #completewith ExitSW
     .goto StormwindClassic,49.990,57.641
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Frederick Stover|r
-    >>|cRXP_BUY_Kauft einen|r |T135489:0|t[Schwerer Doppelbogen] |cRXP_BUY_oder etwas besseres vom Auktionshaus|r
+    >>|cRXP_BUY_Kauft einen|r |T135489:0|t[Schweren Doppelbogen] |cRXP_BUY_oder etwas besseres vom Auktionshaus|r
     .collect 3027,1 -- Heavy Recurve Bow (1)
     .target Frederick Stover
     .money <0.6722

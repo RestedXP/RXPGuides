@@ -69,21 +69,21 @@ step << Tauren Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thun'grim|r
     .turnin 1503 >>Gebt die Quest Geschmiedeter Stahl ab
     .target Thun'grim Firegaze
-step << skip --!Tauren
+step << !Tauren
     #softcore
     #completewith ThievesPickup
     .goto 1413/1,-2516.71,-590.71
     .deathskip >> Stirb und beleb dich am |cRXP_FRIENDLY_Geistheiler|r wieder
     .xp >15,1
-step << skip --!Tauren
+step << !Tauren
     #softcore
     #completewith ThievesPickup
-    .subzone 380 >> Reist zum Wegekreuz
+    .subzone 380 >> Reist nach Crossroads
     .xp <15,1
 step << !Tauren
     --#hardcore
     #completewith ThievesPickup
-    .subzone 380 >> Reist zum Wegekreuz
+    .subzone 380 >> Reist nach Crossroads
 step << !Tauren
     #softcore
     .goto 1413/1,-2672.76,-544.77
@@ -99,7 +99,7 @@ step << Orc/Troll
 step << !Tauren
     .goto 1413/1,-2670.74,-482.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab << !Druid
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab << !Druid
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target Sergra Darkthorn
     .isOnQuest 842
@@ -117,7 +117,7 @@ step << !Tauren
 step << !Tauren
     .goto 1413/1,-2595.75,-473.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thork|r
-    .turnin 98024 >>Gebt die Quest Reise zum Wegekreuz ab << Skyborne
+    .turnin 98024 >>Gebt die Quest Reise nach Crossroads ab << Skyborne
     .accept 871 >>Akzeptiert die Quest Vereitelung der Angriffe
     .accept 5041 >>Akzeptiert die Quest Vorräte für Crossroads
     .target Thork
@@ -126,7 +126,7 @@ step << Skyborne
     #optional
     .goto 1413/1,-2595.75,-473.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thork|r
-    .turnin 98024 >>Gebt die Quest Reise zum Wegekreuz ab
+    .turnin 98024 >>Gebt die Quest Reise nach Crossroads ab
     .target Thork
     .maxlevel 15
 step << Orc/Troll
@@ -140,7 +140,7 @@ step << Orc/Troll
 step << Undead/Skyborne
     .goto 1413/1,-2595.75,-437.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Devrak|r
-    .fp >> Erlernt die Flugroute beim Wegekreuz
+    .fp >> Erlernt die Flugroute nach Crossroads
     .target Devrak
     .isQuestAvailable 1492
 step << !Tauren
@@ -198,7 +198,7 @@ step << !Tauren
 step << !Tauren
     .goto 1413/1,-2645.40,-406.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >> Setzt euren Ruhestein im Wegekreuz
+    .home >> Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .isQuestAvailable 1492
@@ -320,7 +320,7 @@ step
 step
     .goto 1413/1,-2670.74,-482.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab << Tauren Shaman
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab << Tauren Shaman
     .turnin 844 >>Gebt die Quest Ebenenschreiter-Bedrohung ab
     .accept 845 >>Akzeptiert die Quest Die Zhevras
     .target Sergra Darkthorn
@@ -382,7 +382,7 @@ step << Orc Warrior/Troll Warrior/Tauren Warrior/Skyborne Warrior
     #sticky
     #completewith KreenigSnarlsnout
     .goto 1413/1,-2697.08,-461.67,0
-    .vendor >>|cRXP_WARN_Überprüft, ob|r |cRXP_FRIENDLY_Lizzarik|r |cRXP_WARN_im Wegekreuz ist. Er verkauft Tränke und|r |T133476:0|t[|cRXP_FRIENDLY_Schwerer Stachelkolben|r] |cRXP_WARN_, welcher ein begrenzter Gegenstand ist|r
+    .vendor >>|cRXP_WARN_Überprüft, ob|r |cRXP_FRIENDLY_Lizzarik|r |cRXP_WARN_in Crossroads ist. Er verkauft Tränke und|r |T133476:0|t[|cRXP_FRIENDLY_Schwerer Stachelkolben|r] |cRXP_WARN_, welcher ein begrenzter Gegenstand ist|r
 	.unitscan Lizzarik
     .subzoneskip 380,1
     .itemStat 16,QUALITY,<7
@@ -574,6 +574,7 @@ step
     #completewith RatchetEnter
     .goto 1413/1,-3851.27,-526.53,100,0
     >>Tötet |cRXP_ENEMY_Zhevra-Läufer|r. Plündert sie für ihre |cRXP_LOOT_Hufe|r
+    >>|cRXP_WARN_Sorgt dafür, dass ihr die niedrigerstufigen |cRXP_ENEMY_Zhevra's|r neben dem Fluss tötet|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
     .isOnQuest 872
@@ -992,7 +993,7 @@ step << !Tauren
     #completewith XroadsTurnins3
     .goto 1413/1,-3770.20,-898.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Bragok|r
-    .fly Crossroads >> Fliege nach Das Wegekreuz
+    .fly Crossroads >> Fliegt nach Crossroads
     .target Bragok
     .subzoneskip 380
     .isQuestComplete 845
@@ -1012,7 +1013,7 @@ step
     .goto 1413/1,-2710.26,-959.6,80,0
     .goto 1413/1,-2392.07,-900.83,80,0
     .goto 1413/1,-2274.52,-870.42,80,0
-    >>Beenden das töten von |cRXP_ENEMY_Zhevras|r. Plündert sie für ihre |cRXP_LOOT_Hufe|r
+    >>Beenden das Töten von |cRXP_ENEMY_Zhevras|r. Plündert sie für ihre |cRXP_LOOT_Hufe|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
 step << Tauren Druid
@@ -1050,6 +1051,14 @@ step << Tauren
     .turnin 6362 >>Gebt die Quest Flug nach Thunder Bluff ab
     .accept 6363 >>Akzeptiert die Quest Tal der Windreitermeister
     .target Ahanu
+    .isOnQuest 6362
+step << Tauren
+    #optional
+    .goto 1456/1,40.72,-1238.97--c:Thunder Bluff,45.6,55.9
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ahanu|r
+    .accept 6363 >>Akzeptiert die Quest Tal der Windreitermeister
+    .target Ahanu
+    .isQuestTurnedIn 6362
 step << Tauren Shaman
     .goto 1456/1,269.92,-980.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tigor|r
@@ -1100,18 +1109,19 @@ step << Tauren
     .turnin 6363 >>Gebt die Quest Tal der Windreitermeister ab
     .accept 6364 >>Akzeptiert die Quest Rückkehr zu Jahan
     .target Tal
+    .isQuestTurnedIn 6362
 step << Tauren
     #label FlyXroads2
     #completewith HidesTurnIn
     .goto 1456/1,26.1,-1196.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .zoneskip The Barrens
 step << Tauren
     .goto 1413/1,-2645.40,-406.94--c:The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein im Wegekreuz
+    .home >>Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .isQuestAvailable 903,850,867,901
@@ -1883,7 +1893,7 @@ step
     #label SpiritsPickup
 step
     #completewith FoodandWater2
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .cooldown item,6948,>0
     .use 6948
     .bindlocation 380,1
@@ -1892,7 +1902,7 @@ step
     #completewith FoodandWater2
     .goto 1454/1,-4313.46,1676.25--c:Orgrimmar,45.120,63.889
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |r |cRXP_FRIENDLY_Doras|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Doras
     .cooldown item,6948,<0
     .subzoneskip 380
@@ -1944,7 +1954,7 @@ step
 step << Orc/Troll
     .goto 1413/1,-2709.24,-404.24
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zargh|r
-    .turnin 6386 >> Kehrt zum Wegekreuz zurück
+    .turnin 6386 >> Gebt die Quest Kehrt nach Crossroads zurück ab
     .target Zargh
     .isOnQuest 6386
 step
@@ -2258,7 +2268,7 @@ step
     .goto 1413/1,-1881.35,-2384.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Omusa|r
     .fp Camp Taurajo >> Erlernt die Camp Taurajo-Flugroute << !Tauren
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Omusa Thunderhorn
     .zoneskip The Barrens,1
     .subzoneskip 380
@@ -3277,7 +3287,7 @@ step
     #completewith XroadsHS2
     .goto 1413/1,-3770.20,-898.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Bragok|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Bragok
     .subzoneskip 380
 step << Hunter
@@ -3382,7 +3392,7 @@ step << Warlock
     #completewith TurninDogran
     .goto 1454/1,-4313.60,1676.24
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Doras|r
-	.fly Crossroads >> Fliege nach Das Wegekreuz
+	.fly Crossroads >> Fliegt nach Crossroads
     .zoneskip Orgrimmar,1
     .target Doras
 step << Warlock
@@ -3410,7 +3420,7 @@ step << Shaman
     #completewith next
     .goto 1413/1,-3770.20,-898.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Bragok|r
-    .fly Crossroads >> Fliege nach Das Wegekreuz
+    .fly Crossroads >> Fliegt nach Crossroads
     .target Bragok
     .subzoneskip 380
 step
@@ -3827,7 +3837,7 @@ step
     .skill firstaid,<1,1
 step
     .goto 1456/1,206.88,-997.45
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |r |cRXP_FRIENDLY_Pand|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit|r |cRXP_FRIENDLY_Pand|r
     >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr nicht genug|r |T132889:0|t[Leinenstoff] |cRXP_WARN_hattet, um Skill 80 zu erreichen|r
     .train 3277 >> Erlernt |T133684:0|t[Wollverband]
     .train 7934 >> Erlernt |T134437:0|t[Gegengift] << Rogue
@@ -3964,7 +3974,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Turak|r
-    .turnin 98362 >>Gebt die Quest Nach Thunder Bluff ab
+    .turnin 98362 >>Gebt die Quest Nach Donnerfels ab
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05
@@ -4049,7 +4059,7 @@ step
     #completewith EnterSTM2
     .goto 1456/1,26.1,-1196.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .zoneskip The Barrens
     .zoneskip Stonetalon Mountains
@@ -4214,7 +4224,7 @@ step << Hunter
     .goto 1440/1,-2240.94,1778.570
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Torek|r um die Escort zu starten
     >>|cRXP_FRIENDLY_Torek|r |cRXP_WARN_hat eine 5-Minuten-respawntimer|r
-    .accept 6544 >> Akzeptiert die Quest Toreks Angriff
+    .accept 6544,1 >> Akzeptiert die Quest Toreks Angriff
     .target Torek
 step << Hunter
     .goto 1440/1,-2110.61,1809.320,60,0
@@ -4228,6 +4238,7 @@ step << Hunter
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step << Hunter
     .goto 1440/1,-2511.97,2271.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Ertog|r
@@ -4249,7 +4260,7 @@ step << Hunter
     #completewith EnterSTM2
     .goto 1440/1,-2520.05,2305.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Vhulgra|r
-    .fly Crossroads >> Fliege nach Das Wegekreuz
+    .fly Crossroads >> Fliegt nach Crossroads
     .target Vhulgra
     .zoneskip The Barrens
 step << !Hunter
@@ -4259,7 +4270,7 @@ step << !Hunter
 step << !Hunter
     #hardcore
     #completewith next
-    .subzone 380 >>Reist zum Wegekreuz
+    .subzone 380 >>Reist nach Crossroads
 step
     .goto 1413/1,-2607.91,-474.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Darsok|r

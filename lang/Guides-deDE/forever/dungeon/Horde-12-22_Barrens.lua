@@ -77,12 +77,12 @@ step << !Tauren
 step << !Tauren
     #softcore
     #completewith ThievesPickup
-    .subzone 380 >> Reist zum Wegekreuz
+    .subzone 380 >> Reist nach Crossroads
     .xp <15,1
 step << !Tauren
     #hardcore
     #completewith ThievesPickup
-    .subzone 380 >> Reist zum Wegekreuz
+    .subzone 380 >> Reist nach Crossroads
 step << !Tauren
     #softcore
     .goto 1413/1,-2672.76,-544.77
@@ -98,7 +98,7 @@ step << Orc/Troll
 step << !Tauren
     .goto 1413/1,-2670.74,-482.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab << !Druid
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab << !Druid
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target Sergra Darkthorn
     .isOnQuest 842
@@ -116,7 +116,7 @@ step << !Tauren
 step << !Tauren
     .goto 1413/1,-2595.75,-473.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thork|r
-    .turnin 98024 >>Gebt die Quest Reise zum Wegekreuz ab << Skyborne
+    .turnin 98024 >>Gebt die Quest Reise nach Crossroads ab << Skyborne
     .accept 871 >>Akzeptiert die Quest Vereitelung der Angriffe
     .accept 5041 >>Akzeptiert die Quest Vorräte für Crossroads
     .target Thork
@@ -125,7 +125,7 @@ step << Skyborne
     #optional
     .goto 1413/1,-2595.75,-473.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thork|r
-    .turnin 98024 >>Gebt die Quest Reise zum Wegekreuz ab 
+    .turnin 98024 >>Gebt die Quest Reise nach Crossroads ab 
     .target Thork
     .maxlevel 15
 step << Orc/Troll
@@ -139,7 +139,7 @@ step << Orc/Troll
 step << Undead/Skyborne
     .goto 1413/1,-2595.75,-437.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Devrak|r
-    .fp >> Erlernt die Flugroute beim Wegekreuz
+    .fp >> Erlernt die Flugroute nach Crossroads
     .target Devrak
     .isQuestAvailable 1492
 step << !Tauren
@@ -197,7 +197,7 @@ step << !Tauren
 step << !Tauren
     .goto 1413/1,-2645.40,-406.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >> Setzt euren Ruhestein im Wegekreuz
+    .home >> Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .isQuestAvailable 1492
@@ -319,7 +319,7 @@ step
 step
     .goto 1413/1,-2670.74,-482.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r
-    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab << Tauren Shaman
+    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab << Tauren Shaman
     .turnin 844 >>Gebt die Quest Ebenenschreiter-Bedrohung ab
     .accept 845 >>Akzeptiert die Quest Die Zhevras
     .target Sergra Darkthorn
@@ -381,7 +381,7 @@ step << Orc Warrior/Troll Warrior/Tauren Warrior/Skyborne Warrior
     #sticky
     #completewith KreenigSnarlsnout
     .goto 1413/1,-2697.08,-461.67,0
-    .vendor >>|cRXP_WARN_Überprüft, ob|r |cRXP_FRIENDLY_Lizzarik|r |cRXP_WARN_im Wegekreuz ist. Er verkauft Tränke und|r |T133476:0|t[|cRXP_FRIENDLY_Schwerer Stachelkolben|r] |cRXP_WARN_, welcher ein begrenzter Gegenstand ist|r
+    .vendor >>|cRXP_WARN_Überprüft, ob|r |cRXP_FRIENDLY_Lizzarik|r |cRXP_WARN_in Crossroads ist. Er verkauft Tränke und|r |T133476:0|t[|cRXP_FRIENDLY_Schwerer Stachelkolben|r] |cRXP_WARN_, welcher ein begrenzter Gegenstand ist|r
 	.unitscan Lizzarik
     .subzoneskip 380,1
     .itemStat 16,QUALITY,<7
@@ -573,6 +573,7 @@ step
     #completewith RatchetEnter
     .goto 1413/1,-3851.27,-526.53,100,0
     >>Tötet |cRXP_ENEMY_Zhevra-Läufer|r. Plündert sie für ihre |cRXP_LOOT_Hufe|r
+    >>|cRXP_WARN_Sorgt dafür, dass ihr die niedrigerstufigen |cRXP_ENEMY_Zhevra's|r neben dem Fluss tötet|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
     .isOnQuest 872
@@ -815,7 +816,7 @@ step
     .goto 1413/1,-3680.100,-1593.000,40,0
     .goto 1413/1,-3614.800,-1632.800,40,0
     .goto 1413/1,-3611.500,-1692.500,40,0
-    >>Sammelt |cRXP_PICK_Handful of Complicated Parts|r vom Boden
+    >>Plündert die |cRXP_PICK_Handvoll komplexer Teile|r vom Boden
     .complete 97253,1 --|5/5 Handful of Complicated Parts
     .isOnQuest 97253
 step << Orc Rogue/Troll Rogue
@@ -838,7 +839,7 @@ step
 step
     .goto 1413/1,-3767.800,-842.900
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wrenix|r
-    .turnin 97253 >>Gebt die Quest Parts and Pieces ab
+    .turnin 97253 >>Gebt die Quest Teile und Stücke ab
     .target Wrenix the Wretched
     .isQuestComplete 97253
 step
@@ -847,7 +848,7 @@ step
     .turnin 1492 >>Gebt die Quest Werftmeister Dizzywig ab
     .turnin 890 >>Gebt die Quest Die verloren gegangene Lieferung ab
     .accept 892 >>Akzeptiert die Quest Die verloren gegangene Lieferung
-    --.accept 896 >>Accept Miner's Fortune
+    .accept 896 >>Akzeptiert die Quest Des Minenarbeiters Vermögen << Tauren/Hunter/Orc Shaman/Troll Shaman
     .target Wharfmaster Dizzywig
 step
     .goto 1413/1,-3728.66,-835.29
@@ -991,7 +992,7 @@ step << !Tauren
     #completewith XroadsTurnins3
     .goto 1413/1,-3770.20,-898.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Bragok|r
-    .fly Crossroads >> Fliege nach Das Wegekreuz
+    .fly Crossroads >> Fliegt nach Crossroads
     .target Bragok
     .subzoneskip 380
     .isQuestComplete 845
@@ -1011,7 +1012,7 @@ step
     .goto 1413/1,-2710.26,-959.6,80,0
     .goto 1413/1,-2392.07,-900.83,80,0
     .goto 1413/1,-2274.52,-870.42,80,0
-    >>Beenden das töten von |cRXP_ENEMY_Zhevras|r. Plündert sie für ihre |cRXP_LOOT_Hufe|r
+    >>Beenden das Töten von |cRXP_ENEMY_Zhevras|r. Plündert sie für ihre |cRXP_LOOT_Hufe|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
 step << Tauren Druid
@@ -1049,6 +1050,14 @@ step << Tauren
     .turnin 6362 >>Gebt die Quest Flug nach Thunder Bluff ab
     .accept 6363 >>Akzeptiert die Quest Tal der Windreitermeister
     .target Ahanu
+    .isOnQuest 6362
+step << Tauren
+    #optional
+    .goto 1456/1,40.72,-1238.97--c:Thunder Bluff,45.6,55.9
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ahanu|r
+    .accept 6363 >>Akzeptiert die Quest Tal der Windreitermeister
+    .target Ahanu
+    .isQuestTurnedIn 6362
 step << Tauren Shaman
     .goto 1456/1,269.92,-980.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tigor|r
@@ -1099,18 +1108,19 @@ step << Tauren
     .turnin 6363 >>Gebt die Quest Tal der Windreitermeister ab
     .accept 6364 >>Akzeptiert die Quest Rückkehr zu Jahan
     .target Tal
+    .isQuestTurnedIn 6362
 step << Tauren
     #label FlyXroads2
     #completewith HidesTurnIn
     .goto 1456/1,26.1,-1196.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .zoneskip The Barrens
 step << Tauren
     .goto 1413/1,-2645.40,-406.94--c:The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein im Wegekreuz
+    .home >>Setzt euren Ruhestein in Crossroads
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .isQuestAvailable 903,850,867,901
@@ -1417,7 +1427,7 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .isQuestTurnedIn 95494
 step
     #completewith EcheyakeePickup
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .cooldown item,6948,>0
     .use 6948
     .bindlocation 380,1
@@ -1697,7 +1707,7 @@ step
     #completewith EnterRFC
     >>|cRXP_WARN_Falls möglich, lasst Gruppenmitglieder den folgenden Quest freigeben|r
     >>|cRXP_WARN_Falls nötig, fragt jemanden in Undercity nach dem Teilen|r
-    .accept 5725 >> Akzeptiert die Quest Die Macht zu Zerstören...
+    .accept 5725 >> Akzeptiert die Quest Die Macht der Zerstörung...
 step
     #optional
     #completewith EnterRFC
@@ -2140,6 +2150,9 @@ step
     .mob Searing Blade Warlock
     .isOnQuest 5725
 step
+    #completewith OrgTurnins
+    .zone Orgrimmar >>Verlasst Ragefireabgrund
+step
     .goto 1454/1,-4376.29,1802.43--c:Orgrimmar,49.6,50.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Neeru Fireblade|r
     .turnin 5761 >>Gebt die Quest Vernichtung der Bestie ab
@@ -2166,6 +2179,7 @@ step
     .target Neeru Fireblade
     .isQuestTurnedIn 5728
 step
+    #label OrgTurnins
     .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thrall|r
     .turnin 5730 >> Gebt die Quest Verborgene Feinde ab
@@ -2185,9 +2199,11 @@ RXPGuides.RegisterGuide([[
 #next 18-21 Das Brachland
 
 step
+    #optional
     #sticky
     #completewith EnterRoL
-    .subzone 16611 >> Jetzt solltet ihr eine Gruppe für die Ruinen von Lordaeron suchen
+    .subzone 16611 >> Sucht eine Gruppe für Ruinen von Lordaeron
+    .isQuestAvailable 447
 step
     #completewith next
     .zone Durotar >> Verlass Orgrimmar
@@ -2206,7 +2222,7 @@ step
 step
     .goto 1420/0,265.15,2305.94--c:Tirisfal Glades,61.26,50.84
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Sevren|r
-    .turnin 440 >> Gebt die Quest Der gravierte Läuten ab
+    .turnin 440 >> Gebt die Quest Der gravierte Ring ab
     .accept 441 >> Akzeptiert die Quest Raleigh und Undercity
     .target Magistrate Sevren
     .isOnQuest 440
@@ -2220,7 +2236,7 @@ step
 step
     .goto 1420/0,74.200,2022.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Linnea::1495|r
-    >>|cRXP_WARN_Dies ist eine Vorquest für "The Zorn of Rath'mael"|r
+    >>|cRXP_WARN_Dies ist eine Vorquest für "Der Zorn von Rath'mael"|r
     .accept 356 >>Akzeptiert die Quest Patrouille zur Rückendeckung
     .target Deathguard Linnea::1495
 step
@@ -2243,20 +2259,20 @@ step
 step
     .goto 1420/0,73.800,2022.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Linnea::1495|r
-    >>|cRXP_WARN_Dies ist eine Vorquest für "The Zorn of Rath'mael"|r
+    >>|cRXP_WARN_Dies ist eine Vorquest für "Der Zorn von Rath'mael"|r
     .turnin 356 >>Gebt die Quest Patrouille zur Rückendeckung ab
     .target Deathguard Linnea::1495
     .accept 99156 >>Akzeptiert die Quest Patrouille zur Rückendeckung
 step
     .goto 1420/0,-765.200,2518.700
-    >>Tötet |cRXP_ENEMY_Riptear|r |cRXP_WARN_(level 13 elite)|r. Plündert sie für |T134339:0|t[|cRXP_LOOT_Riptear's Herz|r]
-    >>|cRXP_WARN_Dies ist eine Vorquest für "The Zorn of Rath'mael"|r
+    >>Tötet |cRXP_ENEMY_Reißer|r |cRXP_WARN_(level 13 elite)|r. Plündert ihn für |T134339:0|t[|cRXP_LOOT_Reißers Herz|r]
+    >>|cRXP_WARN_Dies ist eine Vorquest für "Der Zorn von Rath'mael"|r
     .complete 99156,1 --|1/1 Riptear's Heart
     .mob Riptear
 step
     .goto 1420/0,74.200,2022.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Linnea::1495|r
-    >>|cRXP_WARN_Dies ist eine Vorquest für "The Zorn of Rath'mael"|r
+    >>|cRXP_WARN_Dies ist eine Vorquest für "Der Zorn von Rath'mael"|r
     .turnin 99156 >>Gebt die Quest Patrouille zur Rückendeckung ab
     .target Deathguard Linnea::1495
 step
@@ -2311,13 +2327,14 @@ step
     .target Theodore Griffs::11835
     .isQuestTurnedIn 451
 step
-    .goto 1458/0,415.400,1389.900,50,0
-    .goto 1458/0,373.500,1362.200,50,0
-    .goto 1458/0,341.400,1434.800,50,0
-    .goto 1458/0,369.400,1467.800,50,0
-    .goto 1458/0,427.900,1413.700,50,0
-    .goto 1458/0,438.100,1352.900,50,0
-    .goto 1458/0,396.100,1308.800,50,0
+    #completewith UCPickups
+    .goto 1458/0,374.41,1464.82,10,0
+    .goto 1458/0,429.48,1409.26,10,0
+    .goto 1458/0,438.40,1376.62,10,0
+    .goto 1458/0,429.39,1340.83,10,0
+    .goto 1458/0,402.81,1315.17,10,0
+    .goto 1458/0,365.30,1304.410,10 >>BETRETET das Königsviertel
+step
     .goto 1458/0,316.000,1304.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Morbin Lightbane::266484|r
     .accept 92421 >>Akzeptiert die Quest Gerechtigkeit des Lichts
@@ -2369,7 +2386,7 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .subzoneskip 228
     .goto 1458/0,266.300,1567.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Michael Garrett::4551|r
-    .fly Sepulcher >>Fliegt nach Sepulcher
+    .fly Sepulcher >>Fliege zum Grabmal
     .target Michael Garrett::4551
 step
     .goto 1421/0,1579.600,461.700
@@ -2393,7 +2410,7 @@ step
     .isQuestTurnedIn 447
 step
     #completewith LakeSkulkerMoss
-    >>Tötet die |cRXP_ENEMY_Vile Fins|r. Plündert sie für |T134339:0|t[|cRXP_LOOT_Hardened Tumor|r]
+    >>Tötet die |cRXP_ENEMY_Finsterflossen|r. Plündert sie für den |T134339:0|t[|cRXP_LOOT_Verhärteten Tumor|r]
     .complete 451,3 --|1/1 Hardened Tumor
     .mob Vile Fin Shorecreeper
     .mob Vile Fin Tidecaller
@@ -2408,7 +2425,7 @@ step
     .goto 1421/0,214.000,871.700,35,0
     .goto 1421/0,134.800,932.100,35,0
     .goto 1421/0,287.100,1117.300,35,0
-    >>Tötet die |cRXP_ENEMY_Lake Kriecher|r. Plündert sie für |T134186:0|t[|cRXP_LOOT_Lake Kriecher Moss|r]
+    >>Tötet die |cRXP_ENEMY_Seekrabbler|r. Plündert sie für das |T134186:0|t[|cRXP_LOOT_Seekrabblermoos|r]
     .complete 451,2 --|6/6 Lake Creeper Moss
     .mob Lake Creeper
     .mob Elder Lake Creeper
@@ -2419,7 +2436,7 @@ step
     .goto 1421/0,499.300,645.000,0
     .goto 1421/0,499.300,645.000,35,0
     .goto 1421/0,300.300,724.800,35,0
-    >>Tötet die |cRXP_ENEMY_Lake Skulker|r. Plündert sie für |T134186:0|t[|cRXP_LOOT_Lake Skuler Moss|r]
+    >>Tötet die |cRXP_ENEMY_Seeschleicher|r. Plündert sie für das |T134186:0|t[|cRXP_LOOT_Seeschleichermoos|r]
     .complete 451,1 --|6/6 Lake Skulker Moss
     .mob Lake Skulker
     .mob Elder Lake Skulker
@@ -2432,7 +2449,7 @@ step
     .goto 1421/0,964.900,1167.900,30,0
     .goto 1421/0,1061.100,1032.000,30,0
     .goto 1421/0,1089.000,884.900,30,0
-    >>Tötet die |cRXP_ENEMY_Vile Fins|r. Plündert sie für |T134339:0|t[|cRXP_LOOT_Hardened Tumor|r]
+    >>Tötet die |cRXP_ENEMY_Finsterflossen|r. Plündert sie für den |T134339:0|t[|cRXP_LOOT_Verhärteten Tumor|r]
     .complete 451,3 --|1/1 Hardened Tumor
     .mob Vile Fin Shorecreeper
     .mob Vile Fin Tidecaller
@@ -2441,6 +2458,12 @@ step
     .mob Vile Fin Lakestalker
     .mob Vile Fin Oracle
     .isQuestTurnedIn 447
+step
+    #optional
+    #sticky
+    #completewith EnterRoL
+    .subzone 16611 >> Sucht eine Gruppe für Ruinen von Lordaeron
+    .isQuestComplete 451
 step
     #completewith EnterRoL
     .zone Undercity >>Reist nach Undercity
@@ -2508,7 +2531,7 @@ step
 step
     .isQuestAvailable 97288
     .isNotOnQuest 97288
-    >>Tötet |cRXP_ENEMY_The Baron::250660|r. Sammelt seinen |T2492254:0|t[|cRXP_LOOT_Abominalen Kopf|r] und benutzt ihn, um die Quest zu starten
+    >>Tötet |cRXP_ENEMY_Den Baron::250660|r. Plündert und benutzt seinen |T2492254:0|t[|cRXP_LOOT_Monströsen Kopf|r], um die Quest zu starten
     .collect 280438,1,97288 --Abominable Head (1)
     .accept 97288 >>Akzeptiert die Quest Endlose Qual
     .use 280438
@@ -2553,7 +2576,7 @@ step
     .use 275521
 step
     .goto 1458/0,188.400,1804.500
-    .zone Undercity >>Verlassen Ruinen von Lordaeron
+    .zone Undercity >>Verlasst Ruinen von Lordaeron
 step
     .isQuestComplete 92422
     .goto 1420/0,84.900,2023.500
@@ -2575,7 +2598,7 @@ step
     .goto 1458/0,241.700,1633.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tawny Grisette::4554|r
     >>|cRXP_WARN_Sie patrouilliert im Handelsviertel|r
-    >>|cRXP_BUY_Kauft ein|r |T134522:0|t[|cRXP_LOOT_Toxic Murksling|r]
+    >>|cRXP_BUY_Kauft eine|r |T134522:0|t[|cRXP_LOOT_Giftige Schädelkappe|r]
     .collect 281246,1,97291,1 --Toxic Skullcap (1)
     .target Tawny Grisette::4554
 step
@@ -2587,7 +2610,7 @@ step
 step
     .goto 1458/0,151.500,1550.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ezekiel Grago::4585|r
-    >>|cRXP_BUY_Kauft ein|r |T134799:0|t[|cRXP_LOOT_Essenz der Agonie|r]
+    >>|cRXP_BUY_Kauft eine|r |T134799:0|t[|cRXP_LOOT_Essenz der Pein|r]
     .collect 8923,1,97291,1 --Essence of Agony (1)
     .target Ezekiel Graves::4585
 step
@@ -2647,7 +2670,7 @@ step
     .target Keeper Bel'dugur
 step
     .goto 1458/0,356.700,1563.500
-    >>|cRXP_WARN_Sammelt ein|r |T134181:0|t[|cRXP_LOOT_Blisterweed|r] |cRXP_WARN_aus dem Topf hinter|r |cRXP_FRIENDLY_Martha Alliestar|r
+    >>|cRXP_WARN_Sammelt ein|r |T134181:0|t[|cRXP_LOOT_Blasenkraut|r] |cRXP_WARN_aus dem Topf hinter|r |cRXP_FRIENDLY_Martha Alliestar|r
     .collect 281300,1,97291,1 --Blisterweed (1)
     .target Martha Alliestar
 step
@@ -2694,7 +2717,7 @@ step << Rogue
     .zoneskip Undercity,1
     .goto 1458/0,266.300,1567.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Michael Garrett::4551|r
-    .fly Sepulcher >>Fliegt nach Sepulcher, falls ihr die Flugroute habt
+    .fly Sepulcher >>Fliege zum Grabmal, falls ihr die Flugroute habt
     .target Michael Garrett::4551
 step << Rogue
     #label RuinsRogueTurnin
@@ -2722,7 +2745,7 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith FoodandWater2
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .use 6948
     .bindlocation 380,1
     .zoneskip The Barrens
@@ -2737,7 +2760,7 @@ step
 step << Orc/Troll
     .goto 1413/1,-2709.24,-404.24
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zargh|r
-    .turnin 6386 >> Kehrt zum Wegekreuz zurück
+    .turnin 6386 >> Gebt die Quest Kehrt nach Crossroads zurück ab
     .target Zargh
     .isOnQuest 6386
 step << !Tauren !Hunter !Shaman/Skyborne
@@ -2875,7 +2898,7 @@ step << !Tauren !Hunter !Shaman/Skyborne
 step << !Tauren !Hunter !Shaman/Skyborne
     #optional
     #completewith FoodandWater2
-    .hs >> Ruhestein nach Das Wegekreuz
+    .hs >> Ruhestein nach Crossroads
     .use 6948
     .bindlocation 380,1
     .zoneskip The Barrens
@@ -2938,7 +2961,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Sputtervalve|r
     .turnin 902 >>Gebt die Quest Samophlang ab
     .target Sputtervalve
-step << skip
+step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3796.55,-985.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dizzywig|r
     .turnin 896 >> Gebt die Quest Des Minenarbeiters Vermögen ab
@@ -3159,7 +3182,7 @@ step
     .goto 1413/1,-1881.35,-2384.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Omusa|r
     .fp Camp Taurajo >> Erlernt die Camp Taurajo-Flugroute << !Tauren
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Omusa Thunderhorn
     .zoneskip The Barrens,1
     .subzoneskip 380
@@ -3539,7 +3562,7 @@ step
     #completewith XroadsHS2
     .goto 1413/1,-3770.20,-898.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Bragok|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Bragok
     .subzoneskip 380
 step << Hunter
@@ -3567,7 +3590,7 @@ step
 step
     .goto 1413/1,-2645.40,-406.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein im Wegekreuz
+    .home >>Setzt euren Ruhestein in Crossroads
 	.vendor >>|cRXP_BUY_Verkauft euren trash, dann füllt euer Essen und Trinken auf, wenn nötig|r << !Rogue !Warrior
     .vendor >>|cRXP_BUY_Verkauft euren trash, dann füllt eure Nahrung auf, falls nötig|r << Rogue/Warrior
     .target Innkeeper Boorand Plainswind
@@ -3841,7 +3864,7 @@ step << Warlock
     #completewith TurninDogran
     .goto 1454/1,-4313.60,1676.24
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Doras|r
-	.fly Crossroads >> Fliege nach Das Wegekreuz
+	.fly Crossroads >> Fliegt nach Crossroads
     .zoneskip Orgrimmar,1
     .target Doras
 step << Warlock
@@ -4101,7 +4124,6 @@ step
     .target Innkeeper Pala
     .bindlocation 1638
     .isQuestAvailable 6442
-    .dungeon !WC
 step << Hunter
     #completewith HunterTraining2
     .goto 1456/1,-123.26,-1394.49,60 >> Reist zur Anhöhe der Jäger
@@ -4224,7 +4246,7 @@ step
     .skill firstaid,<1,1
 step
     .goto 1456/1,206.88,-997.45
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |r |cRXP_FRIENDLY_Pand|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit|r |cRXP_FRIENDLY_Pand|r
     >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr nicht genug|r |T132889:0|t[Leinenstoff] |cRXP_WARN_hattet, um Skill 80 zu erreichen|r
     .train 3277 >> Erlernt |T133684:0|t[Wollverband]
     .train 7934 >> Erlernt |T134437:0|t[Gegengift] << Rogue
@@ -4391,7 +4413,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Turak|r
-    .turnin 98362 >>Gebt die Quest Nach Thunder Bluff ab
+    .turnin 98362 >>Gebt die Quest Nach Donnerfels ab
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05
@@ -4473,10 +4495,10 @@ step << Hunter
     .collect 2515,1600,493,1 << Hunter --Sharp Arrow (1600)
     .target Kuna Thunderhorn
 step
-    #completewith next
+    #completewith Leaders
     .goto 1456/1,26.1,-1196.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliege nach Das Wegekreuz
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .zoneskip The Barrens
 step
@@ -4845,6 +4867,27 @@ step
     .accept 1221 >> Blaulaubknollen annehmen
     .target Mebok Mizzyrix
 step
+    #label RatchetPickups
+    >>Sammelt |cRXP_LOOT_Schnüffelnasenleitstecken|r, |cRXP_LOOT_Schnüffelnasenbesitzeranleitung|r und |cRXP_LOOT_Kiste Mit Löchern|r neben |cRXP_FRIENDLY_Mebok|r
+    .collect 6684,1,1221,1 -- Snufflenose Command Stick
+    .goto 1413/1,-3694.20,-928.32--c:The Barrens,62.340,37.607
+    .collect 5897,1,1221,1 -- Snufflenose Owner's Manual
+    .goto 1413/1,-3693.39,-929.40
+    .collect 5880,1,1221,1 -- Crate With Holes
+    .goto 1413/1,-3692.48,-929.200
+    .isOnQuest 1221
+step
+    .goto The Barrens,62.639,37.421,-1
+    .goto The Barrens,62.680,37.395,-1
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Fuzzruckel|r oder |cRXP_FRIENDLY_Zikkel|r
+    .bankdeposit 6684,5897,5880 >> Pack folgende Items in deine Bank:
+    >>|T135474:0|t[Schnüffelnase-Befehl Stock]
+    >>|T133735:0|t[Snufflenose Owner's Manuell]
+    >>|T132765:0|t[Kiste With Holes]
+    .target Fuzruckle
+    .target Zikkel
+    .isOnQuest 1221
+step
     .goto 1413/1,-3770.20,-928.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bigglefuzz|r
     .turnin 959 >> Gebt die Quest Ärger auf den Docks ab
@@ -4942,7 +4985,7 @@ step
     #completewith TopofWCturnins
     .goto 1413/1,-3770.20,-898.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Bragok|r
-    .fly Crossroads >> Fliege nach Das Wegekreuz
+    .fly Crossroads >> Fliegt nach Crossroads
     .target Bragok
     .subzoneskip 380
 step

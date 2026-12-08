@@ -64,7 +64,7 @@ step << Orc
 step
     #season 2
     .goto Durotar,42.99,54.43
-    >>Plündert |cRXP_PICK_Durchnässte Lagertruhe|r für die |T134419:0|t[|cRXP_FRIENDLY_Rune der Heimsuchung|r] in der Höhle
+    >>Plündert die |cRXP_PICK_Durchnässte Lagertruhe|r für die |T134419:0|t[|cRXP_FRIENDLY_Rune der Heimsuchung|r] in der Höhle
     .collect 205230,1 --Rune of Haunting (1)
     .train 403919,1
 step
@@ -405,7 +405,7 @@ step
     .goto Hillsbrad Foothills,58.2,19.6,40,0
     .goto Hillsbrad Foothills,57.5,36.4,50,0
     .goto Hillsbrad Foothills,51.1,46.4,40,0
-    >>Sucht nach |cRXP_FRIENDLY_Zixil|r. Er patrouilliert zwischen Tarrens Mühle und Süderstade. Kauft |T133709:0|t[Sprengladungen] von ihm |cRXP_WARN_für 1 Gold|r
+    >>Sucht nach |cRXP_FRIENDLY_Zixil|r. Er patrouilliert zwischen Tarrens Mühle und Southshore. Kauft die |T133709:0|t[Sprengladungen] von ihm |cRXP_WARN_für 1 Gold|r
     .collect 211487,1
     .target Zixil
 step
