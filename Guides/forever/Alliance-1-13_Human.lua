@@ -846,27 +846,25 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
     .turnin 95998 >> Turn in The Great Outdoors
     .accept 96626 >> Accept Camping 101: Cooking
-    .accept 97924 >> Accept Camping 101: Skinning
+--    .accept 97924 >> Accept Camping 101: Skinning
     .target Sam Sarsaparilla
-    .skill skinning,<1,1 -- shows if skinning is >1
-step
-    .goto 1429/0,-22.99,-9404.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Turn in The Great Outdoors
-    .accept 96626 >> Accept Camping 101: Cooking
-    .accept 97921 >> Accept Camping 101: Herbalism
-    .target Sam Sarsaparilla
-    .skill herbalism,<1,1 -- shows if herbalism is >1
-step
-    .goto 1429/0,-22.99,-9404.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Turn in The Great Outdoors
-    .accept 96626 >> Accept Camping 101: Cooking
-    .accept 97923 >> Accept Camping 101: Mining
-    .target Sam Sarsaparilla
-    .skill mining,<1,1 -- shows if mining is >1
-
---Add turnins for skinning/herb/mining later
+--    .skill skinning,<1,1 -- shows if skinning is >1
+--step
+--    .goto 1429/0,-22.99,-9404.71
+--    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
+--    .turnin 95998 >> Turn in The Great Outdoors
+--    .accept 96626 >> Accept Camping 101: Cooking
+--    .accept 97921 >> Accept Camping 101: Herbalism
+--    .target Sam Sarsaparilla
+--    .skill herbalism,<1,1 -- shows if herbalism is >1
+--step
+--    .goto 1429/0,-22.99,-9404.71
+--    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
+--    .turnin 95998 >> Turn in The Great Outdoors
+--    .accept 96626 >> Accept Camping 101: Cooking
+--    .accept 97923 >> Accept Camping 101: Mining
+--    .target Sam Sarsaparilla
+--    .skill mining,<1,1 -- shows if mining is >1
 
 step
     .goto 1429/0,-22.99,-9404.71
