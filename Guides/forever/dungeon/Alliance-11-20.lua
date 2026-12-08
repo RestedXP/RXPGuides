@@ -14,7 +14,7 @@ RXPGuides.RegisterGuide([[
 step
     #include RestedXP Forever Guide (A)\14-16 Darkshore@WashedA-DarkshoreEndNE
 step
-    #include RestedXP Forever Guide (A)\15-16 Loch Modan@SWBoat-IFExit
+    #include RestedXP Forever Guide (A)\14-16 Loch Modan@SWBoat-IFExit
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Firebrew|r
     .goto 1455/0,-856.69,-4841.490
