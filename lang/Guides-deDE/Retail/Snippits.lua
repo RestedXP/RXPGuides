@@ -7,7 +7,7 @@ if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #retail
 #version 4
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Sturmwind Quests
 #internal
 
@@ -48,7 +48,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 4
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Behausung Einweisung Allianz
 #internal
 
@@ -136,7 +136,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 4
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Behausung Einweisung Horde
 #internal
 
@@ -227,7 +227,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 4
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) DMF
 #internal
 
@@ -247,7 +247,7 @@ step << Alliance
     .subzoneskip 37,1
     .isOnQuest 7905 --The Darkmoon Faire
 step << Alliance
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lien Farner|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lien Farner|r
     #requires ProfessionsDmf1
     .goto 37,41.95,67.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lien Farmer|r.
@@ -275,7 +275,7 @@ step << Alliance
     .isOnQuest 7905 --The Darkmoon Faire
     .train 2366,3
 step << Alliance
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lien Farner|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lien Farner|r
     #requires ProfessionsDmf2
     .goto 37,41.95,67.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lien Farmer|r.
@@ -288,7 +288,7 @@ step << Alliance
     .isOnQuest 7905 --The Darkmoon Faire
     .dmf
 step << Alliance
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Tharynn Bouden|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Tharynn Bouden|r
     .goto 37,41.89,67.10
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tharynn Bouden|r.
     .collect 2604,1 --Red Dye (1)
@@ -308,7 +308,7 @@ step << Alliance
 step << Alliance
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 37,41.78,69.55
-    .zone 407 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 407 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .subzoneskip 37,1
     .isOnQuest 7905 --The Darkmoon Faire
     .dmf
@@ -538,7 +538,7 @@ step
     .dmf
     .train 2259,3
 step
-    #arrowtext Benutzen [Cocktail Shaker]
+    #arrowtext Benutzen [Cocktail-Shaker]
     .goto 407,50.54,69.56
     >>Benutzt |T132793:0|t[Cocktail Shaker].
     .collect 1645,5,29506,1,-1 --Moonberry Juice (5)
@@ -669,7 +669,7 @@ step << Horde
 RXPGuides.RegisterGuide([[
 #retail
 #version 4
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) GC Chromiezeit Turm
 #internal
 
@@ -753,7 +753,7 @@ step  << Alliance
 RXPGuides.RegisterGuide([[
 #retail
 #version 4
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) GC Chromiezeit (PvE)
 #internal
 
@@ -1086,10 +1086,10 @@ step
 step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 627,72.41,41.40
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 90754,1 --1/1 Take Moratari's portal
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r und wählt eines der Flugmittel.
     *|cRXP_WARN_Ihr könnt die anderen Flugmittel jederzeit später erhalten.|r
@@ -1110,14 +1110,14 @@ step
     .use 194549
     .use 194705
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
     .complete 90754,4 --1/1 Speak to Lord Andestrasz about Skyriding
     .target Lord Andestrasz
     .skipgossipid 120916
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
     .turnin 90754 >>Gebt die Quest Himmelsreiten ab
@@ -1156,14 +1156,14 @@ step
     >>Landet auf dem Hügel
     .complete 80013,3 --1/1 Land in the target area
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Celormu|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Celormu|r
     .goto 371,66.75,33.37
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Celormu|r
     .turnin 80013 >>Gebt die Quest Drachenflug leicht gemacht ab
     .timer 3,RP
     .target Celormu
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
     .accept 80015 >>Akzeptiert die Quest Drachensturzflug leicht gemacht
@@ -1206,17 +1206,17 @@ step
 step
     #arrowtext Folgt dem Pfeil
     .goto 371,66.29,49.31
-    >>Folgt dem Pfeil.
+    >>Folgt dem Pfeil
     .complete 80015,3 --1/1 Land in the Target Area
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Celormu|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Celormu|r
     .goto 371,66.25,49.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Celormu|r
     .turnin 80015 >>Gebt die Quest Drachensturzflug leicht gemacht ab
     .timer 3,RP
     .target Celormu
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     .goto 371,65.27,37.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
     .accept 80016 >>Akzeptiert die Quest Geschwindigkeitsrausch
@@ -1256,14 +1256,14 @@ step
     >>Folgt dem Pfeil.
     .complete 80016,3 --1/1 Land in the Target Area
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Celormu|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Celormu|r
     .goto 371,64.98,24.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Celormu|r
     .turnin 80016 >>Gebt die Quest Geschwindigkeitsrausch ab
     .timer 3,RP
     .target Celormu
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
     .accept 80017 >>Akzeptiert die Quest Höhenrausch
@@ -1299,17 +1299,17 @@ step
 step
     #arrowtext Folgt dem Pfeil
     .goto 371,62.59,28.66
-    >>Folgt dem Pfeil.
+    >>Folgt dem Pfeil
     .complete 80017,3 --1/1 Land in the Target Area
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Celormu|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Celormu|r
     .goto 371,62.47,28.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Celormu|r
     .turnin 80017 >>Gebt die Quest Höhenrausch ab
     .timer 3,RP
     .target Celormu
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
     .accept 80018 >>Akzeptiert die Quest Todschickes Fliegen
@@ -1319,7 +1319,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Rostrum of Verwandlung|r |cRXP_WARN_und verlasst es sofort|r
     .complete 80018,1 --1/1 Rostrum of Transformation used
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     #label Skyriding Panda
     .goto 371,65.07,36.97,10,0
     .goto 371,65.28,37.18
@@ -2428,7 +2428,7 @@ step
     .isQuestTurnedIn 40249 --Vengeance Will Be Ours
     #completewith Making Arrangements
     .goto 720,59.31,91.85
-    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Anhänger|r
     .isQuestTurnedIn 40249 --Vengeance Will Be Ours
@@ -2491,13 +2491,13 @@ step
     .target Illidari Fel Bat
 step
     .isOnQuest 39247 --The Hunt
-    .enterScenario 900 >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    .enterScenario 900 >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .timer 8
 step
     #arrowtext Wartet auf das Rollenspiel
     .isInScenario 900
     .goto 680,25.63,58.94
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 1808,1
     .target Illidari Fel Bat
 step
@@ -2583,7 +2583,7 @@ step
     #label ArtifactWeaponHavocY
     .isQuestTurnedIn 40249 --Vengeance Will Be Ours
     .goto 627,98.13,69.47
-    .zone 720 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 720 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kor'vas Blutdorn|r
     #requires Turn in The Hunt
@@ -2723,7 +2723,7 @@ step
     .target Kayn Sonnenzorn
     .target Altruis der Leidende
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .isQuestAvailable 39247 --The Hunt
     .goto 627,28.53,48.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r
@@ -2745,9 +2745,9 @@ step
     .isQuestTurnedIn 39247 --The Hunt
     #completewith Turn in Asking a Favor
     .goto 720,59.25,91.82
-    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .isQuestTurnedIn 39247 --The Hunt
     #requires Turn in Asking a Favor
     .goto 627,28.53,48.31
@@ -2760,7 +2760,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     .goto 627,25.35,47.24,15,0
     .goto 627,26.78,44.84
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 41804,1 --1/1 Follow Archmage Khadgar
 step
     #arrowtext Zwicken\n|cRXP_PICK_Crate|r
@@ -2770,7 +2770,7 @@ step
     .complete 41804,2 --1/1 Crystallized Soul
     .timer 12.5,RP
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .goto 627,28.49,48.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r
     .turnin 41804 >>Gebt die Quest Bittet und Euch soll gegeben werden ab
@@ -2792,7 +2792,7 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel
     .goto 627,74.43,51.31
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 41807,2 --1/1 Scout's report received
 step
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Jace Düsterweber|r
@@ -2810,7 +2810,7 @@ step
 step
     #completewith next
     #label Fly to the Broken Shore
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 40249,1 --1/1 Fly to the Broken Shore
 step
     #arrowtext Zwicken\n|cRXP_PICK_Illidari Teufelsfledermaus|r
@@ -2821,11 +2821,11 @@ step
     .target Illidari Fel Bat
 step
     #requires Fly to the Broken Shore
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 40249,1 --1/1 Fly to the Broken Shore
 step
     .isOnQuest 40249 --Vengeance Will Be Ours
-    .enterScenario 961 >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    .enterScenario 961 >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
 step
     #arrowtext Klickt\n|cRXP_PICK_Allari die Seelenfresserin|r
     .goto 676,15.09,51.77
@@ -3952,7 +3952,7 @@ step
     .accept 41782 >>Akzeptiert die Quest Zu den Hügeln
     .target Lea Stonepaw
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith MistressOfTheClawA
     .goto 747,46.26,28.36,8,0
     .goto 747,41.55,16.90,8,0
@@ -4345,7 +4345,7 @@ step
     #completewith Leafbeard the Storied
     +|cRXP_WARN_Stellt sicher, dass ihr eine benutzbare Waffe ausgerüstet habt. Falls nicht, rüstet eine aus, bis ihr euer Artefakt erhaltet, oder wechselt zu einer Spezialisierung, die ihr Artefakt bereits hat|r.
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Bewahrer Remulos|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Bewahrer Remulos|r
     .goto 747,44.61,50.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Keeper Remulos|r.
     .accept 40649 >>Akzeptiert die Quest Trefft Mylune
@@ -4386,7 +4386,7 @@ step
     .accept 41436 >>Akzeptiert die Quest In tiefem Schlummer
     .target Naralex
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith JoinTheDreamerA
     .goto 747,46.26,28.36,8,0
     .goto 747,41.55,16.90,8,0
@@ -5104,7 +5104,7 @@ step
     #arrowtext Bewegt euch einmal, um das Rollenspiel zu starten
     .isInScenario 1099
     .goto 120,25.78,47.70
-    >>|cRXP_WARN_Wait for the roleplay.|r
+    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels.|r
     .scenario 2452,1 --Converse with Thorim.
 step
     #arrowtext Sieg\n|cRXP_ENEMY_Thunderous Proto-Drakes|r und |cRXP_ENEMY_Fervent Sturmrufer|r
@@ -5444,7 +5444,7 @@ step
     .target Vereesa and leave Niskara
     .skipgossipid 45238
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Vereesa Windläufer|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Vereesa Windläufer|r
     .goto 627,66.03,45.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Vereesa Windläufer|r.
     .turnin 40419 >>Gebt die Quest Rettungsmission ab
@@ -5747,7 +5747,7 @@ step
     .scenario 1986,1 --Slay Dakarr.
     .mob Dakarr
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith SlayDakarrA
     .goto 694,57.88,34.53,8 >>|cRXP_WARN_Folgt dem Pfeil in die Höhle.|r
 step
@@ -6080,7 +6080,7 @@ step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .isQuestAvailable 41113 --The Only Way to Travel
     .goto 735,62.48,51.16
-    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .usespell 224869
 step
     #arrowtext Benutzen [Teleportieren: Dalaran - Verheerte Inseln]\non |cRXP_PICK_Portal|r
@@ -6100,7 +6100,7 @@ step
     #completewith next
     #label Wyrmrest Temple
     .goto 627,46.37,53.12,10,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 42006,1 --1/1 Take the Dalaran portal to Wyrmrest Temple
 step
     #arrowtext Geht zur Mitte von Dalaran
@@ -6110,7 +6110,7 @@ step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     #requires Wyrmrest Temple
     .goto 629,30.71,84.37
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 42006,1 --1/1 Take the Dalaran portal to Wyrmrest Temple
 step
     .goto 115,56.01,65.92
@@ -6140,7 +6140,7 @@ step
 step
     #completewith next
     #label Communication Device
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42007,1 --1/1 Activate the communication device
 step
     #arrowtext Zwicken\n|cRXP_PICK_Communication Device|r
@@ -6152,7 +6152,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires Communication Device
     .goto 115,56.66,69.11
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42007,1 --1/1 Activate the communication device
 step
     >>Klickt das Questabgabe-Pop-up in eurem Questtagebuch.
@@ -6161,7 +6161,7 @@ step
 step
     #completewith next
     #label Nexus spire
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42008,1 --1/1 Nexus spire scouted
 step
     #completewith Nexus spire
@@ -6256,7 +6256,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     .goto 736,27.62,39.99
     .isInScenario 1101
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 2467,2 --Find a way into the vault
 step
     #arrowtext Tötet\n|cRXP_ENEMY_Echo von Aluneth|r
@@ -6268,7 +6268,7 @@ step
 step
     #completewith next
     #label Reach the Rift
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 2469,1 --Reach the Rift
 step
     #arrowtext Folgt dem Pfeil
@@ -6282,7 +6282,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires Reach the Rift
     .goto 736,31.06,22.83
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 2469,1 --Reach the Rift
 step
     #completewith next
@@ -6313,7 +6313,7 @@ step
     .mob Nexus-Prince Bilaal
 step
     .isInScenario 1101
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     *Benutzt |cRXP_WARN_|T237448:0|t[ExtraActionButton]|r in den violetten Magiefeldern.
     *|cRXP_WARN_Seid vorsichtig mit den schwebenden Blasen, da sie euch zurückwerfen|r.
     .scenario 2471,1 --Place the First Scroll of Meitre
@@ -6548,25 +6548,25 @@ step
     .isQuestTurnedIn 41113 --The Only Way to Travel
     .goto 735,55.6,56.06,15,0
     .goto 734,59.95,56.3
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 40267,1 --1/1 Discover the Crystal's Message
 step
     #arrowtext |cFFFCDC00Folgt dem Pfeil|r
     #requires Crystal's Message
     .isQuestAvailable 41113 --The Only Way to Travel
     .goto 735,62.63,51.41
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 40267,1 --1/1 Discover the Crystal's Message
 step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .isQuestAvailable 41113 --The Only Way to Travel
     .goto 735,62.63,51.41
-    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .isQuestTurnedIn 41113 --The Only Way to Travel
     .goto 734,57.31,90.48
-    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 -- step
 --     .isQuestTurnedIn 42479
 --     #loop
@@ -6613,7 +6613,7 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel
     .goto 25,28.74,37.33
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 40270,1 --1/1 Discover the location of Felo'melorn
 step
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Aethas Sonnenhäscher|r
@@ -6626,7 +6626,7 @@ step
 step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 25,28.76,37.26
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 11997,1 --1/1 Mage Portal Taken
 step
     #arrowtext Sieg\n|cRXP_ENEMY_Iceborn Beschwörer|r
@@ -6883,7 +6883,7 @@ step
 step
     #completewith next
     #label Speak with Meryl
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42452,2 --1/1 Speak with Meryl
     -- .skipgossipid 46445
 step
@@ -6906,7 +6906,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires Speak with Meryl
     .goto 735,59.15,42.94
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42452,2 --1/1 Speak with Meryl
 step
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Meryl Teufelssturm|r
@@ -6977,7 +6977,7 @@ step
 step
     #completewith next
     #label manager
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42455,2 --1/1 Speak with the manager
 step
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Gierina|r
@@ -6993,12 +6993,12 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires manager
     .goto 627,55.08,16.45
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42455,2 --1/1 Speak with the manager
 step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 627,55.08,16.45
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 42455,3 --1/1 Enter Alodi's personal vault
 step
     #arrowtext Zwicken\n|cRXP_PICK_Gems|r
@@ -7035,7 +7035,7 @@ step
     .skipgossipid 45998
     .target Daio
 step
-    #arrowtext Tötet die eingehenden Wellen von Feinden
+    #arrowtext Tötet die heranziehenden Feindeswellen
     #loop
     .goto 17,32.97,44.98,10,0
     .goto 17,32.22,45.76,10,0
@@ -7052,7 +7052,7 @@ step
     .complete 42476,2 --1/1 Fly to the abandoned Kirin Tor camp near Karazhan
     .use 173698
 step
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42477,5 --1/1 Get the Demon Stone
 step
     >>Benutzt |T254294:0|t[Schriftrolle von Karazhan]
@@ -7072,7 +7072,7 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel
     .goto 42,34.16,59.67
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42476,5 --1/1 Listen to Merina
 step
     #arrowtext Zwicken\n|cRXP_PICK_Crystal|r
@@ -7153,7 +7153,7 @@ step
     #arrowtext |cFFFCDC00Folgt dem Pfeil|r
     .isOnQuest 42479 --The Mage Hunter
     .goto 630,26.79,49.02
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 2526,1 --Speak with Meryl and Alodi
     .target Meryl and Alodi
 step
@@ -7227,7 +7227,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     .goto 630,27.65,50.64
     .isInScenario 1122
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 2530,1 --Activate the Ritual Focus
 step
     #arrowtext Sieg\n|cRXP_ENEMY_Balaadur|r
@@ -7782,7 +7782,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     .goto 791,32.38,54.04
     .isOnQuest 42765 --The Trial at the Temple
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     *|cRXP_WARN_Ihr könnt in diesem Szenario nicht reiten|r.
     .scenario 2613,1
 step
@@ -7843,7 +7843,7 @@ step
 step
     #arrowtext |cFFFCDC00Folgt dem Pfeil|r
     .goto 791,40.59,78.62
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 2684,1
     .isInScenario 1137
 step
@@ -8108,7 +8108,7 @@ step
     .target Tak-Tak
 step
     .isOnQuest 41003 --The Emperor's Gift
-    .countdown 29 >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    .countdown 29 >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
 step
     #arrowtext Benutzen [Beleben]\non |cRXP_FRIENDLY_Taran Zhu|r
     #label Taran Zhu
@@ -8142,7 +8142,7 @@ step
     .skipgossipid 44884
     .target Fei Li
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Taoshi|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Taoshi|r
     .isInScenario 1007
     .goto 728,58.86,48.7
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Taoshi|r
@@ -8158,7 +8158,7 @@ step
     .skipgossipid 44887
     .target Falkenmeister Nurong
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Taran Zhu|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Taran Zhu|r
     .isInScenario 1007
     .goto 728,61.89,48.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Taran Zhu|r
@@ -8784,13 +8784,13 @@ step
 step << Alliance
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 709,52.4,57.17
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 39718,1 --1/1 Travel to Dalaran
     .timer 8,RP
 step << Horde
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 709,52.4,57.17
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 39718,1 --1/1 Travel to Dalaran
     .timer 8,RP
 step
@@ -8961,13 +8961,13 @@ step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .zoneskip 24,1
     .goto 24,37.63,63.97
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 42231,1 --1/1 Travel to Dalaran
 step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .zoneskip 24,1
     .goto 24,37.63,63.97
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 39864,1 --1/1 Travel to Dalaran
 step << Alliance
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Travard|r
@@ -9000,10 +9000,10 @@ step << Horde
 step
     #completewith next
     #label Wyrmrest Temple
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 42377,1 --1/1 Take the Portal to Wyrmrest Temple (Optional)
 step
-    #arrowtext Betretet die Mitte von Dalaran
+    #arrowtext Betretet das Zentrum von Dalaran
     #completewith Wyrmrest Temple
     .goto 627,52.75,51.91,20,0
     .goto 627,49,47.36,5 >>Betretet das Zentrum von Dalaran
@@ -9011,7 +9011,7 @@ step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     #requires Wyrmrest Temple
     .goto 629,30.72,84.46
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 42377,1 --1/1 Take the Portal to Wyrmrest Temple (Optional)
 step
     #completewith next
@@ -9084,7 +9084,7 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel
     .goto 627,79.17,46.08
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42377,9 --1/1 Return to Dalaran.
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Travard|r
@@ -9200,7 +9200,7 @@ step
     .scenario 2456,1
     .timer 180,RP
 step
-    #arrowtext Tötet Wellen der Feinde
+    #arrowtext Tötet die Feindeswellen
     .isInScenario 1092
     .goto 20,37.61,65.32
     >>Tötet die Wellen der Feinde |cRXP_WARN_und heilt Euer Team|r.
@@ -9220,7 +9220,7 @@ step
     .zone 627 >>Verlasst die Instanz (Rechtsklick auf euren Spieler-Rahmen) oder klickt das Makro.
     .macro Leave Instance,236367 >> Verlasst Instanz
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestAvailable 44370,44063 --Completing Your Arsenal; Bolstering Your Arsenal
     #label Artifact Weapon: Holy Paladin
     .goto 627,71.83,45.01
@@ -9233,15 +9233,15 @@ step << Horde
     .isQuestTurnedIn 40408 --Weapons of Legend
     .goto 627,58.5,20.55,10,0
     .goto 627,61.89,13.63
-    .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step << Alliance
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .goto 627,36.64,65.28,15,0
     .goto 627,32.64,69.87
-    .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 44370,44063 --Completing Your Arsenal; Bolstering Your Arsenal
     .goto 24,49.86,72.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r
@@ -9251,7 +9251,7 @@ step << Alliance
     #completewith next
     #label Light's Hope Sanctum
     .goto 627,34.98,66.58,20,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 38576,2 --1/1 Enter Light's Hope Sanctum
 step << Alliance
     #completewith Light's Hope Sanctum
@@ -9261,7 +9261,7 @@ step << Alliance
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     #requires Light's Hope Sanctum
     .goto 627,32.65,69.91
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 38576,2 --1/1 Enter Light's Hope Sanctum
 step << Alliance
     #completewith next
@@ -9275,7 +9275,7 @@ step << Alliance
     #hidewindow
     .goto 24,63.15,37.22,40 >>Folgt dem Pfeil
 step << Alliance
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     #requires A United Force
     .goto 24,63.15,37.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r
@@ -9332,7 +9332,7 @@ step
     -- .use 251821
     -- .use 256763
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .goto 24,49.88,72.38
@@ -9343,7 +9343,7 @@ step
     .choose 1271767
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isOnQuest 44370 --Completing Your Arsenal
@@ -9355,7 +9355,7 @@ step
     .skipgossipid 45133
     .choose 1271767
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isQuestComplete 44370 --Completing Your Arsenal
@@ -9364,7 +9364,7 @@ step
     .turnin 44370 >>Gebt die Quest Euer Arsenal vervollständigen ab
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .goto 24,49.88,72.38
@@ -9373,7 +9373,7 @@ step
     .choose 1271767
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isOnQuest 44063 --Bolstering Your Arsenal
@@ -9385,7 +9385,7 @@ step
     .skipgossipid 45133
     .choose 1271767
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isQuestComplete 44063 --Bolstering Your Arsenal
@@ -9394,7 +9394,7 @@ step
     .turnin 44063 >>Gebt die Quest Verstärkung für Euer Arsenal ab
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .goto 627,74.88,48.26
@@ -9403,7 +9403,7 @@ step
     .choose 1271767
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .isOnQuest 40408 --Weapons of Legend
@@ -9414,7 +9414,7 @@ step
     .skipgossipid 45133
     .choose 1271767
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .subzoneskip 4564,1
     .isQuestComplete 40408 --Weapons of Legend
     .isQuestAvailable 40408 --Weapons of Legend
@@ -9426,7 +9426,7 @@ step
     #completewith Orik and Tahu
     +|cRXP_WARN_Stellt sicher, dass ihr eine benutzbare Waffe ausgerüstet habt. Falls nicht, rüstet eine aus, bis ihr euer Artefakt erhaltet, oder wechselt zu einer Spezialisierung, die ihr Artefakt bereits hat|r.
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lady Liadrin|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lady Liadrin|r
     .isOnQuest 42881 --Champion: Lady Liadrin
     .goto 24,38.22,64.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lady Liadrin|r
@@ -9435,7 +9435,7 @@ step
     .target Lady Liadrin
     .complete 42846,1 --1/1 Enlist Lady Liadrin
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .zoneskip 24,1
     .goto 24,49.83,72.25
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r
@@ -9445,10 +9445,10 @@ step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .zoneskip 24,1
     .goto 24,37.63,63.97
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 42000,1,1 --1/1 Travel to Dalaran
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .zoneskip 627,1
     .goto 627,74.88,48.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r
@@ -9457,7 +9457,7 @@ step
 step
     #completewith next
     #label Orik and Tahu
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42000,1 --1/1 Speak with Orik and Tahu.
     .target Orik and Tahu
 step
@@ -9470,7 +9470,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires Orik and Tahu
     .goto 627,72.69,50.01
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42000,1 --1/1 Speak with Orik and Tahu.
     .target Orik and Tahu
 step
@@ -9483,7 +9483,7 @@ step
 step
     #completewith next
     #label Argent Hippogryph
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42002,2 --1/1 Find Orik Trueheart at Shield Hill
 step
     #arrowtext Zwicken\n|cRXP_PICK_Argent Hippogryph|r
@@ -9494,7 +9494,7 @@ step
     .target Argent Hippogryph
 step
     #requires Argent Hippogryph
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42002,2 --1/1 Find Orik Trueheart at Shield Hill
 step
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Orik Treuherz|r
@@ -9520,7 +9520,7 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel
     .goto 117,62.27,82.13
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42005,3 --1/1 Complete the ritual
 step
     .cast 441154 >>Benutzt |T134491:0|t[Nostwins Gutschein]
@@ -9542,13 +9542,13 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel
     .isOnQuest 42017 --Shrine of the Truthguard
-    .goto 634,85.5,10.65,40 >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    .goto 634,85.5,10.65,40 >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .timer 16,RP
 step
     #arrowtext |cFFFCDC00Folgt dem Pfeil|r
     .goto 634,83.93,9.52
     .isOnQuest 42017 --Shrine of the Truthguard
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 2390,1 --Speak with Orik.
     .target Orik
 step
@@ -9676,7 +9676,7 @@ step
     .target Argent Hippogryph
     .timer 20,RP
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .isOnQuest 42017 --Shrine of the Truthguard
     #label Artifact Weapon: Paladin Protection
@@ -9700,7 +9700,7 @@ step << Alliance
     .isQuestTurnedIn 38576 --We Meet at Light's Hope
     .goto 627,34.98,66.58,20,0
     .goto 627,32.65,69.91
-    .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step << Horde
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     #completewith Shrine of the Truthguard3
@@ -9708,9 +9708,9 @@ step << Horde
     .isQuestTurnedIn 38576 --We Meet at Light's Hope
     .goto 627,58.71,20.66,20,0
     .goto 627,61.93,13.5
-    .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     #requires Shrine of the Truthguard3
     .isQuestTurnedIn 38576 --We Meet at Light's Hope
     .goto 24,49.88,72.45
@@ -9722,7 +9722,7 @@ step << Alliance
     #completewith next
     #label Light's Hope Sanctum
     .goto 627,34.98,66.58,20,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 38576,2 --1/1 Enter Light's Hope Sanctum
 step << Alliance
     .isQuestAvailable 38576 --We Meet at Light's Hope
@@ -9734,14 +9734,14 @@ step << Alliance
     #requires Light's Hope Sanctum
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 627,32.65,69.91
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 38576,2 --1/1 Enter Light's Hope Sanctum
 step << Horde
     #completewith next
     #label Light's Hope Sanctum
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 627,58.71,20.66,20,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 38576,2 --1/1 Enter Light's Hope Sanctum
 step << Horde
     #completewith Light's Hope Sanctum
@@ -9753,7 +9753,7 @@ step << Horde
     #requires Light's Hope Sanctum
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 627,61.93,13.5
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 38576,2 --1/1 Enter Light's Hope Sanctum
 step
     #completewith next
@@ -9769,7 +9769,7 @@ step
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 24,63.15,37.22,40 >>Folgt dem Pfeil
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     #requires A United Force
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 24,63.15,37.22
@@ -9819,7 +9819,7 @@ step
     .use 249788 -- Argussian Reach Champion's Insignia
     .usespell 1241425 -- Temporal Retreat
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .goto 24,49.88,72.38
@@ -9829,7 +9829,7 @@ step
     .choose 1271768
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isOnQuest 44370 --Completing Your Arsenal
@@ -9840,7 +9840,7 @@ step
     .skipgossipid 45133
     .choose 1271768
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 44063 --Bolstering Your Arsenal
     .isQuestAvailable 44370 --Completing Your Arsenal
     .isQuestComplete 44370 --Completing Your Arsenal
@@ -9849,7 +9849,7 @@ step
     .turnin 44370 >>Gebt die Quest Euer Arsenal vervollständigen ab
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .goto 24,49.88,72.38
@@ -9859,7 +9859,7 @@ step
     .skipgossipid 45133
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isOnQuest 44063 --Bolstering Your Arsenal
@@ -9870,7 +9870,7 @@ step
     .skipgossipid 45133 -- I'm ready to make a decision.
     .choose 1271768
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .isQuestAvailable 44063 --Bolstering Your Arsenal
     .isQuestComplete 44063 --Bolstering Your Arsenal
@@ -9879,7 +9879,7 @@ step
     .turnin 44063 >>Gebt die Quest Verstärkung für Euer Arsenal ab
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .goto 627,74.88,48.26
@@ -9889,7 +9889,7 @@ step
     .choose 1271768
     .target Lord Maxwell Tyrosus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .subzoneskip 4564,1
     .isQuestAvailable 40408 --Weapons of Legend
     .isOnQuest 40408 --Weapons of Legend
@@ -9899,7 +9899,7 @@ step
     .skipgossipid 45133
     .choose 1271768
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .subzoneskip 4564,1
     .isQuestComplete 40408 --Weapons of Legend
     .isQuestAvailable 40408 --Weapons of Legend
@@ -9911,7 +9911,7 @@ step
     #completewith Spirits exorcised
     +|cRXP_WARN_Stellt sicher, dass ihr eine benutzbare Waffe ausgerüstet habt. Falls nicht, rüstet eine aus, bis ihr euer Artefakt erhaltet, oder wechselt zu einer Spezialisierung, die ihr Artefakt bereits hat|r.
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .goto 627,74.92,48.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r
     .target Lord Maxwell Tyrosus
@@ -9921,7 +9921,7 @@ step
     .complete 42770,1 --1/1 Hearth to Uther's Tomb
     .use 173537
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
     .goto 22,51.55,79.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r
     .turnin 42770 >>Gebt die Quest Suche nach Führung ab
@@ -9990,12 +9990,12 @@ step
 step
     #arrowtext |cFFFCDC00Folgt dem Pfeil|r
     .goto 22,52.08,83.26
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42773,1 --1/1 Join Maxwell Tyrosus in the tomb
 step
     #completewith next
     #label Commune with Uther
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42773,2 --1/1 Commune with Uther
 step
     #arrowtext Zwicken\n|cRXP_PICK_Memorial Plaque|r
@@ -10007,7 +10007,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires Commune with Uther
     .goto 22,52.08,83.26
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42773,2 --1/1 Commune with Uther
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Ludwig Tyrosus|r
@@ -10042,7 +10042,7 @@ step
 step
     #completewith next
     #label Argent Hippogryph
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 38376,1 --1/1 Fly to the Broken Shore
 step
     #arrowtext Zwicken\n|cRXP_PICK_Argent Hippogryph|r
@@ -10055,7 +10055,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires Argent Hippogryph
     .goto 23,70.19,55.87
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 38376,1 --1/1 Fly to the Broken Shore
 step
     .goto 676,15.69,51.36
@@ -10084,7 +10084,7 @@ step
     .scenario 1486,1 --Destroy Jailer Zerus
     .mob Jailer Zerus
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     .isInScenario 775
     .goto 676,22.26,61.13,15 >>BETRETET die Höhle
 step
@@ -10103,7 +10103,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     .goto 676,26.87,61.25
     .isInScenario 775
-    .countdown 55 >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    .countdown 55 >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
 step
     .goto 676,26.87,61.25
     .isInScenario 775
@@ -10599,7 +10599,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     .isInScenario 1065
     .goto 736,27.59,39.89
-    >>|cRXP_WARN_Wait for the roleplay.|r
+    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels.|r
     .scenario 2277,2 --Find a way into the vault
 step
     #arrowtext Sieg\n|cRXP_ENEMY_Judgment's Flamme|r
@@ -10675,7 +10675,7 @@ step
     #requires LeaveTheNexusVaultA
     .isInScenario 1065
     .goto 736,59.28,20.40
-    >>|cRXP_WARN_Wait for the roleplay.|r
+    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels.|r
     .scenario 2281,2 --Leave the Nexus Vault
 step
     #completewith next
@@ -11167,7 +11167,7 @@ step
     .isInScenario 991
     .goto 20,37.16,41.44
     >>Tötet die |cRXP_ENEMY_Twilight Klingendreher|r und |cRXP_ENEMY_Twilight Schattenzauberer|r.
-    >>|cRXP_WARN_Wait for the roleplay.|r
+    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels.|r
     .scenario 2032,1 --Defeat the guards at the door to gain access
 step
     #arrowtext Folgt dem Pfeil
@@ -11613,7 +11613,7 @@ step
 step
     #completewith next
     #label Coded Message
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42503,3 --1/1 Information found
 step
     #arrowtext Benutzen [Verschlüsselte Nachricht]
@@ -11626,13 +11626,13 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires Coded Message
     .goto 17,37.04,30.41
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42503,3 --1/1 Information found
     .use 138102
 step
     #arrowtext Wartet auf das Rollenspiel
     .goto 17,36.98,29.09
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 42503,1 --1/1 Read the Coded Message
 -- step
 --     .goto 17,39.52,36.49
@@ -11769,7 +11769,7 @@ step
     #label Confront Mathias Shaw.
     .zoneskip 37,1
     .isInScenario 1123
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     *|cRXP_WARN_Ihr könnt in diesem Szenario nicht reiten|r
     .scenario 2548,1 --Confront Mathias Shaw.
 step
@@ -11785,7 +11785,7 @@ step
     .goto 37,31.92,48.99
     .isOnQuest 42504 --The Unseen Blade
     .isInScenario 1123
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 2548,1 --Confront Mathias Shaw.
 step
     #completewith Obtain the Kingslayers
@@ -11881,7 +11881,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Tür|r
     .scenario 2560,1 --Open the tavern door.
 step
-    #arrowtext Tötet Wellen der Feinde
+    #arrowtext Tötet die Feindeswellen
     .goto 84,75.96,53.37
     .isInScenario 1123
     >>Tötet die Wellen der Feinde
@@ -11925,10 +11925,10 @@ step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 84,86.9,37.2
     .isInScenario 1123
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .scenario 2564,1 --Take the portal to Dalaran.
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .achievementComplete 42301,1
     .goto 627,28.48,48.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r
@@ -11936,7 +11936,7 @@ step
     .turnin 45727 >>Gebt die Quest Vereinigung der Inseln ab
     .target Erzmagier Khadgar
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .achievementIncomplete 42301,1
     .goto 627,28.48,48.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r
@@ -12277,7 +12277,7 @@ step
     .timer 12,RP
     .target Bloodsail Gryphon
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .achievementComplete 42301,1
     .goto 627,28.71,48.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r
@@ -12285,7 +12285,7 @@ step
     .turnin 45727 >>Gebt die Quest Vereinigung der Inseln ab
     .target Erzmagier Khadgar
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .achievementIncomplete 42301,1
     .goto 627,28.71,48.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r
@@ -12563,7 +12563,7 @@ step
     #label The Shadows Reveal
     .goto 628,73.57,65.69,5,0
     .goto 628,76.45,67.51,5,0
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 41919,2 --1/1 Val'zuun's intel
     .target Val'zuun
 step
@@ -12573,7 +12573,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires The Shadows Reveal
     .goto 628,74.05,63.8
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 41919,2 --1/1 Val'zuun's intel
     .target Val'zuun
 step
@@ -12708,7 +12708,7 @@ step
 step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 628,66.73,61.50
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 41924,1 --1/1 Use the Twisted Gateway
 step
     #completewith next
@@ -13325,7 +13325,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Fist of Ra-den|r
     .scenario 2078,1 --Equip the Weapons of the Storm
 step
-    #arrowtext Betretet den Tempel
+    #arrowtext Geht in den Tempel
     #completewith WeaponsOfStormA
     .goto 379,68.60,45.89,15 >>Betretet den Tempel des Weißen Tigers
 step
@@ -13576,7 +13576,7 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel
     .goto 207,31.71,31.29
-    >>|cRXP_WARN_Wait for the roleplay.|r
+    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels.|r
     .complete 42937,2 --1/1 Assault Needlerock with Aeosera
 step
     .goto 207,25.24,30.33
@@ -15062,7 +15062,7 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel
     .goto 646,55.79,63.01
-    >>|cRXP_WARN_Wait for the roleplay.|r
+    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels.|r
     .complete 43254,2 --1/1 Listen to Gul'dan
 step
     #arrowtext Sieg\n|cRXP_ENEMY_Allaris Narassin|r
@@ -15388,7 +15388,7 @@ step
 step
     #completewith next
     #label Tirisfal Glades
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 41105,1 --1/1 Speak with Aerylia to go to Tirisfal Glades (Optional)
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Aerylia|r
@@ -15399,7 +15399,7 @@ step
     .target Aerylia
 step
     #requires Tirisfal Glades
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 41105,1 --1/1 Speak with Aerylia to go to Tirisfal Glades (Optional)
 step
     #arrowtext |cFFFCDC00Folgt dem Pfeil|r
@@ -15424,7 +15424,7 @@ step
     #arrowtext |cFFFCDC00Folgt dem Pfeil|r
     .goto 18,15.3,56.11
     .isInScenario 1037
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 2204,1 --Follow and listen to Thoradin.
 step
     #arrowtext |cFFFCDC00Folgt dem Pfeil|r
@@ -15662,7 +15662,7 @@ step
 step
     #completewith next
     #label Aerylia
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 40043,1 --1/1 Speak with Aerylia to go to Tideskorn Harbor
     .skipgossipid 44731
 step
@@ -15674,12 +15674,12 @@ step
     .target Aerylia
 step
     #requires Aerylia
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 40043,1 --1/1 Speak with Aerylia to go to Tideskorn Harbor
     .timer 10,RP
 step
     .isOnQuest 40043 --The Hunter of Heroes
-    .countdown 10 >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    .countdown 10 >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
 step
     #arrowtext Zwicken\n|cRXP_PICK_Bonfire|r
     .goto 634,61.34,45.87
@@ -15687,7 +15687,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Freudenfeuer|r
     .scenario 1888,1 --Light the bonfire.
 step
-    #arrowtext Tötet Wellen der Feinde
+    #arrowtext Tötet die Feindeswellen
     #loop
     .goto 634,61.67,46.62,20,0
     .goto 634,61.1,45.11,20,0
@@ -15697,7 +15697,7 @@ step
     .mob Mist Watchhound
     .mob Veteran Harpooner
 step
-    #arrowtext Tötet Wellen der Feinde
+    #arrowtext Tötet die Feindeswellen
     .goto 634,60.86,45.42
     .isInScenario 944
     >>Tötet die Wellen von Feinden.
@@ -15706,7 +15706,7 @@ step
     .mob Veteran Harpooner
     .mob Elder Runecarver
 step
-    #arrowtext Tötet Wellen der Feinde
+    #arrowtext Tötet die Feindeswellen
     #loop
     .goto 634,60.95,46.73,25,0
     .goto 634,60.9,45.2,25,0
@@ -16056,7 +16056,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     .isInScenario 909
     .goto 635,50.12,82.45
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .scenario 1869,1
     .mob Magnar Icebreaker
     .mob Spectral Windshaper

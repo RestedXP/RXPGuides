@@ -6,7 +6,7 @@ if GetLocale() ~= "deDE" then return end
 --LEVEL 1-10
 RXPGuides.RegisterGuide([[
 #retail
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name 1a
 #displayname |cFFFCDC00STUFE 1-10|r
@@ -27,7 +27,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Die Insel des Verbannten
 #internal
@@ -423,7 +423,7 @@ step
 step
     #completewith next
     #label ScoutoMatic 5000
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 55193,1 --1/1 Use the The Scout-o-Matic 5000 to scout the Area
 step
     #arrowtext Zwicken\n|cRXP_PICK_Scout-o-Matic 5000|r << Alliance
@@ -435,7 +435,7 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel << Alliance
     #requires ScoutoMatic 5000
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .goto 1409,56.08,58.81
     .complete 55193,1 --1/1 Use the The Scout-o-Matic 5000 to scout the Area
     .timer 27,Die Späh-o-Matik 5000 Flug Rollenspiel
@@ -1208,7 +1208,7 @@ step << Monk
     .zoneskip 1409,1
     #completewith next
     #label Meditate with Kee-La
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 59347,1 --1/1 Meditate with Kee-La
 step << Monk
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Kee-La|r << Alliance
@@ -1222,7 +1222,7 @@ step << Monk
     .zoneskip 1409,1
     #requires Meditate with Kee-La
     .goto 1409,52.62,49.49
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 59347,1 --1/1 Meditate with Kee-La
     .target Kee-La
 step << Monk
@@ -1242,7 +1242,7 @@ step << Monk
     .complete 59349,1 --1/1 Touch of Death used on Kee-La
     .mob Kee-La
 step << Monk
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
     .zoneskip 1409,1
     .goto 1409,52.26,55.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Captain Garrick|r.
@@ -1467,7 +1467,7 @@ step
     .zoneskip 1409,1
     #completewith next
     #label Ralia Dreamchaser
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 55639,3 --Ride Ralia Dreamchaser to escape (1)
     .target Ralia Traumsucher
 step
@@ -1481,7 +1481,7 @@ step
     .zoneskip 1409,1
     #requires Ralia Dreamchaser
     #label escape1
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 55639,3 --Ride Ralia Dreamchaser to escape (1)
     .timer 28,RP << Druid
     .target Ralia Traumsucher
@@ -1505,7 +1505,7 @@ step << Shaman
     .goto 1409,52.26,55.62
     .target +Kapitänin Garrick
 step << !Shaman
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
     .zoneskip 1409,1
     .goto 1409,52.26,55.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Captain Garrick|r.
@@ -1525,7 +1525,7 @@ step
     .use 175206 << Druid/Monk/Rogue --Expeditionary Leather Bracers
     .use 175193 << Shaman --Expeditionary Mail Leggings
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
     .zoneskip 1409,1
     .goto 1409,52.27,55.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Captain Garrick|r.
@@ -1554,7 +1554,7 @@ step << Druid
     .turnin 59350 >>Gebt die Quest Die Gestalten eines Druiden ab
     .target Ralia Traumsucher
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
     .zoneskip 1409,1
     .goto 1409,52.27,55.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Captain Garrick|r.
@@ -1835,7 +1835,7 @@ step
     .complete 55990,4,3 --2/3 Disable runes holding Warlord Thunderwalker
     .timer 6.5,RP
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kapitänin Garrick|r << Alliance
     .zoneskip 1409,1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Captain Garrick|r.
     .turnin 55989 >>Gebt die Quest Katapultsprengung ab
@@ -1898,7 +1898,7 @@ step
     .accept 55991 >>Nehmt die Quest Das Ende vom Anfang an
     .target Lady Jaina Prachtmeer
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kalecgos|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kalecgos|r << Alliance
     #label Kalecgos1
     .goto 1409,39.96,32.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kalecgos|r und akzeptiert den Dialog.
@@ -1914,7 +1914,7 @@ step
     .use 175222 << Druid/Monk/Rogue --Expeditionary Leather Helm
     .use 175189 << Hunter/Shaman --Expeditionary Mail Helm
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kalecgos|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kalecgos|r << Alliance
     .goto 2022,81.98,31.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kalecgos|r
     .turnin 55991 >>Gebt die Quest Das Ende vom Anfang ab
@@ -1932,7 +1932,7 @@ step
     .use 175179 << Druid/Monk/Rogue --Expeditionary Leather Tunic
     .use 175178 << Hunter/Shaman --Expeditionary Mail Armor
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kalecgos|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kalecgos|r << Alliance
     .goto 2022,81.97,31.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kalecgos|r.
     .turnin 87547 >>Gebt die Quest Was ist Eure Spezialität? ab
@@ -1948,14 +1948,14 @@ step
     .macro Summon Random Favorite Mount,413588 >>Zufälliges Lieblingsreittier beschwören
     .target Glücklich Hal
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Fröhlicher Hal|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Fröhlicher Hal|r << Alliance
     .goto 2022,81.31,31.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Happy Hal|r.
     .complete 87555,2 --1/1 Speak with Happy Hal to get and bind your Hearthstone
     .skipgossipid 54925
     .target Glücklich Hal
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kalecgos|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kalecgos|r << Alliance
     #label ExilesEnd
     .goto 2022,81.98,31.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kalecgos|r.
@@ -1963,7 +1963,7 @@ step
     .target Kalecgos
     .accept 87562 >>Akzeptiert die Quest Hilfe für die Dracheninseln
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Toddy Schnurrbart|r << Alliance
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Toddy Schnurrbart|r << Alliance
     .goto 2022,82.12,31.86
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Toddy Schnurri|r
     .turnin 87562 >>Gebt die Quest Hilfe für die Dracheninseln ab
@@ -1973,11 +1973,11 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 4
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) No House Überspringen
 #displayname No House Überspringen
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
-#next RestedXP Geschwindigkeit Leveling\b1) BfA Intro << Horde
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
+#next RestedXP Speed Leveling\b1) BfA Intro << Horde
 #chapter
 
 step
@@ -2010,11 +2010,11 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) DK Intro
 #displayname |cFF1EFF001|r - Plaguelands
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
 
 
@@ -2033,7 +2033,7 @@ step
     .accept 12593 >>Akzeptiert die Quest Im Dienste des Lichkönigs
     .target Der Lichkönig
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,47.6,29.72,30,0
     .goto 124,49.42,28.17,30,0
@@ -2063,7 +2063,7 @@ step
     .complete 12619,1 --1/1 Runebladed Sword
     .use 38607
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,47.6,29.72,30,0
     .goto 124,49.42,28.17,30,0
@@ -2079,7 +2079,7 @@ step
     .macro Runeforging,237523 >>Runen schmieden
     .use 38707 --Runed Soulblade
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,47.6,29.72,30,0
     .goto 124,49.42,28.17,30,0
@@ -2109,7 +2109,7 @@ step
     .complete 12848,1 --1/1 Unworthy Initiate dominated
     .mob Unwürdig Initiand
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,47.6,29.72,30,0
     .goto 124,49.42,28.17,30,0
@@ -2210,7 +2210,7 @@ step
     .target Lord Thorval
     .use 38662 --Bladed Ebon Amulet
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,50.91,34.28,25,0
     .goto 124,51.65,34.72,20,0
@@ -2243,7 +2243,7 @@ step
     .accept 12678 >>Akzeptiert die Quest Wenn das Chaosschaden lenkt, lass das Leiden die Zügel halten
     .target Prinz Valanar
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,53.2,33.46,20,0
     .goto 124,51.63,35.89,20,0
@@ -2269,7 +2269,7 @@ step
     .skipgossip
     .mob Todesritter Initiand
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,52.25,38.14,20,0
     .goto 124,53.82,36.26,20,0
@@ -2351,7 +2351,7 @@ step
     .mob Havenau Stallion
     .mob Havenau Mare
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires Successfully Stolen
     .goto 124,50.83,40.6,40,0
     .goto 124,51.63,35.89,20,0
@@ -2362,7 +2362,7 @@ step
     .complete 12680,1 --1/1 Horse Successfully Stolen
     .target Salanar der Reiter
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,51.63,35.89,20,0
     .goto 124,53.2,33.46,20,0
@@ -2426,9 +2426,9 @@ step
     .use 39320 --Sky Darkener's Shroud of Blood
     .use 39322 --Shroud of the North Wind
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .goto 124,51.63,35.89
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 12687,1
     .macro Remove Darkness,136223 >>Entfernen Dunkelheit
     .macro Leave Vehicle,6656430 >>Verlasst Transportmittel
@@ -2469,7 +2469,7 @@ step
     .mob Scharlachroter Minenarbeiter
     .target Gothik der Ernter
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith Returned
     .goto 124,58.42,30.91,10 >>BETRETET die Höhle
 step
@@ -2636,7 +2636,7 @@ step
     .disablecheckbox
     .target Prinz Keleseth
 step
-    #arrowtext BETRETET die Krypta
+    #arrowtext Betretet die Gruft
     #completewith Nowhere To Run And Nowhere To Hide
     .goto 124,54.06,58.14,5,0
     .goto 124,53.63,58.08,5,0
@@ -2665,7 +2665,7 @@ step
     .complete 12719,1 --1/1 Mayor Quimby slain
     .mob Bürgermeister Quimby
 step
-    #arrowtext Verlasst die Krypta
+    #arrowtext Verlasst die Gruft
     #completewith Mayor Quimby
     .goto 124,54.51,58.42,10 >>Verlasst die Krypta
 step
@@ -2794,7 +2794,7 @@ step
     .disablecheckbox
     .target Prinz Keleseth
 step
-    #arrowtext BETRETET die Krypta
+    #arrowtext Betretet die Gruft
     #completewith Influence Enemies
     .goto 124,53.99,58.08,5,0
     .goto 124,53.62,58.01,5,0
@@ -2826,7 +2826,7 @@ step
     .use 142274
     .use 39371
 step
-    #arrowtext Verlasst die Krypta
+    #arrowtext Verlasst die Gruft
     #completewith Ornately Jeweled Box
     .goto 124,54.53,58.36,10 >>Verlasst die Krypta.
 step
@@ -2860,7 +2860,7 @@ step
     .disablecheckbox
     .target Prinz Keleseth
 step
-    #arrowtext BETRETET die Krypta
+    #arrowtext Betretet die Gruft
     #completewith Behind Scarlet Lines
     .goto 124,53.7,57.48,5 >>BETRETET die Krypta.
 step
@@ -2999,11 +2999,11 @@ step
     .turnin 12738 >>Gebt die Quest Schrei nach Rache! ab
     .target Leutnant Rittmeister Plaguefist
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #completewith Cry For Vengeance!
     .goto 124,52.84,82.41,115 >>Verlasst das Haus
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires Cry For Vengeance!
     #loop
     .goto 124,52.84,82.41,15,0
@@ -3013,7 +3013,7 @@ step
     .target Leutnant Rittmeister Plaguefist
     .use 38665 --Saronite War Plate
 step << Alliance
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,52.84,82.41,15,0
     .goto 124,52.61,80.97,15,0
@@ -3031,7 +3031,7 @@ step << Alliance Worgen
     .complete 28649,1 >>Fertig Eine besondere Überraschung
     .mob Lord Harford
 step << Alliance Worgen
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith WorgenS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Betretet das Haus
@@ -3054,7 +3054,7 @@ step << Alliance Worgen
     #completewith WorgenS2
     .goto 124,54.46,83.03,5 >>Verlasst das Haus
 step << Alliance Worgen
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires WorgenS2
     #loop
     .goto 124,52.84,82.41,15,0
@@ -3067,7 +3067,7 @@ step << Alliance NightElf
     >>Tötet |cRXP_ENEMY_Yazmina Eichendorn|r nach dem Rollenspiel.
     .complete 12743,1 >>Fertig Eine besondere Überraschung
 step << Alliance NightElf
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith NightElfS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Betretet das Haus
@@ -3090,7 +3090,7 @@ step << Alliance NightElf
     #completewith NightElfS2
     .goto 124,54.46,83.03,5 >>Verlasst das Haus
 step << Alliance NightElf
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires NightElfS2
     #loop
     .goto 124,52.84,82.41,15,0
@@ -3104,7 +3104,7 @@ step << Alliance Draenei
     .complete 12746,1 >>Fertig Eine besondere Überraschung
     .mob Valok der Gerechte
 step << Alliance Draenei
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith DraeneiS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Betretet das Haus
@@ -3127,7 +3127,7 @@ step << Alliance Draenei
     #completewith DraeneiS2
     .goto 124,54.46,83.03,5 >>Verlasst das Haus
 step << Alliance Draenei
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires DraeneiS2
     #loop
     .goto 124,52.84,82.41,15,0
@@ -3141,7 +3141,7 @@ step << Alliance Dwarf
     .complete 12744,1 >>Fertig Eine besondere Überraschung
     .mob Donovan Dulfrost
 step << Alliance Dwarf
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith DwarfS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Betretet das Haus
@@ -3164,7 +3164,7 @@ step << Alliance Dwarf
     #completewith DwarfS2
     .goto 124,54.46,83.03,5 >>Verlasst das Haus
 step << Alliance Dwarf
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires DwarfS2
     #loop
     .goto 124,52.84,82.41,15,0
@@ -3178,7 +3178,7 @@ step << Alliance Gnome
     .complete 12745,1 >>Fertig Eine besondere Überraschung
     .mob Goby Blastenheimer
 step << Alliance Gnome
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith GnomeS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Betretet das Haus
@@ -3201,7 +3201,7 @@ step << Alliance Gnome
     #completewith GnomeS2
     .goto 124,53.47,84.18,5 >>Verlasst das Haus
 step << Alliance Gnome
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires GnomeS2
     #loop
     .goto 124,52.84,82.41,15,0
@@ -3216,7 +3216,7 @@ step << Alliance Human
     .complete 12742,1 >>Fertig Eine besondere Überraschung
     .mob Ellen Stanbrück
 step << Alliance Human
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith HumanS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Betretet das Haus
@@ -3239,7 +3239,7 @@ step << Alliance Human
     #completewith HumanS2
     .goto 124,53.47,84.18,5 >>Verlasst das Haus
 step << Alliance Human
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires HumanS2
     #loop
     .goto 124,52.84,82.41,15,0
@@ -3248,7 +3248,7 @@ step << Alliance Human
     .turnin 12742,1 >>Gebt die Quest Eine besondere Überraschung ab
     .target Leutnant Rittmeister Plaguefist
 step << Horde
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #loop
     .goto 124,52.84,82.41,15,0
     .goto 124,52.61,80.97,15,0
@@ -3267,7 +3267,7 @@ step << Horde BloodElf
     .complete 12747,1 >>Fertig Eine besondere Überraschung
     .mob Lady Eonys
 step << Horde BloodElf
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith BloodElfS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Betretet das Haus
@@ -3303,7 +3303,7 @@ step << Horde Orc
     .complete 12748,1 >>Fertig Eine besondere Überraschung
     .mob Kug Eisenkiefer
 step << Horde Orc
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith OrcS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Betretet das Haus
@@ -3339,7 +3339,7 @@ step << Horde Undead
     .complete 12750,1 >>Fertig Eine besondere Überraschung
     .mob Antoine Brack
 step << Horde Undead
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith UndeadS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Betretet das Haus
@@ -3375,7 +3375,7 @@ step << Horde Troll
     .complete 12749,1 >>Fertig Eine besondere Überraschung
     .mob Iggy Dunkelhauer
 step << Horde Troll
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith TrollS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Betretet das Haus
@@ -3411,7 +3411,7 @@ step << Horde Goblin
     .complete 28650,1 >>Fertig Eine besondere Überraschung
     .mob Gally Klumpfleck
 step << Horde Goblin
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith GoblinS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Betretet das Haus
@@ -3447,7 +3447,7 @@ step << Horde Tauren
     .complete 12739,1 >>Fertig Eine besondere Überraschung
     .mob Malar Tapferhorn
 step << Horde Tauren
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith TaurenS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Betretet das Haus
@@ -3489,7 +3489,7 @@ step
     .turnin 12751 >>Gebt die Quest So etwas wie Heimkehr ab
     .target Thassarian
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Sort Of Homecoming
     .goto 124,56.18,79.97,5,0
     .goto 124,56.55,79.64,5 >>Betretet das Haus
@@ -3538,7 +3538,7 @@ step
     .disablecheckbox
     .target Orbaz Blutbann
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Ambush At The Overlook
     .goto 124,56.12,79.98,5,0
     .goto 124,56.48,79.74,3 >>Betretet das Haus
@@ -3742,7 +3742,7 @@ step
 step
     #completewith Taking Back Acherus
     .cast 50977 >>Benutzt |T135766:0|t[Schwarzes Tor]
-    .subzone 4281 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .subzone 4281 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .usespell 50977
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Hochlord Darion Mograine|r
@@ -3822,14 +3822,14 @@ step << Alliance
     .goto 23,83.65,51.28
     .zone 37 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal nach Sturmwind|r.
 step << Alliance
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r
     #requires Where Kings Walk
     .goto 84,85.91,31.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r innerhalb Burg Sturmwind
     .turnin 13188 >>Gebt die Quest Auf den Spuren der Könige ab
     .target Anduin Wrynn
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)
 step << Horde
     #completewith next
     #label Saurfang's Blessing
@@ -3838,7 +3838,7 @@ step << Horde
     .goto 85,48.53,70.71
     .target Hochfürst Saurfang
 step << Horde
-    #arrowtext Klickt\n|cRXP_PICK_Portal nach Orgrimmar|r
+    #arrowtext Klickt |cRXP_PICK_Portal nach Orgrimmar|r
     #completewith Saurfang's Blessing
     .goto 23,84.56,50.45
     .zone 1 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal nach Orgrimmar|r.
@@ -3894,11 +3894,11 @@ step << Horde
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Neu DK Intro
 #displayname |cFF1EFF001|r - Der Frostthron
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
 
 << DK Pandaren/DarkIronDwarf DK/KulTiran DK/LightforgedDraenei DK/Mechagnome DK/VoidElf DK/HighmountainTauren DK/Nightborne DK/ZandalariTroll DK/MagharOrc DK/Vulpera DK
@@ -3945,7 +3945,7 @@ step << Alliance
     .accept 40519 >>Akzeptiert die Quest Legion: Die Rückkehr der Legion
     .choose 1851120
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)
 step << Horde
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Chromie|r
     .goto 85,40.82,80.13
@@ -4000,11 +4000,11 @@ step << Horde
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) DH Intro
 #displayname |cFF1EFF001|r - Mardum
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
 
 << DemonHunter !VoidElf
@@ -4136,7 +4136,7 @@ step
     .target Allari die Seelenfresserin
     .target Sevis Leuchtflamme
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     .goto 672,34.73,70.18,2,0
     .goto 672,34.86,70.21
     .turnin 39970 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Truhe|r in der Höhle.
@@ -4151,7 +4151,7 @@ step
 step
     #arrowtext |cFFFCDC00Verlasst die Höhle|r
     #completewith Anguish Jailer
-    .goto 672,34.55,71.71,15 >>Verlasst die Höhle.
+    .goto 672,34.55,71.71,15 >>Verlasst die Höhle
 step
     #arrowtext Sieg\n|cRXP_ENEMY_Anguish Wärter|r
     #requires Anguish Jailer
@@ -4227,7 +4227,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Käfig|r an.
     .complete 38759,4 --1/1 Izal Whitemoon freed
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith Izal Whitemoon
     .goto 672,38.58,67.85,25 >>BETRETET die Höhle
 step
@@ -4425,7 +4425,7 @@ step
     .complete 39495,1 --1/1 Caza slain & power taken
     .target Teufelslord Caza
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith Caza slain
     .goto 673,43.2,27.72,10,0
     .goto 673,44.24,51.08,8,0
@@ -4503,7 +4503,7 @@ step
 step
     #requires Doom Fortress Devastator
     #sticky
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 38727,1 --1/1 Doom Fortress Devastator
 step
     #requires Doom Fortress Devastator
@@ -4523,7 +4523,7 @@ step
 step
     #requires Corruption Devastator
     #sticky
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 38727,2 --1/1 Forge of Corruption Devastator
 step
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kor'vas Blutdorn|r
@@ -4542,7 +4542,7 @@ step
     .complete 40222,1 --1/1 Tome of Fel Secrets
     .mob Fecundia
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith Prolifica
     .goto 672,77.05,28.04,130 >>BETRETET die Höhle
 step
@@ -4582,7 +4582,7 @@ step
 step
     #requires Soul Engine Devastator2
     #sticky
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 38727,3 --1/1 Soul Engine Devastator
 step
     #arrowtext Sieg\n|cRXP_ENEMY_Demons|r
@@ -4628,7 +4628,7 @@ step
     .acceptmultiple 39516,39515 >>Akzeptiert die Quest Verwüstung oder Rache
     .target Kayn Sonnenzorn
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_NPCs|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_NSCs|r
     .isOnQuest 39516 --Cry Havoc and Let Slip the Illidari!
     .goto 672,60.52,44.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_NPCs|r.
@@ -4653,7 +4653,7 @@ step
     .skipgossipid 44661
     .target Mannethrel Düsterstern
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_NPCs|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_NSCs|r
     .isOnQuest 39515 --Vengeance Will Be Mine!
     .goto 672,60.52,44.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_NPCs|r.
@@ -4757,7 +4757,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tKlickt |cRXP_PICK_Portal|r.
     .turnin 38729 >>Gebt die Quest Rückkehr zum Schwarzen Tempel ab
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Maiev Schattensang|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Maiev Schattensang|r
     .goto 677,80.09,36.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Maiev Shadowsong|r.
     .accept 38672 >>Akzeptiert die Quest Ausbruch
@@ -4829,7 +4829,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Wächterzelle|r oben.
     .complete 38690,1,3 --8/8 Imprisoned Illidari freed
 step
-    #arrowtext |cFFFCDC00Nach unten fallen lassen|r
+    #arrowtext |cFFFCDC00Fallt herunter|r
     .goto 677,67.07,42.56,5,0
     .goto 677,66.18,43.11
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Warden Cell|r |cRXP_WARN_unten|r.
@@ -4917,7 +4917,7 @@ step
     .target Altruis der Leidende
     .target Kayn Sonnenzorn
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Maiev Schattensang|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Maiev Schattensang|r
     .goto 677,49.46,49.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Maiev Shadowsong|r.
     .acceptmultiple 38723,40253 >>Akzeptiert die Quest Haltet Gul'dan auf!
@@ -4992,7 +4992,7 @@ step
 step
     #completewith next
     #label Vampiric Felbat
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 39682,1 --1/1 Ride a Vampiric Felbat to the Upper Vault
     .target Vampirisch Felbat
 step
@@ -5005,7 +5005,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires Vampiric Felbat
     .goto 678,37.12,48.18
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 39682,1 --1/1 Ride a Vampiric Felbat to the Upper Vault
     .target Vampirisch Felbat
 step
@@ -5398,27 +5398,27 @@ step << Horde
     .turninmultiple 40256,39694 >>Gebt die Quest Zwischen uns und der Freiheit ab
     .target Altruis der Leidende
 step << Alliance
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .goto 679,85.98,84.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r.
     .accept 39689 >>Akzeptiert die Quest Illidari, wir brechen auf!
     .turnin 39689 >>Gebt die Quest Illidari, wir brechen auf! ab
     .target Erzmagier Khadgar
 step << Horde
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .goto 679,85.98,84.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r.
     .accept 39690 >>Akzeptiert die Quest Illidari, wir brechen auf!
     .turnin 39690 >>Gebt die Quest Illidari, wir brechen auf! ab
     .target Erzmagier Khadgar
 step << Horde
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .goto 85,52.53,88.17
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r.
     .accept 40976 >>Akzeptiert die Quest Audienz beim Kriegshäuptling
     .target Erzmagier Khadgar
 step << Alliance
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .goto 84,72.55,47.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r.
     .accept 39691 >>Akzeptiert die Quest Der Ruf des Krieges
@@ -5446,7 +5446,7 @@ step << Alliance
     .accept 44463 >>Akzeptiert die Quest Dämonen unter ihnen
     .target Jace Düsterweber
 step << Alliance
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r
     .goto 84,85.90,31.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r.
     .complete 44463,1 --1/1 Warn Anduin Wrynn
@@ -5462,14 +5462,14 @@ step << Alliance
     .complete 44463,2 --5/5 Demons slain
     .mob Teufelsklingenassassine
 step << Alliance
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r
     .goto 84,85.75,31.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r.
     .turnin 44463 >>Gebt die Quest Dämonen unter ihnen ab
     .accept 44473 >>Akzeptiert die Quest Eine Waffe der Allianz
     .target Anduin Wrynn
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@CallBoardStart3-CallBoardEnd
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@CallBoardStart3-CallBoardEnd
 -- step << Alliance
 --     #completewith next
 --     #label Weapon of the Alliance
@@ -5499,7 +5499,7 @@ step << Alliance
     .skipgossipid 51032
     .target Abgesandte der Kirin Tor
 step << Alliance
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .goto 41,53.15,52.29,5,0
     .goto 41,49.84,48.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r
@@ -5575,17 +5575,17 @@ step << Horde
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Dracthyr-Einführung
 #displayname |cFF1EFF001|r - Die verbotene Insel
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
 
 << Dracthyr
 
 step << !Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
     .goto 2373,42.99,89.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Glutthal|r
     .turnin 84423 >>Gebt die Quest Den Staub abschütteln ab
@@ -5631,7 +5631,7 @@ step << !Evoker
     .skipgossipid 51901
     .target Chromie
 step << !Evoker Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)
 step << !Evoker Horde
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Chromie|r
     .goto 85,40.834,80.155
@@ -5798,7 +5798,7 @@ step << Evoker
     .timer 8.5,RP
     .target Azurathel
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
     #label TheForbiddenReachAwakenDracthyr
     .goto 2109,32.92,81.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Azurathel|r.
@@ -5911,7 +5911,7 @@ step << Evoker
     .turnin 64863 >>Gebt die Quest Arkanwächter ab.
     .target Derwischian
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
     .goto 2109,46.45,57.07
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Azurathel|r.
     .turnin 64865 >>Gebt die Quest Aufrüsten ab.
@@ -6029,7 +6029,7 @@ step << Evoker
     .skipgossipid 107078
 	.target Fusethrian
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
     #requires The Old Weyrn Grounds
     .goto 2118,44.54,61.06
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Glutthal|r.
@@ -6046,7 +6046,7 @@ step << Evoker
     .cast 378452 >>Benutzt den [ExtraActionButton] zum Teleportieren vor |cRXP_FRIENDLY_Derwischian|r
     .use 195044
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Derwischian|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Derwischian|r
     #requires coasting
     .goto 2118,44.73,57.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dervishian|r.
@@ -6067,7 +6067,7 @@ step << Evoker
     .complete 64873,3 --5/5 Soared through rings
     .timer 1,RP
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kodethi|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kodethi|r
     .goto 2118,41.42,48.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kodethi|r.
     .complete 64873,4 --1/1 Learn about diving
@@ -6084,7 +6084,7 @@ step << Evoker
     .complete 64873,5 --5/5 Diving through rings
     .timer 1,RP
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Derwischian|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Derwischian|r
     .goto 2118,44.71,57.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dervishian|r.
     .complete 64873,6 --1/1 Learn about Advanced Flying
@@ -6099,7 +6099,7 @@ step << Evoker
     .complete 64873,7 --3/3 Soar through rings
     .timer 1,RP
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Derwischian|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Derwischian|r
     .goto 2118,44.71,57.63
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dervishian|r.
     .turnin 64873 >>Gebt die Quest Die Flügel ausbreiten ab
@@ -6122,7 +6122,7 @@ step << Evoker
     .cast 378452 >>Benutzt den [ExtraActionButton], um vor |cRXP_FRIENDLY_Derwischian|r zu teleportieren
     .use 195044
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
     #requires Train Like We Fight
     .goto 2118,44.23,61.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Glutthal|r.
@@ -6150,7 +6150,7 @@ step << Evoker
 step << Evoker
     #completewith next
     #label Follow Cindrethresh
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 65063,1 --1/1 Follow Cindrethresh
 step << Evoker
     #arrowtext BETRETET das Gas
@@ -6161,7 +6161,7 @@ step << Evoker
     #arrowtext Wartet auf das Rollenspiel
     #requires Follow Cindrethresh
     .goto 2110,84.91,77.00
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 65063,1 --1/1 Follow Cindrethresh
 step << Evoker
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Viridia|r und |cRXP_FRIENDLY_Schuppenkommandant Glutdresch|r
@@ -6351,7 +6351,7 @@ step << Evoker
     .accept 65075 >>Akzeptiert die Quest Die Heilschwingen
 	.target Schuppenkommandantin Viridia
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
     .goto 2118,44.24,61.17
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Glutthal|r.
     .turnin 65075 >>Gebt die Quest Die Heilschwingen ab
@@ -6456,7 +6456,7 @@ step << Evoker
     .cooldown item,6948,>0,1
     .use 6948
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
     #requires Rally to Emberthal
     .goto 2118,44.22,61.17
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Glutthal|r.
@@ -6464,7 +6464,7 @@ step << Evoker
 	.target Schuppenkommandantin Glutthal
     .use 194333 << (Evoker) --Ekrazathal Colored Fang
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
     .goto 2118,44.83,57.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Glutthal|r.
     .accept 65701 >>Akzeptiert Bewahrung, Verstärkung oder Verwüstung
@@ -6475,7 +6475,7 @@ step << Evoker
     .complete 65701,1 --1/1 Activate a Talent Spec
     .skipgossipid 55597
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
     .goto 2118,44.83,57.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Glutthal|r.
     .turnin 65701 >>Gebt die Quest Bewahrung, Verstärkung oder Verheerung ab
@@ -6511,7 +6511,7 @@ step << Evoker
     #completewith Final Orders
     +Für den Rest des Anfangsgebiets ist Reiten nicht möglich.
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
     .goto 2118,54.10,32.33
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Glutthal|r.
 	.target Schuppenkommandantin Glutthal
@@ -6567,7 +6567,7 @@ step << Evoker
     .usespell 361469
     .target Ebyssian
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandantin Glutthal|r
     .goto 2118,41.68,44.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Glutthal|r.
 	.target Schuppenkommandantin Glutthal
@@ -6590,7 +6590,7 @@ step << Evoker
     #hidewindow
     .goto 2118,43.75,59.21,20 >>Folgt dem Pfeil
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Nozdormu|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Nozdormu|r
     #requires Nozdormu
     .goto 2118,43.75,59.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Nozdormu|r.
@@ -6618,7 +6618,7 @@ step << Evoker
     .turnin 65100 >>Gebt die Quest Letzte Befehle ab
     .target Schuppenkommandant Glutdresch
 step << Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
     #label Final Orders
     .goto 2118,46.95,55.79
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Azurathel|r.
@@ -6636,7 +6636,7 @@ step << Alliance Evoker
 	.target Furorion
     .use 193916 << (Evoker) (Alliance Evoker) --Dragonkin Signet Ring
 step << Alliance Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
     #label Draconic Connections
     .goto 37,32.26,49.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Azurathel|r.
@@ -6700,13 +6700,13 @@ step << Alliance Evoker
     >>Betretet die Botschaft
     .complete 66513,3 --Visit the Embassy
 step << Alliance Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandant Azurathel|r
     .goto 84,79.93,26.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Azurathel|r.
     .turnin 66513 >>Gebt die Quest Ausflug auf festem Boden ab
 	.target Schuppenkommandant Azurathel
 step << Alliance Evoker
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)
 -- step << Alliance Evoker
 --     .goto 84,79.84,27.05
 --     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Wrathion|r.
@@ -6817,27 +6817,27 @@ step << Horde Evoker
     .accept 65437 >>Akzeptiert die Quest Einladung der Aspekte
 	.target Schuppenkommandant Glutdresch
 step << Horde Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ebyssian|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ebyssian|r
     .goto 85,44.08,37.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ebyssian|r.
     .complete 65437,1 --1/1 Speak with Ebyssian
     .target Ebyssian
     .skipgossipid 55582
 step << Horde Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ebyssian|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ebyssian|r
     .goto 85,44.08,37.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ebyssian|r.
     .turnin 65437 >>Gebt die Quest Einladung der Aspekte ab
     .target Ebyssian
 step << Horde Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ebyssian|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ebyssian|r
     .goto 85,44.06,37.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ebyssian|r.
     .accept 65613 >>Akzeptiert die Quest Ein ikonischer, drakonischer Anblick
     .target Ebyssian
     .skipgossipid 55863
 step << Horde Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ebyssian|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ebyssian|r
     .goto 85,44.06,37.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ebyssian|r.
     .complete 65613,1 --1/1 Ask Ebyssian about Visage Form
@@ -6856,7 +6856,7 @@ step << Horde Evoker
     .complete 65613,3 --1/1 Adopt a Visage Form
     .target Ebyssian
 step << Horde Evoker
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ebyssian|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ebyssian|r
     .goto 85,44.06,37.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ebyssian|r.
     .turnin 65613 >>Gebt die Quest Ein ikonischer, drakonischer Anblick ab
@@ -6866,11 +6866,11 @@ step << Horde Evoker
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Pandaren-Einführung
 #displayname Die Wandernde Insel |cRXP_ENEMY_(Alternative)|r
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
 
 << Pandaren !DK
@@ -7098,7 +7098,7 @@ step
 	.mob Schülerin der Tushui
 	.mob Schülerin der Huojin
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Sparring Trainees
     .goto 378,59.71,19.21,20 >>Betretet das Haus
 step
@@ -7368,7 +7368,7 @@ step
     .complete 29414,1 --1/1 Protect Aysa while she meditates
 	.mob Honigblattunruhestifter
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith DefendAysa2
     .goto 378,57.88,36.52,30 >>Betretet |cRXP_WARN_Höhle|r.
 	.timer 88,Höhlen-RP
@@ -7558,7 +7558,7 @@ step
     .disablecheckbox
 	.target Meister Li Fei
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith Spirit's Guardian
     .goto 378,38.81,25.50,75 >>Betretet |cRXP_WARN_Höhle|r.
     *|cRXP_WARN_Wenn ihr |cRXP_WARN_nicht reiten könnt|r und |cRXP_WARN_effizient Gegner töten könnt|r, solltet ihr sie während der Reise töten|r.
@@ -7630,7 +7630,7 @@ step
     #completewith next
     #label Spirit of Fire
     .goto 378,38.78,26.76,10,0
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 29422,1 --1/1 Reignite the Spirit of Fire
     .target Huo
 step
@@ -7645,7 +7645,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires Spirit of Fire
     .goto 378,39.45,29.65
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 29422,1 --1/1 Reignite the Spirit of Fire
     .use 72583
     .target Huo
@@ -8109,7 +8109,7 @@ step
     .complete 29770,2 --3/3 Stolen Carrot
     .mob Rundlicher Möhrenmampfer
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith Carrotcruncher
     .goto 378,76.79,71.1,20 >>BETRETET die Höhle
 step
@@ -8226,7 +8226,7 @@ step
     .vendor >>Repariert und verkauft Gegenstände, um Platz im Beutel zu schaffen.
     .target Jun Stahlhauch
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ji Feuerpfote|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ji Feuerpfote|r
     #requires Not In the Face!
     .goto 378,68.89,64.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ji Feuerpfote|r.
@@ -8306,7 +8306,7 @@ step
     #completewith Breeze Village
     .goto 378,30.97,36.74,80 >>Folgt dem Pfeil
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ji Feuerpfote|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ji Feuerpfote|r
     #requires Breeze Village
     .goto 378,30.97,36.74
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ji Feuerpfötchen|r.
@@ -8479,7 +8479,7 @@ step
     .turnin 29782 >>Gebt die Quest Härter als Knochen ab
 	.target Jojo Eisenstirn
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ji Feuerpfote|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ji Feuerpfote|r
     .isOnQuest 29779,29780,29781 --The Direct Solution; Do No Evil; Monkey Advisory Warning
     .goto 378,30.97,36.74
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ji Feuerpfötchen|r.
@@ -8510,7 +8510,7 @@ step
     .goto 378,32.9,37.18,5,0
     .goto 378,32.94,35.61,15 >>Bewegt euch über das Seil.
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Aysa Wolkensänger|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Aysa Wolkensänger|r
     #requires Balanced Perspective
     .goto 378,32.94,35.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aysa Cloudsinger|r.
@@ -8706,7 +8706,7 @@ step
     >>|cRXP_WARN_Wartet am Pfeil-Ort bis das Rollenspiel endet|r.
     .complete 29790,1 --1/1 Listen to Master Shang Xi
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Aysa Wolkensänger|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Aysa Wolkensänger|r
     .goto 378,15.79,49.10
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aysa Cloudsinger|r.
     .turnin 29790 >>Gebt die Quest Weisheit überliefern ab
@@ -8726,7 +8726,7 @@ step
 step
     #arrowtext Wartet auf das Rollenspiel
     .goto 378,30.8,92.9
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 29791,2 --1/1 Uncover the source of Shen-zin Su's pain
 step << Hunter
     #completewith next
@@ -9111,7 +9111,7 @@ step
     .use 131916 --Empathetic Mail
     .use 74604 --Vest of Compassion
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Aysa Wolkensänger|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Aysa Wolkensänger|r
     .goto 378,36.50,84.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aysa Wolkensänger|r |cRXP_WARN_nach dem Rollenspiel|r.
     .turnin 29798 >>Gebt die Quest Ein uraltes Übel ab
@@ -9125,10 +9125,10 @@ step
     .goto 378,36.75,87.02,5,0
     .goto 378,36.93,85.52,5,0
     .goto 378,36.37,87.11
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 30767,1 --1/1 Shen-zin Su's Thorn Removed
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ji Feuerpfote|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ji Feuerpfote|r
     .goto 378,39.30,86.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ji Feuerpfötchen|r.
     .turnin 30767 >>Gebt die Quest Alles riskieren ab
@@ -9154,14 +9154,14 @@ step
     .mob Deepscale Fleischreißer
     .mob Deepscale Verheerer
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ji Feuerpfote|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ji Feuerpfote|r
     .goto 378,39.30,86.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ji Feuerpfötchen|r.
     .turnin 29799 >>Gebt die Quest Die Heilung von Shen-zin Su ab
 	.timer 18,Die Heilung von Shen-zin Su RP
 	.target Ji Feuerpfote
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ji Feuerpfote|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ji Feuerpfote|r
     .goto 378,38.77,86.32
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ji Feuerpfote|r |cRXP_WARN_nach dem Rollenspiel|r.
     .accept 29800 >>Akzeptiert die Quest Neue Verbündete
@@ -9203,7 +9203,7 @@ step
     #hidewindow
     .countdown 2 >>Folgt dem Pfeil
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Aysa Wolkensänger|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Aysa Wolkensänger|r
     .zoneskip 84,1
     .goto 84,74.19,91.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Aysa Cloudsinger|r.
@@ -9230,16 +9230,16 @@ step << Alliance
     #completewith Joining the Alliance
     .goto 84,85.90,31.60,100 >>BETRETET das Schloss
 step << Alliance
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r
     #requires Joining the Alliance
     .goto 84,85.90,31.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r
     .turnin 30987 >>Gebt die Quest Beitritt zur Allianz ab
     .target Anduin Wrynn
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Ji Feuerpfote|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Ji Feuerpfote|r
     .zoneskip 1,1
     .goto 1,45.58,12.61
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ji Feuerpfötchen|r.
@@ -9269,7 +9269,7 @@ step << Horde
 step << Horde
     #arrowtext Wartet auf das Rollenspiel
     .goto 85,48.77,70.75
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 31013,1 --1/1 Walk with Garrosh Hellscream
 step << Horde
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Garrosh Höllschrei|r
@@ -9282,11 +9282,11 @@ step << Horde
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Haranir-Einführung
 #displayname |cFF1EFF001|r - Harandar
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
 
 << Harronir
@@ -9339,7 +9339,7 @@ step
     .disablecheckbox
     .target Dalnir <Wurzelpfleger> <Wurzelpfleger>
 step
-    #arrowtext Geht die Rampe hoch
+    #arrowtext Geht die Rampe hinauf
     #completewith Initiation Day
     .goto 2413,35.26,23.35,85 >>Geht die Rampe hinauf
 step
@@ -9399,7 +9399,7 @@ step
     .turnin 90958 >>Gebt die Quest Wurzeln über alles ab
     .target Dalnir <Wurzelpfleger> <Wurzelpfleger>
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Orweyna|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Orweyna|r
     .goto 2413,35.29,23.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Orweyna|r.
     .accept 90959 >>Akzeptiert die Quest Traditionelle Pflichten
@@ -9420,7 +9420,7 @@ step
     .complete 90959,3 --1/1 Outsider rescued
     .mob Boshaft Saptor
 step << Alliance
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Orweyna|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Orweyna|r
     .goto 2413,35.61,27.97
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Orweyna|r.
     .complete 90959,4 --1/1 Outsider directed to safety
@@ -9434,7 +9434,7 @@ step << Horde
     .skipgossipid 134367
     .target Galtra Blutspalt
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Orweyna|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Orweyna|r
     .goto 2413,35.36,27,15,0
     .goto 2413,34.01,26.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Orweyna|r.
@@ -9530,7 +9530,7 @@ step
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     #label Enter the rootway
     .goto 2413,31.81,27.38
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .complete 90961,2 --1/1 Enter the rootway
 step << Alliance
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Botschafter Moorgard|r
@@ -9547,13 +9547,13 @@ step << Horde
     -- .accept 94444 >>Accept Choose a Path
     .target Ambassador Finsterer Streiter
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)
 ]])
     --Harandar: Skip
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Harandar: Überspringen
 #displayname |cFF1EFF001|r - Harandar Überspringen
 #next ba) DF Allianz Intro Mitternacht (A) << Alliance
@@ -9579,7 +9579,7 @@ step << Alliance
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal nach Sturmwind|r
     .collecttoy 253629,3
 step << Horde
-    #arrowtext Klickt\n|cRXP_PICK_Portal nach Orgrimmar|r
+    #arrowtext Klickt |cRXP_PICK_Portal nach Orgrimmar|r
     .goto 2393,55.25,70.31,15,0
     .goto 2393,53.34,66.3,15,0
     .goto 2393,52.18,65.21
@@ -9594,7 +9594,7 @@ step
     .collecttoy 253629,1
     .achievementComplete 61506,1
 step
-    #arrowtext Klickt\n|cRXP_PICK_Portal nach Harandar|r
+    #arrowtext Klickt auf |cRXP_PICK_Portal nach Harandar|r
     .goto 2541,50.36,85.52
     .zone 2393 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal nach Harandar|r
     .collecttoy 253629,1
@@ -9608,7 +9608,7 @@ step << Alliance
     .collecttoy 253629,1
     .achievementComplete 61506,1
 step << Horde
-    #arrowtext Klickt\n|cRXP_PICK_Portal nach Orgrimmar|r
+    #arrowtext Klickt |cRXP_PICK_Portal nach Orgrimmar|r
     .goto 2393,52.54,67.08,15,0
     .goto 2393,53.34,66.3,15,0
     .goto 2393,52.18,65.21
@@ -9616,17 +9616,17 @@ step << Horde
     .collecttoy 253629,1
     .achievementComplete 61506,1
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit Turm
+    #include RestedXP Speed Leveling\a) GC Chromiezeit Turm
 ]])
 --Earthen: Hall of Awakening
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Irdene-Zwergen-Einführung
 #displayname |cFF1EFF001|r - Halle des Erwachens
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
 
 << EarthenDwarf
@@ -9875,7 +9875,7 @@ step << Alliance
     .target Botschafter Moorgard
     .accept 81887 >>Akzeptiert die Quest Fremder in einem fremden Landen
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
 -- step << Alliance
 --     .goto 84,56.257,17.311
 --     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r |cRXP_WARN_[2]|r.
@@ -9891,7 +9891,7 @@ step << Alliance
     .turnin 81887 >>Gebt die Quest Stranger in a Strange Land ab
     .target Adhelda
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
 step << Horde
     #completewith next
     #label For the Horde
@@ -9919,7 +9919,7 @@ step << Horde
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Halle des Erwachens: Überspringen
 #displayname |cFF1EFF001|r - Halle des Erwachens Überspringen
@@ -9944,24 +9944,24 @@ step << Alliance
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal nach Sturmwind|r
     .collecttoy 253629,3
 step << Horde
-    #arrowtext Klickt\n|cRXP_PICK_Portal nach Orgrimmar|r
+    #arrowtext Klickt |cRXP_PICK_Portal nach Orgrimmar|r
     .goto 2393,55.25,70.31,15,0
     .goto 2393,53.34,66.3,15,0
     .goto 2393,52.18,65.21
     .zone 85 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal nach Orgrimmar|r
     .collecttoy 253629,3
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit Turm
+    #include RestedXP Speed Leveling\a) GC Chromiezeit Turm
 
 ]])
 --Arathi Highlands Returning Player
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Arathihochland Zurückkehrender Spielercharakter
 #displayname Arathihochland Fangen-Up |cRXP_ENEMY_(Alternative)|r
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
 #internal
 
@@ -10267,7 +10267,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Die Insel des Verbannten Allianz
 #displayname |cFF1EFF001|r - Die Insel des Verbannten
@@ -10276,14 +10276,14 @@ RXPGuides.RegisterGuide([[
 << Alliance !Harronir !Dracthyr !DemonHunter !DK !KulTiran !EarthenDwarf !DarkIronDwarf !LightforgedDraenei !Mechagnome !VoidElf !NightBorne !HighmountainTauren !Vulpera !MagharOrc !ZandalariTroll
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten
 ]])
 
 --Draenei: Ammen Vale
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Am'mental
 #displayname Am'mental |cRXP_ENEMY_(Alternative)|r
@@ -10356,7 +10356,7 @@ step
     .accept 9283 >>Akzeptiert die Quest Rettet die Überlebenden!
 	.target Zalduun
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     .xp >10,1
     #completewith Urgent Delivery!
     .goto 468,52.1,41.05,40 >>Betretet das Haus
@@ -10561,7 +10561,7 @@ step
     .turnin 9283 >>Gebt die Quest Rettet die Überlebenden! ab
 	.target Zalduun
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     .xp >10,1
     #completewith Rescue the Survivors!
     .goto 468,52.1,41.05,40 >>Betretet das Haus
@@ -10961,7 +10961,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Am'mental: Überspringen
 #next ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -10976,12 +10976,12 @@ RXPGuides.RegisterGuide([[
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ac) Draenei Azurmythosinsel
 #displayname |cFF1EFF002|r - Azurmythosinsel
 #defaultfor Draenei !DK
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance
 
@@ -11091,7 +11091,7 @@ step
     .buy 4496,4
     .target Otonambusi
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Anachoretin Fateema|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Anachoretin Fateema|r
     .xp >10,1
     #requires Medicinal Purpose
     .goto 97,48.39,51.78
@@ -11117,7 +11117,7 @@ step
     .disablecheckbox
     .target Versorgerin Chellan
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     .isQuestComplete 9603 --Beds, Bandages, and Beyond
     #completewith Word from Azure Watch2
     .goto 97,48.65,49.69,5 >>Betretet das Haus
@@ -11354,7 +11354,7 @@ step
     .mob Mondweidenhirsch
     .mob Mondweidenbock
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER]|r
     .isOnQuest 9454 --The Great Moongraze Hunt
     #xprate 1-1.10
     .xp >10,1
@@ -11479,16 +11479,16 @@ step
 
 step
     #xprate >1.3
-    #include RestedXP Geschwindigkeit Leveling\a) Azurmythosinsel >1.3 XP Rate
+    #include RestedXP Speed Leveling\a) Azurmythosinsel >1.3 XP Rate
 step
     #xprate <1.3
-    #include RestedXP Geschwindigkeit Leveling\a) Azurmythosinsel <1.3 XP Rate
+    #include RestedXP Speed Leveling\a) Azurmythosinsel <1.3 XP Rate
 step
     #xprate 1.25-1.3
-    #include RestedXP Geschwindigkeit Leveling\a) Azurmythosinsel 1.25-1.3 XP XP Rate
+    #include RestedXP Speed Leveling\a) Azurmythosinsel 1.25-1.3 XP XP Rate
 step
     #xprate <1.25
-    #include RestedXP Geschwindigkeit Leveling\a) Azurmythosinsel <1.25 XP Rate
+    #include RestedXP Speed Leveling\a) Azurmythosinsel <1.25 XP Rate
 
 -- ******************** ROUTES INTERSECT HERE ********************--
 
@@ -11863,16 +11863,16 @@ step
 step
     #label HousingDraenei
     .zoneskip 97,1
-    .zone 2352 >>Teleportiert dich zu einer Nachbarschaft mit dem Hausfinder, nicht |T7252953:0|t[Zum Grundstück teleportieren], dann nehmt den |cRXP_PICK_Sturmwindportal|r.
+    .zone 2352 >>Teleportiert mit dem Häuserfinder zu einer Nachbarschaft, nicht |T7252953:0|t[Zum Grundstück teleportieren], dann benutzt das |cRXP_PICK_Portal nach Sturmwind|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>KLICKT HIER FÜR VIDEO
     .macro House Teleport, 975747 >>House Teleportieren
 step << Alliance
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 2352,57.43,26.65
-    .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .zoneskip 2352,1
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit Turm
+    #include RestedXP Speed Leveling\a) GC Chromiezeit Turm
 
 
 ]])
@@ -11880,7 +11880,7 @@ step << Alliance
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Azurmythosinsel >1.3 XP Rate
 #internal
 
@@ -12160,7 +12160,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Azurmythosinsel <1.3 XP Rate
 #internal
 
@@ -12271,7 +12271,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Azurmythosinsel 1.25-1.3 XP XP Rate
 #internal
 
@@ -12370,7 +12370,7 @@ step
     .fly The Exodar >>Fliegt nach Die Exodar
     .target Zaldaan
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Nurguni|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Nurguni|r
     #xprate 1.25-1.30
     #requires Between2530Backup x1
     .goto 103,54.8,44.03,20,0
@@ -12397,7 +12397,7 @@ step
     #hidewindow
     .goto 103,54.51,36.93,60 >>Folgt dem Pfeil
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Stephanos|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Stephanos|r
     #requires Between2530Backup x2
     #xprate 1.25-1.30
     .goto 103,54.51,36.93
@@ -12415,7 +12415,7 @@ step
     .turnin 9606 >>Gebt die Quest ab. Kehrt zu Versorgerin Chellan zurück.
     .target Versorgerin Chellan
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Stephanos|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Stephanos|r
     #xprate 1.25-1.30
     #completewith Between2530Backup x3
     .xp >10,1
@@ -12440,7 +12440,7 @@ step
     #completewith Between2530Backup x4
     .goto 97,48.42,49.27,15 >>Betretet House
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Versorgerin Chellan|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Versorgerin Chellan|r
     #xprate 1.25-1.30
     #requires Between2530Backup x4
     .goto 97,48.42,49.27
@@ -12452,7 +12452,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Azurmythosinsel <1.25 XP Rate
 #internal
 
@@ -12492,7 +12492,7 @@ step
     .disablecheckbox
     .target Nurguni
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Zaldaan|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Zaldaan|r
     #requires Under125 x1
     #completewith Under125 x2
     #xprate <1.25
@@ -12519,7 +12519,7 @@ step
     #hidewindow
     .goto 103,56.78,49.6,60 >>Folgt dem Pfeil
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Nurguni|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Nurguni|r
     #requires Under125 x3
     #xprate <1.25
     .goto 103,56.78,49.6
@@ -12528,7 +12528,7 @@ step
     .accept 9605 >>Akzeptiert die Quest Hippogryphenmeister Stephanos
     .target Nurguni
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Stephanos|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Stephanos|r
     #xprate <1.25
     .goto 103,54.51,36.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Stephanos|r.
@@ -12553,7 +12553,7 @@ step
     .cooldown item,6948,>0,1
     .use 6948
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Versorgerin Chellan|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Versorgerin Chellan|r
     #xprate <1.25
     #requires Under125 x4
     .isQuestComplete 9606 --Return to Caregiver Chellan
@@ -12580,7 +12580,7 @@ step
     #completewith Under125 x5
     .goto 97,47.24,50.63,45 >>Verlasst das Haus
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Exarch Menelaous|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Exarch Menelaous|r
     #xprate <1.25
     #requires Under125 x5
     .isQuestComplete 9456 --Nightstalker Clean Up, Isle 2
@@ -12589,7 +12589,7 @@ step
     .turnin 9456 >>Gebt die Quest Nachtpirscherjagd ab
     .target Exarch Menelaous
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Daedal|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Daedal|r
     #xprate <1.25
     .isQuestComplete 9473 --An Alternative Alternative
     .goto 97,48.45,51.33
@@ -12597,7 +12597,7 @@ step
     .turnin 9473 >>Gebt die Quest Eine alternative Alternative ab
     .target Daedal
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Acteon|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Acteon|r
     #xprate <1.25
     .isQuestComplete 10324 --The Great Moongraze Hunt
     .goto 97,49.66,51.9
@@ -12609,7 +12609,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Dwarf Das Eisklammtal
 #displayname Das Eisklammtal |cRXP_ENEMY_(Alternative)|r
@@ -12658,7 +12658,7 @@ step
     .accept 24470 >>Akzeptiert die Quest Haut sie!
     .target Joren Eisenquell
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     .goto 427,65.51,42.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sten Stoutarm|r.
@@ -12712,7 +12712,7 @@ step
     #title |cFFFCDC00Folgt dem Pfeil|r
     .goto 427,65.58,42.27,60 >>Falls ihr |cRXP_WARN_nicht|r reiten könnt, tötet die |cRXP_ENEMY_Monster|r während ihr reist (|cRXP_WARN_wenn möglich(klassenabhängig)|r.
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     #requires Aid for the Wounded
     .goto 427,65.58,42.27
@@ -12747,7 +12747,7 @@ step
     .goto 427,61.7,22.06,20 >>Betretet Ambossar
     *Falls ihr |cRXP_WARN_nicht|r reiten könnt, tötet die |cRXP_ENEMY_Monster|r während ihr reist (|cRXP_WARN_wenn möglich(klassenabhängig)|r.
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     #requires Lockdown in Anvilmar
     .goto 427,61.7,22.06
@@ -12850,7 +12850,7 @@ step
     .cooldown item,6948,>0,1
     .use 6948
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     #requires Dwarven Artifacts
     .goto 427,61.46,22.63
@@ -12984,7 +12984,7 @@ step
     .goto 427,61.46,22.63,20 >>Betretet Ambossar
     *Falls ihr |cRXP_WARN_nicht|r reiten könnt, tötet die |cRXP_ENEMY_Monster|r während ihr reist (|cRXP_WARN_wenn möglich(klassenabhängig)|r.
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     #requires Make Hay While the Sun Shines
     .goto 427,61.46,22.63
@@ -13044,7 +13044,7 @@ step
     .use 131890 --Plundered Rockjaw Chestguard
     .use 57531 --Winter Jacket
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     .goto 427,41.83,63.2
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Felix Whindlebolt|r.
@@ -13158,7 +13158,7 @@ step
     #completewith A Refugee's Quandary
     .goto 427,41.83,63.2,60 >>Falls ihr |cRXP_WARN_nicht|r reiten könnt, tötet die |cRXP_ENEMY_Monster|r während ihr reist (|cRXP_WARN_wenn möglich(klassenabhängig)|r.
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     #requires A Refugee's Quandary
     .goto 427,41.83,63.2
@@ -13230,7 +13230,7 @@ step
     .goto 427,51.8,83.96,25,0
     .complete 218,1 --Grik'nir the Cold (1)
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     .xp >10,1
     #completewith Grik'nir the Cold
     .goto 428,52.39,13.39,120 >>BETRETET die Höhle
@@ -13422,7 +13422,7 @@ step
     .complete 24492,3 --Leftover Boar Meat (1)
     .complete 24492,2 --Ragged Wolf-Hide Cloak (1)
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     .goto 427,61.71,22.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Jona Ironstock|r.
@@ -13454,7 +13454,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     .xp >10,1
     .isOnQuest 24493 --Don't Forget About Us
-    .goto 427,81.79,12.48,20 >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    .goto 427,81.79,12.48,20 >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
 step
     .xp >10,1
     .isOnQuest 24493 --Don't Forget About Us
@@ -13490,7 +13490,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Das Eisklammtal: Überspringen
 #next ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -13505,7 +13505,7 @@ RXPGuides.RegisterGuide([[
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Neu-Tüftlerstadt
 #displayname  Neu-Tüftlerstadt |cRXP_ENEMY_(Alternative)|r
@@ -14128,7 +14128,7 @@ step
     >>Tötet |cRXP_ENEMY_Boss Bruggor|r.
     .complete 26318,2 --Boss Bruggor (1)
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     .xp >10,1
     #completewith Boss Bruggor
     .goto 469,33.8,66.29,15 >>Betretet die Höhle der Frostmähnen
@@ -14420,7 +14420,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Neu-Tüftlerstadt: Überspringen
 #next ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -14435,12 +14435,12 @@ RXPGuides.RegisterGuide([[
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ac) Zwerg & Gnom Dun Morogh
 #displayname |cFF1EFF002|r - Dun Morogh
 #defaultfor Dwarf Gnome !DK
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance
 
@@ -14575,12 +14575,12 @@ step
     .disablecheckbox
     .target Gremlock Pilsnor
 step
-    #arrowtext Betretet das Gasthaus
+    #arrowtext BETRETET das Gasthaus
     .xp >10,1
     #completewith Honor Students
     .goto 27,54.73,50.7,10 >>Betretet das Gasthaus.
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     #requires Honor Students
     #label Honor Students2
@@ -14664,7 +14664,7 @@ step << Dwarf
     .turnin 24493 >>Gebt die Quest Vergesst uns nicht ab
     .target Tharek Schwarzstein
 step << Dwarf
-    #arrowtext Verlasst das Gasthaus
+    #arrowtext Verlasst die Taverne
     .xp >10,1
     #completewith Don't Forget About Us
     .goto 27,53.18,49.88,42 >>Verlasst das Gasthaus.
@@ -14716,7 +14716,7 @@ step << Gnome
     .goto 27,54.06,50.5,5,0
     .complete 315,1 --Shimmerweed (7)
 step << Gnome
-    #arrowtext Verlasst das Gasthaus
+    #arrowtext Verlasst die Taverne
     .xp >10,1
     #completewith Shimmerweed1
     .goto 27,53.18,49.88,42 >>Verlasst das Gasthaus.
@@ -14925,7 +14925,7 @@ step
     .complete 313,1 --Convey orders to Mountaineer Dunstan (1)
     .target Gebirgsjäger Dunstan
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     .xp >10,1
     #completewith Wendigo Cave
     .goto 29,51.81,48.44,185 >>BETRETET die Höhle
@@ -15113,7 +15113,7 @@ step
     .goto 27,53.707,52.095
     .target +Rüstmeisterin Glynna
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     .goto 27,53.26,51.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Razzle Sprysprocket|r
@@ -15280,13 +15280,13 @@ step
     .complete 25840,1 --Battok the Berserker slain (1)
     .mob Battok der Berserker
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #requires Northern Frostmane Retreat
     #completewith Battok the Berserker
     .goto 27,64.79,54.21,10 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Truhe|r bei der Treppe der Hütte an; geht weiter, falls sie nicht da ist.
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #requires Battok the Berserker
     .goto 27,63.79,55.73
@@ -15450,7 +15450,7 @@ step
     #completewith Fang of Vagash
     .goto 27,69.41,47.11,40 >>Geht den Hügel hinauf.
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     #requires Fang of Vagash
     #loop
@@ -15536,7 +15536,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Artefakte|r
     .complete 25937,1 --8/8 Frozen Artifact
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #completewith Skullthumper
     .goto 27,74.24,58.34,30 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Truhe|r; geht weiter, falls sie nicht da ist.
@@ -15678,16 +15678,16 @@ step
     .target +Khurgorn Sengfeder
 step
     .zoneskip 27,1
-    .zone 2352 >>Teleportiert dich zu einer Nachbarschaft mit dem Hausfinder, nicht |T7252953:0|t[Zum Grundstück teleportieren], dann nehmt den |cRXP_PICK_Sturmwindportal|r.
+    .zone 2352 >>Teleportiert mit dem Häuserfinder zu einer Nachbarschaft, nicht |T7252953:0|t[Zum Grundstück teleportieren], dann benutzt das |cRXP_PICK_Portal nach Sturmwind|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>KLICKT HIER FÜR VIDEO
     .macro House Teleport, 975747 >>House Teleportieren
 step << Alliance
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 2352,57.43,26.65
-    .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .zoneskip 2352,1
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit Turm
+    #include RestedXP Speed Leveling\a) GC Chromiezeit Turm
 -- step
 --     .goto 27,82.85,48.41
 --     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sergeant Bahrum|r
@@ -15743,7 +15743,7 @@ step << Alliance
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Nordhaintal
 #displayname Nordhaintal |cRXP_ENEMY_(Alternative)|r
@@ -15904,7 +15904,7 @@ step
     .use 57388 << ((Human Paladin)/(Human Warrior/KulTiran Warrior)/(!Human !KulTiran)) --Stormwind Infantry Belt
     .use 57387 << ((Human Rogue/KulTiran Rogue)/(!Human !KulTiran)/(Human Death Knight/Human Monk/KulTiran Death Knight/KulTiran Monk/KulTiran Druid/KulTiran Shaman)) --Spymaster's Legs
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     .goto 425,34.91,38.38
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Brother Paxton|r.
@@ -15948,7 +15948,7 @@ step
     .complete 63447,1 << Human Death Knight/Human Monk/KulTiran Death Knight/KulTiran Monk/KulTiran Druid/KulTiran Shaman --Revive Injured Soldiers (4)
     .target Verletzter Infanterist von Sturmwind
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER]|r
     .xp >10,1
     #label Gug Fatcandle
     #completewith Gug Fatcandle2
@@ -16010,7 +16010,7 @@ step
     .complete 31144,1 << Human Death Knight/Human Monk/KulTiran Death Knight/KulTiran Monk/KulTiran Druid/KulTiran Shaman --Goblin Assassins (8)
     .mob Goblinischer Auftragsmörder
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Brother Paxton|r und |cRXP_FRIENDLY_Sergeant Willem|r.
     .turnin 28806 >>Gebt die Quest Fürchtet nicht das Böse ab << Human Hunter/KulTiran Hunter
@@ -16265,7 +16265,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Nordhaintal: Überspringen
 #next ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -16280,12 +16280,12 @@ RXPGuides.RegisterGuide([[
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ac) Wald von Elwynn 1
 #displayname |cFF1EFF002|r - Wald von Elwynn
 #defaultfor Human !DK
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance
 
@@ -16348,7 +16348,7 @@ step << Human/KulTiran
     .accept 26393 >>Akzeptiert die Quest Eine eilige Nachricht
 	.target Schmied Argus
 step << Human/KulTiran
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Bartlett der Tapfere|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Bartlett der Tapfere|r
     .xp >10,1
     .goto 37,41.81,64.8
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bartlett der Tapfere|r.
@@ -16371,7 +16371,7 @@ step
     .accept 60 >>Koboldkerzen annehmen
 	.target William Pestle
 step
-    #arrowtext Betretet das Gasthaus
+    #arrowtext BETRETET das Gasthaus
     .xp >10,1
     #completewith Kobold Candles
     .goto 37,43.2,65.76,5,0
@@ -16386,14 +16386,14 @@ step
     .accept 60 >>Koboldkerzen annehmen
 	.target William Pestle
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Gastwirt Farley|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Gastwirt Farley|r
     .xp >10,1
     .goto 37,43.63,65.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Innkeeper Farley|r.
     .turnin 37112 >>Gebt die Quest Ruhe und Entspannung ab
     .isOnQuest 37112 --Rest and Relaxation
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Gastwirt Farley|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Gastwirt Farley|r
     .xp >10,1
     .goto 37,43.63,65.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Innkeeper Farley|r.
@@ -16460,7 +16460,7 @@ step
     #hidewindow
     .goto 37,44.37,65.99,20 >>Folgt dem Pfeil
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Tomas|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Tomas|r
     .xp >10,1
     #requires Cooking
     .goto 37,44.37,65.99
@@ -16480,12 +16480,12 @@ step
     .accept 47 >>Tauschhandel mit Goldstaub annehmen
 	.target Rémy "Zweifach"
 step
-    #arrowtext Verlasst das Gasthaus
+    #arrowtext Verlasst die Taverne
     .xp >10,1
     #completewith Remy "Two Times"
     .goto 37,42.24,67.1,35 >>Verlasst das Gasthaus.
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Rémy "Zweifach"|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Remy "Zweifach"|r
     .xp >10,1
     #requires Remy "Two Times"
     .goto 37,42.24,67.1
@@ -16605,7 +16605,7 @@ step
 	.mob Koboldtunnelgräber
 	.mob Koboldminenarbeiter
 step
-    #arrowtext Betretet das Bergwerk
+    #arrowtext BETRETET DIE MINE
     .xp >10,1
     #label IntheMine
     #completewith Large Candle
@@ -16662,7 +16662,7 @@ step
     #label Princess Must Die!2
     .accept 88 >>Prinzessin muss sterben! annehmen
 step
-    #arrowtext |cFFFCDC00[SELTENES MONSTER & SELTENE TRUHE]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER & SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #requires Princess Must Die!
     #completewith Princess Must Die!2
@@ -16705,7 +16705,7 @@ step
     .complete 88,1 --1/1 Brass Collar
 	.mob Prinzessin
 step
-    #arrowtext |cFFFCDC00[SELTENE TRUHE]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #completewith Princess
     .goto 37,33.64,87.76,15 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Truhe|r im Haus; fahrt fort, falls sie nicht dort ist.
@@ -16775,7 +16775,7 @@ step
     >>Tötet |cRXP_ENEMY_Hogger|r.
     .complete 176,1 --1/1 Dealt with "The Hogger Situation"
 step
-    #arrowtext |cFFFCDC00[SELTENES MONSTER & SELTENE TRUHE]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER & SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #completewith The Hogger Situation
     .goto 37,24.88,95.14,40 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Truhe|r und tötet |cRXP_ENEMY_Gruff Schnappflink|r in den Lagern; fahrt fort, falls sie nicht dort sind.
@@ -16931,7 +16931,7 @@ step
 	.mob Späher der Flusspfoten
 	.mob Gnoll der Flusspfoten
 step
-    #arrowtext |cFFFCDC00[SELTENE TRUHE]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #completewith Riverpaw Gnoll Clue
     .goto 52,56.32,13.54,20 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Truhe|r in den Lagern; bewegt euch weiter, wenn sie nicht dort ist.
@@ -16980,7 +16980,7 @@ step
     .turnin 60 >>Koboldkerzen abgeben
     .target William Pestle
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Gastwirt Farley|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Gastwirt Farley|r
     .xp >10,1
     #requires Lion's Pride Inn
     #completewith Lion's Pride Inn 2
@@ -17016,7 +17016,7 @@ step
     #completewith Turn in The Fargodeep Mine
     .goto 37,42.15,67.25,30 >>Verlasst das Gasthaus.
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Rémy "Zweifach"|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Remy "Zweifach"|r
     .isQuestComplete 47,62,40 --Gold Dust Exchange; The Fargodeep Mine; A Fishy Peril
     #requires Turn in The Fargodeep Mine
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Remy "Zwei Times"|r.
@@ -17028,7 +17028,7 @@ step
     .use 57398 --Candlewax Streaked Robe
     .use 57399 --Kobold Hunters Trophy Belt
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Rémy "Zweifach"|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Remy "Zweifach"|r
     .xp >10,1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Remy "Zwei Times"|r.
     .accept 35 >>Weitere Sorgen annehmen
@@ -17037,7 +17037,7 @@ step
     .use 57400 --Gold Dust Belt
     .use 57401 --Jasperlode Chestguard
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Marschall Dughan|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Marschall Dughan|r
     .isQuestComplete 176 --WANTED: "Hogger"
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Marshal Dughan|r.
     .turnin 176 >>Gebt die Quest GESUCHT: "Hogger" ab
@@ -17051,7 +17051,7 @@ step
     .goto 37,46.62,63.02,20,0
     .turnin 35 >>Gebt die Quest Weitere Sorgen ab
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER]|r
     .xp >10,1
     #completewith Further Concerns1
     .goto 37,52.27,62.95,30 >>Tötet |cRXP_ENEMY_Hinkepfote der Winselnde|r; falls es nicht dort ist, geht weiter.
@@ -17351,12 +17351,12 @@ step
     .complete 147,1 --The Collector's Ring (1)
     .mob Morgan der Sammler
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #completewith Morgan the Collector
     .goto 37,71.02,80.67,10 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Truhe|r hinter dem Haus an; geht weiter, wenn sie nicht da ist.
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #requires Morgan the Collector
     #label Bandits1
@@ -17375,7 +17375,7 @@ step
     .complete 83,1 --Collect Linen Scrap (6)
     .mob Räuber
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER]|r
     .xp >10,1
     #completewith Snoot the Rooter
     .goto 37,69.32,79.31,30 >>Tötet |cRXP_ENEMY_Snoot der Wühler|r; geht weiter, wenn er nicht da ist.
@@ -17400,7 +17400,7 @@ step
     #hidewindow
     .turnin 147 >>Gebt die Quest Menschenjagd ab
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER]|r
     .xp >10,1
     #completewith Manhunt 1
     .goto 37,69.43,85.37,20,0
@@ -17475,7 +17475,7 @@ step
     .accept 40519 >>Akzeptiert die Quest Legion: Die Rückkehr der Legion
     .choose 1851120
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
 -- step
 --     .goto 84,56.257,17.311
 --     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r |cRXP_WARN_[2]|r.
@@ -17496,7 +17496,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Laubschattental
 #displayname Laubschattental |cRXP_ENEMY_(Alternative)|r
@@ -17978,7 +17978,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Laubschattental: Überspringen
 #next ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -17993,12 +17993,12 @@ RXPGuides.RegisterGuide([[
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ac) Nacht Elf Teldrassil
 #displayname |cFF1EFF002|r - Teldrassil
 #defaultfor NightElf !DemonHunter !DK
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance
 
@@ -18312,7 +18312,7 @@ step
     .accept 476 >>Akzeptiert die Quest Die Verderbnis der Knarzklauen
 	.target Gaerolas Talvethren
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #requires Jade Phial
     #completewith in A Troubling Breeze
@@ -18343,7 +18343,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kommode|r.
     .complete 2438,1 --1/1 Emerald Dreamcatcher
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER]|r
     .xp >10,1
     #completewith Emerald Dreamcatcher
     .goto 57,65.36,49.97,40,0
@@ -18360,7 +18360,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kommode|r.
     .complete 2438,1 --1/1 Emerald Dreamcatcher
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     .xp >10,1
     #requires Emerald Dreamcatcher
     #completewith Emerald Dreamcatcher2
@@ -18569,7 +18569,7 @@ step
     .mob Strolch Sprite
     .mob Schattenschaden Sprite
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER]|r
     .xp >10,1
     #requires Fel Rock
     #completewith Fel Rock2
@@ -18615,7 +18615,7 @@ step
     .subzoneskip 258,1
     .use 46716
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #requires Fel Rock3
     #label Ireroot Seeds
@@ -18743,7 +18743,7 @@ step
     .complete 2459,1 --7/7 Gnarlpine Mystic slain
 	.mob Mystiker der Knarzklauen
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #completewith Ferocitas the Dream Eater
     .goto 57,59.35,48.04,20,0
@@ -18864,7 +18864,7 @@ step
     .accept 937 >>Akzeptiert die Quest Die verzauberte Lichtung
     .target Wächtereule Arynia Cloudsbreak
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     .goto 57,39.25,29.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Priesterin A'moora|r
@@ -18882,7 +18882,7 @@ step
     .mob Bloodfeather Furor
     .mob Matriarchin der Blutfedern
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .xp >10,1
     .goto 57,40.93,22.67
     >>Tötet |cRXP_ENEMY_Lady Sathrah|r
@@ -18949,7 +18949,7 @@ step
     .mob Augur der Knarzklauen
     .mob Gnarlpine Verteidiger
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER & RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENES MONSTER & SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #completewith Gnarlpines1
     .goto 57,47.25,44.69,30 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Truhe|r und tötet |cRXP_ENEMY_Agal|r in der Höhle; fahrt fort, falls sie nicht da sind.
@@ -19060,7 +19060,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Truhe|r
     .complete 483,1 --1/1 Raven Claw Talisman
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[SELTENE SCHATZTRUHE]|r
     .xp >10,1
     #completewith Raven Claw Talisman
     .goto 61,64.42,19.65,10 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Truhe|r in der Mitte des Zimmers; bewegt euch weiter, wenn sie nicht dort ist.
@@ -19219,7 +19219,7 @@ step
     .target Athridas Bärenfell
 step
     .zoneskip 57,1
-    .zone 2352 >>Teleportiert dich zu einer Nachbarschaft mit dem Hausfinder, nicht |T7252953:0|t[Zum Grundstück teleportieren], dann nehmt den |cRXP_PICK_Sturmwindportal|r.
+    .zone 2352 >>Teleportiert mit dem Häuserfinder zu einer Nachbarschaft, nicht |T7252953:0|t[Zum Grundstück teleportieren], dann benutzt das |cRXP_PICK_Portal nach Sturmwind|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>KLICKT HIER FÜR VIDEO
     .macro House Teleport, 975747 >>House Teleportieren
     .use 54869 --Thornroot Vest
@@ -19228,20 +19228,20 @@ step
 step << Alliance
     #arrowtext Zwicken\n|cRXP_PICK_Portal|r
     .goto 2352,57.43,26.65
-    .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal|r
+    .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
     .zoneskip 2352,1
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit Turm
+    #include RestedXP Speed Leveling\a) GC Chromiezeit Turm
 ]])
 --Worgen: Gilneas
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Worgen-Einführung
 #displayname Gilneas |cRXP_ENEMY_(Alternative)|r
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance Worgen !DK
 
@@ -19339,13 +19339,13 @@ step
     .mob Tobender Worgen
 step
     #completewith Market Homes6
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kisten|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kisten|r
     .complete 14094,1 --Salvaged Supplies (4)
 step
     #completewith next
     #hidewindow
     #label Market Homes1
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 14098,1,1 --Market Homes Evacuated (3)
 step
     #completewith Market Homes1
@@ -19356,7 +19356,7 @@ step
     #requires Market Homes1
     #completewith next
     #label Market Homes2
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 14098,1,1 --Market Homes Evacuated (3)
 step
     #requires Market Homes1
@@ -19368,7 +19368,7 @@ step
     #requires Market Homes2
     #completewith next
     #label Market Homes3
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 14098,1,2 --Market Homes Evacuated (3)
 step
     #requires Market Homes2
@@ -19380,7 +19380,7 @@ step
     #requires Market Homes3
     #completewith next
     #label Market Homes4
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 14098,1,2 --Market Homes Evacuated (3)
 step
     #requires Market Homes3
@@ -19392,7 +19392,7 @@ step
     #requires Market Homes4
     #completewith next
     #label Market Homes5
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 14098,1,3 --Market Homes Evacuated (3)
 step
     #requires Market Homes4
@@ -19403,7 +19403,7 @@ step
 step
     #requires Market Homes5
     #label Market Homes6
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 14098,1,3 --Market Homes Evacuated (3)
 step
     #completewith next
@@ -19411,7 +19411,7 @@ step
     .complete 14093,1 --Rampaging Worgen slain (6)
     .mob Tobender Worgen
 step
-    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Kisten|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf die |cRXP_PICK_Kisten|r
     .complete 14094,1 --Salvaged Supplies (4)
 step
     #label Rampaging Worgen
@@ -19651,7 +19651,7 @@ step
     -- .goto 202,53.94,68.37,5,0 << !Hunter
     -- .goto 202,55.61,64.06,5,0 << Hunter
     .goto 202,60.19,59.6,10,0
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 14154,1 --Survive while holding back the worgen for 2 minutes. (1)
 step
     #completewith next
@@ -19700,7 +19700,7 @@ step
     .goto 202,63.89,65.97,5,0
     .goto 202,59.53,60.89,5,0
     .goto 202,57.96,60.86,5,0
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 14154,1 --Survive while holding back the worgen for 2 minutes. (1)
 step
     #completewith WorgenAttack2
@@ -19712,7 +19712,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     #requires WorgenAttack2
     .goto 202,55.224,62.906
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     *|cRXP_WARN_Ignorieren |cRXP_ENEMY_Worgen-Schwächlinge/Alphas|r, kein XP, keine Bedrohung|r.
     .complete 14154,1 --Survive while holding back the worgen for 2 minutes. (1)
     .use 54975 --Armstead Bracers
@@ -20003,7 +20003,7 @@ step
     .complete 14218,1 --Bloodfang Stalker slain (80)
     .mob Blutfangpirscher
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Tobias Dunstmantel|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Tobias Dunstmantel|r
     .goto 202,40.51,39.42
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tobias Mistmantle|r.
     .turnin 14218 >>Gebt die Quest Mit Blut und Asche ab
@@ -20078,7 +20078,7 @@ step
     .disablecheckbox
     .target Krennan Aranas
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Among Humans Again
     .goto 179,37.42,63.24,10 >>Betretet das Haus
 step
@@ -20148,7 +20148,7 @@ step
     .disablecheckbox
     .target Gwen Armstead
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Invasion
     .goto 179,37.41,63.35,15 >>Betretet das Haus
 step
@@ -20178,7 +20178,7 @@ step
     #completewith Kill or Be Killed
     .goto 179,35.68,66.34,20 >>Folgt dem Pfeil
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires Kill or Be Killed
     .goto 179,35.68,66.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Prince Liam Greymane|r.
@@ -20216,7 +20216,7 @@ step
     .complete 14347,1 --Forsaken Invader slain (10)
     .mob Eindringling der Verlassenen
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     .goto 179,35.68,66.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Prince Liam Greymane|r.
     .turnin 14347 >>Gebt die Quest Stellung halten ab
@@ -20252,7 +20252,7 @@ step
     .disablecheckbox
     .target Gwen Armstead
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #requires The Allens' Storm Cellar
     #completewith The Allens' Storm Cellar2
     .goto 179,37.41,63.35,5 >>Betretet das Haus
@@ -20365,7 +20365,7 @@ step
     #label James2
     .complete 14368,3 --James rescued (1)
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires James1
     #completewith James2
     .goto 179,28.55,66.73
@@ -20832,7 +20832,7 @@ step
     .disablecheckbox
     .target Oma Wahl
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Grandma Wahl
     .goto 179,32.52,75.49,8 >>Betretet das Haus
 step
@@ -20859,7 +20859,7 @@ step
     .disablecheckbox
     .target Oma Wahl
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith I Can't Wear This
     .goto 179,32.52,75.49,8 >>Betretet das Haus
 step
@@ -20898,7 +20898,7 @@ step
     .disablecheckbox
     .target Oma Wahl
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Good Clothes2
     .goto 179,32.52,75.49,8 >>Betretet das Haus
 step
@@ -20943,7 +20943,7 @@ step
     .turnin 14401 >>Gebt die Quest Omas Katze ab
     .target Oma Wahl
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Grandma's Cat
     .goto 179,32.52,75.49,8 >>Betretet das Haus
 step
@@ -20995,7 +20995,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf den |cRXP_PICK_Werkzeugkasten|r
     .complete 14404,1 --Shipwright's Tools (1)
 step
-    #arrowtext Betretet das Haus
+    #arrowtext BETRETET DAS HAUS
     #completewith Shipwright's Tools
     .goto 179,37.46,87.15,15 >>Betretet das Haus
 step
@@ -21177,7 +21177,7 @@ step
     #completewith next
     #label Carriage boarded3
     .isOnQuest 24438 --Exodus
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 24438,1 --Carriage boarded (1)
     .target Postkutschenfuhrwerk
 step
@@ -21190,7 +21190,7 @@ step
 step
     #requires Carriage boarded3
     .isOnQuest 24438 --Exodus
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 24438,1 --Carriage boarded (1)
     .target Postkutschenfuhrwerk
 -- step
@@ -21275,7 +21275,7 @@ step
     .complete 24472,2 --Koroth's Banner (1)
 step
     #completewith Koroth's Banner
-    .goto 179,46.74,83.20,50 >>Macht euren Weg den Berg hinauf
+    .goto 179,46.74,83.20,50 >>Geht den Berg hinauf
 step
     #arrowtext Zwicken\n|cRXP_PICK_Banner|r
     #requires Koroth's Banner
@@ -21318,7 +21318,7 @@ step
     .disablecheckbox
     .target Gwen Armstead
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Stormglen
     .goto 179,59.86,91.71,5 >>Betretet das Haus
 step
@@ -21402,7 +21402,7 @@ step
     .target Lorna Crowley
     .target Gwen Armstead
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Pieces of the Past2
     .goto 179,60.26,91.85,10 >>Betretet das Haus
 step
@@ -21450,7 +21450,7 @@ step
     .target Gwen Armstead
     .target Lorna Crowley
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Queen-Sized Troubles
     .goto 179,59.86,91.71,15 >>Betretet das Haus
 step
@@ -21636,7 +21636,7 @@ step
     .complete 24646,1 --Mysterious Artifact (1)
     .use 50134
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #requires Mysterious Artifact
     #completewith Mysterious Artifact2
     .goto 179,57.51,75.59,15 >>Betretet das Haus
@@ -21722,7 +21722,7 @@ step
     .accept 24672 >>Akzeptiert die Quest Vorwärts und hoch hinaus
     .target Gwen Armstead
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith Return to Stormglen2
     .goto 179,59.86,91.71,15 >>Betretet das Haus
     .cooldown item,6948,<0
@@ -21795,7 +21795,7 @@ step
     #completewith Lord Walden2
     .goto 179,78.4,65.64,50 >>Durchquert die Berge
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires Lord Walden2
     #loop
     .goto 179,78.4,65.64,25,0
@@ -21817,7 +21817,7 @@ step
     #completewith Baron Ashbury2
     .goto 179,85.12,74.18,30 >>Folgt dem Pfeil
 step
-    #arrowtext |cFFFCDC00Findet den patrouillierenden NPC|r
+    #arrowtext |cFFFCDC00Findet den patrollierenden NPC|r
     #requires Baron Ashbury2
     #loop
     .goto 179,85.12,74.18,25,0
@@ -22123,7 +22123,7 @@ step
     .disablecheckbox
     .target Lorna Crowley
 step
-    #arrowtext Betretet das Haus
+    #arrowtext Geht ins Haus
     #completewith The Hunt For Sylvanas
     .goto 202,38.62,60.25,15 >>Betretet das Haus
 step
@@ -22431,14 +22431,14 @@ step
     .goto 57,55.03,93.72
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt |cRXP_PICK_Portal to MoP - Objekte|r.
 step << Alliance
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit Turm
+    #include RestedXP Speed Leveling\a) GC Chromiezeit Turm
 
 ]])
     --Gilneas: Skip
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Gilneas: Überspringen
 #next ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -22453,11 +22453,11 @@ RXPGuides.RegisterGuide([[
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Dunkeleisenzwerge-Einführung
 #displayname |cFF1EFF001|r - Die Schattenschmiede
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance DarkIronDwarf !DK
 
@@ -22488,7 +22488,7 @@ step
     .accept 53500 >>Akzeptiert die Quest Fremder in einem fremden Landen
     .target Botschafter Moorgard
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
 -- step
 --     .goto 84,56.257,17.311
 --     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r |cRXP_WARN_[2]|r.
@@ -22504,17 +22504,17 @@ step
     .turnin 53500 >>Gebt die Quest Fremder in einem fremden Landen ab
     .target Mudrik Leger
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
 ]])
 --KulTiran: Boralus
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Kul-Tiraner-Einführung
 #displayname |cFF1EFF001|r - Boralus
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance KulTiran !DK
 
@@ -22550,7 +22550,7 @@ step
     .accept 55146 >>Akzeptiert die Quest Fremder in einem fremden Landen
     .target Botschafter Moorgard
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
 -- step
 --     .goto 84,56.257,17.311
 --     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r |cRXP_WARN_[2]|r.
@@ -22566,17 +22566,17 @@ step
     .turnin 55146 >>Gebt die Quest Fremder in einem fremden Landen ab
     .target Versorgerin Frauke
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
 ]])
 --LightforgedDraenei: The Vindicaar
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Lichtgeschmiedete-Draenei-Einführung
 #displayname |cFF1EFF001|r - Die Vindikaar
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance LightforgedDraenei !DK
 
@@ -22609,7 +22609,7 @@ step
     .accept 50313 >>Akzeptiert die Quest Fremder in einem fremden Landen
     .target Botschafter Moorgard
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
 -- step
 --     .goto 84,56.257,17.311
 --     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r |cRXP_WARN_[2]|r.
@@ -22625,17 +22625,17 @@ step
     .turnin 50313 >>Gebt die Quest Fremder in einem fremden Landen ab
     .target Verteidiger Minkey
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
 ]])
 --Mechagnome: Mechagon City
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Mechagnome-Einführung
 #displayname |cFF1EFF001|r - Stadt Mechagon
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance Mechagnome !DK
 
@@ -22658,7 +22658,7 @@ step
     .accept 58147 >>Akzeptiert die Quest Fremder in einem fremden Landen
     .target Botschafter Moorgard
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
 -- step
 --     .goto 84,56.257,17.311
 --     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chromie|r |cRXP_WARN_[2]|r.
@@ -22674,17 +22674,17 @@ step
     .turnin 58147 >>Gebt die Quest Fremder in einem fremden Landen ab
     .target Lulana
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@CallBoardStart-CallBoardEnd
 ]])
 --VoidElf: Telogrus Rift
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Leerenelfen-Einführung
 #displayname |cFF1EFF001|r - Der Telogrusriss
-#next RestedXP Geschwindigkeit Leveling\ba) DF Allianz Intro Mitternacht (A)
+#next RestedXP Speed Leveling\ba) DF Allianz Intro Mitternacht (A)
 
 << Alliance VoidElf !DK
 
@@ -22716,7 +22716,7 @@ step
     .accept 50305 >>Akzeptiert die Quest Fremder in einem fremden Landen
     .target Botschafter Moorgard
 step
-    #include RestedXP Geschwindigkeit Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
+    #include RestedXP Speed Leveling\a) GC Chromiezeit (PvE)@ChromieTime1-ChromieTime2
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Keira Onyxkrähe|r
     .goto 84,56.199,17.671
@@ -22740,7 +22740,7 @@ step << DemonHunter VoidElf
     .complete 95215,1 --1/1 Use the Scroll of Reflection to choose between Kayn and Altruis
     .use 268551
 step << DemonHunter VoidElf
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .goto 84,72.55,47.03
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r
     .turnin 95215 >>Gebt die Quest Frischer Wind ab
@@ -22769,7 +22769,7 @@ step << DemonHunter VoidElf
     .accept 44463 >>Akzeptiert die Quest Dämonen unter ihnen
     .target Jace Düsterweber
 step << DemonHunter VoidElf
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r
     .goto 84,85.90,31.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r.
     .complete 44463,1 --1/1 Warn Anduin Wrynn
@@ -22785,7 +22785,7 @@ step << DemonHunter VoidElf
     .complete 44463,2 --5/5 Demons slain
     .mob Teufelsklingenassassine
 step << DemonHunter VoidElf
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r
     .goto 84,85.75,31.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anduin Wrynn|r.
     .turnin 44463 >>Gebt die Quest Dämonen unter ihnen ab
@@ -22814,7 +22814,7 @@ step << DemonHunter VoidElf
     .skipgossipid 51032
     .target Abgesandte der Kirin Tor
 step << DemonHunter VoidElf
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .goto 41,53.15,52.29,5,0
     .goto 41,49.84,48.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Archmage Khadgar|r
@@ -22861,7 +22861,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Die Insel des Verbannten Horde
 #displayname |cFF1EFF001|r - Die Insel des Verbannten
@@ -22936,7 +22936,7 @@ step
     .accept 56775 >>Akzeptiert die Quest Aufwärmen
     .target Thrall
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@CombatDummy-CombatDummy
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@CombatDummy-CombatDummy
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thrall|r.
     .turnin 56775 >>Gebt die Quest Aufwärmen ab
@@ -22971,7 +22971,7 @@ step
     .turnin 58208 >>Gebt die Quest Gefasst machen ab
     .target Thrall
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@HousingSelect1-HousingSelect2
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@HousingSelect1-HousingSelect2
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
@@ -22981,7 +22981,7 @@ step
     .choose 7338834
     .target Thrall
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Murlocs-Murlocs
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Murlocs-Murlocs
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
@@ -23013,9 +23013,9 @@ step
     .accept 54952 >>Akzeptiert die Quest Auf der Suche nach der verschollenen Expedition
     .target Thrall
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@expedition survivors-expedition survivors
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@expedition survivors-expedition survivors
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kriegsherrin Breka Grimmaxt|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kriegsherrin Breka Grimmaxt|r
     .zoneskip 1409,1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Warlord Breka Grimmaxt|r.
     .turnin 54952 >>Gebt die Quest Auf der Suche nach der verschollenen Expedition ab
@@ -23023,7 +23023,7 @@ step
     .goto 1409,58.39,74.57
     .target +Kriegsherrin Breka Grimmaxt
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Raw Meat-campfire
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Raw Meat-campfire
 step << Hunter
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Won'sa|r
     .zoneskip 1409,1
@@ -23051,7 +23051,7 @@ step << !Hunter
     .goto 1409,58.38,74.63
     .target +Kapitänin Garrick
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@ClassQuests-ClassQuests
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@ClassQuests-ClassQuests
 step << !Hunter
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Kriegsherrin Breka Grimmaxt|r und |cRXP_FRIENDLY_Won'sa|r
     .zoneskip 1409,1
@@ -23074,7 +23074,7 @@ step
     .accept 55186 >>Akzeptiert die Quest Nieder mit den Stachelebern <<!Hunter
     .target Mithdran Dämmersucher
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@HunterTameStart-HunterTameEnd
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@HunterTameStart-HunterTameEnd
 step << Hunter
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Mithdran Dämmersucher|r
     .zoneskip 1409,1
@@ -23085,7 +23085,7 @@ step << Hunter
     .accept 55186 >>Akzeptiert die Quest Nieder mit den Stachelebern
     .target Mithdran Dämmersucher
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Quilboar Shadow Magic-QuilboarEnd
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Quilboar Shadow Magic-QuilboarEnd
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Mithdran Dämmersucher|r und |cRXP_FRIENDLY_Cork Blubberplopp|r
     .zoneskip 1409,1
@@ -23111,7 +23111,7 @@ step
     .zoneskip 1409,1
     #completewith next
     #label The Choppy Booster Mk. 5
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 55193,1 --1/1 Use the The Choppy Booster Mk. 5 to scout the Area
 step
     #arrowtext Zwicken\n|cRXP_PICK_The Turboholperer Mk. 5|r
@@ -23125,7 +23125,7 @@ step
     #arrowtext Wartet auf das Rollenspiel
     .zoneskip 1409,1
     #requires The Choppy Booster Mk. 5
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .goto 1409,56.08,58.81
     .complete 55193,1 --1/1 Use the The The Choppy Booster Mk. 5 to scout the Area
     .timer 28,The Turboholperer Mk. 5 Flugrollenspiel
@@ -23182,7 +23182,7 @@ step
     .timer 12.5,RP
     .mob Monströser Kadaver
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@GiantBoarEnd-GiantBoarEnd
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@GiantBoarEnd-GiantBoarEnd
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Furorion|r
     .zoneskip 1409,1
@@ -23191,7 +23191,7 @@ step
     .turnin 55879,1 >>Gebt die Quest The Re-Deather ab
     .target Furorion
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kriegsherrin Breka Grimmaxt|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kriegsherrin Breka Grimmaxt|r
     .zoneskip 1409,1
     .goto 1409,52.17,55.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Warlord Breka Grimmaxt|r.
@@ -23231,7 +23231,7 @@ step << Warrior/Warlock/Paladin/Priest/Rogue
     .accept 58962 >>Akzeptiert die Quest Der Handel eines Hexenmeisters << Warlock
     .target Grunzer Throg
 step << Shaman
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@GhostWolf-GhostWolf
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@GhostWolf-GhostWolf
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Lana Jordan|r
     .zoneskip 1409,1
@@ -23248,11 +23248,11 @@ step
     .timer 33,RP
     .target Shuja Grimmaxt
 step << Shaman
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@VeilBlossomStart-VeilBlossomEnd
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@VeilBlossomStart-VeilBlossomEnd
 step << Warlock
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@WarlockClassStart-WarlockClassEnd
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@WarlockClassStart-WarlockClassEnd
 step << Warrior
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Hjalmar's Final Execution-Execute
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Hjalmar's Final Execution-Execute
 step << !Shaman\!Warlock\!Warrior
     #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lichtbrut|r
     .zoneskip 1409,1
@@ -23280,7 +23280,7 @@ step
     .goto 1409,56.83,46.18
     .target +Shuja Grimmaxt
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@HarpiesAreaStart-HarpiesAreaEnd
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@HarpiesAreaStart-HarpiesAreaEnd
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Herbert Schattenstoß|r
     .zoneskip 1409,1
@@ -23292,7 +23292,7 @@ step
     .target Herbert Schattenstoß
     .mob Blutschnabel
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@HarpiesAreaEnd2-HarpiesAreaEnd2
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@HarpiesAreaEnd2-HarpiesAreaEnd2
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Herbert Schattenstoß|r und |cRXP_FRIENDLY_Bo|r und |cRXP_FRIENDLY_Shuja Grimmaxt|r
     .zoneskip 1409,1
@@ -23308,15 +23308,15 @@ step
     .goto 1409,56.83,46.18
     .target +Shuja Grimmaxt
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@LightspawnStart1-LightspawnEnd2
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@LightspawnStart1-LightspawnEnd2
 step << Priest
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@PriestClass1-PriestClass1
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@PriestClass1-PriestClass1
 step << Paladin
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@PaladinClass1Start-PaladinClass1End
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@PaladinClass1Start-PaladinClass1End
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Freeing the Light-Freeing the Light
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Freeing the Light-Freeing the Light
 step << Shaman
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Capturedghostwolves1-Capturedghostwolves2
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Capturedghostwolves1-Capturedghostwolves2
 step << Priest
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Sha'zul|r
     .zoneskip 1409,1
@@ -23326,7 +23326,7 @@ step << Priest
     .accept 58960 >>Akzeptiert die Quest Die Auferstehung der Rekruten
     .target Sha'zul
 step << Priest
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@PriestsEnd1-PriestsEnd1
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@PriestsEnd1-PriestsEnd1
 step << Priest
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Sha'zul|r
     .zoneskip 1409,1
@@ -23368,7 +23368,7 @@ step << Rogue
     .use 175223 << Warrior/Paladin --Expeditionary Plate Legguards
     .use 175224 << Mage/Priest/Warlock --Expeditionary Cloth Leggings
 step << Rogue
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@RogueExilesStart1-RogueExilesEnd1
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@RogueExilesStart1-RogueExilesEnd1
 step << Rogue
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Drizza Seitenstich|r
     .zoneskip 1409,1
@@ -23378,7 +23378,7 @@ step << Rogue
     .accept 58933 >>Akzeptiert die Quest Das Tödlichste aller Gifte
     .target Drizza Seitenstich
 step << Rogue
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@RogueExilesStart2-RogueExilesEnd2
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@RogueExilesStart2-RogueExilesEnd2
 step << Hunter
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Mithdran Dämmersucher|r
     .zoneskip 1409,1
@@ -23399,7 +23399,7 @@ step << Hunter
     .skipgossipid 52664
     .target Herbert Schattenstoß
 step << Hunter
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Rusted Chain-Old Spring
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Rusted Chain-Old Spring
 step << Hunter
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Mithdran Dämmersucher|r
     .zoneskip 1409,1
@@ -23409,7 +23409,7 @@ step << Hunter
     .accept 59356 >>Akzeptiert die Quest Die Jagd auf den Pirscher
     .target Mithdran Dämmersucher
 step << Hunter
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Freezing trap-Freezing trap
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Freezing trap-Freezing trap
 step << Hunter
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Mithdran Dämmersucher|r
     .zoneskip 1409,1
@@ -23419,7 +23419,7 @@ step << Hunter
     .accept 60168 >>Akzeptiert die Quest Die Kunst der Zähmung
     .target Mithdran Dämmersucher
 step << Hunter
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@DismissPet-DismissPet
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@DismissPet-DismissPet
 step << Hunter
     .zoneskip 1409,1
     #completewith next
@@ -23490,7 +23490,7 @@ step << Monk
     .zoneskip 1409,1
     #completewith next
     #label Meditate with Bo
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 59347,1 --1/1 Meditate with Bo
 step << Monk
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Bo|r
@@ -23504,7 +23504,7 @@ step << Monk
     .zoneskip 1409,1
     #requires Meditate with Bo
     .goto 1409,52.62,49.49
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 59347,1 --1/1 Meditate with Bo
     .target Bo
 step << Monk
@@ -23542,7 +23542,7 @@ step << Mage
     .use 175223 << Warrior/Paladin --Expeditionary Plate Legguards
     .use 175224 << Mage/Priest/Warlock --Expeditionary Cloth Leggings
 step << Mage
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Spell Book-Spell Book
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Spell Book-Spell Book
 step << Mage
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Herbert Schattenstoß|r
     .zoneskip 1409,1
@@ -23612,7 +23612,7 @@ step
     .goto 1409,51.11,59.52
     .target +Lana Jordan
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Trapped Expedition-Expedition Member4
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Trapped Expedition-Expedition Member4
 step
     .zoneskip 1409,1
     #completewith next
@@ -23640,7 +23640,7 @@ step
     .zoneskip 1409,1
     #completewith next
     #label Crenna Earth-Daughter
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 55639,3 --Ride Crenna Earth-Daughter to escape (1)
     .target Crenna Erdentochter
 step
@@ -23653,7 +23653,7 @@ step
 step
     .zoneskip 1409,1
     #requires Crenna Earth-Daughter
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 55639,3 --Ride Crenna Earth-Daughter to escape (1)
     .timer 28,RP << Druid
     .target Crenna Erdentochter
@@ -23712,7 +23712,7 @@ step << Druid
     .accept 59350 >>Nehmt die Quest Die Gestalten eines Druiden an
     .target Crenna Erdentochter
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@DruidStone-DruidStone
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@DruidStone-DruidStone
 step << Druid
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Crenna Erdentochter|r
     .zoneskip 1409,1
@@ -23773,7 +23773,7 @@ step
     .skipgossipid 54297
     .target Herbert Schattenstoß
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@DarkmaulCitadelStart-DarkmaulCitadelEnd
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@DarkmaulCitadelStart-DarkmaulCitadelEnd
 step
     .zoneskip 1409,1
     #completewith next
@@ -23811,7 +23811,7 @@ step
     .goto 1409,40.3,32.7
     .target +Shuja Grimmaxt
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Wug's ward-Ogres
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Wug's ward-Ogres
 step
     .zoneskip 1409,1
     #completewith next
@@ -23873,7 +23873,7 @@ step
     .accept 55992 >>Nehmt die Quest Dungeon: Finsterbrecherzitadelle an
     .target Kriegsherr Mulgrin Donnerfuß
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Controlling their Stones-Darkmaul Citadel
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Controlling their Stones-Darkmaul Citadel
 step
     #arrowtext Sprecht mit |cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
@@ -23883,9 +23883,9 @@ step
     .accept 55991 >>Nehmt die Quest Das Ende vom Anfang an
     .target Thrall
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten@Kalecgos1-Kalecgos1
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten@Kalecgos1-Kalecgos1
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kalecgos|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kalecgos|r
     .goto 2022,81.23,28.06
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kalecgos|r.
     .turnin 55991 >>Gebt die Quest Das Ende vom Anfang ab
@@ -23901,7 +23901,7 @@ step
     .use 175208 << Mage/Priest/Warlock --Expeditionary Cloth Robe
     .use 175209 << Warrior/Paladin --Expeditionary Plate Chestpiece
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kalecgos|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kalecgos|r
     .goto 2022,81.23,28.06
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kalecgos|r.
     .turnin 87547 >>Gebt die Quest Was ist Eure Spezialität? ab
@@ -23928,7 +23928,7 @@ step
     .skipgossipid 55383
     .target Sil'nori Schattenkrone
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kalecgos|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kalecgos|r
     #label ExilesEnd
     .goto 2022,81.23,28.06
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kalecgos|r.
@@ -23943,12 +23943,12 @@ step
     .target Naleidea Flussglanz
 step
     .zoneskip 2022,1
-    .zone 2351 >>Teleportiert euch zu einer Nachbarschaft mit dem Hausfinder, nicht |T7252953:0|t[Zum Grundstück teleportieren], dann nehmt das |cRXP_PICK_Orgrimmar-Portal|r.
+    .zone 2351 >>Teleportiert zu einem Viertel mit dem Hausfinder, nicht |T7252953:0|t[Zum Grundstück teleportieren], sondern nehmt dann |cRXP_PICK_Orgrimmar-Portal|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>KLICKT HIER FÜR VIDEO
     .macro House Teleport, 975747 >>House Teleportieren
     .skyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Naleidea Flussglanz|r und |cRXP_FRIENDLY_Schuppenkommandant Glutdresch|r und |cRXP_FRIENDLY_Boss Magor|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Naleidea Flussglanz|r und |cRXP_FRIENDLY_Schuppenkommandant Glutdresch|r und |cRXP_FRIENDLY_Boss Magor|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Naleidea Rivergleam|r, |cRXP_FRIENDLY_Scalecommander Cindrethresh|r und |cRXP_FRIENDLY_Boss Magor|r.
     .accept 65452 >>Akzeptiert die Quest Forscher in Not
     .goto 2022,80.62,27.60
@@ -24044,7 +24044,7 @@ step
     .complete 69910,1 --1/1 Inquire after the missing dragons
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     #completewith TalkToSendraxInquire
     .goto 2022,76.58,33.66
     .gossipoption 55636 >>Sprecht mit |cRXP_FRIENDLY_Sendrax|r. --(Quest) Why aren't the dragons here to meet us?
@@ -24052,7 +24052,7 @@ step
     .target Sendrax
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Schuppenkommandant Glutdresch|r und |cRXP_FRIENDLY_Kriegsherrin Breka Grimmaxt|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Schuppenkommandant Glutdresch|r und |cRXP_FRIENDLY_Kriegsherrin Breka Grimmaxt|r
     #requires TalkToSendraxInquire
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Scalecommander Cindrethresh|r und |cRXP_FRIENDLY_Warlord Breka Grimmaxt|r.
     .turnin 65453 >>Gebt die Quest Urgeziefer ab
@@ -24060,14 +24060,14 @@ step
     .target +Scalecommander Cindrethresh
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Boss Magor|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Boss Magor|r
     .goto 2022,75.94,33.25
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Boss Magor|r.
     .turnin 65451 >>Gebt die Quest Übungsmaterialien ab
     .target Boss Magor
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Haephesta|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Haephesta|r
     .goto 2022,76.41,34.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Haephesta|r
     .accept 70148 >>Akzeptiert die Quest Ohne Zweck << Evoker
@@ -24076,11 +24076,11 @@ step
 step
     #arrowtext |cFFFCDC00Folgt dem Pfeil|r
     .goto 2022,76.58,33.66
-    >>|cRXP_WARN_Wartet auf das Ende des Rollenspiels|r.
+    >>|cRXP_WARN_Wartet auf das Rollenspiel|r.
     .complete 69910,1  --1/1 Inquire after the missing dragons
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.58,33.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sendrax|r.
     .turnin 69910 >>Gebt die Quest Wo ist Furorion? ab
@@ -24088,7 +24088,7 @@ step
     .target Sendrax
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Botschafter Fastrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Botschafter Fastrasz|r
     .goto 2022,76.33,35.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ambassador Fastrasz|r.
     .complete 69911,1 --1/1 Speak with Ambassador Fastrasz
@@ -24118,7 +24118,7 @@ step
     .complete 69911,4 --1/1 Brazier of Kinship relit
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.58,33.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sendrax|r.
     .turnin 69911 >>Gebt die Quest Entschuldigt das Chaos ab
@@ -24133,14 +24133,14 @@ step
     .timer 33,Rollenspiel-Dauer
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.22,34.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sendrax|r.
     .complete 69912,1 --1/1 Signal flare sent
     .skipgossipid 55637
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Furorion|r und |cRXP_FRIENDLY_Majordomus Selistra|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Furorion|r und |cRXP_FRIENDLY_Majordomus Selistra|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Wrathion|r und |cRXP_FRIENDLY_Majordomo Selistra|r.
     .turnin 69912 >>Gebt die Quest Mein erster echter Notfall! ab
     .goto 2022,76.18,34.50
@@ -24157,14 +24157,14 @@ step
     .skipgossipid 55872
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.26,34.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sendrax|r.
     .turnin 69914 >>Gebt die Quest Die Djaradin sind erwacht ab
 	.target Sendrax
     .noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.26,34.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sendrax|r. Gebt sofort die nächsten Quests ab.
     .accept 65760 >>Akzeptiert die Quest Zum Dienst melden
@@ -24172,7 +24172,7 @@ step
     .noskyriding
 step
     #arrowtext Folgt dem Pfeil
-    >>Folgt dem Pfeil.
+    >>Folgt dem Pfeil
     .goto 2022,75.28,36.20,20,0
     .goto 2022,73.20,35.96,20,0
     .goto 2022,72.29,36.65,20,0
@@ -24181,7 +24181,7 @@ step
     .target Sendrax
 	.noskyriding
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kommandant Lethanak|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kommandant Lethanak|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Commander Lethanak|r.
     .goto 2022,71.20,40.77
     .turnin 65760 >>Gebt die Quest Zum Dienst melden ab
@@ -24233,7 +24233,7 @@ step
     .mob Qalashi Djaradin
 	.noskyriding
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Kommandant Lethanak|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Kommandant Lethanak|r
     #requires WakingShoreInvaderDjaradin
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Commander Lethanak|r.
     .goto 2022,71.20,40.77
@@ -24289,7 +24289,7 @@ step
     .mob Drachenjäger Igordan
 	.noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Rechts|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Rechts|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Right|r.
     .goto 2022,65.09,29.35
     .complete 65992,3 --1/1 Right consulted
@@ -24404,7 +24404,7 @@ step
     .target Verletzter Drakonid
 	.noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Verwalterin Azkra|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Verwalterin Azkra|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Caretaker Azkra|r.
     .goto 2022,54.99,30.76
     .turnin 65996 >>Gebt die Quest Veteranen zur Hilfe ab
@@ -24419,7 +24419,7 @@ step
 	.target Sendrax
 	.noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sendrax|r.
     .goto 2022,55.18,24.95
     .complete 65997,1 --1/1 Sendrax found
@@ -24427,7 +24427,7 @@ step
     .skipgossipid 55225
 	.noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sendrax|r.
     .goto 2022,55.18,24.95
     .turnin 65997 >>Gebt die Quest Sendrax auf der Spur ab
@@ -24454,7 +24454,7 @@ step
     .mob Swelling Fire Elemental
 	.noskyriding
 step
-    #arrowtext Tötet |cRXP_ENEMY_Firava der Entzünder|r
+    #arrowtext Tötet\n|cRXP_ENEMY_Firava der Entzünder|r
     #completewith WakingShoreFutureoftheFlight
     >>Tötet |cRXP_ENEMY_Firava der Entzünder|r, wenn ihr sie seht (sie patrouilliert in der Gegend).
     .goto 2022,56.97,25.28,0,0
@@ -24541,7 +24541,7 @@ step
     .turnin 65998 >>Gebt die Quest Bibliothek von Alexstrasza ab
 	.noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     #label WakingShoreRedInToothAndClawLibraryofAlexstrasza
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sendrax|r neben euch.
     .goto 2022,56.24,22.14
@@ -24550,7 +24550,7 @@ step
     .accept 66001 >>Akzeptiert die Quest Eine letzte Hoffnung
 	.noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Sendrax|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sendrax|r.
     .goto 2022,56.24,22.06
     .skipgossip
@@ -24599,7 +24599,7 @@ step
     .complete 66114,1 --1/1 Ride with Majordomo Selistra to the Ruby Lifeshrine
 	.noskyriding
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Alexstraza the Leben-Binder|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Alexstraza die Lebensbinderin|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Alexstraza die Lebensbinderin|r.
     .goto 2022,62.34,73.02
     .skipgossip 187290,1
@@ -24615,7 +24615,7 @@ step
 	.target Alexstraza the Leben-Binder
 	.noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r.
     .goto 2022,59.92,69.98,40,0
     .goto 2022,58.37,67.12
@@ -24625,7 +24625,7 @@ step
 	.target Lord Andestrasz
 	.noskyriding
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Lord Andestrasz|r
     .goto 2022,57.66,66.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Lord Andestrasz|r.
     .turnin 68795 >>Gebt die Quest Drachenreiten ab
@@ -24636,7 +24636,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Insel der Sonnenwanderer
 #displayname Insel der Sonnenwanderer |cRXP_ENEMY_(Alternative)|r
@@ -24932,7 +24932,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ac) Blut Elf Immersangwald
 #displayname |cFF1EFF002|r - Immersangwald
@@ -25128,7 +25128,7 @@ step
     .turnin 9352 >>Gebt die Quest Darnassische Eindringlinge ab
     .target Leybewahrerin Velania
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Hathvelion Sonnenblick|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Hathvelion Sonnenblick|r
     .goto 94,30.26,58.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hathvelion Sungaze|r.
     .accept 8884 >>Akzeptiert die Quest Fischköpfe, Fischköpfe...
@@ -25395,7 +25395,7 @@ step
 --     .zone 85 >>|cRXP_WARN_Mount up|r Take the portal to Orgrimmar.
 step
     .zoneskip 110,1
-    .zone 2351 >>Teleportiert dich zu einer Nachbarschaft mit dem Hausfinder, nicht |T7252953:0|t[Zum Grundstück teleportieren], dann nehmt den |cRXP_PICK_Sturmwindportal|r.
+    .zone 2351 >>Teleportiert mit dem Häuserfinder zu einer Nachbarschaft, nicht |T7252953:0|t[Zum Grundstück teleportieren], dann benutzt das |cRXP_PICK_Portal nach Sturmwind|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>HIER KLICKEN FÜR VIDEO
     .macro House Teleport, 975747 >>House Teleportieren
 
@@ -25404,7 +25404,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Das Tal der Prüfungen1  << !Troll --Orc
 #name ab) Das Tal der Prüfungen2  << Troll
@@ -25723,7 +25723,7 @@ step
     >>Beute [|cRXP_LOOT_Thazz'ril's Hacken|r]. auf dem Boden
     .complete 25135,1 --1/1 Thazz'ril's Pick
 step
-    #arrowtext |cFFFCDC00BETRETET die Höhle|r
+    #arrowtext |cFFFCDC00Betretet die Höhle|r
     #completewith ThazzrilsPickA
     .goto 1,45.37,56.22,15 >>Betretet die Höhle
 step
@@ -25798,7 +25798,7 @@ step << Troll
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ac) Die Echoinseln1 << Troll
 #name ac) Die Echoinseln2 << !Troll --Orc
@@ -26589,7 +26589,7 @@ step << Orc
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Camp Narache
 #displayname Camp Narache |cRXP_ENEMY_(Alternative)|r
@@ -26829,7 +26829,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ac) Tauren Camp Mulgore
 #displayname |cFF1EFF002|r - Mulgore
@@ -27351,7 +27351,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Todesend
 #displayname Todesend |cRXP_ENEMY_(Alternative)|r
@@ -27538,7 +27538,7 @@ step
     .accept 24961 >>Akzeptiert die Quest Die Wahrheit des Grabes
     .target Novizin Elreth
 step
-    #arrowtext Betretet das Haus
+    #arrowtext BETRETET DAS HAUS
     .goto 465,52.38,56.41,5,0
     .goto 465,54.36,56.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tGeht ins Haus und sprecht mit |cRXP_FRIENDLY_Lilian Voss|r.
@@ -27665,7 +27665,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ac) Untot Tirisfal
 #displayname |cFF1EFF002|r - Tirisfal
@@ -28131,7 +28131,7 @@ step
     .accept 25030 >>Akzeptiert die Quest Die Spuk-Mühle
     .mob Hauptmann Dargol
 step
-    #arrowtext Betretet die Krypta
+    #arrowtext Betretet die Gruft
     #completewith TheHauntedMillsA
     .goto 18,52.26,26.89,10,0
     .goto 18,52.25,26.32,8 >>|cRXP_WARN_Folgt dem Pfeil in die Gruft|r.
@@ -28151,7 +28151,7 @@ step
     .mob Klagende Vorfahrin
     .mob Faulender Vorfahr
 step
-    #arrowtext Verlasst die Krypta
+    #arrowtext Verlasst die Gruft
     #completewith TheFamilyCryptA
     .goto 18,52.26,26.89,10 >>|cRXP_WARN_Verlasst die Krypta.|r
 step
@@ -28234,7 +28234,7 @@ step
     .turnin 24982 >>Gebt die Quest Die neuen Verlassenen ab
     .target Magistrat Sevren
 step
-    #arrowtext Betretet die Taverne
+    #arrowtext BETRETET die Taverne
     #completewith SpeakWithSevrenA
     .goto 18,60.82,51.87,10 >>|cRXP_WARN_Folgt den Pfeil in die Taverne.|r
 step
@@ -28248,7 +28248,7 @@ step
     .turnin 24982 >>Gebt die Quest Die neuen Verlassenen ab
     .target Magistrat Sevren
 step
-    #arrowtext Klickt\n|cRXP_PICK_Portal nach Orgrimmar|r
+    #arrowtext Klickt |cRXP_PICK_Portal nach Orgrimmar|r
     .goto 18,60.74,58.67
     .zone 85 >>Klickt |cRXP_PICK_Portal nach Orgrimmar|r.
 ]])
@@ -28256,7 +28256,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name ab) Goblin-Einführung
 #displayname Kezan & Die Verlorenen Inseln |cRXP_ENEMY_(Alternative)|r
@@ -28653,7 +28653,7 @@ step
     .accept 14116 >>Akzeptiert die Quest Der ungeladene Gast
     .target Sassy Hartzang
 step
-    #arrowtext Geht die Treppen hoch
+    #arrowtext Geht die Treppe hinauf
     #completewith next
     .goto 194,56.41,75.33,5,0
     .goto 194,55.99,75.65,4,0
@@ -28744,7 +28744,7 @@ step
     .goto 194,13.1,35.2
     .complete 14123,2 --1/1 The Goblin Lisa
 step
-    #arrowtext Geht die Treppen hoch
+    #arrowtext Geht die Treppe hinauf
     #completewith next
     .goto 194,17.66,44.49,8,0
     .goto 194,17.66,45.92,8,0
@@ -28797,7 +28797,7 @@ step
     .accept 14125 >>Akzeptiert die Quest Versicherungsbetrug
     .target Sassy Hartzang
 step
-    #arrowtext Betretet das Haus
+    #arrowtext BETRETET DAS HAUS
     >>|TInterface/cursor/crosshair/interact.blp:20|tBetretet das Haus und |TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Defective Generator|r.
     .goto 194,56.07,76.63
     .complete 14125,1 --1/1 Overload the Defective Generator
@@ -28807,7 +28807,7 @@ step
     .goto 194,56.05,74.67
     .complete 14125,2 --1/1 Activate the Leaky Stove
 step
-    #arrowtext Geht die Treppen hoch
+    #arrowtext Geht die Treppe hinauf
     >>|TInterface/cursor/crosshair/interact.blp:20|tGeht die Treppe hinauf und |TInterface/cursor/crosshair/interact.blp:20|tKlickt auf |cRXP_PICK_Flammable Bed|r.
     .goto 194,55.98,77.11,5,0
     .goto 194,56.64,76.33,5,0
@@ -29925,7 +29925,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Kezan & Die Verlorenen Inseln: Überspringen
 #next ba) DF Allianz Intro Mitternacht (A) << Alliance
 #next b1) BfA Intro << Horde
@@ -29939,7 +29939,7 @@ RXPGuides.RegisterGuide([[
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Hochbergtauren
 #displayname |cFF1EFF001|r - Hochbergtauren
@@ -29948,7 +29948,7 @@ RXPGuides.RegisterGuide([[
 << Horde HighmountainTauren !DK
 
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Mayla Hochberg|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Mayla Hochberg|r
     .goto 652,54.85,63.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mayla Der Hochberg|r.
     .accept 49773 >>Akzeptiert die Quest Für die Horde
@@ -29960,7 +29960,7 @@ step
     .turnin 49773 >>Gebt die Quest Für die Horde ab
     .target Ambassador Finsterer Streiter
 step
-    #arrowtext Nehmt das Portal nach Orgrimmar
+    #arrowtext Benutzt das Portal nach Orgrimmar
     #completewith For the Horde
     .goto 652,46.02,63.78
     .zone 85 >>Benutzt das Portal zu Orgrimmar
@@ -29992,7 +29992,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Nachtgeborenen-Einführung
 #displayname |cFF1EFF001|r - Die Nachtfestung
@@ -30001,7 +30001,7 @@ RXPGuides.RegisterGuide([[
 << Horde Nightborne !DK
 
 step
-    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erste Arkanistin Thalyssra|r
+    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erste Arkanistin Thalyssra|r
     .goto 680,59.34,85.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_First Arcanist Thalyssra|r.
     .accept 49933 >>Akzeptiert die Quest Für die Horde
@@ -30013,7 +30013,7 @@ step
     .turnin 49933 >>Gebt die Quest Für die Horde ab
     .target Ambassador Finsterer Streiter
 step
-    #arrowtext Nehmt das Portal nach Orgrimmar
+    #arrowtext Benutzt das Portal nach Orgrimmar
     #completewith For the Horde
     .goto 680,58.18,87.32
     .zone 85 >>Benutzt das Portal zu Orgrimmar
@@ -30045,7 +30045,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Zandalaritrolle-Einführung
 #displayname |cFF1EFF001|r - Dazar'alor
@@ -30054,7 +30054,7 @@ RXPGuides.RegisterGuide([[
 << Horde ZandalariTroll !DK
 
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Königin Talanji|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Königin Talanji|r
     .goto 1165,49.93,46.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Queen Talanji|r.
     .accept 55137 >>Akzeptiert die Quest Für die Horde
@@ -30066,7 +30066,7 @@ step
     .turnin 55137 >>Gebt die Quest Für die Horde ab
     .target Ambassador Finsterer Streiter
 step
-    #arrowtext Nehmt das Portal nach Orgrimmar
+    #arrowtext Benutzt das Portal nach Orgrimmar
     #completewith For the Horde
     .goto 1165,49.94,43.85
     .zone 85 >>Benutzt das Portal zu Orgrimmar
@@ -30098,7 +30098,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Mag'har-Orc-Einführung
 #displayname |cFF1EFF001|r - Orgrimmar
@@ -30107,7 +30107,7 @@ RXPGuides.RegisterGuide([[
 << Horde MagharOrc !DK
 
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Oberanführerin Geya'rah|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Oberanführerin Geya'rah|r
     .goto 85,70.6,44.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Overlord Geya'rah|r.
     .accept 51485 >>Akzeptiert die Quest Für die Horde
@@ -30140,7 +30140,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 2
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #subgroup |cFFFCDC00(1-90)|r Standard
 #name a) Vulpera-Einführung
 #displayname |cFF1EFF001|r - Orgrimmar
@@ -30182,7 +30182,7 @@ step
 RXPGuides.RegisterGuide([[
 #retail
 #version 1
-#group RestedXP Geschwindigkeit Leveling
+#group RestedXP Speed Leveling
 #name a) Horde Intro
 #internal
 
@@ -30408,7 +30408,7 @@ step
     .mob Einfallende Teufelswache
     .mob Grinsender Schattenpirscher
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Etrigg|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Etrigg|r
     .isOnQuest 40518 --The Battle for Broken Shore
     .isNotOnQuest 44184 --In the Blink of an Eye
     #label guldanscenarioend
@@ -30417,7 +30417,7 @@ step
     .turnin 40518 >>Gebt die Quest Die Schlacht um die Verheerte Küste ab
     .target Etrigg
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Etrigg|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Etrigg|r
     .isQuestTurnedIn 40518 --The Battle for Broken Shore
     .isNotOnQuest 44184 --In the Blink of an Eye
     .goto 1,57.16,10.51
@@ -30569,14 +30569,14 @@ step
     .complete 44663,2 --1/1 Dalaran's Teleportation Witnessed
     .target Erzmagier Khadgar
 step
-    #arrowtext Betretet die Mitte von Dalaran
+    #arrowtext Betretet das Zentrum von Dalaran
     .isOnQuest 44663 --In the Blink of an Eye
     .isNotOnQuest 44184 --In the Blink of an Eye
     #completewith Witnessed
     .goto 41,52.92,51.9,10,0
     .goto 41,49.58,47.83,30 >>Betretet das Zentrum von Dalaran
 step
-    #arrowtext Sprecht mit\n|cRXP_FRIENDLY_Erzmagier Khadgar|r
+    #arrowtext Sprecht mit |cRXP_FRIENDLY_Erzmagier Khadgar|r
     .isOnQuest 44663 --In the Blink of an Eye
     .isNotOnQuest 44184 --In the Blink of an Eye
     #requires Witnessed
@@ -30602,7 +30602,7 @@ step
     .turnin 44184 >>Gebt die Quest In einem flüchtigen Augenblick ab
     .target Kontaktaufnahme Auldbridge
 step
-    #arrowtext Nehmt das Portal nach Orgrimmar
+    #arrowtext Benutzt das Portal nach Orgrimmar
     .zoneskip 627,1
     .goto 627,55.24,24.01
     .zone 85 >>Benutzt das Portal zu Orgrimmar
@@ -30648,7 +30648,7 @@ RXPGuides.RegisterGuide([[
 << DK !Pandaren !KulTiran !DarkIronDwarf !LightforgedDraenei !Mechagnome !VoidElf !HighmountainTauren !ZandalariTroll !Nightborne !Vulpera !MagharOrc
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) DK Intro
+    #include RestedXP Speed Leveling\a) DK Intro
 ]])
 --Allied Race/Pandaren: The Frozen Throne
 RXPGuides.RegisterGuide([[
@@ -30664,7 +30664,7 @@ RXPGuides.RegisterGuide([[
 << DK Pandaren/DarkIronDwarf DK/KulTiran DK/LightforgedDraenei DK/Mechagnome DK/VoidElf DK/HighmountainTauren DK/Nightborne DK/ZandalariTroll DK/MagharOrc DK/Vulpera DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Neu DK Intro
+    #include RestedXP Speed Leveling\a) Neu DK Intro
 ]])
 --Demon Hunter: Mardum
 RXPGuides.RegisterGuide([[
@@ -30680,7 +30680,7 @@ RXPGuides.RegisterGuide([[
 << DemonHunter !VoidElf
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) DH Intro
+    #include RestedXP Speed Leveling\a) DH Intro
 ]])
 --Dracthyr: The Forbidden Reach
 RXPGuides.RegisterGuide([[
@@ -30696,7 +30696,7 @@ RXPGuides.RegisterGuide([[
 << Dracthyr
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Dracthyr-Einführung
+    #include RestedXP Speed Leveling\a) Dracthyr-Einführung
 ]])
 --Pandaren: The Wandering Isle
 RXPGuides.RegisterGuide([[
@@ -30712,7 +30712,7 @@ RXPGuides.RegisterGuide([[
 << Pandaren !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Pandaren-Einführung
+    #include RestedXP Speed Leveling\a) Pandaren-Einführung
 ]])
 --Haranir: Harandar
 RXPGuides.RegisterGuide([[
@@ -30728,7 +30728,7 @@ RXPGuides.RegisterGuide([[
 << Harronir
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Haranir-Einführung
+    #include RestedXP Speed Leveling\a) Haranir-Einführung
 ]])
 --Earthen: Hall of Awakening
 RXPGuides.RegisterGuide([[
@@ -30744,7 +30744,7 @@ RXPGuides.RegisterGuide([[
 << EarthenDwarf
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Irdene-Zwergen-Einführung
+    #include RestedXP Speed Leveling\a) Irdene-Zwergen-Einführung
 ]])
 --Arathi Highlands Returning Player
 RXPGuides.RegisterGuide([[
@@ -30758,7 +30758,7 @@ RXPGuides.RegisterGuide([[
 #internal
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Arathihochland Zurückkehrender Spielercharakter
+    #include RestedXP Speed Leveling\a) Arathihochland Zurückkehrender Spielercharakter
 ]])
 
 -- =================================
@@ -30778,7 +30778,7 @@ RXPGuides.RegisterGuide([[
 << Alliance !Harronir !Dracthyr !DemonHunter !DK !KulTiran !EarthenDwarf !DarkIronDwarf !LightforgedDraenei !Mechagnome !VoidElf !NightBorne !HighmountainTauren !Vulpera !MagharOrc !ZandalariTroll
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten
 ]])
 --Draenei: Ammen Vale
 RXPGuides.RegisterGuide([[
@@ -30794,7 +30794,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Am'mental
+    #include RestedXP Speed Leveling\ab) Am'mental
 ]])
 --Draenei: Azuremyst Isle
 RXPGuides.RegisterGuide([[
@@ -30810,7 +30810,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ac) Draenei Azurmythosinsel
+    #include RestedXP Speed Leveling\ac) Draenei Azurmythosinsel
 ]])
 --Dwarf: Coldridge Valley
 RXPGuides.RegisterGuide([[
@@ -30826,7 +30826,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Dwarf Das Eisklammtal
+    #include RestedXP Speed Leveling\ab) Dwarf Das Eisklammtal
 ]])
 --Gnome: New Tinkertown
 RXPGuides.RegisterGuide([[
@@ -30842,7 +30842,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Neu-Tüftlerstadt
+    #include RestedXP Speed Leveling\ab) Neu-Tüftlerstadt
 ]])
 --Dwarf & Gnome: Dun Morogh
 RXPGuides.RegisterGuide([[
@@ -30858,7 +30858,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ac) Zwerg & Gnom Dun Morogh
+    #include RestedXP Speed Leveling\ac) Zwerg & Gnom Dun Morogh
 ]])
 --Human: Northshire Valley
 RXPGuides.RegisterGuide([[
@@ -30874,7 +30874,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Nordhaintal
+    #include RestedXP Speed Leveling\ab) Nordhaintal
 ]])
 --Human: Elwynn Forest
 RXPGuides.RegisterGuide([[
@@ -30890,7 +30890,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ac) Wald von Elwynn 1
+    #include RestedXP Speed Leveling\ac) Wald von Elwynn 1
 ]])
 --Night Elf: Shadowglen
 RXPGuides.RegisterGuide([[
@@ -30906,7 +30906,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Laubschattental
+    #include RestedXP Speed Leveling\ab) Laubschattental
 ]])
 --Night Elf: Teldrassil
 RXPGuides.RegisterGuide([[
@@ -30922,7 +30922,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ac) Nacht Elf Teldrassil
+    #include RestedXP Speed Leveling\ac) Nacht Elf Teldrassil
 ]])
 --Worgen: Gilneas
 RXPGuides.RegisterGuide([[
@@ -30937,7 +30937,7 @@ RXPGuides.RegisterGuide([[
 << Alliance Worgen !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Worgen-Einführung
+    #include RestedXP Speed Leveling\ab) Worgen-Einführung
 ]])
 --DarkIronDwarf: Shadowforge City
 RXPGuides.RegisterGuide([[
@@ -30952,7 +30952,7 @@ RXPGuides.RegisterGuide([[
 << Alliance DarkIronDwarf !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Dunkeleisenzwerge-Einführung
+    #include RestedXP Speed Leveling\a) Dunkeleisenzwerge-Einführung
 ]])
 --KulTiran: Boralus
 RXPGuides.RegisterGuide([[
@@ -30967,7 +30967,7 @@ RXPGuides.RegisterGuide([[
 << Alliance KulTiran !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Kul-Tiraner-Einführung
+    #include RestedXP Speed Leveling\a) Kul-Tiraner-Einführung
 ]])
 --LightforgedDraenei: The Vindicaar
 RXPGuides.RegisterGuide([[
@@ -30982,7 +30982,7 @@ RXPGuides.RegisterGuide([[
 << Alliance LightforgedDraenei !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Lichtgeschmiedete-Draenei-Einführung
+    #include RestedXP Speed Leveling\a) Lichtgeschmiedete-Draenei-Einführung
 ]])
 --Mechagnome: Mechagon City
 RXPGuides.RegisterGuide([[
@@ -30997,7 +30997,7 @@ RXPGuides.RegisterGuide([[
 << Alliance Mechagnome !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Mechagnome-Einführung
+    #include RestedXP Speed Leveling\a) Mechagnome-Einführung
 ]])
 --VoidElf: Telogrus Rift
 RXPGuides.RegisterGuide([[
@@ -31012,7 +31012,7 @@ RXPGuides.RegisterGuide([[
 << Alliance VoidElf !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Leerenelfen-Einführung
+    #include RestedXP Speed Leveling\a) Leerenelfen-Einführung
 ]])
 
 -- ====================================
@@ -31033,7 +31033,7 @@ RXPGuides.RegisterGuide([[
 << Horde !Harronir !Dracthyr !DemonHunter !DK !Nightborne !HighmountainTauren !Vulpera !MagharOrc !ZandalariTroll
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Die Insel des Verbannten Horde
+    #include RestedXP Speed Leveling\a) Die Insel des Verbannten Horde
 ]])
 --Blood Elf: Sunstrider Isle
 RXPGuides.RegisterGuide([[
@@ -31049,7 +31049,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Insel der Sonnenwanderer
+    #include RestedXP Speed Leveling\ab) Insel der Sonnenwanderer
 ]])
 --Blood Elf: Eversong Woods(xp tag)
 RXPGuides.RegisterGuide([[
@@ -31065,7 +31065,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ac) Blut Elf Immersangwald
+    #include RestedXP Speed Leveling\ac) Blut Elf Immersangwald
 ]])
 --Orc: Valley of Trials
 RXPGuides.RegisterGuide([[
@@ -31123,7 +31123,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Camp Narache
+    #include RestedXP Speed Leveling\ab) Camp Narache
 ]])
 --Tauren: Camp Mulgore
 RXPGuides.RegisterGuide([[
@@ -31139,7 +31139,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ac) Tauren Camp Mulgore
+    #include RestedXP Speed Leveling\ac) Tauren Camp Mulgore
 ]])
 --Undead: Deathknell
 RXPGuides.RegisterGuide([[
@@ -31156,7 +31156,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Todesend
+    #include RestedXP Speed Leveling\ab) Todesend
 ]])
 --Undead: Tirisfal Glades
 RXPGuides.RegisterGuide([[
@@ -31172,7 +31172,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ac) Untot Tirisfal
+    #include RestedXP Speed Leveling\ac) Untot Tirisfal
 ]])
 --Goblin: Kezan & The Lost Isles
 RXPGuides.RegisterGuide([[
@@ -31187,7 +31187,7 @@ RXPGuides.RegisterGuide([[
 << Horde Goblin !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\ab) Goblin-Einführung
+    #include RestedXP Speed Leveling\ab) Goblin-Einführung
 ]])
 --HighmountainTauren: Highmountain
 RXPGuides.RegisterGuide([[
@@ -31202,7 +31202,7 @@ RXPGuides.RegisterGuide([[
 << Horde HighmountainTauren !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Hochbergtauren
+    #include RestedXP Speed Leveling\a) Hochbergtauren
 ]])
 --Nightborne: The Nighthold
 RXPGuides.RegisterGuide([[
@@ -31217,7 +31217,7 @@ RXPGuides.RegisterGuide([[
 << Horde Nightborne !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Nachtgeborenen-Einführung
+    #include RestedXP Speed Leveling\a) Nachtgeborenen-Einführung
 ]])
 --ZandalariTroll: Dazar'alor
 RXPGuides.RegisterGuide([[
@@ -31232,7 +31232,7 @@ RXPGuides.RegisterGuide([[
 << Horde ZandalariTroll !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Zandalaritrolle-Einführung
+    #include RestedXP Speed Leveling\a) Zandalaritrolle-Einführung
 ]])
 --MagharOrc: Orgrimmar
 RXPGuides.RegisterGuide([[
@@ -31247,7 +31247,7 @@ RXPGuides.RegisterGuide([[
 << Horde MagharOrc !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Mag'har-Orc-Einführung
+    #include RestedXP Speed Leveling\a) Mag'har-Orc-Einführung
 ]])
 --Vulpera: Orgrimmar
 RXPGuides.RegisterGuide([[
@@ -31262,7 +31262,7 @@ RXPGuides.RegisterGuide([[
 << Horde Vulpera !DK
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Vulpera-Einführung
+    #include RestedXP Speed Leveling\a) Vulpera-Einführung
 ]])
 --Legion Intro
 RXPGuides.RegisterGuide([[
@@ -31273,5 +31273,5 @@ RXPGuides.RegisterGuide([[
 #internal
 
 step
-    #include RestedXP Geschwindigkeit Leveling\a) Horde Intro
+    #include RestedXP Speed Leveling\a) Horde Intro
 ]])
