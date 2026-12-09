@@ -9,7 +9,7 @@ RXPGuides.RegisterGuide([[
 #name 12-14级 黑海岸
 #displayname 10-14 黑海岸 << Dwarf Hunter
 #displayname 11-14级 黑海岸 << !Human !Mage
-#displayname 12-14级 黑海岸 << Gnome Mage
+#displayname 12-14 黑海岸 << Gnome Mage
 #subgroup RestedXP 联盟 1-20 级
 #defaultfor Human/NightElf/Dwarf/Gnome !Warlock
 #next 14-20秘血岛
@@ -268,7 +268,7 @@ step
 --XXREQ Placeholder invis step until multiple requires per step
 step
 #optional
-    .xp 10+6760 >> Grind to 6760+/7600xp (NOT TRANSLATED IN :zhCN YET)
+    .xp 10+6760 >> 刷怪达到 6760+/7600点经验
 step
     #label Auber1
     #completewith next
@@ -566,8 +566,8 @@ step << Druid
 step
     #label HSAuber
     .hs >> 炉石回到奥伯丁
-    >>|cRXP_BUY_按需购买食物/水|r << !Warrior !Rogue
-	>>|cRXP_BUY_如有需要，购买食物|r << Warrior/Rogue
+    >>|cRXP_BUY_如有需要，购买食物/水|r << !Warrior !Rogue
+	>>|cRXP_BUY_需要的话就买点食物|r << Warrior/Rogue
     .cooldown item,6948,>2,1
     .bindlocation 442,1
     .subzoneskip 442
@@ -653,7 +653,7 @@ step << !Dwarf/!Hunter
 step << !Dwarf/!Hunter
     .goto 1439,47.314,48.676
     >>点击 |cRXP_PICK_神秘的红色水晶|r
-    >>|cRXP_WARN_Be careful of the two groups of |cRXP_ENEMY_Raging Moonkins|r west of the |cRXP_PICK_Mysterious Red Crystal|r when you click it as they can aggro together|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_当你点击|cRXP_ENEMY_神秘的红色水晶|r时，小心其西侧的两组|cRXP_PICK_狂暴的月夜枭兽|r，它们可能会一起仇恨你|r
     .turnin 4812 >> 交任务 清洗水晶
     .accept 4813 >> 接受任务 水晶中的碎骨
 step
@@ -984,7 +984,7 @@ step << !Draenei
 step
     .goto Bloodmyst Isle,63.5,88.8
 	.zone Bloodmyst Isle >> 向北前往秘血岛
-    >>|cRXP_WARN_As you quest through Bloodmyst Isle, remember to keep 10|r |T132889:0|t[Linen Cloth] |cRXP_WARN_as you will need it for a class quest around level 24|r (NOT TRANSLATED IN :zhCN YET) << Paladin !Draenei
+    >>|cRXP_WARN_当你在秘血岛做任务时，记得保留10个 |r |T132889:0|t[亚麻布] |cRXP_WARN_，因为你会在大约 24 级的职业任务中需要它|r << Paladin !Draenei
 step
     .goto Bloodmyst Isle,62.998,87.541
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯希尔|r 对话
@@ -1829,7 +1829,7 @@ step << Draenei
     .goto Bloodmyst Isle,52.684,53.214
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_主教埃德门图斯|r 对话
     .turnin 9753 >> 交任务 我们所知道的……
-    .accept 9756 >> Accept What We Don't Know... (NOT TRANSLATED IN :zhCN YET)
+    .accept 9756 >> 接受任务 我们不知道的……
     .target 主教埃德门图斯
 step << Draenei
     .goto Bloodmyst Isle,54.312,54.215
@@ -1888,7 +1888,7 @@ step
     .goto Bloodmyst Isle,42.27,44.12,80,0
 	.line Bloodmyst Isle,43.1,43.7,36.5,47.2,33.5,47.1,29.9,51.8,27.7,51.8,25.1,54.1,22.0,54.3
     .use 24278 >>|cRXP_WARN_对 |r残忍的玛提斯|cRXP_WARN_ 使用|r |T134536:0|t[信号枪]|cRXP_ENEMY_|r
-    >>|cRXP_WARN_This will summon a |cRXP_FRIENDLY_Tracker of the Hand|r which will capture him once his health reaches 50%. Try not to get aggro as |cRXP_ENEMY_Matis the Cruel|r hits very hard|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_这会召唤一名 |cRXP_FRIENDLY_阿古斯之手的追踪者|r 当他的生命值降至 50% 时会将其捕获。尽量不要获得仇恨因为 |cRXP_ENEMY_残忍的玛提斯|r 的攻击非常凶猛|r
     >>|cRXP_ENEMY_残忍的玛提斯|r |cRXP_WARN_在道路上巡逻很大一段区域。他的巡逻路线已在你的地图上标记|r
     .complete 9711,1 --Capture Matis the Cruel
 	.unitscan 残忍的玛提斯
@@ -2018,7 +2018,7 @@ step
 step
 	#completewith next
 	>>击杀 |cRXP_ENEMY_被蛛网缠住的生物|r
-    >>|cRXP_WARN_Attack the |cRXP_ENEMY_Webbed Creatures|r from range if possible incase a hostile mob pops out, it won't aggro you|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_尽量远程攻击 |cRXP_ENEMY_被网住的生物|r，以防有敌对怪物出现，它不会主动攻击你|r
     .complete 9670,1 --Expedition Researcher Freed (5)
     .mob 被网住的生物
 step
@@ -2037,7 +2037,7 @@ step
     .goto Bloodmyst Isle,17.2,28.4,40,0
     .goto Bloodmyst Isle,18.2,38.0
 	>>击杀 |cRXP_ENEMY_被蛛网缠住的生物|r
-    >>|cRXP_WARN_Attack the |cRXP_ENEMY_Webbed Creatures|r from range if possible incase a hostile mob pops out, it won't aggro you|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_尽量远程攻击 |cRXP_ENEMY_被网住的生物|r，以防有敌对怪物出现，它不会主动攻击你|r
     .complete 9670,1 --Expedition Researcher Freed (5)
     .mob 被网住的生物
 step
@@ -2095,11 +2095,11 @@ step << Druid
     .goto Moonglade,53.1,48.4,60,0
     .goto Moonglade,54.2,55.6,60,0
     .goto Moonglade,60.5,58.5,60,0
-    >>Open a |cRXP_PICK_Bauble Container|r in the lake. Loot it for the |T134125:0|t[|cRXP_LOOT_Shrine Bauble|r] (NOT TRANSLATED IN :zhCN YET)
+    >>打开湖中的一个 |cRXP_PICK_神殿灵珠容器|r。拾取其中的战利品 |T134125:0|t[|cRXP_LOOT_神殿灵珠|r]
     .collect 15877,1,29,1 -- Shrine Bauble (1)
 step << Druid
     .goto Moonglade,36.026,41.374
-    >>|cRXP_WARN_Use the|r |T134125:0|t[|cRXP_LOOT_Shrine Bauble|r] |cRXP_WARN_at the Shrine of Remulos tree|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_在雷姆洛斯神殿的树那里|r |cRXP_LOOT_使用|r |T134125:0|t[|cRXP_WARN_神殿灵珠|r]
     .complete 29,1 --Complete the Trial of the Lake.
     .use 15877
 step << Druid
@@ -2409,7 +2409,7 @@ step << Priest
 step
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_女猎手凯拉·夜弓|r 对话
-    >>|cRXP_FRIENDLY_Huntress Kella Nightbow|r |cRXP_WARN_is located outside the back entrance of The Exodar|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_FRIENDLY_女猎手凯拉·夜弓|r |cRXP_WARN_位于埃索达后方入口外|r
     .turnin 9632 >> 交任务 新的盟友
     .accept 9633 >> 接受任务 前往奥伯丁
     .target 女猎手凯拉·夜弓
@@ -2573,7 +2573,7 @@ step << Paladin/Warrior
     .vendor 1441 >>|cRXP_BUY_向他购买|r |T135329:0|t[刽子手之剑] |cRXP_BUY_（如果有货且你买得起）|r
     >>|cRXP_WARN_或者你也可以稍后去拍卖行看看是否有更好或更便宜的替代品|r
     .collect 4818,1 --Collect Executioner's Sword (1)
-    .target 布拉克·唐纳德
+    .target Brak Durnad
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
 step << Paladin/Warrior
 .dungeon DM
@@ -2583,7 +2583,7 @@ step << Paladin/Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_布拉克·唐纳德|r 对话，NPC在里面
     .vendor 1441 >>|cRXP_BUY_向他购买|r |T135329:0|t[刽子手之剑] |cRXP_BUY_（如果有货且你买得起）|r
     .collect 4818,1 --Collect Executioner's Sword (1)
-    .target 布拉克·唐纳德
+    .target Brak Durnad
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
 step << Paladin/Warrior
 .dungeon DM
@@ -2598,7 +2598,7 @@ step << !NightElf !Draenei
     #optional
     #completewith next
     .goto Wetlands,9.490,59.694
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
     .fly Ironforge >> 飞往铁炉堡
     .target 谢尔雷·布隆迪尔
     .zoneskip Elwynn Forest
@@ -2643,7 +2643,7 @@ step << Warlock
 step << NightElf/Draenei
 .dungeon DM
     .goto Wetlands,9.490,59.694
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
     .fp Menethil Harbor >> 获取米奈希尔港的飞行路径
     .target 谢尔雷·布隆迪尔
 step << NightElf/Draenei
@@ -2728,7 +2728,7 @@ step << NightElf/Draenei
 .dungeon DM
     #optional
     .goto Ironforge,55.491,47.751
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .fp Ironforge >> 获取铁炉堡的飞行路径
     .target 格莱斯·瑟登
     .zoneskip Wetlands
@@ -3043,10 +3043,10 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_"剃刀"雷吉克|r 和 |cRXP_FRIENDLY_马迪亚斯·肖尔|r 对话
     .accept 2281 >> 接受任务 赤脊山的联络员
     .goto StormwindClassic,75.76,60.35
-    .target “剃刀”雷吉克
+    .target +Renzik "The Shiv"
     .accept 2360 >> 接受任务 马迪亚斯和迪菲亚盗贼
     .goto StormwindClassic,75.78,59.84
-    .target 马迪亚斯·肖尔大师
+    .target +Master Mathias Shaw
 step << Human Rogue
 .dungeon DM
     .isOnQuest 2281,2360
@@ -3084,7 +3084,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
     .turnin 2281 >> 交任务 赤脊山的联络员
     .accept 2282 >> 接受任务 奥瑟尔伐木场
-    .target 卢修斯
+    .target Lucius
 step << Rogue
 .dungeon DM
     .isOnQuest 65
@@ -3112,7 +3112,7 @@ step << Rogue
 step << Rogue
 .dungeon DM
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
-	.target 卢修斯
+	.target Lucius
     .goto Redridge Mountains,28.07,52.02
     .turnin 2282 >> 交任务 奥瑟尔伐木场
 step << Rogue
@@ -3128,7 +3128,7 @@ step << Rogue
     >>这个任务是必须完成的，关系到你的|cRXP_WARN_ |T132290:0|t[毒药]|r
     .turnin 2360 >> 交任务 马迪亚斯和迪菲亚盗贼
     .accept 2359 >> 接受任务 克拉文之塔
-    .target 密探吉尔妮
+    .target Agent Kearnen
 step << Rogue
 .dungeon DM
     #label TowerKey
@@ -3145,7 +3145,7 @@ step << Rogue
     >>|cRXP_WARN_小心，他伤害很高。如果你的|r |T132320:0|t[潜行] |cRXP_WARN_被打破，立刻使用|r |T132307:0|t[疾跑] |cRXP_WARN_并逃离|r
     .complete 2359,2 --Collect Defias Tower Key (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> 点击此处查看视频指南
-    .mob 丑陋的迪菲亚懒汉
+    .mob Malformed Defias Drone
 step << Rogue
 .dungeon DM
     #optional
@@ -3165,8 +3165,8 @@ step << Rogue
     >>|cRXP_WARN_注意，如果你需要跑出塔楼，|cRXP_ENEMY_丑陋的迪菲亚懒汉|r 和 |cRXP_ENEMY_迪菲亚苦工|r 可能会在塔楼入口处|r
     .complete 2359,1 --Collect Klaven Mortwake's Journal (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> 点击此处查看视频指南
-    .mob 迪菲亚巡塔员
-    .mob 迪菲亚哨兵
+    .mob Defias Tower Patroller
+    .mob Defias Tower Sentry
 step << !Dwarf Rogue
 .dungeon DM
     #sticky
@@ -3266,7 +3266,7 @@ step << Rogue
     .collect 3371,20 --Empty Vial (20)
     .collect 2928,20 -Dust of Decay (20)
     .collect 5140,20 --Flash Powder (20)
-    .target 贾斯伯·菲尔
+    .target Jasper Fel
 step << Rogue
 .dungeon DM
     >>打开你的法术书，在通用选项卡中找到 |T136242:0|t[|cRXP_FRIENDLY_毒药|r] 技能。打开它并制作20份速效毒药。|cRXP_WARN_记得在战斗中始终将毒药涂在你的两把武器上|r
@@ -3295,7 +3295,7 @@ step
     .use 2874 >>|cRXP_WARN_使用 |T133471:0|t[|cRXP_LOOT_未寄出的信|r] 来开始任务|r
     .accept 373 >> 接受任务 未寄出的信
     .turnin 373 >> 交任务 未寄出的信
-    .accept 389 >> 接受任务 巴基尔·斯瑞德
+    .accept 389 >> 接受任务巴基尔·斯瑞德
     .target 巴隆斯·阿历克斯顿
 step
 .dungeon DM
@@ -4056,7 +4056,7 @@ step
     .goto 1439,42.004,81.688
     >>护送 |cRXP_FRIENDLY_沃科尔|r
     >>在离开洞穴后穿过第3个火炬时，|cRXP_ENEMY_熊怪|r 会从两侧刷新并攻击 |cRXP_FRIENDLY_沃科尔|r
-    >>在前往道路的半途中，|cRXP_ENEMY_熊怪|r 会从两侧刷新并攻击 |cRXP_FRIENDLY_沃科尔|r
+    >>Halfway to the road, a |cRXP_ENEMY_Furbolgs|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
     .complete 994,1 --Help Volcor to the road (1)
     .target 沃科尔
 step
@@ -4247,7 +4247,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳尔帕克|r 和 |cRXP_FRIENDLY_厄布鲁|r 对话
     .accept 1486 >> 接受任务 变异皮革
     .goto 1414/1,-2036.9180,-796.8898 -- Nalpak
-    .accept 1487 >> 接受任务 清除变异者
+    .accept 1487 >> 接受任务清除变异者
     .goto 1414/1,-2039.1260,-802.2871 -- Ebru
     .target 纳尔帕克
     .target 厄布鲁
@@ -4343,7 +4343,7 @@ step
     #label RatchetTurnin
     .goto The Barrens,63.087,37.607
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_起重机操作员比戈弗兹|r 对话
-    .turnin 959 >> 交任务 港口的麻烦
+    .turnin 959 >> 交任务  港口的麻烦
     .target 起重机操作员比戈弗兹
     .isQuestComplete 959
 step
@@ -4370,7 +4370,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳尔帕克|r 和 |cRXP_FRIENDLY_厄布鲁|r 对话
     .turnin 1486 >> 交任务 变异皮革
     .goto 1414/1,-2036.9180,-796.8898 -- Nalpak
-    .turnin 1487 >> 交任务 清除变异者
+    .turnin 1487 >> 交任务清除变异者
     .goto 1414/1,-2039.1260,-802.2871 -- Ebru
     .target 纳尔帕克
     .target 厄布鲁
@@ -4379,7 +4379,7 @@ step
 step
 .dungeon WC
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳尔帕克|r 和 |cRXP_FRIENDLY_厄布鲁|r 对话
-    .turnin 1487 >> 交任务 清除变异者
+    .turnin 1487 >> 交任务清除变异者
     .goto 1414/1,-2039.1260,-802.2871 -- Ebru
     .target 厄布鲁
     .isQuestComplete 1487
@@ -4616,7 +4616,7 @@ step
     #label Thaelrid
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斥候塞尔瑞德|r 对话
     .turnin -1198 >> 交任务 寻找塞尔瑞德
-    .accept 1200 >> 接受任务 黑暗深渊中的恶魔
+    .accept 1200 >> 接受任务黑暗深渊中的恶魔
 step
 #requires manuscript
 .dungeon BFD
@@ -4816,7 +4816,7 @@ step
 step
 #xprate >1.49
     .goto Wetlands,7.95,56.38
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_德温·晨光|r对话
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_德温·晨光|r 对话
     .vendor >> |cRXP_BUY_尽可能多购买|r |T134831:0|t[治疗药水] |cRXP_BUY_有库存的话|r
     >>|cRXP_WARN_这是限量供应物品。如果 |cRXP_FRIENDLY_德温·晨光|r 没有库存，请跳过此步骤|r
     .target 德温·晨光
@@ -4824,7 +4824,7 @@ step
 step << Draenei/NightElf
 #xprate >1.49
     .goto Wetlands,9.490,59.693
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
     .fp Menethil Harbor >> 获取米奈希尔港的飞行路径
     .target 谢尔雷·布隆迪尔
     .zoneskip Wetlands,1
@@ -4852,7 +4852,7 @@ step
 #xprate >1.49
     .isQuestComplete 942
     #completewith next
-    .goto Wetlands,10.368,61.016,8 >> 前往楼上，朝 |cRXP_FRIENDLY_考古学家弗拉冈特|r 方向移动
+    .goto Wetlands,10.368,61.016,8 >> 前往楼上，前去找 |cRXP_FRIENDLY_考古学家弗拉冈特|r
 step
 #xprate >1.49
     .isQuestComplete 942
@@ -4865,7 +4865,7 @@ step
     .goto Wetlands,10.89,59.66
     .target 大副菲兹莫斯
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大副菲兹莫斯|r 对话
-    .turnin 288 >> 交任务 第三舰队
+    .turnin 288 >> 交任务第三舰队
 step
 #xprate >1.49
     #label BTcheck
@@ -4929,7 +4929,7 @@ step
 step << !Draenei !NightElf
 #xprate >1.49
     .goto Wetlands,9.490,59.693
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
     .fly Stormwind >> 飞往暴风城
     .target 谢尔雷·布隆迪尔
     .zoneskip Stormwind City
@@ -4952,7 +4952,7 @@ step << skip --logout skip NightElf/Draenei
 step << NightElf/Draenei
 #xprate >1.49
     .goto Loch Modan,33.938,50.954
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
     .fp Thelsamar >> 获取塞尔萨玛的飞行路径
     .target 索格拉姆·伯雷森
 step << NightElf/Draenei
@@ -4973,7 +4973,7 @@ step << skip --logout skip NightElf/Draenei
 step << NightElf/Draenei
 #xprate >1.49
     .goto Dun Morogh,50.084,49.420
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_罗斯洛·鲁治|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_罗斯洛·鲁治|r 对话
     .vendor >> |cRXP_BUY_买一个|r |T133024:0|t[青铜管]
     >>|cRXP_WARN_This is a limited supply item. Skip this step if |cRXP_FRIENDLY_Loslor Rudge|r doesn't have one|r (NOT TRANSLATED IN :zhCN YET)
 	.target 罗斯洛·鲁治
@@ -4987,7 +4987,7 @@ step << NightElf/Draenei
 step << NightElf/Draenei
 #xprate >1.49
     .goto Ironforge,55.491,47.751
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .fp Ironforge >> 获取铁炉堡的飞行路径
     .target 格莱斯·瑟登
 step << NightElf/Draenei
@@ -5027,7 +5027,7 @@ step
     #label Downstairs
     #completewith DevourerofSouls2
     .goto Wetlands,9.490,59.693
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
     .fly Stormwind>> 飞往暴风城
     .target 谢尔雷·布隆迪尔
 step << Warlock
@@ -5388,7 +5388,7 @@ step
     #label Thaelrid
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斥候塞尔瑞德|r 对话
     .turnin -1198 >> 交任务 寻找塞尔瑞德
-    .accept 1200 >> 接受任务 黑暗深渊中的恶魔
+    .accept 1200 >> 接受任务黑暗深渊中的恶魔
 step
 #requires manuscript
 .dungeon BFD
@@ -5718,8 +5718,8 @@ step
 step
 .dungeon WC
     .hs >> 炉石返回阿斯特兰纳，灰谷
-    >>|cRXP_BUY_按需购买食物/水|r << !Warrior !Rogue
-	>>|cRXP_BUY_如有需要，购买食物|r << Warrior/Rogue
+    >>|cRXP_BUY_如有需要，购买食物/水|r << !Warrior !Rogue
+	>>|cRXP_BUY_需要的话就买点食物|r << Warrior/Rogue
     .zoneskip Ashenvale
     .cooldown item,6948,>2,1
     .bindlocation 415,1
@@ -5891,7 +5891,7 @@ step
 step
 #xprate >1.49
     .goto Wetlands,7.95,56.38
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_德温·晨光|r对话
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_德温·晨光|r 对话
     .vendor >> |cRXP_BUY_尽可能多购买|r |T134831:0|t[治疗药水] |cRXP_BUY_有库存的话|r
     >>|cRXP_WARN_这是限量供应物品。如果 |cRXP_FRIENDLY_德温·晨光|r 没有库存，请跳过此步骤|r
     .target 德温·晨光
@@ -5899,7 +5899,7 @@ step
 step << Draenei/NightElf
 #xprate >1.49
     .goto Wetlands,9.490,59.693
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
     .fp Menethil Harbor >> 获取米奈希尔港的飞行路径
     .target 谢尔雷·布隆迪尔
     .zoneskip Wetlands,1
@@ -5927,7 +5927,7 @@ step
 #xprate >1.49
     .isQuestComplete 942
     #completewith next
-    .goto Wetlands,10.368,61.016,8 >> 前往楼上，朝 |cRXP_FRIENDLY_考古学家弗拉冈特|r 方向移动
+    .goto Wetlands,10.368,61.016,8 >> 前往楼上，前去找 |cRXP_FRIENDLY_考古学家弗拉冈特|r
 step
 #xprate >1.49
     .isQuestComplete 942
@@ -5940,7 +5940,7 @@ step
     .goto Wetlands,10.89,59.66
     .target 大副菲兹莫斯
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大副菲兹莫斯|r 对话
-    .turnin 288 >> 交任务 第三舰队
+    .turnin 288 >> 交任务第三舰队
 step
 #xprate >1.49
     #label BTcheck
@@ -5995,8 +5995,8 @@ step
 .dungeon SFK
 	.goto Wetlands,63.9,78.6
 	.hs >> 将炉石使用回米奈希尔港
-    >>|cRXP_BUY_按需购买食物/水|r << !Warrior !Rogue
-	>>|cRXP_BUY_如有需要，购买食物|r << Warrior/Rogue
+    >>|cRXP_BUY_如有需要，购买食物/水|r << !Warrior !Rogue
+	>>|cRXP_BUY_需要的话就买点食物|r << Warrior/Rogue
     .subzoneskip 150
     .subzoneskip 2103
     .subzoneskip 2104
@@ -6004,7 +6004,7 @@ step
 step
 #xprate >1.49
     .goto Wetlands,9.490,59.693
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
     .fly Stormwind >> 飞往暴风城
     .target 谢尔雷·布隆迪尔
     .zoneskip Stormwind City

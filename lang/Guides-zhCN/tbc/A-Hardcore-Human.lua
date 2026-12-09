@@ -4,10 +4,10 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor Human
-#group RXP TBC 生存指南 A
+#group RXP 燃烧的远征 生存指南 (联盟)
 #subgroup RXP 生存指南 1-20级
 #name 1-11级 艾尔文森林
-#next 11-12 丹莫罗/洛克莫丹
+#next 11-12 Dun Morogh/Loch Modan
 
 step << !Human
     #sticky
@@ -19,7 +19,7 @@ step << Warlock
     .goto Elwynn Forest,50.051,42.689
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_丹恩·温斯洛|r 对话
     .vendor >> |cRXP_WARN_出售你的胸甲、衬衣、裤子和靴子，还有你背包里的食物与水。你一共需要10枚铜币|r
-    .target 你必须先装备 暮光信徒披肩、暮光信徒兜帽 和 暮光信徒长袍 才能与 Lesser Wind 石头 对话。一旦它被召唤，迅速重新装备你的普通装备
+    .target Dane Winslow
 step << Warlock
     .goto Elwynn Forest,49.873,42.649
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_杜希拉·拉萨雷|r 对话
@@ -95,7 +95,7 @@ step
     #completewith next
     >>击杀 |cRXP_ENEMY_幼狼|r 和 |cRXP_ENEMY_森林狼|r。拾取他们的 |cRXP_LOOT_肉|r
 	.mob 幼狼
-	.mob 接受任务摆脱困境
+	.mob Timber Wolf
     .complete 33,1 --Collect Tough Wolf Meat (x8)
 step
     .goto Elwynn Forest,47.6,35.9,40,0
@@ -113,7 +113,7 @@ step
     .goto Elwynn Forest,46.41,41.94
     >>击杀 |cRXP_ENEMY_幼狼|r 和 |cRXP_ENEMY_森林狼|r。拾取他们的 |cRXP_LOOT_肉|r
 	.mob 幼狼
-	.mob 接受任务真正的信徒
+	.mob Timber Wolf
     .complete 33,1 --Collect Tough Wolf Meat (x8)
 step
     .goto Elwynn Forest,48.941,40.166
@@ -152,7 +152,7 @@ step
     .accept 15 >> 接受任务 回音山调查行动
     .accept 3100 >> 接受任务 简要的信件 << Warrior
     .accept 3101 >> 接受任务 圣洁信件 << Paladin
-    .accept 3102 >> 接受任务密文信件 << Rogue
+    .accept 3102 >> 接受任务 密文信件 << Rogue
     .accept 3103 >> 接受任务 神圣信件 << Priest
     .accept 3104 >> 接受任务 雕文信件 << Mage
     .accept 3105 >> 接受任务 被污染的信件 << Warlock
@@ -290,7 +290,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_乔里克·克里丹|r 对话
     .target 乔里克·克里丹
     .goto Elwynn Forest,50.314,39.916
-    .turnin 3102 >> 交任务密文信件
+    .turnin 3102 >> 交任务 密文信件
     >>|cRXP_WARN_你不需要训练任何法术|r
 step << Priest/Mage
     >>拾取地上的 |cRXP_PICK_米莉的葡萄|r
@@ -850,7 +850,7 @@ step
     >>|cRXP_WARN_将小屋前的 2 个|r|cRXP_ENEMY_鱼人|r|cRXP_WARN_引到你面前，拉开距离，集中击杀其中一个。当两者同时攻击你时，使用|r |T136205:0|t[闪避]|cRXP_WARN_。这是使用|r |T133581:0|t[弹珠袋]|cRXP_WARN_的好时机。击杀一个后，拉开距离并重置另一个|r << Rogue
     >>|cRXP_WARN_拉开小屋前的 2 个|r |cRXP_ENEMY_鱼人|r|cRXP_WARN_，远离后持续对其中一个施放 |r|T136183:0|t[恐惧]|cRXP_WARN_，并尽量在两者身上保持 DoT 效果|r << Warlock
     >>|cRXP_WARN_拉小屋前的2只|r|cRXP_ENEMY_鱼人|r|cRXP_WARN_，拉开距离后快速集火秒掉一只。必要时使用|r|T135954:0|t|T133581:0|t[圣佑术]|cRXP_WARN_和治疗技能。这里很适合用|r|T133581:0|t|T133581:0|t[弹子球]|cRXP_WARN_。击杀一只后跑开脱战重置|r << Paladin
-    >>|cRXP_WARN_记住，在|r |T135954:0|t|T135954:0|t[圣佑术] |cRXP_WARN_期间你无法攻击|r << Paladin
+    >>|cRXP_WARN_记住，在|r |T135954:0|t[圣佑术] |cRXP_WARN_期间你无法攻击|r << Paladin
     .turnin 45 >> 交任务 罗尔夫的下落
     .accept 71 >> 接受任务 回复托马斯
 step
@@ -889,7 +889,7 @@ step
     .goto Elwynn Forest,76.8,62.4,90,0
     .goto Elwynn Forest,83.7,59.4,90,0
     .goto Elwynn Forest,76.8,62.4
-    .xp 9 >> 刷怪升到9级
+    .xp 9 >> 刷怪到9级
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨拉·迪博雷恩|r 对话
     .target 萨拉·迪博雷恩
@@ -1038,7 +1038,7 @@ step << Warlock
     .trainer >> 训练你的职业技能
 step << Warlock
     .goto Elwynn Forest,44.485,66.268
-    .target +步兵的阴魂
+    .target Remen Marcot
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_雷门·玛考特|r 对话
     .accept 1685 >> 接受任务 加科因的召唤
 step << Mage/Priest/Rogue
@@ -1238,21 +1238,21 @@ step
     .zone Westfall >> 前往西部荒野
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_农夫法布隆|r 对话
-    .target 血环步兵
+    .target Farmer Furlbrow
     .goto Westfall,59.95,19.35
     .turnin 184 >> 交任务 法布隆的地契
     .isOnQuest 184
 step
     #label WestEntry
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_弗娜·法布隆|r 对话
-    >>|cRXP_WARN_不要接受其他任务|r
+    >>|cRXP_WARN_Don't accept the other quests|r
     .accept 36 >> 接受任务 杂味炖肉
     .goto Westfall,59.92,19.42
-	.target 血环通灵师
+	.target Verna Furlbrow
 step
     .goto Westfall,56.416,30.519
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_萨尔玛·萨丁|r 对话
-    >>|cRXP_WARN_不要接受其他任务|r
+    >>|cRXP_WARN_Don't accept the other quests|r
     .turnin 36 >> 交任务 杂味炖肉
     .target 萨尔玛·萨丁
 step
@@ -1365,7 +1365,7 @@ step << Warlock
     .xp 11
 step << Warlock
     #completewith LockVW
-    .goto Elwynn Forest,71.0,80.8,150 >> 前往布莱克威尔南瓜田。沿途打怪
+    .goto Elwynn Forest,71.0,80.8,150 >> Travel to the Brackwell Pumpkin Patch. Grind en-route
 step << Warlock
     .isOnQuest 147
     .goto Elwynn Forest,71.10,80.66
@@ -1408,7 +1408,7 @@ step << Warlock
     .goto Redridge Mountains,30.733,59.996
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_菲尔顿副队长|r 对话
     >>|cRXP_WARN_沿主路行进，避开沿途的近距离怪物|r
-    .turnin 244 >> 交任务豺狼人的入侵
+    .turnin 244 >> 交任务 豺狼人的入侵
     .target 菲尔顿副队长
 step << Warlock
     .goto Redridge Mountains,30.590,59.410
@@ -1468,7 +1468,7 @@ step << Warlock
     .turnin 1689 >> 交任务誓缚
 step << Human
     .goto StormwindClassic,74.312,47.240
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_奥斯瑞克·斯图恩|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_奥斯瑞克·斯图恩|r 对话
     >>|cRXP_WARN_先不要接取后续任务|r
     .turnin 6281 >> 交任务 前往暴风城
     .target 奥斯瑞克·斯图恩
@@ -1539,7 +1539,7 @@ step << Warrior/Paladin/Rogue
     .goto StormwindClassic,56.3,17.0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_凯塔·深炉|r 对话
     .vendor >>|cRXP_WARN_购买|r |T134708:0|t[矿工锄]|cRXP_WARN_。你很快就会学到|r |T134708:0|t[采矿]
-    .target 交任务悲伤的故事
+    .target Kaita Deepforge
 step
     #label TravelIF
     #completewith next
@@ -1565,7 +1565,7 @@ step
     .zone Ironforge >>进入铁炉堡
 step
     .goto Ironforge,55.501,47.742
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .fp Ironforge >> 获取铁炉堡的飞行路径
     .target 格莱斯·瑟登
 step << Warrior
@@ -1573,7 +1573,7 @@ step << Warrior
     .train 2567 >> 训练 投掷武器
     .target 比克斯
     .goto Ironforge,62.237,89.628
-    .train 199 >> 学习双手锤
+    .train 199 >> 训练双手锤
     .goto Ironforge,61.177,89.508
     .target 布里维夫·石拳
 step << Warrior
@@ -1606,9 +1606,9 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor Human
-#group RXP TBC 生存指南 A
+#group RXP 燃烧的远征 生存指南 (联盟)
 #subgroup RXP 生存指南 1-20级
-#name 11-12 丹莫罗/洛克莫丹
+#name 11-12 Dun Morogh/Loch Modan
 #next 12-14级 黑海岸
 
 step
@@ -1735,7 +1735,7 @@ step
 step
     .goto Dun Morogh,68.614,54.643
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_卡杉·莫格什|r 对话
-    .vendor >> |cRXP_BUY_购买|r |T133968:0|t[刚出炉的面包]|cRXP_BUY_如果需要的话|r << Warrior/Rogue
+    .vendor >> |cRXP_BUY_如有需要，|r|cRXP_BUY_购买|r |T133968:0|t[刚出炉的面包] << Warrior/Rogue
     .vendor >> |cRXP_BUY_购买|r |T133968:0|t [刚出炉的面包]|cRXP_BUY_和|r |T132815:0|t[冰镇牛奶]|cRXP_BUY_如果需要的话|r << !Warrior !Rogue
     .target 卡杉·莫格什
 step
@@ -1827,8 +1827,8 @@ step << !Warlock
     >>击杀 |cRXP_ENEMY_老黑熊|r。拾取他们的 |cRXP_LOOT_熊肉|r
     >>击杀 |cRXP_ENEMY_山猪|r。拾取他们的 |cRXP_LOOT_猪大肠|r
     >>击杀 |cRXP_ENEMY_森林潜伏者|r。拾取他们的 |cRXP_LOOT_毒液|r
-    >>|cRXP_WARN_保存任何|r |T133970:0|t[|cRXP_LOOT_Chunks of 野猪 肉|r]|r |cRXP_WARN_用于升级 |T133971:0|t[烹饪] |cRXP_WARN_稍后|r
-    >>|cRXP_WARN_如果你在此步骤期间升到12级，跳过此步骤|r
+    >>|cRXP_WARN_Save any|r |T133970:0|t[|cRXP_LOOT_Chunks of Boar Meat|r]|r |cRXP_WARN_to use for leveling |T133971:0|t[Cooking] |cRXP_WARN_later|r
+    >>|cRXP_WARN_Skip this step if you hit level 12 during it|r
     .collect 3172,3,418,1 --Collect Boar Intestines (x3)
     .mob 山猪
     .collect 3173,3,418,1 --Collect Bear Meat (x3)
@@ -1852,7 +1852,7 @@ step
     .itemcount 3174,3
 step << !Warlock
     #completewith next
-    .subzone 924 >> 前往国王谷
+    .subzone 924 >> Travel to the Valley of Kings
     .xp >12,1 -- shows to 11 and under
 step << !Warlock
     .goto Loch Modan,22.071,73.127
@@ -1894,8 +1894,8 @@ step << !Warlock -- skipping if already level 12
     >>击杀 |cRXP_ENEMY_老黑熊|r。拾取他们的 |cRXP_LOOT_熊肉|r
     >>击杀 |cRXP_ENEMY_山猪|r。拾取他们的 |cRXP_LOOT_猪大肠|r
     >>击杀 |cRXP_ENEMY_森林潜伏者|r。拾取他们的 |cRXP_LOOT_毒液|r
-    >>|cRXP_WARN_保存|r |T133970:0|t[|cRXP_LOOT_大块野猪肉|r]|r |cRXP_WARN_用于升级 |T133971:0|t[烹饪] |cRXP_WARN_稍后|r
-    >>|cRXP_WARN_如果你已经是12级，跳过此步骤|r
+    >>|cRXP_WARN_Save any|r |T133970:0|t[|cRXP_LOOT_Chunks of Boar Meat|r]|r |cRXP_WARN_to use for leveling |T133971:0|t[Cooking] |cRXP_WARN_later|r
+    >>|cRXP_WARN_Skip this step if you are already level 12|r
     .collect 3173,3,418,1 --Bear Meat (3)
     .mob 老黑熊
     .goto Loch Modan,26.9,10.7,90,0
@@ -1956,7 +1956,7 @@ step
 step
     .goto Loch Modan,34.757,48.618
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雅尼·铁心|r 对话
-    >>|cRXP_WARN_购买|r |T135237:0|t[Flint and Tinder] |cRXP_WARN_和|r |T135435:0|t[Simple 木材]|cRXP_WARN_。购买|r |T133634:0|t[棕色小袋] |cRXP_WARN_如果需要|r
+    >>|cRXP_WARN_Buy a|r |T135237:0|t[Flint and Tinder] |cRXP_WARN_and|r |T135435:0|t[Simple Wood]|cRXP_WARN_. Buy |r|T133634:0|t[Small Brown Pouches] |cRXP_WARN_if needed|r
     .collect 4470,1 --Simple Wood (1)
     .collect 4471,1 --Flint and Tinder (1)
     .target 雅尼·铁心
@@ -1964,7 +1964,7 @@ step
 step
     #label flyIF
     .goto Loch Modan,33.938,50.954
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
     .fly Ironforge >> 飞往铁炉堡
     .target 索格拉姆·伯雷森
 ]])

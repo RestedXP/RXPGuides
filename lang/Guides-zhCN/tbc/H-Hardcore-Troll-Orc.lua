@@ -2,7 +2,7 @@ if GetLocale() ~= "zhCN" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
 #name 1-6级 杜隆塔尔
 #version 7
@@ -30,7 +30,7 @@ step << Warlock
     .goto Durotar,42.59,69.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_鲁赞|r 对话
     .accept 1485 >>接受任务 邪灵劣魔
-    .target 虚空猎手纳乌希思
+    .target Ruzan
 step << Warrior/Shaman
     .goto Durotar,42.59,67.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多克纳|r 对话
@@ -100,7 +100,7 @@ step << Warlock
     #completewith next
     .goto Durotar,43.57,67.28,35,0
     >>在前往火刃集会所的路上，击杀 |cRXP_ENEMY_杂斑野猪|r
-    >>|cRXP_WARN_尽量在到达那里之前升到 2 级|r
+    >>|cRXP_WARN_尽量在到达那里之前升到2级|r
     .complete 788,1 --Mottled Boar (10)
     .mob 杂斑野猪
 step << Warlock
@@ -221,7 +221,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_鲁赞|r 对话
     .turnin 1485 >>交任务 邪灵劣魔
     .accept 1499 >>接受任务 邪灵劣魔
-    .target 节点亲王哈拉迈德的影像
+    .target Ruzan
 step << Warlock
     #completewith Gornek2
     .cast 688 >>|cRXP_WARN_施放|r |T136218:0|t[召唤小鬼]
@@ -311,7 +311,7 @@ step << !Rogue
     .goto Durotar,42.59,67.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多克纳|r 对话
     >>|cRXP_BUY_从她那里|r|cRXP_BUY_购买|r |T132794:0|t[清凉的泉水] << !Rogue !Warrior !Hunter !Shaman
-    >>|cRXP_BUY_购买|r |T132382:0|t[粗糙的箭矢] |cRXP_BUY_向她购买|r << Hunter
+    >>|cRXP_BUY_购买|r |T132382:0|t[劣质箭]|cRXP_BUY_从她那里|r << Hunter
     .collect 159,15,6394,1 << !Rogue !Warrior !Hunter !Shaman --Refreshing Spring Water (15)
     .collect 2512,1000,6394,1 << Hunter --Rough Arrow (1000)
     .vendor >> 把垃圾物品卖给商人
@@ -513,7 +513,7 @@ step
     .goto Durotar,42.59,67.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多克纳|r 对话
     >>|cRXP_BUY_从她那里|r|cRXP_BUY_购买|r |T132794:0|t[清凉的泉水] << !Rogue !Warrior !Hunter !Shaman
-    >>|cRXP_BUY_购买|r |T132382:0|t[粗糙的箭矢] |cRXP_BUY_向她购买|r << Hunter
+    >>|cRXP_BUY_购买|r |T132382:0|t[劣质箭]|cRXP_BUY_从她那里|r << Hunter
     .collect 159,5,6394,1 << !Rogue !Warrior !Hunter !Shaman --Refreshing Spring Water (5)
     .collect 2512,1000,6394,1 << Hunter --Rough Arrow (1000)
     .vendor >> 把垃圾物品卖给商人
@@ -958,7 +958,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
 #name 6-10级 杜隆塔尔
 #version 7
@@ -2380,7 +2380,7 @@ step << Hunter
     .goto Durotar,51.85,43.49
     >>进入碉堡内部
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索塔尔|r 对话，NPC在里面
-    .turnin 6062 >>交任务 驯服野兽
+    .turnin 6062 >>交任务  驯服野兽
     .accept 6083 >>接受任务 驯服野兽
     .target 索塔尔
 step << Hunter
@@ -2407,7 +2407,7 @@ step << Hunter
     .goto Durotar,51.85,43.49
     >>进入碉堡内部
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索塔尔|r 对话，NPC在里面
-    .turnin 6083 >>交任务 驯服野兽
+    .turnin 6083 >>交任务  驯服野兽
     .accept 6082 >>接受任务 驯服野兽
     .target 索塔尔
 step << Hunter
@@ -2430,7 +2430,7 @@ step << Hunter
     .goto Durotar,51.85,43.49
     >>进入碉堡内部
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索塔尔|r 对话，NPC在里面
-    .turnin 6082 >>交任务 驯服野兽
+    .turnin 6082 >>交任务  驯服野兽
     .accept 6081 >>接受任务 训练野兽
     .target 索塔尔
 step << Hunter
@@ -2570,7 +2570,7 @@ step << Hunter
 step << Hunter
     .goto Orgrimmar,66.05,18.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥玛克|r 对话
-    .turnin 6081 >>交任务 训练野兽
+    .turnin 6081 >>交任务  训练野兽
     .target 奥玛克
 step << Hunter
     .goto Orgrimmar,66.34,14.83
@@ -2597,7 +2597,7 @@ step << skip --Orc Rogue/Troll Rogue
     .goto Orgrimmar,42.75,53.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_瑟祖克|r 对话
 	.accept 1963 >> 接受任务 碎手氏族
-    .target 装备你的普通 |T133127:0|t[经典怀旧服 道具]
+    .target Therzok
     --can't do this if ghostlands rogue q is done instead
 step << Orc Warlock
     #completewith SkullRockWarlock
@@ -2630,7 +2630,7 @@ step << Orc Warlock
 step << Orc Warlock
     #softcore
     .goto Durotar,47.05,17.58
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .isQuestComplete 1501
 step << Orc Warlock
     .goto Orgrimmar,48.97,92.84,50,0
@@ -2800,7 +2800,7 @@ step
     .dungeon RFC
 step
     #completewith PorttoSilvermoon
-    .goto Undercity,62.0,11.3,18 >>乘电梯回到上一层，然后向着 |cRXP_PICK_传送宝珠|r 方向上楼梯
+    .goto Undercity,62.0,11.3,18 >>Take the elevator back to the upper level and the go up the stairs toward the |cRXP_PICK_Orb of Translocation|r
     .dungeon RFC
 step
     #completewith PorttoSilvermoon

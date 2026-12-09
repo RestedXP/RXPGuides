@@ -581,7 +581,7 @@ step << Alliance
     >>你需要 |T132499:0|t[|cRXP_LOOT_虔诚腰带|r] 和 |T132948:0|t[|cRXP_LOOT_虔诚护手|r] 来完成任务 << Priest
     >>你需要 |T132492:0|t[|cRXP_LOOT_迅影腰带|r] 和 |T132958:0|t[|cRXP_LOOT_迅影手套|r] 来完成任务 << Rogue
     >>你需要 |T132501:0|t[|cRXP_LOOT_鬼雾腰带|r] 和 |T132966:0|t[|cRXP_LOOT_鬼雾手套|r] 来完成任务 << Warlock
-    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r]r 来完成任务 << Warrior
+    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r] 来完成任务 << Warrior
     .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16680,1,8931,1 << Alliance Hunter --Beaststalker's Belt (x1)

@@ -3,8 +3,8 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC 生存指南 A
-#subgroup RXP 生存 指南 20-32
+#group RXP 燃烧的远征 生存指南 (联盟)
+#subgroup RXP Survival Guide 20-32
 #name 23-24级 湿地
 #next 24-27级 赤脊山/暮色森林
 
@@ -15,11 +15,11 @@ step
 step
     .goto Wetlands,8.509,55.697
     .target 詹姆斯·哈洛兰
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_詹姆斯·哈洛兰|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_詹姆斯·哈洛兰|r 对话
     .accept 484 >> 接受任务 小鳄鱼皮
 step
     .goto Wetlands,7.95,56.38
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_德温·晨光|r对话
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_德温·晨光|r 对话
     .vendor >> |cRXP_BUY_尽可能多地购买|r |T134831:0|t[治疗药水] |cRXP_BUY_（如果有售）|r
     >>|cRXP_WARN_这是限量供应物品。如果 |cRXP_FRIENDLY_德温·晨光|r 没有库存，请跳过此步骤|r
     .target 德温·晨光
@@ -31,7 +31,7 @@ step
     .accept 279 >> 接受任务 海中的鱼人
 step << Draenei/NightElf
     .goto Wetlands,9.490,59.693
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
     .fp Menethil Harbor >> 获取米奈希尔港的飞行路径
     .target 谢尔雷·布隆迪尔
     .zoneskip Wetlands,1
@@ -75,10 +75,10 @@ step
     .goto Wetlands,10.89,59.66
     .target 大副菲兹莫斯
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大副菲兹莫斯|r 对话
-    .turnin 288 >> 交任务 第三舰队
+    .turnin 288 >> 交任务第三舰队
 step
     .goto Wetlands,11.796,57.991
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_塞达|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞达|r 对话
     .accept 470 >> 接受任务 搜寻软泥怪
     .target 塞达
 step << Hunter
@@ -173,7 +173,7 @@ step
     .bronzetube
 step
     .goto Wetlands,38.17,50.88
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_奥莫尔·铁衣|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥莫尔·铁衣|r 对话
     .accept 294 >> 接受任务奥莫尔的复仇
     .target 奥莫尔·铁衣
 step
@@ -207,7 +207,7 @@ step
     .goto Wetlands,56.37,40.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_绿色守卫者雷希耶尔|r 对话
     .turnin 463 >> 交任务绿色守卫者
-    .accept 276 >> 接受任务 践踏之爪
+    .accept 276 >> 接受任务践踏之爪
     .target 绿色守卫者雷希耶尔
 step
     #label
@@ -267,7 +267,7 @@ step << !NightElf !Draenei
     #optional
     .isQuestComplete 470
     .goto Wetlands,11.796,57.991
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_塞达|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞达|r 对话
     .turnin 470 >> 交任务 搜寻软泥怪
     .target 塞达
     .xp <25,1
@@ -279,7 +279,7 @@ step << !NightElf !Draenei
     .xp <25,1
 step << !NightElf !Draenei
     .goto Wetlands,8.509,55.697
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_詹姆斯·哈洛兰|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_詹姆斯·哈洛兰|r 对话
     .turnin 469 >> 交任务日常供货
     .turnin 484 >> 交任务小鳄鱼皮
     .target 詹姆斯·哈洛兰
@@ -292,7 +292,7 @@ step << !NightElf !Draenei
     .xp <25,1
 step << !NightElf !Draenei
     .goto Wetlands,9.490,59.693
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_谢尔雷·布隆迪尔|r 对话
     .fly Ironforge >> 飞往铁炉堡
     .target 谢尔雷·布隆迪尔
     .subzoneskip 150,1
@@ -317,7 +317,7 @@ step
     .subzoneskip 2104 --Skips if you HS Menethil inn
     .goto 1437/0,-2374.900,-4011.600,15,0
     .goto 1437/0,-2462.600,-4119.400,10 >> 前往第二条隧道
-    .mob 使用 |T133970:0|t[蛇颈龙肉] 在石板上，然后使用 |T134743:0|t[恐龙信息素] 来召唤 拉克维
+    .mob Dragonmaw Grunt
 step
     #optional
     .subzoneskip 150 --Skips if you go to Menethil
@@ -352,7 +352,7 @@ step
     .goto Loch Modan,46.05,13.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_主工程师辛德维尔七世|r 对话
     .accept 250 >> 接受任务 水坝危机
-    .target 杀死 拉克维. 拾取其 头部
+    .target Chief Engineer Hinderweir VII
     .xp >25,1
     .zoneskip Loch Modan,1
 step
@@ -372,13 +372,13 @@ step
     .goto Loch Modan,46.05,13.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_主工程师辛德维尔七世|r 对话
     .turnin 199 >> 交任务 水坝危机
-    .target 拉克维
+    .target Chief Engineer Hinderweir VII
     .zoneskip Loch Modan,1
 step
     #label LochArrive
     #optional
     .goto Loch Modan,33.938,50.954
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
     .fp Thelsamar >> 获取塞尔萨玛的飞行路径 << NightElf/Draenei
     .fly Ironforge >> 飞往铁炉堡 << !NightElf !Draenei
     .target 索格拉姆·伯雷森
@@ -412,7 +412,7 @@ step << NightElf/Draenei
 step << NightElf/Draenei
     #optional
     .goto 1426/0,-726.200,-5193.300,20,0
-    .goto 1455/0,-862.200,-4998.700,70 >> 沿路向上前进
+    .goto 1455/0,-862.200,-4998.700,70 >> Travel up the road
 
 step
     #ah
@@ -447,7 +447,7 @@ step
     .isOnQuest 1072
 step << Mage
     .goto Ironforge,27.18,8.60
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_丁克|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_丁克|r 对话
     .trainer >> 训练你的职业技能
     .target 丁克
 step << Mage
@@ -482,12 +482,12 @@ step
     .isQuestComplete 971
 step << Shaman
     .goto Ironforge,55.436,28.942
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_先知亚瓦德|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_先知亚瓦德|r 对话
     .trainer >> 训练你的职业技能
     .target 先知亚瓦德
 step << NightElf/Draenei
     .goto Ironforge,55.491,47.751
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .fp Ironforge >> 获取铁炉堡的飞行路径
     .target 格莱斯·瑟登
     .zoneskip Wetlands
@@ -495,7 +495,7 @@ step << NightElf/Draenei
     .zoneskip Stormwind City
     .zoneskip Westfall
 step << Hunter
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_雷格努斯·雷石|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷格努斯·雷石|r 对话
     .goto Ironforge,69.872,82.890
     .trainer >> 训练你的职业技能
     .target 雷格努斯·雷石
@@ -505,7 +505,7 @@ step << Hunter
     .trainer >> 学习你的宠物技能
     .target 贝莉亚·雷岩
 step << Warrior
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_比尔班·飞钳|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_比尔班·飞钳|r 对话
     .goto Ironforge,65.905,88.405
     .trainer >> 训练你的职业技能
     .target 比尔班·飞钳
@@ -526,7 +526,7 @@ step
 step
     .goto 1455/0,-1283.600,-4843.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_洛玛克·链带|r 对话
-    .target 前往 巨痕谷 Hive
+    .target Lomac Gearstrip
     .turnin 1072 >>交任务 老同事
 step
     #optional
@@ -537,7 +537,7 @@ step
     .turnin 1073 >> 交任务 失职+药剂=快乐
     .itemcount 2455,4 -- Minor Mana Potion (4)
     .itemcount 2458,2 -- Elixir of Minor Fortitude (2)
-    .target 击杀 初生的格里什巨虫。拾取它们的 Gorishi Scent Gland
+    .target Lomac Gearstrip
 step
     .goto Ironforge,76.61,51.28,0
     .goto Ironforge,76.61,51.28,10,0
@@ -553,10 +553,10 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC 生存指南 A
-#subgroup RXP 生存 指南 20-32
+#group RXP 燃烧的远征 生存指南 (联盟)
+#subgroup RXP Survival Guide 20-32
 #name 24-27级 赤脊山/暮色森林
-#next 27-29 湿地
+#next 27-29 Wetlands
 
 step
     .goto Stormwind City,55.21,7.04
@@ -590,12 +590,12 @@ step << Rogue
     .goto 1453,75.754,60.369,12 >> 前往楼上，在 SI:7 内前去找 |cRXP_FRIENDLY_"剃刀"雷吉克|r 和 |cRXP_FRIENDLY_马迪亚斯·肖尔|r
 step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_"剃刀"雷吉克|r 和 |cRXP_FRIENDLY_马迪亚斯·肖尔|r 对话
-    .accept 2281 >> 接受任务赤脊山的联络员
+    .accept 2281 >> 接受任务 赤脊山的联络员
     .goto StormwindClassic,75.76,60.35
-    .target 格里什掘洞蝎
+    .target +Renzik "The Shiv"
     .accept 2360 >> 接受任务马迪亚斯和迪菲亚盗贼
     .goto StormwindClassic,75.78,59.84
-    .target 格里什毒刺蝎
+    .target +Master Mathias Shaw
 step << Rogue
     .isQuestAvailable 2359 -- only setting HS if need to complete poison quest still
     .goto StormwindClassic,52.623,65.701
@@ -643,14 +643,14 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_科林·玛伦|r 对话
     .turnin 1075 >> 交任务 玛伦的卷轴
     .accept 1076 >> 接受任务 西部荒野中的恶魔
-    .target 格里什劫掠者
+    .target Collin Mauren
 step
     #optional
     .isQuestTurnedIn 1075
     .goto Stormwind City,43.088,80.391
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_科林·玛伦|r 对话
     .accept 1076 >> 接受任务 西部荒野中的恶魔
-    .target 格里什掘洞蝎
+    .target Collin Mauren
 step << Warlock
     #sticky
     #completewith next
@@ -771,7 +771,7 @@ step
     .skill cooking,<50,1 -- step only displays if skill is 50 or higher than 50
     .target 拍卖师亚克森
 step << Shaman
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_牛顿·伯恩赛德|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_牛顿·伯恩赛德|r 对话
     .goto Stormwind City,57.00,72.88
     .bankdeposit 23750 >> 将以下物品存入你的银行： << Shaman
     >>|T132824:0|t[装满的波涛之袋] << Shaman -- 23750
@@ -789,7 +789,7 @@ step
     .goto Elwynn Forest,65.20,69.80,50 >> 前往阿佐拉之塔。登上塔楼
 step
     .goto Elwynn Forest,65.22,69.71
-    .target 击杀 Diemetradons 和 Elder Diemetradons，拾取它们的 Dinosaur 瘦骨 和 Webbed 双帆龙 大鳞
+    .target Theocritus
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞欧克瑞图斯|r 对话
     .accept 94 >> 接受任务 法师的眼线
 step
@@ -814,7 +814,7 @@ step
     .goto Redridge Mountains,30.70,60.00
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_菲尔顿副队长|r 对话
 	.target 菲尔顿副队长
-    .turnin 244 >> 交任务豺狼人的入侵
+    .turnin 244 >> 交任务 豺狼人的入侵
 step
     .goto Redridge Mountains,30.590,59.410
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_艾蕾娜·斯托姆法瑟|r 对话
@@ -824,7 +824,7 @@ step
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_治安官马瑞斯|r 对话
     .goto Redridge Mountains,33.50,48.97
-    .accept 20 >> 接受任务 黑石氏族的威胁
+    .accept 20 >> 接受任务黑石氏族的威胁
     .target 治安官马瑞斯
 step
     .goto Redridge Mountains,29.71,44.26
@@ -846,10 +846,10 @@ step
     .target 卫兵伯尔顿
 step << Rogue
     .goto Redridge Mountains,28.07,52.02
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_卢修斯|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
     .turnin 2281 >> 交任务 赤脊山的联络员
     .accept 2282 >> 接受任务 奥瑟尔伐木场
-    .target 击杀 Diemetradons 和 Elder Diemetradons，拾取它们的 Dinosaur 瘦骨 和 Webbed 双帆龙 大鳞
+    .target Lucius
 step
     #completewith next
     .goto Redridge Mountains,56.4,51.8,0
@@ -892,7 +892,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_治安官马瑞斯|r 对话
 	.target 治安官马瑞斯
     .goto Redridge Mountains,33.50,48.97
-    .turnin 20 >> 交任务 黑石氏族的威胁
+    .turnin 20 >> 交任务黑石氏族的威胁
 step
     .goto Redridge Mountains,27.724,47.377
     .target 码头管理员巴伦
@@ -901,9 +901,9 @@ step
     .turnin 150 >> 交任务鱼人偷猎者
 step << Rogue
     .goto Redridge Mountains,28.07,52.02
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_卢修斯|r 对话
-    .turnin 2282 >> 交任务奥瑟尔伐木场
-    .target 老双帆龙
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
+    .turnin 2282 >> 交任务 奥瑟尔伐木场
+    .target Lucius
     .isQuestComplete 2282
 step
     .goto Redridge Mountains,26.75,46.43
@@ -930,13 +930,13 @@ step
 step
     .goto Duskwood,75.81,45.29
     .target 伊瓦夫人
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
     .accept 66 >> 接受任务斯塔文的传说
     .accept 101 >> 接受任务惩罚图腾
 step
     .isQuestTurnedIn 2359 << Rogue -- Rogue setting HS if already completed poison quest
     .goto Duskwood,73.872,44.406
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_旅店老板崔莱尼|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_旅店老板崔莱尼|r 对话
     .home >> 将你的炉石设置为暮色森林
     .target 旅店老板崔莱尼
     --xx nosubzone. check on ptr
@@ -980,7 +980,7 @@ step
     .subzoneskip 42,1
 step
     .goto Duskwood,77.992,48.328
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_赫尔伯|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫尔伯|r 对话
     .vendor >> |cRXP_BUY_买一个|r |T133024:0|t[青铜管]
     >>|cRXP_WARN_这是限量供应物品。如果 |cRXP_FRIENDLY_赫尔伯|r 没有库存，请跳过此步骤|r
     .bronzetube--skips the step if you have a bronze tube
@@ -1007,7 +1007,7 @@ step
     .isQuestTurnedIn 174
 step
 	#completewith HistoryBook1
-    >>|cRXP_WARN_Keep an eye out for |T133741:0|t[|cRXP_LOOT_An Old History Book|r]. This is a zone-wide drop in Duskwood|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_留意 |T133741:0|t[|cRXP_LOOT_一本破旧的历史书|r]。这是暮色森林的全图掉落物品|r
     >>|cRXP_WARN_Don't start the quest it begins yet|r (NOT TRANSLATED IN :zhCN YET)
 	.collect 2794,1,337,1 --An Old History Book (1)
 	--.accept 337 >> Accept An Old History Book
@@ -1016,7 +1016,7 @@ step
 	#completewith next
     >>击杀 |cRXP_ENEMY_骷髅战士|r 和 |cRXP_ENEMY_骷髅法师|r
     >>|cRXP_ENEMY_骷髅战士|r |cRXP_WARN_会施放|r |T132316:0|t[断筋]
-    >>骷髅法师|cRXP_ENEMY_ 施放|r |T135846:0|t[寒冰箭] |cRXP_WARN_并且还会用|r |T135843:0|t[冰霜护甲] |cRXP_WARN_减速你|r
+    >>骷髅法师|cRXP_ENEMY_ 会施放|r |T135846:0|t[寒冰箭] |cRXP_WARN_并且还会用|r |T135843:0|t[冰霜护甲] |cRXP_WARN_减速你|r
     .complete 56,1 -- Skeletal Warrior slain (8)
     .mob +Skeletal Warrior
     .complete 56,2 -- Skeletal Mage slain (6)
@@ -1038,7 +1038,7 @@ step
 	#label HistoryBook1
     >>击杀 |cRXP_ENEMY_骷髅战士|r 和 |cRXP_ENEMY_骷髅法师|r
     >>|cRXP_ENEMY_骷髅战士|r |cRXP_WARN_会施放|r |T132316:0|t[断筋]
-    >>骷髅法师|cRXP_ENEMY_ 施放|r |T135846:0|t[寒冰箭] |cRXP_WARN_并且还会用|r |T135843:0|t[冰霜护甲] |cRXP_WARN_减速你|r
+    >>骷髅法师|cRXP_ENEMY_ 会施放|r |T135846:0|t[寒冰箭] |cRXP_WARN_并且还会用|r |T135843:0|t[冰霜护甲] |cRXP_WARN_减速你|r
     .complete 56,1 -- Skeletal Warrior slain (8)
     .mob +Skeletal Warrior
     .complete 56,2 -- Skeletal Mage slain (6)
@@ -1194,7 +1194,7 @@ step
     >>|cRXP_ENEMY_沙尘恶魔|r |cRXP_WARN_它们可能出现在整个西部荒野。具体刷新位置已在地图上标出|r
     >>|cRXP_WARN_施放|r |T132172:0|t[鹰眼术] |cRXP_WARN_尝试找到他们|r << Hunter
     .complete 1076,1
-    .unitscan 威利德·马绍尔
+    .unitscan Dust Devil
     .isOnQuest 1076
 step --xx
     .goto Westfall,56.55,52.64
@@ -1214,7 +1214,7 @@ step << Rogue
     >>这个任务是必须完成的，关系到你的|cRXP_WARN_ |T132290:0|t[毒药]|r
     .turnin 2360 >> 交任务 马迪亚斯和迪菲亚盗贼
     .accept 2359 >> 接受任务 克拉文之塔
-    .target 交任务北部水晶塔
+    .target Agent Kearnen
 step << Rogue
     #label TowerKey
     #loop
@@ -1230,7 +1230,7 @@ step << Rogue
     >>|cRXP_WARN_小心，他伤害很高。如果你的|r |T132320:0|t[潜行] |cRXP_WARN_被打破，立刻使用|r |T132307:0|t[疾跑] |cRXP_WARN_并逃离|r
     .complete 2359,2 --Collect Defias Tower Key (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> 点击此处查看视频指南
-    .mob 交任务东部水晶塔
+    .mob Malformed Defias Drone
 step << Rogue
     #optional
     #completewith Mortwake
@@ -1248,8 +1248,8 @@ step << Rogue
     >>|cRXP_WARN_注意，如果你需要跑出塔楼，|cRXP_ENEMY_丑陋的迪菲亚懒汉|r 和 |cRXP_ENEMY_迪菲亚苦工|r 可能会在塔楼入口处|r
     .complete 2359,1 --Collect Klaven Mortwake's Journal (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> 点击此处查看视频指南
-    .mob 交任务西部水晶塔
-    .mob 接受任务分析水晶塔
+    .mob Defias Tower Patroller
+    .mob Defias Tower Sentry
 step
     #completewith MoonbrookSt
     .subzone 20 >> 前往月溪镇
@@ -1312,7 +1312,7 @@ step << Druid
     .goto Darnassus,35.375,8.405
     .target 玛斯雷·驭熊者
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛斯雷·驭熊者|r 对话
-    .turnin 5061 >> 交任务 水栖形态
+    .turnin 5061 >> 交任务水栖形态
 step
     .isOnQuest 68,225,148,95,56
     .isQuestTurnedIn 2359 << Rogue -- going straight to duskwood if already completed poison quest earlier
@@ -1395,7 +1395,7 @@ step << Rogue
     .goto StormwindClassic,75.78,59.84
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_马迪亚斯·肖尔大师|r 对话
     >>|cRXP_WARN_如果你之前切换成了|r |T135641:0|t[匕首] |cRXP_WARN_，记得重新装备你的主武器|r << Rogue
-    .turnin 2359 >> 交任务 克拉文之塔
+    .turnin 2359 >> 交任务克拉文之塔
     .target 马迪亚斯·肖尔大师
 step << Rogue
     .goto Stormwind City,66.27,62.12
@@ -1405,7 +1405,7 @@ step << Rogue
     .zoneskip Stormwind City,1
 step << Rogue
     .goto Duskwood,73.87,44.40
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_旅店老板崔莱尼|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_旅店老板崔莱尼|r 对话
     >>如果你刚刚完成了毒药任务，现在把你的炉石绑定在夜色镇
     >>如果你的炉石已经绑定在夜色镇，请跳过这一步
     .home >> 将你的炉石设置为夜色镇
@@ -1415,7 +1415,7 @@ step << Rogue
 --
 step << Rogue skip
     .goto Stormwind City,75.9,59.9
-    .turnin 2359 >> 交任务 克拉文之塔
+    .turnin 2359 >> 交任务克拉文之塔
     .accept 2607 >> 接受任务赞吉尔之触
 step << Rogue skip
     .goto Stormwind City,78.1,59.0
@@ -1496,13 +1496,13 @@ step
     .destroy 2154 >> 删除 |T133741:0|t[摩根·拉迪莫尔的故事]
 step
     .goto Duskwood,75.81,45.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
     .turnin 148 >> 交任务夜色镇的补给
     .target 伊瓦夫人
     .accept 149 >> 接受任务幽灵的发丝
 step
     .goto Duskwood,77.992,48.328
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_赫尔伯|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫尔伯|r 对话
     .vendor >> |cRXP_BUY_买一个|r |T133024:0|t[青铜管]
     >>|cRXP_WARN_这是限量供应物品。如果 |cRXP_FRIENDLY_赫尔伯|r 没有库存，请跳过此步骤|r
     .bronzetube--skips the step if you have a bronze tube
@@ -1535,7 +1535,7 @@ step
     .target 盲眼玛丽
 step
 	#completewith next
-    >>|cRXP_WARN_Keep an eye out for |T133741:0|t[|cRXP_LOOT_An Old History Book|r]. This is a zone-wide drop in Duskwood|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_留意 |T133741:0|t[|cRXP_LOOT_一本破旧的历史书|r]。这是暮色森林的全图掉落物品|r
     >>|cRXP_WARN_Don't start the quest it begins yet|r (NOT TRANSLATED IN :zhCN YET)
 	.collect 2794,1,337,1 --An Old History Book (1)
 	--.accept 337 >> Accept An Old History Book
@@ -1563,7 +1563,7 @@ step
     .target 维克托·安特拉斯
 step
     .goto Duskwood,75.81,45.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
     .turnin 154 >> 交任务 归还梳子
     .accept 157 >> 接受任务送交发丝
     .target 伊瓦夫人
@@ -1603,7 +1603,7 @@ step
     .goto Redridge Mountains,33.50,48.96
     .target 治安官马瑞斯
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_治安官马瑞斯|r 对话
-    .accept 19 >> 接受任务 萨瑞尔祖恩
+    .accept 19 >> 接受任务萨瑞尔祖恩
     .accept 115 >> 接受任务暗影魔法
 	.isQuestTurnedIn 20
     .maxlevel 27
@@ -1784,7 +1784,7 @@ step
     .subzone 42 >> 前往夜色镇
 step
     .goto Duskwood,75.81,45.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
     .turnin 262 >> 交任务模糊的人影
     .target 伊瓦夫人
     .accept 265 >> 接受任务继续搜寻
@@ -1872,7 +1872,7 @@ step
     .target 菲利希亚·玛林
 step
 	#completewith HistoryB3
-    >>|cRXP_WARN_Keep an eye out for |T133741:0|t[|cRXP_LOOT_An Old History Book|r]. This is a zone-wide drop in Duskwood|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_留意 |T133741:0|t[|cRXP_LOOT_一本破旧的历史书|r]。这是暮色森林的全图掉落物品|r
     >>|cRXP_WARN_Don't start the quest it begins yet|r (NOT TRANSLATED IN :zhCN YET)
 	.collect 2794,1,337,1 --An Old History Book (1)
 	--.accept 337 >> Accept An Old History Book
@@ -1939,7 +1939,7 @@ step
     .goto Duskwood,19.59,37.28
     >>击杀 |cRXP_ENEMY_摩拉迪姆|r。拾取他的 |cRXP_LOOT_头骨|r
     >>|cRXP_ENEMY_摩拉迪姆|r |cRXP_WARN_是一名 30 级精英，攻击力很高，但移动速度较慢。如有需要，尽量绕着大型树木风筝他|r
-    >>|cRXP_WARN_如果现在找不到队伍，稍后还有机会完成这一步|r
+    >>|cRXP_WARN_You will have another chance later to complete this step if you're unable to find a group now|r
     .complete 228,1 --1/1 Mor'ladim's Skull
     .unitscan 摩拉迪姆
 step
@@ -2096,7 +2096,7 @@ step << Mage
     .goto Stormwind City,43.08,80.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_科林·玛伦|r 对话
     .turnin 1076 >> 交任务 西部荒野中的恶魔
-    .target 如果需要购买食物
+    .target Collin Mauren
 step << Shaman
 	.goto Stormwind City,61.822,83.991
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_先知安布洛尔|r 对话
@@ -2178,7 +2178,7 @@ step << !Mage
     .goto Stormwind City,43.08,80.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_科林·玛伦|r 对话
     .turnin 1076 >> 交任务 西部荒野中的恶魔
-    .target 旅店老板塞琳尼
+    .target Collin Mauren
 step
     #completewith next
     .goto Stormwind City,29.2,74.0,20,0
@@ -2236,7 +2236,7 @@ step
     .goto StormwindClassic,48.079,30.913,10,0
     .goto StormwindClassic,49.193,30.285
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_巴隆斯·阿历克斯顿|r 对话
-    .accept 389 >> 接受任务 巴基尔·斯瑞德
+    .accept 389 >> 接受任务巴基尔·斯瑞德
     .target 巴隆斯·阿历克斯顿
 step << Hunter
     .goto StormwindClassic,61.609,15.269
@@ -2877,7 +2877,7 @@ step
 step
 	#label end
     .goto Ironforge,55.51,47.75
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .fly Wetlands>> 飞往湿地
     .target 格莱斯·瑟登
     .zoneskip Wetlands
@@ -2887,9 +2887,9 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC 生存指南 A
-#subgroup RXP 生存 指南 20-32
-#name 27-29 湿地
+#group RXP 燃烧的远征 生存指南 (联盟)
+#subgroup RXP Survival Guide 20-32
+#name 27-29 Wetlands
 #next 29-30级 灰谷
 
 step
@@ -2900,7 +2900,7 @@ step
     .target 卡尔·波兰
 step
     .goto Wetlands,8.509,55.697
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_詹姆斯·哈洛兰|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_詹姆斯·哈洛兰|r 对话
     .turnin 469 >> 交任务日常供货
     .turnin 484 >> 交任务小鳄鱼皮
     .accept 471 >> 接受任务学徒的职责
@@ -2927,18 +2927,18 @@ step
     .isQuestComplete 470
     .goto Wetlands,11.796,57.991
     .target 塞达
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_塞达|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞达|r 对话
     .turnin 470 >> 交任务搜寻软泥怪
 step
     .goto Wetlands,11.796,57.991
     .target 塞达
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_塞达|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞达|r 对话
     .accept 470 >> 接受任务搜寻软泥怪
 step
     .goto Wetlands,10.84,55.89
     .target 哈尔罗·巴纳比
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈尔罗·巴纳比|r 对话
-    .accept 472 >> 接受任务 丹莫德的陷落
+    .accept 472 >> 接受任务丹莫德的陷落
 step
     .goto Wetlands,10.0,56.8
     .target Valstag Ironjaw
@@ -3103,11 +3103,11 @@ step
     .mob 龙喉白骨守卫
 step
     #completewith next
-    .goto 1437/0,-1993.600,-3498.400,20 >> 走捷径前往维尔加挖掘场
+    .goto 1437/0,-1993.600,-3498.400,20 >> Take the shortcut to Whelgar's Excavation Site
     .subzoneskip 1036,1 -- angerfang encampment (orcs)
 step
     .goto Wetlands,38.17,50.88
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_奥莫尔·铁衣|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥莫尔·铁衣|r 对话
     .turnin 294 >>交任务奥莫尔的复仇
     .accept 295 >>接受任务奥莫尔的复仇
     .target 奥莫尔·铁衣
@@ -3157,7 +3157,7 @@ step
     .mob 杂斑刺喉龙
 step
     .goto Wetlands,38.17,50.88
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_奥莫尔·铁衣|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥莫尔·铁衣|r 对话
     .turnin 295 >>交任务奥莫尔的复仇
     .accept 296 >>接受任务奥莫尔的复仇
     .target 奥莫尔·铁衣
@@ -3211,7 +3211,7 @@ step
     .isOnQuest 943
 step
     .goto Wetlands,38.17,50.88
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_奥莫尔·铁衣|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥莫尔·铁衣|r 对话
     .turnin 296 >>交任务奥莫尔的复仇
     .target 奥莫尔·铁衣
 step
@@ -3275,7 +3275,7 @@ step
 step
     .isQuestComplete 470
     .goto Wetlands,11.796,57.991
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_塞达|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塞达|r 对话
     .turnin 470 >> 交任务搜寻软泥怪
     .target 塞达
 step
@@ -3287,7 +3287,7 @@ step
 step
     #label MenethilTurnins
     .goto Wetlands,8.54,55.73
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_詹姆斯·哈洛兰|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_詹姆斯·哈洛兰|r 对话
     .turnin 471 >>交任务学徒的职责
     .target 詹姆斯·哈洛兰
 step
@@ -3335,7 +3335,7 @@ step
 step
     .goto Wetlands,47.45,47.01
     >>点击 |cRXP_PICK_龙喉投石车|r
-    .turnin 465 >>交任务 纳克罗什的优势
+    .turnin 465 >>交任务纳克罗什的优势
     .accept 474 >>接受任务击败纳克罗什
 step
     .goto Wetlands,56.37,40.40
@@ -3346,7 +3346,7 @@ step
 step
     #completewith next
     .goto 1437/0,-2673.700,-3708.900,45,0
-    .goto 1437/0,-2601.200,-3707.000,40 >> |cRXP_WARN_从后方接近 |cRXP_ENEMY_纳克罗什酋长|r。更容易拉动一些 |cRXP_ENEMY_Orcs|r 围绕他|r
+    .goto 1437/0,-2601.200,-3707.000,40 >> |cRXP_WARN_Approach |cRXP_ENEMY_Chieftain Nek'rosh|r from the rear. It will be easier to pull some of the |cRXP_ENEMY_Orcs|r surrounding him|r
 step
     .goto Wetlands,53.459,54.663
     >>击杀 |cRXP_ENEMY_酋长内克罗什|r。拾取他的 |cRXP_LOOT_头部|r
@@ -3368,7 +3368,7 @@ step
     >>击杀 |cRXP_ENEMY_黑铁矮人|r, |cRXP_ENEMY_黑铁隧道工|r, |cRXP_ENEMY_黑铁破坏者|r 和 |cRXP_ENEMY_黑铁爆破手|r
     >>|cRXP_ENEMY_黑铁破坏者|r |cRXP_WARN_死亡时会施放|r |T135826:0|t[工兵自爆] |cRXP_WARN_，对附近单位造成火焰伤害|r
     >>|cRXP_ENEMY_黑铁爆破手|r |cRXP_WARN_会持续从远处投掷|r |T135826:0|t[炸弹] |cRXP_WARN_|r
-    >>|cRXP_WARN_停留在恶铁岭东边。如果可能的话，避免在丹莫德击杀他们|r
+    >>|cRXP_WARN_Stay at Direforge Hill to the east. Avoid killing them at Dun Modr if possible|r
     .complete 303,1 -- Dark Iron Dwarf slain (15)
     .mob 黑铁矮人
     .complete 303,2 -- Dark Iron Tunneler slain (5)
@@ -3400,7 +3400,7 @@ step
     >>击杀 |cRXP_ENEMY_黑铁矮人|r, |cRXP_ENEMY_黑铁隧道工|r, |cRXP_ENEMY_黑铁破坏者|r 和 |cRXP_ENEMY_黑铁爆破手|r
     >>|cRXP_ENEMY_黑铁破坏者|r |cRXP_WARN_死亡时会施放|r |T135826:0|t[工兵自爆] |cRXP_WARN_，对附近单位造成火焰伤害|r
     >>|cRXP_ENEMY_黑铁爆破手|r |cRXP_WARN_会持续从远处投掷|r |T135826:0|t[炸弹] |cRXP_WARN_|r
-    >>|cRXP_WARN_停留在恶铁岭东边。尽可能避免在丹莫德击杀它们|r
+    >>|cRXP_WARN_Stay at Direforge Hill to the east. Avoid killing them at Dun Modr if possible|r
     .complete 303,1 -- Dark Iron Dwarf slain (15)
     .mob 黑铁矮人
     .complete 303,2 -- Dark Iron Tunneler slain (5)
@@ -3418,7 +3418,7 @@ step
 step
     .goto Wetlands,49.665,18.231
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莫特雷·加玛森|r 对话
-    .turnin 303 >> 交任务 黑铁战争
+    .turnin 303 >> 交任务黑铁战争
     .target 莫特雷·加玛森
     .isQuestComplete 303
 step
@@ -3444,10 +3444,10 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC 生存指南 A
-#subgroup RXP 生存 指南 20-32
+#group RXP 燃烧的远征 生存指南 (联盟)
+#subgroup RXP Survival Guide 20-32
 #name 29-30级 灰谷
-#next 30-31 湿地
+#next 30-31 Wetlands
 
 step
     #completewith next
@@ -3483,60 +3483,60 @@ step
     #completewith ShamefulWaste
     .goto Ashenvale,34.41,47.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_黛琳希亚|r 对话
-    .fly Forest Song >> 飞往林歌神殿
+    .fly Forest Song >> Fly to Forest Song
     .target 黛琳希亚
     .subzoneskip 2358 --Forest Song
 step
     .goto 1440/1,-3149.800,2899.200
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳亚尔|r 对话
-    >>|cRXP_FRIENDLY_纳亚尔|r |cRXP_WARN_巡逻范围小|r
-    .target 多诺瓦·雪山
-    .accept 9526 >>接受任务夺回冥火岭
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gnarl|r
+    >>|cRXP_FRIENDLY_Gnarl|r |cRXP_WARN_patrols slightly|r
+    .target Gnarl
+    .accept 9526 >>Accept Reclaiming Felfire Hill
 step
     .goto 1440/1,-3215.500,2954.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_凯尼斯·静风|r 对话
-    .target 凯尼斯·静风
+    .target Kayneth Stillwind
     .turnin 4581 >>交任务 凯尼斯·静风
     .accept 1011 >>接受任务 被遗忘者的病菌
-    .accept 9519 >>接受任务失落的圣杯
+    .accept 9519 >>Accept The Lost Chalice
 step
     .goto 1440/1,-3260.400,2966.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哨兵卢希尔·星语|r 对话
-    .target 现在不要特意去完成这个
-    .accept 9518 >>接受任务毁灭的使者
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sentinel Luciel Starwhisper|r
+    .target Sentinel Luciel Starwhisper
+    .accept 9518 >>Accept Agents of Destruction
 step
     .goto 1440/1,-3286.700,2996.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_守备官维达尔|r 对话
-    .target +冬泉探路者
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Vindicator Vedaar|r
+    .target Vindicator Vedaar
     .accept 9516 >>接受任务 消灭军团
 step
     .goto 1440/1,-3323.700,3001.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伊莉亚娜|r 对话
-    .target +冬泉巢穴守卫
+    .target Illiyana
     .accept 1021 >>接受任务 身陷危险的树妖！
 step
     #label ShamefulWaste
     .goto 1440/1,-3307.000,2949.200
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_建筑师尼莫斯|r 对话
-    .target +冬泉图腾师
-    .accept 9517 >>接受任务可耻的浪费
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Architect Nemos|r
+    .target Architect Nemos
+    .accept 9517 >>Accept A Shameful Waste
 step
     .goto Azshara,11.90,77.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_加罗迪努斯|r 对话
-    .fp Azshara>> 获取艾萨拉的飞行路径
-    .target 使用 |T134865:0|t[空的火酒瓶] 来激发任务
+    .fp Azshara>> 开启艾萨拉的飞行路径
+    .target Jarrodenus
     .isOnQuest 1017
 step
     #completewith next
     .goto Azshara,11.90,77.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_加罗迪努斯|r 对话
-    .fly Forest Song>> 飞往林歌神殿
-    .target 击杀 Winterfall Furbolgs，拾取它们的 |T134865:0|t[空的火酒瓶]
+    .fly Forest Song>> Fly to Forest Song
+    .target Jarrodenus
     .subzoneskip 2358
     .subzoneskip 430
 step
     .goto 1440/1,-2994.000,2793.600
-    >>在大型纪念碑上拾取 |cRXP_PICK_Chalice of Elune|r
+    >>Loot the |cRXP_PICK_Chalice of Elune|r on the large monument
     .complete 9519,1 --|Chalice of Elune: 1/1
 step
     #loop
@@ -3545,25 +3545,25 @@ step
     .goto 1440/1,-2914.100,2763.800,15,0
     .goto 1440/1,-3023.600,2772.900,15,0
     .goto 1440/1,-2974.000,2686.500,15,0
-    >>在地上拾取 |cRXP_PICK_Tainted 木材|r。它们看起来像是位于萨提纳尔周围树木旁的小木堆
+    >>Loot the |cRXP_PICK_Tainted Wood|r on the ground. They look like small bundles of wood next to the trees around Satyrnaar
     .complete 9517,2 --|Satyrnaar Fel Wood: 5/5
 step
 #completewith next
 #optional
-    >>杀死 |cRXP_ENEMY_战歌伐木机|r、|cRXP_ENEMY_Horde Deforesters|r 和 |cRXP_ENEMY_Horde Scouts|r
-    >>拾取地上的 |cRXP_PICK_Lumber Piles|r。它们看起来像堆叠的木堆
+    >>Kill |cRXP_ENEMY_Warsong Shredders|r, |cRXP_ENEMY_Horde Deforesters|r and |cRXP_ENEMY_Horde Scouts|r
+    >>Loot the |cRXP_PICK_Lumber Piles|r on the ground. They look like stacked piles of wood
     .complete 9518,2 --|Warsong Shredder slain: 2/2
-    .mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 多诺瓦·雪山 对话
+    .mob +Warsong Shredder
     .complete 9518,3 --|Horde Deforester slain: 5/5
-    .mob 交任务冬泉熊怪的威胁
+    .mob +Horde Deforester
     .complete 9518,4 --|Horde Scout slain: 10/10
-    .mob 交任务冬泉火酒
+    .mob +Horde Scout
     .complete 9517,1 --|Warsong Lumber: 15/15
 step
-    >>击杀 |cRXP_ENEMY_监工古尔萨克|r
+    >>Kill |cRXP_ENEMY_Overseer Gorthak|r
     .goto 1440/1,-3419.300,2383.000
     .complete 9518,1 --|Overseer Gorthak slain: 1/1
-    .mob 冬泉图腾师
+    .mob Overseer Gorthak
 step
 #loop
     .goto 1440/1,-3329.900,2429.100,0
@@ -3571,25 +3571,25 @@ step
     .goto 1440/1,-3141.600,2410.000,40,0
     .goto 1440/1,-3306.200,2618.000,40,0
     .goto 1440/1,-3412.900,2651.100,40,0
-    >>击杀 |cRXP_ENEMY_战歌伐木机|r、|cRXP_ENEMY_Horde Deforesters|r 和 |cRXP_ENEMY_Horde Scouts|r
-    >>在地上拾取 |cRXP_PICK_Lumber Piles|r。它们看起来像堆叠的木材堆
+    >>Kill |cRXP_ENEMY_Warsong Shredders|r, |cRXP_ENEMY_Horde Deforesters|r and |cRXP_ENEMY_Horde Scouts|r
+    >>Loot the |cRXP_PICK_Lumber Piles|r on the ground. They look like stacked piles of wood
     .complete 9518,2 --|Warsong Shredder slain: 2/2
-    .mob 接受任务冬泉火酒
+    .mob +Warsong Shredder
     .complete 9518,3 --|Horde Deforester slain: 5/5
-    .mob 冬泉探路者
+    .mob +Horde Deforester
     .complete 9518,4 --|Horde Scout slain: 10/10
-    .mob 冬泉巢穴守卫
+    .mob +Horde Scout
     .complete 9517,1 --|Warsong Lumber: 15/15
 step
     #completewith demons
-    >>击杀 |cRXP_ENEMY_Mannoroc Lashers|r、|cRXP_ENEMY_Roaming Felguards|r 和 |cRXP_ENEMY_Searing Infernals|r。拾取他们的 |T134943:0|t[|cRXP_LOOT_恶魔的计划|r]
-    .use 23777 >>|cRXP_WARN_使用|r |T134943:0|t[|cRXP_LOOT_恶魔的计划|r] |cRXP_WARN_来激发任务|r
-    >>|cRXP_WARN_这个物品掉落率很低，不要费力去获取它|r
+    >>Kill |cRXP_ENEMY_Mannoroc Lashers|r, |cRXP_ENEMY_Roaming Felguards|r and |cRXP_ENEMY_Searing Infernals|r. Loot them for the |T134943:0|t[|cRXP_LOOT_Diabolical Plans|r]
+    .use 23777 >>|cRXP_WARN_Use the|r |T134943:0|t[|cRXP_LOOT_Diabolical Plans|r] |cRXP_WARN_to begin the quest|r
+    >>|cRXP_WARN_This item has a very low drop rate, don't go out of your way to get it|r
     .collect 23777,1,9520
     .accept 9520 >> 接受任务 恶魔的计划
-    .mob 接受任务堕入腐蚀
-    .mob 多诺瓦·雪山
-    .mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 多诺瓦·雪山 对话
+    .mob Roaming Felguard
+    .mob Searing Infernal
+    .mob Mannoroc Lasher
     --Seems low drop rate? might be worth skipping if bad luck
 step
 #label dirtmound
@@ -3601,7 +3601,7 @@ step
     .goto 1440/1,-3057.000,1953.400,40,0
     .goto 1440/1,-3155.700,1903.900,40,0
     .goto 1440/1,-3026.300,2057.500,0
-    >>点击地上的 |cRXP_PICK_Fertile Dirt Mounds|r
+    >>Click the |cRXP_PICK_Fertile Dirt Mounds|r on the ground
     .complete 9526,1
 step
 #label demons
@@ -3613,16 +3613,16 @@ step
     .goto 1440/1,-3061.900,1624.000,40,0
     .goto 1440/1,-3147.000,1935.900,40,0
     .goto 1440/1,-3168.500,1855.500,0
-    >>击杀 |cRXP_ENEMY_Mannoroc Lashers|r、|cRXP_ENEMY_Roaming Felguards|r 和 |cRXP_ENEMY_Searing Infernals|r
+    >>Kill |cRXP_ENEMY_Mannoroc Lashers|r, |cRXP_ENEMY_Roaming Felguards|r and |cRXP_ENEMY_Searing Infernals|r
     .complete 9516,1 --|Mannoroc Lasher slain: 6/6
-    .mob 交任务冬泉火酒
+    .mob +Mannoroc Lasher
     .complete 9516,2 --|Roaming Felguard slain: 6/6
-    .mob 接受任务堕入腐蚀
+    .mob +Roaming Felguard
     .complete 9516,3 --|Searing Infernal slain: 6/6
-    .mob 多诺瓦·雪山
+    .mob +Searing Infernal
 step
 #optional
-    .use 23777 >>|cRXP_WARN_使用|r |T134943:0|t[|cRXP_LOOT_恶魔的计划|r] |cRXP_WARN_来激发任务|r
+    .use 23777 >>|cRXP_WARN_Use the|r |T134943:0|t[|cRXP_LOOT_Diabolical Plans|r] |cRXP_WARN_to begin the quest|r
     .collect 23777,1,9520
     .accept 9520 >> 接受任务 恶魔的计划
     .itemcount 23777,1
@@ -3636,7 +3636,7 @@ step
     .goto Ashenvale,66.649,82.189
     >>击杀|cRXP_ENEMY_沼泽兽智者|r。拾取 |cRXP_LOOT_陨落的月亮石|r
     .complete 1035,1
-    .mob 回到费伍德森林，通过木喉要塞隧道
+    .mob Shadethicket Oracle
     .isOnQuest 1035
 step
     #requires slimes
@@ -3674,7 +3674,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_布拉高克|r 对话
     .fp Ratchet >> 获取棘齿城飞行路径
     .disablecheckbox
-    .fly Forest Song >> 飞往林歌神殿
+    .fly Forest Song >> Fly to Forest Song
     .target 布拉高克
     .isOnQuest 1017
     .zoneskip The Barrens,1
@@ -3682,54 +3682,54 @@ step
 step
     .goto 1440/1,-3215.400,2954.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_凯尼斯·静风|r 对话
-    .target 凯尼斯·静风
-    .turnin 9519 >>交任务 失落的圣杯
+    .target Kayneth Stillwind
+    .turnin 9519 >>Turn in The Lost Chalice
     .turnin 1011 >>交任务 被遗忘者的病菌
 step
     .goto 1440/1,-3262.000,2967.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哨兵卢希尔·星语|r 对话
-    .target +死木复仇者
-    .turnin 9518 >>交任务 毁灭的使者
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sentinel Luciel Starwhisper|r
+    .target Sentinel Luciel Starwhisper
+    .turnin 9518 >>Turn in Agents of Destruction
 step
     .goto 1440/1,-3285.700,2995.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_守备官维达尔|r 对话
-    .target 点击北方 熊怪 营地的 Deadwood 大锅
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Vindicator Vedaar|r
+    .target Vindicator Vedaar
     .turnin 9516 >>交任务 消灭军团
 step
     .goto 1440/1,-3285.700,2995.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_守备官维达尔|r 对话
-    .target +死木萨满祭司
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Vindicator Vedaar|r
+    .target Vindicator Vedaar
     .turnin 9520 >>交任务 恶魔的计划
     .isOnQuest 9520
 step
     .goto 1440/1,-3154.100,2898.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳亚尔|r 对话
-    >>|cRXP_FRIENDLY_纳亚尔|r |cRXP_WARN_略微巡逻|r
-    .target 交任务堕入腐蚀
-    .turnin 9517 >>交任务 可耻的浪费
-    .turnin 9526 >>交任务 夺回冥火岭
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gnarl|r
+    >>|cRXP_FRIENDLY_Gnarl|r |cRXP_WARN_patrols slightly|r
+    .target Gnarl
+    .turnin 9517 >>Turn in A Shameful Waste
+    .turnin 9526 >>Turn in Reclaiming Felfire Hill
 step
     .goto 1440/1,-2817.500,2949.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_安妮莉亚|r对话
-    .target 接受任务神秘的粘液
+    .target Anilia
     .turnin 1021 >>交任务 身陷危险的树妖！
     .accept 1031 >>接受任务 塞纳留斯的树枝
 step
     .goto Ashenvale,77.99,42.41
-    >>击杀 |cRXP_ENEMY_加萨里斯|r。从他身上拾取 |cRXP_LOOT_塞纳留斯的树枝|r
+    >>Kill |cRXP_ENEMY_Geltharis|r. Loot him for his |cRXP_LOOT_Branch of Cenarius|r
     .complete 1031,1
-    .mob 杀死 Deadwood Den Watchers、Deadwood Den Avengers 和 Deadwood Den Shamans
+    .mob Geltharis
 step
     .goto 1440/1,-3323.000,3000.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伊莉亚娜|r 对话
-    .target +死木复仇者
+    .target Illiyana
     .turnin 1031 >>交任务 塞纳留斯的树枝
     .accept 1032 >> 接受任务 猎杀萨特！
     .xp <31,1
 step
     .goto 1440/1,-3323.000,3000.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伊莉亚娜|r 对话
-    .target +死木守卫
+    .target Illiyana
     .turnin 1031 >>交任务 塞纳留斯的树枝
 step
     >>击杀 |cRXP_ENEMY_萨特|r, 拾取 |cRXP_LOOT_角|r
@@ -3740,13 +3740,13 @@ step
 step
     .goto 1440/1,-3323.100,3001.600
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伊莉亚娜|r 对话
-    .target 如果你找到了 |T136232:0|t[木喉熊怪的盟友]，还不要从这个物品接任务
+    .target Illiyana
     .turnin 1032 >>交任务 猎杀萨特！
     .isQuestComplete 1032
 step
 #completewith next
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索拉莱斯·远风|r 对话
-    .target 索拉莱斯·远风
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Suralais Farwind|r
+    .target Suralais Farwind
     .goto 1440/1,-3205.700,3001.200
     .fly Astranaar >>飞往阿斯特兰纳
 step
@@ -3804,10 +3804,10 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC 生存指南 A
-#subgroup RXP 生存 指南 20-32
-#name 30-31 湿地
-#next 31-32 暮色森林/STV
+#group RXP 燃烧的远征 生存指南 (联盟)
+#subgroup RXP Survival Guide 20-32
+#name 30-31 Wetlands
+#next 31-32 Duskwood/STV
 
 step
     #optional
@@ -3841,7 +3841,7 @@ step
     .isQuestTurnedIn 270
 step
     #completewith PleaTurnin
-    .subzone 205 >> 前往丹莫德
+    .subzone 205 >> Travel to Dun Modr
 step
     .goto Wetlands,49.905,18.240
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拉格·加玛森|r 对话
@@ -3888,7 +3888,7 @@ step
     .goto Wetlands,49.908,18.233
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拉格·加玛森|r 对话
     .turnin 633 >>交任务萨多尔大桥
-    .accept 634 >>接受任务 请求援助
+    .accept 634 >>接受任务请求援助
     .target 拉格·加玛森
 step
     #completewith next
@@ -3960,12 +3960,12 @@ step << Mage
     .zone Ironforge >> |cRXP_WARN_施放|r |T135757:0|t[传送：铁炉堡]
 step << Mage
     .goto Ironforge,27.18,8.60
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_丁克|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_丁克|r 对话
     .trainer >> 训练你的职业技能
     .target 丁克
 step << Shaman
     .goto Ironforge,55.436,28.942
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_先知亚瓦德|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_先知亚瓦德|r 对话
     .accept 9551 >> 接受任务空气的召唤
     .trainer >> 训练你的职业技能
     .target 先知亚瓦德
@@ -3981,19 +3981,19 @@ step << Rogue/Warlock
 step
     .goto Ironforge,63.50,67.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨拉·巴鲁|r 对话
-    .turnin 637 >> 交任务 苏利·巴鲁的信
+    .turnin 637 >> 交任务苏利·巴鲁的信
     .timer 17,苏利·巴鲁的信剧情
     .accept 683 >> 接受任务萨拉·巴鲁的请求
     .target 萨拉·巴鲁
 step << Hunter/Warrior
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_雷格努斯·雷石|r 对话 << Hunter
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯夫·重锤|r 对话 << Warrior
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷格努斯·雷石|r 对话 << Hunter
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Kelv Sternhammer|r << Warrior
     .goto Ironforge,69.872,82.890 << Hunter
     .goto 1455/0,-1269.700,-5047.600 << Warrior
     .trainer >> 训练你的职业技能
     .accept 1718 >> 接受任务岛民 << Warrior
     .target 雷格努斯·雷石 << Hunter
-    .target 与萨尔法对话来交任务 << Warrior
+    .target Kelv Sternhammer << Warrior
 step
     .goto Ironforge,72.74,94.03
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_飞行员比罗·长须|r 对话
@@ -4075,9 +4075,9 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC 生存指南 A
-#subgroup RXP 生存 指南 20-32
-#name 31-32 暮色森林/STV
+#group RXP 燃烧的远征 生存指南 (联盟)
+#subgroup RXP Survival Guide 20-32
+#name 31-32 Duskwood/STV
 #next 32-33级 闪光平原
 
 step << !Mage
@@ -4180,7 +4180,7 @@ step
     .accept 1243 >> 接受任务失踪的使节
     .target 埃林·提亚斯
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_牛顿·伯恩赛德|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_牛顿·伯恩赛德|r 对话
     .goto Stormwind City,57.00,72.88
     .bankdeposit 2784,5849 >> 将以下物品存入你的银行：
     >>|T134187:0|t[麝鼠根] -- 2784
@@ -4257,7 +4257,7 @@ step
     .target 旅店老板斯密茨
 step
     .goto Duskwood,73.872,44.406
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_旅店老板崔莱尼|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_旅店老板崔莱尼|r 对话
     .home >> 将你的炉石设置为暮色森林
     .target 旅店老板崔莱尼
     --xx nosubzone. check on ptr
@@ -4416,7 +4416,7 @@ step << Shaman
 step << Shaman
 	#requires FlowerX
     .goto Duskwood,75.81,45.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 在屋内与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊瓦夫人|r 对话，NPC在里面
     .turnin 98 >> 交任务斯塔文的传说
     .target 伊瓦夫人
 step << Shaman
@@ -4554,7 +4554,7 @@ step
     .goto Duskwood,19.59,37.28
     >>击杀 |cRXP_ENEMY_摩拉迪姆|r。拾取他的 |cRXP_LOOT_头骨|r
     >>|cRXP_ENEMY_摩拉迪姆|r |cRXP_WARN_是一名 30 级精英，攻击力很高，但移动速度较慢。如有需要，尽量绕着大型树木风筝他|r
-    >>|cRXP_WARN_如果现在找不到队伍，稍后还有机会完成这一步|r
+    >>|cRXP_WARN_You will have another chance later to complete this step if you're unable to find a group now|r
     .complete 228,1 --1/1 Mor'ladim's Skull
     .unitscan 摩拉迪姆
 step
@@ -4658,7 +4658,7 @@ step
     .target 维克托·安特拉斯
 step
     .goto Duskwood,75.81,45.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 在屋内与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊瓦夫人|r 对话，NPC在里面
     .turnin 101 >> 交任务惩罚图腾
     .target 伊瓦夫人
 step
@@ -4683,7 +4683,7 @@ step << !Shaman
 step << !Shaman
 	#requires FlowerX
     .goto Duskwood,75.81,45.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 在屋内与 |cRXP_FRIENDLY_伊瓦夫人|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊瓦夫人|r 对话，NPC在里面
     .turnin 98 >> 交任务斯塔文的传说
     .target 伊瓦夫人
 step
@@ -4896,7 +4896,7 @@ step << Mage
     .accept 1301 >> 接受任务詹姆斯·海厄尔
     .target 科诺尔·瑞沃斯
 step << Mage
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_牛顿·伯恩赛德|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_牛顿·伯恩赛德|r 对话
     .goto Stormwind City,57.00,72.88
     .bankwithdraw 2784,5849 >> 从你的银行中取出以下物品：
     >>|T134187:0|t[麝鼠根] -- 2784
@@ -4962,7 +4962,7 @@ step
     .collect 3712,10,555,1
     .target 拍卖师亚克森
 step << !Mage
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_牛顿·伯恩赛德|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_牛顿·伯恩赛德|r 对话
     .goto Stormwind City,57.00,72.88
     .bankwithdraw 2784,5849,23750 >> 从你的银行中取出以下物品：
     >>|T134187:0|t[麝鼠根] -- 2784
@@ -5146,7 +5146,7 @@ step << Gnome !Warlock/Dwarf !Paladin
 step
     #label FlyWetlands
     .goto Ironforge,55.501,47.742
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
 	.fly Wetlands >> 飞往湿地
     .target 格莱斯·瑟登
     .zoneskip Darnassus
@@ -5267,7 +5267,7 @@ step << Draenei !Paladin
 step << Shaman
     #completewith next
     .goto The Exodar,42.29,71.54
-    .zone The Exodar >> Enter The Exodar through the back entrance (NOT TRANSLATED IN :zhCN YET)
+    .zone The Exodar >> 从后门进入埃索达
 step << Shaman
     #completewith next
     .goto The Exodar,27.90,29.43,10 >> 沿斜坡前去找 |cRXP_FRIENDLY_先知诺布杜|r

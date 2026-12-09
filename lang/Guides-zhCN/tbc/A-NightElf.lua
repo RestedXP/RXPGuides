@@ -948,7 +948,7 @@ step
     .target 塔隆凯·捷根
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|在树顶上与 |cRXP_FRIENDLY_塔隆凯·捷根|r 对话
     .turnin 932 >> 交任务  扭曲的仇恨
-    .turnin 2459 >> 交任务 噬梦者菲罗斯塔
+    .turnin 2459 >> 交任务  噬梦者菲罗斯塔
 step
     .goto Teldrassil,55.83,58.31,40,0
     .goto Teldrassil,50.22,53.83
@@ -1359,7 +1359,7 @@ step
 step
     .isOnQuest 938
     .goto Teldrassil,38.32,34.36
-    >>|cRXP_WARN_Escort |cRXP_FRIENDLY_Mist|r to|r |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_护送 |cRXP_FRIENDLY_密斯特|r 到|r |cRXP_FRIENDLY_哨兵阿瑞尼亚·碎云|r
     .complete 938,1
 step
     .isQuestComplete 938
@@ -1417,7 +1417,7 @@ step
     #xprate >1.49 << !Hunter
     .goto Teldrassil,38.32,34.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哨兵阿瑞尼亚·碎云|r 对话
-    .turnin 937 >> 交任务 神谕林地
+    .turnin 937 >> 交任务  神谕林地
     .target 哨兵阿瑞尼亚·碎云
     .accept 940 >> 接受任务 泰达希尔
 step

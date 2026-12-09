@@ -1453,7 +1453,7 @@ step
     .dungeon RFC
 step
     >>|cRXP_WARN_如果可能，让队友共享以下任务|r
-    >>|cRXP_WARN_Skip this step if nobody has these quests|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_如果没有人有这些任务，跳过此步|r
     .accept 5722 >>接受任务 寻找背包
     .accept 5723 >>接受任务 试探敌人
     .dungeon RFC
@@ -1588,8 +1588,8 @@ step
 step
     .goto The Barrens,52.26,31.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_图加|r 对话
-    .turnin 870 >>交任务  遗忘之池
-    .accept 877 >>接受任务死水绿洲
+    .turnin 870 >>交任务 遗忘之池
+    .accept 877 >>接受任务 死水绿洲
     .target 图加·符文图腾
 step
     #label EcheyakeePickup
@@ -1932,7 +1932,7 @@ step
 step
     #completewith SetCampTaurajoHS
     >>击杀 |cRXP_ENEMY_雷角蜥蜴|r. 拾取并获得 |cRXP_LOOT_Horn|r
-    >>|cRXP_WARN_This does not have to be completed now|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_这个任务不必现在完成|r
     .complete 821,3 --Thunder Lizard Horn (1)
     .mob 雷角蜥蜴
 step
@@ -1977,7 +1977,7 @@ step
     .turnin 4921 >>交任务  在战斗中失踪
     .target 曼科里克
     .goto The Barrens,51.95,31.58
-    .turnin 877 >>交任务  死水绿洲
+    .turnin 877 >>交任务死水绿洲
     .accept 880 >>接受任务变异的生物
     .target 图加·符文图腾
     .goto The Barrens,52.26,31.93
@@ -2383,7 +2383,7 @@ step
     .mob 雷角蜥蜴
 step
     #completewith next
-    >>Kill |cRXP_ENEMY_Bristleback Quilboars|r. Loot them for their |cRXP_LOOT_Tusks|r (NOT TRANSLATED IN :zhCN YET)
+    >>击杀 |cRXP_ENEMY_刺背野猪人|r。拾取它们的 |cRXP_LOOT_獠牙|r
     >>|cRXP_WARN_请保留|r|cRXP_LOOT_你获得的 |T134128:0|t[|r血之碎片|cRXP_WARN_]|r
 	.complete 878,1 --Kill Bristleback Water Seeker (x6)
     .mob 刺背寻水者
@@ -2439,7 +2439,7 @@ step
     .goto The Barrens,52.41,53.07,60,0
     .goto The Barrens,52.32,53.71,60,0
     .goto The Barrens,51.39,54.22,60,0
-    >>Kill |cRXP_ENEMY_Bristleback Quilboars|r. Loot them for their |cRXP_LOOT_Tusks|r (NOT TRANSLATED IN :zhCN YET)
+    >>击杀 |cRXP_ENEMY_刺背野猪人|r。拾取它们的 |cRXP_LOOT_獠牙|r
     >>|cRXP_WARN_请保留|r|cRXP_LOOT_你获得的 |T134128:0|t[|r血之碎片|cRXP_WARN_]|r
 	.complete 878,1 --Kill Bristleback Water Seeker (x6)
     .mob 刺背寻水者
@@ -2570,9 +2570,9 @@ step
     .accept 1095 >>接受任务 新的指示
     .target 斯布特瓦夫
     .goto The Barrens,62.98,37.22
-    .turnin 865 >>交任务  一定是因为角
+    .turnin 865 >>交任务一定是因为角
     .turnin 1069 >>交任务  深苔蜘蛛的卵
-    .accept 1491 >>接受任务智慧饮料
+    .accept 1491 >>接受任务 智慧饮料
     .target 麦伯克·米希瑞克斯
     .goto The Barrens,62.37,37.62
     .turnin 821 >>交任务  老陈的空酒桶
@@ -2586,7 +2586,7 @@ step
     .accept 1095 >>接受任务 新的指示
     .target 斯布特瓦夫
     .goto The Barrens,62.98,37.22
-    .turnin 865 >>交任务  一定是因为角
+    .turnin 865 >>交任务一定是因为角
     .turnin 1069 >>交任务  深苔蜘蛛的卵
     .target 麦伯克·米希瑞克斯
     .goto The Barrens,62.37,37.62
@@ -2668,7 +2668,7 @@ step
     .target 曼科里克
     .goto The Barrens,51.95,31.58
     .turnin 880 >>交任务  变异的生物
-    .accept 1489 >>接受任务 哈缪尔·符文图腾
+    .accept 1489 >>接受任务哈缪尔·符文图腾
     .accept 3301 >>接受任务 茉拉·符文图腾
     .target 图加·符文图腾
     .goto The Barrens,52.26,31.93
@@ -3069,7 +3069,7 @@ step
 step
     .goto Thunder Bluff,78.61,28.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈缪尔|r 对话
-    .turnin 1489 >> 交任务  哈缪尔·符文图腾
+    .turnin 1489 >> 交任务哈缪尔·符文图腾
     .accept 1490 >> 接受任务 纳拉·蛮鬃
     .target 大德鲁伊哈缪尔·符文图腾
     .dungeon WC << !Druid
@@ -3749,14 +3749,14 @@ step
     .goto The Barrens,48.18,32.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_菲拉|r 对话
     .turnin 6981 >> 交任务  发光的碎片
-    .accept 3369 >> 接受任务 在噩梦中
+    .accept 3369 >> 接受任务在噩梦中
     .target 菲拉·古风
     .isOnQuest 6981
     .dungeon WC
 step
     .goto The Barrens,48.18,32.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_菲拉|r 对话
-    .accept 3369 >> 接受任务 在噩梦中
+    .accept 3369 >> 接受任务在噩梦中
     .target 菲拉·古风
     .isQuestTurnedIn 6981
     .dungeon WC
@@ -3886,7 +3886,7 @@ step
     >>击杀 |cRXP_ENEMY_督军克罗姆扎|r当他出现后。拾取他掉落在地上的 |cRXP_PICK_旗帜|r
     >>|cRXP_WARN_小心！他是一个强力精英，并且至少有两个|r |cRXP_ENEMY_科卡尔|r |cRXP_WARN_怪物守卫|r
     >>|cRXP_WARN_他可能需要最长 3 分钟才会刷新|r
-    .link https://www.youtube.com/watch?v=xrm0PWe5wf4 >>|cRXP_WARN_点击此处查看如何风筝的指南视频|r |cRXP_ENEMY_督军克罗姆扎|r
+    .link https://www.youtube.com/watch?v=xrm0PWe5wf4 >>|cRXP_WARN_点击此处查看指南视频风筝|r |cRXP_ENEMY_督军克罗姆扎|r
     .complete 4021,1 --Piece of Krom'zar's Banner (1)
     .unitscan 督军克罗姆扎
     .isOnQuest 4021
@@ -4040,8 +4040,8 @@ step
 step
     #xprate <1.5
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_耶努萨克雷|r, |cRXP_FRIENDLY_凯朗|r, |cRXP_FRIENDLY_米苏瓦|r 和 |cRXP_FRIENDLY_玛鲁凯|r 对话
-    .turnin 6562 >>交任务  帮助耶努萨克雷
-    .accept 6563 >>接受任务 阿库麦尔的精华
+    .turnin 6562 >>交任务帮助耶努萨克雷
+    .accept 6563 >>接受任务阿库麦尔的精华
     .accept 6921 >>接受任务废墟之间
     .target 耶努萨克雷
     .goto Ashenvale,11.56,34.29
@@ -4058,8 +4058,8 @@ step
 step
     #xprate <1.5
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_耶努萨克雷|r, |cRXP_FRIENDLY_凯朗|r, |cRXP_FRIENDLY_米苏瓦|r 和 |cRXP_FRIENDLY_玛鲁凯|r 对话
-    .turnin 6562 >>交任务  帮助耶努萨克雷
-    .accept 6563 >>接受任务 阿库麦尔的精华
+    .turnin 6562 >>交任务帮助耶努萨克雷
+    .accept 6563 >>接受任务阿库麦尔的精华
     .target 耶努萨克雷
     .goto Ashenvale,11.56,34.29
     .accept 216 >>接受任务蓟皮熊怪的麻烦
@@ -4068,7 +4068,7 @@ step
     .accept 6462 >>接受任务巨魔符咒
     .target 米苏瓦
     .goto Ashenvale,11.65,34.85
-    .accept 6442 >>接受任务 佐拉姆海岸的纳迦
+    .accept 6442 >>接受任务佐拉姆海岸的纳迦
     .target 玛鲁凯
     .goto Ashenvale,11.69,34.90
     .dungeon !BFD
@@ -4186,16 +4186,16 @@ step
     .goto Kalimdor,44.53,34.86,20,0
     >>击杀 |cRXP_ENEMY_黑暗深渊海潮祭司|r，并拾取她们的 |T134332:0|t[|cRXP_LOOT_潮湿便笺|r]，使用它来开启任务
     .collect 16790,1,6564 --Collect Damp Note (1)
-    .accept 6564 >> 接受任务 上古之神的仆从
+    .accept 6564 >> 接受任务上古之神的仆从
     .mob 黑暗深渊海潮祭司
     .use 16790
 step
     #xprate <1.5
     #completewith EnterBFD
     .goto Ashenvale,11.56,34.29,0
-    >>|cRXP_WARN_Optionally talk to|r |cRXP_FRIENDLY_Je'neu Sancrea|r |cRXP_WARN_back at Zoram'gar Outpost to get another BFD follow-up quest|r (NOT TRANSLATED IN :zhCN YET)
-    .turnin 6564 >>交任务  上古之神的仆从
-    .accept 6565 >>接受任务 上古之神的仆从
+    >>|cRXP_WARN_可选择返回佐拉姆加前哨站与|r |cRXP_FRIENDLY_耶努萨克雷|r |cRXP_WARN_对话，接取另一个黑暗深渊的后续任务|r
+    .turnin 6564 >>交任务上古之神的仆从
+    .accept 6565 >>接受任务上古之神的仆从
     .target 耶努萨克雷
     .dungeon BFD
 step
@@ -4269,9 +4269,9 @@ step
 step
     #xprate >1.49
     .goto Ashenvale,11.56,34.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Je'neu|r (NOT TRANSLATED IN :zhCN YET)
-    .turnin 6562 >>交任务  帮助耶努萨克雷
-    .accept 6563 >>接受任务 阿库麦尔的精华
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_耶努萨|r 对话
+    .turnin 6562 >>交任务帮助耶努萨克雷
+    .accept 6563 >>接受任务阿库麦尔的精华
     .accept 6921 >>接受任务废墟之间
     .target 耶努萨克雷
     .dungeon BFD
@@ -4299,7 +4299,7 @@ step
     .goto Kalimdor,44.53,34.86,20,0
     >>击杀 |cRXP_ENEMY_黑暗深渊海潮祭司|r，并拾取她们的 |T134332:0|t[|cRXP_LOOT_潮湿便笺|r]，使用它来开启任务
     .collect 16790,1,6564 --Collect Damp Note (1)
-    .accept 6564 >> 接受任务 上古之神的仆从
+    .accept 6564 >> 接受任务上古之神的仆从
     .mob 黑暗深渊海潮祭司
     .use 16790
     .dungeon BFD
@@ -4307,9 +4307,9 @@ step
     #xprate >1.49
     #completewith EnterBFD
     .goto Ashenvale,11.56,34.29,0
-    >>|cRXP_WARN_Optionally talk to|r |cRXP_FRIENDLY_Je'neu Sancrea|r |cRXP_WARN_back at Zoram'gar Outpost to get another BFD follow-up quest|r (NOT TRANSLATED IN :zhCN YET)
-    .turnin 6564 >>交任务  上古之神的仆从
-    .accept 6565 >>接受任务 上古之神的仆从
+    >>|cRXP_WARN_可选择返回佐拉姆加前哨站与|r |cRXP_FRIENDLY_耶努萨克雷|r |cRXP_WARN_对话，接取另一个黑暗深渊的后续任务|r
+    .turnin 6564 >>交任务上古之神的仆从
+    .accept 6565 >>接受任务上古之神的仆从
     .target 耶努萨克雷
     .dungeon BFD
 step
@@ -4335,7 +4335,7 @@ step
     .dungeon BFD
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斥候塞尔瑞德|r 对话
-    .accept 6561 >>接受任务 黑暗深渊中的恶魔
+    .accept 6561 >>接受任务黑暗深渊中的恶魔
     .target 斥候塞尔瑞德
     .dungeon BFD
 step
@@ -4371,7 +4371,7 @@ step
     .dungeon BFD
 step
     #completewith BFDTurnins
-    .zone Ashenvale >>Exit the dungeon (NOT TRANSLATED IN :zhCN YET)
+    .zone Ashenvale >>离开地下城
     >>|cRXP_WARN_如果你愿意，可以先|r击杀 |cRXP_ENEMY_|r阿库麦尔|cRXP_WARN_。这是副本的最终首领|r
     .dungeon BFD
 step
@@ -4399,12 +4399,12 @@ step
     .goto Ashenvale,11.56,34.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_耶努萨克雷|r 对话
     .turnin 6563 >>交任务阿库麦尔的精华
-    .turnin 6564 >>交任务  上古之神的仆从
+    .turnin 6564 >>交任务上古之神的仆从
     .target 耶努萨克雷
 step
     .goto Ashenvale,11.56,34.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_耶努萨克雷|r 对话
-    .turnin 6565 >>交任务  上古之神的仆从
+    .turnin 6565 >>交任务上古之神的仆从
     .target 耶努萨克雷
     .dungeon BFD
     .isQuestComplete 6565
@@ -4497,7 +4497,7 @@ step
 step
     .goto Thunder Bluff,75.65,31.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳拉|r 对话
-    .turnin 914 >>交任务  尖牙德鲁伊
+    .turnin 914 >>交任务尖牙德鲁伊
     .target 纳拉·蛮鬃
     .isQuestComplete 914
     .dungeon WC
@@ -4595,7 +4595,7 @@ step
     #xprate <1.5
     .goto The Barrens,62.37,37.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_麦伯克|r 对话
-    .turnin 1491 >>交任务智慧饮料
+    .turnin 1491 >>交任务  智慧饮料
     .target 麦伯克·米希瑞克斯
     .dungeon !WC
 step
@@ -4866,7 +4866,7 @@ step << Rogue
 step << Rogue/Druid
     #completewith MissionProbable
     .goto The Barrens,57.63,7.48,120,0
-    .subzone 382 >> Travel to The Sludge Fen (NOT TRANSLATED IN :zhCN YET)
+    .subzone 382 >> 前往淤泥沼泽
     .isOnQuest 30 << Druid
 step << Druid
     .goto The Barrens,56.67,8.32

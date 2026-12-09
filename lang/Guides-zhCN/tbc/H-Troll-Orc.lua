@@ -33,7 +33,7 @@ step << Warlock
     .goto Durotar,42.59,69.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_鲁赞|r 对话
     .accept 1485 >>接受任务 邪灵劣魔
-    .target 鲁赞
+    .target Ruzan
 step << Warrior/Shaman
     .goto Durotar,42.59,67.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多克纳|r 对话
@@ -252,7 +252,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_鲁赞|r 对话
     .turnin 1485 >>交任务 邪灵劣魔
     .accept 1499 >>接受任务 邪灵劣魔
-    .target 鲁赞
+    .target Ruzan
 step << Warlock
     #completewith Gornek2
     .cast 688 >>|cRXP_WARN_施放|r |T136218:0|t[召唤小鬼]
@@ -1183,7 +1183,7 @@ step << !Shaman !Hunter !Warlock
     #label RazorHill1
     #completewith next
     .goto Durotar,54.53,58.69
-    .deathskip >>Travel to the waypoint arrow (or further north of it), then die and respawn at the |cRXP_FRIENDLY_Spirit Healer|r (NOT TRANSLATED IN :zhCN YET)
+    .deathskip >>前往路径箭头所指位置（或更靠北的地方），然后送死并在 |cRXP_FRIENDLY_灵魂医者|r 处虚弱复活
 step << !Shaman !Hunter !Warlock
     #xprate <1.5 << !Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 托尔卡|r、|cRXP_FRIENDLY_奥戈尼尔|r 和 |cRXP_FRIENDLY_加索克|r 对话
@@ -1725,7 +1725,7 @@ step << skip -- Warlock
     #completewith next
     .goto Undercity,66.11,26.81,20,0
     .goto Undercity,66.07,37.02,20,0
-    .goto Undercity,67.74,37.96,20 >>Take the elevator down into the Undercity (NOT TRANSLATED IN :zhCN YET)
+    .goto Undercity,67.74,37.96,20 >>乘坐电梯下到幽暗城
 step << skip -- Warlock
     .goto Undercity,67.74,37.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_诺曼|r 对话
@@ -1735,7 +1735,7 @@ step << skip -- Warlock
 step << skip -- Warlock
     #completewith next
     .goto Undercity,66.07,37.02,20,0
-    .goto Undercity,66.11,26.81,20 >>Take the elevator back up (NOT TRANSLATED IN :zhCN YET)
+    .goto Undercity,66.11,26.81,20 >>乘坐电梯返回楼上
 step << !Shaman !Hunter !Warlock
     #completewith PorttoSilvermoon
     .goto Undercity,62.0,11.3,18 >>从这里上楼梯
@@ -2229,7 +2229,7 @@ step
     #label RazorHill1
     #completewith next
     .goto Durotar,54.53,58.69
-    .deathskip >>Travel to the waypoint arrow (or further north of it), then die and respawn at the |cRXP_FRIENDLY_Spirit Healer|r (NOT TRANSLATED IN :zhCN YET)
+    .deathskip >>前往路径箭头所指位置（或更靠北的地方），然后送死并在 |cRXP_FRIENDLY_灵魂医者|r 处虚弱复活
 step << Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|r |cRXP_FRIENDLY_奥戈尼尔·魂痕|r, |cRXP_FRIENDLY_加索克|r 和 |cRXP_FRIENDLY_厨师托尔卡|r 对话
     .turnin 823 >>交任务 向奥戈尼尔报告
@@ -3144,7 +3144,7 @@ step
     #label RazorHill1
     #completewith RazorHill3
     .goto Durotar,54.53,58.69
-    .deathskip >>Travel to the waypoint arrow (or further north of it), then die and respawn at the |cRXP_FRIENDLY_Spirit Healer|r (NOT TRANSLATED IN :zhCN YET)
+    .deathskip >>前往路径箭头所指位置（或更靠北的地方），然后送死并在 |cRXP_FRIENDLY_灵魂医者|r 处虚弱复活
 step
     #label RazorHill3
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 奥戈尼尔·魂痕|r, |cRXP_FRIENDLY_加索克|r 和 |cRXP_FRIENDLY_厨师托尔卡|r 对话
@@ -3731,7 +3731,7 @@ step << !Tauren
     #softcore
     #completewith Xroads1
     .goto The Barrens,50.72,32.61
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .subzoneskip 380
 step << !Tauren
     #hardcore
@@ -3821,7 +3821,7 @@ step << !Tauren
     #xprate <1.5
     #softcore
     #completewith PoolsTurnin
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step << !Tauren
     #xprate <1.5
     #label FungalSporesComplete
@@ -4078,7 +4078,7 @@ step << !Tauren
 step << !Tauren
     #xprate <1.5
     #completewith LostPickup
-    .hs >>Grind outside Thunder Bluff until your hearthstone is back up, then hearthstone to Razor Hill (NOT TRANSLATED IN :zhCN YET)
+    .hs >>在雷霆崖外刷怪直到你的炉石冷却结束，然后炉石回城到剃刀岭
     .use 6948
     .subzoneskip 362
     .bindlocation 362,1
@@ -4187,7 +4187,7 @@ step
     #softcore
     #completewith FizzleKill
     .goto Durotar,47.05,17.58
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #hardcore
     #completewith FizzleKill
@@ -4248,13 +4248,13 @@ step << Troll Shaman/Orc Shaman
     .goto Durotar,34.44,44.53,50,0
     .goto Durotar,34.27,47.02,50,0
     .goto Durotar,34.71,42.30,50,0
-    >>|cRXP_WARN_Travel south alongside the river|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_沿河向南前行|r
     >>在路上击杀 |cRXP_ENEMY_巨齿鳄鱼|r，拾取它们掉落的 |cRXP_LOOT_克罗恩的护符|r
     >>|cRXP_WARN_如果任务物品没有掉落，暂时跳过这个任务|r
     .complete 816,1 --Kron's Amulet (1)
     .mob 巨齿鳄鱼
 step << Troll Shaman/Orc Shaman
-    .goto Durotar,35.53,56.89,100 >>Arrive at the southern point of the river (NOT TRANSLATED IN :zhCN YET)
+    .goto Durotar,35.53,56.89,100 >>抵达河流的南端
     .isOnQuest 1524
 step << Troll Shaman/Orc Shaman
     #completewith next
@@ -4437,7 +4437,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .isQuestComplete 813 --don't want ress sickness if more Scorpids need to get killed before entering ORG
 step
     #hardcore
@@ -4508,7 +4508,7 @@ step
     #softcore
     #completewith FoundtheCure
     .goto Durotar,47.05,17.58
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #label FoundtheCure
     .goto Durotar,41.54,18.59

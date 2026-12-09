@@ -243,7 +243,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亚斯米|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:血契]|cRXP_BUY_从她那里|r
     .collect 16321,1,8327,1 --Grimoire of Blood Pact (1)
-    .target +赫米特·奈辛瓦里
+    .target Yasmine Teli'Larien
     .train 6307,1 --Blood Pact (Rank 1)
 step
     #label Collars
@@ -638,8 +638,8 @@ RXPGuides.RegisterGuide([[
 #group RestedXP 燃烧的远征 练级指南 (部落)
 << Horde
 #name 6-10 永歌森林
-#displayname 8-11 Eversong Woods << Orc Warrior/Troll Warrior
-#displayname 7-11 Eversong Woods << Orc !Warrior !Hunter !Warlock/Troll !Warrior !Hunter
+#displayname 8-11级 永歌森林 << Orc Warrior/Troll Warrior
+#displayname 7-11级 永歌森林 << Orc !Warrior !Hunter !Warlock/Troll !Warrior !Hunter
 #defaultfor BloodElf/Undead/Orc !Hunter !Shaman !Warlock/Troll !Hunter !Shaman
 #version 7
 #subgroup RestedXP 部落 1-30级
@@ -881,7 +881,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_戴丝特拉|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:火焰箭 (等级2)]|cRXP_BUY_从她那里|r
     .collect 16302,1,8491,1 --Grimoire of Firebolt Rank 2
-    .target 元素师鲁艾普
+    .target Daestra
 	.xp <8,1
     .train 7799,1
 step << Rogue/Warrior
@@ -1254,7 +1254,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_戴丝特拉|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:火焰箭 (等级2)]|cRXP_BUY_从她那里|r
     .collect 16302,1,8491,1 --Grimoire of Firebolt Rank 2
-    .target 小萨鲁法尔
+    .target Daestra
     .train 7799,1
 step << Undead Warrior/Rogue
     .goto Eversong Woods,48.49,45.91
@@ -1373,7 +1373,7 @@ step
 step
     #xprate >1.49
     .goto Eversong Woods,43.67,71.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Marniel|r (NOT TRANSLATED IN :zhCN YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛尼尔·琥珀之光|r 对话
     .accept 9358 >> 接受任务 游侠萨蕾恩
     .target Marniel Amberlight
 step
@@ -3492,7 +3492,7 @@ RXPGuides.RegisterGuide([[
 #group RestedXP 燃烧的远征 练级指南 (部落)
 << Horde
 #name 12-16 幽魂之地
-#displayname 13-16 Ghostlands << Orc !Hunter !Warlock/Troll !Hunter
+#displayname 13-16级 幽魂之地 << Orc !Hunter !Warlock/Troll !Hunter
 #defaultfor !Shaman
 #version 7
 #subgroup RestedXP 部落 1-30级
@@ -3885,7 +3885,7 @@ step
 step << Hunter
     #completewith next
     .goto Ghostlands,48.48,31.36,0
-    +|cRXP_WARN_Abandon your current pet. Alternatively you talk to|r |cRXP_FRIENDLY_Paniar|r |cRXP_WARN_in Tranquillien to stable your current pet|r (NOT TRANSLATED IN :zhCN YET)
+    +|cRXP_WARN_放弃你当前的宠物。或者你也可以前往塔奎林与|r |cRXP_FRIENDLY_帕尼亚|r |cRXP_WARN_对话，将当前宠物寄存在兽栏中|r
     .target Paniar
 step << Hunter
     #loop
@@ -3908,7 +3908,7 @@ step << Hunter
     .goto Ghostlands,77.16,27.58,40,0
     .goto Ghostlands,76.07,25.13,40,0
     .goto Ghostlands,74.82,29.77,40,0
-    .train 16830 >>|cRXP_WARN_Cast|r |T132164:0|t[Tame Beast] |cRXP_WARN_on an |cRXP_ENEMY_Ghostclaw Lynx|r. Attack mobs with it to learn|r |T132140:0|t[Claw (Rank 2)] (NOT TRANSLATED IN :zhCN YET)
+    .train 16830 >>|cRXP_WARN_对 |r鬼爪山猫|cRXP_WARN_ |cRXP_ENEMY_施放|r |T132164:0|t[驯服野兽] 。用它攻击小怪来学习|r |T132140:0|t[爪击（级别 2）]
     .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_点击此处了解更多关于宠物训练的信息|r
     .mob 鬼爪山猫
 step
@@ -3933,7 +3933,7 @@ step
     .goto Ghostlands,76.07,25.13,40,0
     .goto Ghostlands,74.82,29.77,40,0
     >>击杀 |cRXP_ENEMY_鬼爪山猫|r
-    >>|cRXP_ENEMY_Ghostclaw Lynxes|r |cRXP_WARN_share spawns with |cRXP_ENEMY_Vampiric Mistbats|r. Kill them too if there aren't enough |cRXP_ENEMY_Ghostclaw Lynxes|r around|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_ENEMY_鬼爪山猫|r |cRXP_WARN_与 |cRXP_ENEMY_吸血迷雾蝠|r 共享刷新。如果周围没有足够的 |cRXP_ENEMY_鬼爪山猫|r，也可以击杀它们|r
     .complete 9158,1 --Kill Ghostclaw Lynx (x10)
     .mob 鬼爪山猫
 step
@@ -4092,7 +4092,7 @@ step << Mage
 	.goto Ghostlands,60.34,16.13,30,0
 	.goto Ghostlands,59.92,13.83,30,0
 	.goto Ghostlands,62.86,11.04,30,0
-    .xp 13+8440 >>Grind to 8440+/11000xp (NOT TRANSLATED IN :zhCN YET)
+    .xp 13+8440 >>刷怪达到 8440+/11000 点经验
     .isQuestComplete 9315
     .isQuestComplete 9404
 step << Mage
@@ -4165,7 +4165,7 @@ step << Priest/Mage/Warlock/Rogue/Druid/Warrior
     #xprate <1.5 << !Warrior
     #softcore
     #completewith SuncrownTurnin
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step << Priest/Mage/Warlock/Rogue/Druid/Warrior
     #hardcore
@@ -4835,7 +4835,7 @@ step
     .line Ghostlands,34.35,49.33,34.18,50.75,34.27,52.13,35.59,52.11,36.15,51.60,37.01,52.90,37.70,59.57,37.30,63.89,36.97,68.06,36.39,68.31,36.77,65.23,37.87,60.95,38.12,57.42,38.20,53.38,37.93,49.52,37.65,48.77,37.57,44.63,37.95,41.65,38.66,38.08,39.29,33.57,39.64,31.98
     .goto Ghostlands,34.35,49.33,0
     >>如果你能找到队伍帮你完成，击杀 |cRXP_ENEMY_卢兹兰|r |cRXP_WARN_|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,2 --Luzran's Head (1)
     .mob 卢兹兰
 step
@@ -4961,7 +4961,7 @@ step
     .line Ghostlands,40.58,48.42,40.76,47.73,41.84,46.91,41.49,45.52,39.69,46.64,39.27,47.41,37.53,49.81,36.15,51.63,35.26,52.16,33.69,52.57,31.89,54.85,30.16,55.32,27.71,55.36,25.79,55.11,24.53,53.16,23.79,51.34,22.22,48.11,21.93,46.53,22.05,44.27,22.14,42.83,22.10,40.09,22.66,38.42,23.67,37.62,26.79,37.49,27.94,38.01,29.05,37.85,30.25,36.63,29.87,34.81,28.71,32.15,27.57,29.23,27.23,27.55,27.12,26.04,29.25,24.14,29.70,23.11,29.26,21.07,28.41,19.25,27.56,17.58,25.60,16.40,25.31,15.03
     .goto Ghostlands,40.58,48.42,0
     >>如果你能找到队伍带你完成，击杀 |cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,1 --Knucklerot's Head (1)
     .mob 纳克雷洛特
 step
@@ -5013,7 +5013,7 @@ step
     .line Ghostlands,40.58,48.42,40.76,47.73,41.84,46.91,41.49,45.52,39.69,46.64,39.27,47.41,37.53,49.81,36.15,51.63,35.26,52.16,33.69,52.57,31.89,54.85,30.16,55.32,27.71,55.36,25.79,55.11,24.53,53.16,23.79,51.34,22.22,48.11,21.93,46.53,22.05,44.27,22.14,42.83,22.10,40.09,22.66,38.42,23.67,37.62,26.79,37.49,27.94,38.01,29.05,37.85,30.25,36.63,29.87,34.81,28.71,32.15,27.57,29.23,27.23,27.55,27.12,26.04,29.25,24.14,29.70,23.11,29.26,21.07,28.41,19.25,27.56,17.58,25.60,16.40,25.31,15.03
     .goto Ghostlands,40.58,48.42,0
     >>如果你能找到队伍带你完成，击杀 |cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,1 --Knucklerot's Head (1)
     .mob 纳克雷洛特
 step
@@ -5157,7 +5157,7 @@ step
     .line Ghostlands,40.58,48.42,40.76,47.73,41.84,46.91,41.49,45.52,39.69,46.64,39.27,47.41,37.53,49.81,36.15,51.63,35.26,52.16,33.69,52.57,31.89,54.85,30.16,55.32,27.71,55.36,25.79,55.11,24.53,53.16,23.79,51.34,22.22,48.11,21.93,46.53,22.05,44.27,22.14,42.83,22.10,40.09,22.66,38.42,23.67,37.62,26.79,37.49,27.94,38.01,29.05,37.85,30.25,36.63,29.87,34.81,28.71,32.15,27.57,29.23,27.23,27.55,27.12,26.04,29.25,24.14,29.70,23.11,29.26,21.07,28.41,19.25,27.56,17.58,25.60,16.40,25.31,15.03
     .goto Ghostlands,40.58,48.42,0
     >>如果你能找到队伍带你完成，击杀 |cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,1 --Knucklerot's Head (1)
     .mob 纳克雷洛特
 step
@@ -5165,7 +5165,7 @@ step
     .line Ghostlands,34.35,49.33,34.18,50.75,34.27,52.13,35.59,52.11,36.15,51.60,37.01,52.90,37.70,59.57,37.30,63.89,36.97,68.06,36.39,68.31,36.77,65.23,37.87,60.95,38.12,57.42,38.20,53.38,37.93,49.52,37.65,48.77,37.57,44.63,37.95,41.65,38.66,38.08,39.29,33.57,39.64,31.98
     .goto Ghostlands,34.35,49.33,0
     >>如果你能找到队伍带你完成，击杀 |cRXP_ENEMY_卢兹兰|r |cRXP_WARN_|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,2 --Luzran's Head (1)
     .mob 卢兹兰
 step
@@ -5922,7 +5922,7 @@ step
     .line Ghostlands,34.35,49.33,34.18,50.75,34.27,52.13,35.59,52.11,36.15,51.60,37.01,52.90,37.70,59.57,37.30,63.89,36.97,68.06,36.39,68.31,36.77,65.23,37.87,60.95,38.12,57.42,38.20,53.38,37.93,49.52,37.65,48.77,37.57,44.63,37.95,41.65,38.66,38.08,39.29,33.57,39.64,31.98
     .goto Ghostlands,34.35,49.33,0
     >>如果你能找到队伍带你完成，击杀 |cRXP_ENEMY_卢兹兰|r |cRXP_WARN_|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,2 --Luzran's Head (1)
     .mob 卢兹兰
 step
@@ -5945,7 +5945,7 @@ step
     .line Ghostlands,40.58,48.42,40.76,47.73,41.84,46.91,41.49,45.52,39.69,46.64,39.27,47.41,37.53,49.81,36.15,51.63,35.26,52.16,33.69,52.57,31.89,54.85,30.16,55.32,27.71,55.36,25.79,55.11,24.53,53.16,23.79,51.34,22.22,48.11,21.93,46.53,22.05,44.27,22.14,42.83,22.10,40.09,22.66,38.42,23.67,37.62,26.79,37.49,27.94,38.01,29.05,37.85,30.25,36.63,29.87,34.81,28.71,32.15,27.57,29.23,27.23,27.55,27.12,26.04,29.25,24.14,29.70,23.11,29.26,21.07,28.41,19.25,27.56,17.58,25.60,16.40,25.31,15.03
     .goto Ghostlands,40.58,48.42,0
     >>如果你能找到队伍带你完成，击杀 |cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,1 --Knucklerot's Head (1)
     .mob 纳克雷洛特
 step
@@ -6003,7 +6003,7 @@ step
     .line Ghostlands,40.58,48.42,40.76,47.73,41.84,46.91,41.49,45.52,39.69,46.64,39.27,47.41,37.53,49.81,36.15,51.63,35.26,52.16,33.69,52.57,31.89,54.85,30.16,55.32,27.71,55.36,25.79,55.11,24.53,53.16,23.79,51.34,22.22,48.11,21.93,46.53,22.05,44.27,22.14,42.83,22.10,40.09,22.66,38.42,23.67,37.62,26.79,37.49,27.94,38.01,29.05,37.85,30.25,36.63,29.87,34.81,28.71,32.15,27.57,29.23,27.23,27.55,27.12,26.04,29.25,24.14,29.70,23.11,29.26,21.07,28.41,19.25,27.56,17.58,25.60,16.40,25.31,15.03
     .goto Ghostlands,40.58,48.42,0
     >>如果你能找到队伍带你完成，击杀 |cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,1 --Knucklerot's Head (1)
     .mob 纳克雷洛特
 step
@@ -6402,7 +6402,7 @@ step << Warlock TBC
     >>|cRXP_BUY_从他那里购买|r |T133738:0|t[牺牲魔典]|cRXP_BUY_和|r |T133738:0|t[吞噬暗影魔典]|cRXP_BUY_|r
     .collect 16351,1,9220,1 --Collect Grimoire of Sacrifice (x1)
     .collect 16357,1,9220,1 --Collect Grimoire of Consume Shadows (x1)
-    .target 欧玛利·萨普纳波
+    .target Torian
     .train 20381,1
 step << Warlock TBC
     #optional
@@ -6410,7 +6410,7 @@ step << Warlock TBC
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_托利安|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[牺牲魔典]|cRXP_BUY_从他那里|r
     .collect 16351,1,9220,1 --Collect Grimoire of Sacrifice (x1)
-    .target 灼烧小鬼
+    .target Torian
     .train 20381,1
 step << Warlock TBC
     #optional
@@ -6610,7 +6610,7 @@ step
     .dungeon RFC
 step
     >>|cRXP_WARN_如果可能，让队友共享以下任务|r
-    >>|cRXP_WARN_Skip this step if nobody has these quests|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_如果没有人有这些任务，跳过此步|r
     .accept 5722 >>接受任务 寻找背包
     .accept 5723 >>接受任务 试探敌人
     .dungeon RFC
@@ -7558,7 +7558,7 @@ step
 	.goto Ghostlands,65.42,66.39,50,0
 	.goto Ghostlands,64.66,64.07,50,0
     .xp 18 >> 刷怪练级到 18 级
-    >>|cRXP_WARN_Hitting 18 is needed in order to solo kill |cRXP_ENEMY_Kel'gash the Wicked|r. You can skip this if you can find a group instead|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_需要达到 18 级才能单刷 |cRXP_ENEMY_邪恶的克尔加什|r。如果你能找到一个队伍，就可以跳过这个|r
 step
     #completewith next
     .goto Ghostlands,65.29,79.31,12,0
@@ -7569,7 +7569,7 @@ step
     #label KelGash
     .goto Ghostlands,65.29,79.46
     >>击杀 |cRXP_ENEMY_邪恶的克尔加什|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_Dodge |cRXP_ENEMY_Kel'gash the Wicked|r's|r |T136048:0|t[Lightning Bolt] |cRXP_WARN_and|r |T136121:0|t[Shrink] |cRXP_WARN_by LoSing (Line of Sighting) him around the pillar so he cancels each spell. Make sure you have your cooldowns available|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_通过绕柱子卡视角来躲避 |cRXP_ENEMY_邪恶的克尔加什|r 的 |r |T136048:0|t[闪电箭] |cRXP_WARN_和|r |T136121:0|t[缩小] |cRXP_WARN_，这样他就会取消每个法术。确保你的主要技能可用|r
     >>|cRXP_WARN_如有需要，为他寻找一个队伍|r << !Hunter !Warlock
     .complete 9215,1 --Collect Head of Kel'gash the Wicked (x1)
     .mob 邪恶的克尔加什
@@ -8031,12 +8031,12 @@ step
     >>|cRXP_WARN_需要的话还是找个队伍吧，找不到队伍的话就跳过这一步或者单刷它|r
     >>|cRXP_WARN_通过使用 |T136016:0|t[正义之锤号] 打断，避免 |r|cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_的 |r|T135963:0|t[腐蚀毒药] << Paladin
     >>|cRXP_WARN_通过使用 |r|T136016:0|t[踢击] 打断，避免 |cRXP_ENEMY_|r纳克雷洛特|cRXP_WARN_|r 的 |T132219:0|t[腐蚀毒药] << Rogue
-    >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_is immune to|r |T136183:0|t[Fear] (NOT TRANSLATED IN :zhCN YET) << Warlock/Priest
-    >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed and rooted with|r |T135846:0|t[Frostbolt] |cRXP_WARN_and|r |T135848:0|t[Frost Nova] (NOT TRANSLATED IN :zhCN YET) << Mage
+    >>|cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_能免疫|r |T136183:0|t[恐惧] << Warlock/Priest
+    >>纳克雷洛特|cRXP_ENEMY_ 可以被|r |T135846:0|t[寒冰箭] |cRXP_WARN_和|r |T135848:0|t[冰霜新星] |cRXP_WARN_减速和定身|r << Mage
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,1 --Knucklerot's Head (1)
     .unitscan 纳克雷洛特
 step
@@ -8051,7 +8051,7 @@ step
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,2 --Luzran's Head (1)
     .unitscan 卢兹兰
 step
@@ -8129,8 +8129,8 @@ step << Paladin/Druid/Shaman
     .goto Ghostlands,36.41,87.05,40,0
     >>击杀 |cRXP_ENEMY_达尔坎之眼|r, |cRXP_ENEMY_蛛怪百夫长|r,和 |cRXP_ENEMY_恸哭者|r
     >>|cRXP_WARN_Be careful of the|r |cRXP_ENEMY_Nerubis Centurions|r's |T136067:0|t[Deadly Poison] |cRXP_WARN_as it deals 31 damage every 10 seconds (stackable). Cast|r |T135949:0|t[Purify] |cRXP_WARN_to remove it|r (NOT TRANSLATED IN :zhCN YET) << Paladin
-    >>|cRXP_WARN_Be careful of the|r |cRXP_ENEMY_Nerubis Centurions|r's |T136067:0|t[Deadly Poison] |cRXP_WARN_as it deals 31 damage every 10 seconds (stackable). Cast|r |T136067:0|t[Cure Poison] |cRXP_WARN_to remove it|r (NOT TRANSLATED IN :zhCN YET) << Druid
-    >>|cRXP_WARN_Be careful of the|r |cRXP_ENEMY_Nerubis Centurions|r's |T136067:0|t[Deadly Poison] |cRXP_WARN_as it deals 31 damage every 10 seconds (stackable). Cast|r |T136067:0|t[Cure Toxins] |cRXP_WARN_to remove it|r (NOT TRANSLATED IN :zhCN YET) << Shaman
+    >>|cRXP_WARN_小心|r|cRXP_ENEMY_蛛怪百夫长|r 的 |T136067:0|t[致命毒药]|cRXP_WARN_，每 10 秒造成 31 点伤害（可叠加）。使用 |r|T136067:0|t[消毒术]|cRXP_WARN_ 来移除它|r << Druid
+    >>|cRXP_WARN_小心|r|cRXP_ENEMY_蛛怪百夫长|r 的 |T136067:0|t[致命毒药]|cRXP_WARN_，每 10 秒造成 31 点伤害（可叠加）。使用 |r|T136067:0|t[消毒术]|cRXP_WARN_ 来移除它|r << Shaman
     .complete 9220,1 --Kill Eye of Dar'Khan (x5)
     .mob 达尔坎之眼
     .complete 9220,2 --Kill Nerubis Centurion (x6)
@@ -8437,7 +8437,7 @@ step
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,2 --Luzran's Head (1)
     .unitscan 卢兹兰
 step
@@ -8479,12 +8479,12 @@ step
     >>|cRXP_WARN_需要的话还是找个队伍吧，找不到队伍的话就跳过这一步或者单刷它|r
     >>|cRXP_WARN_通过使用 |T136016:0|t[正义之锤号] 打断，避免 |r|cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_的 |r|T135963:0|t[腐蚀毒药] << Paladin
     >>|cRXP_WARN_通过使用 |r|T136016:0|t[踢击] 打断，避免 |cRXP_ENEMY_|r纳克雷洛特|cRXP_WARN_|r 的 |T132219:0|t[腐蚀毒药] << Rogue
-    >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_is immune to|r |T136183:0|t[Fear] (NOT TRANSLATED IN :zhCN YET) << Warlock/Priest
-    >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed and rooted with|r |T135846:0|t[Frostbolt] |cRXP_WARN_and|r |T135848:0|t[Frost Nova] (NOT TRANSLATED IN :zhCN YET) << Mage
+    >>|cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_能免疫|r |T136183:0|t[恐惧] << Warlock/Priest
+    >>纳克雷洛特|cRXP_ENEMY_ 可以被|r |T135846:0|t[寒冰箭] |cRXP_WARN_和|r |T135848:0|t[冰霜新星] |cRXP_WARN_减速和定身|r << Mage
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,1 --Knucklerot's Head (1)
     .unitscan 纳克雷洛特
 step
@@ -8523,7 +8523,7 @@ step
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,2 --Luzran's Head (1)
     .unitscan 卢兹兰
 step
@@ -8659,7 +8659,7 @@ step
 step
     #softcore
     #completewith HeroSindorei
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step
     #hardcore
@@ -8930,7 +8930,7 @@ step << Priest
     .goto Silvermoon City,60.65,63.45,15,0
     .goto Silvermoon City,65.92,53.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维娜|r 对话
-    >>|cRXP_BUY_从拍卖行购买1根|r |T135144:0|t[强效魔法杖] |cRXP_BUY_如果它便宜|r
+    >>|cRXP_BUY_购买1根|r |T135144:0|t[强效魔法杖] |cRXP_BUY_从拍卖行。如果它便宜|r
     >>|cRXP_WARN_如果价格都太贵，可以跳过此步骤|r
     .collect 11288,1,496,1 --Greater Magic Wand
     .target 维纳 <拍卖师>
@@ -8994,7 +8994,7 @@ step << Warlock TBC
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_托利安|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[折磨魔典 (等级2)]|cRXP_BUY_从他那里|r
     .collect 16346,1,496,1 --Grimoire of Torment Rank 2
-    .target 杀死 灵岩巨人
+    .target Torian
     .train 20317,1
 step << Warlock TBC
     #optional

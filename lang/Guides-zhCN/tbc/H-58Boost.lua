@@ -95,7 +95,7 @@ step
     .goto Tirisfal Glades,83.19,68.45
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_加鲁什|r 对话
     .turnin 5405 >>交任务 银色黎明委任徽章
-	.target 银色黎明军官加鲁什
+	.target Argent Officer Garush
 step
     .goto Tirisfal Glades,83.2,71.4
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_麦拉·黎明之刃|r 对话
@@ -119,7 +119,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德灵顿|r 对话
     .turnin 5096 >>交任务 误导血色十字军
     .accept 5098 >>接受任务 标记哨塔
-    .accept 5228 >>接任务 瘟疫之锅
+    .accept 5228 >>接受任务 瘟疫之锅
 	.target 高级执行官德灵顿
 step
     .goto Tirisfal Glades,83.03,71.91
@@ -189,7 +189,7 @@ step
 	.use 12627 >>刷新 |cRXP_ENEMY_时光寄生虫|r 用你的 |T134229:0|t[时光置换器] 在发光的粮仓旁边
 	>>|cRXP_WARN_时光寄生虫移动缓慢，死后还会分裂出更多寄生虫。如果怪太多扛不住了，准备往水里跑；它们不会游泳。|r
     .complete 4971,1 --Temporal Parasite (10)
-	.mob 雷恩·米克基尔
+	.mob Temporal Parasite
 step
     .goto Western Plaguelands,46.73,71.14
     .use 12815 >> |cRXP_WARN_使用|r |T135432:0|t[信号火炬] |cRXP_WARN_在塔楼入口旁|r
@@ -224,7 +224,7 @@ step
     .goto Western Plaguelands,48.2,49.7
 	>>击杀 |cRXP_ENEMY_农夫达尔松|r 拾取他的 |cRXP_LOOT_橱柜钥匙|r
     .collect 12739,1,5060 --Collect Dalson Cabinet Key (x1)
-	.unitscan 打开 |T133652:0|t[Renn的补给] 来获得 |T133019:0|t[打捞设备] 和 |T133151:0|t[修好的潜水设备]
+	.unitscan Farmer Dalson
 step
     .goto Western Plaguelands,47.4,49.7
 	>>点击 |cRXP_PICK_锁住的柜橱|r 在房子的顶楼
@@ -242,9 +242,9 @@ step
     >>击杀 |cRXP_ENEMY_血色法师|r 和 |cRXP_ENEMY_血色骑士|r
 	>>|cRXP_WARN_那个|r |cRXP_ENEMY_法师|r |cRXP_WARN_和|r |cRXP_ENEMY_骑士|r |cRXP_WARN_共享刷新点。如有必要，多杀些怪来重置刷新|r
     .complete 6004,3 --Scarlet Mage (2)
-	.mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 雷恩·米克基尔 对话
+	.mob +Scarlet Mage
 	.complete 6004,4 --Scarlet Knight (2)
-	.mob 雷恩·米克基尔
+	.mob +Scarlet Knight
 step
     .goto Western Plaguelands,51.77,44.13,70,0
     .goto Western Plaguelands,40.83,52.30,70,0
@@ -255,7 +255,7 @@ step
     .complete 6004,1 --Scarlet Medic (2)
 	.mob 血色医者
     .complete 6004,2 --Scarlet Hunter (2)
-	.mob 接受任务通知吉安娜
+	.mob +Scarlet Hunter
 step
     .goto Western Plaguelands,50.43,41.12,70,0
     .goto Western Plaguelands,53.50,36.85,70,0
@@ -263,9 +263,9 @@ step
     >>杀掉 |cRXP_ENEMY_血色法师|r 和 |cRXP_ENEMY_血色骑士|r
 	>>|cRXP_WARN_那些|r |cRXP_ENEMY_法师|r |cRXP_WARN_和|r |cRXP_ENEMY_骑士|r |cRXP_WARN_共用刷新点。如有必要，多杀些怪来重置刷新。|r
     .complete 6004,3 --Scarlet Mage (2)
-	.mob 你很快就要进入剃刀高地副本。开始寻找队伍，在交完几个任务后前往地下城
+	.mob +Scarlet Mage
 	.complete 6004,4 --Scarlet Knight (2)
-	.mob 施放 |T135764:0|t[传送: Theramore]
+	.mob +Scarlet Knight
 step
     .goto Western Plaguelands,51.92,28.07
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_科尔斯塔|r 对话
@@ -290,7 +290,7 @@ step
     >>拾取塔顶的 |cRXP_PICK_神圣箱子|r 获得 |cRXP_LOOT_光明使者的印记|r
 	>>|cRXP_WARN_那个 |cRXP_ENEMY_血色高阶牧师|r (63级  精英怪)可能刷新了，需要的话可以跳过这个任务|r
     .complete 9443,1 --Mark of the Lightbringer (1)
-    .unitscan 接受任务调查奥卡兹岛
+    .unitscan Scarlet High Clerist
 step
 	#label Businessman
     .goto Western Plaguelands,51.92,28.07
@@ -377,12 +377,12 @@ step
 	>>击杀所有 |cRXP_ENEMY_骷髅|r 在安多哈尔，拾取它们并获得 |cRXP_LOOT_碎片|r
 	>>|cRXP_ENEMY_当你的生命值低于20%时，|r 骷髅刽子手|cRXP_WARN_ 可以|r |T135358:0|t[斩杀]|cRXP_WARN_你|r
     .complete 964,1 --Skeletal Fragments (15)
-	.mob 骷髅刽子手
-	.mob 骷髅侍僧
-	.mob 骷髅军官
-	.mob 骷髅巫师
-	.mob 骷髅剥皮者
-	.mob 恐惧骸骨
+	.mob Skeletal Executioner
+	.mob Skeletal Acolyte
+	.mob Skeletal Warlord
+	.mob Skeletal Sorcerer
+	.mob Skeletal Flayer
+	.mob Skeletal Terror
 step
     #loop
 	.goto Western Plaguelands,40.40,66.50,0
@@ -415,7 +415,7 @@ step
     >>击杀 |cRXP_ENEMY_护锅者拉扎奇|r 拾取它的 |cRXP_LOOT_瘟疫之锅钥匙|r
 	>>|cRXP_ENEMY_冰冷的食尸鬼|r |cRXP_WARN_有一个持续5秒的瞬发群晕技能|r
     .complete 5233,1 --Writhing Haunt Cauldron Key (1)
-	.unitscan 护锅者拉扎奇
+	.unitscan Cauldron Lord Razarch
 step
     .goto Western Plaguelands,53.0,65.7
 	>>点击在高台上翻滚的 |cRXP_PICK_瘟疫之锅|r
@@ -481,21 +481,21 @@ step
 	>>拾取3个 |cRXP_PICK_洋娃娃的身体部件|r 在建筑废墟的地上
 	>>|cRXP_WARN_点击洋娃娃的身体部件会刷新一些|r |cRXP_ENEMY_往日的幽灵|r |cRXP_WARN_他们会释放冰甲术和冰霜震击|r
 	.collect 12886,1,5149,1 -- Pamela's Doll's Head
-	.unitscan 交还 剃刀高地的亡灵天灾
+	.unitscan Ghost of the Past
     .isOnQuest 5149
 step
     .goto Eastern Plaguelands,39.64,92.51
 	>>拾取3个 |cRXP_PICK_洋娃娃的身体部件|r 在建筑废墟的地上
 	>>|cRXP_WARN_点击洋娃娃的身体部件会刷新一些|r |cRXP_ENEMY_往日的幽灵|r |cRXP_WARN_他们会释放冰甲术和冰霜震击|r
 	.collect 12887,1,5149,1 -- Pamela's Doll's Left Side
-	.unitscan 接受 封印神像
+	.unitscan Ghost of the Past
     .isOnQuest 5149
 step
     .goto Eastern Plaguelands,39.67,90.24
 	>>拾取3个 |cRXP_PICK_洋娃娃的身体部件|r 在建筑废墟的地上
 	>>|cRXP_WARN_点击洋娃娃的身体部件会刷新一些|r |cRXP_ENEMY_往日的幽灵|r |cRXP_WARN_他们会释放冰甲术和冰霜震击|r
 	.collect 12888,1,5149,1 -- Pamela's Doll's Right Side
-	.unitscan 奔尼斯特拉兹
+	.unitscan Ghost of the Past
     .isOnQuest 5149
 step
     .goto Eastern Plaguelands,36.47,90.80
@@ -520,18 +520,18 @@ step
     .isQuestTurnedIn 5149
 step
 	#completewith RottingUndead
-	.subzone 2264 >> Travel to Corin's Crossing (NOT TRANSLATED IN :zhCN YET)
+	.subzone 2264 >> 前往考林路口
 step
 	#completewith next
 	>>击杀 |cRXP_ENEMY_亡灵|r。拾取它们的 |cRXP_LOOT_生命腐质|r。
-	>>|cRXP_WARN_Groups of elites patrol the north and east road. Invisible mobs patrol inside of Corin's Crossing, so try to pull mobs out|r (NOT TRANSLATED IN :zhCN YET)
+	>>|cRXP_WARN_北边和东边的道路上有多组精英怪巡逻。科林路口里面有隐形怪巡逻，所以尽量把怪拉出来打|r
 	.collect 15447,7 --Living Rot (7)
-	.mob 憎恨吟唱者
-	.mob 天灾看守
-	.mob 缝合憎恶
-	.mob 喋喋不休的食尸鬼
-	.mob 无影仆从
-	.mob 黑暗法师
+	.mob Hate Shrieker
+	.mob Scourge Warder
+	.mob Stitched Horror
+	.mob Gibbering Ghoul
+	.mob Unseen Servant
+	.mob Dark Caster
 step
 	#label RottingUndead
     #loop
@@ -542,7 +542,7 @@ step
 	.goto Eastern Plaguelands,61.40,66.40,25,0
 	.goto Eastern Plaguelands,59.40,66.40,25,0
 	.goto Eastern Plaguelands,58.00,67.60,25,0
-	.use 15454 >>|cRXP_WARN_在 |r生命腐质|cRXP_WARN_ 过期之前|cRXP_LOOT_ |r使用|r |T133748:0|t[研钵和捣杵]
+	.use 15454 >>|cRXP_WARN_使用|r |T133748:0|t[研钵和捣杵] |cRXP_WARN_在 |cRXP_LOOT_生命腐质|r 过期之前|r
     .complete 6022,1 --Coagulated Rot (1)
 step
 	#completewith LHFP
@@ -563,7 +563,7 @@ step
     .goto Eastern Plaguelands,81.627,58.077
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_杰希卡·查伯斯|r 对话
     .home >> 将你的炉石设置在圣光之愿礼拜堂
-    .target |Tinterface/worldmap/chatbubble_64grey.blp:20|t在塔顶与 吉安娜·普罗德摩尔 对话
+    .target Jessica Chambers
     .bindlocation 2268
     .subzoneskip 2268,1
 step
@@ -589,7 +589,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达隆郡居民的灵魂|r 对话
 	>>|cRXP_WARN_这些怪跟好几种怪共享刷新点，所以食尸鬼杀完后，把其他怪也都杀光|r
     .complete 5211,1 --Darrowshire Spirits Freed (15)
-	.unitscan 交任务通知吉安娜
+	.unitscan Diseased Flayer;Gibbering Ghoul;Cannibal Ghoul
 	.skipgossip
 step
     #label Termites
@@ -632,7 +632,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达隆郡居民的灵魂|r 对话
 	>>|cRXP_WARN_这些怪跟好几种怪共享刷新点，所以食尸鬼杀完后，把其他怪也都杀光|r
     .complete 5211,1 --Darrowshire Spirits Freed (15)
-	.unitscan 与 卡萨·赤翼 对话以开始对奥卡兹岛的调查
+	.unitscan Diseased Flayer;Gibbering Ghoul;Cannibal Ghoul
 	.skipgossip
 step
     #loop
@@ -658,13 +658,13 @@ step
     .goto Eastern Plaguelands,81.44,59.81
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与|cRXP_FRIENDLY_尼古拉斯|r 和 |cRXP_FRIENDLY_卡林|r 对话
 	.turnin 5510 >>交任务 爪牙的天灾石
-	.target 尼古拉斯·瑟伦霍夫公爵
+	.target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,81.05,57.55
     >>与 |cRXP_FRIENDLY_梅兹|r 对话
-    .accept 9141 >> 接受任务 "梅兹的文书"
+    .accept 9141 >> 接任务 "梅兹的文书"
     .turnin 9141 >> 交任务 "梅兹的文书"
-    .target 卡萨·赤翼
+    .target Dispatch Commander Metz
     .itemcount 12844,1 --Argent Dawn Valor Token (1)
 step
     .goto Eastern Plaguelands,81.51,59.77
@@ -676,7 +676,7 @@ step
 	.goto Eastern Plaguelands,80.22,57.01
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_乔吉亚|r 对话
     .fly Undercity >>飞往幽暗城
-	.target 施放 |T135764:0|t[传送: Theramore]
+	.target Georgia
 	.zoneskip Undercity
 step
     .goto Undercity,69.79,43.16
@@ -695,7 +695,7 @@ step
     .goto Undercity,58.07,91.79
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_希尔瓦娜斯|r 对话
     .accept 5961 >>接受任务 女妖之王的勇士
-	.target 交还 调查奥卡兹岛
+	.target Lady Sylvanas Windrunner
 step
     #label UCvisit2
 	#completewith next

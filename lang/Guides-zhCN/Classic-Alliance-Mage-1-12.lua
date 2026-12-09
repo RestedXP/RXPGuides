@@ -134,7 +134,7 @@ step
     .accept 3903 >> 接受任务 米莉·奥斯沃斯
 step
     .goto Elwynn Forest,47.7,41.4
-    .vendor >>出售垃圾物品并修理装备
+    .vendor >>垃圾卖店，修理装备
 step
     .goto Elwynn Forest,54.7,41.9,60,0
     .goto Elwynn Forest,47.7,31.7,60,0
@@ -214,7 +214,7 @@ step
     .goto Elwynn Forest,39.5,60.5,200 >> 死掉之后在墓地复活，或者跑到闪金镇
 step
     .goto Elwynn Forest,41.7,65.9
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto Elwynn Forest,42.105,65.927
 >>与|cRXP_FRIENDLY_治安官杜汉|r 对话
@@ -363,7 +363,7 @@ step
     .accept 40 >> 接受任务 鱼人的威胁
 step
     .goto Elwynn Forest,41.7,65.9
-    .vendor >>出售垃圾物品并修理装备
+    .vendor >>垃圾卖店，修理装备
 step
     .goto Elwynn Forest,42.105,65.927
 >>与|cRXP_FRIENDLY_治安官杜汉|r 对话
@@ -374,7 +374,7 @@ step
     .accept 76 >> 接受任务 玉石矿洞
 step
     .goto Elwynn Forest,41.7,65.9
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto Elwynn Forest,43.283,65.721
 >>与|cRXP_FRIENDLY_威廉·匹斯特|r 对话
@@ -437,7 +437,7 @@ step
     .accept 5545 >> 接受任务 木材危机
 step
     .goto Elwynn Forest,83.3,66.1
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     #sticky
     #completewith Bundles
@@ -469,7 +469,7 @@ step
     .turnin 5545 >> 交任务 木材危机
 step
     #label Prowlers
-    .xp 9 >> 刷怪升到9级
+    .xp 9 >> 刷怪到9级
 step
     #label Bears
     .goto Elwynn Forest,79.457,68.789
@@ -591,14 +591,14 @@ step
     .accept 1097 >> 接受任务 艾尔默的任务
 step
     .goto Elwynn Forest,41.7,65.9
-    .vendor >>出售垃圾物品并修理装备
+    .vendor >>垃圾卖店，修理装备
 step
     .goto Elwynn Forest,43.283,65.721
 .target 威廉·匹斯特
 >>与|cRXP_FRIENDLY_威廉·匹斯特|r 对话
     .accept 114 >> 接受任务 梅贝尔的隐形水
 step
-    >>跑出旅店，向南走
+    >>跑出旅店然后往南走
     .goto Elwynn Forest,43.2,89.6
 .target 梅贝尔·马科伦
 >>与|cRXP_FRIENDLY_梅贝尔·马科伦|r 对话
@@ -726,7 +726,7 @@ step
     .goto Dun Morogh,62.2,49.4,12 >> 从山坡的这个位置爬上去
 step
     >>击杀瓦加什，拾取他的牙齿
-    >>把他风筝到农场南边的守卫那里，确保你对他造成51% 以上的伤害
+    >>把他风筝到农场南边的守卫那里。确保你对他造成51% 以上的伤害
     >>小心，这个任务有点难度
     .goto Dun Morogh,62.6,46.1
     .goto Dun Morogh,62.78,54.60,0
@@ -774,7 +774,7 @@ step
 step
     #completewith next
     .goto Dun Morogh,68.9,55.9
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto Dun Morogh,68.7,56.0
 .target Senator Mehr Stonehallow
@@ -1066,7 +1066,7 @@ step
     .goto Dun Morogh,49.426,48.410
     >>不要在途中杀熊
 .target 驾驶员贝隆·风箱
->>与 |cRXP_FRIENDLY_驾驶员贝隆·风箱|r 对话
+>>与|cRXP_FRIENDLY_驾驶员贝隆·风箱|r 对话
     .accept 317 >> 接受任务 贝尔丁的补给
 step
     .goto Dun Morogh,49.622,48.612
@@ -1118,7 +1118,7 @@ step
     .complete 317,2 --Collect Thick Bear Fur (x2)
 step
     .goto Dun Morogh,49.426,48.410
->>与 |cRXP_FRIENDLY_驾驶员贝隆·风箱|r 对话
+>>与|cRXP_FRIENDLY_驾驶员贝隆·风箱|r 对话
     .turnin 317 >> 交任务 贝尔丁的补给
 .target 驾驶员贝隆·风箱
     .accept 318 >> 接受任务 艾沃沙酒
@@ -1154,7 +1154,7 @@ step
 .target 海格纳·重枪
 >>与|cRXP_FRIENDLY_海格纳·重枪|r 对话
     .turnin 5541 >> 交任务 海格纳的弹药
-    .vendor >> 出售物品并修理装备
+    .vendor >> 垃圾卖店并修理装备
 step
     .xp 7 >> 刷怪至7级
 step
@@ -1252,7 +1252,7 @@ step
 step
     .goto Dun Morogh,49.622,48.612
 .target 驾驶员迪恩·石轮
->>与|cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
+>>与 |cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
     .turnin 313 >> 交任务 灰色洞穴
 step
     .goto Dun Morogh,49.426,48.410
@@ -1314,7 +1314,7 @@ step
     .complete 412,2 --Collect Gyromechanic Gear (x8)
     .complete 412,1 --Collect Restabilization Cog (x8)
 step
-    .xp 9 >> 刷怪升到9级
+    .xp 9 >> 刷怪到9级
 step
     .goto Dun Morogh,24.5,50.8,35 >>进入洞穴
 step
@@ -1366,7 +1366,7 @@ step
     .goto Dun Morogh,62.2,49.4,10 >>从山坡的这个位置爬上去
 step
     >>击杀瓦加什，拾取他的牙齿
-    >>把他风筝到农场南边的守卫那里，确保你对他造成51% 以上的伤害
+    >>把他风筝到农场南边的守卫那里。确保你对他造成51% 以上的伤害
     >>小心，这个任务有点难度
     .goto Dun Morogh,62.6,46.1
     .complete 314,1 --Collect Fang of Vagash (1)
@@ -1388,7 +1388,7 @@ step
 step
     #completewith next
     .goto Dun Morogh,68.9,55.9
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto Dun Morogh,69.084,56.330
 .target Foreman Stonebrow
@@ -1414,7 +1414,7 @@ step
 step
     #completewith next
     .goto Dun Morogh,68.9,55.9
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto Dun Morogh,68.7,56.0
 .target Senator Mehr Stonehallow
@@ -1440,7 +1440,7 @@ step
     .turnin 419 >> 交任务 失踪的驾驶员
     .accept 417 >> 接受任务 驾驶员的复仇
 step
-    >>击杀癞爪，拾取它的爪子
+    >>击杀癞爪。拾取它的爪子
     .goto Dun Morogh,80.0,36.4
     .complete 417,1 --Collect Mangy Claw (x1)
 step
@@ -1536,7 +1536,7 @@ step
     .accept 418 >> 接受任务 塞尔萨玛血肠
 step << Human
     #sticky
-    .abandon 1338 >> 放弃任务卡尔·雷矛的订单。这是为了解锁巡山人卡尔·雷矛的任务
+    .abandon 1338 >> 放弃任务 卡尔·雷矛的订单。这是为了解锁巡山人卡尔·雷矛的任务
 step
     .goto Loch Modan,34.8,48.6
     .vendor >>购买1-2个6格包来填满你的背包栏位
@@ -1569,7 +1569,7 @@ step
     .collect 3172,3,418,1 --Collect Boar Intestines (x3)
 step << Gnome
     .goto Loch Modan,24.1,18.2
-    .vendor >>出售物品并修理装备
+    .vendor >>垃圾卖店并修理装备
 step << Gnome
     .goto Loch Modan,24.764,18.397
 >>与|cRXP_FRIENDLY_巡山人雷矛|r 对话
@@ -1605,7 +1605,7 @@ step
     .goto Loch Modan,35.3,22.0,12,0
     .goto Loch Modan,36.4,20.7,12,0
     .goto Loch Modan,35.5,19.9,12,0
-    >>收集洞里能找到的箱子，一定要多加小心因为11级做这个任务有一定难度
+    >>收集洞里能找到的箱子。一定要多加小心因为11级做这个任务有一定难度
     >>注意，地占师会在几秒后施放可以免疫火焰的火焰结界
     .complete 307,1 --Collect Miners' Gear (x4)
 step
@@ -1633,7 +1633,7 @@ step
     .goto Loch Modan,23.3,17.9,60 >>跑回地堡，路上刷小怪
 step
     .goto Loch Modan,24.1,18.2
-    .vendor >>出售物品并修理装备
+    .vendor >>垃圾卖店，修理装备
 step
     .goto Loch Modan,24.7,18.3
 >>与|cRXP_FRIENDLY_巡山人雷矛|r 对话
@@ -1840,8 +1840,8 @@ step
     .goto Wetlands,16.8,65.3,40,0
     .goto Wetlands,15.1,64.0,40,0
     .goto Wetlands,12.1,60.3,40,0
-    >>打开这个链接，并在另一个屏幕上跟随它。
-    >>走无伤翻山路线。从丹莫罗直接翻山前往湿地
+    >>打开此链接，并在另一块屏幕上对照查看。
+    >>走无伤翻山路线，从丹莫罗直接翻山前往湿地
     >>走水路的时候小心避开海里的鳄鱼
     .link https://www.youtube.com/watch?v=9afQTimaiZQ >> 点击此处查看参考视频
     .goto Wetlands,12.1,60.3,80 >> 前往米奈希尔港，湿地

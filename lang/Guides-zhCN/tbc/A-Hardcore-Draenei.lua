@@ -4,7 +4,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor Draenei
-#group RXP TBC 生存指南 A
+#group RXP 燃烧的远征 生存指南 (联盟)
 #subgroup RXP 生存指南 1-20级
 #name 1-12级 秘蓝岛
 #next 12-14级 黑海岸
@@ -321,7 +321,7 @@ step
     .target 守备官奥达尔
 step
     #completewith Owlkininoculated
-    .usespell 28880 >>|cRXP_WARN_对一名|r |cRXP_WARN_德莱尼幸存者|r |cRXP_FRIENDLY_施放|r |T135923:0|t[纳鲁的祝福] |cRXP_WARN_。他们分散在整个新手区域各处|r
+    .usespell 28880 >>|cRXP_WARN_对|r |T135923:0|t[纳鲁的祝福]|cRXP_WARN_施放于|r|cRXP_FRIENDLY_德莱尼幸存者|r|cRXP_WARN_。他们分散在整个新手区域各处|r
     .complete 9283,1 --Draenei Survivors Saved
     .unitscan 德莱尼幸存者
     .subzoneskip 3559 -- Nestlewood Hills
@@ -354,7 +354,7 @@ step
     .mob 木巢枭兽
 step
     #completewith next
-    .subzone 3527 >> 返回 坠毁点
+    .subzone 3527 >> Return to the Crash Site
 step
     .goto 1943/1,3865.399,6144.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_守备官奥达尔|r 对话
@@ -399,7 +399,7 @@ step
     .target 植物学家塔蕾克丝
 step
     #completewith SurveyorCandress
-    .usespell 28880 >>|cRXP_WARN_对一名|r |cRXP_WARN_德莱尼幸存者|r |cRXP_FRIENDLY_施放|r |T135923:0|t[纳鲁的祝福] |cRXP_WARN_。他们分散在整个新手区域各处|r
+    .usespell 28880 >>|cRXP_WARN_对|r |T135923:0|t[纳鲁的祝福]|cRXP_WARN_施放于|r|cRXP_FRIENDLY_德莱尼幸存者|r|cRXP_WARN_。他们分散在整个新手区域各处|r
     .complete 9283,1 --Draenei Survivors Saved
     .unitscan 德莱尼幸存者
 step
@@ -438,24 +438,24 @@ step
     .goto Azuremyst Isle,77.6,56.0,80,0
     .goto Azuremyst Isle,74.8,43.4,80,0
     .goto Azuremyst Isle,80.2,42.6,80,0
-    >>|cRXP_WARN_对一名|r |cRXP_WARN_德莱尼幸存者|r |cRXP_FRIENDLY_施放|r |T135923:0|t[纳鲁的祝福] |cRXP_WARN_。他们分散在整个新手区域各处|r
+    >>|cRXP_WARN_对|r |T135923:0|t[纳鲁的祝福]|cRXP_WARN_施放于|r|cRXP_FRIENDLY_德莱尼幸存者|r|cRXP_WARN_。他们分散在整个新手区域各处|r
     .complete 9283,1 --Draenei Survivors Saved
     .unitscan 德莱尼幸存者
 step
     #optional
     .isQuestAvailable 9283
     .goto Azuremyst Isle,69.420,64.608
-    .xp 6-1450 >>刷怪 |cRXP_ENEMY_Blood Elf Scouts|r 直到你距离 6 级还差 1450xp (1350/2800)
+    .xp 6-1450 >>Grind |cRXP_ENEMY_Blood Elf Scouts|r until you are 1450xp away from level 6 (1350/2800)
     .mob 血精灵斥候
 step
     #optional
     .isQuestTurnedIn 9283
     .goto Azuremyst Isle,69.420,64.608
-    .xp 6-1230 >>刷怪 |cRXP_ENEMY_Blood Elf Scouts|r 直到你距离 6 级还差 1230xp (1570/2800)
+    .xp 6-1230 >>Grind |cRXP_ENEMY_Blood Elf Scouts|r until you are 1230xp away from level 6 (1570/2800)
     .mob 血精灵斥候
 step
     #completewith next
-    .subzone 3527 >> 返回坠毁点
+    .subzone 3527 >> Return to the Crash Site
 step
     #label BloodElfSpy
     .goto Azuremyst Isle,79.488,51.622
@@ -514,7 +514,7 @@ step
     .goto 1943/1,4776.600,6457.500,55,0
     .goto 1943/1,4807.399,6348.100,55,0
     .goto 1943/1,4860.899,6302.500,55,0
-    .subzone 3576 >> 前往碧蓝岗哨。跟随箭头到达该处",  "grounding_notes": "Translated 'Go to' as 前往; translated '跟随 the arrow to get there safely' following Chinese word order. Location names kept (no annotations).
+    .subzone 3576 >> Travel to Azure Watch. Follow the arrow to get there safely
 step
     .goto Azuremyst Isle,48.391,51.771
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_学者法蒂玛|r 对话
@@ -600,7 +600,7 @@ step << Paladin
 step << Warrior
     .goto Azuremyst Isle,49.579,53.107
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳贝克|r 对话
-    >>|cRXP_BUY_Buy a|r |T135321:0|t[Gladius] |cRXP_BUY_if you can afford it|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_BUY_如果钱够，购买一把|r |T135321:0|t[步兵剑]
     .collect 2488,1 --Collect Gladius (1)
     .target 纳贝克
     .money <0.0536
@@ -637,8 +637,8 @@ step
 step
     #completewith LeavesTree
     >>击杀 |cRXP_ENEMY_根须诱捕者|r。拾取他们的 |cRXP_LOOT_枝条|r
-    >>杀死 |cRXP_ENEMY_Moongraze Stags|r. 拾取他们的 |cRXP_LOOT_月痕鹿的嫩腰肉|r
-    >>|cRXP_WARN_注释：稍后你会训练并升级|r |T133971:0|t[烹饪] |cRXP_WARN_来完成黑海岸的任务。现在你需要6个|cRXP_LOOT_月痕鹿的嫩腰肉|r，稍后需要9个。不要出售它们|r",  "grounding_notes": "Used [=注释：] annotation. Translated multi-part instruction with item counts and location name. Item name uses annotated translation from entry 206047.
+    >>Kill |cRXP_ENEMY_Moongraze Stags|r. Loot them for their |cRXP_LOOT_Moongraze Stag Tenderloins|r
+    >>|cRXP_WARN_NOTE: Soon you will train and level|r |T133971:0|t[Cooking] |cRXP_WARN_for a quest in Darkshore later. You will need 6 |cRXP_LOOT_Moongraze Stag Tenderloins|r for the quest now and 9 for later. Do NOT vendor them|r
     .complete 9463,1 -- Root Trapper (6)
     .mob 根须诱捕者
     .collect 23676,6,9454,1 -- Moongraze Stag Tenderloin (6)
@@ -723,8 +723,8 @@ step
     .goto Azuremyst Isle,49.2,61.9,50,0
     .goto Azuremyst Isle,40.0,69.2,50,0
     >>击杀 |cRXP_ENEMY_根须诱捕者|r。拾取他们的 |cRXP_LOOT_枝条|r
-    >>杀死 |cRXP_ENEMY_Moongraze Stags|r。拾取它们的 |cRXP_LOOT_月痕鹿的嫩腰肉|r
-    >>|cRXP_WARN_注意：很快你将训练并升级|r |T133971:0|t[烹饪] |cRXP_WARN_以用于之后黑海岸的任务。你现在需要6个 |cRXP_LOOT_月痕鹿的嫩腰肉|r，之后还需要9个。不要卖掉它们|r .complete 9463,1 -- Root Trapper (6)
+    >>Kill |cRXP_ENEMY_Moongraze Stags|r. Loot them for their |cRXP_LOOT_Moongraze Stag Tenderloins|r
+    >>|cRXP_WARN_NOTE: Soon you will train and level|r |T133971:0|t[Cooking] |cRXP_WARN_for a quest in Darkshore later. You will need 6 |cRXP_LOOT_Moongraze Stag Tenderloins|r for the quest now and 9 for later. Do NOT vendor them|r    .complete 9463,1 -- Root Trapper (6)
     .mob 根须诱捕者
     .collect 23676,6,9454,1 -- Moongraze Stag Tenderloin (6)
     .mob 月痕雄鹿
@@ -747,8 +747,8 @@ step
     .target 艾克提恩
 step
     #completewith TenderloinRecipe
-    +|cRXP_WARN_不要卖掉|r |T134939:0|t[Recipe: Roasted Moongraze Tenderloin]
-    >>|cRXP_WARN_一旦你学习了|r |T133971:0|t[烹饪] |cRXP_WARN_你很快就会学会它，这是黑海岸稍后任务所需的|r
+    +|cRXP_WARN_Do NOT vendor the|r |T134939:0|t[Recipe: Roasted Moongraze Tenderloin]
+    >>|cRXP_WARN_You will learn it soon once you've trained|r |T133971:0|t[Cooking] |cRXP_WARN_which is required for a quest in Darkshore later|r
 step << Hunter
     .goto Azuremyst Isle,49.780,51.938
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_艾克提恩|r 对话
@@ -1067,7 +1067,7 @@ step
 step << !Hunter
     .isOnQuest 9515
     .goto Azuremyst Isle,26.75,75.84
-    .subzone 3569 >> Enter the Tides' Hollow cave (NOT TRANSLATED IN :zhCN YET)
+    .subzone 3569 >> 进入潮汐洞穴
 step << !Hunter
     #completewith next
     .goto Azuremyst Isle,26.33,73.79,15 >> 跳下到下层
@@ -1077,11 +1077,11 @@ step << !Hunter
     .complete 9515,1 -- Warlord Sriss'tiz slain 1/1
     .mob 督军斯雷提兹
 step << !Hunter
-    .xp 9+5360 >> 升级至 5360+/6500 点经验值
+    .xp 9+5360 >> Grind until 5360+/6500xp
 step << !Hunter
     #optional
     .isOnQuest 9515
-    .goto Azuremyst Isle,26.75,75.84,10 >> Exit the Tides' Hollow cave (NOT TRANSLATED IN :zhCN YET)
+    .goto Azuremyst Isle,26.75,75.84,10 >> 离开海潮洞窟
     .subzoneskip 3569,1
 step << !Hunter
 	#completewith next
@@ -1100,7 +1100,7 @@ step << !Hunter
     .train 2550 >> 学习 |T133971:0|t[烹饪]
     .target “曲奇”米维克索斯 <厨师>
 step << !Hunter
-    .cast 33277 >> |cRXP_WARN_使用|r |T134939:0|t[Recipe: Roasted Moongraze Tenderloin] |cRXP_WARN_来学习|r |T133971:0|t[烹饪] |cRXP_WARN_配方|r
+    .cast 33277 >> |cRXP_WARN_Use the|r |T134939:0|t[Recipe: Roasted Moongraze Tenderloin] |cRXP_WARN_to learn the|r |T133971:0|t[Cooking] |cRXP_WARN_recipe|r
     .use 27686
     .itemcount 27686,1
     .skill cooking,<1,1 -- shows if cooking is >1
@@ -1167,7 +1167,7 @@ step << Hunter
 step << Hunter
     .isOnQuest 9515
     .goto Azuremyst Isle,26.75,75.84
-    .subzone 3569 >> Enter the Tides' Hollow cave (NOT TRANSLATED IN :zhCN YET)
+    .subzone 3569 >> 进入潮汐洞穴
 step << Hunter
     #completewith next
     .goto Azuremyst Isle,26.33,73.79,15 >> 跳下到下层
@@ -1178,7 +1178,7 @@ step << Hunter
     .mob 督军斯雷提兹
 step << Hunter
     .isOnQuest 9515
-    .goto Azuremyst Isle,26.75,75.84,10 >> Exit the Tides' Hollow cave (NOT TRANSLATED IN :zhCN YET)
+    .goto Azuremyst Isle,26.75,75.84,10 >> 离开海潮洞窟
     .subzoneskip 3569,1
 step << Hunter
     .goto Azuremyst Isle,47.131,70.289
@@ -1191,14 +1191,14 @@ step << Hunter
     .train 2550 >> 学习 |T133971:0|t[烹饪]
     .target “曲奇”米维克索斯 <厨师>
 step << Hunter
-    .cast 33277 >> |cRXP_WARN_使用|r |T134939:0|t[Recipe: Roasted Moongraze Tenderloin] |cRXP_WARN_来学习|r |T133971:0|t[烹饪] |cRXP_WARN_配方|r
+    .cast 33277 >> |cRXP_WARN_Use the|r |T134939:0|t[Recipe: Roasted Moongraze Tenderloin] |cRXP_WARN_to learn the|r |T133971:0|t[Cooking] |cRXP_WARN_recipe|r
     .use 27686
     .itemcount 27686,1
     .skill cooking,<1,1 -- shows if cooking is >1
 step << Hunter
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_女猎手凯拉·夜弓|r 对话
-    .turnin 9591 >> 交任务 驯服野兽
+    .turnin 9591 >> 交任务  驯服野兽
     .accept 9592 >> 接受任务 驯服野兽
     .target 女猎手凯拉·夜弓
 step
@@ -1217,7 +1217,7 @@ step << Hunter
 step << Hunter
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_女猎手凯拉·夜弓|r 对话
-    .turnin 9592 >> 交任务 驯服野兽
+    .turnin 9592 >> 交任务  驯服野兽
     .accept 9593 >> 接受任务 驯服野兽
     .target 女猎手凯拉·夜弓
 step << Hunter
@@ -1229,7 +1229,7 @@ step << Hunter
 step << Hunter
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_女猎手凯拉·夜弓|r 对话
-    .turnin 9593 >> 交任务 驯服野兽
+    .turnin 9593 >> 交任务  驯服野兽
     .accept 9675 >> 接受任务 训练野兽
     .target 女猎手凯拉·夜弓
 step << Hunter
@@ -1626,7 +1626,7 @@ step
     .subzone 3584 >>向北前往血环堡
     >>|cRXP_WARN_紧跟箭头前进！务必不要穿过桥梁，否则你会被强制下坐骑！|r
     >>|cRXP_WARN_不要与任何怪物交战、攻击或施放任何法术，否则你会被强制下坐骑！如果被身后攻击触发迷惑，同样也会被强制下坐骑！|r
-    >>|cRXP_WARN_一旦到达秘血岗哨或被卸下坐骑，放弃任务"凯希尔的信使"|r
+    >>|cRXP_WARN_Once you get to Blood Watch or if you become dismounted, abandon the quest "The Kessel Run"|r
 step
     #optional
     #completewith next
@@ -1701,8 +1701,8 @@ step
     .goto Bloodmyst Isle,50.8,47.0,50,0
     .goto Bloodmyst Isle,47.4,43.8,50,0
 	>>击杀 |cRXP_ENEMY_炎鹰间谍|r
-    >>|cRXP_WARN_要小心，|cRXP_ENEMY_Sunhawk Spies|r 在这个等级非常强大。一次只与一个交战|r
-    >>|cRXP_WARN_如果你是单人，不要尝试此任务|r
+    >>|cRXP_WARN_Be cautious as |cRXP_ENEMY_Sunhawk Spies|r are very strong at this level. Only engage one at a time|r
+    >>|cRXP_WARN_Do NOT attempt this quest if you are solo|r
     .complete 9694,1 --Kill Sunhawk Spy (x10)
     .mob 炎鹰间谍
 step
@@ -1765,7 +1765,7 @@ step
     .goto Azuremyst Isle,49.40,23.09,80,0
     .goto Azuremyst Isle,46.685,20.617
 	.subzone 3572 >> |cRXP_WARN_不要与任何怪物交战、攻击或施放任何法术，否则你会被强制下坐骑！如果被身后攻击触发迷惑，同样也会被强制下坐骑！|r
-    *|cRXP_WARN_跟随向南的道路|r
+    *|cRXP_WARN_Follow the road south|r
 step << !Shaman
     .goto Azuremyst Isle,46.685,20.617
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_止松老酋长|r 对话
@@ -1857,12 +1857,12 @@ step
     .target 学者法蒂玛
 step
     .goto 1943/1,5143.700,6130.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥图纳布斯|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Otonambusi|r
     >>|cRXP_BUY_从他那里|r|cRXP_BUY_购买一捆|r |T135435:0|t[普通木柴] |cRXP_BUY_和一块|r |T135237:0|t[燧石和火绒]
-    >>|cRXP_BUY_购买|r |T133634:0|t[棕色小包] |cRXP_BUY_如果需要也可以从他那里获得|r << !Warrior !Shaman !Paladin -- saving money for weps soon
+    >>|cRXP_BUY_Buy a|r |T133634:0|t[Small Brown Pouch] |cRXP_BUY_too from him if needed|r << !Warrior !Shaman !Paladin -- saving money for weps soon
     .collect 4470,1 --Simple Wood (1)
     .collect 4471,1 --Flint and Tinder (1)
-    .target 奥图纳布斯 <杂货商>
+    .target Otonambusi
     .skill cooking,<1,1 -- shows if cooking is >1
 step << !Shaman
     .goto Azuremyst Isle,47.110,50.603
@@ -1874,9 +1874,9 @@ step
     .goto The Exodar,73.682,53.701,15 >> 进入埃索达
 step
     .goto 1947/1,5903.899,6593.200
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_布雷尔|r 对话
-    .target 布雷尔 <旅店老板>
-    .home >> 将你的炉石设为埃索达
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Caregiver Breel|r
+    .target Caregiver Breel
+    .home >> Set your Hearthstone to The Exodar
     .bindlocation 3557
 step
     #ah
@@ -1940,12 +1940,12 @@ step << Paladin
     #ah
     .goto The Exodar,69.945,90.749
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_温恩|r对话
-    >>|cRXP_BUY_购买|r |T135350:0|t[优质重剑] |cRXP_BUY_从他那里|r |cRXP_BUY_或在拍卖行查找更好的武器|r
+    >>|cRXP_BUY_Buy a|r |T135350:0|t[Claymore] |cRXP_BUY_from him|r |cRXP_BUY_from him or check the Auction House for a better weapon|r
     .collect 1198,1 -- Claymore (1)
     .money <0.3543
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<9.0
-    .target 霍苏斯 <施法材料商>
+    .target Ven
 step << Paladin
     #ssf
     .goto The Exodar,69.945,90.749
@@ -1955,7 +1955,7 @@ step << Paladin
     .money <0.3543
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<9.0
-    .target |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 指挥官阿什拉姆·瓦罗菲斯特 对话
+    .target Ven
 step << Paladin
     #ssf
     #optional
@@ -2036,7 +2036,7 @@ step
     #completewith DarkshoreBoat
     #requires Cooking1
     #optional
-    +|T133971:0|t[烹饪] |cRXP_WARN_将|r |cRXP_LOOT_月痕鹿的嫩腰肉|r |cRXP_WARN_烹制成|r |T134016:0|t[Roasted Moongraze Tenderloin]
+    +|T133971:0|t[Cook] |cRXP_WARN_the|r |cRXP_LOOT_Moongraze Stag Tenderloins|r |cRXP_WARN_into|r |T134016:0|t[Roasted Moongraze Tenderloin]
     .zoneskip Darkshore
     .itemcount 23676,1 --Moongraze Stag Tenderloin (1+)
     .skill cooking,10,1 -- shows if cooking is <10

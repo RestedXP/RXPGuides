@@ -2,7 +2,7 @@ if GetLocale() ~= "zhCN" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
 #name 1-6级 永歌森林
 #version 7
@@ -168,7 +168,7 @@ step << Warlock
     .goto Eversong Woods,31.70,26.46,30,0
     .goto Eversong Woods,31.98,27.94,30,0
     .goto Eversong Woods,31.54,29.52,30,0
-    >>施放 |T135738:0|t[法力分流] 并击杀 |cRXP_ENEMY_奥术 Wraiths|r 和 |cRXP_ENEMY_被污染的奥术 Wraiths|r。战利品 |cRXP_ENEMY_奥术 Wraiths|r 的 |cRXP_LOOT_Essences|r 及两者的 |cRXP_LOOT_Slivers|r
+    >>Cast |T135738:0|t[Mana Tap] and kill |cRXP_ENEMY_Arcane Wraiths|r and |cRXP_ENEMY_Tainted Arcane Wraiths|r. Loot |cRXP_ENEMY_Arcane Wraiths|r for their |cRXP_LOOT_Essences|r and both for their |cRXP_LOOT_Slivers|r
     .complete 8336,1 --Collect Arcane Sliver (x6)
     .complete 8344,1 --Wraith Essence (4)
     .complete 8346,1 --Mana Tap creature (x6)
@@ -238,7 +238,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亚斯米|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:血契]|cRXP_BUY_从她那里|r
     .collect 16321,1,8327,1 --Grimoire of Blood Pact (1)
-    .target 游向哈圭罗岛",  "grounding_notes": "哈圭罗岛 kept as provided; Swim to translated as 游向.
+    .target Yasmine Teli'Larien
     .train 6307,1 --Blood Pact (Rank 1)
 step
     #label Collars
@@ -290,7 +290,7 @@ step
 step << !Warlock
     #completewith RedOrb
     >>击杀 |cRXP_ENEMY_树人嫩苗|r 和 |cRXP_ENEMY_凶猛的树人嫩苗|r
-    *|cRXP_WARN_施放|r |T135738:0|t[法力分流] |cRXP_WARN_对 |cRXP_ENEMY_Feral Tenders|r。拾取 |cRXP_ENEMY_Feral Tenders|r 的|r |cRXP_LOOT_Slivers|r 战利品
+    *|cRXP_WARN_Cast|r |T135738:0|t[Mana Tap] |cRXP_WARN_on |cRXP_ENEMY_Feral Tenders|r. Loot |cRXP_ENEMY_Feral Tenders|r for their|r |cRXP_LOOT_Slivers|r
     .complete 8334,1 --Kill Tender (x7)
     .mob 树人嫩苗
     .complete 8334,2 --Kill Feral Tender (x7)
@@ -303,7 +303,7 @@ step << !Warlock
 step << Warlock
     #completewith RedOrb
     >>击杀 |cRXP_ENEMY_树人嫩苗|r 和 |cRXP_ENEMY_凶猛的树人嫩苗|r
-    *|cRXP_WARN_施放|r |T135738:0|t[法力分流] |cRXP_WARN_对|r |cRXP_ENEMY_野性 Tenders|r
+    *|cRXP_WARN_Cast|r |T135738:0|t[Mana Tap] |cRXP_WARN_on|r |cRXP_ENEMY_Feral Tenders|r
     .complete 8334,1 --Kill Tender (x7)
     .mob 树人嫩苗
     .complete 8334,2 --Kill Feral Tender (x7)
@@ -335,7 +335,7 @@ step << !Warlock
 	.goto Eversong Woods,36.52,29.35,40,0
 	.goto Eversong Woods,35.58,27.42,40,0
     >>击杀 |cRXP_ENEMY_树人嫩苗|r 和 |cRXP_ENEMY_凶猛的树人嫩苗|r
-    *|cRXP_WARN_施放|r |T135738:0|t[法力分流] |cRXP_WARN_对 |cRXP_ENEMY_野性 Tenders|r。战利品 |cRXP_ENEMY_野性 Tenders|r 的|r |cRXP_LOOT_Slivers|r
+    *|cRXP_WARN_Cast|r |T135738:0|t[Mana Tap] |cRXP_WARN_on |cRXP_ENEMY_Feral Tenders|r. Loot |cRXP_ENEMY_Feral Tenders|r for their|r |cRXP_LOOT_Slivers|r
     .complete 8334,1 --Kill Tender (x7)
     .mob 树人嫩苗
     .complete 8334,2 --Kill Feral Tender (x7)
@@ -354,7 +354,7 @@ step << Warlock
 	.goto Eversong Woods,36.52,29.35,40,0
 	.goto Eversong Woods,35.58,27.42,40,0
     >>击杀 |cRXP_ENEMY_树人嫩苗|r 和 |cRXP_ENEMY_凶猛的树人嫩苗|r
-    *|cRXP_WARN_施放|r |T135738:0|t[法力分流] |cRXP_WARN_对|r |cRXP_ENEMY_Feral Tenders|r
+    *|cRXP_WARN_Cast|r |T135738:0|t[Mana Tap] |cRXP_WARN_on|r |cRXP_ENEMY_Feral Tenders|r
     .complete 8334,1 --Kill Tender (x7)
     .mob 树人嫩苗
     .complete 8334,2 --Kill Feral Tender (x7)
@@ -392,7 +392,7 @@ step << !Warlock
     .goto Eversong Woods,34.64,18.82,40,0
     .goto Eversong Woods,33.78,19.46,40,0
     .goto Eversong Woods,34.17,20.59,40,0
-    >>施放 |T135738:0|t[法力分流] 并击杀 |cRXP_ENEMY_Mana Wyrms|r。拾取它们的 |cRXP_LOOT_Slivers|r
+    >>Cast |T135738:0|t[Mana Tap] and kill |cRXP_ENEMY_Mana Wyrms|r. Loot them for their |cRXP_LOOT_Slivers|r
     .complete 8336,1 --Collect Arcane Sliver (x6)
     .complete 8346,1 << !Warlock --Mana Tap creature (x6)
     .disablecheckbox
@@ -404,7 +404,7 @@ step << !Warlock !Rogue
     .goto Eversong Woods,34.64,18.82,40,0
     .goto Eversong Woods,33.78,19.46,40,0
     .goto Eversong Woods,34.17,20.59,40,0
-    .xp 4-360 >> 升级至 1740+/2100 XP << !Warlock
+    .xp 4-360 >> Grind to 1740+/2100xp << !Warlock
 step << !Warlock !Rogue
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥术师赫里恩|r 和 |cRXP_FRIENDLY_奥术师伊塔纳斯|r 对话
@@ -452,7 +452,7 @@ step << Paladin
     .target 耶泰尼斯·射日者
 step
     #completewith RunRamp
-    >>|cRXP_WARN_施放|r |T135738:0|t[法力分流] |cRXP_WARN_对法力类生物|r
+    >>|cRXP_WARN_Cast|r |T135738:0|t[Mana Tap] |cRXP_WARN_on mana type creatures|r
     .complete 8346,1 --Mana Tap creature (x6)
     .mob 法力浮龙
     .mob 凶猛的树人嫩苗
@@ -473,7 +473,7 @@ step
 step
     #requires RunRamp
     #completewith Academy
-    >>|cRXP_WARN_施放|r |T135738:0|t[法力分流] |cRXP_WARN_对法力系生物|r
+    >>|cRXP_WARN_Cast|r |T135738:0|t[Mana Tap] |cRXP_WARN_on mana type creatures|r
     .complete 8346,1 --Mana Tap creature (x6)
     .mob 奥术怨灵
 step << !Warlock
@@ -520,7 +520,7 @@ step
     .goto Eversong Woods,34.64,18.82,40,0
     .goto Eversong Woods,33.78,19.46,40,0
     .goto Eversong Woods,34.17,20.59,40,0
-    >>|cRXP_WARN_对|r |cRXP_WARN_Mana Wyrms|r |cRXP_ENEMY_施放|r |T135738:0|t[法力分流]
+    >>|cRXP_WARN_Cast |r|T135738:0|t[Mana Tap] |cRXP_WARN_on|r |cRXP_ENEMY_Mana Wyrms|r
     .complete 8346,1 --Mana Tap creature (x6)
     .mob 法力浮龙
 step
@@ -600,13 +600,13 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
 #name 6-10 永歌森林
 #defaultfor BloodElf/Undead
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
-#next 10-12 永歌森林
+#next 10-12级 永歌森林
 
 step
     .goto Eversong Woods,47.26,46.31
@@ -718,7 +718,7 @@ step << Warrior/Paladin/Rogue
 step << Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_盖隆|r 对话 对话
-    .vendor >> 卖掉灰色垃圾物品。卖掉当前武器后金币如果足够，购买|T135641:0|t[卷刃的剑] (3s 82c). 如果钱还不够，稍后再回来购买
+    .vendor >> 卖掉灰色垃圾物品。卖掉当前武器后金币如果足够，购买|T135641:0|t[卷刃的剑] (3银 82铜). 如果钱还不够，稍后再回来购买
     .target 盖隆
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -839,10 +839,10 @@ step << Warlock
 	.xp <8,1
 step << Warlock
     .goto Eversong Woods,48.34,47.95
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在楼上与 |cRXP_FRIENDLY_戴丝特拉|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Daestra|r upstairs
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:火焰箭 (等级2)]|cRXP_BUY_从她那里|r
     .collect 16302,1,8491,1 --Grimoire of Firebolt Rank 2
-    .target 先知摩克萨尔丁
+    .target Daestra
 	.xp <8,1
     .train 7799,1
 step << Rogue
@@ -872,7 +872,7 @@ step << Warrior/Paladin/Rogue
 step << Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_盖隆|r 对话 对话
-    .vendor >> 卖掉灰色垃圾物品。卖掉当前武器后金币如果足够，购买|T135641:0|t[卷刃的剑] (3s 82c). 如果钱还不够，稍后再回来购买
+    .vendor >> 卖掉灰色垃圾物品。卖掉当前武器后金币如果足够，购买|T135641:0|t[卷刃的剑] (3银 82铜). 如果钱还不够，稍后再回来购买
     .target 盖隆
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -1157,10 +1157,10 @@ step << Warlock
     .target 塞罗努斯
 step << Warlock
     .goto Eversong Woods,48.34,47.95
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在楼上与 |cRXP_FRIENDLY_戴丝特拉|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Daestra|r upstairs
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:火焰箭 (等级2)]|cRXP_BUY_从她那里|r
     .collect 16302,1,8491,1 --Grimoire of Firebolt Rank 2
-    .target +废土刺客
+    .target Daestra
     .train 7799,1
 step << Rogue
     .goto Eversong Woods,48.49,45.91
@@ -1181,7 +1181,7 @@ step << Rogue
 step << Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_盖隆|r 对话 对话
-    .vendor >> 卖掉灰色垃圾物品。卖掉当前武器后金币如果足够，购买|T135641:0|t[卷刃的剑] (3s 82c). 如果钱还不够，稍后再回来购买
+    .vendor >> 卖掉灰色垃圾物品。卖掉当前武器后金币如果足够，购买|T135641:0|t[卷刃的剑] (3银 82铜). 如果钱还不够，稍后再回来购买
     .target 盖隆
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -1572,7 +1572,7 @@ step << !Warlock !Warrior/!Undead
     .goto Eversong Woods,52.60,68.47,40,0
     .goto Eversong Woods,53.24,69.28,40,0
     .goto Eversong Woods,53.88,70.03,40,0
-    .xp 9+5800 >> 刷怪至5800+/6500经验值
+    .xp 9+5800 >> Grind to 5800+/6500xp
 step << Undead Warlock/Undead Warrior
     #loop
     .goto Eversong Woods,53.88,70.03,0
@@ -1584,7 +1584,7 @@ step << Undead Warlock/Undead Warrior
     .goto Eversong Woods,52.60,68.47,40,0
     .goto Eversong Woods,53.24,69.28,40,0
     .goto Eversong Woods,53.88,70.03,40,0
-    .xp 9+5950 >> 刷怪至5950+/6500经验值
+    .xp 9+5950 >> Grind to 5950+/6500xp
 step << !Warlock !Warrior/!Undead
     #completewith ExitFalcon
     .hs >> 炉石返回鹰翼广场，永歌森林
@@ -1834,14 +1834,14 @@ step
     .xp 10 >> 刷怪练级到 10 级
 step << Warrior/Rogue
     #optional
-    +|cRXP_WARN_Equip the|r |T135274:0|t[二手的游侠之剑]
+    +|cRXP_WARN_Equip the|r |T135274:0|t[Slightly Used Ranger's Blade]
     .use 23396
     .itemcount 23396,1
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
 step << Paladin
     #optional
-    +|cRXP_WARN_装备|r |T135274:0|t[二手的游侠之剑]
+    +|cRXP_WARN_Equip the|r |T135274:0|t[Slightly Used Ranger's Blade]
     .use 23396
     .itemcount 23396,1
     .itemStat 16,QUALITY,<7
@@ -1871,7 +1871,7 @@ step << Warrior/Paladin/Rogue
 step << Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_盖隆|r 对话 对话
-    .vendor >> 卖掉灰色垃圾物品。卖掉当前武器后金币如果足够，购买|T135641:0|t[卷刃的剑] (3s 82c). 如果钱还不够，稍后再回来购买
+    .vendor >> 卖掉灰色垃圾物品。卖掉当前武器后金币如果足够，购买|T135641:0|t[卷刃的剑] (3银 82铜). 如果钱还不够，稍后再回来购买
     .target 盖隆
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -2073,13 +2073,13 @@ step << Mage
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
-#name 10-12 永歌森林
+#name 10-12级 永歌森林
 #defaultfor !Tauren
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
-#next 12-14 幽魂之地
+#next 12-14 Ghostlands
 
 step << Orc Hunter/Troll Hunter
     #completewith next
@@ -2196,7 +2196,7 @@ step << BloodElf Hunter
 step << BloodElf Hunter
     .goto Eversong Woods,60.32,62.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_晨行者|r 对话
-    .turnin 9484 >> 交任务 驯服野兽
+    .turnin 9484 >> 交任务  驯服野兽
     .accept 9486 >> 接受任务 驯服野兽
     .target 达恩·晨行者中尉
 step << BloodElf Hunter
@@ -2217,7 +2217,7 @@ step << BloodElf Hunter
 step << BloodElf Hunter
     .goto Eversong Woods,60.32,62.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_晨行者|r 对话
-    .turnin 9486 >> 交任务 驯服野兽
+    .turnin 9486 >> 交任务  驯服野兽
     .accept 9485 >> 接受任务 驯服野兽
     .target 达恩·晨行者中尉
 step << Undead/BloodElf
@@ -2350,7 +2350,7 @@ step << BloodElf Hunter
     .target 奥术师范迪瑞尔
 step << BloodElf Hunter
     .goto Ghostlands,47.23,28.58
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Rathi|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Rathi|r
     .accept 9152 >> 接受任务 托博尔的补给品
     .target 拉提斯·托博尔
 step << BloodElf Hunter
@@ -2383,7 +2383,7 @@ step
     .turnin 8476 >> 交任务 阿曼尼的进犯 << !Troll
     .turnin 9360 >> 交任务 阿曼尼的入侵
     .accept 9363 >> 接受任务 警告晴风村
-    .turnin 9485 >> 交任务 驯服野兽 << BloodElf Hunter
+    .turnin 9485 >> 交任务  驯服野兽 << BloodElf Hunter
     .accept 9673 >> 接受任务 训练野兽 << BloodElf Hunter
     .target 达恩·晨行者中尉
 step << Undead/BloodElf
@@ -2924,7 +2924,7 @@ step << Undead/BloodElf
     .goto Eversong Woods,44.19,85.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德尔雅|r 对话
     .turnin 9253 >> 交任务 符文看守者德尔雅
-    .accept 8490 >> 接受任务 增强防御
+    .accept 8490 >> Accept Powering our Defenses
     .target 符文看守者德尔雅
 step << Mage
     #loop
@@ -2953,19 +2953,19 @@ step
     .goto Eversong Woods,49.02,89.05
 step << Undead/BloodElf
     #completewith next
-    .cast 28247 >>|cRXP_WARN_在古老的石头处使用|r |T134095:0|t[Infused 水晶]
+    .cast 28247 >>|cRXP_WARN_Use the|r |T134095:0|t[Infused Crystal] |cRXP_WARN_at the ancient stone|r
     .use 22693
 step << Undead/BloodElf
     .goto Eversong Woods,55.12,84.23
-    >>守护 |T134095:0|t[Infused 水晶] 防止 |cRXP_ENEMY_Enraged Wraiths|r 入侵
-    >>|cRXP_WARN_小心！|r |cRXP_ENEMY_Enraged Wraiths|r |cRXP_WARN_会狂暴并造成高伤害|r
+    >>Defend the |T134095:0|t[Infused Crystal] from incoming |cRXP_ENEMY_Enraged Wraiths|r
+    >>|cRXP_WARN_Be careful!|r |cRXP_ENEMY_Enraged Wraiths|r |cRXP_WARN_enrage and can hit hard|r
     .complete 8490,1 --Runestone Energized: 1/1
-    .mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 旅店老板沙恩 对话
+    .mob Enraged Wraith
     --TODO: Test needed, too dangerous? 3 lvl 10 mobs spawn at the same time with enrage
 step << Undead/BloodElf
     .goto Eversong Woods,44.19,85.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德尔雅|r 对话
-    .turnin 8490 >> 交任务 增强防御
+    .turnin 8490 >> Turn in Powering our Defenses
     .target 符文看守者德尔雅
     .isQuestComplete 8490
 step << BloodElf Warlock
@@ -2981,7 +2981,7 @@ step << BloodElf Warlock
     .accept 9619 >>接受任务 召唤符文
 step << BloodElf Warlock
     #completewith next
-    .subzone 3490 >>前往 金雾村
+    .subzone 3490 >>Travel to Goldenmist Village
 step << BloodElf Warlock
     #completewith next
     .goto Ghostlands,27.51,15.75,10,0
@@ -3535,7 +3535,7 @@ step
     .zoneskip Ghostlands
 step
     .goto Ghostlands,47.23,28.58
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Rathi|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Rathi|r
     .accept 9152 >> 接受任务 托博尔的补给品
     .target 拉提斯·托博尔
 
@@ -3545,9 +3545,9 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
-#name 12-14 幽魂之地
+#name 12-14 Ghostlands
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
 #next 14-16级 贫瘠之地
@@ -3866,7 +3866,7 @@ step
     .destroy 22639 >>|cRXP_WARN_摧毁剩余的|r |T133857:0|t[塞布索雷巨魔耳朵] |cRXP_WARN_，因为已经不再需要|r
 step
     #label Enclave2
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Krenn'an|r 和 |cRXP_FRIENDLY_赫利俄斯|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Krenn'an|r and |cRXP_FRIENDLY_Helios|r
     .turnin 9274 >>交任务 水中鬼魂
     .target 游侠克雷安
     .goto Ghostlands,72.21,29.78
@@ -4124,7 +4124,7 @@ step
     .accept 9149 >> 接受任务 瘟疫海岸
     .target 药剂师雷兹特恩
 step << !Rogue
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Renzithen|r、|cRXP_FRIENDLY_Rathiel|r、|cRXP_FRIENDLY_Dame|r、|cRXP_FRIENDLY_Maltendis|r 和 |cRXP_FRIENDLY_Darenis|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Renzithen|r, |cRXP_FRIENDLY_Rathiel|r, |cRXP_FRIENDLY_Dame|r, |cRXP_FRIENDLY_Maltendis|r, and |cRXP_FRIENDLY_Darenis|r
     .accept 9149 >> 接受任务 瘟疫海岸
     .target 药剂师雷兹特恩
     .goto Ghostlands,47.67,34.87
@@ -4146,7 +4146,7 @@ step << !Rogue
     .target 魔导师戴伦尼斯
     .goto Ghostlands,46.02,31.95
 step << Rogue
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Rathiel|r、|cRXP_FRIENDLY_Dame|r、|cRXP_FRIENDLY_Maltendis|r 和 |cRXP_FRIENDLY_Darenis|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Rathiel|r, |cRXP_FRIENDLY_Dame|r, |cRXP_FRIENDLY_Maltendis|r, and |cRXP_FRIENDLY_Darenis|r
     .accept 9155 >> 接受任务 前往死亡之痕
     .target 亡灵哨兵拉提尔
     .goto Ghostlands,46.02,33.58
@@ -4315,7 +4315,7 @@ step
     .goto Ghostlands,18.16,10.60,40,0
     .goto Ghostlands,18.43,8.30,40,0
     .goto Ghostlands,18.54,6.17,40,0
-    .xp 14-4460 >>刷怪直到你距离14级还剩4460经验
+    .xp 14-4460 >>Grind until you are 4460 xp away from level 14
     .itemcount 22644,<5
 step
     #optional
@@ -4329,7 +4329,7 @@ step
     .goto Ghostlands,18.16,10.60,40,0
     .goto Ghostlands,18.43,8.30,40,0
     .goto Ghostlands,18.54,6.17,40,0
-    .xp 14-5510 >>刷怪直到你距离14级还剩5510经验
+    .xp 14-5510 >>Grind until you are 5510 xp away from level 14
     .itemcount 22644,5
 step << BloodElf/Undead
     #completewith TranqTurnins2
@@ -4343,7 +4343,7 @@ step
     .cooldown item,6948,<0 << BloodElf/Undead
 step << BloodElf/Undead
     .goto Ghostlands,48.43,30.93
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大厨师莫迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Master Chef Mouldier|r
     .turnin 9171 >>交任务 松脆蜘蛛腿
     .target 大厨师莫迪尔
     .itemcount 22644,5
@@ -4371,7 +4371,7 @@ step
     .target 奥莉菲洛丝夫人
 step << !BloodElf !Undead
     .goto Ghostlands,48.43,30.93
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大厨师莫迪尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Master Chef Mouldier|r
     .turnin 9171 >>交任务 松脆蜘蛛腿
     .target 大厨师莫迪尔
     .itemcount 22644,5
@@ -4390,7 +4390,7 @@ step
     #label TranqTurnins2
     .goto Ghostlands,47.27,28.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Rathis|r
-    .vendor >>|cRXP_BUY_购买|r |T134943:0|t[经典怀旧服 道具] |cRXP_BUY_如果有货的话|r
+    .vendor >>|cRXP_BUY_Buy|r |T134943:0|t[Scrolls] |cRXP_BUY_from him if any are available|r
     .target 拉提斯·托博尔
     .subzoneskip 3488,1
 step << !Hunter !Shaman !Warrior !Druid
@@ -4413,9 +4413,9 @@ step << Mage
     .itemcount 23553,1
 step << BloodElf Rogue/Undead Rogue
     .goto Silvermoon City,79.48,58.23
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_旅店老板维兰德拉|r 对话
-    .home >>将你的炉石回家点设定为银月城
-    .target 贝尔戈洛姆·石槌
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Velandra|r
+    .home >>Set your hearthstone to Silvermoon City
+    .target Innkeeper Velandra
     .bindlocation 3487
 step << Rogue
     .goto Silvermoon City,79.70,52.16
@@ -4605,12 +4605,12 @@ step << Orc/Troll/Tauren
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
-#name 16-18 幽魂之地
+#name 16-18 Ghostlands
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
-#next 18-21 幽魂之地
+#next 18-21 Ghostlands
 
 
 step
@@ -4625,7 +4625,7 @@ step
     .goto Ghostlands,44.84,32.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_范迪瑞尔|r 对话
     .accept 9193 >> 接受任务 调查阿曼尼墓穴
-    .target |T133841:0|t[枭兽灵魂精华容器]
+    .target Advisor Valwyn
 step
     .goto Ghostlands,44.88,32.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥莉菲洛丝夫人|r 对话
@@ -4676,7 +4676,7 @@ step
 step << Hunter
     #completewith next
     .goto Ghostlands,48.48,31.36,0
-    +|cRXP_WARN_Abandon your current pet. Alternatively you talk to|r |cRXP_FRIENDLY_Paniar|r |cRXP_WARN_in Tranquillien to stable your current pet|r (NOT TRANSLATED IN :zhCN YET)
+    +|cRXP_WARN_放弃你当前的宠物。或者你也可以前往塔奎林与|r |cRXP_FRIENDLY_帕尼亚|r |cRXP_WARN_对话，将当前宠物寄存在兽栏中|r
     .target Paniar
 step << Hunter
     #loop
@@ -4699,7 +4699,7 @@ step << Hunter
     .goto Ghostlands,77.16,27.58,40,0
     .goto Ghostlands,76.07,25.13,40,0
     .goto Ghostlands,74.82,29.77,40,0
-    .train 16830 >>|cRXP_WARN_Cast|r |T132164:0|t[Tame Beast] |cRXP_WARN_on an |cRXP_ENEMY_Ghostclaw Lynx|r. Attack mobs with it to learn|r |T132140:0|t[Claw (Rank 2)] (NOT TRANSLATED IN :zhCN YET)
+    .train 16830 >>|cRXP_WARN_对 |r鬼爪山猫|cRXP_WARN_ |cRXP_ENEMY_施放|r |T132164:0|t[驯服野兽] 。用它攻击小怪来学习|r |T132140:0|t[爪击（级别 2）]
     .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_点击此处了解更多关于宠物训练的信息|r
     .mob 鬼爪山猫
 step
@@ -4714,13 +4714,13 @@ step
     .goto Ghostlands,73.81,37.97,60,0
     .goto Ghostlands,76.46,28.25,60,0
     >>击杀 |cRXP_ENEMY_鬼爪山猫|r
-    >>|cRXP_ENEMY_Ghostclaw Lynxes|r |cRXP_WARN_share spawns with |cRXP_ENEMY_Vampiric Mistbats|r. Kill them too if there aren't enough |cRXP_ENEMY_Ghostclaw Lynxes|r around|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_ENEMY_鬼爪山猫|r |cRXP_WARN_与 |cRXP_ENEMY_吸血迷雾蝠|r 共享刷新。如果周围没有足够的 |cRXP_ENEMY_鬼爪山猫|r，也可以击杀它们|r
     .complete 9158,1 --Kill Ghostclaw Lynx (x10)
     .mob 鬼爪山猫
     .isOnQuest 9158
 step
     #label FarEnclave2
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Sedina|r、|cRXP_FRIENDLY_Solanna|r、|cRXP_FRIENDLY_Wanted Poster|r 和 |cRXP_FRIENDLY_赫利俄斯|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sedina|r, |cRXP_FRIENDLY_Solanna|r, the |cRXP_FRIENDLY_Wanted Poster|r, and |cRXP_FRIENDLY_Helios|r
     .turnin 9158 >> 交任务 瘟疫的使者
     .accept 9159 >> 接受任务 控制瘟疫
     .target 远行者塞蒂娜
@@ -4736,7 +4736,7 @@ step
     .group
 step
     #label FarEnclave2
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Sedina|r、|cRXP_FRIENDLY_Solanna|r 和 |cRXP_FRIENDLY_赫利俄斯|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sedina|r, |cRXP_FRIENDLY_Solanna|r, and |cRXP_FRIENDLY_Helios|r
     .turnin 9158 >> 交任务 瘟疫的使者
     .accept 9159 >> 接受任务 控制瘟疫
     .target 远行者塞蒂娜
@@ -5015,7 +5015,7 @@ step
     .complete 9163,3 --Collect Night Elf Plans: Scrying on the Sin'dorei (x1)
 step
     #completewith next
-    .subzone 3491 >>旅行到风行村
+    .subzone 3491 >>Travel to Windrunner Village
 step
     #loop
     .goto Ghostlands,20.37,48.76,0
@@ -5194,7 +5194,7 @@ step
     .target 奥莉菲洛丝夫人
     .goto Ghostlands,44.88,32.51
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Mavren|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to  |cRXP_FRIENDLY_Mavren|r
     .turnin 9173 >> 交任务 夺回风行者之塔
     .turnin 9175 >> 交任务 女王的项链
     .accept 9177 >> 接受任务 幽暗城之旅 << !BloodElf
@@ -5296,9 +5296,9 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
-#name 18-21 幽魂之地
+#name 18-21 Ghostlands
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
 #next 21-24 Stonetalon/The Barrens
@@ -5727,7 +5727,7 @@ step
     .target 赫里奥斯中尉
 step << Warlock TBC
     #optional
-    +使用 |T133738:0|t[魔典：恶魔牺牲] 和 |T133738:0|t[Grimoire of Consume Shadows]
+    +Use the |T133738:0|t[Grimoire of Sacrifice] and the |T133738:0|t[Grimoire of Consume Shadows]
     .collect 16351,1,9220,1 --Collect Grimoire of Sacrifice (x1)
     .collect 16357,1,9220,1 --Collect Grimoire of Consume Shadows (x1)
     .use 16351
@@ -5739,14 +5739,14 @@ step << Warlock TBC
     .xp <18,1
 step << Warlock TBC
     #optional
-    +使用 |T133738:0|t[魔典：恶魔牺牲]
+    +Use the |T133738:0|t[Grimoire of Sacrifice]
     .use 16351
     .itemcount 16351,1
     .train 20381,1
     .xp <16,1
 step << Warlock TBC
     #optional
-    +使用 |T133738:0|t[Grimoire of Consume Shadows]
+    +Use the |T133738:0|t[Grimoire of Consume Shadows]
     .use 16357
     .itemcount 16357,1
     .train 17767,1
@@ -6003,7 +6003,7 @@ step
 step
     .goto Ghostlands,65.29,79.46
     >>击杀 |cRXP_ENEMY_邪恶的克尔加什|r。拾取他的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_躲闪|r |cRXP_ENEMY_邪恶的克尔加什|r|cRXP_WARN_的|r |T136048:0|t[闪电箭] |cRXP_WARN_和|r |T136121:0|t[Shrink]，通过卡视野（绕柱遮挡视线）|cRXP_WARN_使他取消每个法术。确保冷却技能已就绪|r
+    >>|cRXP_WARN_Dodge|r |cRXP_ENEMY_Kel'gash the Wicked|r|cRXP_WARN_'s|r |T136048:0|t[Lightning Bolt] |cRXP_WARN_and|r |T136121:0|t[Shrink] by LoSing (Line of Sighting) |cRXP_WARN_him around the pillar so he cancels each spell. Make sure you have your cooldowns available|r
     .complete 9215,1 --Collect Head of Kel'gash the Wicked (x1)
     .mob 邪恶的克尔加什
     .use 858
@@ -6329,7 +6329,7 @@ step << Paladin wotlk
     .xp <20,1
 step << Warlock TBC
     #optional
-    +使用 |T133738:0|t[魔典：恶魔牺牲] 和 |T133738:0|t[Grimoire of Consume Shadows]
+    +Use the |T133738:0|t[Grimoire of Sacrifice] and the |T133738:0|t[Grimoire of Consume Shadows]
     .collect 16351,1,9220,1 --Collect Grimoire of Sacrifice (x1)
     .collect 16357,1,9220,1 --Collect Grimoire of Consume Shadows (x1)
     .use 16351
@@ -6341,14 +6341,14 @@ step << Warlock TBC
     .xp <18,1
 step << Warlock TBC
     #optional
-    +使用 |T133738:0|t[魔典：恶魔牺牲]
+    +Use the |T133738:0|t[Grimoire of Sacrifice]
     .use 16351
     .itemcount 16351,1
     .train 20381,1
     .xp <16,1
 step << Warlock TBC
     #optional
-    +使用 |T133738:0|t[Grimoire of Consume Shadows]
+    +Use the |T133738:0|t[Grimoire of Consume Shadows]
     .use 16357
     .itemcount 16357,1
     .train 17767,1
@@ -6471,12 +6471,12 @@ step
     >>击杀 |cRXP_ENEMY_纳克雷洛特|r。拾取他的 |cRXP_LOOT_头颅|r
     >>|cRXP_WARN_通过使用 |T136016:0|t[正义之锤号] 打断，避免 |r|cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_的 |r|T135963:0|t[腐蚀毒药] << Paladin
     >>|cRXP_WARN_通过使用 |r|T136016:0|t[踢击] 打断，避免 |cRXP_ENEMY_|r纳克雷洛特|cRXP_WARN_|r 的 |T132219:0|t[腐蚀毒药] << Rogue
-    >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_is immune to|r |T136183:0|t[Fear] (NOT TRANSLATED IN :zhCN YET) << Warlock/Priest
-    >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed and rooted with|r |T135846:0|t[Frostbolt] |cRXP_WARN_and|r |T135848:0|t[Frost Nova] (NOT TRANSLATED IN :zhCN YET) << Mage
+    >>|cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_能免疫|r |T136183:0|t[恐惧] << Warlock/Priest
+    >>纳克雷洛特|cRXP_ENEMY_ 可以被|r |T135846:0|t[寒冰箭] |cRXP_WARN_和|r |T135848:0|t[冰霜新星] |cRXP_WARN_减速和定身|r << Mage
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,1 --Knucklerot's Head (1)
     .unitscan 纳克雷洛特
     .group 3
@@ -6491,7 +6491,7 @@ step
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,2 --Luzran's Head (1)
     .unitscan 卢兹兰
     .group 3
@@ -6541,8 +6541,8 @@ step << Paladin/Druid/Shaman
     .goto Ghostlands,36.41,87.05,40,0
     >>击杀 |cRXP_ENEMY_达尔坎之眼|r, |cRXP_ENEMY_蛛怪百夫长|r,和 |cRXP_ENEMY_恸哭者|r
     >>|cRXP_WARN_Be careful of the|r |cRXP_ENEMY_Nerubis Centurions|r's |T136067:0|t[Deadly Poison] |cRXP_WARN_as it deals 31 damage every 10 seconds (stackable). Cast|r |T135949:0|t[Purify] |cRXP_WARN_to remove it|r (NOT TRANSLATED IN :zhCN YET) << Paladin
-    >>|cRXP_WARN_Be careful of the|r |cRXP_ENEMY_Nerubis Centurions|r's |T136067:0|t[Deadly Poison] |cRXP_WARN_as it deals 31 damage every 10 seconds (stackable). Cast|r |T136067:0|t[Cure Poison] |cRXP_WARN_to remove it|r (NOT TRANSLATED IN :zhCN YET) << Druid
-    >>|cRXP_WARN_Be careful of the|r |cRXP_ENEMY_Nerubis Centurions|r's |T136067:0|t[Deadly Poison] |cRXP_WARN_as it deals 31 damage every 10 seconds (stackable). Cast|r |T136067:0|t[Cure Toxins] |cRXP_WARN_to remove it|r (NOT TRANSLATED IN :zhCN YET) << Shaman
+    >>|cRXP_WARN_小心|r|cRXP_ENEMY_蛛怪百夫长|r 的 |T136067:0|t[致命毒药]|cRXP_WARN_，每 10 秒造成 31 点伤害（可叠加）。使用 |r|T136067:0|t[消毒术]|cRXP_WARN_ 来移除它|r << Druid
+    >>|cRXP_WARN_小心|r|cRXP_ENEMY_蛛怪百夫长|r 的 |T136067:0|t[致命毒药]|cRXP_WARN_，每 10 秒造成 31 点伤害（可叠加）。使用 |r|T136067:0|t[消毒术]|cRXP_WARN_ 来移除它|r << Shaman
     .complete 9220,1 --Kill Eye of Dar'Khan (x5)
     .mob 达尔坎之眼
     .complete 9220,2 --Kill Nerubis Centurion (x6)
@@ -6852,7 +6852,7 @@ step
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_它在附近巡逻，其路线已在你的地图上标出|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,2 --Luzran's Head (1)
     .unitscan 卢兹兰
     .group 3
@@ -6894,12 +6894,12 @@ step
     >>击杀 |cRXP_ENEMY_纳克雷洛特|r。拾取他的 |cRXP_LOOT_头颅|r
     >>|cRXP_WARN_通过使用 |T136016:0|t[正义之锤号] 打断，避免 |r|cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_的 |r|T135963:0|t[腐蚀毒药] << Paladin
     >>|cRXP_WARN_通过使用 |r|T136016:0|t[踢击] 打断，避免 |cRXP_ENEMY_|r纳克雷洛特|cRXP_WARN_|r 的 |T132219:0|t[腐蚀毒药] << Rogue
-    >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_is immune to|r |T136183:0|t[Fear] (NOT TRANSLATED IN :zhCN YET) << Warlock/Priest
-    >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed and rooted with|r |T135846:0|t[Frostbolt] |cRXP_WARN_and|r |T135848:0|t[Frost Nova] (NOT TRANSLATED IN :zhCN YET) << Mage
+    >>|cRXP_ENEMY_纳克雷洛特|r |cRXP_WARN_能免疫|r |T136183:0|t[恐惧] << Warlock/Priest
+    >>纳克雷洛特|cRXP_ENEMY_ 可以被|r |T135846:0|t[寒冰箭] |cRXP_WARN_和|r |T135848:0|t[冰霜新星] |cRXP_WARN_减速和定身|r << Mage
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Knucklerot|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_He patrols around, his path is marked on 你的 map|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,1 --Knucklerot's Head (1)
     .unitscan 纳克雷洛特
     .group 3
@@ -6937,7 +6937,7 @@ step
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be rooted with|r |T136100:0|t[Entangling Roots] (NOT TRANSLATED IN :zhCN YET) << Druid
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T136102:0|t[Earthbind Totem] (NOT TRANSLATED IN :zhCN YET) << Shaman
     >>|cRXP_ENEMY_Luzran|r |cRXP_WARN_can be slowed with|r |T132316:0|t[Hamstring] (NOT TRANSLATED IN :zhCN YET) << Warrior
-    >>|cRXP_WARN_他在周围巡逻，他的路线在你的地图上被标记|r
+    >>|cRXP_WARN_他会到处巡逻，他的巡逻路径已标记在你的地图上|r
     .complete 9156,2 --Luzran's Head (1)
     .unitscan 卢兹兰
     .group 3
@@ -7275,7 +7275,7 @@ step << BloodElf !Warlock !Paladin wotlk
     .goto Eversong Woods,61.38,53.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_佩拉斯卡米|r 对话
     .skill riding,75 >> 从他那里学习 |T136103:0|t[初级骑术]
-	.target 佩拉斯卡米
+	.target Perascamin
     .money <4.5 << Rogue
     .money <4.693 << !Rogue
 step << BloodElf !Warlock !Paladin wotlk
@@ -7292,44 +7292,44 @@ step << BloodElf !Warlock !Paladin wotlk
     .money <1.083 << !Rogue
     .skill riding,<75,1
 step << BloodElf !Warlock !Paladin wotlk
-    .cast 55884 >> 使用 |T132227:0|t[红色陆行鸟] 来学会
+    .cast 55884 >> Use the |T132227:0|t[Red Hawkstrider] to learn it
     .use 28927
     .itemcount 28927,1
 step << BloodElf !Warlock !Paladin wotlk
-    .cast 55884 >> 使用 |T132229:0|t[蓝色陆行鸟] 来学会
+    .cast 55884 >> Use the |T132229:0|t[Blue Hawkstrider] to learn it
     .use 29220
     .itemcount 29220,1
 step << BloodElf !Warlock !Paladin wotlk
-    .cast 55884 >> 使用 |T132228:0|t[黑色陆行鸟] 来学会
+    .cast 55884 >> Use the |T132228:0|t[Black Hawkstrider] to learn it
     .use 29221
     .itemcount 29221,1
 step << BloodElf !Warlock !Paladin wotlk
-    .cast 55884 >> 使用 |T132231:0|t[紫色陆行鸟] 来学会
+    .cast 55884 >> Use the |T132231:0|t[Purple Hawkstrider] to learn it
     .use 29222
     .itemcount 29222,1
 step << BloodElf !Warlock !Paladin wotlk
     #completewith LorThemar
     >>|cRXP_WARN_按下"Shift+P"打开坐骑标签页|r
-    >>|cRXP_WARN_Drag the|r |T132227:0|t[红色陆行鸟] |cRXP_WARN_onto 你的 动作条|r
-    .cast 34795 >> 召唤你的 |T132227:0|t[红色陆行鸟]
+    >>|cRXP_WARN_Drag the|r |T132227:0|t[Red Hawkstrider] |cRXP_WARN_onto your Action Bars|r
+    .cast 34795 >> Mount your |T132227:0|t[Red Hawkstrider]
     .train 34795,3
 step << BloodElf !Warlock !Paladin wotlk
     #completewith LorThemar
     >>|cRXP_WARN_按下"Shift+P"打开坐骑标签页|r
-    >>|cRXP_WARN_Drag the|r |T132229:0|t[蓝色陆行鸟] |cRXP_WARN_onto 你的 动作条|r
-    .cast 35020 >> 召唤你的 |T132229:0|t[蓝色陆行鸟]
+    >>|cRXP_WARN_Drag the|r |T132229:0|t[Blue Hawkstrider] |cRXP_WARN_onto your Action Bars|r
+    .cast 35020 >> Mount your |T132229:0|t[Blue Hawkstrider]
     .train 35020,3
 step << BloodElf !Warlock !Paladin wotlk
     #completewith LorThemar
     >>|cRXP_WARN_按下"Shift+P"打开坐骑标签页|r
-    >>|cRXP_WARN_Drag the|r |T132228:0|t[黑色陆行鸟] |cRXP_WARN_onto 你的 动作条|r
-    .cast 29221 >> 召唤你的 |T132228:0|t[黑色陆行鸟]
+    >>|cRXP_WARN_Drag the|r |T132228:0|t[Black Hawkstrider] |cRXP_WARN_onto your Action Bars|r
+    .cast 29221 >> Mount your |T132228:0|t[Black Hawkstrider]
     .train 29221,3
 step << BloodElf !Warlock !Paladin wotlk
     #completewith LorThemar
     >>|cRXP_WARN_按下"Shift+P"打开坐骑标签页|r
-    >>|cRXP_WARN_Drag the|r |T132231:0|t[紫色陆行鸟] |cRXP_WARN_onto 你的 动作条|r
-    .cast 29222 >> 召唤你的 |T132231:0|t[紫色陆行鸟]
+    >>|cRXP_WARN_Drag the|r |T132231:0|t[Purple Hawkstrider] |cRXP_WARN_onto your Action Bars|r
+    .cast 29222 >> Mount your |T132231:0|t[Purple Hawkstrider]
     .train 29222,3
 step << Mage/Priest/Warlock/Hunter/Paladin
     #completewith SMTraining5
@@ -7341,7 +7341,7 @@ step << Priest
     .goto Silvermoon City,60.65,63.45,15,0
     .goto Silvermoon City,65.92,53.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维娜|r 对话
-    >>|cRXP_BUY_从拍卖行购买1根|r |T135144:0|t[强效魔法杖] |cRXP_BUY_如果它便宜|r
+    >>|cRXP_BUY_购买1根|r |T135144:0|t[强效魔法杖] |cRXP_BUY_从拍卖行。如果它便宜|r
     >>|cRXP_WARN_如果价格都太贵，可以跳过此步骤|r
     .collect 11288,1,496,1 --Greater Magic Wand
     .target 维纳 <拍卖师>
@@ -7402,14 +7402,14 @@ step << Warlock
     .goto Silvermoon City,76.33,43.33,12 >>进入建筑内，然后下楼
 step << Warlock TBC
     .goto Silvermoon City,73.97,44.77
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_托利安|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Torian|r
     >>|cRXP_BUY_购买|r |T133738:0|t[折磨魔典 (等级2)]|cRXP_BUY_从他那里|r
     .collect 16346,1,496,1 --Grimoire of Torment Rank 2
-    .target +监工斯克兰格
+    .target Torian
     .train 20317,1
 step << Warlock TBC
     #optional
-    +使用 |T133738:0|t[Grimoire of Torment (级别 2)]
+    +Use the |T133738:0|t[Grimoire of Torment (Rank 2)]
     .use 16346
     .itemcount 16346,1
     .train 20317,1

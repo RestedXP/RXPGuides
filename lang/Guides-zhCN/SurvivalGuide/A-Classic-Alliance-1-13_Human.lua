@@ -21,7 +21,7 @@ step << !Human
 step << Warlock
     #completewith next
     .goto Elwynn Forest,50.051,42.689
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_丹恩·温斯洛|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_丹恩·温斯洛|r 对话
     .vendor >> |cRXP_WARN_出售你的胸甲、衬衣、裤子和靴子，还有你背包里的食物与水。你一共需要10枚铜币|r
     .target Dane Winslow
 step << Warlock
@@ -65,7 +65,7 @@ step << Warrior
     .vendor >> |cRXP_WARN_出售垃圾物品|r
     .target 丹尼尔修士
     .goto Elwynn Forest,47.486,41.566
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_莱尼·拜舍尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莱尼·拜舍尔|r 对话
     .train 6673 >>学习 |T132333:0|t[战斗怒吼]
     .target 莱尼·拜舍尔
     .goto Elwynn Forest,50.242,42.287
@@ -202,7 +202,7 @@ step << Priest
     #completewith next
     .goto Elwynn Forest,49.8,40.2,10 >> 穿过门口
 step << Priest
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_女牧师安妮塔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_女牧师安妮塔|r 对话
     .target 女牧师安妮塔
     .goto Elwynn Forest,49.808,39.489
     .turnin 3103 >> 交任务 神圣信件
@@ -212,7 +212,7 @@ step << Warrior/Paladin
     .goto Elwynn Forest,49.6,41.8,15 >> 前去找 |cRXP_FRIENDLY_莱尼·拜舍尔|r << Warrior
     .goto Elwynn Forest,49.6,41.8,15 >> 前去找 |cRXP_FRIENDLY_萨缪尔修士|r << Paladin
 step << Warrior
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_莱尼·拜舍尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莱尼·拜舍尔|r 对话
     .target 莱尼·拜舍尔
     .goto Elwynn Forest,50.242,42.287
     .turnin 3100 >> 交任务 简要的信件

@@ -2,7 +2,7 @@ if GetLocale() ~= "zhCN" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
 #name 1-6级 莫高雷
 #version 7
@@ -443,13 +443,13 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC 生存指南 (H)
+#group RXP 燃烧的远征 生存指南 (部落)
 << Horde
 #name 6-12级 莫高雷
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
 #defaultfor Tauren
-#next 12-14 幽魂之地
+#next 12-14 Ghostlands
 
 step
 	#completewith BloodhoofHome
@@ -485,7 +485,7 @@ step << Shaman/Druid
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
 step << Shaman/Druid
     .goto Mulgore,45.66,58.60
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_玛诺特|r |cRXP_BUY_对话，并向他购买|r |T135145:0|t[学徒短杖]|cRXP_BUY_|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_尤加尔|r|cRXP_BUY_对话并|r|cRXP_BUY_从他那里购买一根|r |T135145:0|t[学徒短杖]
     .collect 2495,1,761,1 --Collect Walking Stick (1)
     .target 玛诺特·深痕
     .money <0.0504
@@ -758,7 +758,7 @@ step << Shaman/Druid
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
 step << Shaman/Druid
     .goto Mulgore,45.66,58.60
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_玛诺特|r |cRXP_BUY_对话，并向他购买|r |T135145:0|t[学徒短杖]|cRXP_BUY_|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_尤加尔|r|cRXP_BUY_对话并|r|cRXP_BUY_从他那里购买一根|r |T135145:0|t[学徒短杖]
     .collect 2495,1,749,1 --Collect Walking Stick (1)
     .target 玛诺特·深痕
     .money <0.0504
@@ -944,7 +944,7 @@ step << Shaman/Druid
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
 step << Shaman/Druid
     .goto Mulgore,45.66,58.60
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_玛诺特|r |cRXP_BUY_对话，并向他购买|r |T135145:0|t[学徒短杖]|cRXP_BUY_|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_尤加尔|r|cRXP_BUY_对话并|r|cRXP_BUY_从他那里购买一根|r |T135145:0|t[学徒短杖]
     .collect 2495,1,743,1 --Collect Walking Stick (1)
     .target 玛诺特·深痕
     .money <0.0504
@@ -1236,9 +1236,9 @@ step
     .goto Mulgore,48.67,44.84,60,0
     >>|cRXP_WARN_完成收集马兹拉纳其所需的物品|r
     .complete 766,1 --Prairie Wolf Heart (1)
-    .mob 地狱火的超灵
+    .mob +Prairie Wolf Alpha
     .mob +草原捕食者
-    .mob 死亡熔炉铁匠
+    .mob +Prairie Wolf Alpha
     .complete 766,2 --Flatland Cougar Femur (1)
     .mob 平原狮
     .complete 766,3 --Plainstrider Scale (1)
@@ -1467,7 +1467,7 @@ step << Hunter
 step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雅文|r 对话
-    .turnin 6061 >>交任务 驯服野兽
+    .turnin 6061 >>交任务  驯服野兽
     .accept 6087 >>接受任务 驯服野兽
     .target 雅文·刺鬃
 step << Hunter
@@ -1483,7 +1483,7 @@ step << Hunter
 step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雅文|r 对话
-    .turnin 6087 >>交任务 驯服野兽
+    .turnin 6087 >>交任务  驯服野兽
     .accept 6088 >>接受任务 驯服野兽
     .target 雅文·刺鬃
 step << Hunter
@@ -1499,7 +1499,7 @@ step << Hunter
 step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雅文|r 对话
-    .turnin 6088 >>交任务 驯服野兽
+    .turnin 6088 >>交任务  驯服野兽
     .accept 6089 >>接受任务 训练野兽
     .target 雅文·刺鬃
 step << !Hunter
@@ -1647,7 +1647,7 @@ step
     .target 索克
     .goto The Barrens,51.50,30.87
     .accept 6361 >>接受任务 一捆兽皮
-    .target 后退并等待剧情演出！不要攻击 鲜血领主 Zarath
+    .target +Jahan Hawkwing
     .goto The Barrens,51.21,29.05
 step
     .goto The Barrens,51.50,30.34
@@ -1694,8 +1694,8 @@ step
 step << Hunter
 	.goto Thunder Bluff,57.4,89.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_浩特|r 对话
-	.turnin 6089 >> 交任务 训练野兽
-    .target 日蚀百夫长
+	.turnin 6089 >> 交任务  训练野兽
+    .target Holt Thunderhorn
 step << Hunter
     .goto Thunder Bluff,54.08,84.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫苏瓦|r 对话
@@ -1740,7 +1740,7 @@ step << Druid
 step << Druid
     .goto Moonglade,56.21,30.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德迪利特|r 对话
-    .turnin 5930 >>交任务 巨熊之灵
+    .turnin 5930 >>交任务  巨熊之灵
     .accept 5932 >>接受任务 返回雷霆崖
     .target 德迪利特·星焰
 step << Druid
@@ -1785,14 +1785,14 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莫兰塔|r 对话
     >>|cRXP_WARN_这会解锁一个简单任务。如果你已经有2个专业，请跳过此步|r
     .train 8613 >>训练 |T134366:0|t[剥皮]
-    .target 萨诺鲁
+    .target Mooranta
     .dungeon RFC !Hunter !Druid
 step
     #ah
     .goto Thunder Bluff,44.39,44.72
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维尔伦|r 对话
     .accept 768 >> 接受任务 收集皮革
-    .target 卡拉波幽灵骑士
+    .target Veren Tallstrider
     .skill skinning,1,1
     .dungeon RFC !Hunter !Druid
 step
@@ -1800,7 +1800,7 @@ step
     .goto Thunder Bluff,40.39,51.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_拍卖师斯塔比|r 对话
     .collect 2318,12,768,1 >>|cRXP_BUY_从拍卖行购买12个|r |T134252:0|t[轻皮] |cRXP_BUY_|r
-    .target 萨诺鲁
+    .target Auctioneer Stampi
     .skill skinning,1,1
     .dungeon RFC !Hunter !Druid
 step
@@ -1808,7 +1808,7 @@ step
     .goto Thunder Bluff,44.39,44.72
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维尔伦|r 对话
     .turnin 768 >> 交任务 收集皮革
-    .target 杉德拉斯
+    .target Veren Tallstrider
     .skill skinning,1,1
     .dungeon RFC !Hunter !Druid
 step << !Druid
@@ -1874,7 +1874,7 @@ step << Shaman/Druid
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_纳加尔|r|cRXP_BUY_交谈。从他那里购买一根|r |T135154:0|t[短杖] |cRXP_BUY_|r
     .collect 854,1,784,1 --Collect Quarter Staff (1)
     .money <0.3022
-    .target 恶魔猎手学员
+    .target Nargal Deatheye
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<9.4
 step << Shaman/Druid
@@ -1890,7 +1890,7 @@ step << Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_纳加尔|r|cRXP_BUY_交谈。从他那里购买一根|r |T133477:0|t[巨棒]|cRXP_BUY_|r
     .collect 1197,1,784,1 --Collect Giant Mace (1)
     .money <0.2666
-    .target +影月暗法师
+    .target Nargal Deatheye
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<9.0
 step << Warrior
@@ -1997,7 +1997,7 @@ step
     .goto Durotar,51.09,42.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_托尔卡|r 对话
     .accept 815 >>接受任务 恐龙蛋大餐
-    .target 击杀该处的 Sunfury 获得 |T133739:0|t[Arcane 道具] 和 |T133378:0|t[Sunfury Signet]。交任务可增加你的 Scryers 声誉，或出售换金币。
+    .target Cook Torka
 step
     .goto Durotar,51.95,43.50
     >>|cRXP_WARN_你可以在外面或在碉堡顶部与他对话|r
@@ -2177,7 +2177,7 @@ step
     >>击杀 |cRXP_ENEMY_扎拉赞恩|r。拾取他的 |cRXP_LOOT_头颅|r
     >>|cRXP_WARN_保留你的|r |T136026:0|t[大地震击]|cRXP_WARN_，在他施放 |T136052:0|t[治疗波] 时使用|r << Shaman
     >>|cRXP_WARN_保留你的|r |T132155:0|t[凿击]|cRXP_WARN_，在他施放 |T136052:0|t[治疗波] 时使用|r << Rogue
-    >>|cRXP_WARN_小心。他能施放|r |T136052:0|t|T134829:0|t[治疗波]|cRXP_WARN_。如果需要的话，使用你的|r |T134829:0|t|T134829:0|t[药水] |cRXP_WARN_。|r << !Shaman !Rogue
+    >>|cRXP_WARN_小心。他能施放|r |T136052:0|t[治疗波]|cRXP_WARN_。如果需要的话，使用你的|r |T134829:0|t[药水] |cRXP_WARN_。|r << !Shaman !Rogue
     .complete 826,3 --Zalazane's Head (1)
     .mob 扎拉赞恩
 step
@@ -2190,7 +2190,7 @@ step
     >>击杀 |cRXP_ENEMY_扎拉赞恩|r。拾取他的 |cRXP_LOOT_头颅|r
     >>|cRXP_WARN_保留你的|r |T136026:0|t[大地震击]|cRXP_WARN_，在他施放 |T136052:0|t[治疗波] 时使用|r << Shaman
     >>|cRXP_WARN_保留你的|r |T132155:0|t[凿击]|cRXP_WARN_，在他施放 |T136052:0|t[治疗波] 时使用|r << Rogue
-    >>|cRXP_WARN_小心。他能施放|r |T136052:0|t|T134829:0|t[治疗波]|cRXP_WARN_。如果需要的话，使用你的|r |T134829:0|t|T134829:0|t[药水] |cRXP_WARN_。|r << !Shaman !Rogue
+    >>|cRXP_WARN_小心。他能施放|r |T136052:0|t[治疗波]|cRXP_WARN_。如果需要的话，使用你的|r |T134829:0|t[药水] |cRXP_WARN_。|r << !Shaman !Rogue
     .complete 826,3 --Zalazane's Head (1)
     .mob 扎拉赞恩
 step
@@ -2438,7 +2438,7 @@ step
     .goto Durotar,47.35,33.40,40,0
     .goto Durotar,48.49,32.01,40,0
     .goto Durotar,47.19,30.87,40,0
-    .xp 11+7270 >>升级至 7270/8700
+    .xp 11+7270 >>Grind to 7270/8700
 step
     .goto Durotar,46.37,22.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷兹拉克|r 对话
@@ -2526,7 +2526,7 @@ step
     .dungeon RFC
 step
     #completewith PorttoSilvermoon
-    .goto Undercity,62.0,11.3,18 >>乘电梯回到上一层，然后向着 |cRXP_PICK_传送宝珠|r 方向上楼梯
+    .goto Undercity,62.0,11.3,18 >>Take the elevator back to the upper level and the go up the stairs toward the |cRXP_PICK_Orb of Translocation|r
     .dungeon RFC
 step
     #completewith PorttoSilvermoon
@@ -2560,9 +2560,9 @@ step
     .subzone 3462 >>前往暴风城大教堂内，与 Fairbreeze Village
 step
     .goto Eversong Woods,44.03,70.76
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Landra|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_魔导师兰德拉·晨行者|r 对话
     .accept 9144 >>接受任务 迷失在幽魂之地
-    .target |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 拍卖师雷克尔 对话
+    .target Magistrix Landra Dawnstrider
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_晨行者|r 和 |cRXP_FRIENDLY_瑟德拉|r 对话
     .turnin 9144 >> 交任务 迷失在幽魂之地

@@ -151,8 +151,8 @@ step << Warlock
     .mob 石腭穴居人
     .complete 170,2 --Kill Burly Rockjaw Trogg (x6)
     .mob 壮实的石腭穴居人
-    .mob +主工程师特雷普
-    .mob +拉文德维尔
+    .mob *Ragged Young Wolf
+    .mob *Ragged Timber Wolf
 step << Warlock
     #optional
     #label FrostmaneC
@@ -179,7 +179,7 @@ step << Warlock
     .goto 1426,30.216,80.254,40,0
     >>击杀洞穴里面的 |cRXP_ENEMY_霜鬃巨魔新兵|r 并拾取 |cRXP_LOOT_羽毛咒符|r
     .complete 1599,1 --Collect Feather Charm (x3)
-    .mob +大主教欧雷里斯
+    .mob Frostmane Novice
 step << Warlock
     #label BeginningsHS
     #completewith BeginningsEnd
@@ -688,7 +688,7 @@ step << Paladin
 step << Priest
     .goto Dun Morogh,47.342,52.190
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_马克萨恩·安沃尔|r 对话，NPC在里面
-    .turnin -5626 >> Turn In In Favor of the Light (NOT TRANSLATED IN :zhCN YET) << Dwarf
+    .turnin -5626 >> 交任务 圣光的恩赐 << Dwarf
     .accept 5625 >> 接受任务 圣光之衣
     .target 马克萨恩·安沃尔
 step << Priest
@@ -1479,7 +1479,7 @@ step
 step << Warlock
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_吉姆瑞兹·黑轮|r 对话
-    .train 980 >> Train |T136139:0|t[Curse of Agony] (NOT TRANSLATED IN :zhCN YET)
+    .train 980 >> 学习 |T136139:0|t[痛苦诅咒]
     .train 5782 >> 学习 |T136183:0|t[恐惧]
     .goto Dun Morogh,47.327,53.693
     .target 吉姆瑞兹·黑轮
