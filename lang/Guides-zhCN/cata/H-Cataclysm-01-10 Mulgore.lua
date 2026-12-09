@@ -196,7 +196,7 @@ step << Paladin
     .goto 7,44.96,75.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_烈日行者赫拉库|r 对话
     .turnin 27015 >>交任务 圣光笔记
-    .accept 27023 >>Accept The Way of the Sunwalkers
+    .accept 27023 >>接受任务 烈日行者之道
     .train 20271 >>学习 |T135959:0|t[审判] << Cata
     .train 20154 >>学习 |T135960:0|t[正义圣印] << Cata
     .target Sunwalker Helaku
@@ -300,7 +300,7 @@ step << Warrior
 step << Paladin
     .goto 7,44.96,75.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_烈日行者赫拉库|r 对话
-    .turnin 27023 >>Turn in The Way of the Sunwalkers
+    .turnin 27023 >>交任务 烈日行者之道
     .target Sunwalker Helaku
 step << Druid cata
     .goto 7,45.22,75.14
@@ -981,7 +981,7 @@ step
     .complete 24456,1 --Well Cleansed (1)
 step
     #completewith DangerTurnin
-    .deathskip >>死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >>死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #loop
     .goto 1412/1,-354.10001,-2318.40015,0
@@ -1229,7 +1229,7 @@ step
 step
     #xprate <1.2
     #completewith next
-    .deathskip >>死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >>死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #xprate <1.2
     #completewith next

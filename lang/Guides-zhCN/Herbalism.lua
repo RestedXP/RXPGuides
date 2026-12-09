@@ -81,7 +81,7 @@ step
     .goto Silverpine Forest,45.6,42.6,-1
     .goto Hillsbrad Foothills,21.0,46.2,-1
     >>前往希尔斯布莱德丘陵。如果你靠近边界，就骑马去那里；否则骑马回到瑟伯切尔并飞到塔伦米尔
-    .fly Tarren Mill >> 飞往塔伦米尔，希尔斯布莱德
+    .fly Tarren Mill >> 飞往塔伦米尔
     .zoneskip Hillsbrad Foothills
     .skill herbalism,150,1
 step
@@ -98,7 +98,7 @@ step << Mage
 step << !Mage
     #completewith next
     .goto Hillsbrad Foothills,60.1,18.6
-    .fly Stonard >> 飞往斯通纳德
+    .fly Stonard >> 飞往斯通纳德，悲伤沼泽
     .skill herbalism,225,1
 step
     >>先专注于活根草和皇血草，等技能达到160后再采集枯叶草
@@ -158,7 +158,7 @@ step << !Mage
 step << !Mage
     #completewith next
     .goto Stranglethorn Vale,32.5,29.4
-    .fly Stonard >> 飞往斯通纳德
+    .fly Stonard >> 飞往斯通纳德，悲伤沼泽
     .skill herbalism,300,1
     .zoneskip Swamp of Sorrows
 step
@@ -189,7 +189,7 @@ step << !Mage
 step
     #completewith Ruak
     .goto Shattrath City,64.1,41.1
-    .fly Thrallmar >> 飞往萨尔玛
+    .fly Thrallmar >> 飞往萨尔玛，地狱火半岛
     .skill herbalism,325,1
     .skill riding,300,1
     .zoneskip Hellfire Peninsula

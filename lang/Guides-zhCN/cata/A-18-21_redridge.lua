@@ -92,7 +92,7 @@ step << NightElf/Draenei/Worgen
 step << Gnome/Dwarf
 #completewith next
     .goto 48,33.938,50.932
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
     .fly Kharanos >> 飞往卡拉诺斯 << Gnome
     .fly Gol'Bolar Quarry >> 飞往古博拉采掘场 << Dwarf
     .target 索格拉姆·伯雷森
@@ -128,7 +128,7 @@ step << Human/Dwarf/Gnome
     .goto 48,33.938,50.932,-1
     .goto 1426/0,-497.200,-5663.700,-1 << Gnome
     .goto 1426/0,-1578.000,-5718.000,-1 << Dwarf
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
     .fly Stormwind >> 飞往暴风城
     .target 索格拉姆·伯雷森
     .target Brolan Galebeard << Gnome
@@ -1829,7 +1829,7 @@ step
 step
     #questguide
     .goto 49,77.204,65.923
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_托德曼上校|r对话
     .accept 26708 >>接受任务 啊啊啊啊啊啊啊啊啊啊啊！啊啊啊啊啊啊啊啊啊！！！
     .target Colonel Troteman

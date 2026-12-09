@@ -13,7 +13,7 @@ RXPGuides.RegisterGuide([[
 #next RestedXP 部落 60-70级\59-61级 地狱火半岛 << Horde wotlk
 #next RXP 大灾变 60-80级 部落\59-61级 地狱火半岛 << Horde cata
 #next RXP 大灾变 60-80级 联盟\59-61级 地狱火半岛 << Alliance cata
-#next RXP 熊猫人之谜 60-80级 (部落)\59-61级 地狱火半岛 << Horde !wotlk !cata
+#next RXP 熊猫人之谜 60-80级 (部落)\59-61 地狱火半岛 << Horde !wotlk !cata
 #next RXP 熊猫人之谜 60-80级 (联盟)\59-61级 地狱火半岛 << Alliance !wotlk !cata
 #defaultfor DK
 #name 55-58级 血色领地

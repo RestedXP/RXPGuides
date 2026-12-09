@@ -27,7 +27,7 @@ step
 step
     .goto 460,45.62,74.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊尔萨莱恩|r对话
-    .turnin 28713 >>交任务 自然的平衡
+    .turnin 28713 >>交任务  自然的平衡
     .accept 28714 >>接受任务 腐化的魔苔
 	.target Ilthalaine
 step
@@ -124,7 +124,7 @@ step << Mage
     .goto 1438/1,793.29999,10397.10059,-1
     .goto 1438/1,787.40002,10393.00000,-1
     .goto 1438/1,781.90002,10389.90039,-1
-    >>|cRXP_WARN_施放|r |T135812:0|t[火球术] |cRXP_WARN_对着 |cRXP_ENEMY_训练假人|r 直到你获得|r |T135731:0|t[雷霆蜥蜴的血液!] |cRXP_WARN_触发，然后施放|r |T136096:0|t[雷霆蜥蜴的血液]|cRXP_WARN_。重复两次|r
+    >>|cRXP_WARN_对 |r训练假人|cRXP_WARN_ |cRXP_ENEMY_施放|r |T135812:0|t[火球术]，直到触发|r |T135731:0|t[奥术飞弹！] |cRXP_WARN_效果，然后施放|r |T136096:0|t[奥术飞弹]|cRXP_WARN_。重复两次|r
     .complete 26940,1 << cata -- Practice Arcane Missiles (1)
     .complete 26940,2 << !cata -- Practice Arcane Missiles (1)
     .mob Training Dummy
@@ -456,7 +456,7 @@ step
     .goto 57,64.90,51.61,5,0
     .goto 57,64.59,51.14
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_盖洛拉斯·塔文斯伦|r 对话
-    .turnin 475 >>交任务 烦恼之风
+    .turnin 475 >>交任务  烦恼之风
     .accept 476 >>接受任务 瘤背熊怪的堕落
 	.target 盖洛拉斯·塔文斯伦
 step
@@ -538,7 +538,7 @@ step
 step
     .goto 57,55.55,49.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塔隆凯·捷根|r 对话
-    .turnin 2459 >>交任务 噬梦者菲罗斯塔
+    .turnin 2459 >>交任务  噬梦者菲罗斯塔
 	.target 塔隆凯·捷根
 step << Priest cata
     .goto 57,55.319,49.594
@@ -947,7 +947,7 @@ step
     .goto 57,39.448,29.823
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哨兵阿瑞尼亚·碎云|r 对话
     .target 哨兵阿瑞尼亚·碎云
-    .turnin 937 >>交任务 神谕林地 << skip
+    .turnin 937 >>交任务  神谕林地 << skip
     .turnin -938 >>交任务  密斯特
 step
     .goto 57,40.471,29.942

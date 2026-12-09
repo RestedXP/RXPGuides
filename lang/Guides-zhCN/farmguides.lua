@@ -404,8 +404,8 @@ RXPGuides.RegisterGuide([[
 #loop
 #hidewindow
 #subgroup 虚空风暴
-#name Fel 隐藏_1a
-#displayname Fel 隐藏
+#name 魔皮_1a
+#displayname 魔皮
 step
     #hidewindow
     +测试
@@ -500,8 +500,8 @@ RXPGuides.RegisterGuide([[
 #loop
 #hidewindow
 #subgroup 纳格兰
-#name Combined Primals
-#displayname Combined Primals
+#name 源生之能_7a
+#displayname 源生之能
 step
     #hidewindow
     +测试

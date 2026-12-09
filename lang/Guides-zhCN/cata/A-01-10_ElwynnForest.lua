@@ -131,7 +131,7 @@ step
     .turnin 31140 >>交任务 狮入羊口 << Human Death Knight/Human Monk
     .accept 3100 >>接受任务 简要的信件 << Human Warrior
     .accept 3101 >>接受任务 圣洁信件 << Human Paladin
-    .accept 3102 >>接受任务密文信件 << Human Rogue
+    .accept 3102 >>接受任务 密文信件 << Human Rogue
     .accept 3103 >>接受任务 神圣信件 << Human Priest
     .accept 3104 >>接受任务 雕文信件 << Human Mage
     .accept 3105 >>接受任务 被污染的信件 << Human Warlock
@@ -172,7 +172,7 @@ step << Paladin
 step << Rogue
     .goto 425,41.13,45.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与修道院对面外侧的 |cRXP_FRIENDLY_乔里克·克里丹|r 对话
-    .turnin 3102 >>交任务密文信件 << Human
+    .turnin 3102 >>交任务 密文信件 << Human
     .accept 26915 >>接受任务 最致命的攻击 << Human
     .train 2098 >>学习 |T132292:0|t[刺骨] << Cata
     .target 乔里克·克里丹
@@ -553,7 +553,7 @@ step
     .mob Blackrock Invader
 step
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_米莉·奥斯沃斯|r和|cRXP_FRIENDLY_治安官玛克布莱德|r 对话
     .turnin 26391 >>交任务 灭火拯救希望
@@ -570,7 +570,7 @@ step
     .mob Kurtok the Slayer
 step
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     .goto 425,33.56,53.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_治安官玛克布莱德|r 对话
@@ -647,7 +647,7 @@ step << cata Shaman
 step << cata Shaman
     #xprate <1.2
     .goto 1426/0,-536.50000,-5581.50000
-    .train 331 >> 在卡拉诺斯旅馆训练 |T136052:0|t治疗波
+    .train 331 >> 在卡拉诺斯旅馆学习 |T136052:0|t[治疗波]
 step << Gnome
 #xprate >1.19
     #optional
@@ -677,21 +677,21 @@ step << Dwarf/Gnome
     .accept 6388 >>接受任务 格莱斯·瑟登
 step << Dwarf/Gnome
     .goto 1455/0,-1154.90002,-4820.70020
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .target 格莱斯·瑟登
     .turnin 6388 >>交任务 格莱斯·瑟登
     .accept 6392 >>接受任务 向布洛克回复
 step << Dwarf/Gnome
 #completewith next
     .goto Ironforge,55.501,47.743
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .target 格莱斯·瑟登
     .fly Goldshire >> 飞往闪金镇
 step << Human
     #completewith GSReport
     .goto 37,41.71,52.74,-1
     .goto 37,39.48,60.53,-1
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .isOnQuest 2158
     .skill riding,75,1
 step
@@ -1146,7 +1146,7 @@ step << Human
     #xprate <1.2
     #completewith Thomas
     .goto 37,61.58,70.04,0
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .isOnQuest 76
     .skill riding,75,1
 step << Human

@@ -916,7 +916,7 @@ step
 step
     .goto 63,12.46,35.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_战歌信使|r 对话
-    .turnin 6641 >>交任务鞭笞者沃尔沙
+    .turnin 6641 >>交任务  鞭笞者沃尔沙
     .target Warsong Runner
 step
     .goto 63,12.66,35.39

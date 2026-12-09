@@ -349,7 +349,7 @@ step
     .waypoint 18,34.92,59.39,40,0
     .waypoint 18,34.19,59.64,40,0
     .waypoint 18,32.90,58.08,40,0
-    >>杀死 |cRXP_ENEMY_夜行蝙蝠|r。拾取它们的 |cRXP_LOOT_翅膀|r
+    >>击杀 |cRXP_ENEMY_夜行蝙蝠|r。拾取它们的 |cRXP_LOOT_夜行蝙蝠翼|r
     >>击杀 |cRXP_ENEMY_狼|r。拾取它们的 |cRXP_LOOT_爪子|r
     .complete 26802,2 --4/4 Duskbat Wing
     .mob 夜行蝙蝠
@@ -665,7 +665,7 @@ step << Undead
     .target Gordon Wendham
 step << Undead
     .goto 90,63.28,48.57
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_迈克尔 |r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_麦克尔|r 对话
     .turnin 6322 >>交任务 迈克尔·加勒特
     .accept 6324 >>接受任务 向莫里斯回报
     .target 迈克尔·加勒特

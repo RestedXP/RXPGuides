@@ -76,7 +76,7 @@ step
     .accept 29198 >>接受任务 庇护所保卫战
 step
     .goto 198/1,-2080.200,4421.700
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .complete 29198,1
 step
     .goto 198/1,-2080.200,4421.700
@@ -2535,7 +2535,7 @@ step
 step
     .isQuestTurnedIn 29215
     .goto 338,53.527,90.736
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .complete 29249,1 -- Acorn Planted 1/1
 step
     .isQuestTurnedIn 29215
@@ -3199,7 +3199,7 @@ step
     .target Rabine Saturna
 step
     .isQuestTurnedIn 29203
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .complete 29302,1 -- Look into Leyara's memories 1/1
 step
     .isQuestTurnedIn 29203
@@ -3221,7 +3221,7 @@ step
 step
     .isOnQuest 29203
     .goto Ashenvale,40.501,53.281
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .complete 29303,1 -- Look deeper into Leyara's memories 1/1
     .skipgossip
 step
@@ -3242,7 +3242,7 @@ step
 step
     .isOnQuest 29310
     .goto 198,7.561,34.582
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .complete 29310,1 -- Look deeper into Leyara's memories 1/1
     .skipgossip
 step
@@ -4698,7 +4698,7 @@ step
     .target Rabine Saturna
 step
     .isQuestTurnedIn 29203
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .complete 29302,1 -- Look into Leyara's memories 1/1
 step
     .isQuestTurnedIn 29203
@@ -4720,7 +4720,7 @@ step
 step
     .isOnQuest 29203
     .goto Ashenvale,40.501,53.281
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .complete 29303,1 -- Look deeper into Leyara's memories 1/1
     .skipgossip
 step
@@ -4741,7 +4741,7 @@ step
 step
     .isOnQuest 29310
     .goto 198,7.561,34.582
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .complete 29310,1 -- Look deeper into Leyara's memories 1/1
     .skipgossip
 step

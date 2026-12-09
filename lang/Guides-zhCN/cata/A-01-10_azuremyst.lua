@@ -194,7 +194,7 @@ step
     .mob 木巢枭兽
 step
 	#completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     .goto Azuremyst Isle,79.139,46.536
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_植物学家塔蕾克丝|r 对话
@@ -202,7 +202,7 @@ step
     .target 植物学家塔蕾克丝
 step << Mage
     .goto Azuremyst Isle,79.662,46.427
-    >>|cRXP_WARN_施放|r |T135812:0|t[火球术] |cRXP_WARN_对着 |cRXP_ENEMY_训练假人|r 直到你获得|r |T135731:0|t[雷霆蜥蜴的血液!] |cRXP_WARN_触发，然后施放|r |T136096:0|t[雷霆蜥蜴的血液]|cRXP_WARN_。重复两次|r
+    >>|cRXP_WARN_对 |r训练假人|cRXP_WARN_ |cRXP_ENEMY_施放|r |T135812:0|t[火球术]，直到触发|r |T135731:0|t[奥术飞弹！] |cRXP_WARN_效果，然后施放|r |T136096:0|t[奥术飞弹]|cRXP_WARN_。重复两次|r
     >>|cRXP_WARN_对|r |T135848:0|t[训练假人] |cRXP_WARN_使用|cRXP_ENEMY_冰霜新星|r。重复两次|r
     .complete 26968,1 << cata -- Practice Arcane Missiles (1)
     .complete 26968,2 << !cata -- Practice Frost Nova (1)
@@ -342,7 +342,7 @@ step
     .unitscan 德莱尼幸存者
 step
 	#completewith BloodElfSpy
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #loop
     .goto Azuremyst Isle,80.25,48.46,10,0
@@ -429,7 +429,7 @@ step
 step
 	#completewith NightstalkerCleanUp
     .goto Azuremyst Isle,56.1,39.3
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     >>|cRXP_WARN_确保死在靠山一侧的池塘附近|r
 step
     #completewith NightstalkerCleanUp
@@ -641,7 +641,7 @@ step
 step
 	#completewith next
     .goto Azuremyst Isle,50.43,63.70
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     >>|cRXP_WARN_如果你已经离碧蓝岗哨很近了，就跳过这一步|r
 step
 	.goto Azuremyst Isle,49.780,51.938
@@ -849,7 +849,7 @@ step
     .timer 73,间谍之树剧情表演
     .use 23792
 step
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .complete 9531,1 -- The Traitor Uncovered
 step
     +|cRXP_WARN_点掉|r |T132288:0|t[大树伪装] |cRXP_WARN_buff|r
@@ -874,7 +874,7 @@ step
     .target 库雷
 step
 	#completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     .goto Azuremyst Isle,47.243,69.998
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_考古学家阿达曼特·铁心|r 对话

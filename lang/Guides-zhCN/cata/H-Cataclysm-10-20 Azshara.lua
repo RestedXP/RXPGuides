@@ -76,7 +76,7 @@ step << Paladin Cata
 step
     #completewith next
     .goto 1454,59.59,50.63,40,0
-    .goto 1454,65.39,49.14,40 >> 前往荣誉谷
+    .goto 1454,65.39,49.14,40 >> 前往荣耀谷
 step << !Goblin
     .goto 1454,66.433,49.292
     >>点击 |cRXP_PICK_酋长的命令板|r
@@ -2592,7 +2592,7 @@ step << Warlock Cata
     #label FelsteedTraining
     .goto 1454,54.49,39.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米尔科特|r 对话
-    .train 5784 >>训练 |T136103:0|t[地狱战马]
+    .train 5784 >>学习 |T136103:0|t[地狱战马]
     .target 米尔科特
     .mountcount 75-150,<1
 step << Paladin Cata

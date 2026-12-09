@@ -398,7 +398,7 @@ step
     .use 20483
 step
     #completewith SolanianB
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #completewith next
     >>击杀 |cRXP_ENEMY_法力浮龙|r。拾取他们的 |cRXP_LOOT_奥术薄片|r
@@ -932,7 +932,7 @@ step
     .goto Eversong Woods,27.94,59.41,20,0
     .goto Eversong Woods,28.01,61.01,20,0
     .goto Eversong Woods,26.25,60.46
-    .deathskip >>死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >>死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step
     #xprate <1.2
@@ -1236,7 +1236,7 @@ step
     #xprate <1.2
     .goto Eversong Woods,54.28,70.97
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_学徒米尔维达|r 对话
-    >>|cRXP_WARN_等剧情结束|r
+    >>|cRXP_WARN_等待剧情演出完成|r
     .turnin 8487 >>交任务 被腐蚀的土地
     .timer 9,被腐蚀的土地 剧情
     .accept 8488 >>接受任务 出人意料的结果

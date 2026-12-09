@@ -471,7 +471,7 @@ step
     #completewith next
     .goto 1411,42.50,54.48,-1
     .goto 1411,44.77,54.64,-1
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     >>|cRXP_WARN_确保你在路点箭头附近死亡|r
     .target 灵魂医者
 step
@@ -1773,7 +1773,7 @@ step
     .mob Northwatch Ranger
 step
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     --VV Beta test needed
 step
     #xprate <1.1
@@ -1954,7 +1954,7 @@ step
     #completewith next
     .goto 1411,58.71,56.76,-1
     .goto 1411,58.56,54.00,-1
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     >>|cRXP_WARN_确保在路点附近或城堡的北面死亡|r
 step
     .goto 1411,52.00,43.44
@@ -2097,7 +2097,7 @@ step
     .mob Foaming Sea Elemental
 step
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     .goto 1411,53.08,43.17
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_吉尔·诺兹维格|r 对话
@@ -2348,7 +2348,7 @@ step
 step
     #xprate >1.19
     #completewith FlyORG
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .cooldown item,6948,<0
 step
     #xprate >1.19
@@ -2364,7 +2364,7 @@ step
 step
     #xprate <1.2
     #completewith DustwindCave
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step << Rogue Cata
     .goto 1411,51.98,43.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与碉堡内顶楼的 |cRXP_FRIENDLY_卡普拉克|r 对话
@@ -2622,7 +2622,7 @@ step
     #completewith next
     .goto 1411,46.26,30.19
     >>|cRXP_WARN_前往该路径点。在到达之前不要死亡。|r
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #xprate <1.2
     #optional
@@ -2651,7 +2651,7 @@ step
     .goto 1411,47.07,30.87,40,0
     .goto 1411,47.16,29.67,40,0
     .goto 1411,48.95,22.34,40,0
-    >>拾取地上的 |cRXP_LOOT_Sack of 补给|r
+    >>拾取地上的 |cRXP_LOOT_装满货物的袋子|r
     .complete 834,1 --Sack of Supplies (5)
     .isOnQuest 834
 step
@@ -2823,7 +2823,7 @@ step
     #xprate <1.2
     #optional
     #completewith FizzledTurnin
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .isQuestComplete 25236
 step
     #xprate <1.2
