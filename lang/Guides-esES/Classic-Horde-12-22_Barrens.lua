@@ -4407,7 +4407,7 @@ step << Shaman
 step
     .goto The Barrens,51.44,30.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Helbrim|r
-    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_Inicia una misión cronometrada de 45 minutos|r
+    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_starts a 45-minute timed quest|r
     .accept 853 >> Acepta la misión Boticaria Zamah
     .target Apothecary Helbrim
     .isQuestTurnedIn 848
@@ -5593,7 +5593,7 @@ step << Hunter
     .goto Ashenvale,68.34,75.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Torek|r para comenzar la escolta
     >>|cRXP_FRIENDLY_Torek|r |cRXP_WARN_tiene un tiempo de reaparición de 5 minutos|r
-    .accept 6544 >> Acepta la misión El asalto de Torek
+    .accept 6544,1 >> Acepta la misión El asalto de Torek
     .target Torek
 step << Hunter
     .goto Ashenvale,66.08,74.50,60,0
@@ -5607,6 +5607,7 @@ step << Hunter
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step << Hunter
     .goto Ashenvale,73.04,62.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ertog|r
@@ -11763,7 +11764,7 @@ step << Shaman
 step
     .goto The Barrens,51.44,30.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Helbrim|r
-    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_Inicia una misión cronometrada de 45 minutos|r
+    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_comienza una misión cronometrada de 45 minutos|r
     .accept 853 >> Acepta la misión Boticaria Zamah
     .target Apothecary Helbrim
     .isQuestTurnedIn 848
@@ -12979,7 +12980,7 @@ step << Hunter
     .goto Ashenvale,68.34,75.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Torek|r para comenzar la escolta
     >>|cRXP_FRIENDLY_Torek|r |cRXP_WARN_tiene un tiempo de reaparición de 5 minutos|r
-    .accept 6544 >> Acepta la misión El asalto de Torek
+    .accept 6544,1 >> Acepta la misión El asalto de Torek
     .target Torek
 step << Hunter
     #xprate <2.1
@@ -12994,6 +12995,7 @@ step << Hunter
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step << Hunter
     #xprate <2.1
     .goto Ashenvale,73.04,62.47

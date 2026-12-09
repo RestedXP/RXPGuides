@@ -335,7 +335,7 @@ step
     .goto 1438/1,926.08,10773.42,25 >> Entra en la Gruta Narácnida
 step
     .goto 1438/1,912.33,10935.30
-    >>Mata a |cRXP_ENEMY_Githyiss la Vil|r y despójala para obtener su |T134298:0|t[|cRXP_LOOT_Colmillo|r]
+    >>Mata a |cRXP_ENEMY_Githyiss the Vil|r y despójalo para obtener |T134298:0|t[|cRXP_LOOT_Colmillos|r]
     >>Despoja un |cRXP_LOOT_Huevo de Tejemadera|r del suelo al fondo de la cueva
     .collect 277190,1 --Fang of Githyiss (x1)
     .complete 917,1 --Collect Webwood Egg (x1)
@@ -760,7 +760,7 @@ step
 step
     .goto 1438/1,351.23,9806.54
     >>Abre el |cRXP_PICK_Vestidor de Tallonkai|r. Despójalo para obtener el |cRXP_LOOT_Atrapasueños esmeralda|r
-    >>|cRXP_WARN_Intenta terminar de|r despojar las |cRXP_LOOT_Plumas de lechuza|r en las lechuzas junto a los fúrlbogs
+    >>|cRXP_WARN_Intenta terminar|r despojando la |cRXP_LOOT_Owl Plumas|r en los búhos junto a los Furbolgs
     .complete 488,2 --Collect Strigid Owl Feather (x3)
     .disablecheckbox
     .complete 2438,1 --Collect Emerald Dreamcatcher (x1)
@@ -1422,7 +1422,7 @@ step << Hunter
     #sticky
     #label xp10
     .xp 9+800 >> Mata enemigos hasta tener 800xp en el nivel 9
-    >>|cRXP_WARN_Una vez que llegues a este punto de ruptura de experiencia, omite la misión de arpías/escolta y ve directamente a Darnassus. Tendrás otra oportunidad para completar esas misiones más tarde|r
+    >>|cRXP_WARN_Una vez que llegues a este punto de ruptura de experiencia, omite la misión de harpías/escolta y ve directamente a Darnassus. Tendrás otra oportunidad para completar esas misiones más tarde|r
 step << Hunter
     #completewith xp10
     #requires mist1

@@ -69,13 +69,13 @@ step << Tauren Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Thun'grim|r
     .turnin 1503 >>Entrega la misión Acero fundido
     .target Thun'grim Firegaze
-step << skip --!Tauren
+step << !Tauren
     #softcore
     #completewith ThievesPickup
     .goto 1413/1,-2516.71,-590.71
     .deathskip >> Muere y reaparece en el |cRXP_FRIENDLY_Ángel de la Resurrección|r
     .xp >15,1
-step << skip --!Tauren
+step << !Tauren
     #softcore
     #completewith ThievesPickup
     .subzone 380 >> Viaja a El Cruce
@@ -574,6 +574,7 @@ step
     #completewith RatchetEnter
     .goto 1413/1,-3851.27,-526.53,100,0
     >>Mata |cRXP_ENEMY_Galopadores zhebra|r. Despójalos para obtener sus |cRXP_LOOT_Pezuñas|r
+    >>|cRXP_WARN_Asegúrate de matar a los |cRXP_ENEMY_Zhevra's|r de nivel bajo cerca del río|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
     .isOnQuest 872
@@ -1050,6 +1051,14 @@ step << Tauren
     .turnin 6362 >>Entrega la misión Un viaje a Cima del Trueno
     .accept 6363 >>Acepta la misión Tal, maestro de jinetes del viento
     .target Ahanu
+    .isOnQuest 6362
+step << Tauren
+    #optional
+    .goto 1456/1,40.72,-1238.97--c:Thunder Bluff,45.6,55.9
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ahanu|r
+    .accept 6363 >>Acepta la misión Tal, maestro de jinetes del viento
+    .target Ahanu
+    .isQuestTurnedIn 6362
 step << Tauren Shaman
     .goto 1456/1,269.92,-980.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Tigor|r
@@ -1100,6 +1109,7 @@ step << Tauren
     .turnin 6363 >>Entrega la misión Tal, maestro de jinetes del viento
     .accept 6364 >>Acepta la misión Regresa con Jahan
     .target Tal
+    .isQuestTurnedIn 6362
 step << Tauren
     #label FlyXroads2
     #completewith HidesTurnIn
@@ -3416,7 +3426,7 @@ step << Shaman
 step
     .goto 1413/1,-2589.67,-424.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Helbrim|r
-    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_Inicia una misión cronometrada de 45 minutos|r
+    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_comienza una misión cronometrada de 45 minutos|r
     .accept 853 >> Acepta la misión Boticaria Zamah
     .target Apothecary Helbrim
     .isQuestTurnedIn 848
@@ -3964,7 +3974,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Turak|r
-    .turnin 98362 >>Entrega la misión Trueno Engaño
+    .turnin 98362 >>Entrega la misión Hacia Cima del Trueno
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05
@@ -4214,7 +4224,7 @@ step << Hunter
     .goto 1440/1,-2240.94,1778.570
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Torek|r para comenzar la escolta
     >>|cRXP_FRIENDLY_Torek|r |cRXP_WARN_tiene un tiempo de reaparición de 5 minutos|r
-    .accept 6544 >> Acepta la misión El asalto de Torek
+    .accept 6544,1 >> Acepta la misión El asalto de Torek
     .target Torek
 step << Hunter
     .goto 1440/1,-2110.61,1809.320,60,0
@@ -4228,6 +4238,7 @@ step << Hunter
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step << Hunter
     .goto 1440/1,-2511.97,2271.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ertog|r

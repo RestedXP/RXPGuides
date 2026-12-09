@@ -3718,7 +3718,7 @@ step
     .mob +Tunnel Rat Geomancer
     .mob +Tunnel Rat Digger
     .mob +Tunnel Rat Surveyor
-    .complete 94466,1 -- Fire Tar (1)
+    .complete 94466,1 << Shaman -- Fire Tar (1)
     .mob +Tunnel Rat Geomancer
 step
     #optional
@@ -4122,6 +4122,7 @@ step << Dwarf Paladin
     .turnin 1783 >>Entrega la misión Escrito sobre divinidad
     .accept 1784 >>Acepta la misión Escrito sobre divinidad
     .use 6866
+    .addquestitem 6866,1783--Symbol of Life
     .target Narm Faulk
 step << Dwarf Paladin
     .goto 1426/0,-2004.94,-5863.50,20,0

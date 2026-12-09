@@ -1049,9 +1049,8 @@ step << !Rogue !Warrior
     #label VendorStep
     .goto 2521,44.72,45.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Veena Verinube::254358|r.
-    >>|cRXP_BUY_Compra|r |T132815:0|t[Leche fría como el hielo] |cRXP_BUY_a esta vendedora|r << Shaman/Druid/Priest/Warlock/Paladin/Mage
-    >>|cRXP_WARN_¡Guarda 2 monedas de plata para tus hechizos de clase!|r << Shaman/Druid
-    >>|cRXP_WARN_¡Guarda 2 monedas de plata para tus hechizos de clase!|r << Mage
+    *|cRXP_BUY_Compra 5 a 10|r |T132815:0|t[Leche fría como el hielo] |cRXP_BUY_si es necesario y puedes permitirtelo|r. << Shaman/Druid/Priest/Warlock/Paladin/Mage
+    *|cRXP_WARN_Ahorra 2 de plata para tus hechizos de clase|r. << Shaman/Druid/Mage
     .vendor 254358 >>|cRXP_WARN_Vende la basura|r.
     *No vendas |T133970:0|t[Carne fibrosa], |T132832:0|t[Huevos pequeños], |T133972:0|t[Carne de zancudo], ni |T132889:0|t[Paño de lino]. << Alliance
     *No vendas |T132832:0|t[Huevos pequeños], |T133972:0|t[Carne de zancudo], ni |T132889:0|t[Paño de lino]. << Horde
@@ -1347,7 +1346,7 @@ step << Druid/Priest/Warlock/Mage
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,44.72,45.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Veena Verinube::254358|r.
-    .collect 1179,5 >>|cRXP_BUY_Compra 5|r |T132815:0|t[Leche fría como el hielo], |cRXP_BUY_o 10 si puedes permitírtelas|r
+    .collect 1179,5 >>|cRXP_BUY_Compra suficiente|r |T132815:0|t[Leche fría como el hielo] |cRXP_BUY_para tener al menos 5|r.
     *No vendas |T133970:0|t[Carne fibrosa], |T132832:0|t[Huevos pequeños], |T133972:0|t[Carne de zancudo], ni |T132889:0|t[Paño de lino]. << Alliance
     *No vendas |T132832:0|t[Huevos pequeños], |T133972:0|t[Carne de zancudo], ni |T132889:0|t[Paño de lino]. << Horde
     *|cRXP_WARN_Los necesitamos para Cocina después|r.
@@ -1631,8 +1630,8 @@ step
     .isOnQuest 94413 << Alliance -- A Magical Affront
     .isQuestNotComplete 94413 << Alliance -- A Magical Affront
     .goto 2521,43.86,43.85
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Zerril Brisaleve::251905|r y compra 5 |T134059:0|t[Especias suaves].
-    .vendor 251905 >>Vende la Basura
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Zerril Brisaleve::251905|r.
+    .vendor 251905 >>|cRXP_BUY_Compra suficiente|r |T134059:0|t[Especias suaves] |cRXP_BUY_para tener al menos 5|r.
     .collect 2678,5 -- Mild Spices
     *No vendas |T133970:0|t[Carne fibrosa], |T132832:0|t[Huevos pequeños], |T133972:0|t[Carne de zancudo], ni |T132889:0|t[Paño de lino]. << Alliance
     *No vendas |T132832:0|t[Huevos pequeños], |T133972:0|t[Carne de zancudo], ni |T132889:0|t[Paño de lino]. << Horde
@@ -2330,8 +2329,8 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .isQuestComplete 92553 -- Restocking the Larders
     .goto 2521,43.851,43.848
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Zerril Brisaleve::251905|r y compra 5 |T134059:0|t[Especias suaves]
-    .vendor 251905 >>Vende la Basura
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Zerril Softbreeze::251905|r.
+    .vendor 251905 >>|cRXP_BUY_Compra suficiente|r |T134059:0|t[Especias suaves] |cRXP_BUY_para tener al menos 5|r.
     *No vendas |T133970:0|t[Carne fibrosa], |T132832:0|t[Huevos pequeños], ni |T133972:0|t[Carne de zancudo]. << Alliance
     *No vendas |T132832:0|t[Huevos pequeños] ni |T133972:0|t[Carne de zancudo]. << Horde
     *|cRXP_WARN_Los necesitamos para Cocina después|r.
@@ -3080,16 +3079,10 @@ step
     .turnin 92553 >>Entrega la misión Reponer de alacenas
     .target Zerril Softbreeze::251905
 step
+    #optional
+    #completewith SkybornePart1End
     .isQuestComplete 92550 -- Havoc in the Highlands
-    .goto 2521,43.86,43.85
-    *|cRXP_WARN_No uses|r |T132845:0|t[Caminar en el aire] |cRXP_WARN_durante este paso|r.
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Zerril Brisaleve::251905|r.
-    .vendor 251905 >>Vende la Basura
-    .skipgossipid 137550
-    *No vendas |T133970:0|t[Carne fibrosa], |T132832:0|t[Huevos pequeños], ni |T133972:0|t[Carne de zancudo]. << Alliance
-    *No vendas |T132832:0|t[Huevos pequeños] ni |T133972:0|t[Carne de zancudo]. << Horde
-    *|cRXP_WARN_Los necesitamos para Cocina después|r.
-    .target Zerril Softbreeze::251905
+    +|cRXP_WARN_Guarda|r |T132845:0|t[Caminar en el aire] |cRXP_WARN_para el próximo viaje fuera de Shen'dar Village|r.
 step
     .train 2550,3 -- Cooking Trained
     .isQuestComplete 96646 -- Camping 101: Cooking
@@ -3198,7 +3191,6 @@ step
     .turnin 97969 >>Entrega la misión Campamento básico: Peletería
     .target Indari Sunseam::251993
 step
-    .subzoneskip 16624,1 -- Shen'dar Village
     .isQuestComplete 92550 -- Havoc in the Highlands
     .goto 2521,44.71,45.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Veena Verinube::254358|r
@@ -3988,7 +3980,7 @@ step
     #optional
     #completewith WhatIsMyPurposeA
     >>Mata a los |cRXP_ENEMY_Ornery Galestriders::251707|r. Despoja los |T2066012:0|t[|cRXP_LOOT_Lowlands Galestrider Tenderloins|r].
-    *|cRXP_WARN_Ten cuidado: los |cRXP_ENEMY_Ornery Galestriders|r usan |T132156:0|t[Nube de polvo] para reducir tu probabilidad de acertar.
+    *|cRXP_WARN_Ten cuidado: |cRXP_ENEMY_Ornery Galestriders|r usan|r |T132156:0|t[Nube de polvo] |cRXP_WARN_para reducir tu probabilidad de golpear.|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4030,7 +4022,7 @@ step
     #optional
     #completewith next
     >>Mata a los |cRXP_ENEMY_Ornery Galestriders::251707|r. Despoja los |T2066012:0|t[|cRXP_LOOT_Lowlands Galestrider Tenderloins|r].
-        *|cRXP_WARN_Ten cuidado: los |cRXP_ENEMY_Ornery Galestriders|r usan |T132156:0|t[Nube de polvo] para reducir tu probabilidad de acertar.
+    *|cRXP_WARN_Ten cuidado: |cRXP_ENEMY_Ornery Galestriders|r usan|r |T132156:0|t[Nube de polvo] |cRXP_WARN_para reducir tu probabilidad de golpear.|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4045,7 +4037,7 @@ step
 step
     #label GalestriderTenderloinA
     >>Mata a los |cRXP_ENEMY_Ornery Galestriders::251707|r. Despoja los |T2066012:0|t[|cRXP_LOOT_Lowlands Galestrider Tenderloins|r].
-    *|cRXP_WARN_Ten cuidado: los |cRXP_ENEMY_Ornery Galestriders|r usan |T132156:0|t[Nube de polvo] para reducir tu probabilidad de acertar.
+    *|cRXP_WARN_Ten cuidado: |cRXP_ENEMY_Ornery Galestriders|r usan|r |T132156:0|t[Nube de polvo] |cRXP_WARN_para reducir tu probabilidad de golpear.|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4176,7 +4168,7 @@ step
     >>Mata a |cRXP_ENEMY_Bandit Highwaymen::252820|r. Despójalos para las |T133693:0|t[|cRXP_LOOT_Blood-Stained Bandido Masks|r].
     *|cRXP_WARN_Observa con cuidado a los enemigos sigilosos en el huerto de manzanas|r.
     .complete 92685,1 --7/7 Blood-Stained Bandit Mask
-    .mob Bandit Highwaymen::252820
+    .mob Bandit Highwayman::252820
     .use 263329 << Rogue -- Flutterfly Swatter
 step
     #completewith Bandit Highwaymen
@@ -4194,7 +4186,7 @@ step
     -- .goto 2521,45.760,78.419,35,0
     >>Mata a |cRXP_ENEMY_Bandit Highwaymen::252820|r. Despójalos para las |T133693:0|t[|cRXP_LOOT_Blood-Stained Bandido Masks|r].
     .complete 92685,1 --7/7 Blood-Stained Bandit Mask
-    .mob Bandit Highwaymen::252820
+    .mob Bandit Highwayman::252820
 step << Horde
     #loop
     .goto 2521,45.615,72.361,35,0

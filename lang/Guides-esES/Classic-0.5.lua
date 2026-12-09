@@ -60,7 +60,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Viaja a |cFFfa9602Forjaz|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     .accept 8905 >>Acepta la misión Una propuesta seria << Druid
     .accept 8906 >>Acepta la misión Una propuesta seria << Hunter
@@ -76,14 +76,14 @@ step << Alliance
     .zone Winterspring >>Viaja a |cFFfa9602Cuna del Invierno|r
 step << Alliance
     #loop
-    .goto Winterspring,50.54,14.27,0
-    .goto Winterspring,50.54,14.27,50,0
-    .goto Winterspring,48.52,12.15,50,0
-    .goto Winterspring,49.72,8.84,50,0
-    .goto Winterspring,48.54,7.89,50,0
-    .goto Winterspring,49.67,7.03,50,0
-    .goto Winterspring,51.94,9.31,50,0
-    .goto Winterspring,51.64,11.34,50,0
+    .goto 1452/1,-3905.01,7857.89,0--c:Winterspring,50.54,14.27
+    .goto 1452/1,-3905.01,7857.89,50,0--c:Winterspring,50.54,14.27
+    .goto 1452/1,-3761.59,7958.23,50,0--c:Winterspring,48.52,12.15
+    .goto 1452/1,-3846.79,8114.91,50,0--c:Winterspring,49.72,8.84
+    .goto 1452/1,-3763.01,8159.87,50,0--c:Winterspring,48.54,7.89
+    .goto 1452/1,-3843.24,8200.58,50,0--c:Winterspring,49.67,7.03
+    .goto 1452/1,-4004.41,8092.66,50,0--c:Winterspring,51.94,9.31
+    .goto 1452/1,-3983.11,7996.57,50,0--c:Winterspring,51.64,11.34
     >>Mata a todos los tipos de |cRXP_ENEMY_Osos Dentoesquirla|r y |cRXP_ENEMY_Sables de hielo|r. Despójalos para obtener sus |cRXP_LOOT_Muestras de sangre de Cuna del Invierno|r
     .complete 8905,1 << Druid --Winterspring Blood Sample (x15)
     .complete 8906,1 << Hunter --Winterspring Blood Sample (x15)
@@ -106,7 +106,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Viaja a |cFFfa9602Forjaz|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     >>|cRXP_WARN_Necesitarás 20 de oro y|r |T132608:0|t[|cRXP_LOOT_Brazales Corazón Salvaje|r] |cRXP_WARN_para entregar esta misión|r << Druid
     >>|cRXP_WARN_Necesitarás 20 de oro y|r |T132616:0|t[|cRXP_LOOT_Ataduras de acechabestias|r] |cRXP_WARN_para entregar esta misión|r << Hunter
@@ -138,7 +138,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Viaja a |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     .accept 8913 >>Acepta la misión Una propuesta seria << Druid
     .accept 8914 >>Acepta la misión Una propuesta seria << Hunter
@@ -154,20 +154,20 @@ step << Horde
     .zone Silithus >>Viaja a |cFFfa9602Silithus|r
 step << Horde
     #loop
-    .goto Silithus,64.82,41.47,0
-    .goto Silithus,58.38,21.10,0
-    .goto Silithus,33.34,35.27,0
-    .goto Silithus,36.65,62.73,0
-    .goto Silithus,28.52,77.73,0
-    .goto Silithus,45.40,80.20,0
-    .goto Silithus,58.80,61.99,0
-    .goto Silithus,64.82,41.47,90,0
-    .goto Silithus,58.38,21.10,90,0
-    .goto Silithus,33.34,35.27,90,0
-    .goto Silithus,36.65,62.73,90,0
-    .goto Silithus,28.52,77.73,90,0
-    .goto Silithus,45.40,80.20,90,0
-    .goto Silithus,58.80,61.99,90,0
+    .goto 1451/1,279.60,-6921.65,0--c:Silithus,64.82,41.47
+    .goto 1451/1,503.93,-6448.47,0--c:Silithus,58.38,21.10
+    .goto 1451/1,1376.16,-6777.63,0--c:Silithus,33.34,35.27
+    .goto 1451/1,1260.86,-7415.50,0--c:Silithus,36.65,62.73
+    .goto 1451/1,1544.05,-7763.94,0--c:Silithus,28.52,77.73
+    .goto 1451/1,956.07,-7821.31,0--c:Silithus,45.40,80.20
+    .goto 1451/1,489.30,-7398.31,0--c:Silithus,58.80,61.99
+    .goto 1451/1,279.60,-6921.65,90,0--c:Silithus,64.82,41.47
+    .goto 1451/1,503.93,-6448.47,90,0--c:Silithus,58.38,21.10
+    .goto 1451/1,1376.16,-6777.63,90,0--c:Silithus,33.34,35.27
+    .goto 1451/1,1260.86,-7415.50,90,0--c:Silithus,36.65,62.73
+    .goto 1451/1,1544.05,-7763.94,90,0--c:Silithus,28.52,77.73
+    .goto 1451/1,956.07,-7821.31,90,0--c:Silithus,45.40,80.20
+    .goto 1451/1,489.30,-7398.31,90,0--c:Silithus,58.80,61.99
     >>Mata a cualquier tipo de |cRXP_ENEMY_Araña|r y |cRXP_ENEMY_Escórpido|r. Despójalos para obtener sus |cRXP_LOOT_Muestras de veneno de Silithus|r
     .complete 8913,1 << Druid --Silithus Venom Sample (x15)
     .complete 8914,1 << Hunter --Silithus Venom Sample (x15)
@@ -186,7 +186,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Viaja a |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     >>|cRXP_WARN_Necesitarás 20 de oro y|r |T132608:0|t[|cRXP_LOOT_Brazales Corazón Salvaje|r] |cRXP_WARN_para entregar esta misión|r << Druid
     >>|cRXP_WARN_Necesitarás 20 de oro y|r |T132616:0|t[|cRXP_LOOT_Ataduras de acechabestias|r] |cRXP_WARN_para entregar esta misión|r << Hunter
@@ -346,7 +346,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Viaja a |cFFfa9602Forjaz|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     .accept 8922 >>Acepta la misión Un artefacto sobrenatural
     .target Deliana
@@ -354,7 +354,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Viaja a |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     .accept 8923 >>Acepta la misión Un artefacto sobrenatural
     .target Mokvar
@@ -362,7 +362,7 @@ step
     #completewith next
     .subzone 976 >>Viaja a Gadgetzan en |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mux Cazamaná|r
     .turnin 8922 >>Entrega la misión Un artefacto sobrenatural << Alliance
     .turnin 8923 >>Entrega la misión Un artefacto sobrenatural << Horde
@@ -409,7 +409,7 @@ step
     #completewith next
     .subzone 976 >>Viaja a Gadgetzan en |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mux Cazamaná|r
     >>|cRXP_WARN_Necesitarás 40 de oro para entregar esta misión|r
     .turnin 8921 >>Entrega la misión El destilador ectoplásmico
@@ -429,14 +429,14 @@ step
     .use 21946 >>|cRXP_WARN_Se necesita un|r |T132621:0|t[Combustible de cohete goblin] |cRXP_WARN_cada vez que uses el|r |T133882:0|t[Destilador ectoplásmico]
 step
     #loop
-	.goto Silithus,61.60,48.60,0
-	.goto Silithus,61.60,48.60,60,0
-	.goto Silithus,63.80,48.60,60,0
-	.goto Silithus,63.60,51.60,60,0
-	.goto Silithus,62.60,55.60,60,0
-	.goto Silithus,62.60,58.60,60,0
-	.goto Silithus,60.00,55.80,60,0
-	.goto Silithus,60.60,52.80,60,0
+	.goto 1451/1,391.77,-7087.27,0--c:Silithus,61.60,48.60
+	.goto 1451/1,391.77,-7087.27,60,0--c:Silithus,61.60,48.60
+	.goto 1451/1,315.13,-7087.27,60,0--c:Silithus,63.80,48.60
+	.goto 1451/1,322.10,-7156.96,60,0--c:Silithus,63.60,51.60
+	.goto 1451/1,356.93,-7249.88,60,0--c:Silithus,62.60,55.60
+	.goto 1451/1,356.93,-7319.56,60,0--c:Silithus,62.60,58.60
+	.goto 1451/1,447.50,-7254.52,60,0--c:Silithus,60.00,55.80
+	.goto 1451/1,426.60,-7184.83,60,0--c:Silithus,60.60,52.80
     >>Mata |cRXP_ENEMY_Druidas torturados|r y |cRXP_ENEMY_Centinelas torturadas|r. Despójalos para obtener sus |cRXP_LOOT_Ectoplasmas agostados|r
     >>|cRXP_WARN_Atráelos hacia el|r |T133882:0|t[Destilador ectoplásmico] |cRXP_WARN_mientras los matas|r
     .complete 8924,1 --Scorched Ectoplasm (x12)
@@ -451,12 +451,12 @@ step
     .use 21946 >>|cRXP_WARN_Se necesita un|r |T132621:0|t[Combustible de cohete goblin] |cRXP_WARN_cada vez que uses el|r |T133882:0|t[Destilador ectoplásmico]
 step
     #loop
-    .goto Winterspring,55.42,43.41,0
-    .goto Winterspring,53.29,43.82,0
-    .goto Winterspring,52.60,40.59,0
-    .goto Winterspring,55.42,43.41,50,0
-    .goto Winterspring,53.29,43.82,50,0
-    .goto Winterspring,52.60,40.59,50,0
+    .goto 1452/1,-4251.49,6478.59,0--c:Winterspring,55.42,43.41
+    .goto 1452/1,-4100.26,6459.19,0--c:Winterspring,53.29,43.82
+    .goto 1452/1,-4051.27,6612.07,0--c:Winterspring,52.60,40.59
+    .goto 1452/1,-4251.49,6478.59,50,0--c:Winterspring,55.42,43.41
+    .goto 1452/1,-4100.26,6459.19,50,0--c:Winterspring,53.29,43.82
+    .goto 1452/1,-4051.27,6612.07,50,0--c:Winterspring,52.60,40.59
     >>Mata a los |cRXP_ENEMY_Altonato sufrido|r y |cRXP_ENEMY_Altonato angustiada|r. Despójalos para obtener sus |cRXP_LOOT_Ectoplasmas congelados|r
     >>|cRXP_WARN_Atráelos hacia el|r |T133882:0|t[Destilador ectoplásmico] |cRXP_WARN_mientras los matas|r
     .complete 8924,2 --Frozen Ectoplasm (x12)
@@ -471,7 +471,7 @@ step
     +|cRXP_WARN_¡Ten cuidado! Encontrarás enemigos de nivel 60 de camino a|r |cRXP_FRIENDLY_Vi'el|r|cRXP_WARN_. Evítalos tanto como puedas|r
 step
     #label FelElemRod
-    .goto Winterspring,58.87,78.40
+    .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Vi'el|r
     >>|cRXP_BUY_Compra una|r |T135155:0|t[|cRXP_LOOT_Vara elemental vil|r] |cRXP_BUY_a este vendedor|r
     >>|cRXP_WARN_Esto costará 40 de oro|r
@@ -503,7 +503,7 @@ step
     #completewith next
     .subzone 976 >>Viaja a Gadgetzan en |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mux Cazamaná|r
     .turnin 8924 >>Entrega la misión Caza de ectoplasmas
     .accept 8925 >>Acepta la misión Fuente de energía portátil
@@ -520,7 +520,7 @@ step
     #completewith next
     .subzone 976 >>Viaja a Gadgetzan en |cFFfa9602Tanaris|r
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mux Cazamaná|r
     .turnin 8925 >>Entrega la misión Fuente de energía portátil
     .accept 8928 >>Acepta la misión Un mercader sospechoso
@@ -537,7 +537,7 @@ step
 step
     #label FelElemRod2
     #optional --user should already have bought this during .complete 8924,2 earlier in Winterspring
-    .goto Winterspring,58.87,78.40
+    .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Vi'el|r
     >>|cRXP_BUY_Compra una|r |T135155:0|t[|cRXP_LOOT_Vara elemental vil|r] |cRXP_BUY_a este vendedor|r
     >>|cRXP_WARN_Esto costará 40 de oro|r
@@ -549,7 +549,7 @@ step
     .subzone 976 >>Viaja a Gadgetzan en |cFFfa9602Tanaris|r
     .zoneskip Winterspring,1
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mux Cazamaná|r
     .turnin 8928 >>Entrega la misión Un mercader sospechoso
     .accept 8977 >>Acepta la misión Regresa junto a Deliana << Alliance
@@ -559,7 +559,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Viaja a |cFFfa9602Forjaz|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     .turnin 8977 >>Entrega la misión Regresa junto a Deliana
     .accept 8926 >>Acepta la misión Una compensación justa << Druid
@@ -572,7 +572,7 @@ step << Alliance
     .accept 8937 >>Acepta la misión Una compensación justa << Warrior
     .target Deliana
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     >>Necesitarás el |T132504:0|t[|cRXP_LOOT_Cinturón Corazón Salvaje|r] y los |T132951:0|t[|cRXP_LOOT_Guantes Corazón Salvaje|r] para entregar esta misión << Druid
     >>Necesitarás el |T132517:0|t[|cRXP_LOOT_Cinturón de acechabestias|r] y los |T132944:0|t[|cRXP_LOOT_Guantes de acechabestias|r] para entregar esta misión << Hunter
@@ -612,7 +612,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Viaja a |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     .turnin 8978 >>Entrega la misión Regresa junto a Mokvar
     .accept 8927 >>Acepta la misión Una compensación justa << Druid
@@ -625,7 +625,7 @@ step << Horde
     .accept 8944 >>Acepta la misión Una compensación justa << Warrior
     .target Mokvar
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     >>Necesitarás el |T132504:0|t[|cRXP_LOOT_Cinturón Corazón Salvaje|r] y los |T132951:0|t[|cRXP_LOOT_Guantes Corazón Salvaje|r] para entregar esta misión << Druid
     >>Necesitarás el |T132517:0|t[|cRXP_LOOT_Cinturón de acechabestias|r] y los |T132944:0|t[|cRXP_LOOT_Guantes de acechabestias|r] para entregar esta misión << Hunter
@@ -830,7 +830,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Viaja a |cFFfa9602Forjaz|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     .accept 8929 >>Acepta la misión Buscando a Anthion
     .target Deliana
@@ -838,7 +838,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Viaja a |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     .accept 8930 >>Acepta la misión Buscando a Anthion
     .target Mokvar
@@ -914,7 +914,7 @@ step
     .subzoneskip 2557
 step
     #completewith AnthionsFriend
-    .goto Kalimdor,43.39,66.52,20 >>Entra por la entrada norte de La Masacre
+    .goto 1464/1,408.87,-3720.97,20 >>Entra por la entrada norte de La Masacre--c:Kalimdor,43.39,66.52
     >>|cRXP_WARN_Debes tener la|r |T134244:0|t[Llave creciente] |cRXP_WARN_para poder abrir la puerta de La Masacre Norte y la puerta de la biblioteca|r << !Rogue
     >>|cRXP_WARN_Debes tener la|r |T134244:0|t[Llave creciente] |cRXP_WARN_o tener 300 de habilidad en Forzar cerradura para poder abrir la puerta de La Masacre Norte y la puerta de la biblioteca|r << Rogue
     >>|cRXP_WARN_Alternativamente, pídele a otro jugador que te abra las puertas|r
@@ -923,7 +923,7 @@ step
 step
     #optional
     #completewith AnthionsFriend
-    .goto Kalimdor,43.39,66.52,20 >>Entra por la entrada norte de La Masacre
+    .goto 1464/1,408.87,-3720.97,20 >>Entra por la entrada norte de La Masacre--c:Kalimdor,43.39,66.52
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -959,7 +959,7 @@ step
     .target Falrin Treeshaper
 step
     #completewith SpectreEssence
-    .goto Kalimdor,42.98,67.73,20 >>Entra en la instancia oeste de La Masacre
+    .goto 1464/1,508.67,-4015.48,20 >>Entra en la instancia oeste de La Masacre--c:Kalimdor,42.98,67.73
     >>|cRXP_WARN_Debes tener la|r |T134244:0|t[Llave creciente] |cRXP_WARN_para poder abrir la puerta hacia el ala Oeste de La Masacre|r << !Rogue
     >>|cRXP_WARN_Debes tener la|r |T134244:0|t[Llave creciente] |cRXP_WARN_o tener 300 de habilidad en Forzar cerrradura para poder abrir la puerta del ala oeste de La Masacre|r << Rogue
     >>|cRXP_WARN_Alternativamente, pídele a otro jugador que te abra las puertas|r
@@ -967,7 +967,7 @@ step
     .skill lockpicking,300,1 << Rogue
 step
     #completewith SpectreEssence
-    .goto Kalimdor,42.98,67.73,20 >>Entra por la entrada oeste de La Masacre
+    .goto 1464/1,508.67,-4015.48,20 >>Entra por la entrada oeste de La Masacre--c:Kalimdor,42.98,67.73
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -990,7 +990,7 @@ step
     .collect 20520,4,8950,1 --Dark Rune (x4)
 step
     #completewith AnthionsFriend2
-    .goto Kalimdor,43.39,66.52,20 >>Entra por la entrada norte de La Masacre
+    .goto 1464/1,408.87,-3720.97,20 >>Entra por la entrada norte de La Masacre--c:Kalimdor,43.39,66.52
     >>|cRXP_WARN_Debes tener la|r |T134244:0|t[Llave creciente] |cRXP_WARN_para poder abrir la puerta de La Masacre Norte y la puerta de la biblioteca|r << !Rogue
     >>|cRXP_WARN_Debes tener la|r |T134244:0|t[Llave creciente] |cRXP_WARN_o tener 300 de habilidad en Forzar cerradura para poder abrir la puerta de La Masacre Norte y la puerta de la biblioteca|r << Rogue
     >>|cRXP_WARN_Alternativamente, pídele a otro jugador que te abra las puertas|r
@@ -999,7 +999,7 @@ step
 step
     #optional
     #completewith AnthionsFriend2
-    .goto Kalimdor,43.39,66.52,20 >>Entra por la entrada norte de La Masacre
+    .goto 1464/1,408.87,-3720.97,20 >>Entra por la entrada norte de La Masacre--c:Kalimdor,43.39,66.52
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -1054,7 +1054,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Viaja a |cFFfa9602Forjaz|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     >>Necesitarás |T132542:0|t[|cRXP_LOOT_Botas Corazón Salvaje|r], |T134588:0|t[|cRXP_LOOT_Falda Corazón Salvaje|r] y |T135032:0|t[|cRXP_LOOT_Bufas Corazón Salvaje|r] para entregar esta misión << Druid
     >>Necesitarás |T132588:0|t[|cRXP_LOOT_Botas de acechabestias|r], |T134583:0|t[|cRXP_LOOT_Pantalones de acechabestias|r] y |T135041:0|t[|cRXP_LOOT_Manto de acechabestias|r] para entregar esta misión << Hunter
@@ -1102,7 +1102,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Viaja a |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     >>Necesitarás |T132542:0|t[|cRXP_LOOT_Botas Corazón Salvaje|r], |T134588:0|t[|cRXP_LOOT_Falda Corazón Salvaje|r] y |T135032:0|t[|cRXP_LOOT_Bufas Corazón Salvaje|r] para entregar esta misión << Druid
     >>Necesitarás |T132588:0|t[|cRXP_LOOT_Botas de acechabestias|r], |T134583:0|t[|cRXP_LOOT_Pantalones de acechabestias|r] y |T135041:0|t[|cRXP_LOOT_Manto de acechabestias|r] para entregar esta misión << Hunter
@@ -1264,7 +1264,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Viaja a |cFFfa9602Forjaz|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     .accept 8960 >>Acepta la misión El triste destino de Bodley
     .target Deliana
@@ -1272,7 +1272,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Viaja a |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     .accept 8960 >>Acepta la misión El triste destino de Bodley
     .target Mokvar
@@ -1339,12 +1339,12 @@ step
     .zone Silithus >>Viaja a |cFFfa9602Silithus|r
 step
     #loop
-    .goto Silithus,38.31,46.42,0
-    .goto Silithus,27.93,30.66,0
-    .goto Silithus,20.47,86.11,0
-    .goto Silithus,38.31,46.42,80,0
-    .goto Silithus,27.93,30.66,80,0
-    .goto Silithus,20.47,86.11,80,0
+    .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,0--c:Silithus,20.47,86.11
+    .goto 1451/1,1203.03,-7036.63,80,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,80,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,80,0--c:Silithus,20.47,86.11
     >>Mata a los miembros |cRXP_ENEMY_Crepuscular|r en |cFFfa9602Silithus|r. Despójalos para obtener su conjunto de |T132658:0|t[|cRXP_FRIENDLY_Cultor Crepuscular|r]
     >>|cRXP_WARN_Vas a necesitar varios conjuntos de|r |T132658:0|t[|cRXP_FRIENDLY_Cultor Crepuscular|r] |cRXP_WARN_. Se recomienda que tu grupo tenga al menos 5 conjuntos|r
     >>|cRXP_WARN_Como alternativa, cómpralos en la Casa de Subastas|r
@@ -1363,23 +1363,23 @@ step
     .reputation 609,friendly >>Consigue reputación amistoso con el Círculo Cenarion
     >>|cRXP_WARN_Mata miembros |cRXP_ENEMY_Crepuscular|r o completa las misiones del Círculo Cenarion en Silithus para obtener reputación|r
 step
-    .goto Silithus,48.62,37.87
+    .goto 1451/1,843.90,-6838.02--c:Silithus,48.62,37.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Huum Ferocrín|r
     .accept 8331 >>Acepta la misión Aurel Hojaurea
     .target Huum Wildmane
     .itemcount 20422,<1
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Aurel Hojaurea|r
     .turnin 8331 >>Entrega la misión Aurel Hojaurea
     .accept 8332 >>Acepta la misión Los Duques del Consejo
     .target Aurel Goldleaf
     .itemcount 20422,<1
 step
-    .goto Silithus,38.31,46.42
-    .goto Silithus,38.31,46.42,0
-    .goto Silithus,27.93,30.66,0
-    .goto Silithus,20.47,86.11,0
+    .goto 1451/1,1203.03,-7036.63--c:Silithus,38.31,46.42
+    .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,0--c:Silithus,20.47,86.11
     >>Viaja a una |cRXP_PICK_Piedra de viento inferior|r en uno de los tres campamentos |cRXP_ENEMY_Crepuscular|r . Están marcados en tu mapa
     >>Invoca a los |cRXP_ENEMY_Templarios|r y mátalos. Despójalos para obtener sus |T133438:0|t[|cRXP_LOOT_Blasones abisales|r]
     >>|cRXP_WARN_Tú o alguien de vuestro grupo debe equipar un conjunto de|r |T132658:0|t[|cRXP_FRIENDLY_Cultor Crepuscular|r] |cRXP_WARN_cada vez para invocar a un|r |cRXP_ENEMY_Templario|r
@@ -1390,23 +1390,23 @@ step
     .mob Hoary Templar
     .mob Azure Templar
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Aurel Hojaurea|r
     .turnin 8332 >>Entrega la misión Los Duques del Consejo
     .target Aurel Goldleaf
     .itemcount 20513,3
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Aurel Hojaurea|r
     .turnin 8333 >>Entrega la misión Medallón de estatus
     .target Aurel Goldleaf
     .itemcount 20513,3
 step
     #label DukeofCynders
-    .goto Silithus,37.67,44.81
-    .goto Silithus,37.67,44.81,0
-    .goto Silithus,24.74,32.68,0
-    .goto Silithus,17.24,84.75,0
+    .goto 1451/1,1225.33,-6999.23--c:Silithus,37.67,44.81
+    .goto 1451/1,1225.33,-6999.23,0--c:Silithus,37.67,44.81
+    .goto 1451/1,1675.72,-6717.46,0--c:Silithus,24.74,32.68
+    .goto 1451/1,1936.97,-7927.01,0--c:Silithus,17.24,84.75
     >>Viaja a una |cRXP_PICK_Piedra de viento|r en uno de los tres campamentos |cRXP_ENEMY_Crepuscular|r . Están marcados en tu mapa
     >>Invoca a los |cRXP_ENEMY_Duques|r hasta que aparezca el |cRXP_ENEMY_Duque de las Brasas|r |cRXP_WARN_(25% probabilidad de aparición)|r. Mata al Duque de las Brasas y despójalo para obtener el |cRXP_LOOT_Rescoldo de las brasas|r
     >>|cRXP_WARN_Tú o alguien en tu grupo debe tener un|r |T133281:0|t[|cRXP_LOOT_Medallón de estatus de cultor Crepuscular|r] |cRXP_WARN_y debe equiparse un conjunto|r |T132658:0|t[|cRXP_FRIENDLY_Cultor Crepuscular|r] |cRXP_WARN_cada vez para invocar a un nuevo|r |cRXP_ENEMY_Duque|r
@@ -1429,16 +1429,16 @@ step
     .isOnQuest 8962
 step
     #loop
-    .goto Silithus,55.77,71.71,0
-    .goto Silithus,60.92,82.04,0
-    .goto Silithus,60.43,89.80,0
-    .goto Silithus,56.57,86.74,0
-    .goto Silithus,54.55,82.84,0
-    .goto Silithus,55.77,71.71,70,0
-    .goto Silithus,60.92,82.04,70,0
-    .goto Silithus,60.43,89.80,70,0
-    .goto Silithus,56.57,86.74,70,0
-    .goto Silithus,54.55,82.84,70,0
+    .goto 1451/1,594.84,-7624.10,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,0--c:Silithus,54.55,82.84
+    .goto 1451/1,594.84,-7624.10,70,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,70,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,70,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,70,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,70,0--c:Silithus,54.55,82.84
     >>Mata a los enemigos |cRXP_ENEMY_Colmen'Regal|r (élites). Despójalos para obtener los |cRXP_LOOT_Restos druidas|r
     >>|cRXP_WARN_Esto tiene una probabilidad de caída muy baja y puede llevar bastante tiempo. Se recomienda "farmear" en un grupo de 5 personas|r
     .complete 8962,1 --Druidical Remains (x1)
@@ -1454,19 +1454,19 @@ step
     .isOnQuest 8963
 step
     #loop
-    .goto Winterspring,61.44,68.26,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,63.62,69.30,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,60.19,64.96,60,0
-    .goto Winterspring,64.06,66.80,60,0
-    .goto Winterspring,65.81,69.15,60,0
-    .goto Winterspring,65.10,72.07,60,0
-    .goto Winterspring,61.50,72.64,60,0
-    .goto Winterspring,59.60,69.74,60,0
-    .goto Winterspring,58.20,67.59,60,0
+    .goto 1452/1,-4678.91,5302.36,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4833.69,5253.13,60,0--c:Winterspring,63.62,69.30
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4590.16,5458.56,60,0--c:Winterspring,60.19,64.96
+    .goto 1452/1,-4864.93,5371.47,60,0--c:Winterspring,64.06,66.80
+    .goto 1452/1,-4989.18,5260.23,60,0--c:Winterspring,65.81,69.15
+    .goto 1452/1,-4938.77,5122.02,60,0--c:Winterspring,65.10,72.07
+    .goto 1452/1,-4683.17,5095.04,60,0--c:Winterspring,61.50,72.64
+    .goto 1452/1,-4548.27,5232.31,60,0--c:Winterspring,59.60,69.74
+    .goto 1452/1,-4448.87,5334.07,60,0--c:Winterspring,58.20,67.59
     >>Mata |cRXP_ENEMY_Gigantes Machacahielo|r y |cRXP_ENEMY_Valedores Machacahielo|r (élite). Despójalos para obtener la |cRXP_LOOT_Reliquia de Aldea Brisaestelar|r
     >>|cRXP_WARN_Esto tiene una probabilidad de caída muy baja y puede llevar bastante tiempo. Se recomienda "farmear" en un grupo de 5 personas|r
     .complete 8963,1 --Starbreeze Village Relic (x1)
@@ -1603,7 +1603,7 @@ step
     .isOnQuest 8967
 step
     #completewith next
-    .goto Kalimdor,43.84,67.41,20 >>Entra por la entrada este de La Masacre
+    .goto 1464/1,299.34,-3937.59,20 >>Entra por la entrada este de La Masacre--c:Kalimdor,43.84,67.41
     >>|cRXP_WARN_Asegúrate de tener un grupo listo|r
     .isOnQuest 8967
 step
@@ -1767,16 +1767,16 @@ step
     .isOnQuest 8986
 step
     #loop
-    .goto Silithus,55.77,71.71,0
-    .goto Silithus,60.92,82.04,0
-    .goto Silithus,60.43,89.80,0
-    .goto Silithus,56.57,86.74,0
-    .goto Silithus,54.55,82.84,0
-    .goto Silithus,55.77,71.71,70,0
-    .goto Silithus,60.92,82.04,70,0
-    .goto Silithus,60.43,89.80,70,0
-    .goto Silithus,56.57,86.74,70,0
-    .goto Silithus,54.55,82.84,70,0
+    .goto 1451/1,594.84,-7624.10,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,0--c:Silithus,54.55,82.84
+    .goto 1451/1,594.84,-7624.10,70,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,70,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,70,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,70,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,70,0--c:Silithus,54.55,82.84
     >>Mata a los enemigos |cRXP_ENEMY_Colmen'Regal|r (élites). Despójalos para obtener los |cRXP_LOOT_Restos druidas|r
     >>|cRXP_WARN_Esto tiene una probabilidad de caída muy baja y puede llevar bastante tiempo. Se recomienda "farmear" en un grupo de 5 personas|r
     .complete 8986,1 --Druidical Remains (x1)
@@ -1792,19 +1792,19 @@ step
     .isOnQuest 8985
 step
     #loop
-    .goto Winterspring,61.44,68.26,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,63.62,69.30,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,60.19,64.96,60,0
-    .goto Winterspring,64.06,66.80,60,0
-    .goto Winterspring,65.81,69.15,60,0
-    .goto Winterspring,65.10,72.07,60,0
-    .goto Winterspring,61.50,72.64,60,0
-    .goto Winterspring,59.60,69.74,60,0
-    .goto Winterspring,58.20,67.59,60,0
+    .goto 1452/1,-4678.91,5302.36,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4833.69,5253.13,60,0--c:Winterspring,63.62,69.30
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4590.16,5458.56,60,0--c:Winterspring,60.19,64.96
+    .goto 1452/1,-4864.93,5371.47,60,0--c:Winterspring,64.06,66.80
+    .goto 1452/1,-4989.18,5260.23,60,0--c:Winterspring,65.81,69.15
+    .goto 1452/1,-4938.77,5122.02,60,0--c:Winterspring,65.10,72.07
+    .goto 1452/1,-4683.17,5095.04,60,0--c:Winterspring,61.50,72.64
+    .goto 1452/1,-4548.27,5232.31,60,0--c:Winterspring,59.60,69.74
+    .goto 1452/1,-4448.87,5334.07,60,0--c:Winterspring,58.20,67.59
     >>Mata |cRXP_ENEMY_Gigantes Machacahielo|r y |cRXP_ENEMY_Valedores Machacahielo|r (élite). Despójalos para obtener la |cRXP_LOOT_Reliquia de Aldea Brisaestelar|r
     >>|cRXP_WARN_Esto tiene una probabilidad de caída muy baja y puede llevar bastante tiempo. Se recomienda "farmear" en un grupo de 5 personas|r
     .complete 8985,1 --Starbreeze Village Relic (x1)
@@ -1957,7 +1957,7 @@ step
     .isOnQuest 8990
 step
     #completewith next
-    .goto Kalimdor,43.84,67.41,20 >>Entra por la entrada este de La Masacre
+    .goto 1464/1,299.34,-3937.59,20 >>Entra por la entrada este de La Masacre--c:Kalimdor,43.84,67.41
     >>|cRXP_WARN_Asegúrate de tener un grupo listo|r
     .isOnQuest 8990
 step
@@ -2181,7 +2181,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>Viaja a |cFFfa9602Forjaz|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     .turnin 8997 >>Entrega la misión Regreso al principio
     .accept 8999 >>Acepta la misión Guardar lo mejor para el final << Druid
@@ -2194,7 +2194,7 @@ step << Alliance
     .accept 9006 >>Acepta la misión Guardar lo mejor para el final << Warrior
     .target Deliana
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Deliana|r
     >>Necesitarás la |T133129:0|t[|cRXP_LOOT_Capucha Corazón Salvaje|r] y el |T132741:0|t[|cRXP_LOOT_Jubón Corazón Salvaje|r] para entregar esta misión << Druid
     >>Necesitarás el |T133126:0|t[|cRXP_LOOT_Almete de acechabestias|r] y la |T132625:0|t[|cRXP_LOOT_Guerrera de acechabestias|r] para entregar esta misión <<  Hunter
@@ -2233,7 +2233,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>Viaja a |cFFfa9602Orgrimmar|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     .turnin 8998 >>Entrega la misión Regreso al principio
     .accept 9007 >>Acepta la misión Guardar lo mejor para el final << Druid
@@ -2246,7 +2246,7 @@ step << Horde
     .accept 9014 >>Acepta la misión Guardar lo mejor para el final << Mage
     .target Mokvar
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mokvar|r
     >>Necesitarás la |T133129:0|t[|cRXP_LOOT_Capucha Corazón Salvaje|r] y el |T132741:0|t[|cRXP_LOOT_Jubón Corazón Salvaje|r] para entregar esta misión << Druid
     >>Necesitarás el |T133126:0|t[|cRXP_LOOT_Almete de acechabestias|r] y la |T132625:0|t[|cRXP_LOOT_Guerrera de acechabestias|r] para entregar esta misión <<  Hunter

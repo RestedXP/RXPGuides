@@ -2197,7 +2197,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Grindea a los |cRXP_ENEMY_Fúrbolgs|r en el campamento. |cRXP_WARN_Esta es un área de generación masiva|r lo que significa que el juego forzará reapariciones si suficientes enemigos están muertos. Esto lo convierte en un punto de farmeo |cRXP_WARN_EXTREMADAMENTE eficiente|r para la subida de nivel (xp/hr es comparable a hacer misiones)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Completar este grindeo te permitirá hacer misiones en toda Costa Oscura más tarde sin tener que luchar contra enemigos de nivel superior|r
     >>Ten cuidado pues los |cRXP_ENEMY_Abrecaminos Bosque Negro|r |T132152:0|tUsan [Vapulear] y pueden golpearte hasta 3 veces a la vez
     >>|cRXP_ENEMY_Soplavientos Bosque Negro|r lanzan |T136022:0|t[Racha de viento] , un aturdimiento de rango cuerpo a cuerpo; |cRXP_WARN_aléjate del rango de combate cuerpo a cuerpo cuando lo estén lanzando|r para evitar ser aturdido
@@ -2220,7 +2220,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Grindea a los |cRXP_ENEMY_Fúrbolgs|r en el campamento. |cRXP_WARN_Esta es un área de generación masiva|r lo que significa que el juego forzará reapariciones si suficientes enemigos están muertos. Esto lo convierte en un punto de farmeo |cRXP_WARN_EXTREMADAMENTE eficiente|r para la subida de nivel (xp/hr es comparable a hacer misiones)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Completar este grindeo te permitirá hacer misiones en toda Costa Oscura más tarde sin tener que luchar contra enemigos de nivel superior|r
     >>Ten cuidado pues los |cRXP_ENEMY_Abrecaminos Bosque Negro|r |T132152:0|tUsan [Vapulear] y pueden golpearte hasta 3 veces a la vez
     >>|cRXP_ENEMY_Soplavientos Bosque Negro|r lanzan |T136022:0|t[Racha de viento] , un aturdimiento de rango cuerpo a cuerpo; |cRXP_WARN_aléjate del rango de combate cuerpo a cuerpo cuando lo estén lanzando|r para evitar ser aturdido
@@ -2243,7 +2243,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Grindea a los |cRXP_ENEMY_Fúrbolgs|r en el campamento. |cRXP_WARN_Esta es un área de generación masiva|r lo que significa que el juego forzará reapariciones si suficientes enemigos están muertos. Esto lo convierte en un punto de farmeo |cRXP_WARN_EXTREMADAMENTE eficiente|r para la subida de nivel (xp/hr es comparable a hacer misiones)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Completar este grindeo te permitirá hacer misiones en toda Costa Oscura más tarde sin tener que luchar contra enemigos de nivel superior|r
     >>Ten cuidado pues los |cRXP_ENEMY_Abrecaminos Bosque Negro|r |T132152:0|tUsan [Vapulear] y pueden golpearte hasta 3 veces a la vez
     >>|cRXP_ENEMY_Soplavientos Bosque Negro|r lanzan |T136022:0|t[Racha de viento] , un aturdimiento de rango cuerpo a cuerpo; |cRXP_WARN_aléjate del rango de combate cuerpo a cuerpo cuando lo estén lanzando|r para evitar ser aturdido
@@ -2266,7 +2266,7 @@ step
     .goto 1439,39.191,56.382,50,0
     .goto 1439,39.957,55.300,50,0
     .goto 1439,39.332,54.079,50,0
-    >>Grindea a los |cRXP_ENEMY_Fúrbolgs|r en el campamento. |cRXP_WARN_Esta es un área de generación masiva|r lo que significa que el juego forzará reapariciones si suficientes enemigos están muertos. Esto lo convierte en un punto de farmeo |cRXP_WARN_EXTREMADAMENTE eficiente|r para la subida de nivel (xp/hr es comparable a hacer misiones)
+    >>Grind |cRXP_ENEMY_Furbolgs|r in the camp. |cRXP_WARN_This is a hyperspawn area|r meaning that the game will force respawns if enough mobs are dead. This makes it an |cRXP_WARN_EXTREMELY efficient grinding spot|r for the level (xp/hr is comparable to questing)
     >>|cRXP_WARN_Completar este grindeo te permitirá hacer misiones en toda Costa Oscura más tarde sin tener que luchar contra enemigos de nivel superior|r
     >>Ten cuidado pues los |cRXP_ENEMY_Abrecaminos Bosque Negro|r |T132152:0|tUsan [Vapulear] y pueden golpearte hasta 3 veces a la vez
     >>|cRXP_ENEMY_Soplavientos Bosque Negro|r lanzan |T136022:0|t[Racha de viento] , un aturdimiento de rango cuerpo a cuerpo; |cRXP_WARN_aléjate del rango de combate cuerpo a cuerpo cuando lo estén lanzando|r para evitar ser aturdido
@@ -10243,7 +10243,7 @@ step
     .goto 1439,42.004,81.688
     >>Escolta a |cRXP_FRIENDLY_Volcor|r
     >>Después de cruzar la 3ª antorcha después de salir de la cueva, un |cRXP_ENEMY_Fúrbolg|r aparecerá desde ambos lados y atacará a |cRXP_FRIENDLY_Volcor|r
-    >>A mitad de camino a la carretera, unos |cRXP_ENEMY_Fúrbolgs|r aparecerán desde ambos lados y atacarán a |cRXP_FRIENDLY_Volcor|r
+    >>Halfway to the road, a |cRXP_ENEMY_Furbolgs|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
     .complete 994,1 --Help Volcor to the road (1)
     .isQuestTurnedIn 993
 step

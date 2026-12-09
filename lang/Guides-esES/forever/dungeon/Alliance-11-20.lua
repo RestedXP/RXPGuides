@@ -14,7 +14,7 @@ RXPGuides.RegisterGuide([[
 step
     #include RestedXP Guía Forever (A)\14-16 Costa Oscura@WashedA-DarkshoreEndNE
 step
-    #include RestedXP Guía Forever (A)\15-16 Loch Modan@SWBoat-IFExit
+    #include RestedXP Forever Guide (A)\15-16 Loch Modan@SWBoat-IFExit
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Tabernero Brebefuego|r
     .goto 1455/0,-856.69,-4841.490
@@ -103,7 +103,7 @@ step
     .turnin 96390 >> Entrega la misión Párteles el coco
     .target Earthseer Farsen
 step
-    #include RestedXP Guía Forever (A)\14-16 Loch Modan@LochEnter-LochEnd
+    #include RestedXP Forever Guide (A)\15-16 Loch Modan@LochEnter-LochEnd
 step << NightElf Druid
     #completewith next
 	.cast 18960 >> Lanza Teletransporte a: Claro de la Luna
@@ -182,7 +182,7 @@ step << NightElf Hunter
     .target Regnus Thundergranite
 step << NightElf Priest
     .goto 1455/0,-897.200,-4607.200
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Sumo sacerdote Rohan|r  
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Sumo sacerdote Rohan|r
     .trainer >> Aprende tus hechizos de clase
     .target High Priest Rohan
 step << NightElf Rogue
@@ -660,7 +660,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #version 1
 << Alliance !NightElf
-#name 13-15 Páramos de Poniente 
+#name 13-15 Páramos de Poniente
 #displayname 14-15 Páramos de Poniente << Gnome/Dwarf !Hunter
 #group RestedXP Forever Guía de Mazmorras (A)
 #subgroup Guía de mazmorras 1-20
@@ -709,7 +709,7 @@ step << Human
 step << !Skyborne
     .goto 1453/0,484.200,-8832.500
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Dungar Tragolargo|r
-    .fly Westfall >> Vuela a Páramos de Poniente << !NightElf !Dwarf/!Hunter
+    .fly Westfall >> Vuela a Páramos de Poniente << !NightElf !(Dwarf Hunter)
     .fp Stormwind >> Consigue la Ruta de Vuelo de Ventormenta << NightElf/Dwarf Hunter
     .target Dungar Longdrink
 step
@@ -763,6 +763,14 @@ step
     .target Gryan Stoutmantle
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gryan Mantorrecio|r
     .accept 12 >> Acepta la misión La Milicia Popular
+    .turnin -98021 >>Entrega la misión Journey to Centinela Hill << Skyborne
+step
+    #optional
+    .goto 1436/0,1045.12,-10508.80
+    .target Gryan Stoutmantle
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gryan Mantorrecio|r
+    .accept 65 >> La hermandad de los Defias
+    .xp <14,1
 step << skip
     .goto 1436/0,1041.97,-10511.13
     .target Captain Danuvin
@@ -1348,7 +1356,7 @@ step
     .target Auctioneer Jaxon
 step
     .goto 1453/0,1193.100,-8328.900
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Manifest Clerk Philmor::268511|r 
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Manifest Clerk Philmor::268511|r
     .target Manifest Clerk Philmor::268511
     .accept 97220 >>Acepta la misión Favor de Philmor
 step
@@ -2518,7 +2526,7 @@ step << !NightElf
 step << !NightElf
     #label QuarryStart
     .goto 1426/0,-1394.24,-5797.83
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Videnterra Farsen|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Earthseer Farsen|r
     .accept 96392 >> Acepta la misión La vigilancia de Farsen
     .target Earthseer Farsen
 step << !NightElf
@@ -2532,7 +2540,7 @@ step << !NightElf
     .aura -1293681 >> |cRXP_WARN_Presiona ESC para cancelar la Vista lejana|r
 step << skip
     .goto 1426/0,-1394.24,-5797.83
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Earthseer Farsen|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Videnterra Farsen|r
     >>|cRXP_WARN_Puedes cancelar la Vista lejana cuando se completa el objetivo|r
     .complete 96392,1 -- Use Farsen's Farsight
     .skipgossip
@@ -2825,7 +2833,7 @@ step
     #completewith next
     .goto 1424/0,-136.700,-535.800,125 >> |cRXP_WARN_NOTA: Podrías encontrar |cRXP_ENEMY_Leones|r y |cRXP_ENEMY_Osos|r de nivel superior de camino a Campos de Trabalomas|r
     >>|cRXP_WARN_Ten cuidado con jugadores de la Horda si estás en un servidor PvP|r
-    .zoneskip 1424,1 
+    .zoneskip 1424,1
 step
     #label EnterRoL
     .enabledungeon ROL
@@ -2843,7 +2851,7 @@ step
     .goto 1458/0,170.700,1804.700,20 >>Viaja a las Ruinas de Lordaeron en Entrañas. Entra en la mazmorra
     >>|cRXP_WARN_Ten cuidado con los |cRXP_ENEMY_Felinos|r, |cRXP_ENEMY_Osos|r, |cRXP_ENEMY_Arañas|r o |cRXP_ENEMY_Múrlocs|r de mayor nivel mientras vas hacia allí|r
     >>|cRXP_WARN_En cuanto entres a Entrañas se te activará automáticamente el JcJ (PVP), pudiendo ser atacado por la|r |cRXP_ENEMY_Horda|r
-    .link https://www.youtube.com/watch?v=jxmG6_JPFMc >> |cRXP_WARN_Haz clic aquí para ver una videoguía sobre cómo entrar a la mazmorra de las Ruinas de Lordaeron|r
+    .link https://www.youtube.com/watch?v=jxmG6_JPFMc >> |cRXP_WARN_Haz clic aquí para ver una guía en video sobre cómo entrar en la mazmorra Ruins of Lordaeron|r
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Capitán Truman|r
     .accept 95250 >> Acepta la misión Criaturas abominables
@@ -2857,7 +2865,7 @@ step
 step
     >>Despoja todos los enemigos para obtener la |T133328:0|t[|cRXP_LOOT_Insignia ensangrentada|r]
     .use 268535 >> |cRXP_WARN_Usa la|r |T133328:0|t[|cRXP_LOOT_Insignia ensangrentada|r] |cRXP_WARN_para iniciar la misión|r
-    .collect 268535,1,95195,1 -- Bloodied Insignia (1)  
+    .collect 268535,1,95195,1 -- Bloodied Insignia (1)
     .accept 95195 >> Acepta la misión Insignia ensangrentada
 step
     #sticky
@@ -2900,7 +2908,7 @@ step
     .hs >> Usa tu Piedra de hogar para ir a Forjaz << NightElf
     .zoneskip Ironforge
     .zoneskip Stormwind City
-step 
+step
     #optional
     .goto 1455/0,-1319.2893,-4839.7968,10,0
     .zone Stormwind City >> Toma el tranvía a Ventormenta
@@ -3139,7 +3147,7 @@ step
     .home >> Establece tu Piedra de hogar en la ciudad de Ventormenta
     .target Innkeeper Allison
     .bindlocation 16509
-step << !NightElf !Dwarf/!Hunter
+step << !NightElf !(Dwarf Hunter)
     #completewith TDB1
     .goto 1453/0,484.200,-8832.500
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Dungar Tragolargo|r
@@ -3160,7 +3168,7 @@ step << !Skyborne
     .goto 1453/0,484.200,-8832.500,-1
     .goto 1436/0,1037.42,-10628.27,-1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Dungar Tragolargo|r o |cRXP_FRIENDLY_Thor|r
-    .fly Redridge >> Vuela a Montañas Crestagrana << !NightElf !Dwarf/!Hunter
+    .fly Redridge >> Vuela a Montañas Crestagrana << !NightElf !(Dwarf Hunter)
     .fp Westfall >> Consigue la ruta de vuelo de Páramos de Poniente << NightElf/Dwarf Hunter
     .target Dungar Longdrink
     .target Thor
@@ -4091,7 +4099,7 @@ step
     #optional
     .isOnQuest 4763
     .goto 1439/1,467.08,6409.38
-    >>|cRXP_WARN_Usa el|r |T133748:0|t[Cuenco de purificación vacío] |cRXP_WARN_en el pozo lunar de Auberdine|r
+    >>|cRXP_WARN_Usa el|r |T133748:0|t[Cuenco de purificación vacío] |cRXP_WARN_en la Poza de la Luna de Auberdine|r
     .collect 12347,1,4763,1 --Filled Cleansing Bowl (1)
     .use 12346
     .maxlevel 21
@@ -4133,7 +4141,7 @@ step
 step
     .isOnQuest 4763
     .goto 1439/1,467.08,6409.38
-    >>|cRXP_WARN_Usa el|r |T133748:0|t[Cuenco de purificación vacío] |cRXP_WARN_en el pozo lunar de Auberdine|r
+    >>|cRXP_WARN_Usa el|r |T133748:0|t[Cuenco de purificación vacío] |cRXP_WARN_en la Poza de la Luna de Auberdine|r
     .collect 12347,1,4763,1 --Filled Cleansing Bowl (1)
     .use 12346
     .maxlevel 21
@@ -4639,18 +4647,18 @@ step -- only want to do this if turned in 950 and already next to onu
     >>|cRXP_WARN_Esta misión tiene tiempo límite, tienes que escoltarlo hasta su bolsa en menos de 20 minutos|r
     .accept 5321 >> Acepta la misión El despertar
     .target Kerlonian Evershade
-step
-    .isOnQuest 5321
-    .goto 1439/1,34.78,5001.570
-    >>Abre el |cRXP_PICK_Cofre de Kerlonian|r. Despójalo para obtener el |T134229:0|t[|cRXP_LOOT_Cuerno de Despertar|r]
-    .complete 5321,1 -- Horn of Awakening (1)
+--step
+--    .isOnQuest 5321
+--    .goto 1439/1,34.78,5001.570
+--    >>Open |cRXP_PICK_Kerlonian's Chest|r. Loot it for the |T134229:0|t[|cRXP_LOOT_Horn of Awakening|r]
+--    .complete 5321,1 -- Horn of Awakening (1)
 step
     #label Kerlonian
     .goto 1439/1,206.400,4402.500
     >>|cRXP_WARN_Escolta a |cRXP_FRIENDLY_Kerlonian|r a su bolsa |cRXP_WARN_en Costa Oscura|r|r
     .use 13536 >> |cRXP_WARN_Usa el |T134229:0|t[|cRXP_LOOT_Cuerno de Despertar|r] siempre que |cRXP_FRIENDLY_Kerlonian|r se adormezca|r
     >>|cRXP_WARN_Evita correr por la carretera principal lo más posible. Los enemigos aparecerán sólo si estás en el camino|r
-    .complete 5321,2
+    .complete 5321,1
     .isOnQuest 5321
 step
     #optional
@@ -4737,13 +4745,13 @@ step
 	.target Delgren the Purifier
     .goto 1440/1,189.71,3185.77
     .turnin 970 >> Entrega la misión La Torre de Althalaxx
-    .accept 973 >> Acepta la misión La Torre de Althalaxx
-step
-    .isQuestTurnedIn 970
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Delgren el Purificador|r
-	.target Delgren the Purifier
-    .goto 1440/1,189.71,3185.77
-    .accept 973 >> Acepta la misión La Torre de Althalaxx
+--    .accept 973 >> Accept The Tower of Althalaxx
+--step
+--    .isQuestTurnedIn 970
+--	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Delgren the Purifier|r
+--	.target Delgren the Purifier
+--    .goto 1440/1,189.71,3185.77
+--    .accept 973 >> Accept The Tower of Althalaxx
 step
     #optional
     .goto 1440/1,-138.99,3806.92

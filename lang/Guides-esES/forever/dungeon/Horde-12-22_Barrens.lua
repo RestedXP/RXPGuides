@@ -573,6 +573,7 @@ step
     #completewith RatchetEnter
     .goto 1413/1,-3851.27,-526.53,100,0
     >>Mata |cRXP_ENEMY_Galopadores zhebra|r. Despójalos para obtener sus |cRXP_LOOT_Pezuñas|r
+    >>|cRXP_WARN_Asegúrate de matar a los |cRXP_ENEMY_Zhevra's|r de nivel bajo cerca del río|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
     .isOnQuest 872
@@ -847,7 +848,7 @@ step
     .turnin 1492 >>Entrega la misión Maestro de muelles Vertipeluca
     .turnin 890 >>Entrega la misión El envío perdido
     .accept 892 >>Acepta la misión El envío perdido
-    --.accept 896 >>Accept Miner's Fortune
+    .accept 896 >>Acepta la misión La fortuna de un minero << Tauren/Hunter/Orc Shaman/Troll Shaman
     .target Wharfmaster Dizzywig
 step
     .goto 1413/1,-3728.66,-835.29
@@ -1049,6 +1050,14 @@ step << Tauren
     .turnin 6362 >>Entrega la misión Un viaje a Cima del Trueno
     .accept 6363 >>Acepta la misión Tal, maestro de jinetes del viento
     .target Ahanu
+    .isOnQuest 6362
+step << Tauren
+    #optional
+    .goto 1456/1,40.72,-1238.97--c:Thunder Bluff,45.6,55.9
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ahanu|r
+    .accept 6363 >>Acepta la misión Tal, maestro de jinetes del viento
+    .target Ahanu
+    .isQuestTurnedIn 6362
 step << Tauren Shaman
     .goto 1456/1,269.92,-980.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Tigor|r
@@ -1099,6 +1108,7 @@ step << Tauren
     .turnin 6363 >>Entrega la misión Tal, maestro de jinetes del viento
     .accept 6364 >>Acepta la misión Regresa con Jahan
     .target Tal
+    .isQuestTurnedIn 6362
 step << Tauren
     #label FlyXroads2
     #completewith HidesTurnIn
@@ -2140,6 +2150,9 @@ step
     .mob Searing Blade Warlock
     .isOnQuest 5725
 step
+    #completewith OrgTurnins
+    .zone Orgrimmar >>Sal de Sima Ígnea
+step
     .goto 1454/1,-4376.29,1802.43--c:Orgrimmar,49.6,50.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Neeru Hojafuego|r
     .turnin 5761 >>Entrega la misión Matar a la bestia
@@ -2166,6 +2179,7 @@ step
     .target Neeru Fireblade
     .isQuestTurnedIn 5728
 step
+    #label OrgTurnins
     .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Thrall|r
     .turnin 5730 >> Entrega la misión Enemigos ocultos
@@ -2185,9 +2199,11 @@ RXPGuides.RegisterGuide([[
 #next 18-21 Los Baldíos
 
 step
+    #optional
     #sticky
     #completewith EnterRoL
     .subzone 16611 >> Ahora deberías estar buscando grupo para Ruinas de Lordaeron
+    .isQuestAvailable 447
 step
     #completewith next
     .zone Durotar >> Sal de Orgrimmar
@@ -2311,13 +2327,14 @@ step
     .target Theodore Griffs::11835
     .isQuestTurnedIn 451
 step
-    .goto 1458/0,415.400,1389.900,50,0
-    .goto 1458/0,373.500,1362.200,50,0
-    .goto 1458/0,341.400,1434.800,50,0
-    .goto 1458/0,369.400,1467.800,50,0
-    .goto 1458/0,427.900,1413.700,50,0
-    .goto 1458/0,438.100,1352.900,50,0
-    .goto 1458/0,396.100,1308.800,50,0
+    #completewith UCPickups
+    .goto 1458/0,374.41,1464.82,10,0
+    .goto 1458/0,429.48,1409.26,10,0
+    .goto 1458/0,438.40,1376.62,10,0
+    .goto 1458/0,429.39,1340.83,10,0
+    .goto 1458/0,402.81,1315.17,10,0
+    .goto 1458/0,365.30,1304.410,10 >>Entra en el Barrio Real
+step
     .goto 1458/0,316.000,1304.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Morbin Flageluz::266484|r
     .accept 92421 >>Acepta la misión Justicia de la Luz
@@ -2441,6 +2458,12 @@ step
     .mob Vile Fin Lakestalker
     .mob Vile Fin Oracle
     .isQuestTurnedIn 447
+step
+    #optional
+    #sticky
+    #completewith EnterRoL
+    .subzone 16611 >> Ahora deberías estar buscando un grupo para Ruins of Lordaeron
+    .isQuestComplete 451
 step
     #completewith EnterRoL
     .zone Undercity >>Viaja a Entrañas
@@ -2653,7 +2676,7 @@ step
 step
     .isOnQuest 97291
     .goto 1458/0,404.800,1434.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Maestro boticario Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Maestro boticario Faranell::2055|r
     .turnin 97291 >>Entrega la misión Tormento eterno
     .accept 97292 >>Acepta la misión Tormento eterno
     .target Master Apothecary Faranell::2055
@@ -2674,7 +2697,7 @@ step
 step
     .isQuestComplete 97292
     .goto 1458/0,404.800,1434.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Maestro boticario Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Maestro boticario Faranell::2055|r
     .turnin 97292 >>Entrega la misión Tormento eterno
     .target Master Apothecary Faranell::2055
 step
@@ -2938,7 +2961,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Petardol|r
     .turnin 902 >>Entrega la misión El churumbele
     .target Sputtervalve
-step << skip
+step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3796.55,-985.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con  |cRXP_FRIENDLY_Vertipeluca|r
     .turnin 896 >> Entrega la misión La fortuna de un minero
@@ -3854,7 +3877,7 @@ step << Warlock
 step
     .goto 1413/1,-2589.67,-424.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Helbrim|r
-    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_Inicia una misión cronometrada de 45 minutos|r
+    >>|cRXP_FRIENDLY_Helbrim|r |cRXP_WARN_comienza una misión cronometrada de 45 minutos|r
     .accept 853 >> Acepta la misión Boticaria Zamah
     .target Apothecary Helbrim
     .isQuestTurnedIn 848
@@ -4101,7 +4124,6 @@ step
     .target Innkeeper Pala
     .bindlocation 1638
     .isQuestAvailable 6442
-    .dungeon !WC
 step << Hunter
     #completewith HunterTraining2
     .goto 1456/1,-123.26,-1394.49,60 >> Viaja al Alto de los Cazadores
@@ -4391,7 +4413,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Turak|r
-    .turnin 98362 >>Entrega la misión Trueno Engaño
+    .turnin 98362 >>Entrega la misión Hacia Cima del Trueno
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05
@@ -4473,7 +4495,7 @@ step << Hunter
     .collect 2515,1600,493,1 << Hunter --Sharp Arrow (1600)
     .target Kuna Tronacuerno
 step
-    #completewith next
+    #completewith Leaders
     .goto 1456/1,26.1,-1196.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Tal|r
     .fly Crossroads >>Vuela a El Cruce
@@ -4844,6 +4866,27 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mebok|r
     .accept 1221 >> Acepta la misión Los tubérculos hojazul
     .target Mebok Mizzyrix
+step
+    #label RatchetPickups
+    >>Despoja |cRXP_LOOT_Varas de mando de husmeador|r, |cRXP_LOOT_Manual de propietario de husmeador|r y |cRXP_LOOT_Cajón con agujeros|r junto a |cRXP_FRIENDLY_Mebok|r
+    .collect 6684,1,1221,1 -- Snufflenose Command Stick
+    .goto 1413/1,-3694.20,-928.32--c:The Barrens,62.340,37.607
+    .collect 5897,1,1221,1 -- Snufflenose Owner's Manual
+    .goto 1413/1,-3693.39,-929.40
+    .collect 5880,1,1221,1 -- Crate With Holes
+    .goto 1413/1,-3692.48,-929.200
+    .isOnQuest 1221
+step
+    .goto The Barrens,62.639,37.421,-1
+    .goto The Barrens,62.680,37.395,-1
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Fuzruckle|r o |cRXP_FRIENDLY_Zikkel|r
+    .bankdeposit 6684,5897,5880 >> Deposita los siguientes objetos en tu banco:
+    >>|T135474:0|t[Orden de husmeador Palo]
+    >>|T133735:0|t[Snufflenose Owner's Manual]
+    >>|T132765:0|t[Cajón With Holes]
+    .target Fuzruckle
+    .target Zikkel
+    .isOnQuest 1221
 step
     .goto 1413/1,-3770.20,-928.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Pelardo|r
