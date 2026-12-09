@@ -10,8 +10,6 @@ local batchingWindow = 0.006
 local bindConfirmation = string.gsub(CONFIRM_BINDER,"%%s",".-")
 local IsCurrentSpell = C_Spell and C_Spell.IsCurrentSpell or _G.IsCurrentSpell
 local GetSpellInfo = C_Spell and C_Spell.GetSpellInfo and addon.GetSpellInfo or _G.GetSpellInfo
-local GetItemInfoInstant = C_Item and C_Item.GetItemInfoInstant or _G.GetItemInfoInstant
-local GetContainerItemID = C_Container and C_Container.GetContainerItemID or _G.GetContainerItemID
 
 local ConfirmBinder
 if C_PlayerInteractionManager and C_PlayerInteractionManager.ConfirmationInteraction and Enum and Enum.PlayerInteractionType and Enum.PlayerInteractionType.Binder then
@@ -104,26 +102,26 @@ HSframe:RegisterEvent("UNIT_SPELLCAST_INTERRUPTED")
 -- Using HS from bags
 if _G.C_Container and _G.C_Container.UseContainerItem then -- DF+
     hooksecurefunc(C_Container, "UseContainerItem", function(bag, slot)
-        local id = GetContainerItemID(bag, slot)
+        local id = addon.GetContainerItemID(bag, slot)
         if id and itemIDs[id] then StartHSTimer() end
     end)
 else
     hooksecurefunc("UseContainerItem", function(bag, slot)
-        local id = GetContainerItemID(bag, slot)
+        local id = addon.GetContainerItemID(bag, slot)
         if id and itemIDs[id] then StartHSTimer() end
     end)
 end
 
 -- Using HS from the active item frame
 if C_Item and C_Item.UseItemByName then -- DF+
-    hooksecurefunc(C_Item, "UseItemByName", function(itemInfo)
-        local id = GetItemInfoInstant(itemInfo) or 0
-        if itemIDs[id] then StartHSTimer() end
+    hooksecurefunc(C_Item, "UseItemByName", function(item)
+        local id = addon.GetItemID(item)
+        if id and itemIDs[id] then StartHSTimer() end
     end)
 else
-    hooksecurefunc("UseItemByName", function(itemInfo)
-        local id = GetItemInfoInstant(itemInfo) or 0
-        if itemIDs[id] then StartHSTimer() end
+    hooksecurefunc("UseItemByName", function(item)
+        local id = addon.GetItemID(item)
+        if id and itemIDs[id] then StartHSTimer() end
     end)
 end
 

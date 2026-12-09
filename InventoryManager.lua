@@ -1,20 +1,317 @@
 local addonName, addon = ...
 local L = addon.locale.Get
 
-local GetItemInfo = C_Item and C_Item.GetItemInfo or _G.GetItemInfo
-local GetItemCount = C_Item and C_Item.GetItemCount or _G.GetItemCount
-local GetInventoryItemID = _G.GetInventoryItemID
-local GetCoinTextureString = C_CurrencyInfo and C_CurrencyInfo.GetCoinTextureString or _G.GetCoinTextureString
-local GetContainerNumFreeSlots = C_Container and C_Container.GetContainerNumFreeSlots or _G.GetContainerNumFreeSlots
-local GetContainerNumSlots = C_Container and C_Container.GetContainerNumSlots or _G.GetContainerNumSlots
-local GetContainerItemID = C_Container and C_Container.GetContainerItemID or _G.GetContainerItemID
-local PickupContainerItem = C_Container and C_Container.PickupContainerItem or _G.PickupContainerItem
-local UseContainerItem = C_Container and C_Container.UseContainerItem or _G.UseContainerItem
-local GetContainerItemInfo = C_Container and C_Container.GetContainerItemInfo or _G.GetContainerItemInfo
-local ReturnsContainerItemTable = C_Container and C_Container.GetContainerItemInfo ~= nil
-local IsEventValid = C_EventUtils and C_EventUtils.IsEventValid
+local CanUseBank = C_Bank and C_Bank.CanUseBank
 local ContainerFrame_Update = _G.ContainerFrame_Update
 local ContainerFrame_UpdateAll = _G.ContainerFrame_UpdateAll
+local GetCoinTextureString = C_CurrencyInfo and C_CurrencyInfo.GetCoinTextureString or _G.GetCoinTextureString
+local GetContainerItemCooldown = C_Container and C_Container.GetContainerItemCooldown or _G.GetContainerItemCooldown
+local GetContainerItemID = C_Container and C_Container.GetContainerItemID or _G.GetContainerItemID
+local GetContainerItemInfo = C_Container and C_Container.GetContainerItemInfo or _G.GetContainerItemInfo
+local GetContainerNumFreeSlots = C_Container and C_Container.GetContainerNumFreeSlots or _G.GetContainerNumFreeSlots
+local GetContainerNumSlots = C_Container and C_Container.GetContainerNumSlots or _G.GetContainerNumSlots
+local GetInventoryItemCooldown = _G.GetInventoryItemCooldown
+local GetInventoryItemID = _G.GetInventoryItemID
+local GetInventoryItemLink = _G.GetInventoryItemLink
+local GetInventoryItemQuality = _G.GetInventoryItemQuality
+local GetItemCooldown = C_Container and C_Container.GetItemCooldown or _G.GetItemCooldown
+local GetItemCount = C_Item and C_Item.GetItemCount or _G.GetItemCount
+local GetItemInfo = C_Item and C_Item.GetItemInfo or _G.GetItemInfo
+local GetItemInfoInstant = C_Item and C_Item.GetItemInfoInstant or _G.GetItemInfoInstant
+local GetItemLinkByGUID = C_Item and C_Item.GetItemLinkByGUID
+local GetItemQualityByID = C_Item and C_Item.GetItemQualityByID
+local GetItemQualityColor = C_Item and C_Item.GetItemQualityColor or _G.GetItemQualityColor
+local GetItemSpell = C_Item and C_Item.GetItemSpell or _G.GetItemSpell
+local GetItemStats = C_Item and C_Item.GetItemStats or _G.GetItemStats
+local IsEquippedItem = C_Item and C_Item.IsEquippedItem or _G.IsEquippedItem
+local IsEventValid = C_EventUtils and C_EventUtils.IsEventValid
+local PickupContainerItem = C_Container and C_Container.PickupContainerItem or _G.PickupContainerItem
+local ReturnsContainerItemTable = C_Container and C_Container.GetContainerItemInfo ~= nil
+local UseContainerItem = C_Container and C_Container.UseContainerItem or _G.UseContainerItem
+
+local BANK_CONTAINER = _G.BANK_CONTAINER
+if not BANK_CONTAINER and Enum and Enum.BagIndex then
+    BANK_CONTAINER = Enum.BagIndex.Bank or Enum.BagIndex.CharacterBankTab_1
+elseif not BANK_CONTAINER and addon.gameVersion < 60000 then
+    BANK_CONTAINER = -1
+end
+
+local itemCache = {}
+
+function addon.GetItemData(item)
+    if not item then return end
+
+    local itemData = itemCache[item]
+    if not itemData then
+        local name, itemLink, quality, itemLevel, itemMinLevel, itemType, _, maxStack, itemEquipLoc, itemIcon,
+            sellPrice, itemClassID, itemSubTypeID, _, _, setID = GetItemInfo(item)
+        if not name then return end
+
+        itemData = {
+            name = name,
+            itemLink = itemLink,
+            quality = quality,
+            itemLevel = itemLevel,
+            itemMinLevel = itemMinLevel,
+            itemType = itemType,
+            maxStack = maxStack,
+            itemEquipLoc = itemEquipLoc,
+            itemIcon = itemIcon,
+            sellPrice = sellPrice,
+            itemClassID = itemClassID,
+            itemSubTypeID = itemSubTypeID,
+            setID = setID
+        }
+
+        itemCache[item] = itemData
+
+        if itemLink then itemCache[itemLink] = itemData end
+    end
+
+    local result = {}
+    for key, value in pairs(itemData) do result[key] = value end
+
+    return result
+end
+
+function addon.LookupItemName(item)
+    if not item then return end
+
+    local itemData = itemCache[item] or addon.GetItemData(item)
+
+    return itemData and itemData.name
+end
+
+function addon.GetItemID(item)
+    if not item then return end
+
+    local itemData = itemCache[item]
+    if itemData and itemData.itemID then return itemData.itemID end
+
+    local itemID = GetItemInfoInstant(item)
+    if itemData then itemData.itemID = itemID end
+
+    return itemID
+end
+
+function addon.GetItemEquipInfo(item)
+    if not item then return end
+
+    local itemData = itemCache[item]
+    if itemData and (itemData.itemEquipLoc or itemData.itemClassID or itemData.itemSubTypeID) then
+        return itemData.itemEquipLoc, itemData.itemClassID, itemData.itemSubTypeID
+    end
+
+    local _, _, _, itemEquipLoc, _, itemClassID, itemSubTypeID = GetItemInfoInstant(item)
+    return itemEquipLoc, itemClassID, itemSubTypeID
+end
+
+function addon.GetItemCount(item, ...)
+    return GetItemCount(item, ...)
+end
+
+function addon.GetItemStats(item)
+    if GetItemStats then return GetItemStats(item) end
+end
+
+function addon.GetItemSpellID(item)
+    local _, spellID = GetItemSpell(item)
+
+    return spellID
+end
+
+function addon.IsEquippedItem(item)
+    return IsEquippedItem(item)
+end
+
+function addon.GetItemLinkByGUID(guid)
+    if GetItemLinkByGUID then return GetItemLinkByGUID(guid) end
+end
+
+function addon.GetItemQuality(item)
+    if not item then return end
+
+    local itemData = itemCache[item]
+    if itemData and itemData.quality ~= nil then return itemData.quality end
+
+    if GetItemQualityByID then
+        local quality = GetItemQualityByID(item)
+        if itemData then itemData.quality = quality end
+
+        return quality
+    end
+
+    itemData = addon.GetItemData(item)
+    return itemData and itemData.quality
+end
+
+function addon.GetItemQualityColor(quality)
+    return GetItemQualityColor(quality)
+end
+
+function addon.GetItemCooldown(itemID)
+    if GetItemCooldown then return GetItemCooldown(itemID) end
+    if not addon.LookupItemName(itemID) then return end
+
+    local startTime, duration, isEnabled
+    for bag = _G.KEYRING_CONTAINER or _G.BACKPACK_CONTAINER, _G.NUM_BAG_FRAMES do
+        for slot = 1, GetContainerNumSlots(bag) or 0 do
+            if GetContainerItemID(bag, slot) == itemID then
+                startTime, duration, isEnabled = GetContainerItemCooldown(bag, slot)
+
+                if startTime and startTime > 0 then return startTime, duration, isEnabled end
+            end
+        end
+    end
+end
+
+function addon.GetEquippedItemID(slot)
+    return GetInventoryItemID("player", slot)
+end
+
+function addon.GetEquippedItemLink(slot)
+    return GetInventoryItemLink("player", slot)
+end
+
+function addon.GetEquippedItemData(slot)
+    return addon.GetItemData(addon.GetEquippedItemLink(slot))
+end
+
+function addon.GetEquippedItemQuality(slot)
+    local quality = GetInventoryItemQuality and GetInventoryItemQuality("player", slot)
+    if quality then return quality end
+
+    local itemID = addon.GetEquippedItemID(slot)
+    if not itemID then return end
+
+    return addon.GetItemQuality(itemID)
+end
+
+function addon.GetEquippedItemCooldown(slot)
+    return GetInventoryItemCooldown("player", slot)
+end
+
+function addon.HasEquippedItem(itemID)
+    if not itemID then return false end
+
+    for slot = 1, _G.INVSLOT_LAST_EQUIPPED do
+        if GetInventoryItemID("player", slot) == itemID then return true end
+    end
+
+    return false
+end
+
+function addon.GetContainerItemID(bag, slot)
+    return GetContainerItemID(bag, slot)
+end
+
+function addon.ForEachContainerItem(bag, func)
+    local id
+    for slot = 1, GetContainerNumSlots(bag) or 0 do
+        id = GetContainerItemID(bag, slot)
+
+        if id then func(id, bag, slot) end
+    end
+end
+
+function addon.ForEachInventoryItem(func, includeKeyring)
+    local id
+    for i = 1, _G.INVSLOT_LAST_EQUIPPED do
+        id = GetInventoryItemID("player", i)
+
+        if id then func(id, i) end
+    end
+
+    local function handleBagItem(itemID, bag, slot)
+        func(itemID, nil, bag, slot)
+    end
+
+    local firstBag = includeKeyring and _G.KEYRING_CONTAINER or _G.BACKPACK_CONTAINER
+
+    for bag = firstBag, _G.NUM_BAG_FRAMES do
+        addon.ForEachContainerItem(bag, handleBagItem)
+    end
+end
+
+function addon.PickupContainerItem(bag, slot)
+    return PickupContainerItem(bag, slot)
+end
+
+function addon.IsContainerItemLocked(bag, slot)
+    if ReturnsContainerItemTable then
+        local itemInfo = GetContainerItemInfo(bag, slot)
+        return itemInfo and itemInfo.isLocked
+    end
+
+    local _, _, locked = GetContainerItemInfo(bag, slot)
+
+    return locked
+end
+
+function addon.IsBankOpen()
+    if CanUseBank and CanUseBank(0) then return true end
+    if not BANK_CONTAINER then return false end
+
+    local _, bagType = GetContainerNumFreeSlots(BANK_CONTAINER)
+
+    return bagType ~= nil
+end
+
+function addon.GetBankContainers()
+    local bank = BANK_CONTAINER and {BANK_CONTAINER} or {}
+
+    if Enum and Enum.BagIndex and Enum.BagIndex.CharacterBankTab_1 then
+        local index = 1
+        local tab = Enum.BagIndex.CharacterBankTab_1
+
+        while tab do
+            if tab ~= BANK_CONTAINER then table.insert(bank, tab) end
+
+            index = index + 1
+
+            tab = Enum.BagIndex["CharacterBankTab_" .. index]
+        end
+    elseif BANK_CONTAINER then
+        for bag = _G.NUM_BAG_SLOTS + 1, _G.NUM_BAG_SLOTS + _G.NUM_BANKBAGSLOTS do
+            table.insert(bank, bag)
+        end
+    end
+
+    return bank
+end
+
+function addon.PutCursorItemInContainer(bag, bagContents, ammo)
+    local freeSlots, bagType = GetContainerNumFreeSlots(bag)
+
+    if not freeSlots or freeSlots <= 0 then return end
+
+    if ammo then
+        if bagType ~= 1 and bagType ~= 2 then return end
+    elseif bagType ~= 0 then
+        return
+    end
+
+    local reservedSlots = bagContents[bag] or {}
+    for slot = 1, GetContainerNumSlots(bag) or 0 do
+        if not (reservedSlots[slot] or GetContainerItemInfo(bag, slot)) then
+            addon.PickupContainerItem(bag, slot)
+
+            reservedSlots[slot] = true
+            bagContents[bag] = reservedSlots
+
+            return true
+        end
+    end
+end
+
+function addon.GetBagSlotCount()
+    local slots = 0
+    for bag = _G.BACKPACK_CONTAINER, _G.NUM_BAG_FRAMES do
+        slots = slots + (GetContainerNumSlots(bag) or 0)
+    end
+
+    return slots
+end
 
 local DELETE_JUNK_BINDING = "CLICK RXPInventory_DeleteJunk:LeftButton"
 local supportedBagAddons = {
@@ -44,7 +341,6 @@ local session = {
 
 local SOUL_SHARD_ID = 6265
 
--- Core InventoryManager
 function addon.inventoryManager:Setup()
     if InCombatLockdown() then
         self:RegisterEvent("PLAYER_REGEN_ENABLED")
@@ -286,12 +582,13 @@ end
 function addon.inventoryManager:FindQuiverSlot()
     if not self:IsFeatureEnabled() then return end
 
+    session.quiver.slot = nil
     local free, bagType
 
     for bag = BACKPACK_CONTAINER, NUM_BAG_FRAMES do
         free, bagType = self.bagManager:GetContainerNumFreeSlots(bag)
 
-        if bit.band(bagType, 3) > 0 then
+        if bagType and bit.band(bagType, 3) > 0 then
             session.quiver.slot = bag
             session.quiver.projectileType, session.quiver.freeSlots = bagType, free
         end
@@ -307,8 +604,12 @@ function addon.inventoryManager:SortQuiver()
         self:FindQuiverSlot()
     else
         local _, quiverType = self.bagManager:GetContainerNumFreeSlots(session.quiver.slot)
-        if bit.band(quiverType, 3) == 0 then self:FindQuiverSlot() end
+        if not quiverType or bit.band(quiverType, 3) == 0 then
+            self:FindQuiverSlot()
+        end
     end
+
+    if not session.quiver.slot then return end
 
     table.wipe(session.quiver.closestSlot)
 
@@ -316,7 +617,7 @@ function addon.inventoryManager:SortQuiver()
     local t = GetTime()
     local refreshCycle = 5 * (addon.settings.profile.updateFrequency or 75) / 1000
     local colour = addon.guideTextColors["RXP_WARN_"]
-    local id, maxStack
+    local id, maxStack, itemData
     local stack, locked, destLocked
 
     if session.deletion.manual then
@@ -334,8 +635,8 @@ function addon.inventoryManager:SortQuiver()
 
         if id then
             if not session.quiver.closestSlot[id] then session.quiver.closestSlot[id] = numQuiverSlots end
-            -- local t = GetItemInfo(id)
-            maxStack = select(8, GetItemInfo(id))
+            itemData = addon.GetItemData(id)
+            maxStack = itemData and itemData.maxStack
             -- print(maxStack)
             stack, locked = select(2, self.bagManager:GetContainerItemInfo(session.quiver.slot, slot))
 
@@ -417,8 +718,7 @@ function addon.inventoryManager:IsJunk(id, bag, slot)
 
     local discard = RXPCData.discardPile and RXPCData.discardPile[id]
     if discard == nil then
-        local _, _, quality = GetItemInfo(id)
-
+        local quality = addon.GetItemQuality(id)
         if quality == Enum.ItemQuality.Poor and not exceptions[id] then
             return true
             -- TODO: add an option that ignores auto selling grays if item is an upgrade
@@ -443,7 +743,8 @@ function addon.inventoryManager:ToggleJunk(id, bag, slot)
     if not self:IsFeatureEnabled() or not id or exclusions[id] then return end
 
     local junk = self:IsJunk(id, bag, slot)
-    local _, link = GetItemInfo(id)
+    local itemData = addon.GetItemData(id)
+    local link = itemData and itemData.itemLink
     local colour = addon.guideTextColors["RXP_WARN_"]
 
     self:SetDiscardedItem(id, not junk)
@@ -498,6 +799,7 @@ function addon.inventoryManager:FindJunk(deleteItem)
     local count
     local _
     local value
+    local itemData
 
     for bag = BACKPACK_CONTAINER, NUM_BAG_FRAMES do
         bagType = select(2, self.bagManager:GetContainerNumFreeSlots(bag))
@@ -512,7 +814,11 @@ function addon.inventoryManager:FindJunk(deleteItem)
             id = self.bagManager:GetContainerItemID(bag, slot)
 
             if id then
-                _, _, _, _, _, _, _, stackMax, _, _, price, class, subclass = GetItemInfo(id)
+                itemData = addon.GetItemData(id)
+                stackMax = itemData and itemData.maxStack
+                price = itemData and itemData.sellPrice
+                class = itemData and itemData.itemClassID
+                subclass = itemData and itemData.itemSubTypeID
                 if bagType == 0 and class == Enum.ItemClass.Projectile and subclass == session.quiver.projectileType then
                     isProjectile = true
                 end
@@ -707,34 +1013,13 @@ end
 
 function addon.inventoryManager:CatalogInventory()
     local itemList = {}
-    local itemName, itemTexture, id, bagSlots
-
     if not self:IsFeatureEnabled() then return itemList end
 
-    for i = 1, _G.INVSLOT_LAST_EQUIPPED do
-        id = GetInventoryItemID("player", i)
-
-        if id then
-            itemName = GetItemInfo(id)
-            itemTexture = select(10, GetItemInfo(id))
-            table.insert(itemList, {name = itemName, texture = itemTexture, invSlot = i, id = id})
-        end
-    end
-
-    for bag = _G.BACKPACK_CONTAINER, _G.NUM_BAG_FRAMES do
-        bagSlots = self.bagManager:GetContainerNumSlots(bag)
-
-        for slot = 1, bagSlots do
-            id = self.bagManager:GetContainerItemID(bag, slot)
-
-            if id then
-                itemName = GetItemInfo(id)
-                itemTexture = select(10, GetItemInfo(id))
-
-                table.insert(itemList, {name = itemName, texture = itemTexture, bag = bag, slot = slot, id = id})
-            end
-        end
-    end
+    addon.ForEachInventoryItem(function(id, invSlot, bag, slot)
+        local itemData = addon.GetItemData(id)
+        table.insert(itemList, {name = itemData and itemData.name, texture = itemData and itemData.itemIcon,
+                                invSlot = invSlot, bag = bag, slot = slot, id = id})
+    end)
 
     return itemList
 end
@@ -806,6 +1091,7 @@ function addon.inventoryManager:ProcessJunk(sellWares, override)
     local totalCost = 0
     local itemsToSell = {}
     local id, stack, quality, junk, price, itemValue
+    local itemData
 
     for bag = BACKPACK_CONTAINER, NUM_BAG_FRAMES do
         for slot = 1, self.bagManager:GetContainerNumSlots(bag) do
@@ -814,7 +1100,8 @@ function addon.inventoryManager:ProcessJunk(sellWares, override)
             junk = self:IsJunk(id, bag, slot)
 
             if junk then
-                price = select(11, GetItemInfo(id))
+                itemData = addon.GetItemData(id)
+                price = itemData and itemData.sellPrice
 
                 if type(price) == "number" and type(stack) == "number" then
                     itemValue = price * stack
@@ -1343,13 +1630,13 @@ end
 function addon.inventoryManager.bagManager:GetContainerItemID(bag, slot)
     if not addon.inventoryManager:IsFeatureEnabled() then return end
 
-    return GetContainerItemID(bag, slot)
+    return addon.GetContainerItemID(bag, slot)
 end
 
 function addon.inventoryManager.bagManager:PickupContainerItem(bag, slot)
     if not addon.inventoryManager:IsFeatureEnabled() then return end
 
-    return PickupContainerItem(bag, slot)
+    return addon.PickupContainerItem(bag, slot)
 end
 
 function addon.inventoryManager.bagManager:UseContainerItem(bag, slot)
