@@ -6928,7 +6928,7 @@ step
     #completewith next
     .goto Ashenvale,34.41,47.99
     >>与 |cRXP_FRIENDLY_黛琳希亚|r 对话
-    .fly Auberdine >> 飞往奥伯丁，黑海岸
+    .fly Auberdine >> 飞往奥伯丁
     .target 黛琳希亚
 step
     >>与 |cRXP_FRIENDLY_温尼斯|r 和 |cRXP_FRIENDLY_古博|r 对话
@@ -7205,7 +7205,7 @@ step
 step
     #completewith next
     .goto Stormwind City,37.84,58.50,5,0
-    .goto Stormwind City,37.81,45.02,20 >>沿着墙边往上跑，而不是绕过
+    .goto Stormwind City,37.81,45.02,20 >>沿着墙边跑上去，而不是绕过去
 step
     .goto Stormwind City,45.70,38.42
     >>与 |cRXP_FRIENDLY_克里斯托弗修士|r 对话
@@ -7479,7 +7479,7 @@ step
     #label Gnolls
     .goto Redridge Mountains,30.74,59.99
     >>与 |cRXP_FRIENDLY_菲尔顿副队长|r 对话
-    .turnin 244 >>交任务豺狼人的入侵
+    .turnin 244 >>交任务 豺狼人的入侵
     .accept 246 >>接受任务 审时度势
     .target 菲尔顿副队长
 step
@@ -7877,7 +7877,7 @@ step
     .subzone 69 >> 返回湖畔镇
 step
     >>与 |cRXP_FRIENDLY_玛蒂|r 和 |cRXP_FRIENDLY_工头奥斯洛|r 对话
-    .turnin 20 >>交任务 黑石氏族的威胁
+    .turnin 20 >>交任务黑石氏族的威胁
     .accept 19 >>接受任务萨瑞尔祖恩
     .target +Marshal Marris
     .goto Redridge Mountains,33.51,48.96

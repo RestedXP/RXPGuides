@@ -192,7 +192,7 @@ step << !Priest !Mage !Warlock !Warrior !Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_艾德林·怒流|r 对话
     >>把垃圾物品卖给商人 << Hunter
     >>|cRXP_BUY_从他那里|r|cRXP_BUY_购买 600发|r |T132384:0|t[轻弹丸] << Hunter
-    .vendor >> 出售垃圾物品 << !Hunter
+    .vendor >> |cRXP_WARN_出售垃圾物品|r << !Hunter
     .collect 2516,600 << Hunter --Light Shot (600)
     .target 艾德林·怒流
     .xp >6,1
@@ -1867,7 +1867,7 @@ step << Dwarf Hunter
 step << Dwarf Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格瑞夫|r 对话
-    .turnin 6064 >>交任务 驯服野兽
+    .turnin 6064 >>交任务  驯服野兽
     .accept 6084 >>接受任务 驯服野兽
     .target 格瑞夫
 step << Dwarf Hunter
@@ -1879,7 +1879,7 @@ step << Dwarf Hunter
 step << Dwarf Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格瑞夫|r 对话
-    .turnin 6084 >>交任务 驯服野兽
+    .turnin 6084 >>交任务  驯服野兽
     .accept 6085 >>接受任务 驯服野兽
     .target 格瑞夫
 step << Dwarf Hunter
@@ -1891,7 +1891,7 @@ step << Dwarf Hunter
 step << Dwarf Hunter
     .goto Dun Morogh,45.810,53.039
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格瑞夫|r 对话
-    .turnin 6085 >>交任务 驯服野兽
+    .turnin 6085 >>交任务  驯服野兽
     .accept 6086 >>接受任务 训练野兽
     .target 格瑞夫
 step << Rogue

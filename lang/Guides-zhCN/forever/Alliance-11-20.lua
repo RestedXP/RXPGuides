@@ -113,7 +113,7 @@ step
     .target 格里安·斯托曼
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格里安·斯托曼|r 对话
     .accept 12 >> 接受任务 西部荒野人民军
-    .turnin 98021 >>交任务 前往哨兵岭 << Skyborne
+    .turnin -98021 >>交任务 前往哨兵岭 << Skyborne
 step << skip
     .goto 1436/0,1041.97,-10511.13
     .target Captain Danuvin
@@ -555,7 +555,7 @@ step << Skyborne
     .target 蒙提
 step << Skyborne
     .goto 1455/0,-1152.40,-4821.13
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .fp Ironforge >> 获取铁炉堡的飞行路径
     .target 格莱斯·瑟登
 step << Skyborne Warrior
@@ -564,7 +564,7 @@ step << Skyborne Warrior
     .train 2567 >> 训练 投掷武器
     .target 比克斯
     .goto 1455/0,-1205.65,-5042.12
-    .train 199 >> 学习双手锤
+    .train 199 >> 训练双手锤
     .goto 1455/0,-1197.27,-5041.49
     .target 布里维夫·石拳
 step << Skyborne Warrior
@@ -679,7 +679,7 @@ step << Warlock
     .goto 1453/0,1015.33,-8978.9,15 >> 前往屠宰场，进入地下室
 step << Warlock
     .goto 1453/0,1029.89,-8971.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_厄苏拉·德林|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_厄苏拉·德林|r 对话
     .trainer >> 训练你的职业技能
     .train 6222,1
     .target 厄苏拉·德林
@@ -788,7 +788,7 @@ step
     +|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
     >>|T133971:0|t[烹饪] 以下物品：
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[大块野猪肉]|r|cRXP_WARN_制作为|r |T133974:0|t[烤野猪肉]
-    >>|T133971:0|t[Cook]|cRXP_WARN_the|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_into|r |T133974:0|t[Charred Wolf Meat]
+    >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
     .usespell 2550
     .zoneskip Darkshore
     .itemcount 769,1 --Chunk of Boar Meat (1+)
@@ -801,7 +801,7 @@ step
     #label DarkshoreCook5
     #completewith DarkshoreBoat
     +|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
-    >>|T133971:0|t[Cook]|cRXP_WARN_the|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_into|r |T133974:0|t[Charred Wolf Meat]
+    >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
     .usespell 2550
     .zoneskip Darkshore
     .itemcount 769,<1 --Chunk of Boar Meat (<1)
@@ -842,10 +842,11 @@ RXPGuides.RegisterGuide([[
 #subgroup 速通指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 14-16级 黑海岸
-#displayname 11-16级 黑海岸/洛克莫丹 << NightElf
+#displayname 11-14级 黑海岸 << NightElf
 #displayname 13-16级 黑海岸 << Dwarf Hunter/Human Hunter/Skyborne Hunter
 #displayname 15-16级 黑海岸 << !NightElf/!Dwarf/!Human/!Skyborne Hunter
-#next 16-19级 黑海岸
+#next 16-19级 黑海岸 << !NightElf
+#next 14-16级 洛克莫丹 << NightElf
 
 
 -- #displayname 11-16 Darkshore << NightElf/Dwarf Hunter !SoD
@@ -921,7 +922,7 @@ step
     .target 特伦希斯
 step
     .goto 1439/1,503.100,6402.100
-    >>点击 |cRXP_PICK_通缉告示|r
+    >>点击 |cRXP_PICK_通缉布告|r
     .accept 98025 >>接受任务 通缉：贾伊瓦内尔
 step
     #ah
@@ -1047,7 +1048,7 @@ step
     #completewith next
     >>|cRXP_WARN_对|r |cRXP_WARN_狂暴蓟熊|r |cRXP_ENEMY_使用|r |T134335:0|t[萨纳瑞恩的希望] --|cRXP_WARN_. It can be used from any range as long as you're targeting the|r |cRXP_ENEMY_Bear|r
     -->>|cRXP_WARN_==DO NOT USE THE QUEST ITEM IF THERES NO |cRXP_ENEMY_BEAR|r NEARBY==|r
-    >>|cRXP_WARN_你可能会浪费陷阱，导致该任务无法完成！如果发生这种情况，你需要返回任务给予者那里再领取一个新的陷阱|r
+    >>你可能会浪费陷阱，导致该任务无法完成！如果发生这种情况，你需要返回任务给予者那里再领取一个新的陷阱
     .complete 2118,1 --Rabid Thistle Bear Captured (1)
     .unitscan 狂暴蓟熊
     .use 7586
@@ -1070,7 +1071,7 @@ step
     .goto 1439/1,378.72,5749.31,50,0--c:1439,39.129,59.176
     >>|cRXP_WARN_对|r |cRXP_WARN_狂暴蓟熊|r |cRXP_ENEMY_使用|r |T134335:0|t[萨纳瑞恩的希望] --|cRXP_WARN_. It can be used from any range as long as you're targeting the bear|r
     -->>|cRXP_WARN_==DO NOT USE THE QUEST ITEM IF THERES NO BEAR NEARBY==|r
-    >>|cRXP_WARN_你可能会浪费陷阱，导致该任务无法完成！如果发生这种情况，你需要返回任务给予者那里再领取一个新的陷阱|r
+    >>你可能会浪费陷阱，导致该任务无法完成！如果发生这种情况，你需要返回任务给予者那里再领取一个新的陷阱
     .complete 2118,1 --Rabid Thistle Bear Captured (1)
     .unitscan 狂暴蓟熊
     .use 7586
@@ -1163,7 +1164,7 @@ step << Druid NightElf
     .goto 1439/1,472.12,6438.51--c:1439,37.703,43.393
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哨兵戈琳达·纳希恩|r 对话
     .accept 4811 >> 接受任务 红色水晶
-    .target 哨兵戈琳达·纳希恩   
+    .target 哨兵戈琳达·纳希恩
 step << Druid NightElf
     #optional
     #completewith Lunaclaw
@@ -1453,7 +1454,7 @@ step
     #optional
     #completewith AsterionTravel
     .goto 1439/1,47.22,6861.90,0--c:1439,44.190,33.697
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
     .isQuestTurnedIn 1001
@@ -1609,7 +1610,7 @@ step
     #optional
     #completewith AuberdineTurnin2 << NightElf/Hunter/Druid/Warrior
     #completewith EndFirstMoonstalker << !NightElf !Hunter !Druid !Warrior
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
     .isQuestTurnedIn 1001
@@ -1731,7 +1732,7 @@ step << NightElf/Hunter/Druid/Warrior
 step << NightElf/Hunter/Druid/Warrior
     #optional
     #completewith EndFirstMoonstalker
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
     .isOnQuest 1002
@@ -1899,7 +1900,7 @@ step
 step
     #optional
     #completewith AmethStart
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
     .mob Moonstalker
@@ -2039,7 +2040,7 @@ step << !sod/Warrior/Rogue
 step
     #optional
     #completewith FurbolgGrind
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
     .mob Moonstalker
@@ -2086,7 +2087,7 @@ step
 step
     #optional
     #completewith FurbolgGrindEnd
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
     .isOnQuest 1002
@@ -2278,609 +2279,7 @@ step << NightElf
     .isQuestComplete 963
 step
     #label DarkshoreEndNE --hidden step for #include
-step  << NightElf
-    #include 15-16级 洛克莫丹
-step << NightElf
-    .goto 1439/1,577.38,6371.35
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_古博·布拉普|r 对话
-    .accept 1138 >> 接受任务 海中的水果
-    .target 古博·布拉普
-step
-    #optional
-    #completewith next
-    +|cRXP_WARN_按下 Esc，然后进入 → 选项 → 控制|r
-    >>|cRXP_WARN_勾选 "启用交互键" 并将 "与目标互动" 绑定到一个按键|r
-step
-    .goto 1439/1,438.72,7077.74--c:1439,38.213,28.754
---  .goto 1439,38.234,28.796
-    >>|cRXP_WARN_==注意你的呼吸条==|r
-    >>|cRXP_WARN_潜入水下，游到船只后方的外侧|r
-    >>|cRXP_WARN_在箭头指示位置，按下你的"与目标互动"快捷键，从船外拾取 |cRXP_LOOT_银色黎明的保险箱|r|r
-    >>|cRXP_WARN_如果你不想这样做，可以潜入水下游到船只的底层，然后在里面拾取 |cRXP_LOOT_银色黎明的保险箱|r|r
-    .complete 982,1 --Silver Dawning's Lockbox (1)
-    .isOnQuest 982
-step
-    #label MistVeil
-    .goto 1439/1,349.11,7133.07--c:1439,39.581,27.487
---  .goto 1439,39.629,27.462
-    >>|cRXP_WARN_==注意你的呼吸条==|r
-    >>|cRXP_WARN_潜入水下，游到船只后方的外侧|r
-    >>|cRXP_WARN_在箭头指示位置，按下你的"与目标互动"快捷键，从船外拾取 |cRXP_LOOT_迷雾面纱的保险箱|r|r
-    >>|cRXP_WARN_如果你不想这样做，可以潜入水下游到船只的底层，然后在里面拾取 |cRXP_LOOT_迷雾面纱的保险箱|r|r
-    .complete 982,2 --Mist Veil Lockbox (1)
-    .isOnQuest 982
-step
-    #optional
-    .goto 1439/1,197.15,6964.86--c:1439,41.901,31.339
-    >>点击 |cRXP_PICK_搁浅的海洋生物|r
-    .accept 4723 >> 接受任务 搁浅的海洋生物
-    .isOnQuest 982
 
-
-----End of NE >1.49x catchup (everyone 1x) Final boat section----
-
-
-step
-    #optional
-    #completewith BoatSeaCreature
-    .goto 1439/1,47.22,6861.90,0--c:1439,44.190,33.697
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob 月夜猛虎幼崽
-    .mob Moonstalker
-    .isOnQuest 1002
-step
-    #optional
-    #completewith BoatSeaCreature
-    .goto 1439/1,91.83,6883.29,0--c:1439,43.509,33.207
-    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
-    >>|cRXP_WARN_小心它们会在低于30% 生命值时|r |T132307:0|t[逃跑] |cRXP_WARN_|r
-    .collect 5469,5,2178,1 --Strider Meat (5)
-    .mob 森林陆行鸟雏鸟
-step
-    #optional
-    #completewith BoatSeaCreature
-    >>击杀 |cRXP_ENEMY_枭兽|r，拾取它们的 |T132832:0|t|cRXP_LOOT_[小蛋]|r
-    >>|cRXP_WARN_这将在之后用于将你的|r |T133971:0|t[烹饪] |cRXP_WARN_提升至 50 级|r
-    >>|cRXP_WARN_现在不要特意去刷这个。只需记住把鸡蛋留好，并计算一下还需要多少点才能把烹饪升到50级|r
-    .collect 6889,50,90,1,0x20,cooking --Small Egg (10-49)
-    .mob 小月夜枭兽
-    .mob 狂暴的月夜枭兽
-    .mob 月夜枭兽圣者
-    .mob 月夜枭兽
-    .subzoneskip 446 --BashalAran
-    .subzoneskip 452 --Mists Edge
---   .skill cooking,<10,1
-    .skill cooking,50,1 --XX Shows if cooking skill is between 10-50
-step
-    .goto 1439/1,-157.40,6207.81--c:1439,47.314,48.676
-    >>点击 |cRXP_PICK_神秘的红色水晶|r
-    >>|cRXP_WARN_注意 |cRXP_ENEMY_神秘的红色水晶|r 西侧的2组各2只 |cRXP_PICK_狂暴的月夜枭兽|r，彼此距离最近的那两组是联动仇恨的|r
-    .turnin 4812 >> 交任务 清洗水晶
-    .accept 4813 >> 接受任务 水晶中的碎骨
-step
-    #label BashalEnd
-    .goto 1439/1,48.66,6748.71--c:1439,44.168,36.289
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_阿斯特利安|r 对话
-    .turnin 957 >> 交任务 巴莎兰
-    .isOnQuest 957
-    .target 阿斯特利安
-step
-    #optional
-    #completewith CrabTurtle
-    >>击杀 |cRXP_ENEMY_狂暴蓟熊|r
-    >>|cRXP_WARN_小心，它们会施放|r |T135914:0|t[狂犬病] |cRXP_WARN_如果你没有足够快击杀它们（瞬发近战：在 10 分钟内减少所有生命恢复 50%）|r
-    .complete 2138,1 -- Rabid Thistle Bear slain (20)
-    .mob 狂暴蓟熊
-step
-    #label BoatSeaCreature
-    .goto 1439/1,197.15,6964.86--c:1439,41.901,31.339
-    >>点击 |cRXP_PICK_搁浅的海洋生物|r
-    .accept 4723 >> 接受任务 搁浅的海洋生物
-step
-    #optional
-    #completewith CrabTurtle
-    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r 和 |cRXP_ENEMY_森林陆行鸟|r，拾取它们的 |cRXP_LOOT_陆行鸟肉|r
-    >>|cRXP_WARN_注意|r|cRXP_ENEMY_森林陆行鸟雏鸟|r |T132307:0|t[逃跑]|cRXP_WARN_会在生命值低于 30% 时触发|r
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob 森林陆行鸟雏鸟
-    .mob 森林陆行鸟
-step
-    #optional
-    #completewith CrabTurtle
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob 月夜猛虎幼崽
-    .mob Moonstalker
-    .isOnQuest 1002
-step
-    #label CrabTurtle
-    .goto 1439/1,47.88,7433.800
-    >>点击地上的 |cRXP_PICK_搁浅的海龟|r
-    .accept 4725 >> 接受任务 搁浅的海龟
-step
-    #optional
-    #completewith next
-    .goto 1439/1,-6.10,7401.31,0--c:1439,45.004,21.344
-    .goto 1439/1,-203.18,7398.47,0--c:1439,48.013,21.409
-    .goto 1439/1,-312.37,7352.23,0--c:1439,49.680,22.468
-    .goto 1439/1,-6.10,7401.31,70,0--c:1439,45.004,21.344
-    .goto 1439/1,-36.49,7445.33,70,0--c:1439,45.468,20.336
-    .goto 1439/1,-160.15,7435.59,70,0--c:1439,47.356,20.559
-    .goto 1439/1,-203.18,7398.47,70,0--c:1439,48.013,21.409
-    .goto 1439/1,-242.42,7427.47,70,0--c:1439,48.612,20.745
-    .goto 1439/1,-312.37,7352.23,70,0--c:1439,49.680,22.468
-    .goto 1439/1,-288.33,7273.50,70,0--c:1439,49.313,24.271
-    >>击杀 |cRXP_ENEMY_暗礁蟹|r。拾取他们的 |cRXP_LOOT_优质蟹肉|r
-    >>|cRXP_WARN_如果获得不错的掉落|r，|cRXP_ENEMY_可以考虑跳过一些17级的|r |cRXP_WARN_暗礁蟹|r |cRXP_WARN_。你不必现在完成这个任务|r
-    >>|cRXP_WARN_小心！他们可以施放|r |T132155:0|t[撕裂肌肉] |cRXP_WARN_。这是顺发攻击，能造成30-55点伤害|r
-    .complete 1138,1 --Fine Crab Chunks (6)
-    .mob 暗礁蟹
-step
-    .goto 1439/1,-386.39,7219.830
-    >>|cRXP_WARN_使用|r |T134865:0|t[空的水样试管] |cRXP_WARN_在峭壁之泉河的河底使用|r
-    .complete 4762,1 --Cliffspring River Sample (1)
-    .use 12350
-step
-    #optional
-    #completewith next
-    .goto 1439/1,-406.56,7299.74,20,0--c:1439,51.118,23.670
-    .goto 1439/1,-417.70,7261.14,12 >>沿着斜坡向上前往|cRXP_PICK_传声盒323号|r--c:1439,51.288,24.554
-    .isQuestComplete 1002
-step
-    #optional
-    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>点击地上的 |cRXP_PICK_传声盒323号|r
-    .turnin 1002 >> 交任务 传声盒323号
-    .accept 1003 >> 接受任务 传声盒525号
-    .isQuestComplete 1002
-step
-    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>点击地上的 |cRXP_PICK_传声盒323号|r
-    .accept 1003 >> 接受任务 传声盒525号
-    .isQuestTurnedIn 1002
-
-
-----Start of Hunter/Druid 1x early Althalaxx section (for money+xp)----
-
-
-step << Hunter/Druid
-    #optional
-    #completewith Tower1
-    >>击杀 |cRXP_ENEMY_狂暴蓟熊|r
-    >>|cRXP_WARN_小心，它们会施放|r |T135914:0|t[狂犬病] |cRXP_WARN_如果你没有足够快击杀它们（瞬发近战：在 10 分钟内减少所有生命恢复 50%）|r
-    .complete 2138,1 -- Rabid Thistle Bear slain (20)
-    .mob 狂暴蓟熊
-step << Hunter/Druid
-    #optional
-    #completewith Tower1
-    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob 森林陆行鸟
-step << Hunter/Druid
-    #optional
-    #completewith Tower1
-    >>击杀 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob Moonstalker
-    .isOnQuest 1002
-step << Hunter/Druid
-    #optional
-    #completewith Tower1
-    .goto 1439/1,-406.56,7299.74,20,0--c:1439,51.118,23.670
-    .goto 1439/1,-430.93,7269.26,30,0--c:1439,51.490,24.368
-    .goto 1439/1,-659.06,7246.69,15 >>前去找 |cRXP_FRIENDLY_巴苏尔·影击|r--c:1439,54.973,24.885
-    .isQuestAvailable 1002 << !NightElf/Hunter
-step << Hunter/Druid
-    #label Tower1
-    .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_巴苏尔·影击|r 对话
-    .turnin 965 >> 交任务 奥萨拉克斯之塔
-    .accept 966 >> 接受任务 奥萨拉克斯之塔
-    .target 巴苏尔·影击
-step << Hunter/Druid
-    #loop
-    .goto 1439/1,-675.96,7175.82,0--c:1439,55.231,26.508
-    .goto 1439/1,-739.04,7151.23,0--c:1439,56.194,27.071
-    .goto 1439/1,-729.41,7172.41,0--c:1439,56.047,26.586
-    .goto 1439/1,-675.96,7175.82,50,0--c:1439,55.231,26.508
-    .goto 1439/1,-685.00,7153.24,50,0--c:1439,55.369,27.025
-    .goto 1439/1,-710.81,7167.65,50,0--c:1439,55.763,26.695
-    .goto 1439/1,-714.22,7155.56,50,0--c:1439,55.815,26.972
-    .goto 1439/1,-739.04,7151.23,50,0--c:1439,56.194,27.071
-    .goto 1439/1,-778.08,7127.22,50,0--c:1439,56.790,27.621
-    .goto 1439/1,-810.04,7184.42,50,0--c:1439,57.278,26.311
-    .goto 1439/1,-794.85,7187.78,50,0--c:1439,57.046,26.234
-    .goto 1439/1,-761.97,7171.89,50,0--c:1439,56.544,26.598
-    .goto 1439/1,-729.41,7172.41,50,0--c:1439,56.047,26.586
-    .goto 1439/1,-709.50,7201.71,50,0--c:1439,55.743,25.915
-    >>击杀 |cRXP_ENEMY_暗滩狂热者|r，拾取他们的 |cRXP_LOOT_破旧的羊皮纸|r
-    .complete 966,1 --Worn Parchment (4)
-    .mob 暗滩狂热者
-step << Hunter/Druid
-    .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_巴苏尔·影击|r 对话
-    .turnin 966 >> 交任务 奥萨拉克斯之塔
-    .accept 967 >> 接受任务 奥萨拉克斯之塔
-    .target 巴苏尔·影击
-step << Hunter/Druid
-    #loop
-    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
-    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
-    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
-    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
-    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
-    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
-    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
-    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
-    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
-    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
-    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
-    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
-    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
-    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
-    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
-    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
-    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
-    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
-    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob 森林陆行鸟
-
-----End of Hunter/Druid 1x and SoD Warrior early Althalaxx section (for money+xp)----
-
-step
-    #optional
-    #completewith CliffCave
-    >>击杀 |cRXP_ENEMY_狂暴蓟熊|r
-    >>|cRXP_WARN_小心，它们会施放|r |T135914:0|t[狂犬病] |cRXP_WARN_如果你没有足够快击杀它们（瞬发近战：在 10 分钟内减少所有生命恢复 50%）|r
-    .complete 2138,1 -- Rabid Thistle Bear slain (20)
-    .mob 狂暴蓟熊
-step
-    #optional
-    #completewith CliffCave
-    >>击杀 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob Moonstalker
-    .isOnQuest 1002
-step
-    #optional
-    #loop
-    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
-    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
-    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
-    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
-    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
-    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
-    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
-    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
-    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
-    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
-    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
-    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
-    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
-    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
-    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
-    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
-    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
-    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
-    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob 森林陆行鸟
-    .itemcount 5469,3 --Strider Meat (3+)
-----XX Start from West Side if 3+
-step
-    #loop
-    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
-    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
-    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
-    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
-    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
-    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
-    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
-    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
-    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
-    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
-    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
-    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
-    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
-    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
-    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
-    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
-    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
-    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
-    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
-    .collect 5469,5,2178,1 -- Strider Meat (5)
-    .mob 森林陆行鸟
-step
-    #optional
-    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>点击地上的 |cRXP_PICK_传声盒323号|r
-    .turnin 1002 >> 交任务 传声盒323号
-    .accept 1003 >> 接受任务 传声盒525号
-    .isQuestComplete 1002
-    .subzoneskip 456,1 --Only turnin if you're nearby (Cliffspring River)
-step
-    #optional
-    #completewith next
-    #label CliffCave
-    .goto 1439/1,-656.51,6904.52,20,0--c:1439,54.934,32.721
-    .goto 1439/1,-667.91,6866.13,40 >> 前往壁泉河洞穴--c:1439,55.108,33.600
-step << Druid
-    .goto 1439/1,-660.18,6874.43
-    >>|cRXP_WARN_使用|r |T134776:0|t[空的峭壁之泉取样器] |cRXP_WARN_在峭壁之泉河洞入口处的水中使用|r
-    .complete 6122,1 --Filled Cliffspring Falls Sampler (1)
-    .isOnQuest 6122
-step
-    #label CaveMushrooms
-    .goto 1439/1,-690.31,6751.29,12,0
-    .goto 1439/1,-706.68,6748.23,12,0
-    .goto 1439/1,-719.13,6787.530,12,0
-    >>拾取地上的 |cRXP_LOOT_粗柄蘑菇|r 和 |cRXP_LOOT_毒帽蘑菇|r
-    >>|cRXP_WARN_待在上层区域。如果上侧尽头没有 |cRXP_LOOT_毒帽蘑菇|r，就跳下去到下方南侧的房间获取一个|r
-    >>|cRXP_WARN_小心 |cRXP_ENEMY_雷鳞御浪者|r 会施放|r |T135836:0|t[水流喷射] |cRXP_WARN_（远程瞬发：对附近敌人造成伤害并将其击退）——确保你站在不会被击退到洞穴下层的位置|r
-    .complete 947,1 --Scaber Stalk (5)
-    .goto 1439/1,-663.45,6877.49,8,0
-    .goto 1439/1,-679.17,6848.67,8,0
-    .goto 1439/1,-666.73,6819.41,8,0
-    .goto 1439/1,-680.48,6779.67,8,0
-    .goto 1439/1,-663.45,6877.49,8,0
-    .goto 1439/1,-679.17,6848.67,8,0
-    .goto 1439/1,-666.73,6819.41,8,0
-    .goto 1439/1,-680.48,6779.67,8,0
-    .goto 1439/1,-663.45,6877.49
-    .complete 947,2 --Death Cap (1)
-    .goto 1439/1,-685.72,6746.49
--- step << NightElf !Druid
---     #softcore
---     #optional
---     #completewith CavetoAuber
---     .deathskip >> Die and respawn at the |cRXP_FRIENDLY_Spirit Healer|r
---     .target Spirit Healer
-step << skip --logout skip
-    #optional
-    #label MushroomLS
-    #completewith CavetoAuber
-    .goto 1439/1,-658.48,6825.26--c:1439,54.964,34.536
-    .goto 1439/1,209.99,6739.19,20 >>|cRXP_WARN_跳到洞穴顶层最高的岩石上，调整角色位置直到看起来像是漂浮状态，然后通过登出重新登入执行返回角色选择跳过|r--c:1439,41.705,36.507
-step
-    #completewith CavetoAuber
-    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
-    >>|cRXP_WARN_小心它们会在低于30% 生命值时|r |T132307:0|t[逃跑] |cRXP_WARN_|r
-    .collect 5469,5,2178,1 --Strider Meat (5)
-    .mob 森林陆行鸟雏鸟
-    .isQuestAvailable 2178
-step
-    #requires MushroomLS
-    #completewith CavetoAuber
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
-    .complete 1002,1 -- Moonstalker Fang (6)
-    .mob 月夜猛虎幼崽
-    .mob Moonstalker
-    .isOnQuest 1002
-step
-    #optional
-    #label CavetoAuber
-    #completewith CliffspringEnd
-    .subzone 442 >> 前往奥伯丁
-step
-    #label CliffspringEnd
-    .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_桑迪斯·织风|r 对话
-    .turnin 4762 >> 交任务 壁泉河
-    .accept 4763 >> 接受任务 黑木熊怪的堕落
-    .target 桑迪斯·织风
-step
-    .goto 1439/1,472.32,6556.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥兰达利亚·夜歌|r 对话
-    .accept 2178 >> 接受任务 炖陆行鸟
-    .turnin 2178 >> 交任务 炖陆行鸟
-    .target 奥兰达利亚·夜歌
-    .skill cooking,<10,1 -- step only displays if skill is 10 or higher
-    .itemcount 5469,5 -- strider meat (5)
-step << Druid
-    #optional
-    .isOnQuest 6122
-    .goto 1439/1,472.32,6556.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥兰达利亚·夜歌|r 对话
-    .turnin 6122 >> 交任务 毒水之源
-    .accept 6123 >> 接受任务 收集解药
-    .target 奥兰达利亚·夜歌
-step << Druid
-    #optional
-    .isQuestTurnedIn 6123
-    .goto 1439/1,472.32,6556.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥兰达利亚·夜歌|r 对话
-    .accept 6123 >> 接受任务 收集解药
-    .target 奥兰达利亚·夜歌
-step << !NightElf
-    #optional
-    .goto 1439/1,489.41,6506.36--c:1439,37.439,41.839
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_考古学家霍莉|r 对话
-    .accept 729 >> 接受任务 健忘的勘察员
-    .target 考古学家霍莉
-    .isQuestComplete 2138
-step
-    .goto 1439/1,445.66,6535.79--c:1439,38.107,41.165
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_高尔博德·钢手|r 对话
-    .turnin 982 >> 交任务 深不可测的海洋
-    .target 高尔博德·钢手
-step << !NightElf
-    .goto 1439/1,489.41,6506.36--c:1439,37.439,41.839
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_考古学家霍莉|r 对话
-    .accept 729 >> 接受任务 健忘的勘察员
-    .target 考古学家霍莉
-step
-    .goto 1439/1,397.45,6437.50--c:1439,38.843,43.416
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨纳瑞恩·绿树|r 对话
-    .turnin 2138 >> 交任务 清除疫病
-    .accept 2139 >> 接受任务 萨纳瑞恩的希望
-    .target 萨纳瑞恩·绿树
-    .isQuestComplete 2138
-step
-    .goto 1439/1,397.45,6437.50--c:1439,38.843,43.416
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨纳瑞恩·绿树|r 对话
-    .accept 2139 >> 接受任务 萨纳瑞恩的希望
-    .target 萨纳瑞恩·绿树
-    .isQuestTurnedIn 2138
-step
-    .goto 1439/1,472.32,6438.64
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哨兵戈琳达·纳希恩|r 对话
-    >>选择 |T135641:0|t[曲木匕首] 作为奖励，因为你应该留一把 |T135641:0|t[|cRXP_WARN_匕首|r] |cRXP_WARN_以便稍后完成你的|r |T132290:0|t[|cRXP_WARN_毒药|r] |cRXP_WARN_任务|r << Rogue
-    .turnin 4813 >> 交任务 水晶中的碎骨
-    .target 哨兵戈琳达·纳希恩
-step
-    .goto 1439/1,467.08,6409.38
-    >>|cRXP_WARN_在奥伯丁月亮井|r|cRXP_WARN_使用|r |T133748:0|t[空的净化碗]
-    .collect 12347,1,4763,1 --Filled Cleansing Bowl (1)
-    .use 12346
-    .isOnQuest 4763
-step
-    .goto 1439/1,497.08,6427.72--c:1439,37.322,43.640
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_巴瑞萨斯·月影|r 对话
-    .turnin 947 >> 交任务 洞中的蘑菇
-    .accept 948 >> 接受任务 安努
-    .target 巴瑞萨斯·月影
-step
-    .goto 1439/1,504.41,6402.39
-    >>点击 |cRXP_PICK_通缉告示|r
-    .accept 4740 >> 接受任务 通缉：莫克迪普！
--- step << NightElf !Druid
---     .goto 1439,36.767,44.285
---     #optional
---     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Laird|r
---     .accept 6343 >> Accept Return to Nessa
---     .isQuestAvailable 6343
---     .target Laird
-step
-    #optional
-    .goto 1439/1,577.38,6371.35
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_古博·布拉普|r 对话
-    .turnin 1138 >> 交任务 海中的水果
-    .target 古博·布拉普
-    .isQuestComplete 1138
-step
-    #optional
-    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
-    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_温尼斯·布莱葛|r 对话
-    .turnin 4723 >> 交任务 搁浅的海洋生物
-    .turnin 4725 >> 交任务 搁浅的海龟
-    .target 温尼斯·布莱葛
-    .isOnQuest 4723
-step
-    #optional
-    #label End
-    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
-    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_温尼斯·布莱葛|r 对话
-    .turnin 4725 >> 交任务 搁浅的海龟
-    .target 温尼斯·布莱葛
-
-
-----Start of Druid Quest section----
-
-
-step << Druid
-    #optional
-    .goto 1439/1,328.28,5942.80,0--c:1439,39.899,54.745
-    .goto 1439/1,309.81,5878.00,0--c:1439,40.181,56.229
-    .goto 1439/1,369.68,6014.98,50,0--c:1439,39.267,53.092
-    .goto 1439/1,337.78,5999.61,50,0--c:1439,39.754,53.444
-    .goto 1439/1,306.34,5961.14,50,0--c:1439,40.234,54.325
-    .goto 1439/1,328.28,5942.80,50,0--c:1439,39.899,54.745
-    .goto 1439/1,309.81,5878.00,50,0--c:1439,40.181,56.229
-    .goto 1439/1,361.75,5858.70,50,0--c:1439,39.388,56.671
-    .goto 1439/1,374.66,5871.32,50,0--c:1439,39.191,56.382
-    .goto 1439/1,324.48,5918.57,50,0--c:1439,39.957,55.300
-    .goto 1439/1,365.42,5971.88,50,0--c:1439,39.332,54.079
-    .xp 16 >> 刷怪升级到16级
-    .mob Blackwood Pathfinder
-    .mob Blackwood Windtalker
-step << Skyborne Druid
-    .goto 1439/1,766.22,6591.78--c:1439,33.213,39.883
-    .zone Teldrassil >> 乘船前往达纳苏斯
-    .zoneskip Darnassus
-step << Skyborne Druid
-    .goto 1438/1,841.56,8640.79
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维斯派塔斯|r 对话
-    .fp Teldrassil >> 开启泰达希尔的飞行路径
-    .target 维斯派塔斯
-step << NightElf Druid
-    #optional
-    #completewith DruidLesson
-    .goto 1439/1,561.66,6343.27
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯莱斯·月羽|r 对话
-    .fly Teldrassil >> 飞往泰达希尔
-    .target 凯莱斯·月羽
-step << NightElf Druid
-    #optional
-    .goto 1438/1,950.52,8694.07
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_尼莎·影歌|r 对话
-    .turnin 6343 >> 交任务 飞回泰达希尔
-    .target 尼莎·影歌
-step << Druid
-    #optional
-    #label DruidLesson
-    #completewith next
-    .goto 1438/1,965.80,8780.95
-    .zone Darnassus >> 进入通往达纳苏斯的紫色传送门
-step << Druid
-    .goto 1457/1,2563.98,10179.00
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛斯雷·驭熊者|r 对话
-    .accept 26 >> 接受任务必修的课程
-    .trainer >> 训练你的职业技能
-    .target 玛斯雷·驭熊者
-step << Druid
-    #optional
-    #completewith next
-    .abandon 729 >> 放弃任务“健忘的勘察员”来接受任务“黑海岸的麻烦事”
-step << NightElf Druid
-    .goto 1438/1,2607.86,9641.94
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_首席考古学家杜瑟·灰胡|r 对话
-    .accept 730 >> 接受任务 黑海岸的麻烦事
-    .target 首席考古学家杜瑟·灰胡
-step << Druid
-    #optional
-	#completewith TotL
-	.cast 18960 >> 施放传送：月光林地
-	.zoneskip Moonglade
-step << Druid
-    .goto 1450/1,-2676.22,8019.01
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德迪利特·星焰|r 对话
-    .turnin 26 >> 交任务必修的课程
-    .accept 29 >> 接受任务湖中试炼
-    .target 德迪利特·星焰
-step << Druid
-    .goto 1450/1,-2595.43,7697.24
-    >>游入月神湖
-    >>打开一个 |cRXP_PICK_神殿灵珠容器|r。拾取 |T134125:0|t[神殿灵珠]
-    >>|cRXP_WARN_它可能会在水下的不同位置刷新|r
-    .collect 15877,1,29,1 -- Shrine Bauble (1)
-step << Druid
-    #optional
-    #completewith next
-    .cast 18960 >> 施放传送：月光林地
-    .itemcount 15877,1 -- Shrine Bauble (1)
-step << Druid
-    .goto 1450/1,-2212.85,7854.68
-    >>|cRXP_WARN_在雷姆洛斯神殿使用|r |T134125:0|t[神殿灵珠] |cRXP_WARN_|r
-    .complete 29,1 --Complete the Trial of the Lake.
-    .use 15877
-step << Druid
-    #label TotL
-    .goto 1450/1,-2224.18,7874.23
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塔加里|r 对话
-    .turnin 29 >> 交任务湖中试炼
-    .accept 272 >> 接受任务 海狮试炼
-    .target 塔加里
-step << Druid
-    #optional
-    .hs >> 炉石回黑海岸
-    .zoneskip Darkshore
-
-
-----End of Druid Quest section----
 
 
 ]])
@@ -2889,12 +2288,17 @@ RXPGuides.RegisterGuide([[
 #forever
 #disabledungeons
 #version 1
-<< Alliance
-#defaultfor None
+<< NightElf
 #group RestedXP无限服指南（联盟）
 #subgroup 速通指南 1-20级
 --#groupid RXP-SRGCE-A1
-#name 15-16级 洛克莫丹
+#name 14-16级 洛克莫丹
+#next 16-19级 黑海岸
+
+step
+    #completewith next
+    +|cRXP_WARN_这段是用来补经验的，让你回来后能做完黑海岸的任务|r
+    >>本指南会带你做洛克莫丹的任务来补经验。 |cRXP_WARN_你也可以打领主大厅地下城，跳过洛克莫丹这一段|r
 step
     #label SWBoat
     .goto 1439/1,929.100,6543.600
@@ -3034,7 +2438,7 @@ step
     .goto 1455/0,-1260.5616,-4835.9769
 step
     .goto 1455/0,-1152.40,-4821.13
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .fp Ironforge >> 获取铁炉堡的飞行路径
     .target 格莱斯·瑟登
 step << Warrior
@@ -3048,7 +2452,7 @@ step << Warrior
     .train 2567 >> 训练 投掷武器
     .target 比克斯
     .goto 1455/0,-1205.65,-5042.12
-    .train 199 >> 学习双手锤
+    .train 199 >> 训练双手锤
     .goto 1455/0,-1197.27,-5041.49
     .target 布里维夫·石拳
 step << Warrior
@@ -3759,9 +3163,615 @@ RXPGuides.RegisterGuide([[
 -- step << NightElf !Druid
 --     #label start
 --     .hs >> Hearth to Auberdine
+step << NightElf
+    .goto 1439/1,577.38,6371.35
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_古博·布拉普|r 对话
+    .accept 1138 >> 接受任务 海中的水果
+    .target 古博·布拉普
+step
+    #optional
+    #completewith next
+    +|cRXP_WARN_按下 Esc，然后进入 → 选项 → 控制|r
+    >>|cRXP_WARN_勾选 "启用交互键" 并将 "与目标互动" 绑定到一个按键|r
+step
+    .goto 1439/1,438.72,7077.74--c:1439,38.213,28.754
+--  .goto 1439,38.234,28.796
+    >>|cRXP_WARN_==注意你的呼吸条==|r
+    >>|cRXP_WARN_潜入水下，游到船只后方的外侧|r
+    >>|cRXP_WARN_在箭头指示位置，按下你的"与目标互动"快捷键，从船外拾取 |cRXP_LOOT_银色黎明的保险箱|r|r
+    >>|cRXP_WARN_如果你不想这样做，可以潜入水下游到船只的底层，然后在里面拾取 |cRXP_LOOT_银色黎明的保险箱|r|r
+    .complete 982,1 --Silver Dawning's Lockbox (1)
+    .isOnQuest 982
+step
+    #label MistVeil
+    .goto 1439/1,349.11,7133.07--c:1439,39.581,27.487
+--  .goto 1439,39.629,27.462
+    >>|cRXP_WARN_==注意你的呼吸条==|r
+    >>|cRXP_WARN_潜入水下，游到船只后方的外侧|r
+    >>|cRXP_WARN_在箭头指示位置，按下你的"与目标互动"快捷键，从船外拾取 |cRXP_LOOT_迷雾面纱的保险箱|r|r
+    >>|cRXP_WARN_如果你不想这样做，可以潜入水下游到船只的底层，然后在里面拾取 |cRXP_LOOT_迷雾面纱的保险箱|r|r
+    .complete 982,2 --Mist Veil Lockbox (1)
+    .isOnQuest 982
+step
+    #optional
+    .goto 1439/1,197.15,6964.86--c:1439,41.901,31.339
+    >>点击 |cRXP_PICK_搁浅的海洋生物|r
+    .accept 4723 >> 接受任务 搁浅的海洋生物
+    .isOnQuest 982
+
+
+----End of NE >1.49x catchup (everyone 1x) Final boat section----
+
+
+step
+    #optional
+    #completewith BoatSeaCreature
+    .goto 1439/1,47.22,6861.90,0--c:1439,44.190,33.697
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob 月夜猛虎幼崽
+    .mob Moonstalker
+    .isOnQuest 1002
+step
+    #optional
+    #completewith BoatSeaCreature
+    .goto 1439/1,91.83,6883.29,0--c:1439,43.509,33.207
+    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
+    >>|cRXP_WARN_小心它们会在低于30% 生命值时|r |T132307:0|t[逃跑] |cRXP_WARN_|r
+    .collect 5469,5,2178,1 --Strider Meat (5)
+    .mob 森林陆行鸟雏鸟
+step
+    #optional
+    #completewith BoatSeaCreature
+    >>击杀 |cRXP_ENEMY_枭兽|r，拾取它们的 |T132832:0|t|cRXP_LOOT_[小蛋]|r
+    >>|cRXP_WARN_这将在之后用于将你的|r |T133971:0|t[烹饪] |cRXP_WARN_提升至 50 级|r
+    >>|cRXP_WARN_现在不要特意去刷这个。只需记住把鸡蛋留好，并计算一下还需要多少点才能把烹饪升到50级|r
+    .collect 6889,50,90,1,0x20,cooking --Small Egg (10-49)
+    .mob 小月夜枭兽
+    .mob 狂暴的月夜枭兽
+    .mob 月夜枭兽圣者
+    .mob 月夜枭兽
+    .subzoneskip 446 --BashalAran
+    .subzoneskip 452 --Mists Edge
+--   .skill cooking,<10,1
+    .skill cooking,50,1 --XX Shows if cooking skill is between 10-50
+step
+    .goto 1439/1,-157.40,6207.81--c:1439,47.314,48.676
+    >>点击 |cRXP_PICK_神秘的红色水晶|r
+    >>|cRXP_WARN_注意 |cRXP_ENEMY_神秘的红色水晶|r 西侧的2组各2只 |cRXP_PICK_狂暴的月夜枭兽|r，彼此距离最近的那两组是联动仇恨的|r
+    .turnin 4812 >> 交任务 清洗水晶
+    .accept 4813 >> 接受任务 水晶中的碎骨
+step
+    #label BashalEnd
+    .goto 1439/1,48.66,6748.71--c:1439,44.168,36.289
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_阿斯特利安|r 对话
+    .turnin 957 >> 交任务 巴莎兰
+    .isOnQuest 957
+    .target 阿斯特利安
+step
+    #optional
+    #completewith CrabTurtle
+    >>击杀 |cRXP_ENEMY_狂暴蓟熊|r
+    >>|cRXP_WARN_小心，它们会施放|r |T135914:0|t[狂犬病] |cRXP_WARN_如果你没有足够快击杀它们（瞬发近战：在 10 分钟内减少所有生命恢复 50%）|r
+    .complete 2138,1 -- Rabid Thistle Bear slain (20)
+    .mob 狂暴蓟熊
+step
+    #label BoatSeaCreature
+    .goto 1439/1,197.15,6964.86--c:1439,41.901,31.339
+    >>点击 |cRXP_PICK_搁浅的海洋生物|r
+    .accept 4723 >> 接受任务 搁浅的海洋生物
+step
+    #optional
+    #completewith CrabTurtle
+    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r 和 |cRXP_ENEMY_森林陆行鸟|r，拾取它们的 |cRXP_LOOT_陆行鸟肉|r
+    >>|cRXP_WARN_注意|r|cRXP_ENEMY_森林陆行鸟雏鸟|r |T132307:0|t[逃跑]|cRXP_WARN_会在生命值低于 30% 时触发|r
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob 森林陆行鸟雏鸟
+    .mob 森林陆行鸟
+step
+    #optional
+    #completewith CrabTurtle
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob 月夜猛虎幼崽
+    .mob Moonstalker
+    .isOnQuest 1002
+step
+    #label CrabTurtle
+    .goto 1439/1,47.88,7433.800
+    >>点击地上的 |cRXP_PICK_搁浅的海龟|r
+    .accept 4725 >> 接受任务 搁浅的海龟
+step
+    #optional
+    #completewith next
+    .goto 1439/1,-6.10,7401.31,0--c:1439,45.004,21.344
+    .goto 1439/1,-203.18,7398.47,0--c:1439,48.013,21.409
+    .goto 1439/1,-312.37,7352.23,0--c:1439,49.680,22.468
+    .goto 1439/1,-6.10,7401.31,70,0--c:1439,45.004,21.344
+    .goto 1439/1,-36.49,7445.33,70,0--c:1439,45.468,20.336
+    .goto 1439/1,-160.15,7435.59,70,0--c:1439,47.356,20.559
+    .goto 1439/1,-203.18,7398.47,70,0--c:1439,48.013,21.409
+    .goto 1439/1,-242.42,7427.47,70,0--c:1439,48.612,20.745
+    .goto 1439/1,-312.37,7352.23,70,0--c:1439,49.680,22.468
+    .goto 1439/1,-288.33,7273.50,70,0--c:1439,49.313,24.271
+    >>击杀 |cRXP_ENEMY_暗礁蟹|r。拾取他们的 |cRXP_LOOT_优质蟹肉|r
+    >>|cRXP_WARN_如果获得不错的掉落|r，|cRXP_ENEMY_可以考虑跳过一些17级的|r |cRXP_WARN_暗礁蟹|r |cRXP_WARN_。你不必现在完成这个任务|r
+    >>|cRXP_WARN_小心！他们可以施放|r |T132155:0|t[撕裂肌肉] |cRXP_WARN_。这是顺发攻击，能造成30-55点伤害|r
+    .complete 1138,1 --Fine Crab Chunks (6)
+    .mob 暗礁蟹
+step
+    .goto 1439/1,-386.39,7219.830
+    >>|cRXP_WARN_使用|r |T134865:0|t[空的水样试管] |cRXP_WARN_在峭壁之泉河的河底使用|r
+    .complete 4762,1 --Cliffspring River Sample (1)
+    .use 12350
+step
+    #optional
+    #completewith next
+    .goto 1439/1,-406.56,7299.74,20,0--c:1439,51.118,23.670
+    .goto 1439/1,-417.70,7261.14,12 >>沿着斜坡向上前往|cRXP_PICK_传声盒323号|r--c:1439,51.288,24.554
+    .isQuestComplete 1002
+step
+    #optional
+    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
+    >>点击地上的 |cRXP_PICK_传声盒323号|r
+    .turnin 1002 >> 交任务 传声盒323号
+    .accept 1003 >> 接受任务 传声盒525号
+    .isQuestComplete 1002
+step
+    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
+    >>点击地上的 |cRXP_PICK_传声盒323号|r
+    .accept 1003 >> 接受任务 传声盒525号
+    .isQuestTurnedIn 1002
+
+
+----Start of Hunter/Druid 1x early Althalaxx section (for money+xp)----
+
+
+step << Hunter/Druid
+    #optional
+    #completewith Tower1
+    >>击杀 |cRXP_ENEMY_狂暴蓟熊|r
+    >>|cRXP_WARN_小心，它们会施放|r |T135914:0|t[狂犬病] |cRXP_WARN_如果你没有足够快击杀它们（瞬发近战：在 10 分钟内减少所有生命恢复 50%）|r
+    .complete 2138,1 -- Rabid Thistle Bear slain (20)
+    .mob 狂暴蓟熊
+step << Hunter/Druid
+    #optional
+    #completewith Tower1
+    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob 森林陆行鸟
+step << Hunter/Druid
+    #optional
+    #completewith Tower1
+    >>击杀 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob Moonstalker
+    .isOnQuest 1002
+step << Hunter
+    .goto 1439/1,-537.23,7543.01--c:1439,53.113,18.099
+    >>点击地上的 |cRXP_PICK_搁浅的海龟|r
+    .accept 4727 >> 接受任务 搁浅的海龟
+step << Hunter/Druid
+    #optional
+    #completewith Tower1
+    .goto 1439/1,-406.56,7299.74,20,0--c:1439,51.118,23.670
+    .goto 1439/1,-430.93,7269.26,30,0--c:1439,51.490,24.368
+    .goto 1439/1,-659.06,7246.69,15 >>前去找 |cRXP_FRIENDLY_巴苏尔·影击|r--c:1439,54.973,24.885
+    .isQuestAvailable 1002 << !NightElf/Hunter
+step << Hunter/Druid
+    #label Tower1
+    .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_巴苏尔·影击|r 对话
+    .turnin 965 >> 交任务 奥萨拉克斯之塔
+    .accept 966 >> 接受任务 奥萨拉克斯之塔
+    .target 巴苏尔·影击
+step << Hunter/Druid
+    #loop
+    .goto 1439/1,-675.96,7175.82,0--c:1439,55.231,26.508
+    .goto 1439/1,-739.04,7151.23,0--c:1439,56.194,27.071
+    .goto 1439/1,-729.41,7172.41,0--c:1439,56.047,26.586
+    .goto 1439/1,-675.96,7175.82,50,0--c:1439,55.231,26.508
+    .goto 1439/1,-685.00,7153.24,50,0--c:1439,55.369,27.025
+    .goto 1439/1,-710.81,7167.65,50,0--c:1439,55.763,26.695
+    .goto 1439/1,-714.22,7155.56,50,0--c:1439,55.815,26.972
+    .goto 1439/1,-739.04,7151.23,50,0--c:1439,56.194,27.071
+    .goto 1439/1,-778.08,7127.22,50,0--c:1439,56.790,27.621
+    .goto 1439/1,-810.04,7184.42,50,0--c:1439,57.278,26.311
+    .goto 1439/1,-794.85,7187.78,50,0--c:1439,57.046,26.234
+    .goto 1439/1,-761.97,7171.89,50,0--c:1439,56.544,26.598
+    .goto 1439/1,-729.41,7172.41,50,0--c:1439,56.047,26.586
+    .goto 1439/1,-709.50,7201.71,50,0--c:1439,55.743,25.915
+    >>击杀 |cRXP_ENEMY_暗滩狂热者|r，拾取他们的 |cRXP_LOOT_破旧的羊皮纸|r
+    .complete 966,1 --Worn Parchment (4)
+    .mob 暗滩狂热者
+step << Hunter/Druid
+    .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_巴苏尔·影击|r 对话
+    .turnin 966 >> 交任务 奥萨拉克斯之塔
+    .accept 967 >> 接受任务 奥萨拉克斯之塔
+    .target 巴苏尔·影击
+step << Hunter/Druid
+    #loop
+    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
+    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
+    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
+    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
+    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
+    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
+    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
+    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
+    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
+    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
+    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
+    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
+    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
+    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
+    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
+    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
+    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
+    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
+    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob 森林陆行鸟
+
+----End of Hunter/Druid 1x and SoD Warrior early Althalaxx section (for money+xp)----
+
+step
+    #optional
+    #completewith CliffCave
+    >>击杀 |cRXP_ENEMY_狂暴蓟熊|r
+    >>|cRXP_WARN_小心，它们会施放|r |T135914:0|t[狂犬病] |cRXP_WARN_如果你没有足够快击杀它们（瞬发近战：在 10 分钟内减少所有生命恢复 50%）|r
+    .complete 2138,1 -- Rabid Thistle Bear slain (20)
+    .mob 狂暴蓟熊
+step
+    #optional
+    #completewith CliffCave
+    >>击杀 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob Moonstalker
+    .isOnQuest 1002
+step
+    #optional
+    #loop
+    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
+    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
+    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
+    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
+    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
+    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
+    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
+    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
+    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
+    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
+    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
+    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
+    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
+    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
+    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
+    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
+    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
+    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
+    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob 森林陆行鸟
+    .itemcount 5469,3 --Strider Meat (3+)
+----XX Start from West Side if 3+
+step
+    #loop
+    .goto 1439/1,-571.03,7195.64,0--c:1439,53.629,26.054
+    .goto 1439/1,-608.70,7002.59,0--c:1439,54.204,30.475
+    .goto 1439/1,-318.60,7008.01,0--c:1439,49.775,30.351
+    .goto 1439/1,-260.89,7175.56,0--c:1439,48.894,26.514
+    .goto 1439/1,-203.77,7145.64,60,0--c:1439,48.022,27.199
+    .goto 1439/1,-260.89,7175.56,60,0--c:1439,48.894,26.514
+    .goto 1439/1,-304.38,7194.20,60,0--c:1439,49.558,26.087
+    .goto 1439/1,-326.91,7132.02,60,0--c:1439,49.902,27.511
+    .goto 1439/1,-318.66,7093.51,60,0--c:1439,49.776,28.393
+    .goto 1439/1,-318.60,7008.01,60,0--c:1439,49.775,30.351
+    .goto 1439/1,-386.91,7002.11,60,0--c:1439,50.818,30.486
+    .goto 1439/1,-378.46,6935.96,60,0--c:1439,50.689,32.001
+    .goto 1439/1,-416.32,6922.07,60,0--c:1439,51.267,32.319
+    .goto 1439/1,-608.70,7002.59,60,0--c:1439,54.204,30.475
+    .goto 1439/1,-588.72,7082.81,60,0--c:1439,53.899,28.638
+    .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
+    .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
+    .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
+    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
+    .collect 5469,5,2178,1 -- Strider Meat (5)
+    .mob 森林陆行鸟
+step
+    #optional
+    .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
+    >>点击地上的 |cRXP_PICK_传声盒323号|r
+    .turnin 1002 >> 交任务 传声盒323号
+    .accept 1003 >> 接受任务 传声盒525号
+    .isQuestComplete 1002
+    .subzoneskip 456,1 --Only turnin if you're nearby (Cliffspring River)
+step
+    #optional
+    #completewith next
+    #label CliffCave
+    .goto 1439/1,-656.51,6904.52,20,0--c:1439,54.934,32.721
+    .goto 1439/1,-667.91,6866.13,40 >> 前往壁泉河洞穴--c:1439,55.108,33.600
+step << Druid
+    .goto 1439/1,-660.18,6874.43
+    >>|cRXP_WARN_使用|r |T134776:0|t[空的峭壁之泉取样器] |cRXP_WARN_在峭壁之泉河洞入口处的水中使用|r
+    .complete 6122,1 --Filled Cliffspring Falls Sampler (1)
+    .isOnQuest 6122
+step
+    #label CaveMushrooms
+    .goto 1439/1,-690.31,6751.29,12,0
+    .goto 1439/1,-706.68,6748.23,12,0
+    .goto 1439/1,-719.13,6787.530,12,0
+    >>拾取地上的 |cRXP_LOOT_粗柄蘑菇|r 和 |cRXP_LOOT_毒帽蘑菇|r
+    >>|cRXP_WARN_待在上层区域。如果上侧尽头没有 |cRXP_LOOT_毒帽蘑菇|r，就跳下去到下方南侧的房间获取一个|r
+    >>|cRXP_WARN_小心 |cRXP_ENEMY_雷鳞御浪者|r 会施放|r |T135836:0|t[水流喷射] |cRXP_WARN_（远程瞬发：对附近敌人造成伤害并将其击退）——确保你站在不会被击退到洞穴下层的位置|r
+    .complete 947,1 --Scaber Stalk (5)
+    .goto 1439/1,-663.45,6877.49,8,0
+    .goto 1439/1,-679.17,6848.67,8,0
+    .goto 1439/1,-666.73,6819.41,8,0
+    .goto 1439/1,-680.48,6779.67,8,0
+    .goto 1439/1,-663.45,6877.49,8,0
+    .goto 1439/1,-679.17,6848.67,8,0
+    .goto 1439/1,-666.73,6819.41,8,0
+    .goto 1439/1,-680.48,6779.67,8,0
+    .goto 1439/1,-663.45,6877.49
+    .complete 947,2 --Death Cap (1)
+    .goto 1439/1,-685.72,6746.49
+-- step << NightElf !Druid
+--     #softcore
+--     #optional
+--     #completewith CavetoAuber
+--     .deathskip >> Die and respawn at the |cRXP_FRIENDLY_Spirit Healer|r
+--     .target Spirit Healer
+step << skip --logout skip
+    #optional
+    #label MushroomLS
+    #completewith CavetoAuber
+    .goto 1439/1,-658.48,6825.26--c:1439,54.964,34.536
+    .goto 1439/1,209.99,6739.19,20 >>|cRXP_WARN_跳到洞穴顶层最高的岩石上，调整角色位置直到看起来像是漂浮状态，然后通过登出重新登入执行返回角色选择跳过|r--c:1439,41.705,36.507
+step
+    #completewith CavetoAuber
+    >>击杀 |cRXP_ENEMY_森林陆行鸟雏鸟|r。拾取它们的 |cRXP_LOOT_陆行鸟肉|r
+    >>|cRXP_WARN_小心它们会在低于30% 生命值时|r |T132307:0|t[逃跑] |cRXP_WARN_|r
+    .collect 5469,5,2178,1 --Strider Meat (5)
+    .mob 森林陆行鸟雏鸟
+    .isQuestAvailable 2178
+step
+    #requires MushroomLS
+    #completewith CavetoAuber
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    .complete 1002,1 -- Moonstalker Fang (6)
+    .mob 月夜猛虎幼崽
+    .mob Moonstalker
+    .isOnQuest 1002
+step
+    #optional
+    #label CavetoAuber
+    #completewith CliffspringEnd
+    .subzone 442 >> 前往奥伯丁
+step
+    #label CliffspringEnd
+    .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_桑迪斯·织风|r 对话
+    .turnin 4762 >> 交任务 壁泉河
+    .accept 4763 >> 接受任务 黑木熊怪的堕落
+    .target 桑迪斯·织风
+step
+    .goto 1439/1,472.32,6556.100
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥兰达利亚·夜歌|r 对话
+    .accept 2178 >> 接受任务 炖陆行鸟
+    .turnin 2178 >> 交任务 炖陆行鸟
+    .target 奥兰达利亚·夜歌
+    .skill cooking,<10,1 -- step only displays if skill is 10 or higher
+    .itemcount 5469,5 -- strider meat (5)
+step << Druid
+    #optional
+    .isOnQuest 6122
+    .goto 1439/1,472.32,6556.100
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥兰达利亚·夜歌|r 对话
+    .turnin 6122 >> 交任务 毒水之源
+    .accept 6123 >> 接受任务 收集解药
+    .target 奥兰达利亚·夜歌
+step << Druid
+    #optional
+    .isQuestTurnedIn 6123
+    .goto 1439/1,472.32,6556.100
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥兰达利亚·夜歌|r 对话
+    .accept 6123 >> 接受任务 收集解药
+    .target 奥兰达利亚·夜歌
+step << !NightElf
+    #optional
+    .goto 1439/1,489.41,6506.36--c:1439,37.439,41.839
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_考古学家霍莉|r 对话
+    .accept 729 >> 接受任务 健忘的勘察员
+    .target 考古学家霍莉
+    .isQuestComplete 2138
+step
+    .goto 1439/1,445.66,6535.79--c:1439,38.107,41.165
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_高尔博德·钢手|r 对话
+    .turnin 982 >> 交任务 深不可测的海洋
+    .target 高尔博德·钢手
+step << !NightElf
+    .goto 1439/1,489.41,6506.36--c:1439,37.439,41.839
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_考古学家霍莉|r 对话
+    .accept 729 >> 接受任务 健忘的勘察员
+    .target 考古学家霍莉
+step
+    .goto 1439/1,397.45,6437.50--c:1439,38.843,43.416
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨纳瑞恩·绿树|r 对话
+    .turnin 2138 >> 交任务 清除疫病
+    .accept 2139 >> 接受任务 萨纳瑞恩的希望
+    .target 萨纳瑞恩·绿树
+    .isQuestComplete 2138
+step
+    .goto 1439/1,397.45,6437.50--c:1439,38.843,43.416
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨纳瑞恩·绿树|r 对话
+    .accept 2139 >> 接受任务 萨纳瑞恩的希望
+    .target 萨纳瑞恩·绿树
+    .isQuestTurnedIn 2138
+step
+    .goto 1439/1,472.32,6438.64
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哨兵戈琳达·纳希恩|r 对话
+    >>选择 |T135641:0|t[曲木匕首] 作为奖励，因为你应该留一把 |T135641:0|t[|cRXP_WARN_匕首|r] |cRXP_WARN_以便稍后完成你的|r |T132290:0|t[|cRXP_WARN_毒药|r] |cRXP_WARN_任务|r << Rogue
+    .turnin 4813 >> 交任务 水晶中的碎骨
+    .target 哨兵戈琳达·纳希恩
+step
+    .goto 1439/1,467.08,6409.38
+    >>|cRXP_WARN_在奥伯丁月亮井|r|cRXP_WARN_使用|r |T133748:0|t[空的净化碗]
+    .collect 12347,1,4763,1 --Filled Cleansing Bowl (1)
+    .use 12346
+    .isOnQuest 4763
+step
+    .goto 1439/1,497.08,6427.72--c:1439,37.322,43.640
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_巴瑞萨斯·月影|r 对话
+    .turnin 947 >> 交任务 洞中的蘑菇
+    .accept 948 >> 接受任务 安努
+    .target 巴瑞萨斯·月影
 step
     .goto 1439/1,504.41,6402.39
-    >>点击 |cRXP_PICK_通缉告示|r
+    >>点击 |cRXP_PICK_通缉布告|r
+    .accept 4740 >> 接受任务 通缉：莫克迪普！
+-- step << NightElf !Druid
+--     .goto 1439,36.767,44.285
+--     #optional
+--     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Laird|r
+--     .accept 6343 >> Accept Return to Nessa
+--     .isQuestAvailable 6343
+--     .target Laird
+step
+    #optional
+    .goto 1439/1,577.38,6371.35
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_古博·布拉普|r 对话
+    .turnin 1138 >> 交任务 海中的水果
+    .target 古博·布拉普
+    .isQuestComplete 1138
+step
+    #optional
+    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
+    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_温尼斯·布莱葛|r 对话
+    .turnin 4723 >> 交任务 搁浅的海洋生物
+    .turnin 4725 >> 交任务 搁浅的海龟
+    .target 温尼斯·布莱葛
+    .isOnQuest 4723
+step
+    #optional
+    #label End
+    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
+    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_温尼斯·布莱葛|r 对话
+    .turnin 4725 >> 交任务 搁浅的海龟
+    .turnin 4727 >> 交任务 搁浅的海龟 << Hunter
+    .target 温尼斯·布莱葛
+
+
+----Start of Druid Quest section----
+
+
+step << Druid
+    #optional
+    .goto 1439/1,328.28,5942.80,0--c:1439,39.899,54.745
+    .goto 1439/1,309.81,5878.00,0--c:1439,40.181,56.229
+    .goto 1439/1,369.68,6014.98,50,0--c:1439,39.267,53.092
+    .goto 1439/1,337.78,5999.61,50,0--c:1439,39.754,53.444
+    .goto 1439/1,306.34,5961.14,50,0--c:1439,40.234,54.325
+    .goto 1439/1,328.28,5942.80,50,0--c:1439,39.899,54.745
+    .goto 1439/1,309.81,5878.00,50,0--c:1439,40.181,56.229
+    .goto 1439/1,361.75,5858.70,50,0--c:1439,39.388,56.671
+    .goto 1439/1,374.66,5871.32,50,0--c:1439,39.191,56.382
+    .goto 1439/1,324.48,5918.57,50,0--c:1439,39.957,55.300
+    .goto 1439/1,365.42,5971.88,50,0--c:1439,39.332,54.079
+    .xp 16 >> 刷怪升级到16级
+    .mob Blackwood Pathfinder
+    .mob Blackwood Windtalker
+step << Skyborne Druid
+    .goto 1439/1,766.22,6591.78--c:1439,33.213,39.883
+    .zone Teldrassil >> 乘船前往达纳苏斯
+    .zoneskip Darnassus
+step << Skyborne Druid
+    .goto 1438/1,841.56,8640.79
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维斯派塔斯|r 对话
+    .fp Teldrassil >> 开启泰达希尔的飞行路径
+    .target 维斯派塔斯
+step << NightElf Druid
+    #optional
+    #completewith DruidLesson
+    .goto 1439/1,561.66,6343.27
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯莱斯·月羽|r 对话
+    .fly Teldrassil >> 飞往泰达希尔
+    .target 凯莱斯·月羽
+step << NightElf Druid
+    #optional
+    .goto 1438/1,950.52,8694.07
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_尼莎·影歌|r 对话
+    .turnin 6343 >> 交任务 飞回泰达希尔
+    .target 尼莎·影歌
+step << Druid
+    #optional
+    #label DruidLesson
+    #completewith next
+    .goto 1438/1,965.80,8780.95
+    .zone Darnassus >> 进入通往达纳苏斯的紫色传送门
+step << Druid
+    .goto 1457/1,2563.98,10179.00
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛斯雷·驭熊者|r 对话
+    .accept 26 >> 接受任务 必修的课程
+    .trainer >> 训练你的职业技能
+    .target 玛斯雷·驭熊者
+step << Druid
+    #optional
+    #completewith next
+    .abandon 729 >> 放弃任务“健忘的勘察员”来接受任务“黑海岸的麻烦事”
+step << NightElf Druid
+    .goto 1438/1,2607.86,9641.94
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_首席考古学家杜瑟·灰胡|r 对话
+    .accept 730 >> 接受任务 黑海岸的麻烦事
+    .target 首席考古学家杜瑟·灰胡
+step << Druid
+    #optional
+	#completewith TotL
+	.cast 18960 >> 施放传送：月光林地
+	.zoneskip Moonglade
+step << Druid
+    .goto 1450/1,-2676.22,8019.01
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德迪利特·星焰|r 对话
+    .turnin 26 >> 交任务必修的课程
+    .accept 29 >> 接受任务湖中试炼
+    .target 德迪利特·星焰
+step << Druid
+    .goto 1450/1,-2595.43,7697.24
+    >>游入月神湖
+    >>打开一个 |cRXP_PICK_神殿灵珠容器|r。拾取 |T134125:0|t[神殿灵珠]
+    >>|cRXP_WARN_它可能会在水下的不同位置刷新|r
+    .collect 15877,1,29,1 -- Shrine Bauble (1)
+step << Druid
+    #optional
+    #completewith next
+    .cast 18960 >> 施放传送：月光林地
+    .itemcount 15877,1 -- Shrine Bauble (1)
+step << Druid
+    .goto 1450/1,-2212.85,7854.68
+    >>|cRXP_WARN_在雷姆洛斯神殿使用|r |T134125:0|t[神殿灵珠] |cRXP_WARN_|r
+    .complete 29,1 --Complete the Trial of the Lake.
+    .use 15877
+step << Druid
+    #label TotL
+    .goto 1450/1,-2224.18,7874.23
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塔加里|r 对话
+    .turnin 29 >> 交任务湖中试炼
+    .accept 272 >> 接受任务 海狮试炼
+    .target 塔加里
+step << Druid
+    #optional
+    .hs >> 炉石回黑海岸
+    .zoneskip Darkshore
+
+----End of Druid Quest section----
+
+step
+    .goto 1439/1,504.41,6402.39
+    >>点击 |cRXP_PICK_通缉布告|r
     .accept 4740 >> 接受任务 通缉：莫克迪普！
 step << NightElf
     .goto 1439/1,489.41,6506.36--c:1439,37.439,41.839
@@ -3833,7 +3843,7 @@ step
 step
     #optional
     #completewith CompleteFangs
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
     .mob Moonstalker
@@ -4159,6 +4169,7 @@ step
     .turnin 4731 >> 交任务 搁浅的海龟
     .turnin 4732 >> 交任务 搁浅的海龟 << Hunter
     .turnin 4733 >> 交任务 搁浅的海洋生物 << Hunter
+    .accept 87760 >> 接受任务 神圣潜水员 << Hunter
     .target 温尼斯·布莱葛
 step
     #optional
@@ -4348,7 +4359,7 @@ step
     .goto 1439/1,-533.04,7111.41,60,0--c:1439,53.049,27.983
     .goto 1439/1,-514.38,7184.38,60,0--c:1439,52.764,26.312
     .goto 1439/1,-571.03,7195.64,60,0--c:1439,53.629,26.054
-    >>击杀 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
+    >>杀死 |cRXP_ENEMY_月夜猛虎幼崽|r 和 |cRXP_ENEMY_月夜猛虎|r。拾取它们的 |cRXP_LOOT_月夜猛虎的牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
     .mob Moonstalker
@@ -4490,7 +4501,7 @@ step
     >>|cRXP_WARN_这个任务非常困难|r
     .target 机械打手4100型
     .isOnQuest 2078 << Warrior/Paladin/Rogue/Shaman
-step
+step << !Hunter
     #label Turtle4727
     .goto 1439/1,-537.23,7543.01--c:1439,53.113,18.099
     >>点击地上的 |cRXP_PICK_搁浅的海龟|r
@@ -4531,7 +4542,11 @@ step
     #sticky
     #label DeleteGyromast
     #optional
-    .destroy 7442 >> 从背包中删除|T134459:0|t|T134459:0|t[基尔卡克的钥匙]，因为不再需要了
+    .destroy 7442 >> 从你的背包中摧毁 |T134459:0|t[Gyromast's 钥匙]，因为不再需要了
+step << Hunter
+    .goto 1439/1,-235.08,7796.23--c:Darkshore,48.5,12.3
+    >>游到海里寻找 |cRXP_ENEMY_雷鳞兽王|r。击杀她并拾取她掉落的 |T134924:0|t[|cRXP_LOOT_深渊统御法杖|r]
+    .complete 87760,1 --Rod of Deep Dominion (1)
 step << !NightElf/!Dwarf Hunter/!Human Hunter/!Druid
     #completewith BeachedCloak
     #map Darkshore
@@ -4582,6 +4597,7 @@ step << !NightElf !Hunter
     #completewith next
     .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
+    .subzoneskip 442
 step << !NightElf
     .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_桑迪斯·织风|r 对话
@@ -4742,12 +4758,19 @@ step << NightElf/Dwarf Hunter/Human Hunter/Skyborne Hunter
     #completewith next
     .hs >> 炉石回到奥伯丁
     .cooldown item,6948,>0,1
-step
+step << !Hunter
     #label BeachedCloak
     .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
     .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_温尼斯·布莱葛|r 对话
     .turnin 4727 >> 交任务 搁浅的海龟
+    .target 温尼斯·布莱葛
+step << Hunter
+    #label BeachedCloak
+    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
+    .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_温尼斯·布莱葛|r 对话
+    .turnin 87760 >> 交任务 神圣潜水员
     .target 温尼斯·布莱葛
 step
     #requires DeleteGyromast
@@ -4990,7 +5013,7 @@ step << Warlock
     .goto 1453/0,1015.33,-8978.9,15 >> 前往屠宰场，进入地下室
 step << Warlock
     .goto 1453/0,1029.98,-8971.01
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_厄苏拉·德林|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_厄苏拉·德林|r 对话
     .trainer >> 训练你的职业技能
     .target 厄苏拉·德林
 step << Warlock/Priest
@@ -5155,7 +5178,7 @@ step << !Skyborne
     #completewith orcs
     .goto 1453/0,484.200,-8832.500
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_杜加尔·朗德瑞克|r 对话
-    .fly Redridge >> 飞往赤脊山 << !NightElf !Dwarf/!Hunter
+    .fly Redridge >> 飞往赤脊山 << !NightElf !(Dwarf Hunter)
     .fp Stormwind >> 开启暴风城的飞行点 << NightElf/Dwarf Hunter
     .target 杜加尔·朗德瑞克
     .zoneskip Redridge Mountains
@@ -5176,7 +5199,7 @@ step
 step
     .goto 1433/0,-2237.93,-9443.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_菲尔顿副队长|r 对话
-    .turnin 244 >> 交任务豺狼人的入侵
+    .turnin 244 >> 交任务 豺狼人的入侵
     .accept 246 >> 接受任务 审时度势
     .accept 98407 >>接受任务 力量的展示
     .target 菲尔顿副队长
@@ -5206,7 +5229,7 @@ step
 step
     .group
     .goto 1433/0,-2208.600,-9243.500
-    >>点击 |cRXP_PICK_通缉告示|r
+    >>点击 |cRXP_PICK_通缉布告|r
     .accept 95999 >>接受任务 通缉：焚化者加因姆
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_所罗门镇长|r 对话
@@ -5266,7 +5289,7 @@ step << Warlock
     .turnin 34 >> 交任务不速之客
 step << Rogue
     .goto 1433/0,-2180.19,-9328.21
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_卢修斯|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
     .turnin 2281 >> 交任务 赤脊山的联络员
     .accept 2282 >> 接受任务 奥瑟尔伐木场
     .target Lucius
@@ -5328,7 +5351,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_菲尔顿副队长|r 对话
 	.target 菲尔顿副队长
     .goto 1433/0,-2237.28,-9443.750
-    .turnin 244 >> 交任务豺狼人的入侵
+    .turnin 244 >> 交任务 豺狼人的入侵
     .accept 246 >> 接受任务 审时度势
 step
     #completewith next
@@ -5456,7 +5479,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_治安官马瑞斯|r 对话
 	.target 治安官马瑞斯
     .goto 1433/0,-2298.06,-9284.04
-    .turnin 20 >> 交任务 黑石氏族的威胁
+    .turnin 20 >> 交任务黑石氏族的威胁
     .turnin 98387 >>交任务 黑石封锁
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_工头奥斯洛|r 对话
@@ -5512,7 +5535,7 @@ step
     .goto 1433/0,-2152.62,-9216.430
     .turnin 131 >> 交任务 水仙诉衷情
 step << Rogue
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_卢修斯|r 对话
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
 	.target Lucius
     .goto 1433/0,-2180.19,-9328.21
     .turnin 2282 >> 交任务 奥瑟尔伐木场
@@ -5749,7 +5772,7 @@ step << Warlock
     .goto 1453/0,1015.33,-8978.9,15 >> 前往屠宰场，进入地下室
 step << Warlock
     .goto 1453/0,1029.98,-8971.01
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_厄苏拉·德林|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_厄苏拉·德林|r 对话
     .trainer >> 训练你的职业技能
     .target 厄苏拉·德林
 step << Warlock
@@ -5821,7 +5844,7 @@ step << Rogue
     .goto 1453/0,323.43,-8817.83,5 >> 进入 SI:7 总部。前往楼上，前去找 |cRXP_FRIENDLY_马迪亚斯·肖尔大师|r
 step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_马迪亚斯·肖尔大师|r 对话
-    .accept 2360 >> 接受任务 马迪亚斯和迪菲亚盗贼
+    .accept 2360 >> 接受任务马迪亚斯和迪菲亚盗贼
     .goto 1453/0,362.28,-8815.23
     .target 马迪亚斯·肖尔大师
 step << Warrior
@@ -5860,7 +5883,7 @@ step << !Dwarf Rogue
     .goto 1431/0,432.11,-10878.75,50,0
     .goto 1431/0,551.72,-10688.13
     >>击杀|cRXP_ENEMY_小型结网毒蜘蛛|r和|cRXP_ENEMY_结网毒蜘蛛|r，拾取|cRXP_LOOT_小毒囊|r和|cRXP_LOOT_粘糊的蜘蛛腿|r
-    >>|cRXP_WARN_你需要一个|cRXP_LOOT_小毒囊|r来做成|r |T134437:0|t[抗毒药剂] |cRXP_WARN_，后面用来解除|r |T136230:0|t[赞吉尔之触] |cRXP_WARN_的debuff|r
+    >>|cRXP_WARN_你需要一个|cRXP_LOOT_小毒囊|r来做成|r |T134437:0|t|T136230:0|t[抗毒药剂] |cRXP_WARN_，后面用来解除|r |T136230:0|t|T136230:0|t[赞吉尔之触] |cRXP_WARN_的debuff|r
     >>|cRXP_WARN_把|cRXP_LOOT_粘糊的蜘蛛腿|r留着后面用|r
     >>|cRXP_WARN_如果你有一个|r |T626003:0|t|cFFF48CBA圣骑士|r|cRXP_WARN_、|r |T625999:0|t|cFFFF7C0A德鲁伊|r |cRXP_WARN_或者|r |T626006:0|t|cFF0070DD萨满|r |cRXP_WARN_朋友，你可以跳过这一步并请他们为你移除它|r
     .collect 1475,1,2359,1 -- Small Venom Sac (1)
@@ -5875,12 +5898,12 @@ step << Rogue
     +|cRXP_WARN_==注意接下来的内容==|r
     >>|cRXP_WARN_按下 Esc，然后进入 → 选项 → 控制|r
     >>|cRXP_WARN_勾选 "启用交互键" 并将 "与目标互动" 绑定到一个按键|r
-    >>|cRXP_WARN_另外，建议启用敌方姓名板 (默认按键：V) 这样可以在塔内的一些拐角处看到躲在后面的敌人|r
+    >>|cRXP_WARN_另外，建议启用敌方姓名板（默认按键：V）这样可以在塔内的一些拐角处看到躲在后面的敌人|r
 step << Rogue
     .goto 1436/0,619.17,-11035.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_密探吉尔妮|r 对话
     >>|cRXP_WARN_你必须完成此任务才能解锁|r |T132290:0|t[毒药]。
-    .turnin 2360 >> 交任务马迪亚斯和迪菲亚盗贼
+    .turnin 2360 >> 交任务 马迪亚斯和迪菲亚盗贼
     .accept 2359 >> 接受任务 克拉文之塔
     .target Agent Kearnen
 step << Rogue
@@ -5902,7 +5925,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith Mortwake
-    +|cRXP_WARN_如果你还没有装备|r |T135641:0|t[弯曲木匕首] |cRXP_WARN_，并且当前没有装备|r |T135641:0|t[匕首] |cRXP_WARN_，请在此任务中装备它|r
+    +|cRXP_WARN_如果你还没有装备|r|T135641:0|t[匕首]|cRXP_WARN_，请为这个任务装备上|r|T135641:0|t[曲木匕首]|cRXP_WARN_ |r
     .use 15396
     .itemcount 15396,1
 step << Rogue
@@ -5998,7 +6021,7 @@ step << Rogue
     #requires AntiVenomEnd2 << Rogue
     .goto 1453/0,362.28,-8815.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_马迪亚斯·肖尔大师|r 对话
-    >>|cRXP_WARN_如果你之前切换成了|r |T135641:0|t[匕首] |cRXP_WARN_，记得重新装备你的主武器|r << Rogue
+    >>|cRXP_WARN_如果你之前切换成了|r |T135641:0|t[匕首] |cRXP_WARN_，记得重新装备上你的主武器|r << Rogue
     .turnin 2359 >> 交任务克拉文之塔
     .target 马迪亚斯·肖尔大师
 
@@ -6191,13 +6214,13 @@ step
     .accept 5321 >> 接受任务 苏醒者已醒
     .target Kerlonian Evershade
     .isQuestTurnedIn 731 --Only shows if Prospector was already escorted
-step
-    #optional
-    .isOnQuest 5321
-    .goto 1439/1,34.78,5001.570
-    >>打开 |cRXP_PICK_克罗尼亚的箱子|r。拾取 |T134229:0|t[|cRXP_LOOT_唤醒号角|r]
-    .complete 5321,1 -- Horn of Awakening (1)
-    .isQuestTurnedIn 731 --Only shows if Prospector was already escorted
+--step
+--    #optional
+--    .isOnQuest 5321
+--    .goto 1439/1,34.78,5001.570
+--    >>Open |cRXP_PICK_Kerlonian's Chest|r. Loot it for the |T134229:0|t[|cRXP_LOOT_Horn of Awakening|r]
+--    .complete 5321,1 -- Horn of Awakening (1)
+--    .isQuestTurnedIn 731 --Only shows if Prospector was already escorted
 step
     #sticky
     #label prospector
@@ -6326,19 +6349,19 @@ step
     .accept 5321 >> 接受任务 苏醒者已醒
     .target Kerlonian Evershade
     .itemcount 13536,<1 --Horn of Awakening
-step
-    .isOnQuest 5321
-    .goto 1439/1,34.78,5001.570
-    >>打开 |cRXP_PICK_克罗尼亚的箱子|r。拾取 |T134229:0|t[|cRXP_LOOT_唤醒号角|r]
-    .complete 5321,1 -- Horn of Awakening (1)
-    .itemcount 13536,<1 --Horn of Awakening
+--step
+--    .isOnQuest 5321
+--    .goto 1439/1,34.78,5001.570
+--    >>Open |cRXP_PICK_Kerlonian's Chest|r. Loot it for the |T134229:0|t[|cRXP_LOOT_Horn of Awakening|r]
+--    .complete 5321,1 -- Horn of Awakening (1)
+--    .itemcount 13536,<1 --Horn of Awakening
 step
     #label Kerlonian
     .goto 1439/1,206.400,4402.500
     >>|cRXP_WARN_护送 |cRXP_FRIENDLY_克罗尼亚|r 去他的|cRXP_WARN_在黑海岸的背包处|r|r
     .use 13536 >> |cRXP_WARN_每当|r|cRXP_LOOT_克罗尼亚|r|cRXP_WARN_在他身边睡着时，就吹|cRXP_FRIENDLY_ |T134229:0|t[|r唤醒号角|r]
     >>|cRXP_WARN_尽可能避免在主干道上奔跑。只有当你在路上时敌人才会刷新|r
-    .complete 5321,2
+    .complete 5321,1
     .isOnQuest 5321
 step
     #label AshenStart
@@ -6449,7 +6472,7 @@ step << Hunter
     #sticky
     .goto 1440/1,663.38,2365.17
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_波尔温|r 对话
-    .trainer >> 训练你的宠物技能
+    .trainer >> 学习你的宠物技能
     .target Bolyun
 --XX Train in darn at 20 on 2x
 step << Hunter
@@ -6750,7 +6773,7 @@ step
     >>|T134797:0|t[水下呼吸饮剂] --5996
     >>|T134304:0|t[鱼人的鳍] --1468
     >>|T134321:0|t[粘糊的蜘蛛腿] --2251
-    >>|T133970:0|t[狼肋排] --1015
+    >>|T133970:0|t|T133970:0|t[狼肋排] --1015
 step << Dwarf Hunter/Human Hunter/Skyborne Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊琳尼雅·月火|r 对话
     .skipgossipid 96881
@@ -6831,7 +6854,7 @@ step
     .abandon 168 >> 放弃任务 收集记忆
 step
     .goto 1439/1,504.41,6402.39
-    >>点击 |cRXP_PICK_通缉告示|r
+    >>点击 |cRXP_PICK_通缉布告|r
     .accept 4740 >> 接受任务 通缉：莫克迪普！
 step
     .goto 1439/1,497.08,6427.72--c:1439,37.322,43.640
@@ -7089,11 +7112,11 @@ step
     >>|cRXP_WARN_这是一个限时任务，你必须在20分钟内护送他到他的背包处|r
     .accept 5321 >> 接受任务 苏醒者已醒
     .target Kerlonian Evershade
-step
-    .goto 1439/1,34.78,5001.570
-    >>打开 |cRXP_PICK_克罗尼亚的箱子|r。拾取 |T134229:0|t[|cRXP_LOOT_唤醒号角|r]
-    .complete 5321,1 -- Horn of Awakening (1)
-    .isOnQuest 5321
+--step
+--    .goto 1439/1,34.78,5001.570
+--    >>Open |cRXP_PICK_Kerlonian's Chest|r. Loot it for the |T134229:0|t[|cRXP_LOOT_Horn of Awakening|r]
+--    .complete 5321,1 -- Horn of Awakening (1)
+--    .isOnQuest 5321
 step
     #completewith volcorEnd
     .goto 1440/1,128.01,3305.31
@@ -7131,7 +7154,7 @@ step
     >>|cRXP_WARN_护送 |cRXP_FRIENDLY_克罗尼亚|r 去他的|cRXP_WARN_在黑海岸的背包处|r|r
     .use 13536 >> |cRXP_WARN_每当|r|cRXP_LOOT_克罗尼亚|r|cRXP_WARN_在他身边睡着时，就吹|cRXP_FRIENDLY_ |T134229:0|t[|r唤醒号角|r]
     >>|cRXP_WARN_尽可能避免在主干道上奔跑。只有当你在路上时敌人才会刷新|r
-    .complete 5321,2
+    .complete 5321,1
     .isOnQuest 5321
 step
     #completewith tower

@@ -109,7 +109,7 @@ step << Hunter/Mage/Priest
     .goto 1411/1,-4214.45,-565.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多克纳|r 对话
     >>|cRXP_BUY_从她那里|r|cRXP_BUY_购买|r |T132794:0|t[清凉的泉水] << !Hunter
-    >>|cRXP_BUY_购买|r |T132382:0|t[粗糙的箭矢] |cRXP_BUY_向她购买|r << Hunter
+    >>|cRXP_BUY_购买|r |T132382:0|t[劣质箭]|cRXP_BUY_从她那里|r << Hunter
     .collect 159,10,6394,1 << !Hunter --Refreshing Spring Water (10)
     .collect 2512,1000,6394,1 << Hunter --Rough Arrow (1000)
     .target 多克纳
@@ -154,7 +154,7 @@ step << Warlock
     .goto 1411/1,-4319.67,-169.190,40,0
     .goto 1411/1,-4303.28,-186.46,40,0
     .goto 1411/1,-4281.07,-148.75,40,0
-    >>击杀 |cRXP_ENEMY_邪灵劣魔|r. 拾取 |cRXP_LOOT_邪灵劣魔的徽记|r
+    >>击杀 |cRXP_ENEMY_邪灵劣魔|r，拾取 |cRXP_LOOT_邪灵劣魔的徽记|r
     .complete 1485,1 --Vile Familiar Head (6)
     .mob 邪灵劣魔
 step
@@ -373,7 +373,7 @@ step << !Rogue !Shaman
     .goto 1411/1,-4214.45,-565.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多克纳|r 对话
     >>|cRXP_BUY_从她那里|r|cRXP_BUY_购买|r |T132794:0|t[清凉的泉水] << !Rogue !Warrior !Hunter !Shaman
-    >>|cRXP_BUY_购买|r |T132382:0|t[粗糙的箭矢] |cRXP_BUY_向她购买|r << Hunter
+    >>|cRXP_BUY_购买|r |T132382:0|t[劣质箭]|cRXP_BUY_从她那里|r << Hunter
     .collect 159,15,6394,1 << !Rogue !Warrior !Hunter !Shaman --Refreshing Spring Water (15)
     .collect 2512,1000,6394,1 << Hunter --Rough Arrow (1000)
     .vendor >> 把垃圾物品卖给商人
@@ -569,7 +569,7 @@ step
     .goto 1411/1,-4214.45,-565.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多克纳|r 对话
     >>|cRXP_BUY_从她那里|r|cRXP_BUY_购买|r |T132794:0|t[清凉的泉水] << !Rogue !Warrior !Hunter !Shaman
-    >>|cRXP_BUY_购买|r |T132382:0|t[粗糙的箭矢] |cRXP_BUY_向她购买|r << Hunter
+    >>|cRXP_BUY_购买|r |T132382:0|t[劣质箭]|cRXP_BUY_从她那里|r << Hunter
     .collect 159,5,6394,1 << !Rogue !Warrior !Hunter !Shaman --Refreshing Spring Water (5)
     .collect 2512,1000,6394,1 << Hunter --Rough Arrow (1000)
     .vendor >> 把垃圾物品卖给商人
@@ -587,7 +587,7 @@ step
     .target 高内克
 step << Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_史克里克|r 和 |cRXP_FRIENDLY_坎纳甘·地鸣|r 对话
-    .train 8042 >> 学习 |T136026:0|t[大地震击]
+    .train 8042 >> 影袭 |T136026:0|t[大地震击]
     .goto 1411/1,-4203.87,-623.92
     .accept 1516 >>接受任务 大地的召唤
     .goto 1411/1,-4204.4,-629.91
@@ -1070,7 +1070,7 @@ step << Shaman
 step << Shaman
     #completewith next
     #requires Shrine
-    .cast 8202 >>|cRXP_WARN_使用 |T134743:0|t[大地显形图腾]|r
+    .cast 8202 >>|cRXP_WARN_使用|r |T134743:0|t[大地灵契]
     .use 6635
 step << Shaman
     #label CallOE1
@@ -1159,6 +1159,8 @@ step << !Rogue !Warrior
     >>|cRXP_WARN_这会解锁一个任务。如果你已经有2个专业技能，跳过此步骤|r
     .train 7411 >> 训练 |T136244:0|t[附魔]
     .target Pa'zula
+step << !Rogue !Warrior
+    #optional
 step << !Rogue !Warrior
     .goto 1411/1,-4960.000,-791.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_帕祖拉|r 对话
@@ -1588,7 +1590,7 @@ step
     .mob +Ridgeshade Creeper
 step
     .goto 1411/1,-4565.700,-192.300
-    >>击杀|cRXP_ENEMY_乌科斯之灾|r（精英）。拾取他的 |T133628:0|t[|cRXP_LOOT_乌克尔遗失的背包|r]
+    .use 275722 >>击杀|cRXP_ENEMY_乌科斯之灾|r（精英怪）。拾取他的 |T133628:0|t[|cRXP_LOOT_乌克尔遗失的背包|r]。使用它来接取任务
     >>|cRXP_WARN_这很难！如果可能的话组队。如果你无法击杀，就跳过此步骤|r
     .collect 275722,1,96876 --Ukor's Lost Pack (x1)
     .accept 96876 >>接受任务 乌克尔遗失的背包
@@ -2534,7 +2536,7 @@ step
     .vendor >> 出售垃圾物品并修理装备
     .target 特莱耶克
     .isOnQuest 808
-step
+step << !Rogue !Warrior
     .goto 1411/1,-4960.100,-791.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_帕祖拉|r 对话
     .turnin 96873 >>交任务 脖子上的麻烦
@@ -2687,7 +2689,7 @@ step << Hunter
     .goto 1411/1,-4704.07,275.31
     >>进入碉堡内部
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索塔尔|r 对话，NPC在里面
-    .turnin 6062 >>交任务 驯服野兽
+    .turnin 6062 >>交任务  驯服野兽
     .accept 6083 >>接受任务 驯服野兽
     .target 索塔尔
     .isQuestComplete 6062
@@ -2716,7 +2718,7 @@ step << Hunter
     .goto 1411/1,-4704.07,275.31
     >>进入碉堡内部
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索塔尔|r 对话，NPC在里面
-    .turnin 6083 >>交任务 驯服野兽
+    .turnin 6083 >>交任务  驯服野兽
     .accept 6082 >>接受任务 驯服野兽
     .target 索塔尔
     .isQuestTurnedIn 6062
@@ -2741,7 +2743,7 @@ step << Hunter
     .goto 1411/1,-4704.07,275.31
     >>进入碉堡内部
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索塔尔|r 对话，NPC在里面
-    .turnin 6082 >>交任务 驯服野兽
+    .turnin 6082 >>交任务  驯服野兽
     .accept 6081 >>接受任务 训练野兽
     .target 索塔尔
     .isQuestTurnedIn 6062
@@ -2764,11 +2766,6 @@ step << Hunter
     .accept 840 >>接受任务 部落的新兵
     .target 塔克林·寻路者
     .xp <10,1
-step << Hunter/Shaman
-    .goto 1411/1,-4241.94,742.37
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莎|r 对话
-    .accept 816 >>接受任务 刻骨铭心的伤痛
-    .target 米莎·托克伦
 step << Warrior
     .goto 1411/1,-4827.27,311.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塔绍尔·锯痕|r 对话
@@ -2833,6 +2830,11 @@ step << !Hunter
     .mob 钢鬃传令兵
     .complete 837,4 --Razormane Battleguard (4)
     .mob 钢鬃卫兵
+step << Hunter/Shaman
+    .goto 1411/1,-4241.94,742.37
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莎|r 对话
+    .accept 816 >>接受任务 刻骨铭心的伤痛
+    .target 米莎·托克伦
 step
     #completewith next
     .goto 1411/1,-4414.31,999.70,50 >> 前往雷兹拉克
@@ -3244,7 +3246,7 @@ step << Shaman
     .turnin 1524 >>交任务 火焰的召唤
     .accept 1525 >>接受任务 火焰的召唤
     .target 泰尔夫·祖拉姆
-step << skip --Shaman
+step << Shaman
     #completewith MargozTurnIn
     .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step << Hunter
@@ -3325,7 +3327,7 @@ step
     .mob 尘风雷巫
     .collect 277661,1,97281 --Dull Storm Orb (x1)
     .accept 97281 >>接受任务 酝酿中的风暴
-step << skip
+step
     #softcore
     #completewith SecuringLinesTurnIn
     .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
@@ -3379,7 +3381,7 @@ step
     .complete 97282,1 --|5/5 Charged Thunder Lizard Organ
     .mob 闪电蜥蜴
     .mob Charged Thunder Lizard Organ
-step << skip
+step
     #softcore
     #completewith next
     .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
@@ -3687,33 +3689,33 @@ step
     .accept 809 >>接受任务 雅克塞罗斯
     .target 尼尔鲁·火刃
     .isQuestTurnedIn 827
-step << skip --!Shaman !Hunter
+step << !Shaman !Hunter
     #softcore
     #completewith ZeptoUC1
     .goto 1454/1,-4424.40,1817.58
     .subzone 2437 >> 进入怒焰裂谷
-step << skip --!Shaman !Hunter
+step << !Shaman !Hunter
     #softcore
     #completewith ZeptoUC1
     .goto 1411/1,-4450.27,1188.64
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step << !Shaman !Hunter
-    --#hardcore
+    #hardcore
     #completewith ZeptoUC1
     .zone Durotar >> 离开 奥格瑞玛
     .zoneskip Durotar
-step << skip --Shaman/Hunter
+step << Shaman/Hunter
     #softcore
     #completewith FoundtheCure
     .goto 1454/1,-4424.40,1817.58
     .subzone 2437 >> 进入怒焰裂谷
-step << skip --Shaman/Hunter
+step << Shaman/Hunter
     #softcore
     #completewith FoundtheCure
     .goto 1411/1,-4450.27,1188.64
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step << Shaman/Hunter
-    --#hardcore
+    #hardcore
     #completewith FoundtheCure
     .zone Durotar >> 离开 奥格瑞玛
     .zoneskip Durotar
@@ -3996,7 +3998,6 @@ step
     .target Hadric Harlson
     .isQuestComplete 96897
     .isQuestComplete 96898
-    .dungeon !ROL
 step
     #optional
     .goto 1420/0,54.500,1996.400
@@ -4004,7 +4005,6 @@ step
     .turnin 96897 >>交任务 诅咒神教
     .target Hadric Harlson
     .isQuestComplete 96897
-    .dungeon !ROL
 step
     #optional
     .goto 1420/0,54.500,1996.400
@@ -4020,7 +4020,6 @@ step
     .turnin 356 >>交任务 巡查后方
     .target Deathguard Linnea
     .isQuestComplete 356
-    .dungeon !ROL
 step
     #label LinneaTurnin
     .goto 1420/0,73.800,2022.300
@@ -4201,7 +4200,7 @@ step << Warlock
 step << Warlock
     .goto 1458/0,57.34,1711.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯伦丁|r 对话
-    .turnin 1471 >>交任务 誓缚
+    .turnin 1471 >>交任务誓缚
     .target 凯伦丁·哈加尔
     .isQuestAvailable 1504
 step << Priest

@@ -741,7 +741,7 @@ step
 step
     .goto Teldrassil,58.40,94.02
     .fp Teldrassil >> 开启泰达希尔的飞行路径
-    .fly Auberdine >> 飞往奥伯丁，黑海岸
+    .fly Auberdine >> 飞往奥伯丁
 step
     .goto Darkshore,32.42,43.75,50,0
     .zone Wetlands >> 乘船前往米奈希尔
@@ -824,7 +824,7 @@ step
     #label Gnolls
     .goto Redridge Mountains,30.74,59.99
 >>与|cRXP_FRIENDLY_菲尔顿副队长|r 对话
-    .turnin 244 >>交任务豺狼人的入侵
+    .turnin 244 >>交任务 豺狼人的入侵
 .target 菲尔顿副队长
     .accept 246 >>接受任务 审时度势
 step
@@ -1051,7 +1051,7 @@ step
     .goto Redridge Mountains,33.50,48.96
 .target 治安官马瑞斯
 >>与|cRXP_FRIENDLY_治安官马瑞斯|r 对话
-    .turnin 20 >>交任务 黑石氏族的威胁
+    .turnin 20 >>交任务黑石氏族的威胁
 step
     .goto Redridge Mountains,32.14,48.63
 >>与|cRXP_FRIENDLY_工头奥斯洛|r交谈
@@ -1136,7 +1136,7 @@ step
     .goto Redridge Mountains,33.50,48.96
 .target 治安官马瑞斯
 >>与|cRXP_FRIENDLY_治安官马瑞斯|r 对话
-    .turnin 20 >>交任务 黑石氏族的威胁
+    .turnin 20 >>交任务黑石氏族的威胁
 step
     .goto Redridge Mountains,32.15,48.64
 .target Foreman Oslow

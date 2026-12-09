@@ -80,7 +80,7 @@ step
 step << Warrior
     .goto Teldrassil,59.306,41.091
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奇娜|r 对话
-	.vendor >> 出售垃圾物品
+	.vendor >> |cRXP_WARN_出售垃圾物品|r
     .target 奇娜
 step << Warrior
 	.goto Teldrassil,59.637,38.442
@@ -143,7 +143,7 @@ step << Hunter
     .goto Teldrassil,58.659,40.449
     >>爬上奥达希尔之树
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_阿亚娜·远途|r 对话
-    .turnin 3117 >> 交任务 风化符记
+    .turnin 3117 >> 交任务  风化符记
     .train 1978 >>训练 毒蛇钉刺
     .target 阿亚娜·远途
 step
@@ -182,7 +182,7 @@ step << !Priest
     #completewith next
     .goto Teldrassil,59.306,41.091
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奇娜|r 对话
-	.vendor >> 出售垃圾物品 << !Hunter
+	.vendor >> |cRXP_WARN_出售垃圾物品|r << !Hunter
 	.vendor >> |cRXP_BUY_购买3或4组|r |T132382:0|t[劣质箭] << Hunter
     .target 奇娜
 step << Warrior
@@ -194,7 +194,7 @@ step << Priest
     #completewith next
     .goto Teldrassil,59.456,41.050
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与楼上的 |cRXP_FRIENDLY_简娜·明月|r 对话
-	.vendor >> 出售垃圾物品
+	.vendor >> |cRXP_WARN_出售垃圾物品|r
     .target Janna Brightmoon
 step << Priest
 	.goto Teldrassil,59.174,40.442
@@ -977,7 +977,7 @@ step << Hunter
     #requires beast2
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6063 >> 交任务 驯服野兽
+    .turnin 6063 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6101 >> 接受任务 驯服野兽
 step
@@ -1047,7 +1047,7 @@ step << Hunter
 step << Hunter
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6063 >> 交任务 驯服野兽
+    .turnin 6063 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6101 >> 接受任务 驯服野兽
 step << Hunter
@@ -1059,7 +1059,7 @@ step << Hunter
 step << Hunter
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6101 >> 交任务 驯服野兽
+    .turnin 6101 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6102 >> 接受任务 驯服野兽
 step << Hunter
@@ -1071,7 +1071,7 @@ step << Hunter
 step << Hunter
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6102 >> 交任务 驯服野兽
+    .turnin 6102 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6103 >> 接受任务 训练野兽
 step << Warrior

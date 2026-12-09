@@ -60,7 +60,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>前往 |cFFfa9602铁炉堡|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     .accept 8905 >>接受任务 热心的建议 << Druid
     .accept 8906 >>接受任务 热心的建议 << Hunter
@@ -76,14 +76,14 @@ step << Alliance
     .zone Winterspring >>前往 |cFFfa9602冬泉谷|r
 step << Alliance
     #loop
-    .goto Winterspring,50.54,14.27,0
-    .goto Winterspring,50.54,14.27,50,0
-    .goto Winterspring,48.52,12.15,50,0
-    .goto Winterspring,49.72,8.84,50,0
-    .goto Winterspring,48.54,7.89,50,0
-    .goto Winterspring,49.67,7.03,50,0
-    .goto Winterspring,51.94,9.31,50,0
-    .goto Winterspring,51.64,11.34,50,0
+    .goto 1452/1,-3905.01,7857.89,0--c:Winterspring,50.54,14.27
+    .goto 1452/1,-3905.01,7857.89,50,0--c:Winterspring,50.54,14.27
+    .goto 1452/1,-3761.59,7958.23,50,0--c:Winterspring,48.52,12.15
+    .goto 1452/1,-3846.79,8114.91,50,0--c:Winterspring,49.72,8.84
+    .goto 1452/1,-3763.01,8159.87,50,0--c:Winterspring,48.54,7.89
+    .goto 1452/1,-3843.24,8200.58,50,0--c:Winterspring,49.67,7.03
+    .goto 1452/1,-4004.41,8092.66,50,0--c:Winterspring,51.94,9.31
+    .goto 1452/1,-3983.11,7996.57,50,0--c:Winterspring,51.64,11.34
     >>杀死所有类型的 |cRXP_ENEMY_碎齿熊|r 和 |cRXP_ENEMY_霜刃豹|r。拾取他们的 |cRXP_LOOT_冬泉谷血样|r
     .complete 8905,1 << Druid --Winterspring Blood Sample (x15)
     .complete 8906,1 << Hunter --Winterspring Blood Sample (x15)
@@ -106,7 +106,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>前往 |cFFfa9602铁炉堡|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     >>|cRXP_WARN_你需要20金币和|r |T132608:0|t[|cRXP_LOOT_野性之心护腕|r] |cRXP_WARN_来交还此任务|r << Druid
     >>|cRXP_WARN_你需要20金币和|r |T132616:0|t[|cRXP_LOOT_野兽追猎者护腕|r] |cRXP_WARN_来交还此任务|r << Hunter
@@ -138,7 +138,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     .accept 8913 >>接受任务 热心的建议 << Druid
     .accept 8914 >>接受任务 热心的建议 << Hunter
@@ -154,20 +154,20 @@ step << Horde
     .zone Silithus >>前往 |cFFfa9602希利苏斯|r
 step << Horde
     #loop
-    .goto Silithus,64.82,41.47,0
-    .goto Silithus,58.38,21.10,0
-    .goto Silithus,33.34,35.27,0
-    .goto Silithus,36.65,62.73,0
-    .goto Silithus,28.52,77.73,0
-    .goto Silithus,45.40,80.20,0
-    .goto Silithus,58.80,61.99,0
-    .goto Silithus,64.82,41.47,90,0
-    .goto Silithus,58.38,21.10,90,0
-    .goto Silithus,33.34,35.27,90,0
-    .goto Silithus,36.65,62.73,90,0
-    .goto Silithus,28.52,77.73,90,0
-    .goto Silithus,45.40,80.20,90,0
-    .goto Silithus,58.80,61.99,90,0
+    .goto 1451/1,279.60,-6921.65,0--c:Silithus,64.82,41.47
+    .goto 1451/1,503.93,-6448.47,0--c:Silithus,58.38,21.10
+    .goto 1451/1,1376.16,-6777.63,0--c:Silithus,33.34,35.27
+    .goto 1451/1,1260.86,-7415.50,0--c:Silithus,36.65,62.73
+    .goto 1451/1,1544.05,-7763.94,0--c:Silithus,28.52,77.73
+    .goto 1451/1,956.07,-7821.31,0--c:Silithus,45.40,80.20
+    .goto 1451/1,489.30,-7398.31,0--c:Silithus,58.80,61.99
+    .goto 1451/1,279.60,-6921.65,90,0--c:Silithus,64.82,41.47
+    .goto 1451/1,503.93,-6448.47,90,0--c:Silithus,58.38,21.10
+    .goto 1451/1,1376.16,-6777.63,90,0--c:Silithus,33.34,35.27
+    .goto 1451/1,1260.86,-7415.50,90,0--c:Silithus,36.65,62.73
+    .goto 1451/1,1544.05,-7763.94,90,0--c:Silithus,28.52,77.73
+    .goto 1451/1,956.07,-7821.31,90,0--c:Silithus,45.40,80.20
+    .goto 1451/1,489.30,-7398.31,90,0--c:Silithus,58.80,61.99
     >>击杀所有种类的 |cRXP_ENEMY_蜘蛛|r 和 |cRXP_ENEMY_蝎子|r。拾取它们的 |cRXP_LOOT_希利苏斯毒液样品|r
     .complete 8913,1 << Druid --Silithus Venom Sample (x15)
     .complete 8914,1 << Hunter --Silithus Venom Sample (x15)
@@ -186,7 +186,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     >>|cRXP_WARN_你需要20金币和|r |T132608:0|t[|cRXP_LOOT_野性之心护腕|r] |cRXP_WARN_来交还此任务|r << Druid
     >>|cRXP_WARN_你需要20金币和|r |T132616:0|t[|cRXP_LOOT_野兽追猎者护腕|r] |cRXP_WARN_来交还此任务|r << Hunter
@@ -346,7 +346,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>前往 |cFFfa9602铁炉堡|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     .accept 8922 >>接受任务 超自然的设备
     .target Deliana
@@ -354,7 +354,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     .accept 8923 >>接受任务 超自然的设备
     .target Mokvar
@@ -362,7 +362,7 @@ step
     #completewith next
     .subzone 976 >>前往|cFFfa9602塔纳利斯|r的加基森
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_穆克斯·玛纳斯卡波|r 对话
     .turnin 8922 >>交任务 超自然的设备 << Alliance
     .turnin 8923 >>交任务 超自然的设备 << Horde
@@ -409,7 +409,7 @@ step
     #completewith next
     .subzone 976 >>前往|cFFfa9602塔纳利斯|r的加基森
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_穆克斯·玛纳斯卡波|r 对话
     >>|cRXP_WARN_你需要40金币来完成这个任务|r
     .turnin 8921 >>交任务 灵质提纯器
@@ -429,14 +429,14 @@ step
     .use 21946 >>|cRXP_WARN_每次使用|r |T132621:0|t[灵质提纯器]|cRXP_WARN_都需要一个|r |T133882:0|t[地精火箭燃油]
 step
     #loop
-	.goto Silithus,61.60,48.60,0
-	.goto Silithus,61.60,48.60,60,0
-	.goto Silithus,63.80,48.60,60,0
-	.goto Silithus,63.60,51.60,60,0
-	.goto Silithus,62.60,55.60,60,0
-	.goto Silithus,62.60,58.60,60,0
-	.goto Silithus,60.00,55.80,60,0
-	.goto Silithus,60.60,52.80,60,0
+	.goto 1451/1,391.77,-7087.27,0--c:Silithus,61.60,48.60
+	.goto 1451/1,391.77,-7087.27,60,0--c:Silithus,61.60,48.60
+	.goto 1451/1,315.13,-7087.27,60,0--c:Silithus,63.80,48.60
+	.goto 1451/1,322.10,-7156.96,60,0--c:Silithus,63.60,51.60
+	.goto 1451/1,356.93,-7249.88,60,0--c:Silithus,62.60,55.60
+	.goto 1451/1,356.93,-7319.56,60,0--c:Silithus,62.60,58.60
+	.goto 1451/1,447.50,-7254.52,60,0--c:Silithus,60.00,55.80
+	.goto 1451/1,426.60,-7184.83,60,0--c:Silithus,60.60,52.80
     >>击杀 |cRXP_ENEMY_被折磨的德鲁伊|r 和 |cRXP_ENEMY_被折磨的哨兵|r。拾取它们的 |cRXP_LOOT_烧焦的灵质|r
     >>|cRXP_WARN_在击杀它们时|r|cRXP_WARN_将它们拉向|r |T133882:0|t[灵质提纯器]
     .complete 8924,1 --Scorched Ectoplasm (x12)
@@ -451,12 +451,12 @@ step
     .use 21946 >>|cRXP_WARN_每次使用|r |T132621:0|t[灵质提纯器]|cRXP_WARN_都需要一个|r |T133882:0|t[地精火箭燃油]
 step
     #loop
-    .goto Winterspring,55.42,43.41,0
-    .goto Winterspring,53.29,43.82,0
-    .goto Winterspring,52.60,40.59,0
-    .goto Winterspring,55.42,43.41,50,0
-    .goto Winterspring,53.29,43.82,50,0
-    .goto Winterspring,52.60,40.59,50,0
+    .goto 1452/1,-4251.49,6478.59,0--c:Winterspring,55.42,43.41
+    .goto 1452/1,-4100.26,6459.19,0--c:Winterspring,53.29,43.82
+    .goto 1452/1,-4051.27,6612.07,0--c:Winterspring,52.60,40.59
+    .goto 1452/1,-4251.49,6478.59,50,0--c:Winterspring,55.42,43.41
+    .goto 1452/1,-4100.26,6459.19,50,0--c:Winterspring,53.29,43.82
+    .goto 1452/1,-4051.27,6612.07,50,0--c:Winterspring,52.60,40.59
     >>击杀 |cRXP_ENEMY_受难的上层精灵|r 和 |cRXP_ENEMY_痛苦的上层精灵|r。拾取它们的 |cRXP_LOOT_冰冻的灵质|r
     >>|cRXP_WARN_在击杀它们时|r|cRXP_WARN_将它们拉向|r |T133882:0|t[灵质提纯器]
     .complete 8924,2 --Frozen Ectoplasm (x12)
@@ -471,7 +471,7 @@ step
     +|cRXP_WARN_小心！在前往|r |cRXP_FRIENDLY_维尔|r|cRXP_WARN_的路上会遇到60级小怪。尽可能避开它们|r
 step
     #label FelElemRod
-    .goto Winterspring,58.87,78.40
+    .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维尔|r 对话
     >>|cRXP_BUY_从他那里|r|cRXP_LOOT_购买|r |T135155:0|t[|cRXP_BUY_恶魔元素之杖|r]
     >>|cRXP_WARN_这将花费40金币|r
@@ -503,7 +503,7 @@ step
     #completewith next
     .subzone 976 >>前往|cFFfa9602塔纳利斯|r的加基森
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_穆克斯·玛纳斯卡波|r 对话
     .turnin 8924 >>交任务 猎取灵质
     .accept 8925 >>接受任务 便携的能量源
@@ -520,7 +520,7 @@ step
     #completewith next
     .subzone 976 >>前往|cFFfa9602塔纳利斯|r的加基森
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_穆克斯·玛纳斯卡波|r 对话
     .turnin 8925 >>交任务 便携的能量源
     .accept 8928 >>接受任务 小巧的商人
@@ -537,7 +537,7 @@ step
 step
     #label FelElemRod2
     #optional --user should already have bought this during .complete 8924,2 earlier in Winterspring
-    .goto Winterspring,58.87,78.40
+    .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维尔|r 对话
     >>|cRXP_BUY_从他那里|r|cRXP_LOOT_购买|r |T135155:0|t[|cRXP_BUY_恶魔元素之杖|r]
     >>|cRXP_WARN_这将花费40金币|r
@@ -549,7 +549,7 @@ step
     .subzone 976 >>前往|cFFfa9602塔纳利斯|r的加基森
     .zoneskip Winterspring,1
 step
-    .goto Tanaris,52.47,27.23
+    .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_穆克斯·玛纳斯卡波|r 对话
     .turnin 8928 >>交任务 小巧的商人
     .accept 8977 >>接受任务 向德莉亚娜回复 << Alliance
@@ -559,7 +559,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>前往 |cFFfa9602铁炉堡|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     .turnin 8977 >>交任务 向德莉亚娜回复
     .accept 8926 >>接受任务 小小的补偿 << Druid
@@ -572,7 +572,7 @@ step << Alliance
     .accept 8937 >>接受任务 小小的补偿 << Warrior
     .target Deliana
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     >>你需要 |T132504:0|t[|cRXP_LOOT_野性之心腰带|r] 和 |T132951:0|t[|cRXP_LOOT_野性之心手套|r] 来完成任务 << Druid
     >>你需要 |T132517:0|t[|cRXP_LOOT_野兽追猎者腰带|r] 和 |T132944:0|t[|cRXP_LOOT_野兽追猎者手套|r] 来完成任务 << Hunter
@@ -612,7 +612,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     .turnin 8978 >>交任务 向莫克瓦尔回复
     .accept 8927 >>接受任务 小小的补偿 << Druid
@@ -625,7 +625,7 @@ step << Horde
     .accept 8944 >>接受任务 小小的补偿 << Warrior
     .target Mokvar
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     >>你需要 |T132504:0|t[|cRXP_LOOT_野性之心腰带|r] 和 |T132951:0|t[|cRXP_LOOT_野性之心手套|r] 来完成任务 << Druid
     >>你需要 |T132517:0|t[|cRXP_LOOT_野兽追猎者腰带|r] 和 |T132944:0|t[|cRXP_LOOT_野兽追猎者手套|r] 来完成任务 << Hunter
@@ -830,7 +830,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>前往 |cFFfa9602铁炉堡|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     .accept 8929 >>接受任务 寻找安泰恩
     .target Deliana
@@ -838,7 +838,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     .accept 8930 >>接受任务 寻找安泰恩
     .target Mokvar
@@ -914,7 +914,7 @@ step
     .subzoneskip 2557
 step
     #completewith AnthionsFriend
-    .goto Kalimdor,43.39,66.52,20 >>进入厄运之槌的北入口
+    .goto 1464/1,408.87,-3720.97,20 >>进入厄运之槌的北入口--c:Kalimdor,43.39,66.52
     >>|cRXP_WARN_你必须拥有|r |T134244:0|t[月牙钥匙] |cRXP_WARN_才能打开通往厄运之槌北区和图书馆的大门|r << !Rogue
     >>|cRXP_WARN_你必须拥有|r |T134244:0|t[月牙钥匙] |cRXP_WARN_或者拥有300点开锁技能才能打开通往厄运之槌北区和图书馆的大门|r << Rogue
     >>|cRXP_WARN_或者请另一名玩家为你打开大门|r
@@ -923,7 +923,7 @@ step
 step
     #optional
     #completewith AnthionsFriend
-    .goto Kalimdor,43.39,66.52,20 >>进入厄运之槌的北入口
+    .goto 1464/1,408.87,-3720.97,20 >>进入厄运之槌的北入口--c:Kalimdor,43.39,66.52
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -959,7 +959,7 @@ step
     .target Falrin Treeshaper
 step
     #completewith SpectreEssence
-    .goto Kalimdor,42.98,67.73,20 >>进入厄运之槌西副本
+    .goto 1464/1,508.67,-4015.48,20 >>进入厄运之槌西副本--c:Kalimdor,42.98,67.73
     >>|cRXP_WARN_你必须拥有|r |T134244:0|t[月牙钥匙] |cRXP_WARN_才能打开通往厄运之槌西区的大门|r << !Rogue
     >>|cRXP_WARN_你必须拥有|r |T134244:0|t[月牙钥匙] |cRXP_WARN_或者拥有300点开锁技能才能打开通往厄运之槌西区的大门|r << Rogue
     >>|cRXP_WARN_或者请另一名玩家为你打开大门|r
@@ -967,7 +967,7 @@ step
     .skill lockpicking,300,1 << Rogue
 step
     #completewith SpectreEssence
-    .goto Kalimdor,42.98,67.73,20 >>进入厄运之槌的西入口
+    .goto 1464/1,508.67,-4015.48,20 >>进入厄运之槌的西入口--c:Kalimdor,42.98,67.73
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -990,7 +990,7 @@ step
     .collect 20520,4,8950,1 --Dark Rune (x4)
 step
     #completewith AnthionsFriend2
-    .goto Kalimdor,43.39,66.52,20 >>进入厄运之槌的北入口
+    .goto 1464/1,408.87,-3720.97,20 >>进入厄运之槌的北入口--c:Kalimdor,43.39,66.52
     >>|cRXP_WARN_你必须拥有|r |T134244:0|t[月牙钥匙] |cRXP_WARN_才能打开通往厄运之槌北区和图书馆的大门|r << !Rogue
     >>|cRXP_WARN_你必须拥有|r |T134244:0|t[月牙钥匙] |cRXP_WARN_或者拥有300点开锁技能才能打开通往厄运之槌北区和图书馆的大门|r << Rogue
     >>|cRXP_WARN_或者请另一名玩家为你打开大门|r
@@ -999,7 +999,7 @@ step
 step
     #optional
     #completewith AnthionsFriend2
-    .goto Kalimdor,43.39,66.52,20 >>进入厄运之槌的北入口
+    .goto 1464/1,408.87,-3720.97,20 >>进入厄运之槌的北入口--c:Kalimdor,43.39,66.52
     .itemcount 18249,1 << !Rogue --Crescent Key
     .skill lockpicking,<300,1 << Rogue
 step
@@ -1054,7 +1054,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>前往 |cFFfa9602铁炉堡|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     >>你需要 |T132542:0|t[|cRXP_LOOT_野性之心长靴|r]、|T134588:0|t[|cRXP_LOOT_野性之心褶裙|r] 和 |T135032:0|t[|cRXP_LOOT_野性之心肩甲|r] 来完成这个任务 << Druid
     >>你需要 |T132588:0|t[|cRXP_LOOT_野兽追猎者长靴|r]、|T134583:0|t[|cRXP_LOOT_野兽追猎者短裤|r] 和 |T135041:0|t[|cRXP_LOOT_野兽追猎者衬肩|r] 来完成这个任务 << Hunter
@@ -1102,7 +1102,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     >>你需要 |T132542:0|t[|cRXP_LOOT_野性之心长靴|r]、|T134588:0|t[|cRXP_LOOT_野性之心褶裙|r] 和 |T135032:0|t[|cRXP_LOOT_野性之心肩甲|r] 来完成这个任务 << Druid
     >>你需要 |T132588:0|t[|cRXP_LOOT_野兽追猎者长靴|r]、|T134583:0|t[|cRXP_LOOT_野兽追猎者短裤|r] 和 |T135041:0|t[|cRXP_LOOT_野兽追猎者衬肩|r] 来完成这个任务 << Hunter
@@ -1264,7 +1264,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>前往 |cFFfa9602铁炉堡|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     .accept 8960 >>接受任务 伯德雷的不幸
     .target Deliana
@@ -1272,7 +1272,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     .accept 8960 >>接受任务 伯德雷的不幸
     .target Mokvar
@@ -1339,12 +1339,12 @@ step
     .zone Silithus >>前往 |cFFfa9602希利苏斯|r
 step
     #loop
-    .goto Silithus,38.31,46.42,0
-    .goto Silithus,27.93,30.66,0
-    .goto Silithus,20.47,86.11,0
-    .goto Silithus,38.31,46.42,80,0
-    .goto Silithus,27.93,30.66,80,0
-    .goto Silithus,20.47,86.11,80,0
+    .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,0--c:Silithus,20.47,86.11
+    .goto 1451/1,1203.03,-7036.63,80,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,80,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,80,0--c:Silithus,20.47,86.11
     >>击杀 |cRXP_ENEMY_希利苏斯|r 的 |cFFfa9602[暮光异教徒]|r 怪物。从中收集他们的 |T132658:0|t[|cRXP_FRIENDLY_暮光异教徒|r]套装
     >>|cRXP_WARN_你需要多套|r |T132658:0|t[|cRXP_FRIENDLY_暮光异教徒|r] |cRXP_WARN_套装。建议你的小队至少有5套|r
     >>|cRXP_WARN_或者可从拍卖行购买|r
@@ -1363,23 +1363,23 @@ step
     .reputation 609,friendly >>获取塞纳里奥议会的友善声望
     >>|cRXP_WARN_在希利苏斯刷 |cRXP_ENEMY_暮光|r 小怪或完成塞纳里奥议会的任务来获取声望|r
 step
-    .goto Silithus,48.62,37.87
+    .goto 1451/1,843.90,-6838.02--c:Silithus,48.62,37.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_霍姆·蛮鬃|r 对话
     .accept 8331 >>接受任务 奥蕾尔·金叶
     .target Huum Wildmane
     .itemcount 20422,<1
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥蕾尔·金叶|r 对话
     .turnin 8331 >>交任务 奥蕾尔·金叶
     .accept 8332 >>接受任务 议会的公爵
     .target Aurel Goldleaf
     .itemcount 20422,<1
 step
-    .goto Silithus,38.31,46.42
-    .goto Silithus,38.31,46.42,0
-    .goto Silithus,27.93,30.66,0
-    .goto Silithus,20.47,86.11,0
+    .goto 1451/1,1203.03,-7036.63--c:Silithus,38.31,46.42
+    .goto 1451/1,1203.03,-7036.63,0--c:Silithus,38.31,46.42
+    .goto 1451/1,1564.60,-6670.54,0--c:Silithus,27.93,30.66
+    .goto 1451/1,1824.46,-7958.60,0--c:Silithus,20.47,86.11
     >>前往三个 |cRXP_PICK_暮光|r 营地中的任意一个，找到 |cRXP_ENEMY_次级风石|r。它们都已在地图上标出
     >>召唤 |cRXP_ENEMY_圣殿骑士|r 并击杀他们。拾取他们的 |T133438:0|t[|cRXP_LOOT_深渊纹章|r]
     >>|cRXP_WARN_你或队伍中的某人每次召唤|r圣殿骑士|cRXP_FRIENDLY_时，都必须穿戴一整套|r |T132658:0|t[|cRXP_WARN_暮光信徒|r] |cRXP_ENEMY_套装|r
@@ -1390,23 +1390,23 @@ step
     .mob Hoary Templar
     .mob Azure Templar
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥蕾尔·金叶|r 对话
     .turnin 8332 >>交任务 议会的公爵
     .target Aurel Goldleaf
     .itemcount 20513,3
 step
-    .goto Silithus,51.96,38.1
+    .goto 1451/1,727.56,-6843.36--c:Silithus,51.96,38.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥蕾尔·金叶|r 对话
     .turnin 8333 >>交任务 身份勋章
     .target Aurel Goldleaf
     .itemcount 20513,3
 step
     #label DukeofCynders
-    .goto Silithus,37.67,44.81
-    .goto Silithus,37.67,44.81,0
-    .goto Silithus,24.74,32.68,0
-    .goto Silithus,17.24,84.75,0
+    .goto 1451/1,1225.33,-6999.23--c:Silithus,37.67,44.81
+    .goto 1451/1,1225.33,-6999.23,0--c:Silithus,37.67,44.81
+    .goto 1451/1,1675.72,-6717.46,0--c:Silithus,24.74,32.68
+    .goto 1451/1,1936.97,-7927.01,0--c:Silithus,17.24,84.75
     >>前往三个 |cRXP_PICK_暮光|r 营地中的任意一个，找到 |cRXP_ENEMY_风石|r。它们都已在地图上标出
     >>召唤 |cRXP_ENEMY_公爵|r 直到 |cRXP_ENEMY_灰烬公爵|r 出现 |cRXP_WARN_(25% 几率)|r。击杀他并拾取 |cRXP_LOOT_灰烬公爵的残渣|r
     >>|cRXP_WARN_你或队伍中的某人必须拥有一个|r |T133281:0|t[|cRXP_LOOT_暮光信徒身份勋章|r] |cRXP_WARN_，并且每次召唤新的|r公爵|cRXP_FRIENDLY_时，都需要穿戴一整套|r |T132658:0|t[|cRXP_WARN_暮光信徒|r] |cRXP_ENEMY_套装|r
@@ -1429,16 +1429,16 @@ step
     .isOnQuest 8962
 step
     #loop
-    .goto Silithus,55.77,71.71,0
-    .goto Silithus,60.92,82.04,0
-    .goto Silithus,60.43,89.80,0
-    .goto Silithus,56.57,86.74,0
-    .goto Silithus,54.55,82.84,0
-    .goto Silithus,55.77,71.71,70,0
-    .goto Silithus,60.92,82.04,70,0
-    .goto Silithus,60.43,89.80,70,0
-    .goto Silithus,56.57,86.74,70,0
-    .goto Silithus,54.55,82.84,70,0
+    .goto 1451/1,594.84,-7624.10,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,0--c:Silithus,54.55,82.84
+    .goto 1451/1,594.84,-7624.10,70,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,70,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,70,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,70,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,70,0--c:Silithus,54.55,82.84
     >>击杀 |cRXP_ENEMY_雷戈虫巢|r 小怪（精英）。拾取它们的 |cRXP_LOOT_德鲁伊的遗骸|r
     >>|cRXP_WARN_这个掉落物的掉率很低，可能会耗费不少时间。建议组一个5人小队来刷|r
     .complete 8962,1 --Druidical Remains (x1)
@@ -1454,19 +1454,19 @@ step
     .isOnQuest 8963
 step
     #loop
-    .goto Winterspring,61.44,68.26,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,63.62,69.30,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,60.19,64.96,60,0
-    .goto Winterspring,64.06,66.80,60,0
-    .goto Winterspring,65.81,69.15,60,0
-    .goto Winterspring,65.10,72.07,60,0
-    .goto Winterspring,61.50,72.64,60,0
-    .goto Winterspring,59.60,69.74,60,0
-    .goto Winterspring,58.20,67.59,60,0
+    .goto 1452/1,-4678.91,5302.36,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4833.69,5253.13,60,0--c:Winterspring,63.62,69.30
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4590.16,5458.56,60,0--c:Winterspring,60.19,64.96
+    .goto 1452/1,-4864.93,5371.47,60,0--c:Winterspring,64.06,66.80
+    .goto 1452/1,-4989.18,5260.23,60,0--c:Winterspring,65.81,69.15
+    .goto 1452/1,-4938.77,5122.02,60,0--c:Winterspring,65.10,72.07
+    .goto 1452/1,-4683.17,5095.04,60,0--c:Winterspring,61.50,72.64
+    .goto 1452/1,-4548.27,5232.31,60,0--c:Winterspring,59.60,69.74
+    .goto 1452/1,-4448.87,5334.07,60,0--c:Winterspring,58.20,67.59
     >>击杀 |cRXP_ENEMY_霜槌巨人|r 和 |cRXP_ENEMY_霜槌保卫者|r（精英）。拾取它们的 |cRXP_LOOT_星风村遗物|r
     >>|cRXP_WARN_这个掉落物的掉率很低，可能会耗费不少时间。建议组一个5人小队来刷|r
     .complete 8963,1 --Starbreeze Village Relic (x1)
@@ -1603,7 +1603,7 @@ step
     .isOnQuest 8967
 step
     #completewith next
-    .goto Kalimdor,43.84,67.41,20 >>进入厄运之槌的东入口
+    .goto 1464/1,299.34,-3937.59,20 >>进入厄运之槌的东入口--c:Kalimdor,43.84,67.41
     >>|cRXP_WARN_确保你已组好队伍|r
     .isOnQuest 8967
 step
@@ -1767,16 +1767,16 @@ step
     .isOnQuest 8986
 step
     #loop
-    .goto Silithus,55.77,71.71,0
-    .goto Silithus,60.92,82.04,0
-    .goto Silithus,60.43,89.80,0
-    .goto Silithus,56.57,86.74,0
-    .goto Silithus,54.55,82.84,0
-    .goto Silithus,55.77,71.71,70,0
-    .goto Silithus,60.92,82.04,70,0
-    .goto Silithus,60.43,89.80,70,0
-    .goto Silithus,56.57,86.74,70,0
-    .goto Silithus,54.55,82.84,70,0
+    .goto 1451/1,594.84,-7624.10,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,0--c:Silithus,54.55,82.84
+    .goto 1451/1,594.84,-7624.10,70,0--c:Silithus,55.77,71.71
+    .goto 1451/1,415.45,-7864.05,70,0--c:Silithus,60.92,82.04
+    .goto 1451/1,432.52,-8044.31,70,0--c:Silithus,60.43,89.80
+    .goto 1451/1,566.98,-7973.23,70,0--c:Silithus,56.57,86.74
+    .goto 1451/1,637.34,-7882.64,70,0--c:Silithus,54.55,82.84
     >>击杀 |cRXP_ENEMY_雷戈虫巢|r 小怪（精英）。拾取它们的 |cRXP_LOOT_德鲁伊的遗骸|r
     >>|cRXP_WARN_这个掉落物的掉率很低，可能会耗费不少时间。建议组一个5人小队来刷|r
     .complete 8986,1 --Druidical Remains (x1)
@@ -1792,19 +1792,19 @@ step
     .isOnQuest 8985
 step
     #loop
-    .goto Winterspring,61.44,68.26,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,63.62,69.30,60,0
-    .goto Winterspring,61.44,68.26,60,0
-    .goto Winterspring,59.64,67.32,60,0
-    .goto Winterspring,60.19,64.96,60,0
-    .goto Winterspring,64.06,66.80,60,0
-    .goto Winterspring,65.81,69.15,60,0
-    .goto Winterspring,65.10,72.07,60,0
-    .goto Winterspring,61.50,72.64,60,0
-    .goto Winterspring,59.60,69.74,60,0
-    .goto Winterspring,58.20,67.59,60,0
+    .goto 1452/1,-4678.91,5302.36,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4833.69,5253.13,60,0--c:Winterspring,63.62,69.30
+    .goto 1452/1,-4678.91,5302.36,60,0--c:Winterspring,61.44,68.26
+    .goto 1452/1,-4551.11,5346.85,60,0--c:Winterspring,59.64,67.32
+    .goto 1452/1,-4590.16,5458.56,60,0--c:Winterspring,60.19,64.96
+    .goto 1452/1,-4864.93,5371.47,60,0--c:Winterspring,64.06,66.80
+    .goto 1452/1,-4989.18,5260.23,60,0--c:Winterspring,65.81,69.15
+    .goto 1452/1,-4938.77,5122.02,60,0--c:Winterspring,65.10,72.07
+    .goto 1452/1,-4683.17,5095.04,60,0--c:Winterspring,61.50,72.64
+    .goto 1452/1,-4548.27,5232.31,60,0--c:Winterspring,59.60,69.74
+    .goto 1452/1,-4448.87,5334.07,60,0--c:Winterspring,58.20,67.59
     >>击杀 |cRXP_ENEMY_霜槌巨人|r 和 |cRXP_ENEMY_霜槌保卫者|r（精英）。拾取它们的 |cRXP_LOOT_星风村遗物|r
     >>|cRXP_WARN_这个掉落物的掉率很低，可能会耗费不少时间。建议组一个5人小队来刷|r
     .complete 8985,1 --Starbreeze Village Relic (x1)
@@ -1957,7 +1957,7 @@ step
     .isOnQuest 8990
 step
     #completewith next
-    .goto Kalimdor,43.84,67.41,20 >>进入厄运之槌的东入口
+    .goto 1464/1,299.34,-3937.59,20 >>进入厄运之槌的东入口--c:Kalimdor,43.84,67.41
     >>|cRXP_WARN_确保你已组好队伍|r
     .isOnQuest 8990
 step
@@ -2181,7 +2181,7 @@ step << Alliance
     #completewith next
     .zone Ironforge >>前往 |cFFfa9602铁炉堡|r
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     .turnin 8997 >>交任务 回到起点
     .accept 8999 >>接受任务 最后的奖赏 << Druid
@@ -2194,7 +2194,7 @@ step << Alliance
     .accept 9006 >>接受任务 最后的奖赏 << Warrior
     .target Deliana
 step << Alliance
-    .goto Ironforge,43.54,52.68
+    .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德莉亚娜|r 对话
     >>你需要 |T133129:0|t[|cRXP_LOOT_野性之心兜帽|r] 和 |T132741:0|t[|cRXP_LOOT_野性之心外衣|r] 来完成任务 << Druid
     >>你需要 |T133126:0|t[|cRXP_LOOT_野兽追猎者之帽|r] 和 |T132625:0|t[|cRXP_LOOT_野兽追猎者外套|r] 来完成任务 <<  Hunter
@@ -2233,7 +2233,7 @@ step << Horde
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     .turnin 8998 >>交任务 回到起点
     .accept 9007 >>接受任务 最后的奖赏 << Druid
@@ -2246,7 +2246,7 @@ step << Horde
     .accept 9014 >>接受任务 最后的奖赏 << Mage
     .target Mokvar
 step << Horde
-    .goto Orgrimmar,34.96,38.28
+    .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_莫克瓦尔|r 对话
     >>你需要 |T133129:0|t[|cRXP_LOOT_野性之心兜帽|r] 和 |T132741:0|t[|cRXP_LOOT_野性之心外衣|r] 来完成任务 << Druid
     >>你需要 |T133126:0|t[|cRXP_LOOT_野兽追猎者之帽|r] 和 |T132625:0|t[|cRXP_LOOT_野兽追猎者外套|r] 来完成任务 <<  Hunter

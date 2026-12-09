@@ -412,7 +412,7 @@ step << Hunter !NightElf
     .target Murndan Derth
 step << !NightElf
     .goto Wetlands,7.95,56.38
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_德温·晨光|r对话
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_德温·晨光|r 对话
     .vendor >> |cRXP_BUY_尽可能多购买|r |T134831:0|t[治疗药水] |cRXP_BUY_有库存的话|r
     >>|cRXP_WARN_这是限量供应物品。如果 |cRXP_FRIENDLY_德温·晨光|r 没有库存，请跳过此步骤|r
     .target 德温·晨光
@@ -448,7 +448,7 @@ step << Druid
     .goto Darnassus,35.375,8.405
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛斯雷·驭熊者|r 对话
     .accept 6121 >> 接受任务 新的课程
-    .accept 26 >> 接受任务必修的课程
+    .accept 26 >> 接受任务 必修的课程
     .trainer >> 训练你的职业技能
     .target 玛斯雷·驭熊者
 step << Druid
@@ -2122,7 +2122,7 @@ step
 .dungeon WC
     #completewith TravelRatchet
     .goto Ashenvale,20.31,42.33,0
-    .zone The Barrens >> 在寻找哀嚎洞穴 队伍的同时，刷 |cRXP_ENEMY_咸水嘴鱼人|r。它们的位置已标记在你的地图上
+    .zone The Barrens >> 在寻找哀嚎洞穴队伍的同时，刷|cRXP_ENEMY_咸水嘴鱼人|r。它们的位置已标记在你的地图上
 	.mob 盐沫战士
 	.mob 盐沫泥浆鱼人
 	.mob 盐沫智者
@@ -2163,7 +2163,7 @@ step
     .accept 1486 >> 接受任务 变异皮革
     .target 纳尔帕克
     .goto 1414,51.912,55.422 -- Nalpak
-    .accept 1487 >> 接受任务 清除变异者
+    .accept 1487 >> 接受任务清除变异者
     .goto 1414,51.918,55.444 -- Ebru
     .target 厄布鲁
 step
@@ -2258,7 +2258,7 @@ step
     #label RatchetTurnin
     .goto The Barrens,63.087,37.607
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_起重机操作员比戈弗兹|r 对话
-    .turnin 959 >> 交任务 港口的麻烦
+    .turnin 959 >> 交任务  港口的麻烦
     .target 起重机操作员比戈弗兹
     .isQuestComplete 959
 step
@@ -2286,7 +2286,7 @@ step
     .turnin 1486 >> 交任务 变异皮革
     .goto 1414,51.912,55.422 -- Nalpak
     .target 纳尔帕克
-    .turnin 1487 >> 交任务 清除变异者
+    .turnin 1487 >> 交任务清除变异者
     .goto 1414,51.918,55.444 -- Ebru
     .target 厄布鲁
     .isQuestComplete 1486
@@ -2294,7 +2294,7 @@ step
 step
 .dungeon WC
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳尔帕克|r 和 |cRXP_FRIENDLY_厄布鲁|r 对话
-    .turnin 1487 >> 交任务 清除变异者
+    .turnin 1487 >> 交任务清除变异者
     .goto 1414,51.918,55.444 -- Ebru
     .target 厄布鲁
     .isQuestComplete 1487

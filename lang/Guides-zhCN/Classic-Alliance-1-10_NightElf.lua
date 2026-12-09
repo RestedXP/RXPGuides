@@ -98,7 +98,7 @@ step << Hunter
 step << Druid
     .goto Teldrassil,59.602,40.696
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德林拉尔|r 对话
-    .vendor >> 出售垃圾物品
+    .vendor >> |cRXP_WARN_出售垃圾物品|r
     >>|cRXP_BUY_购买15瓶|r |T132794:0|t[清凉的泉水]
     .collect 159,15 --Collect Refreshing Spring Water (x15)
     .target 德林拉尔
@@ -120,7 +120,7 @@ step << Warrior
     #season 0
     .goto Teldrassil,59.306,41.091
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奇娜|r 对话
-	.vendor >> 出售垃圾物品
+	.vendor >> |cRXP_WARN_出售垃圾物品|r
     .target 奇娜
 step << Warrior
     #season 0
@@ -183,7 +183,7 @@ step << Druid
     #season 0,1
     .goto Teldrassil,59.602,40.696
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德林拉尔|r 对话
-    .vendor >> 出售垃圾物品
+    .vendor >> |cRXP_WARN_出售垃圾物品|r
     >>|cRXP_BUY_购买20|r |T132794:0|t[清凉的泉水]
     .collect 159,20 --Collect Refreshing Spring Water (x20)
     .target 德林拉尔
@@ -199,7 +199,7 @@ step << Hunter
     .goto Teldrassil,58.659,40.449
     >>爬上奥达希尔之树
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_阿亚娜·远途|r 对话
-    .turnin 3117 >> 交任务 风化符记
+    .turnin 3117 >> 交任务  风化符记
     .train 1978 >>训练 毒蛇钉刺
     .target 阿亚娜·远途
 step
@@ -271,7 +271,7 @@ step << !Priest !Warrior
     #season 0 << Hunter
     .goto Teldrassil,59.306,41.091
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奇娜|r 对话
-	.vendor >> 出售垃圾物品 << !Hunter
+	.vendor >> |cRXP_WARN_出售垃圾物品|r << !Hunter
 	.vendor >> |cRXP_BUY_购买3或4组|r |T132382:0|t[劣质箭] << Hunter
     .target 奇娜
 step << Warrior
@@ -284,7 +284,7 @@ step << Priest
     #completewith next
     .goto Teldrassil,59.456,41.050
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与楼上的 |cRXP_FRIENDLY_简娜·明月|r 对话
-	.vendor >> 出售垃圾物品
+	.vendor >> |cRXP_WARN_出售垃圾物品|r
     .target Janna Brightmoon
 step << Priest
     #season 0,1,2
@@ -1114,7 +1114,7 @@ step << Hunter
 #xprate >1.99
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6063 >> 交任务 驯服野兽
+    .turnin 6063 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6101 >> 接受任务 驯服野兽
 step << Hunter
@@ -1128,7 +1128,7 @@ step << Hunter
 #xprate >1.99
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6101 >> 交任务 驯服野兽
+    .turnin 6101 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6102 >> 接受任务 驯服野兽
 step << Hunter
@@ -1142,7 +1142,7 @@ step << Hunter
 #xprate >1.99
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6102 >> 交任务 驯服野兽
+    .turnin 6102 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6103 >> 接受任务 训练野兽
     .train 1130 >> |cRXP_WARN_确保你已经学习了猎人印记。你很快会需要它来获取一个符文|r
@@ -1448,7 +1448,7 @@ step << Hunter
     #requires beast2
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6063 >> 交任务 驯服野兽
+    .turnin 6063 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6101 >> 接受任务 驯服野兽
 step
@@ -1534,7 +1534,7 @@ step << Hunter
 #xprate <1.99
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6063 >> 交任务 驯服野兽
+    .turnin 6063 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6101 >> 接受任务 驯服野兽
 step << Hunter
@@ -1548,7 +1548,7 @@ step << Hunter
 #xprate <1.99
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6101 >> 交任务 驯服野兽
+    .turnin 6101 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6102 >> 接受任务 驯服野兽
 step << Hunter
@@ -1562,7 +1562,7 @@ step << Hunter
 #xprate <1.99
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
-    .turnin 6102 >> 交任务 驯服野兽
+    .turnin 6102 >> 交任务  驯服野兽
     .target 达扎拉
     .accept 6103 >> 接受任务 训练野兽
 step << Warrior

@@ -224,7 +224,7 @@ step << Alliance Rogue/Alliance Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德斯汀·三铸::251364|r 对话。
     .collect 2131,1 >>购买并装备 |T135274:0|t[农夫之剑] << Rogue
     .collect 1194,1 >>购买并装备 |T135276:0|t[损坏的双刃刀] << Warrior
-    .vendor 251364 >>出售垃圾物品
+    .vendor 251364 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。
     .target Destin Thriceforged::251364
 step << Horde
@@ -240,7 +240,7 @@ step << Horde !Warrior !Rogue/Alliance !Warrior !Rogue !Hunter
     .goto 2521,42.749,24.496
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_乌阿莉亚·日冠::251537|r 对话
     >>|cRXP_BUY_从她那里|r|cRXP_BUY_购买|r |T132794:0|t[清凉的泉水] << !Hunter !Shaman
-    .vendor 251537 >>出售垃圾物品
+    .vendor 251537 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。 << Alliance
     .collect 159,20 << !Hunter !Shaman --Refreshing Spring Water (20)
     .target Uualia Suncrest::251537
@@ -264,7 +264,7 @@ step << Alliance Hunter/Horde Rogue/Horde Warrior
     .goto 2521,43.41,23.51
     .collect 1194,1 >>购买并装备 |T135276:0|t[损坏的双刃刀] << Hunter/Horde Warrior
     .collect 2131,1 >>购买并装备 |T135274:0|t[农夫之剑] << Horde Rogue
-    .vendor 251364 >>出售垃圾物品
+    .vendor 251364 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。
     .target Destin Thriceforged::251364
 step << Alliance
@@ -643,7 +643,7 @@ step << Horde Shaman
     .xp <4,1
     .goto 2521,42.788,23.566
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塑风者波罗::251374|r 对话。
-    .train 8042 >>学习 |T136026:0|t[大地震击]
+    .train 8042 >>影袭 |T136026:0|t[大地震击]
     .target Windshaper Boro::251374
     .skipgossipid 136811
 step << Horde
@@ -733,7 +733,7 @@ step
     #label AggressiveVendor
     #completewith Aggressive Encroachment
     .goto 2521,42.76,24.5
-    .vendor 251537 >>出售垃圾物品
+    .vendor 251537 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。 << Alliance
     .collect 2512,1200 << Hunter --Rough Arrow (1200)
     .collect 159,20 >>购买 |T132794:0|t[清凉的泉水] << Druid/Mage/Priest/Warlock/Paladin
@@ -864,7 +864,7 @@ step
 step
     #completewith Aggressive Encroachment2
     .goto 2521,42.76,24.52
-    .vendor 251537 >>出售垃圾物品
+    .vendor 251537 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉]、|T132832:0|t[小蛋] 或 |T132889:0|t[亚麻布]。 << Alliance
     *不要出售 |T132832:0|t[小蛋] 或 |T132889:0|t[亚麻布]。 << Horde
     *|cRXP_WARN_之后烹饪会用到它们|r。
@@ -978,7 +978,7 @@ step
 -- ============================================================================
 
 step
-    #completewith SkybornePart1End
+    #completewith SkybornePart1PreEnd
     #hidewindow
     +龙卷风可能的刷新位置
     #icon |TInterface/Icons/Spell_Nature_Cyclone:0|t
@@ -2039,7 +2039,7 @@ step
 --     .usespell 1259416
 step
     .goto 2521/2991,1716.200,3380.100,25,0
-    .goto 2521/2991,1703.900,3310.000,25,0
+    -- .goto 2521/2991,1703.900,3310.000,25,0
     .goto 2521,45.67,45.50
     *跳到木板的角落，或者直接从侧面进入房屋。
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_治安官阿翁达::251523|r 对话。
@@ -2111,19 +2111,20 @@ step
 step
     #label VulgarasHeadA
     .itemcount 255663,<1 --Windstones
-    .goto 2521/2991,1821.700,3268.300,20,0
-    .goto 2521/2991,1810.800,3220.500,20,0
+    --.goto 2521/2991,1821.700,3268.300,20,0
+    --.goto 2521/2991,1810.800,3220.500,20,0
     .goto 2521,42.75,52.68
     >>上山击杀 |cRXP_ENEMY_贪得无厌的乌尔加拉::254589|r |cRXP_WARN_(8级精英)|r。拾取 |T4218759:0|t[|cRXP_LOOT_乌尔加拉的头颅|r]。
     *|cRXP_WARN_单独杀死它，组队，或跳过任务|r。
     *|cRXP_WARN_不要在这一步使用|r |T132845:0|t[踏空而行] |cRXP_WARN_。你稍后会需要它|r。
+    *|cRXP_WARN_如果你需要拉开一段距离，|r|cRXP_WARN_使用|r |T1029587:0|t[天穹视界]
     .complete 93318,1 --1/1 Vulgara's Head
     .mob Vulgara::254589
 step
     #label VulgarasHeadA
     .itemcount 255663,1 --Windstones
-    .goto 2521/2991,1821.700,3268.300,20,0
-    .goto 2521/2991,1810.800,3220.500,20,0
+    --.goto 2521/2991,1821.700,3268.300,20,0
+    --.goto 2521/2991,1810.800,3220.500,20,0
     .goto 2521,42.75,52.68
     >>上山击杀 |cRXP_ENEMY_贪得无厌的乌尔加拉::254589|r |cRXP_WARN_(8级精英)|r。拾取 |T4218759:0|t[|cRXP_LOOT_乌尔加拉的头颅|r]。
     *|cRXP_WARN_使用你的风石来帮助单刷，或者寻找队伍，也可以跳过此任务|r。
@@ -2201,7 +2202,7 @@ step
     *|cRXP_WARN_注意：|cRXP_ENEMY_闪电活体|r会使用类似雷霆一击的技能，单次攻击造成三倍于其近战伤害的伤害|r。
     .complete 92550,2 --4/4 Living Lightning slain
     .mob Living Lightning::251662
-step
+step << Alliance
     .isOnQuest 93926 --The Western Watch
     .isQuestNotComplete 93926 --The Western Watch
     #completewith next
@@ -2737,6 +2738,7 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .train 2550,3 -- Cooking Trained
     .itemcount 6889,1 -- Small Egg
+    .itemcount 2678,1 -- Mild Spices
     .goto 2521,43.86,43.85
     +使用下方的 |T132834:0|t[草药烘蛋] 宏尽可能多地制作。
     *|cRXP_WARN_如果你邮寄过增益食物给自己，就跳过这一步|r。
@@ -2752,6 +2754,7 @@ step
     .train 2550,3 -- Cooking Trained
     .itemcount 6888,<1 -- Herb Baked Egg
     .itemcount 6889,1 -- Small Egg
+    .itemcount 2678,1 -- Mild Spices
     .goto 2521,43.86,43.85
     +使用下面的 |T132834:0|t[草药烘蛋] 宏制作1个来获得buff。
     *|cRXP_WARN_如果你邮寄过增益食物给自己，就跳过这一步|r。
@@ -2765,6 +2768,7 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .train 2550,3 -- Cooking Trained
     .itemcount 6889,>3 -- Small Egg
+    .itemcount 2678,1 -- Mild Spices
     .goto 2521,43.86,43.85
     +使用下面的 |T132834:0|t[草药烘蛋] 宏制作除了为补充储藏室保留的3个小蛋外的所有小蛋。
     *|cRXP_WARN_如果你邮寄过增益食物给自己，就跳过这一步|r。
@@ -2906,6 +2910,7 @@ step << Hunter
     .skipgossipid 136808
     .target Elayaa Easewind::254084
 step
+    #label SkybornePart1PreEnd
     .goto 2521,45.24,45.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达纳瑞·怒面::252172|r 对话。
     .turnin 92551 >>交任务 被偷走的补给品
@@ -3483,12 +3488,13 @@ step << Horde
     .cast 1259416 >>从塔上跳下，使用 |T132845:0|t[踏空而行] 飞向路径点位置。
     .usespell 1259416
     .macro Cancel Walk on Air,132845 >>取消 踏空而行
--- step << Horde Hunter
---     .goto 2521,63.027,77.807
---     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Antelariaa Cloudgaze::252390|r.
---     >>|cRXP_BUY_Buy|r 600 |T132382:0|t[Rough Arrows]
---     .collect 2512,600 --Rough Arrow (600)
---     .target Antelariaa Cloudgaze::252390
+step << Horde Hunter
+    .goto 2521,63.027,77.807
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_安特拉瑞娅·凝云::252390|r 对话。
+    >>|cRXP_BUY_购买|r 400支 |T132382:0|t[劣质箭] 和 1000 支 |T132382:0|t[锋利的箭]
+    .collect 2512,400 --Rough Arrow (400)
+    .collect 2515,1000 --Sharp Arrow (1000)
+    .target Antelariaa Cloudgaze::252390
 step << Horde
     .goto 2521,61.491,76.893,15,0
     .goto 2521,59.349,77.930,45,0
@@ -3926,7 +3932,7 @@ step
     >>击杀 |cRXP_ENEMY_强盗路霸::252820|r。拾取 |T133693:0|t[|cRXP_LOOT_染血的强盗面罩|r]。
     *|cRXP_WARN_留意苹果园中潜行的敌人|r。
     .complete 92685,1 --7/7 Blood-Stained Bandit Mask
-    .mob Bandit Highwaymen::252820
+    .mob Bandit Highwayman::252820
     .use 263329 << Rogue -- Flutterfly Swatter
 step
     #completewith Bandit Highwaymen
@@ -3944,7 +3950,7 @@ step
     -- .goto 2521,45.760,78.419,35,0
     >>击杀 |cRXP_ENEMY_强盗路霸::252820|r。拾取 |T133693:0|t[|cRXP_LOOT_染血的强盗面罩|r]。
     .complete 92685,1 --7/7 Blood-Stained Bandit Mask
-    .mob Bandit Highwaymen::252820
+    .mob Bandit Highwayman::252820
 step << Horde
     #loop
     .goto 2521,45.615,72.361,35,0
@@ -4435,7 +4441,7 @@ step << Horde Hunter
 step << Horde Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94978 >>交任务 驯服野兽
+    .turnin 94978 >>交任务  驯服野兽
     .accept 94979 >>接受任务 驯服野兽
     .target Quel'ana Quickgale::252389
 step << Horde Hunter
@@ -4454,7 +4460,7 @@ step << Horde Hunter
 step << Horde Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94979 >>交任务 驯服野兽
+    .turnin 94979 >>交任务  驯服野兽
     .accept 94013 >>接受任务 驯服野兽
     .target Quel'ana Quickgale::252389
 step << Horde Hunter
@@ -4476,7 +4482,7 @@ step << Horde Hunter
 step << Horde Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94013 >>交任务 驯服野兽
+    .turnin 94013 >>交任务  驯服野兽
     .accept 94050 >>接受任务 训练野兽
     .target Quel'ana Quickgale::252389
 step << Horde Hunter
@@ -4623,7 +4629,7 @@ step << Alliance Hunter/Alliance Mage
 step << Alliance Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94978 >>交任务 驯服野兽
+    .turnin 94978 >>交任务  驯服野兽
     .accept 94979 >>接受任务 驯服野兽
     .target Quel'ana Quickgale::252389
 step << Alliance Hunter
@@ -4642,7 +4648,7 @@ step << Alliance Hunter
 step << Alliance Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94979 >>交任务 驯服野兽
+    .turnin 94979 >>交任务  驯服野兽
     .accept 94013 >>接受任务 驯服野兽
     .target Quel'ana Quickgale::252389
 -- step << Alliance Hunter
@@ -4689,7 +4695,7 @@ step << Alliance Hunter
 step << Alliance Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94013 >>交任务 驯服野兽
+    .turnin 94013 >>交任务  驯服野兽
     .accept 94050 >>接受任务 训练野兽
     .target Quel'ana Quickgale::252389
 step << Alliance Hunter
@@ -5470,12 +5476,12 @@ step << Alliance
     >>击杀 |cRXP_ENEMY_奥拉凯斯刺客::254626|r。
     *|cRXP_WARN_小心：|cRXP_ENEMY_奥拉凯斯刺客|r 使用|r |T132357:0|t[猛击] |cRXP_WARN_来击倒你，并|r |T136189:0|t[影袭] |cRXP_WARN_配合他们的近战攻击|r。
     .complete 98512,1 --10/10 Al'Aketh Assassin slain
-    .mob Al'Aketh Assassin::254626
+    .mob Al'Aketh Assassin::254626s
 step << Alliance
     #label secluded house
     .goto 2521,56.13,60.26
     >>跟随箭头
-    -- *|cRXP_WARN_Be careful while Resurrection Sickness is active|r.
+    *|cRXP_WARN_如果复活虚弱还没消失，就等它结束|r。
     .complete 92643,1 --1/1 Find the secluded house in Shen'dar Highlands
 step << Alliance
     .goto 2521,56.05,58.79
@@ -5834,7 +5840,7 @@ step
     *拾取它们的战利品 |T4622283:0|t[|cRXP_LOOT_染血的传家宝|r]。 << Horde
     .complete 94487,1 --10/10 Bloody Heirloom
     .complete 92834,1 << Alliance --10/10 Al'Aketh Windstone Charm
-    .complete 93165,1 << Alliance --10/10 Al'Aketh Cultist's Ear
+    .complete 93165,1 << Alliance --5/5 Al'Aketh Cultist's Ear
     .mob Al'Aketh Footsoldier::252665
     .mob Al'Aketh Stormchaser::252664
 step
@@ -5987,7 +5993,7 @@ step << Horde
     .goto 2521,65.63,35.57,40,0
     >>击杀 |cRXP_ENEMY_奥拉凯斯步兵::252665|r 和 |cRXP_ENEMY_奥拉凯斯逐风者::252664|r。
     *拾取他们的 |T133856:0|t[|cRXP_LOOT_奥拉凯斯教徒的徽饰|r]。
-    .complete 93165,1 --10/10 Al'Aketh Cultist's Ear
+    .complete 93165,1 --5/5 Al'Aketh Cultist's Ear
     .mob Al'Aketh Footsoldier::252665
     .mob Al'Aketh Stormchaser::252664
 step << Alliance
@@ -6481,14 +6487,17 @@ step << Alliance
     .goto 2521,69.6,51.64,10,0
     .goto 2521,70.04,51.63,10,0
     .goto 2521,71.24,51.04,10,0
-    .goto 2521,74.17,52.57,290 >>绕过高原，乘着气流前往 |cRXP_FRIENDLY_伊拉德林·晚风|r
+    .goto 2521,74.17,52.57,200 >>绕过高原，乘着气流前往 |cRXP_FRIENDLY_伊拉德林·晚风|r
     *|cRXP_WARN_如果气流未激活，等待其出现|r
 step << Alliance
     .subzoneskip 16630,1
     #completewith next
-    .gossipoption 137230 >>与 |cRXP_FRIENDLY_伊拉德林·晚风e|r 对话以开始活动。
+    .goto 2521/2991,106.100,3007.100,0
+    .goto 2521/2991,106.100,3007.100,30
+    >>|cRXP_WARN_可能有其他的玩家已经开始了该事件。如果事件正在进行，就跳过这一步|r。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t若事件尚未开启，与 |cRXP_FRIENDLY_伊拉德林·晚风|r 对话以开启事件。
+    .gossipoption 137230
     .timer 117,RP
-    *|cRXP_WARN_另一名玩家可能已经开始了|r
     .target Elaadrin Evengale
 step << Alliance
     .goto 2521,74.16,52.54,25,0
@@ -6550,21 +6559,25 @@ step << Alliance
     .turnin 93089 >>交任务 下一步
     .accept 94946 >>接受任务 魔法之城达拉然
     .target Elaadrin Evengale
+--Discovery
+-- step << Alliance
+--     .goto 2521,66.63,79.94
+--     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Elaadrin Evengale|r.
+--     .accept 92709 >>Accept A Grand Adventure
+--     .timer 70, Talk RP
+--     .target Elaadrin Evengale
+-- step << Alliance
+--     *Return |cRXP_FRIENDLY_Elaadrin Evengale|r early enough to reach her before the timer ends.
+--     .complete 92709,1 --1/1 Listen to Elaadrin
+--     .mob skyhopper
 step << Alliance
-    .goto 2521,66.63,79.94
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊拉德林·晚风|r 对话。
-    .accept 92709 >>接受任务 大冒险
-    .timer 70,剧情演出对话
-    .target Elaadrin Evengale
-step << Alliance
-    *及时回去找 |cRXP_FRIENDLY_伊拉德林·晚风|r，在计时器结束前到达她身旁。
-    .complete 92709,1 --1/1 Listen to Elaadrin
-    .mob skyhopper
-step << Alliance
+    .isQuestComplete 92709
     .goto 2521,66.63,79.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊拉德林·晚风|r 对话。
     .turnin 92709 >>交任务 大冒险
     .target Elaadrin Evengale
+
+
 --UNUSED likely train in sw/og because of portal from quest before takes you near zeppelin
 
 -- step << Warrior
@@ -6619,7 +6632,7 @@ step << Alliance
 --     .xp <14,1
 
 step << Horde
-    >>放弃任何剩余的 "露营基础" 任务。
+    >>放弃所有剩余的“露营基础”任务。
     *点击主动物品框架中的宏来立即放弃全部。
     .abandon 97970 >>放弃任务 露营基础：采矿
     .abandon 97971 >>放弃任务 露营基础：剥皮
@@ -6637,7 +6650,7 @@ step << Horde
     .macro Abandon 101,130722 >>放弃任务 101
 step << Alliance
     #completewith Magical City of Dalaran
-    >>放弃所有剩余的“露营基础”任务。
+    >>放弃任何剩余的 "露营基础" 任务。
     *点击主动物品框架中的宏来立即放弃全部。
     .abandon 97970 >>放弃任务 露营基础：采矿
     .abandon 97971 >>放弃任务 露营基础：剥皮
@@ -6696,7 +6709,6 @@ step << Alliance
     -- .goto 2521,65.44,80.46,15,0
     -- .goto 2521,65.25,81.64,25,0
     *|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德纳里斯·星风::259084|r 对话。
-    -- .turnin -94946 >>Turn in The Magical City of Dalaran
     .accept 94947 >>接受任务 欢迎来到艾泽拉斯
     .skipgossipid 137530
     .target Denaaris Stargale::259084
@@ -6708,11 +6720,18 @@ step << Alliance
     .zone 1424 >>乘坐飞艇前往达拉然
 step << Alliance
     #requires Magical City of Dalaran
+    .isQuestComplete 94946
     .goto 1416/0,438.93,448.88
     >>|cRXP_WARN_不要提前跳离飞艇，否则你可能会被推离平台|r。
     *|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德纳里斯·星风::259084|r 对话。
     .target Denaaris Stargale::259084
-    -- .turnin -94946 >>Turn in The Magical City of Dalaran
+    .turnin 94946 >>交任务 魔法之城达拉然
+step << Alliance
+    #requires Magical City of Dalaran
+    .goto 1416/0,438.93,448.88
+    >>|cRXP_WARN_不要提前跳离飞艇，否则你可能会被推离平台|r。
+    *|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德纳里斯·星风::259084|r 对话。
+    .target Denaaris Stargale::259084
     .accept 94947 >>接受任务 欢迎来到艾泽拉斯
 step << Alliance Druid
     .goto 1416/0,385.700,385.400
@@ -6884,7 +6903,7 @@ step << Alliance Hunter
     >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
     >>|T133971:0|t[烹饪] 以下物品：
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[大块野猪肉]|r|cRXP_WARN_制作为|r |T133974:0|t[烤野猪肉]
-    >>|T133971:0|t[Cook]|cRXP_WARN_the|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_into|r |T133974:0|t[Charred Wolf Meat]
+    >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
     .usespell 2550
     .zoneskip Darkshore
     .itemcount 769,1 --Chunk of Boar Meat (1+)
@@ -6897,7 +6916,7 @@ step << Alliance Hunter
     #label DarkshoreCook5
     #completewith DarkshoreBoat
     >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
-    >>|T133971:0|t[Cook]|cRXP_WARN_the|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_into|r |T133974:0|t[Charred Wolf Meat]
+    >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
     .usespell 2550
     .zoneskip Darkshore
     .itemcount 769,<1 --Chunk of Boar Meat (<1)

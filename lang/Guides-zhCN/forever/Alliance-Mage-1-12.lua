@@ -135,7 +135,7 @@ step
     .accept 3903 >> 接受任务 米莉·奥斯沃斯
 step
     .goto 1429/0,-120.17,-8897.82
-    .vendor >>出售垃圾物品并修理装备
+    .vendor >>垃圾卖店，修理装备
 step
     .goto 1429/0,-363.13,-8909.39,60,0
     .goto 1429/0,-120.17,-8673.31,60,0
@@ -215,7 +215,7 @@ step
     .goto 1429/0,164.44,-9339.91,200 >> 死掉之后在墓地复活，或者跑到闪金镇
 step
     .goto 1429/0,88.08,-9464.89
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto 1429/0,74.02,-9465.52
 >>与|cRXP_FRIENDLY_治安官杜汉|r 对话
@@ -364,7 +364,7 @@ step
     .accept 40 >> 接受任务 鱼人的威胁
 step
     .goto 1429/0,88.08,-9464.89
-    .vendor >>出售垃圾物品并修理装备
+    .vendor >>垃圾卖店，修理装备
 step
     .goto 1429/0,74.02,-9465.52
 >>与|cRXP_FRIENDLY_治安官杜汉|r 对话
@@ -375,7 +375,7 @@ step
     .accept 76 >> 接受任务 玉石矿洞
 step
     .goto 1429/0,88.08,-9464.89
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto 1429/0,33.14,-9460.75
 >>与|cRXP_FRIENDLY_威廉·匹斯特|r 对话
@@ -438,7 +438,7 @@ step
     .accept 5545 >> 接受任务 木材危机
 step
     .goto 1429/0,-1355.79,-9469.52
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     #sticky
     #completewith Bundles
@@ -470,7 +470,7 @@ step
     .turnin 5545 >> 交任务 木材危机
 step
     #label Prowlers
-    .xp 9 >> 刷怪升到9级
+    .xp 9 >> 刷怪到9级
 step
     #label Bears
     .goto 1429/0,-1222.40,-9531.76
@@ -592,7 +592,7 @@ step
     .accept 1097 >> 接受任务 艾尔默的任务
 step
     .goto 1429/0,88.08,-9464.89
-    .vendor >>出售垃圾物品并修理装备
+    .vendor >>垃圾卖店，修理装备
 step
     .goto 1429/0,33.14,-9460.75
 .target 威廉·匹斯特
@@ -727,7 +727,7 @@ step
     .goto 1426/0,-1261.27,-5499.05,12 >> 从山坡的这个位置爬上去
 step
     >>击杀瓦加什，拾取他的牙齿
-    >>把他风筝到农场南边的守卫那里，确保你对他造成51% 以上的伤害
+    >>把他风筝到农场南边的守卫那里。确保你对他造成51% 以上的伤害
     >>小心，这个任务有点难度
     .goto 1426/0,-1280.97,-5390.70
     .goto 1426/0,-1289.83,-5669.780,0
@@ -775,7 +775,7 @@ step
 step
     #completewith next
     .goto 1426/0,-1591.24,-5712.47
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto 1426/0,-1581.39,-5715.75
 .target Senator Mehr Stonehallow
@@ -798,7 +798,7 @@ step
     .turnin 419 >> 交任务 失踪的驾驶员
     .accept 417 >> 接受任务 驾驶员的复仇
 step
-    >>击杀癞爪，拾取它的爪子
+    >>击杀癞爪。拾取它的爪子
     .goto 1426/0,-2137.92,-5072.22
     .complete 417,1 --Collect Mangy Claw (x1)
 step
@@ -1073,7 +1073,7 @@ step
 step
     .goto 1426/0,-641.80,-5473.18
 .target 驾驶员迪恩·石轮
->>与|cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
+>>与 |cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
     .accept 313 >> 接受任务 灰色洞穴
 step
     .goto 1426/0,-680.12,-5489.20
@@ -1254,7 +1254,7 @@ step
 step
     .goto 1426/0,-641.80,-5473.18
 .target 驾驶员迪恩·石轮
->>与|cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
+>>与 |cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
     .turnin 313 >> 交任务 灰色洞穴
 step
     .goto 1426/0,-632.15,-5466.540
@@ -1316,7 +1316,7 @@ step
     .complete 412,2 --Collect Gyromechanic Gear (x8)
     .complete 412,1 --Collect Restabilization Cog (x8)
 step
-    .xp 9 >> 刷怪升到9级
+    .xp 9 >> 刷怪到9级
 step
     .goto 1426/0,595.46,-5545.02,35 >>进入洞穴
 step
@@ -1368,7 +1368,7 @@ step
     .goto 1426/0,-1261.27,-5499.05,10 >>从山坡的这个位置爬上去
 step
     >>击杀瓦加什，拾取他的牙齿
-    >>把他风筝到农场南边的守卫那里，确保你对他造成51% 以上的伤害
+    >>把他风筝到农场南边的守卫那里。确保你对他造成51% 以上的伤害
     >>小心，这个任务有点难度
     .goto 1426/0,-1280.97,-5390.70
     .complete 314,1 --Collect Fang of Vagash (1)
@@ -1390,7 +1390,7 @@ step
 step
     #completewith next
     .goto 1426/0,-1591.24,-5712.47
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto 1426/0,-1600.30,-5726.590
 .target Foreman Stonebrow
@@ -1416,7 +1416,7 @@ step
 step
     #completewith next
     .goto 1426/0,-1591.24,-5712.47
-    .vendor >> 出售垃圾物品并修理装备
+    .vendor >> 垃圾卖店，修理装备
 step
     .goto 1426/0,-1581.39,-5715.75
 .target Senator Mehr Stonehallow
@@ -1442,7 +1442,7 @@ step
     .turnin 419 >> 交任务 失踪的驾驶员
     .accept 417 >> 接受任务 驾驶员的复仇
 step
-    >>击杀癞爪，拾取它的爪子
+    >>击杀癞爪。拾取它的爪子
     .goto 1426/0,-2137.92,-5072.22
     .complete 417,1 --Collect Mangy Claw (x1)
 step

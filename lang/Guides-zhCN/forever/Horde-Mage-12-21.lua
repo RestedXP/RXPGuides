@@ -294,7 +294,7 @@ step
 step
     .goto 1413/1,-1972.55,-306.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷戈萨|r 对话
-    .turnin 850 >>交任务  科卡尔首领
+    .turnin 850 >>交任务科卡尔首领
     .accept 851 >>接受任务 狂热的维罗戈
     .turnin 855 >>交任务  半人马护腕
     .target 雷戈萨·死门
@@ -303,7 +303,7 @@ step
     #label KodobaneTurnin
     .goto 1413/1,-1972.55,-306.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷戈萨|r 对话
-    .turnin 850 >>交任务  科卡尔首领
+    .turnin 850 >>交任务科卡尔首领
     .accept 851 >>接受任务 狂热的维罗戈
     .target 雷戈萨·死门
 step
@@ -469,14 +469,14 @@ step
 step
     .goto 1413/1,-2666.68,-481.94
 >>与 |cRXP_FRIENDLY_图加·符文图腾|r 对话
-    .turnin 870 >> 交任务  遗忘之池
+    .turnin 870 >> 交任务 遗忘之池
 .target 图加·符文图腾
     .accept 877 >> 接受任务 死水绿洲
 step
     .goto 1413/1,-2646.42,-522.480
 .target 曼科里克
 >>与 |cRXP_FRIENDLY_曼科里克|r 对话
-    .accept 899 >> 接受任务 复仇的怒火
+    .accept 899 >> 接受任务复仇的怒火
     .accept 4921 >> 接受任务 在战斗中失踪
 step
     >>塔顶
@@ -489,7 +489,7 @@ step
     .goto 1413/1,-2595.75,-427.890
 .target 药剂师赫布瑞姆
 >>与 |cRXP_FRIENDLY_药剂师赫布瑞姆|r 对话
-    .turnin 848 >> 交任务  菌类孢子
+    .turnin 848 >> 交任务 菌类孢子
 step
     .goto 1413/1,-2595.75,-434.64
     .fly Ratchet >>飞往棘齿城
@@ -509,7 +509,7 @@ step
     .goto 1413/1,-3700.28,-934.610
 .target 麦伯克·米希瑞克斯
 >>与 |cRXP_FRIENDLY_麦伯克·米希瑞克斯|r 对话
-    .accept 1069 >> 接受任务深苔蜘蛛的卵
+    .accept 1069 >> 接受任务 深苔蜘蛛的卵
 step
     >>拾取箱子
     .goto 1413/1,-3821.88,-1711.58
@@ -614,7 +614,7 @@ step
 step
     .goto 1413/1,-2666.68,-481.94--??
 >>与 |cRXP_FRIENDLY_图加·符文图腾|r 对话
-    .turnin 877 >>交任务  死水绿洲
+    .turnin 877 >>交任务死水绿洲
 .target 图加·符文图腾
     .accept 880 >>接受任务变异的生物
 step
@@ -700,7 +700,7 @@ step
 >>与 |cRXP_FRIENDLY_希雷斯·碎石|r 对话
     .turnin 1061 >> 交任务石爪之灵
 .target 希雷斯·碎石
-    .accept 1062 >> 接受任务地精侵略者
+    .accept 1062 >> 接受任务 地精侵略者
 .target 玛卡巴·扁蹄
 >>与 |cRXP_FRIENDLY_玛卡巴·扁蹄|r 对话
     .accept 6548 >> 接受任务 为我的村庄复仇
@@ -746,7 +746,7 @@ step
     .goto 1442/1,-343.42,122.80
 .target 卡雅·扁蹄
 >>与 |cRXP_FRIENDLY_卡雅·扁蹄|r 对话
-    .accept 6523 >> 接受任务 保护卡雅
+    .accept 6523 >> 接受任务保护卡雅
 step
      >>护送卡雅并紧跟在她身边。篝火处会刷出3个恐怖图腾。在她到达营地之前，先吃喝恢复好状态
     .goto 1442/1,-455.73,-59.55
@@ -780,7 +780,7 @@ step
 >>与 |cRXP_FRIENDLY_菲兹克斯|r 对话
     .turnin 1483 >> 交任务菲兹克斯
 .target 菲兹克斯
-    .accept 1093 >> 接受任务超级收割机6000
+    .accept 1093 >> 接受任务 超级收割机6000
 step
     #sticky
     #requires deepmossegg
@@ -895,7 +895,7 @@ step
     .goto 1413/1,-3700.28,-927.85
 .target 麦伯克·米希瑞克斯
 >>与 |cRXP_FRIENDLY_麦伯克·米希瑞克斯|r 对话
-    .turnin 865 >>交任务  一定是因为角
+    .turnin 865 >>交任务一定是因为角
     .turnin 1069 >>交任务  深苔蜘蛛的卵
 step
     .goto 1413/1,-3690.15,-981.90
@@ -910,7 +910,7 @@ step
 >>与 |cRXP_FRIENDLY_图加·符文图腾|r 对话
     .turnin 880 >>交任务  变异的生物
 .target 图加·符文图腾
-    .accept 1489 >>接受任务 哈缪尔·符文图腾
+    .accept 1489 >>接受任务哈缪尔·符文图腾
     .accept 3301 >>接受任务 茉拉·符文图腾
 step
     .goto 1413/1,-2646.42,-522.48
@@ -928,7 +928,7 @@ step
     >>这会开启一个限时任务
     .goto 1413/1,-2585.62,-427.89
 >>与 |cRXP_FRIENDLY_药剂师赫布瑞姆|r 对话
-    .turnin 848 >>交任务  菌类孢子
+    .turnin 848 >>交任务 菌类孢子
 .target 药剂师赫布瑞姆
     .accept 853 >>接受任务 药剂师扎玛
 step
@@ -941,7 +941,7 @@ step
 step
     .goto 1413/1,-1896.55,-2387.20
 >>与 |cRXP_FRIENDLY_碎牙|r 对话
-    .turnin 878 >>交任务野猪人的内战
+    .turnin 878 >>交任务  野猪人的内战
 .target 碎牙
     .accept 5052 >>接受任务 阿迦玛甘的血岩碎片
     .turnin 5052 >>交任务  阿迦玛甘的血岩碎片
@@ -958,7 +958,7 @@ step
     .isOnQuest 883
 .target 乔恩·星眼
 >>与 |cRXP_FRIENDLY_乔恩·星眼|r 对话
-    .turnin 883 >>交任务拉克塔曼尼
+    .turnin 883 >>交任务  拉克塔曼尼
 step
     .goto 1413/1,-1916.82,-2380.44
 >>与 |cRXP_FRIENDLY_乔恩·星眼|r 对话
@@ -992,7 +992,7 @@ step
     .goto 1413/1,-1926.95,-2380.44
 .target 乔恩·星眼
 >>与 |cRXP_FRIENDLY_乔恩·星眼|r 对话
-    .turnin 884 >>交任务  奥瓦坦卡
+    .turnin 884 >>交任务奥瓦坦卡
     .isOnQuest 884
 step
     .goto 1413/1,-1926.95,-2380.44
@@ -1032,14 +1032,14 @@ step
 >>与 |cRXP_FRIENDLY_梅洛·石蹄|r 对话
     .turnin 1130 >>交任务 梅洛的关注
 .target 梅洛·石蹄
-    .accept 1131 >>接受任务 钢齿土狼
+    .accept 1131 >>接受任务钢齿土狼
 step
  	>>进入幻象之池
 	.goto 1456/1,202.5,-1058.75,30,0
 	.goto 1456/1,276.6,-996.120
 .target 药剂师扎玛
 >>与 |cRXP_FRIENDLY_药剂师扎玛|r 对话
-    .turnin 853 >> 交任务药剂师扎玛
+    .turnin 853 >> 交任务 药剂师扎玛
 step
     .goto 1456/1,254.06,-995.78
     .trainer >> 训练你的职业技能
@@ -1062,7 +1062,7 @@ step
 >>与 |cRXP_FRIENDLY_希雷斯·碎石|r 对话
     .turnin 1062 >>交任务地精侵略者
 >>与 |cRXP_FRIENDLY_玛卡巴·扁蹄|r 对话
-    .turnin 6629 >>交任务  杀死格鲁迪格·黑云
+    .turnin 6629 >>交任务杀死格鲁迪格·黑云
     .turnin 6523 >>交任务保护卡雅
 .target 玛卡巴·扁蹄
     .accept 6401 >>接受任务卡雅还活着

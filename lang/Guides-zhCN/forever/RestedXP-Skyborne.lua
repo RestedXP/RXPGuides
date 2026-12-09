@@ -224,7 +224,7 @@ step << Alliance Rogue/Alliance Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德斯汀·三铸::251364|r 对话。
     .collect 2131,1 >>购买并装备 |T135274:0|t[农夫之剑] << Rogue
     .collect 1194,1 >>购买并装备 |T135276:0|t[损坏的双刃刀] << Warrior
-    .vendor 251364 >>出售垃圾物品
+    .vendor 251364 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。
     .target Destin Thriceforged::251364
 step << Horde
@@ -240,7 +240,7 @@ step << Horde !Warrior !Rogue/Alliance !Warrior !Rogue !Hunter
     .goto 2521,42.749,24.496
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_乌阿莉亚·日冠::251537|r 对话
     >>|cRXP_BUY_从她那里|r|cRXP_BUY_购买|r |T132794:0|t[清凉的泉水] << !Hunter !Shaman
-    .vendor 251537 >>出售垃圾物品
+    .vendor 251537 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。 << Alliance
     .collect 159,20 << !Hunter !Shaman --Refreshing Spring Water (20)
     .target Uualia Suncrest::251537
@@ -264,7 +264,7 @@ step << Alliance Hunter/Horde Rogue/Horde Warrior
     .goto 2521,43.41,23.51
     .collect 1194,1 >>购买并装备 |T135276:0|t[损坏的双刃刀] << Hunter/Horde Warrior
     .collect 2131,1 >>购买并装备 |T135274:0|t[农夫之剑] << Horde Rogue
-    .vendor 251364 >>出售垃圾物品
+    .vendor 251364 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。
     .target Destin Thriceforged::251364
 step << Alliance
@@ -643,7 +643,7 @@ step << Horde Shaman
     .xp <4,1
     .goto 2521,42.788,23.566
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塑风者波罗::251374|r 对话。
-    .train 8042 >>学习 |T136026:0|t[大地震击]
+    .train 8042 >>影袭 |T136026:0|t[大地震击]
     .target Windshaper Boro::251374
     .skipgossipid 136811
 step << Horde
@@ -733,7 +733,7 @@ step
     #label AggressiveVendor
     #completewith Aggressive Encroachment
     .goto 2521,42.76,24.5
-    .vendor 251537 >>出售垃圾物品
+    .vendor 251537 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。 << Alliance
     .collect 2512,1200 << Hunter --Rough Arrow (1200)
     .collect 159,20 >>购买 |T132794:0|t[清凉的泉水] << Druid/Mage/Priest/Warlock/Paladin
@@ -864,7 +864,7 @@ step
 step
     #completewith Aggressive Encroachment2
     .goto 2521,42.76,24.52
-    .vendor 251537 >>出售垃圾物品
+    .vendor 251537 >>|cRXP_WARN_出售垃圾物品|r
     *不要出售 |T133970:0|t[多汁肉]、|T132832:0|t[小蛋] 或 |T132889:0|t[亚麻布]。 << Alliance
     *不要出售 |T132832:0|t[小蛋] 或 |T132889:0|t[亚麻布]。 << Horde
     *|cRXP_WARN_之后烹饪会用到它们|r。
@@ -1049,9 +1049,8 @@ step << !Rogue !Warrior
     #label VendorStep
     .goto 2521,44.72,45.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维娜·真云::254358|r 对话。
-    >>|cRXP_BUY_购买|r |T132815:0|t[冰镇牛奶]|cRXP_BUY_从她那里|r << Shaman/Druid/Priest/Warlock/Paladin/Mage
-    >>|cRXP_WARN_为你的职业法术预留 2 银币！|r << Shaman/Druid
-    >>|cRXP_WARN_为你的职业法术预留 2 银币！|r << Mage
+    *|cRXP_BUY_如果需要并且买得起的话，|r |cRXP_BUY_从他那里购买5-10杯 |r |T132815:0|t[冰镇牛奶]。 << Shaman/Druid/Priest/Warlock/Paladin/Mage
+    *|cRXP_WARN_为你的职业法术预留 2 银币|r。 << Shaman/Druid/Mage
     .vendor 254358 >>|cRXP_WARN_出售垃圾物品|r。
     *不要出售 |T133970:0|t[多汁肉]、|T132832:0|t[小蛋]、|T133972:0|t[陆行鸟肉] 或 |T132889:0|t[亚麻布]。 << Alliance
     *不要出售 |T132832:0|t[小蛋]、|T133972:0|t[陆行鸟肉] 或 |T132889:0|t[亚麻布]。 << Horde
@@ -1347,7 +1346,7 @@ step << Druid/Priest/Warlock/Mage
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,44.72,45.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维娜·真云::254358|r 对话。
-    .collect 1179,5 >>|cRXP_BUY_购买5个|r |T132815:0|t[冰镇牛奶]，|cRXP_BUY_或如果你能负担的起，就购买10个|r
+    .collect 1179,5 >>|cRXP_BUY_购买足够的|r |T132815:0|t[冰镇牛奶]|cRXP_BUY_，使包内至少拥有 5 个|r。
     *不要出售 |T133970:0|t[多汁肉]、|T132832:0|t[小蛋]、|T133972:0|t[陆行鸟肉] 或 |T132889:0|t[亚麻布]。 << Alliance
     *不要出售 |T132832:0|t[小蛋]、|T133972:0|t[陆行鸟肉] 或 |T132889:0|t[亚麻布]。 << Horde
     *|cRXP_WARN_之后烹饪会用到它们|r。
@@ -1631,8 +1630,8 @@ step
     .isOnQuest 94413 << Alliance -- A Magical Affront
     .isQuestNotComplete 94413 << Alliance -- A Magical Affront
     .goto 2521,43.86,43.85
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_泽瑞尔·柔风::251905|r 对话并购买5个 |T134059:0|t[甜香料]。
-    .vendor 251905 >>把垃圾物品卖给商人
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_泽瑞尔·柔风::251905|r 对话。
+    .vendor 251905 >>|cRXP_BUY_购买足够的|r |T134059:0|t[甜香料]|cRXP_BUY_，使包内至少拥有 5 个|r。
     .collect 2678,5 -- Mild Spices
     *不要出售 |T133970:0|t[多汁肉]、|T132832:0|t[小蛋]、|T133972:0|t[陆行鸟肉] 或 |T132889:0|t[亚麻布]。 << Alliance
     *不要出售 |T132832:0|t[小蛋]、|T133972:0|t[陆行鸟肉] 或 |T132889:0|t[亚麻布]。 << Horde
@@ -2330,8 +2329,8 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .isQuestComplete 92553 -- Restocking the Larders
     .goto 2521,43.851,43.848
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_泽瑞尔·柔风::251905|r 对话并购买5个 |T134059:0|t[甜香料]
-    .vendor 251905 >>把垃圾物品卖给商人
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_泽瑞尔·柔风::251905|r 对话。
+    .vendor 251905 >>|cRXP_BUY_购买足够的|r |T134059:0|t[甜香料]|cRXP_BUY_，使包内至少拥有 5 个|r。
     *别卖 |T133970:0|t[多汁狼肉]、|T132832:0|t[小蛋] 或 |T133972:0|t[陆行鸟肉]。 << Alliance
     *别卖 |T132832:0|t[小蛋] 和 |T133972:0|t[陆行鸟肉]。 << Horde
     *|cRXP_WARN_之后烹饪会用到它们|r。
@@ -3080,16 +3079,10 @@ step
     .turnin 92553 >>交任务 补充储藏室
     .target Zerril Softbreeze::251905
 step
+    #optional
+    #completewith SkybornePart1End
     .isQuestComplete 92550 -- Havoc in the Highlands
-    .goto 2521,43.86,43.85
-    *|cRXP_WARN_在这一步|r |cRXP_WARN_不要使用|r |T132845:0|t[踏空而行]。
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_泽瑞尔·柔风::251905|r 对话。
-    .vendor 251905 >>把垃圾物品卖给商人
-    .skipgossipid 137550
-    *别卖 |T133970:0|t[多汁狼肉]、|T132832:0|t[小蛋] 或 |T133972:0|t[陆行鸟肉]。 << Alliance
-    *别卖 |T132832:0|t[小蛋] 和 |T133972:0|t[陆行鸟肉]。 << Horde
-    *|cRXP_WARN_之后烹饪会用到它们|r。
-    .target Zerril Softbreeze::251905
+    +|cRXP_WARN_把|r |T132845:0|t[踏空而行] |cRXP_WARN_留到下次离开申达尔村时再用|r。
 step
     .train 2550,3 -- Cooking Trained
     .isQuestComplete 96646 -- Camping 101: Cooking
@@ -3198,7 +3191,6 @@ step
     .turnin 97969 >>交任务 露营基础：制皮
     .target Indari Sunseam::251993
 step
-    .subzoneskip 16624,1 -- Shen'dar Village
     .isQuestComplete 92550 -- Havoc in the Highlands
     .goto 2521,44.71,45.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_维娜·真云::254358|r 对话
@@ -3988,7 +3980,7 @@ step
     #optional
     #completewith WhatIsMyPurposeA
     >>击杀 |cRXP_ENEMY_暴躁的疾风陆行鸟::251707|r。拾取 |T2066012:0|t[|cRXP_LOOT_低地疾风陆行鸟里脊肉|r]。
-    *|cRXP_WARN_小心：|cRXP_ENEMY_疾风陆行鸟|r 使用 |T132156:0|t[尘土云] 来降低你的命中率。
+    *|cRXP_WARN_小心：|cRXP_ENEMY_ |r疾风陆行鸟|r 使用 |T132156:0|t[尘土云] |cRXP_WARN_来降低你的命中率。|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4030,7 +4022,7 @@ step
     #optional
     #completewith next
     >>击杀 |cRXP_ENEMY_暴躁的疾风陆行鸟::251707|r。拾取它们的 |T2066012:0|t[|cRXP_LOOT_低地疾风陆行鸟里脊肉|r]。
-        *|cRXP_WARN_小心：|cRXP_ENEMY_疾风陆行鸟|r 使用 |T132156:0|t[尘土云] 来降低你的命中率。
+    *|cRXP_WARN_小心：|cRXP_ENEMY_ |r疾风陆行鸟|r 使用 |T132156:0|t[尘土云] |cRXP_WARN_来降低你的命中率。|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4045,7 +4037,7 @@ step
 step
     #label GalestriderTenderloinA
     >>击杀 |cRXP_ENEMY_暴躁的疾风陆行鸟::251707|r。拾取它们的 |T2066012:0|t[|cRXP_LOOT_低地疾风陆行鸟里脊肉|r]。
-    *|cRXP_WARN_小心：|cRXP_ENEMY_疾风陆行鸟|r 使用 |T132156:0|t[尘土云] 来降低你的命中率。
+    *|cRXP_WARN_小心：|cRXP_ENEMY_ |r疾风陆行鸟|r 使用 |T132156:0|t[尘土云] |cRXP_WARN_来降低你的命中率。|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4176,7 +4168,7 @@ step
     >>击杀 |cRXP_ENEMY_强盗路霸::252820|r。拾取 |T133693:0|t[|cRXP_LOOT_染血的强盗面罩|r]。
     *|cRXP_WARN_留意苹果园中潜行的敌人|r。
     .complete 92685,1 --7/7 Blood-Stained Bandit Mask
-    .mob Bandit Highwaymen::252820
+    .mob Bandit Highwayman::252820
     .use 263329 << Rogue -- Flutterfly Swatter
 step
     #completewith Bandit Highwaymen
@@ -4194,7 +4186,7 @@ step
     -- .goto 2521,45.760,78.419,35,0
     >>击杀 |cRXP_ENEMY_强盗路霸::252820|r。拾取 |T133693:0|t[|cRXP_LOOT_染血的强盗面罩|r]。
     .complete 92685,1 --7/7 Blood-Stained Bandit Mask
-    .mob Bandit Highwaymen::252820
+    .mob Bandit Highwayman::252820
 step << Horde
     #loop
     .goto 2521,45.615,72.361,35,0
@@ -4668,7 +4660,7 @@ step << Horde Hunter
 step << Horde Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94978 >>交任务 驯服野兽
+    .turnin 94978 >>交任务  驯服野兽
     .accept 94979 >>接受任务 驯服野兽
     .target Quel'ana Quickgale::252389
 step << Horde Hunter
@@ -4687,7 +4679,7 @@ step << Horde Hunter
 step << Horde Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94979 >>交任务 驯服野兽
+    .turnin 94979 >>交任务  驯服野兽
     .accept 94013 >>接受任务 驯服野兽
     .target Quel'ana Quickgale::252389
 step << Horde Hunter
@@ -4709,7 +4701,7 @@ step << Horde Hunter
 step << Horde Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94013 >>交任务 驯服野兽
+    .turnin 94013 >>交任务  驯服野兽
     .accept 94050 >>接受任务 训练野兽
     .target Quel'ana Quickgale::252389
 step << Horde Hunter
@@ -4858,7 +4850,7 @@ step << Alliance Hunter/Alliance Mage
 step << Alliance Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94978 >>交任务 驯服野兽
+    .turnin 94978 >>交任务  驯服野兽
     .accept 94979 >>接受任务 驯服野兽
     .target Quel'ana Quickgale::252389
 step << Alliance Hunter
@@ -4877,7 +4869,7 @@ step << Alliance Hunter
 step << Alliance Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94979 >>交任务 驯服野兽
+    .turnin 94979 >>交任务  驯服野兽
     .accept 94013 >>接受任务 驯服野兽
     .target Quel'ana Quickgale::252389
 -- step << Alliance Hunter
@@ -4924,7 +4916,7 @@ step << Alliance Hunter
 step << Alliance Hunter
     .goto 2521,59.571,72.639
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奎尔阿娜·疾风::252389|r 对话。
-    .turnin 94013 >>交任务 驯服野兽
+    .turnin 94013 >>交任务  驯服野兽
     .accept 94050 >>接受任务 训练野兽
     .target Quel'ana Quickgale::252389
 step << Alliance Hunter
@@ -7102,7 +7094,7 @@ step << Alliance Hunter
     >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
     >>|T133971:0|t[烹饪] 以下物品：
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[大块野猪肉]|r|cRXP_WARN_制作为|r |T133974:0|t[烤野猪肉]
-    >>|T133971:0|t[Cook]|cRXP_WARN_the|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_into|r |T133974:0|t[Charred Wolf Meat]
+    >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
     .usespell 2550
     .zoneskip Darkshore
     .itemcount 769,1 --Chunk of Boar Meat (1+)
@@ -7115,7 +7107,7 @@ step << Alliance Hunter
     #label DarkshoreCook5
     #completewith DarkshoreBoat
     >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
-    >>|T133971:0|t[Cook]|cRXP_WARN_the|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_into|r |T133974:0|t[Charred Wolf Meat]
+    >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
     .usespell 2550
     .zoneskip Darkshore
     .itemcount 769,<1 --Chunk of Boar Meat (<1)

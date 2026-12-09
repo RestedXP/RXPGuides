@@ -267,15 +267,15 @@ step
 step
     .isQuestTurnedIn 6403
     #completewith next
-    .goto Winterspring,56.60,52.78,0
-    .goto Winterspring,56.60,52.78,50,0
-    .goto Winterspring,56.36,53.60,30,0
-    .goto Winterspring,55.31,53.84,20,0
-    .goto Winterspring,54.78,53.30,20,0
-    .goto Winterspring,54.51,53.44,20,0
-    .goto Winterspring,54.14,52.84,10,0
-    .goto Winterspring,53.73,52.04,10,0
-    .goto Winterspring,54.54,51.21,30 >>利用山地跳跃到达 |cRXP_FRIENDLY_哈尔琳|r
+    .goto 1452/1,-4335.27,6035.08,0--c:Winterspring,56.60,52.78
+    .goto 1452/1,-4335.27,6035.08,50,0--c:Winterspring,56.60,52.78
+    .goto 1452/1,-4318.23,5996.27,30,0--c:Winterspring,56.36,53.60
+    .goto 1452/1,-4243.68,5984.91,20,0--c:Winterspring,55.31,53.84
+    .goto 1452/1,-4206.05,6010.47,20,0--c:Winterspring,54.78,53.30
+    .goto 1452/1,-4186.88,6003.84,20,0--c:Winterspring,54.51,53.44
+    .goto 1452/1,-4160.61,6032.24,10,0--c:Winterspring,54.14,52.84
+    .goto 1452/1,-4131.50,6070.11,10,0--c:Winterspring,53.73,52.04
+    .goto 1452/1,-4189.01,6109.39,30 >>利用山地跳跃到达 |cRXP_FRIENDLY_哈尔琳|r--c:Winterspring,54.54,51.21
     >>开始位置已在你的地图上标记。请仔细跟随路点箭头
     >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_效果，使跳跃变得更容易|r << !Priest !Mage
     >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_或者|r |T132917:0|t[轻羽毛]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_效果，使跳跃变得更容易|r << Mage
@@ -283,7 +283,7 @@ step
     .link https://www.youtube.com/watch?v=qjmkIzbfBbQ&ab_channel=RestedXP >> |cRXP_WARN_点击此处查看视频参考|r
 step
     .isQuestTurnedIn 6403
-    .goto Winterspring,54.54,51.21
+    .goto 1452/1,-4189.01,6109.39--c:Winterspring,54.54,51.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈尔琳|r 对话
     .turnin 6501 >>交任务 巨龙之眼
     .accept 6502 >>接受任务 龙火护符
@@ -306,15 +306,15 @@ step
     .zone Winterspring >>前往 |cFFfa9602冬泉谷|r
 step
     #completewith next
-    .goto Winterspring,56.60,52.78,0
-    .goto Winterspring,56.60,52.78,50,0
-    .goto Winterspring,56.36,53.60,30,0
-    .goto Winterspring,55.31,53.84,20,0
-    .goto Winterspring,54.78,53.30,20,0
-    .goto Winterspring,54.51,53.44,20,0
-    .goto Winterspring,54.14,52.84,10,0
-    .goto Winterspring,53.73,52.04,10,0
-    .goto Winterspring,54.54,51.21,30 >>利用山地跳跃到达 |cRXP_FRIENDLY_哈尔琳|r
+    .goto 1452/1,-4335.27,6035.08,0--c:Winterspring,56.60,52.78
+    .goto 1452/1,-4335.27,6035.08,50,0--c:Winterspring,56.60,52.78
+    .goto 1452/1,-4318.23,5996.27,30,0--c:Winterspring,56.36,53.60
+    .goto 1452/1,-4243.68,5984.91,20,0--c:Winterspring,55.31,53.84
+    .goto 1452/1,-4206.05,6010.47,20,0--c:Winterspring,54.78,53.30
+    .goto 1452/1,-4186.88,6003.84,20,0--c:Winterspring,54.51,53.44
+    .goto 1452/1,-4160.61,6032.24,10,0--c:Winterspring,54.14,52.84
+    .goto 1452/1,-4131.50,6070.11,10,0--c:Winterspring,53.73,52.04
+    .goto 1452/1,-4189.01,6109.39,30 >>利用山地跳跃到达 |cRXP_FRIENDLY_哈尔琳|r--c:Winterspring,54.54,51.21
     >>开始位置已在你的地图上标记。请仔细跟随路点箭头
     >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_效果，使跳跃变得更容易|r << !Priest !Mage
     >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_或者|r |T132917:0|t[轻羽毛]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_效果，使跳跃变得更容易|r << Mage
@@ -323,7 +323,7 @@ step
 step
     #softcore
     .isQuestTurnedIn 6403
-    .goto Winterspring,54.54,51.21
+    .goto 1452/1,-4189.01,6109.39--c:Winterspring,54.54,51.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈尔琳|r 对话
     >>|cRXP_WARN_小心|cRXP_FRIENDLY_ 哈尔琳|r 面前的蓝色圆圈。踩上去会将你传送回洞穴里|r
     .turnin 6502 >>交任务 龙火护符
@@ -331,7 +331,7 @@ step
 step
     #hardcore
     .isQuestTurnedIn 6403
-    .goto Winterspring,54.54,51.21
+    .goto 1452/1,-4189.01,6109.39--c:Winterspring,54.54,51.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈尔琳|r 对话
     >>|cRXP_WARN_小心！千万不要踩到 |cRXP_FRIENDLY_哈尔琳|r 前面的蓝色圆圈。这会将你传送到洞穴，里面有精英龙，你可能会死|r
     .turnin 6502 >>交任务 龙火护符
@@ -355,7 +355,7 @@ step
     #completewith next
     .subzone 340 >>前往 |cFFfa9602荒芜之地|r 的卡加斯
 step
-    .goto Badlands,5.81,47.52
+    .goto 1418/0,-2223.69,-6677.62--c:Badlands,5.81,47.52
 	>>与 |cRXP_FRIENDLY_军官高图斯|r 对话来接收 |T133473:0|t[|cRXP_LOOT_高图斯的命令|r]。使用它来接受任务
     .collect 12563,1,4903 --Warlord Goretooth's Command 1/1
     .accept 4903 >>接受任务 高图斯的命令
@@ -393,7 +393,7 @@ step
     .subzone 340 >>前往 |cFFfa9602荒芜之地|r 的卡加斯
 step
     #requires ImportantDocuments
-    .goto Badlands,5.81,47.52
+    .goto 1418/0,-2223.69,-6677.62--c:Badlands,5.81,47.52
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_军官高图斯|r 对话
     .turnin 4903 >>交任务 高图斯的命令
     .accept 4941 >>接受任务 伊崔格的智慧
@@ -402,8 +402,8 @@ step
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step
-    .goto Orgrimmar,34.27,39.35,10,0
-    .goto Orgrimmar,31.74,37.82
+    .goto 1454/1,-4161.27,1905.79,10,0--c:Orgrimmar,34.27,39.35
+    .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伊崔格|r 对话并完成对话，然后与 |cRXP_FRIENDLY_萨尔|r 对话
     .turnin 4941 >>交任务 伊崔格的智慧
     .accept 4974 >>接受任务 为部落而战！
@@ -425,26 +425,26 @@ step
     #completewith next
     .zone Orgrimmar >>前往|cFFfa9602奥格瑞玛|r
 step
-    .goto Orgrimmar,31.74,37.82
+    .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨尔|r 对话
     .turnin 4974 >>交任务 为部落而战！
     .accept 6566 >>接受任务 风吹来的消息
     .target 萨尔
 step
-    .goto Orgrimmar,31.74,37.82
+    .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
     >>聆听 |cRXP_FRIENDLY_萨尔|r 的故事
     .complete 6566,1 --Thrall's Tale
     .target 萨尔
     .skipgossip
 step
-    .goto Orgrimmar,31.74,37.82
+    .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨尔|r 对话
     .turnin 6566 >>交任务 风吹来的消息
     .accept 6567 >>接受任务 部落的勇士
     .target 萨尔
 step
     #completewith next
-    .goto Orgrimmar,45.120,63.889
+    .goto 1454/1,-4313.46,1676.25--c:Orgrimmar,45.120,63.889
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|r |cRXP_FRIENDLY_多拉斯|r 对话
     .fly Sun Rock Retreat >> 飞往烈日石居
     .target 多拉斯
@@ -455,41 +455,41 @@ step
     #loop
     .line Desolace,55.50,0.50,53.37,5.77,54.61,10.71,56.20,13.14,60.42,16.17,62.27,19.48,63.38,26.21,62.14,32.17,60.49,37.07,57.27,38.21,53.34,37.51,50.46,42.48,49.55,48.56,49.10,54.18,52.25,59.36,54.52,63.72,55.63,67.41,52.04,71.54,50.53,75.40,47.03,75.15,39.99,78.28,39.79,81.92,41.79,85.27,40.68,89.43,41.44,93.66,41.95,96.04
     .line Feralas,45.47,2.89,45.91,4.75,44.95,7.04,45.03,8.93,45.75,10.64,45.94,12.52,46.43,15.18,46.34,20.94,48.19,23.23
-    .goto Desolace,55.50,0.50,60,0
-    .goto Desolace,53.37,5.77,60,0
-    .goto Desolace,54.61,10.71,60,0
-    .goto Desolace,56.20,13.14,60,0
-    .goto Desolace,60.42,16.17,60,0
-    .goto Desolace,62.27,19.48,60,0
-    .goto Desolace,63.38,26.21,60,0
-    .goto Desolace,62.14,32.17,60,0
-    .goto Desolace,60.49,37.07,60,0
-    .goto Desolace,57.27,38.21,60,0
-    .goto Desolace,53.34,37.51,60,0
-    .goto Desolace,50.46,42.48,60,0
-    .goto Desolace,49.55,48.56,60,0
-    .goto Desolace,49.10,54.18,60,0
-    .goto Desolace,52.25,59.36,60,0
-    .goto Desolace,54.52,63.72,60,0
-    .goto Desolace,55.63,67.41,60,0
-    .goto Desolace,52.04,71.54,60,0
-    .goto Desolace,50.53,75.40,60,0
-    .goto Desolace,47.03,75.15,60,0
-    .goto Desolace,39.99,78.28,60,0
-    .goto Desolace,39.79,81.92,60,0
-    .goto Desolace,41.79,85.27,60,0
-    .goto Desolace,40.68,89.43,60,0
-    .goto Desolace,41.44,93.66,60,0
-    .goto Desolace,41.95,96.04,60,0
-    .goto Feralas,45.47,2.89,60,0
-    .goto Feralas,45.91,4.75,60,0
-    .goto Feralas,44.95,7.04,60,0
-    .goto Feralas,45.03,8.93,60,0
-    .goto Feralas,45.75,10.64,60,0
-    .goto Feralas,45.94,12.52,60,0
-    .goto Feralas,46.43,15.18,60,0
-    .goto Feralas,46.34,20.94,60,0
-    .goto Feralas,48.19,23.23,60,0
+    .goto 1443/1,1738.15,437.09,60,0--c:Desolace,55.50,0.50
+    .goto 1443/1,1833.91,279.10,60,0--c:Desolace,53.37,5.77
+    .goto 1443/1,1778.16,131.01,60,0--c:Desolace,54.61,10.71
+    .goto 1443/1,1706.67,58.16,60,0--c:Desolace,56.20,13.14
+    .goto 1443/1,1516.95,-32.68,60,0--c:Desolace,60.42,16.17
+    .goto 1443/1,1433.78,-131.91,60,0--c:Desolace,62.27,19.48
+    .goto 1443/1,1383.87,-333.67,60,0--c:Desolace,63.38,26.21
+    .goto 1443/1,1439.62,-512.35,60,0--c:Desolace,62.14,32.17
+    .goto 1443/1,1513.80,-659.24,60,0--c:Desolace,60.49,37.07
+    .goto 1443/1,1658.57,-693.42,60,0--c:Desolace,57.27,38.21
+    .goto 1443/1,1835.26,-672.44,60,0--c:Desolace,53.34,37.51
+    .goto 1443/1,1964.74,-821.43,60,0--c:Desolace,50.46,42.48
+    .goto 1443/1,2005.65,-1003.70,60,0--c:Desolace,49.55,48.56
+    .goto 1443/1,2025.88,-1172.19,60,0--c:Desolace,49.10,54.18
+    .goto 1443/1,1884.26,-1327.48,60,0--c:Desolace,52.25,59.36
+    .goto 1443/1,1782.20,-1458.19,60,0--c:Desolace,54.52,63.72
+    .goto 1443/1,1732.30,-1568.81,60,0--c:Desolace,55.63,67.41
+    .goto 1443/1,1893.70,-1692.63,60,0--c:Desolace,52.04,71.54
+    .goto 1443/1,1961.59,-1808.35,60,0--c:Desolace,50.53,75.40
+    .goto 1443/1,2118.94,-1800.85,60,0--c:Desolace,47.03,75.15
+    .goto 1443/1,2435.45,-1894.69,60,0--c:Desolace,39.99,78.28
+    .goto 1443/1,2444.44,-2003.81,60,0--c:Desolace,39.79,81.92
+    .goto 1443/1,2354.52,-2104.24,60,0--c:Desolace,41.79,85.27
+    .goto 1443/1,2404.43,-2228.95,60,0--c:Desolace,40.68,89.43
+    .goto 1443/1,2370.26,-2355.77,60,0--c:Desolace,41.44,93.66
+    .goto 1443/1,2347.33,-2427.12,60,0--c:Desolace,41.95,96.04
+    .goto 1444/1,2281.50,-2500.57,60,0--c:Feralas,45.47,2.89
+    .goto 1444/1,2250.92,-2586.75,60,0--c:Feralas,45.91,4.75
+    .goto 1444/1,2317.64,-2692.85,60,0--c:Feralas,44.95,7.04
+    .goto 1444/1,2312.08,-2780.42,60,0--c:Feralas,45.03,8.93
+    .goto 1444/1,2262.04,-2859.65,60,0--c:Feralas,45.75,10.64
+    .goto 1444/1,2248.84,-2946.76,60,0--c:Feralas,45.94,12.52
+    .goto 1444/1,2214.78,-3070.01,60,0--c:Feralas,46.43,15.18
+    .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
+    .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷克萨|r 对话
     >>|cRXP_FRIENDLY_雷克萨|r会由北向南巡逻穿过|cRXP_WARN_凄凉之地|cFFfa9602|r。他的巡逻路线已在地图上标出。跟随路径点箭头，以确保你覆盖了他的整条巡逻路线|r
     >>他一旦到达|cRXP_WARN_菲拉斯|cFFfa9602的双塔山就会消失。经过5分钟的倒计时后，他会在|r石爪山脉/凄凉之地边界|cFFfa9602处重新刷新|r
@@ -557,12 +557,12 @@ step
     >>从他们身上获取 |cRXP_LOOT_头骨|r
     >>|cRXP_WARN_他们的位置标记在地图上。建议至少与5名玩家一起进行此任务|r
     .complete 6582,1 --The Skull of Scryer 1/1
-    .goto Winterspring,52.91,55.77,0
+    .goto 1452/1,-4073.28,5893.55,0--c:Winterspring,52.91,55.77
     .complete 6583,1 --The Skull of Somnus 1/1
     .goto Swamp of Sorrows,85.85,52.28,0
     .line Swamp of Sorrows,85.85,52.28,84.66,48.44,80.35,45.41,78.44,50.46,79.44,57.58,77.47,62.39,76.08,66.50,76.25,70.23,82.55,72.08,85.42,63.68,86.68,55.89,85.85,52.28
     .complete 6584,1 --The Skull of Chronalis 1/1
-    .goto Tanaris,64.85,50.52
+    .goto 1446/1,-4693.40,-8198.92--c:Tanaris,64.85,50.52
     .unitscan Scryer
     .unitscan Somnus
     .unitscan Chronalis
@@ -571,10 +571,10 @@ step
     .zone Winterspring >>前往 |cFFfa9602冬泉谷|r
 step
     #completewith next
-    .goto Winterspring,57.07,49.97
+    .goto 1452/1,-4368.64,6168.09--c:Winterspring,57.07,49.97
     .subzone 2245 >>进入索瑞尔洞穴
 step
-    .goto Winterspring,52.91,55.77
+    .goto 1452/1,-4073.28,5893.55--c:Winterspring,52.91,55.77
     >>在洞窟深处击杀 |cRXP_ENEMY_斯克利尔|r。拾取他的 |cRXP_LOOT_颅骨|r
     >>|cRXP_WARN_小心他的|r |T135848:0|t[冰息术] |cRXP_WARN_技能（它面前的AOE喷吐）|r
     .complete 6582,1 --The Skull of Scryer 1/1
@@ -607,10 +607,10 @@ step
     .zone Tanaris >>前往 |cFFfa9602塔纳利斯|r
 step
     #completewith next
-    .goto Tanaris,61.55,50.54
+    .goto 1446/1,-4465.70,-8199.84--c:Tanaris,61.55,50.54
     .subzone 1941 >>前往时光之穴
 step
-    .goto Tanaris,64.85,50.52
+    .goto 1446/1,-4693.40,-8198.92--c:Tanaris,64.85,50.52
     >>击杀 |cRXP_ENEMY_克鲁纳里斯|r。拾取它的 |cRXP_LOOT_颅骨|r
     >>|cRXP_WARN_小心他的|r |T135831:0|t[沙尘之息] |cRXP_WARN_技能（它面前的AOE喷吐）|r
     .complete 6584,1 --The Skull of Chronalis 1/1
@@ -646,15 +646,15 @@ step
     .zone Wetlands >>前往 |cFFfa9602湿地|r
 step
     #completewith next
-    .goto Wetlands,75.44,46.76
+    .goto 1437/0,-3509.34,-3436.74--c:Wetlands,75.44,46.76
     .subzone 1038 >>前往龙喉大门
 step
     #loop
-    .goto Wetlands,83.47,48.78,0
+    .goto 1437/0,-3841.42,-3492.42,0--c:Wetlands,83.47,48.78
     .line Wetlands,81.41,48.41,83.47,48.78,85.61,50.89
-    .goto Wetlands,81.41,48.41,30,0
-    .goto Wetlands,83.47,48.78,30,0
-    .goto Wetlands,85.61,50.89,30,0
+    .goto 1437/0,-3756.23,-3482.22,30,0--c:Wetlands,81.41,48.41
+    .goto 1437/0,-3841.42,-3492.42,30,0--c:Wetlands,83.47,48.78
+    .goto 1437/0,-3929.91,-3550.57,30,0--c:Wetlands,85.61,50.89
     >>杀死 |cRXP_ENEMY_埃克托兹|r。拾取他的 |cRXP_LOOT_颅骨|r
     >>|cRXP_WARN_小心他的|r |T135831:0|t[火息术] |cRXP_WARN_技能（它面前的AOE喷吐）|r
     .complete 6585,1 --The Skull of Axtroz 1/1
@@ -686,41 +686,41 @@ step
     #loop
     .line Desolace,55.50,0.50,53.37,5.77,54.61,10.71,56.20,13.14,60.42,16.17,62.27,19.48,63.38,26.21,62.14,32.17,60.49,37.07,57.27,38.21,53.34,37.51,50.46,42.48,49.55,48.56,49.10,54.18,52.25,59.36,54.52,63.72,55.63,67.41,52.04,71.54,50.53,75.40,47.03,75.15,39.99,78.28,39.79,81.92,41.79,85.27,40.68,89.43,41.44,93.66,41.95,96.04
     .line Feralas,45.47,2.89,45.91,4.75,44.95,7.04,45.03,8.93,45.75,10.64,45.94,12.52,46.43,15.18,46.34,20.94,48.19,23.23
-    .goto Desolace,55.50,0.50,60,0
-    .goto Desolace,53.37,5.77,60,0
-    .goto Desolace,54.61,10.71,60,0
-    .goto Desolace,56.20,13.14,60,0
-    .goto Desolace,60.42,16.17,60,0
-    .goto Desolace,62.27,19.48,60,0
-    .goto Desolace,63.38,26.21,60,0
-    .goto Desolace,62.14,32.17,60,0
-    .goto Desolace,60.49,37.07,60,0
-    .goto Desolace,57.27,38.21,60,0
-    .goto Desolace,53.34,37.51,60,0
-    .goto Desolace,50.46,42.48,60,0
-    .goto Desolace,49.55,48.56,60,0
-    .goto Desolace,49.10,54.18,60,0
-    .goto Desolace,52.25,59.36,60,0
-    .goto Desolace,54.52,63.72,60,0
-    .goto Desolace,55.63,67.41,60,0
-    .goto Desolace,52.04,71.54,60,0
-    .goto Desolace,50.53,75.40,60,0
-    .goto Desolace,47.03,75.15,60,0
-    .goto Desolace,39.99,78.28,60,0
-    .goto Desolace,39.79,81.92,60,0
-    .goto Desolace,41.79,85.27,60,0
-    .goto Desolace,40.68,89.43,60,0
-    .goto Desolace,41.44,93.66,60,0
-    .goto Desolace,41.95,96.04,60,0
-    .goto Feralas,45.47,2.89,60,0
-    .goto Feralas,45.91,4.75,60,0
-    .goto Feralas,44.95,7.04,60,0
-    .goto Feralas,45.03,8.93,60,0
-    .goto Feralas,45.75,10.64,60,0
-    .goto Feralas,45.94,12.52,60,0
-    .goto Feralas,46.43,15.18,60,0
-    .goto Feralas,46.34,20.94,60,0
-    .goto Feralas,48.19,23.23,60,0
+    .goto 1443/1,1738.15,437.09,60,0--c:Desolace,55.50,0.50
+    .goto 1443/1,1833.91,279.10,60,0--c:Desolace,53.37,5.77
+    .goto 1443/1,1778.16,131.01,60,0--c:Desolace,54.61,10.71
+    .goto 1443/1,1706.67,58.16,60,0--c:Desolace,56.20,13.14
+    .goto 1443/1,1516.95,-32.68,60,0--c:Desolace,60.42,16.17
+    .goto 1443/1,1433.78,-131.91,60,0--c:Desolace,62.27,19.48
+    .goto 1443/1,1383.87,-333.67,60,0--c:Desolace,63.38,26.21
+    .goto 1443/1,1439.62,-512.35,60,0--c:Desolace,62.14,32.17
+    .goto 1443/1,1513.80,-659.24,60,0--c:Desolace,60.49,37.07
+    .goto 1443/1,1658.57,-693.42,60,0--c:Desolace,57.27,38.21
+    .goto 1443/1,1835.26,-672.44,60,0--c:Desolace,53.34,37.51
+    .goto 1443/1,1964.74,-821.43,60,0--c:Desolace,50.46,42.48
+    .goto 1443/1,2005.65,-1003.70,60,0--c:Desolace,49.55,48.56
+    .goto 1443/1,2025.88,-1172.19,60,0--c:Desolace,49.10,54.18
+    .goto 1443/1,1884.26,-1327.48,60,0--c:Desolace,52.25,59.36
+    .goto 1443/1,1782.20,-1458.19,60,0--c:Desolace,54.52,63.72
+    .goto 1443/1,1732.30,-1568.81,60,0--c:Desolace,55.63,67.41
+    .goto 1443/1,1893.70,-1692.63,60,0--c:Desolace,52.04,71.54
+    .goto 1443/1,1961.59,-1808.35,60,0--c:Desolace,50.53,75.40
+    .goto 1443/1,2118.94,-1800.85,60,0--c:Desolace,47.03,75.15
+    .goto 1443/1,2435.45,-1894.69,60,0--c:Desolace,39.99,78.28
+    .goto 1443/1,2444.44,-2003.81,60,0--c:Desolace,39.79,81.92
+    .goto 1443/1,2354.52,-2104.24,60,0--c:Desolace,41.79,85.27
+    .goto 1443/1,2404.43,-2228.95,60,0--c:Desolace,40.68,89.43
+    .goto 1443/1,2370.26,-2355.77,60,0--c:Desolace,41.44,93.66
+    .goto 1443/1,2347.33,-2427.12,60,0--c:Desolace,41.95,96.04
+    .goto 1444/1,2281.50,-2500.57,60,0--c:Feralas,45.47,2.89
+    .goto 1444/1,2250.92,-2586.75,60,0--c:Feralas,45.91,4.75
+    .goto 1444/1,2317.64,-2692.85,60,0--c:Feralas,44.95,7.04
+    .goto 1444/1,2312.08,-2780.42,60,0--c:Feralas,45.03,8.93
+    .goto 1444/1,2262.04,-2859.65,60,0--c:Feralas,45.75,10.64
+    .goto 1444/1,2248.84,-2946.76,60,0--c:Feralas,45.94,12.52
+    .goto 1444/1,2214.78,-3070.01,60,0--c:Feralas,46.43,15.18
+    .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
+    .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷克萨|r 对话
     >>|cRXP_FRIENDLY_雷克萨|r会由北向南巡逻穿过|cRXP_WARN_凄凉之地|cFFfa9602|r。他的巡逻路线已在地图上标出。跟随路径点箭头，以确保你覆盖了他的整条巡逻路线|r
     >>他一旦到达|cRXP_WARN_菲拉斯|cFFfa9602的双塔山就会消失。经过5分钟的倒计时后，他会在|r石爪山脉/凄凉之地边界|cFFfa9602处重新刷新|r
@@ -748,41 +748,41 @@ step
     #loop
     .line Desolace,55.50,0.50,53.37,5.77,54.61,10.71,56.20,13.14,60.42,16.17,62.27,19.48,63.38,26.21,62.14,32.17,60.49,37.07,57.27,38.21,53.34,37.51,50.46,42.48,49.55,48.56,49.10,54.18,52.25,59.36,54.52,63.72,55.63,67.41,52.04,71.54,50.53,75.40,47.03,75.15,39.99,78.28,39.79,81.92,41.79,85.27,40.68,89.43,41.44,93.66,41.95,96.04
     .line Feralas,45.47,2.89,45.91,4.75,44.95,7.04,45.03,8.93,45.75,10.64,45.94,12.52,46.43,15.18,46.34,20.94,48.19,23.23
-    .goto Desolace,55.50,0.50,60,0
-    .goto Desolace,53.37,5.77,60,0
-    .goto Desolace,54.61,10.71,60,0
-    .goto Desolace,56.20,13.14,60,0
-    .goto Desolace,60.42,16.17,60,0
-    .goto Desolace,62.27,19.48,60,0
-    .goto Desolace,63.38,26.21,60,0
-    .goto Desolace,62.14,32.17,60,0
-    .goto Desolace,60.49,37.07,60,0
-    .goto Desolace,57.27,38.21,60,0
-    .goto Desolace,53.34,37.51,60,0
-    .goto Desolace,50.46,42.48,60,0
-    .goto Desolace,49.55,48.56,60,0
-    .goto Desolace,49.10,54.18,60,0
-    .goto Desolace,52.25,59.36,60,0
-    .goto Desolace,54.52,63.72,60,0
-    .goto Desolace,55.63,67.41,60,0
-    .goto Desolace,52.04,71.54,60,0
-    .goto Desolace,50.53,75.40,60,0
-    .goto Desolace,47.03,75.15,60,0
-    .goto Desolace,39.99,78.28,60,0
-    .goto Desolace,39.79,81.92,60,0
-    .goto Desolace,41.79,85.27,60,0
-    .goto Desolace,40.68,89.43,60,0
-    .goto Desolace,41.44,93.66,60,0
-    .goto Desolace,41.95,96.04,60,0
-    .goto Feralas,45.47,2.89,60,0
-    .goto Feralas,45.91,4.75,60,0
-    .goto Feralas,44.95,7.04,60,0
-    .goto Feralas,45.03,8.93,60,0
-    .goto Feralas,45.75,10.64,60,0
-    .goto Feralas,45.94,12.52,60,0
-    .goto Feralas,46.43,15.18,60,0
-    .goto Feralas,46.34,20.94,60,0
-    .goto Feralas,48.19,23.23,60,0
+    .goto 1443/1,1738.15,437.09,60,0--c:Desolace,55.50,0.50
+    .goto 1443/1,1833.91,279.10,60,0--c:Desolace,53.37,5.77
+    .goto 1443/1,1778.16,131.01,60,0--c:Desolace,54.61,10.71
+    .goto 1443/1,1706.67,58.16,60,0--c:Desolace,56.20,13.14
+    .goto 1443/1,1516.95,-32.68,60,0--c:Desolace,60.42,16.17
+    .goto 1443/1,1433.78,-131.91,60,0--c:Desolace,62.27,19.48
+    .goto 1443/1,1383.87,-333.67,60,0--c:Desolace,63.38,26.21
+    .goto 1443/1,1439.62,-512.35,60,0--c:Desolace,62.14,32.17
+    .goto 1443/1,1513.80,-659.24,60,0--c:Desolace,60.49,37.07
+    .goto 1443/1,1658.57,-693.42,60,0--c:Desolace,57.27,38.21
+    .goto 1443/1,1835.26,-672.44,60,0--c:Desolace,53.34,37.51
+    .goto 1443/1,1964.74,-821.43,60,0--c:Desolace,50.46,42.48
+    .goto 1443/1,2005.65,-1003.70,60,0--c:Desolace,49.55,48.56
+    .goto 1443/1,2025.88,-1172.19,60,0--c:Desolace,49.10,54.18
+    .goto 1443/1,1884.26,-1327.48,60,0--c:Desolace,52.25,59.36
+    .goto 1443/1,1782.20,-1458.19,60,0--c:Desolace,54.52,63.72
+    .goto 1443/1,1732.30,-1568.81,60,0--c:Desolace,55.63,67.41
+    .goto 1443/1,1893.70,-1692.63,60,0--c:Desolace,52.04,71.54
+    .goto 1443/1,1961.59,-1808.35,60,0--c:Desolace,50.53,75.40
+    .goto 1443/1,2118.94,-1800.85,60,0--c:Desolace,47.03,75.15
+    .goto 1443/1,2435.45,-1894.69,60,0--c:Desolace,39.99,78.28
+    .goto 1443/1,2444.44,-2003.81,60,0--c:Desolace,39.79,81.92
+    .goto 1443/1,2354.52,-2104.24,60,0--c:Desolace,41.79,85.27
+    .goto 1443/1,2404.43,-2228.95,60,0--c:Desolace,40.68,89.43
+    .goto 1443/1,2370.26,-2355.77,60,0--c:Desolace,41.44,93.66
+    .goto 1443/1,2347.33,-2427.12,60,0--c:Desolace,41.95,96.04
+    .goto 1444/1,2281.50,-2500.57,60,0--c:Feralas,45.47,2.89
+    .goto 1444/1,2250.92,-2586.75,60,0--c:Feralas,45.91,4.75
+    .goto 1444/1,2317.64,-2692.85,60,0--c:Feralas,44.95,7.04
+    .goto 1444/1,2312.08,-2780.42,60,0--c:Feralas,45.03,8.93
+    .goto 1444/1,2262.04,-2859.65,60,0--c:Feralas,45.75,10.64
+    .goto 1444/1,2248.84,-2946.76,60,0--c:Feralas,45.94,12.52
+    .goto 1444/1,2214.78,-3070.01,60,0--c:Feralas,46.43,15.18
+    .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
+    .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷克萨|r 对话
     >>|cRXP_FRIENDLY_雷克萨|r会由北向南巡逻穿过|cRXP_WARN_凄凉之地|cFFfa9602|r。他的巡逻路线已在地图上标出。跟随路径点箭头，以确保你覆盖了他的整条巡逻路线|r
     >>他一旦到达|cRXP_WARN_菲拉斯|cFFfa9602的双塔山就会消失。经过5分钟的倒计时后，他会在|r石爪山脉/凄凉之地边界|cFFfa9602处重新刷新|r
@@ -996,18 +996,18 @@ step
 	.zone Ironforge >> 前往 |cFFfa9602铁炉堡|r
 step
     #loop
-    .goto Ironforge,33.4,20.0,0
-    .goto Ironforge,33.4,20.0,70,0
-    .goto Ironforge,25.6,61.6,70,0
-    .goto Ironforge,64.8,77.8,70,0
-    .goto Ironforge,70.6,48.0,70,0
-    .goto Ironforge,65.0,22.6,70,0
-    .goto Ironforge,50.4,10.4,70,0
-    .goto Ironforge,32.6,21.0,70,0
-    .goto Ironforge,40.8,39.4,70,0
-    .goto Ironforge,51.2,56.6,70,0
-    .goto Ironforge,55.8,35.2,70,0
-    .goto Ironforge,33.0,22.4,70,0
+    .goto 1455/0,-977.66,-4674.76,0--c:Ironforge,33.4,20.0
+    .goto 1455/0,-977.66,-4674.76,70,0--c:Ironforge,33.4,20.0
+    .goto 1455/0,-915.99,-4894.25,70,0--c:Ironforge,25.6,61.6
+    .goto 1455/0,-1225.92,-4979.72,70,0--c:Ironforge,64.8,77.8
+    .goto 1455/0,-1271.77,-4822.49,70,0--c:Ironforge,70.6,48.0
+    .goto 1455/0,-1227.50,-4688.48,70,0--c:Ironforge,65.0,22.6
+    .goto 1455/0,-1112.07,-4624.11,70,0--c:Ironforge,50.4,10.4
+    .goto 1455/0,-971.34,-4680.04,70,0--c:Ironforge,32.6,21.0
+    .goto 1455/0,-1036.17,-4777.12,70,0--c:Ironforge,40.8,39.4
+    .goto 1455/0,-1118.39,-4867.87,70,0--c:Ironforge,51.2,56.6
+    .goto 1455/0,-1154.76,-4754.96,70,0--c:Ironforge,55.8,35.2
+    .goto 1455/0,-974.50,-4687.42,70,0--c:Ironforge,33.0,22.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_信使考雷·落锤|r 对话
     >>|cRXP_FRIENDLY_信使考雷·落锤|r |cRXP_WARN_在整个铁炉堡巡逻|r
     >>|cRXP_WARN_此任务也可在|r |cFFfa9602暴风城|r |cRXP_WARN_或者|r |cFFfa9602达纳苏斯|r 接取
@@ -1152,7 +1152,7 @@ step
     #completewith next
     .subzone 976 >>前往|cFFfa9602塔纳利斯|r的加基森
 step
-    .goto Tanaris,51.46,28.81
+    .goto 1446/1,-3769.49,-7200.26--c:Tanaris,51.46,28.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_克林科·古德斯迪尔|r 对话
     >>|cRXP_WARN_交任务需要支付15金钱|r
     .turnin 5538 >>交任务 昂贵的模具
@@ -1163,7 +1163,7 @@ step
     .collect 12359,2,5801,1 --Thorium Bar x2
 step
     #completewith next
-    .goto Tanaris,51.006,29.345
+    .goto 1446/1,-3738.16,-7224.87--c:Tanaris,51.006,29.345
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_博拉·石锤|r 对话
     .fly Un'Goro >> 飞往安戈洛环形山
     .target 博拉·石锤
@@ -1256,17 +1256,17 @@ step
     .zone Undercity >>前往 |cFFfa9602幽暗城|r
 step
     #loop
-    .goto Undercity,67.43,46.15,0
-    .goto Undercity,67.43,46.15,50,0
-    .goto Undercity,71.23,51.64,50,0
-    .goto Undercity,72.99,44.19,50,0
-    .goto Undercity,70.91,36.25,50,0
-    .goto Undercity,65.84,33.54,50,0
-    .goto Undercity,60.90,36.56,50,0
-    .goto Undercity,58.89,44.30,50,0
-    .goto Undercity,60.98,51.69,50,0
-    .goto Undercity,66.07,54.64,50,0
-    .goto Undercity,70.81,51.49,50,0
+    .goto 1458/0,226.29,1582.54,0--c:Undercity,67.43,46.15
+    .goto 1458/0,226.29,1582.54,50,0--c:Undercity,67.43,46.15
+    .goto 1458/0,189.83,1547.40,50,0--c:Undercity,71.23,51.64
+    .goto 1458/0,172.94,1595.08,50,0--c:Undercity,72.99,44.19
+    .goto 1458/0,192.90,1645.91,50,0--c:Undercity,70.91,36.25
+    .goto 1458/0,241.54,1663.25,50,0--c:Undercity,65.84,33.54
+    .goto 1458/0,288.93,1643.92,50,0--c:Undercity,60.90,36.56
+    .goto 1458/0,308.22,1594.38,50,0--c:Undercity,58.89,44.30
+    .goto 1458/0,288.17,1547.08,50,0--c:Undercity,60.98,51.69
+    .goto 1458/0,239.33,1528.19,50,0--c:Undercity,66.07,54.64
+    .goto 1458/0,193.86,1548.36,50,0--c:Undercity,70.81,51.49
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_预言者巴萨扎德|r 对话
     .acceptmultiple 5093,5094,5095 >>接受任务 战斗的号角：瘟疫之地！
     >>|cRXP_WARN_此任务也可在|r |cFFfa9602奥格瑞玛|r |cRXP_WARN_或者|r |cFFfa9602雷霆崖|r 接取
@@ -1411,7 +1411,7 @@ step
     #completewith next
     .subzone 976 >>前往|cFFfa9602塔纳利斯|r的加基森
 step
-    .goto Tanaris,51.46,28.81
+    .goto 1446/1,-3769.49,-7200.26--c:Tanaris,51.46,28.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_克林科·古德斯迪尔|r 对话
     >>|cRXP_WARN_交任务需要支付15金钱|r
     .turnin 5514 >>交任务 昂贵的模具
@@ -1422,7 +1422,7 @@ step
     .collect 12359,2,5802,1 --Thorium Bar x2
 step
     #completewith next
-    .goto Silithus,48.69,36.67
+    .goto 1451/1,841.46,-6810.15--c:Silithus,48.69,36.67
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_鲁克|r 对话
     .fly Un'Goro >>飞往安戈洛环形山
 	.target Runk Windtamer
@@ -1510,7 +1510,7 @@ step
 step
     #softcoreserver
     #softcore
-    .goto 1415,48.624,64.186
+    .goto 1415/0,-1115.60,-7595.67--c:1415,48.624,64.186
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_弗兰克罗恩·铸铁|r 对话
     >>|cRXP_WARN_你必须处于|r |T132331:0|t[灵魂状态] |cRXP_WARN_才能与|r |cRXP_FRIENDLY_弗兰克罗恩·铸铁|r 对话
     >>|cRXP_WARN_跳进黑石山的岩浆中送死，最好是在熔火之心传送门入口附近|r
@@ -1521,11 +1521,11 @@ step
 step
     #hardcoreserver
     #completewith next
-    .goto 1415,48.656,64.134
+    .goto 1415/0,-1126.86,-7583.47--c:1415,48.656,64.134
     .cast 417803 >>|cRXP_WARN_点击|r |cRXP_PICK_烬视火盆|r |cRXP_WARN_来获得|r |T136215:0|t[烬辉视界] |cRXP_WARN_debuff|r
 step
     #hardcoreserver
-    .goto 1415,48.624,64.186
+    .goto 1415/0,-1115.60,-7595.67--c:1415,48.624,64.186
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_弗兰克罗恩·铸铁|r 对话
     >>|cRXP_WARN_你必须拥有|r |T136215:0|t[烬辉视界] |cRXP_WARN_debuff才能看到他|r
     .accept 3801 >> 接受任务 黑铁的遗产
@@ -1574,7 +1574,7 @@ step
     .subzoneskip 2557
 step
     #completewith next
-    .goto Kalimdor,43.84,67.41,20 >>进入厄运之槌的东入口
+    .goto 1464/1,299.34,-3937.59,20 >>进入厄运之槌的东入口--c:Kalimdor,43.84,67.41
     >>|cRXP_WARN_确保你已组好队伍|r
 step
     #completewith next
@@ -1677,7 +1677,7 @@ step
     .subzone 2479 >>前往位于 |cFFfa9602费伍德森林|r 的翡翠圣地
     .itemcount 228172,<1 --Only shows if you don't have the trinket
 step
-    .goto Felwood,51.4,82.0
+    .goto 1448/1,-1313.83,3990.00--c:Felwood,51.4,82.0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_影齿大使|r对话
     .accept 84384 >> 接受任务 恶魔骗术
     .target Shadowtooth Emissary
@@ -1688,14 +1688,14 @@ step
     .itemcount 228172,<1 --Only shows if you don't have the trinket
 step
 	.line Winterspring,64.0,22.6,65.6,23.2,67.6,22.6,65.6,19.6,63.6,16.2,65.6,19.6,64.0,20.8,64.0,22.6
-	.goto Winterspring,64.00,22.60,25,0
-	.goto Winterspring,65.60,23.20,25,0
-	.goto Winterspring,67.60,22.60,25,0
-	.goto Winterspring,65.60,19.60,25,0
-	.goto Winterspring,63.60,16.20,25,0
-	.goto Winterspring,65.60,19.60,25,0
-	.goto Winterspring,64.00,20.80,25,0
-	.goto Winterspring,64.00,22.60,25,0
+	.goto 1452/1,-4860.67,7463.60,25,0--c:Winterspring,64.00,22.60
+	.goto 1452/1,-4974.27,7435.20,25,0--c:Winterspring,65.60,23.20
+	.goto 1452/1,-5116.27,7463.60,25,0--c:Winterspring,67.60,22.60
+	.goto 1452/1,-4974.27,7605.60,25,0--c:Winterspring,65.60,19.60
+	.goto 1452/1,-4832.27,7766.53,25,0--c:Winterspring,63.60,16.20
+	.goto 1452/1,-4974.27,7605.60,25,0--c:Winterspring,65.60,19.60
+	.goto 1452/1,-4860.67,7548.80,25,0--c:Winterspring,64.00,20.80
+	.goto 1452/1,-4860.67,7463.60,25,0--c:Winterspring,64.00,22.60
     >>击杀 |cRXP_ENEMY_狂暴枭兽|r。拾取他它们的 |T237413:0|t[|cRXP_LOOT_枭兽的松果腺|r]
     .complete 84384,1
     .mob Berserk Owlbeast
@@ -1705,7 +1705,7 @@ step
     .subzone 2479 >>前往位于 |cFFfa9602费伍德森林|r 的翡翠圣地
     .itemcount 228172,<1 --Only shows if you don't have the trinket
 step
-    .goto Felwood,51.4,82.0
+    .goto 1448/1,-1313.83,3990.00--c:Felwood,51.4,82.0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_影齿大使|r对话
     .turnin 84384 >> 交任务 恶魔骗术
     .target Shadowtooth Emissary

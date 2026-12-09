@@ -742,7 +742,7 @@ step
 step
     .goto 1438/1,841.05,8641.122
     .fp Teldrassil >> 开启泰达希尔的飞行路径
-    .fly Auberdine >> 飞往奥伯丁，黑海岸
+    .fly Auberdine >> 飞往奥伯丁
 step
     .goto 1439/1,818.16,6422.92,50,0
     .zone Wetlands >> 乘船前往米奈希尔
@@ -826,7 +826,7 @@ step
     #label Gnolls
     .goto 1433/0,-2238.15,-9443.60
 >>与|cRXP_FRIENDLY_菲尔顿副队长|r 对话
-    .turnin 244 >>交任务豺狼人的入侵
+    .turnin 244 >>交任务 豺狼人的入侵
 .target 菲尔顿副队长
     .accept 246 >>接受任务 审时度势
 step
@@ -841,7 +841,7 @@ step
 step
     .goto 1433/0,-2268.54,-9279.27
 .target Foreman Oslow
->>与|cRXP_FRIENDLY_工头奥斯洛|r交谈
+>>与|cRXP_FRIENDLY_工头奥斯洛|r 对话
     .accept 125 >>接受任务 丢失的工具
 step
     .goto 1433/0,-2242.49,-9259.00
@@ -852,7 +852,7 @@ step
     >>在议政厅内
     .goto 1433/0,-2216.00,-9215.85
 .target 拜里弗·科纳彻尔
->>与|cRXP_FRIENDLY_拜里弗·科纳彻尔|r交谈
+>>与|cRXP_FRIENDLY_拜里弗·科纳彻尔|r 对话
     .accept 91 >>接受任务所罗门的律法
 step
     .goto 1433/0,-2221.87,-9218.60
@@ -1053,10 +1053,10 @@ step
     .goto 1433/0,-2298.06,-9283.90
 .target 治安官马瑞斯
 >>与|cRXP_FRIENDLY_治安官马瑞斯|r 对话
-    .turnin 20 >>交任务 黑石氏族的威胁
+    .turnin 20 >>交任务黑石氏族的威胁
 step
     .goto 1433/0,-2268.54,-9279.12
->>与|cRXP_FRIENDLY_工头奥斯洛|r交谈
+>>与|cRXP_FRIENDLY_工头奥斯洛|r 对话
     .turnin 125 >>交任务 丢失的工具
 .target Foreman Oslow
     .accept 89 >>接受任务 止水湖上的桥
@@ -1138,11 +1138,11 @@ step
     .goto 1433/0,-2298.06,-9283.90
 .target 治安官马瑞斯
 >>与|cRXP_FRIENDLY_治安官马瑞斯|r 对话
-    .turnin 20 >>交任务 黑石氏族的威胁
+    .turnin 20 >>交任务黑石氏族的威胁
 step
     .goto 1433/0,-2268.76,-9279.27
 .target Foreman Oslow
->>与|cRXP_FRIENDLY_工头奥斯洛|r交谈
+>>与|cRXP_FRIENDLY_工头奥斯洛|r 对话
     .turnin 89 >>交任务 止水湖上的桥
 step
     .goto 1433/0,-2243.36,-9259.57
