@@ -13,8 +13,6 @@ local IsAddOnLoaded = C_AddOns and C_AddOns.IsAddOnLoaded or _G.IsAddOnLoaded
 local GetNumAddOns =  C_AddOns and C_AddOns.GetNumAddOns or _G.GetNumAddOns
 local GetAddOnInfo = C_AddOns and C_AddOns.GetAddOnInfo or _G.GetAddOnInfo
 
-local GetItemInfo = C_Item and C_Item.GetItemInfo or _G.GetItemInfo
-
 local fmt, tostr, next, GetTime = string.format, tostring, next, GetTime
 
 local INV_HEIRLOOM = _G.Enum.ItemQuality.Heirloom
@@ -3904,7 +3902,6 @@ function addon.GetXPBonuses(ignoreBuffs,playerLevel)
     end
     local calculatedRate = not ignoreBuffs and CheckBuff(377749) and 1.5 or 1.0 -- Joyous Journeys
 
-    local GetInventoryItemLink = GetInventoryItemLink
 
     --Fast track guild perk
     if addon.IsPlayerSpell(78632) then
@@ -3950,42 +3947,26 @@ function addon.GetXPBonuses(ignoreBuffs,playerLevel)
         calculatedRate = calculatedRate + (cloakBonus + warModeBonus + warbandBonus + legionRemix)/100
         return calculatedRate
     elseif addon.game == "WOTLK" then
-        local itemQuality
-        local itemLink = GetInventoryItemLink("player", 3) -- Shoulder
-
-        if itemLink then
-            itemQuality = select(3, GetItemInfo(itemLink))
-
-            if itemQuality == INV_HEIRLOOM then
-                calculatedRate = calculatedRate + 0.1
-
-                addon.comms.PrettyDebug("Heirloom detected in Shoulder slot")
-            end
+        local itemData = addon.GetEquippedItemData(3) -- Shoulder
+        if itemData and itemData.quality == INV_HEIRLOOM then
+            calculatedRate = calculatedRate + 0.1
+            addon.comms.PrettyDebug("Heirloom detected in Shoulder slot")
         end
 
-        itemLink = GetInventoryItemLink("player", 5) -- Chest
-
-        if itemLink then
-            itemQuality = select(3, GetItemInfo(itemLink))
-
-            if itemQuality == INV_HEIRLOOM then
-                calculatedRate = calculatedRate + 0.1
-
-                addon.comms.PrettyDebug("Heirloom detected in Chest slot")
-            end
+        itemData = addon.GetEquippedItemData(5) -- Chest
+        if itemData and itemData.quality == INV_HEIRLOOM then
+            calculatedRate = calculatedRate + 0.1
+            addon.comms.PrettyDebug("Heirloom detected in Chest slot")
         end
     else
         --Parses tooltips to figure out heirloom xp bonuses
         local tooltipShown
         local heirloomSlots = {}
         local lastScan = addon.settings.heirloomSlots
+        local itemData
         for i = 1, _G.INVSLOT_LAST_EQUIPPED do
-            local itemLink = GetInventoryItemLink("player", i)
-            local itemQuality
-            if itemLink then
-                itemQuality = select(3, GetItemInfo(itemLink))
-            end
-            if itemQuality == INV_HEIRLOOM then
+            itemData = addon.GetEquippedItemData(i)
+            if itemData and itemData.quality == INV_HEIRLOOM then
                 heirloomSlots[i] = 0
             end
         end

@@ -4,43 +4,16 @@ local _G = _G
 local L = addon.locale.Get
 
 local AceGUI = LibStub("AceGUI-3.0")
-local GetContainerNumSlots = C_Container and C_Container.GetContainerNumSlots or _G.GetContainerNumSlots
-local GetContainerItemID = C_Container and C_Container.GetContainerItemID or _G.GetContainerItemID
-local GetContainerItemInfo = C_Container and C_Container.GetContainerItemInfo or _G.GetContainerItemInfo
-local GetContainerItemCooldown = C_Container and C_Container.GetContainerItemCooldown or _G.GetContainerItemCooldown
 local GameTooltip = _G.GameTooltip
-local PickupContainerItem = C_Container and C_Container.PickupContainerItem or _G.PickupContainerItem
 local GetSpellInfo = C_Spell and C_Spell.GetSpellInfo and addon.GetSpellInfo or _G.GetSpellInfo
 -- local GetSpellTexture = C_Spell and C_Spell.GetSpellTexture or _G.GetSpellTexture
 -- local GetSpellSubtext = C_Spell and C_Spell.GetSpellSubtext or _G.GetSpellSubtext
 -- local IsCurrentSpell = C_Spell and C_Spell.IsCurrentSpell or _G.IsCurrentSpell
 -- local IsSpellKnown = C_Spell and C_Spell.IsSpellKnown or _G.IsSpellKnown
 -- local IsPlayerSpell = C_Spell and C_Spell.IsPlayerSpell or _G.IsPlayerSpell
-local GetItemInfo = C_Item and C_Item.GetItemInfo or _G.GetItemInfo
---local GetItemCount = C_Item and C_Item.GetItemCount or _G.GetItemCount
 
 -- start, duration, enabled, modRate = GetSpellCooldown(spell)
 local GetSpellCooldown = addon.GetSpellCooldown
-
-local GetItemCooldown = (C_Container and C_Container.GetItemCooldown or _G.GetItemCooldown) or function(searchItemID)
-	local searchItemName = GetItemInfo(searchItemID);
-	if not searchItemName then return end
-    local n = _G.KEYRING_CONTAINER or _G.BACKPACK_CONTAINER
-	for bagID = n, _G.NUM_BAG_FRAMES do
-		local slots = GetContainerNumSlots(bagID) or 0;
-		for slot = 1, slots do
-			local itemInfo = GetContainerItemInfo(bagID, slot);
-			if itemInfo and itemInfo.itemID then
-				local startTime, duration, isEnabled = GetContainerItemCooldown(bagID, slot);
-				if searchItemID == itemInfo.itemID and startTime ~= nil and startTime > 0 then
-                    return startTime, duration, isEnabled;
-				end
-			end
-		end
-	end
-end
-
-addon.GetItemCooldown = GetItemCooldown
 
 local function GetActiveItemList(ref)
     local itemList = {}
@@ -93,45 +66,25 @@ local function GetActiveItemList(ref)
         end
     end
 
-    for i = 1, _G.INVSLOT_LAST_EQUIPPED do
-        local id = GetInventoryItemID("player", i)
+    addon.ForEachInventoryItem(function(id, invSlot, bag, slot)
         local arg = ref.activeItems[id]
-        if id and arg then
-            local itemName, _, _, _, _, _, _, _, _, itemTexture, _, classID =
-                GetItemInfo(id)
-            table.insert(itemList, {
-                name = itemName,
-                texture = itemTexture,
-                invSlot = i,
-                id = id,
-                spell = false,
-                arg = arg,
-            })
-        end
-    end
-    local n = _G.KEYRING_CONTAINER or _G.BACKPACK_CONTAINER
-    for bag = n, _G.NUM_BAG_FRAMES do
-        for slot = 1, GetContainerNumSlots(bag) do
-            local id = GetContainerItemID(bag, slot)
-            -- local spell = GetItemSpell(id)
-            local arg = ref.activeItems[id]
-            if id and arg and not activeItems[id] then
-                activeItems[id] = true
-                local itemName, _, _, _, _, _, _, _, _, itemTexture, _, classID =
-                    GetItemInfo(id)
-                table.insert(itemList,{
-                    name = itemName,
-                    texture = itemTexture,
-                    bag = bag,
-                    slot = slot,
-                    id = id,
-                    spell = false,
-                    arg = arg,
-                })
-            end
-        end
-    end
+        if not arg or (bag and activeItems[id]) then return end
+        if bag then activeItems[id] = true end
 
+        local itemData = addon.GetItemData(id)
+        table.insert(itemList, {
+            name = itemData and itemData.name,
+            texture = itemData and itemData.itemIcon,
+            invSlot = invSlot,
+            bag = bag,
+            slot = slot,
+            id = id,
+            spell = false,
+            arg = arg,
+        })
+    end, true)
+
+    local itemData
     for id,arg in pairs(ref.activeItems) do
         local toy = C_ToyBox and PlayerHasToy(id)
         if not activeItems[id] and (arg == "p" or toy) then
@@ -140,8 +93,9 @@ local function GetActiveItemList(ref)
             if toy then
              _, name, icon = C_ToyBox.GetToyInfo(id)
             else
-                name, _, _, _, _, _, _, _, _, icon =
-                    GetItemInfo(id)
+                itemData = addon.GetItemData(id)
+                name = itemData and itemData.name
+                icon = itemData and itemData.itemIcon
             end
             table.insert(itemList, {
                 name = name,
@@ -180,7 +134,7 @@ local function UpdateCooldowns()
             if btn.spell then
                 start,duration = GetSpellCooldown(id)
             else
-                start,duration = GetItemCooldown(id)
+                start,duration = addon.GetItemCooldown(id)
             end
             --local remaining, cd
             if not (addon.IsSecretValue(start) or addon.IsSecretValue(duration)) and start and duration then
@@ -255,7 +209,7 @@ local fOnLeave = function(self)
     if not GameTooltip:IsForbidden() then GameTooltip:Hide() end
     if IsMouseButtonDown() and not InCombatLockdown() and (not IsMouseButtonDown("Left") or IsModifierKeyDown()) and not SpellIsTargeting() then
         if self.bag and self.slot then
-            PickupContainerItem(self.bag, self.slot)
+            addon.PickupContainerItem(self.bag, self.slot)
         end
     end
 end

@@ -1,7 +1,5 @@
 local addonName, addon = ...
 
-local GetItemCount = C_Item and C_Item.GetItemCount or _G.GetItemCount
-
 local faction = UnitFactionGroup("player")
 
 addon.skipPreReq = {

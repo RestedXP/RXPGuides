@@ -10,9 +10,6 @@ if build > 40000 or GetLocale() == "zhCN" then return end
 local HBD = LibStub("HereBeDragons-2.0")
 local HBDPins = LibStub("HereBeDragons-Pins-2.0")
 
-local GetItemInfo = C_Item and C_Item.GetItemInfo or _G.GetItemInfo
-local GetItemQualityColor = C_Item and C_Item.GetItemQualityColor or _G.GetItemQualityColor
-
 local GameTooltip, WorldMapFrame = _G.GameTooltip, _G.WorldMapFrame
 local UnitOnTaxi, GetBestMapForUnit, GetPlayerMapPosition = _G.UnitOnTaxi, C_Map.GetBestMapForUnit,
                                                             C_Map.GetPlayerMapPosition
@@ -355,7 +352,7 @@ function Frame:SetZoneNPCData(zone, name, x, y, cl, faction, loot)
     npcData.loot = loot
     npcData.loaded = false
 
-    if loot then for _, itemID in ipairs(loot) do GetItemInfo(itemID) end end
+    if loot then for _, itemID in ipairs(loot) do addon.LookupItemName(itemID) end end
 
     -- Store the data foor this NPC in the corresponding zone data
     DATA[zone][name] = npcData
@@ -431,15 +428,15 @@ function Frame:ShowPinTooltip(pin)
         GameTooltip:AddLine(" ")
         GameTooltip:AddLine("Notable Items:")
 
-        local itemName, itemRarity, itemRarityR, itemRarityG, itemRarityB, itemMinLevel
+        local itemData, itemRarityR, itemRarityG, itemRarityB, itemMinLevel
 
         for _, itemID in ipairs(npcLoot) do
-            itemName, _, itemRarity, _, itemMinLevel = GetItemInfo(itemID)
+            itemData = addon.GetItemData(itemID)
+            itemMinLevel = itemData and itemData.itemMinLevel
 
-            if itemName ~= nil and (itemMinLevel and itemMinLevel > lowerItemBound and itemMinLevel < upperItemBound) then
-                itemRarityR, itemRarityG, itemRarityB = GetItemQualityColor(itemRarity)
-
-                GameTooltip:AddLine(itemName, itemRarityR, itemRarityG, itemRarityB)
+            if itemMinLevel and itemMinLevel > lowerItemBound and itemMinLevel < upperItemBound then
+                itemRarityR, itemRarityG, itemRarityB = addon.GetItemQualityColor(itemData.quality)
+                GameTooltip:AddLine(itemData.name, itemRarityR, itemRarityG, itemRarityB)
             end
         end
         GameTooltip:AddLine("(Click to view)", 0.7, 0.7, 0.7)
@@ -561,11 +558,11 @@ function Frame:LoadNPCData(data)
 
     -- Pre-load the loot to prevent bugs on tooltips
     local rarity = 0
-    local itemRarity
+    local itemData
     if data.loot then
         for _, itemID in ipairs(data.loot) do
-            _, _, itemRarity = GetItemInfo(itemID)
-            if itemRarity ~= nil and itemRarity > rarity then rarity = itemRarity end
+            itemData = addon.GetItemData(itemID)
+            if itemData and itemData.quality and itemData.quality > rarity then rarity = itemData.quality end
         end
     end
 

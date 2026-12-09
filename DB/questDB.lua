@@ -1,7 +1,6 @@
 local _,addon = ...
 
 local showAllQs = true
-local GIC = C_Item and C_Item.GetItemCount or _G.GetItemCount
 local QUEST_LOG_SIZE = 25
 local reloadTimer = 0
 local L = addon.locale.Get
@@ -35,7 +34,7 @@ local GetItemCount = function(id,includeBank)
         end
     end
     if c == 0 then
-        c = GIC(id,includeBank)
+        c = addon.GetItemCount(id, includeBank)
     end
     return c
 end

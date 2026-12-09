@@ -472,10 +472,6 @@ function addon.UpdateSkillData()
     addon.GetProfessionLevel()
 end
 
-local GetContainerNumSlots = C_Container and C_Container.GetContainerNumSlots or _G.GetContainerNumSlots
-local GetContainerItemID = C_Container and C_Container.GetContainerItemID or _G.GetContainerItemID
-local GetItemSpell = C_Item and C_Item.GetItemSpell or _G.GetItemSpell
-
 function addon.GetSkillLevel(skill, useMaxValue)
     addon.UpdateSkillData()
 
@@ -492,13 +488,11 @@ function addon.GetSkillLevel(skill, useMaxValue)
 
     if skill == "riding" and gameVersion < 20000 and addon.mountIDs then
         local level = -1
-
         for bag = BACKPACK_CONTAINER, NUM_BAG_FRAMES do
-            for slot = 1,GetContainerNumSlots(bag) do
-                local id = GetContainerItemID(bag, slot)
-                local _,spellId = GetItemSpell(id or 0)
-                level = math.max(level,finditem(spellId))
-            end
+            addon.ForEachContainerItem(bag, function(itemID)
+                local spellID = addon.GetItemSpellID(itemID)
+                level = math.max(level, finditem(spellID))
+            end)
         end
         return level
     elseif skill then
@@ -863,8 +857,6 @@ local function createLogRewardChoiceIcons()
     questLogRewardChoiceIcons["ratio"].isHooked = true
 end
 
-local GetItemInfo = C_Item and C_Item.GetItemInfo or _G.GetItemInfo
-
 local GetQuestLogSelection, GetNumQuestLogChoices = _G.GetQuestLogSelection,
                                                     _G.GetNumQuestLogChoices
 local GetQuestLogChoiceInfo, GetQuestLogItemLink, GetQuestLogTitle =
@@ -917,26 +909,17 @@ local function evaluateQuestChoices(questID, numChoices, GetQuestItemInfo, GetQu
                 options[i] = itemData
             end
         else
-            local _, _, _, _, itemMinLevel, _, _, _, itemEquipLoc, _, sellPrice, _,
-                itemSubTypeID = GetItemInfo(itemLink)
-
-            -- Build ItemUpgrades object without comparisons
-            options[i] = {
-                itemLink = itemLink,
-                itemSubTypeID = itemSubTypeID,
-                itemEquipLoc = itemEquipLoc,
-                sellPrice = sellPrice,
-                itemMinLevel = itemMinLevel,
-                comparisons = {},
-                isUsable = isUsable
-            }
+            itemData = addon.GetItemData(itemLink) or {}
+            itemData.comparisons = {}
+            itemData.isUsable = isUsable
+            options[i] = itemData
         end
     end
 
     local bestSellOption, bestSellValue = -1, -1
     local bestRatioOption, bestRatioValue = -1, 0
     for choice, data in ipairs(options) do
-        if data.sellPrice > bestSellValue then
+        if data.sellPrice and data.sellPrice > bestSellValue then
             bestSellValue = data.sellPrice
             bestSellOption = choice
         end
