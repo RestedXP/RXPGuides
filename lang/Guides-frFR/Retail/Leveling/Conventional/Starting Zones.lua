@@ -152,7 +152,7 @@ step
     *|cRXP_WARN_Ne le faites pas si vous voulez continuer Confins de l'Exil|r.
     .clicknext RestedXP Speed Leveling\a) No House Skip >>CLIQUEZ ICI POUR LE GUIDE
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r << Alliance
+    #arrowtext Cliquez |cRXP_PICK_Portail|r << Alliance
     .goto 2352,57.44,26.64
     .zoneskip 2352,1
     .zone 84 >>Cliquez sur le |cRXP_PICK_Portail|r.
@@ -220,7 +220,7 @@ step
     .accept 54952 >>Acceptez la quête Les explorateurs disparus
     .target Dame Jaina Portvaillant
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     #label expedition survivors
     .goto 1409,58.36,74.47
     >>Si vous |cRXP_WARN_ne pouvez pas|r prendre votre monture, tuez les |cRXP_ENEMY_monstres|r en traversant (|cRXP_WARN_si possible (dépend de la classe)|r.
@@ -228,14 +228,14 @@ step
     .use 649
     .target Alaria
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Capitaine Garrick|r.
     .turnin 54952 >>Rendez la quête Les explorateurs disparus
     .accept 55174 >>Acceptez la quête Steak à point
     .goto 1409,58.37,74.63
     .target Capitaine Garrick
 step
-    #arrowtext Tuez\n|cRXP_ENEMY_Wildlife|r << Alliance
+    #arrowtext Tuez |cRXP_ENEMY_Wildlife|r << Alliance
     #label Raw Meat
     #loop
     .goto 1409,59.93,74.7,30,0
@@ -413,7 +413,7 @@ step
     .goto 1409,56.17,59.12
     .target +Lindie Ressorenstock
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coffre|r << Alliance
+    #arrowtext Cliquez sur\n|cRXP_PICK_Coffre|r << Alliance
     .goto 1409,58.51,59.30
     .turnin 56579 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le|cRXP_PICK_Coffre|r.
     .use 175182 << Hunter/Shaman --Expeditionary Mail Sabatons
@@ -447,7 +447,7 @@ step
     .accept 56034 >>Acceptez la quête Géométrie variable
     .target Lindie Ressorenstock
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Sanglier|r << Alliance
+    #arrowtext Clic\n|cRXP_PICK_Sanglier|r << Alliance
     #loop
     .goto 1409,55.9,59.79,10,0
     .goto 1409,56.04,60.68,10,0
@@ -576,7 +576,7 @@ step
     .turnin 55879,1 >>Rendez la quête La chevauchée du sanglier scientifiquement modifié
     .target Irion
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
     .goto 1409,52.26,55.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Capitaine Garrick|r.
     .accept 55194 >>Acceptez la quête Accumulation de fournitures
@@ -596,7 +596,7 @@ step
     .complete 55194,1 --Any Item purchased from Quartermaster Richter
     .target Intendante Richter
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
     .goto 1409,52.25,55.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Capitaine Garrick|r.
     .turnin 55194 >>Rendez la quête Accumulation de fournitures
@@ -647,12 +647,12 @@ step << Shaman
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Fleur|r.
     .complete 59002,1,3 --3/4 Veil Blossom
 step << Shaman
-    #arrowtext Cliquez sur la\n|cRXP_PICK_Fleur|r << Alliance
+    #arrowtext Cliquez\n|cRXP_PICK_Fleur|r << Alliance
     .goto 1409,52.12,51.65
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Fleur|r.
     .complete 59002,1,4 --4/4 Veil Blossom
 step << Shaman
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Feu de camp|r << Alliance
+    #arrowtext Cliquez\n|cRXP_PICK_Feu de camp|r << Alliance
     #label VeilBlossomEnd
     .goto 1409,52.21,55.58
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Feu de camp|r.
@@ -668,7 +668,7 @@ step << Warlock
     .skipgossipid 52639
     .target Hubert Lucas
 step << Warlock
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r << Alliance
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r << Alliance
     .goto 1409,52.6,45.86
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Livre|r.
     .complete 58962,2 --1/1 Old Grimoire
@@ -774,7 +774,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Totem de Harpie|r.
     .complete 55881,1,3 --3/5 Harpy Totems burned
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coffre|r << Alliance
+    #arrowtext Cliquez sur\n|cRXP_PICK_Coffre|r << Alliance
     .zoneskip 1409,1
     .goto 1409,59.33,37.63
     .turnin 56581 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le|cRXP_PICK_Coffre|r.
@@ -874,7 +874,7 @@ step
     .complete 54933,4 --1/1 Fourth necrotic energy dispersed
     .timer 11,RP de Libérer la Lumière
 step << Priest
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .zoneskip 1409,1
     #label PriestClass1
     .goto 1409,56.12,53.79
@@ -990,7 +990,7 @@ step << Warrior
     .turnin 58915 >>Rendez la quête La dernière exécution de Hjalmar
     .target Soldat Cole
 step << !Shaman
-    #arrowtext Parlez à |cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
     .zoneskip 1409,1
     .goto 1409,52.26,55.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Capitaine Garrick|r.
@@ -1242,7 +1242,7 @@ step << Monk
     .complete 59349,1 --1/1 Touch of Death used on Kee-La
     .mob Kee La
 step << Monk
-    #arrowtext Parlez à |cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
     .zoneskip 1409,1
     .goto 1409,52.26,55.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Capitaine Garrick|r.
@@ -1260,7 +1260,7 @@ step << Mage
     .use 175193 << Hunter/Shaman --Expeditionary Mail Leggings
     .use 175194 << Druid/Monk/Rogue --Expeditionary Leather Legguards
 step << Mage
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r << Alliance
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r << Alliance
     .zoneskip 1409,1
     #label Spell Book
     .goto 1409,51.95,49.84
@@ -1344,7 +1344,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cocon|r.
     .complete 55639,1,1 --1/5 Trapped Expedition Member rescued from cocoons
 step
-    #arrowtext Entrez dans la grotte << Alliance
+    #arrowtext Allez à la grotte << Alliance
     .zoneskip 1409,1
     #completewith Trapped Expedition
     .goto 1409,51.53,60.37,5 >>Entrez dans la Grotte.
@@ -1505,7 +1505,7 @@ step << Shaman
     .goto 1409,52.26,55.62
     .target +Capitaine Garrick
 step << !Shaman
-    #arrowtext Parlez à |cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
     .zoneskip 1409,1
     .goto 1409,52.26,55.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Capitaine Garrick|r.
@@ -1525,7 +1525,7 @@ step
     .use 175206 << Druid/Monk/Rogue --Expeditionary Leather Bracers
     .use 175193 << Shaman --Expeditionary Mail Leggings
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
     .zoneskip 1409,1
     .goto 1409,52.27,55.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Capitaine Garrick|r.
@@ -1554,7 +1554,7 @@ step << Druid
     .turnin 59350 >>Rendez la quête Les formes d’un druide
     .target Ralia Chasserêve
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
     .zoneskip 1409,1
     .goto 1409,52.27,55.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Capitaine Garrick|r.
@@ -1607,7 +1607,7 @@ step
     .complete 55981,1 --1/1 Ask Meredy to perform ogre transformation spell
     .target Mérédie Chassebel
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .zoneskip 1409,1
     #label DarkmaulCitadelStart
     .goto 1409,45.72,44.35
@@ -1626,7 +1626,7 @@ step
     #completewith ogre cooking Area
     .goto 1409,45.68,37.55,68 >>Suivez la flèche
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .zoneskip 1409,1
     #requires ogre cooking Area
     .goto 1409,45.68,37.55
@@ -1651,7 +1651,7 @@ step
     .disablecheckbox
     .target Dame Jaina Portvaillant
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .zoneskip 1409,1
     #completewith Right Beneath Their Eyes2
     .goto 1409,45.95,36.07,15,0
@@ -1762,13 +1762,13 @@ step
     .complete 55990,3 --1/1 Grunk's ward stone recovered
     .mob Grunk
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Catapulte|r << Alliance
+    #arrowtext Cliquez sur\n|cRXP_PICK_Catapulte|r << Alliance
     .zoneskip 1409,1
     .goto 1409,43.74,42.86
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Catapulte|r.
     .complete 55989,1 --4/4 Catapults destroyed
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coffre|r << Alliance
+    #arrowtext Cliquez sur\n|cRXP_PICK_Coffre|r << Alliance
     .zoneskip 1409,1
     #label KillOgre
     .goto 1409,41.81,42.88
@@ -1835,7 +1835,7 @@ step
     .complete 55990,4,3 --2/3 Disable runes holding Warlord Thunderwalker
     .timer 6.5,RP
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Capitaine Garrick|r << Alliance
     .zoneskip 1409,1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Capitaine Garrick|r.
     .turnin 55989 >>Rendez la quête Destruction de catapultes
@@ -1898,7 +1898,7 @@ step
     .accept 55991 >>Acceptez la quête Une page qui se tourne
     .target Dame Jaina Portvaillant
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Kalecgos|r << Alliance
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Kalecgos|r << Alliance
     #label Kalecgos1
     .goto 1409,39.96,32.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kalecgos|r et acceptez son dialogue.
@@ -1914,7 +1914,7 @@ step
     .use 175222 << Druid/Monk/Rogue --Expeditionary Leather Helm
     .use 175189 << Hunter/Shaman --Expeditionary Mail Helm
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Kalecgos|r << Alliance
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Kalecgos|r << Alliance
     .goto 2022,81.98,31.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kalecgos|r.
     .turnin 55991 >>Rendez la quête Une page qui se tourne
@@ -1932,7 +1932,7 @@ step
     .use 175179 << Druid/Monk/Rogue --Expeditionary Leather Tunic
     .use 175178 << Hunter/Shaman --Expeditionary Mail Armor
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Kalecgos|r << Alliance
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Kalecgos|r << Alliance
     .goto 2022,81.97,31.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kalecgos|r.
     .turnin 87547 >>Rendez la quête Quelle est votre spécialité ?
@@ -1948,14 +1948,14 @@ step
     .macro Summon Random Favorite Mount,413588 >>Monture favorite aléatoire
     .target Hal le Jovial
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Hal le Jovial|r << Alliance
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Hal le Jovial|r << Alliance
     .goto 2022,81.31,31.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Hal le Jovial|r.
     .complete 87555,2 --1/1 Speak with Happy Hal to get and bind your Hearthstone
     .skipgossipid 54925
     .target Hal le Jovial
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Kalecgos|r << Alliance
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Kalecgos|r << Alliance
     #label ExilesEnd
     .goto 2022,81.98,31.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kalecgos|r.
@@ -1963,7 +1963,7 @@ step
     .target Kalecgos
     .accept 87562 >>Acceptez À l’aide des îles aux Dragons
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Toddy Bourbon|r << Alliance
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Toddy Bourbon|r << Alliance
     .goto 2022,82.12,31.86
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Toddy Bourbon|r
     .turnin 87562 >>Rendez la quête À l’aide des îles aux Dragons
@@ -1994,13 +1994,13 @@ step
     #hidewindow
     .countdown 1 >>ici
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 2352,57.44,26.64
     .zoneskip 2352,1
     .zone 84 >>Cliquez sur le |cRXP_PICK_Portail|r
     .zoneskip 85
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 2351,53.93,49.4
     .zoneskip 2351,1
     .zone 85 >>Cliquez sur le |cRXP_PICK_Portail|r.
@@ -2227,7 +2227,7 @@ step
     .disablecheckbox
     .target Prince Valanar
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Griffon|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Griffon|r
     #completewith The Scarlet Harvest
     .goto 124,52.08,35.04,-1
     .goto 124,50.97,36.17,-1
@@ -2469,7 +2469,7 @@ step
     .mob Mineur écarlate
     .target Gothik le Moissonneur
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith Returned
     .goto 124,58.42,30.91,10 >>Entrez dans la Grotte
 step
@@ -2556,7 +2556,7 @@ step
     .isOnQuest 12701 --Massacre At Light's Point
     .goto 124,50.53,33.42,5 >>Marchez sur le téléporteur
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Griffon|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Griffon|r
     .isOnQuest 12701 --Massacre At Light's Point
     .goto 124,52.08,35.04,-1
     .goto 124,50.97,36.17,-1
@@ -2579,7 +2579,7 @@ step
     .disablecheckbox
     .target Généralissime Darion Mograine
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Griffon|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Griffon|r
     #completewith Will Of The Lich King
     .goto 124,53.11,32.46
     .cast 54567 >>Cliquez sur le|cRXP_PICK_Griffon|r
@@ -2604,7 +2604,7 @@ step
     .target Griffon squelette
     .target Prince Valanar
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Griffon|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Griffon|r
     #completewith Crypt of Remembrance
     .goto 124,52.09,35.07,-1
     .goto 124,50.96,36.17,-1
@@ -2636,7 +2636,7 @@ step
     .disablecheckbox
     .target Prince Keleseth
 step
-    #arrowtext Entrez dans la Crypte
+    #arrowtext Entrez dans la Crypt
     #completewith Nowhere To Run And Nowhere To Hide
     .goto 124,54.06,58.14,5,0
     .goto 124,53.63,58.08,5,0
@@ -2665,7 +2665,7 @@ step
     .complete 12719,1 --1/1 Mayor Quimby slain
     .mob Maire Quimby
 step
-    #arrowtext Quittez la Crypte
+    #arrowtext Sortez de la Crypt
     #completewith Mayor Quimby
     .goto 124,54.51,58.42,10 >>Quittez la crypte
 step
@@ -2705,7 +2705,7 @@ step
     .complete 12719,1 --1/1 Mayor Quimby slain
     .mob Maire Quimby
 step
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r
     .goto 124,52.46,71.01
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Livre|r.
     .complete 12719,2 --1/1 New Avalon Registry
@@ -2794,7 +2794,7 @@ step
     .disablecheckbox
     .target Prince Keleseth
 step
-    #arrowtext Entrez dans la Crypte
+    #arrowtext Entrez dans la Crypt
     #completewith Influence Enemies
     .goto 124,53.99,58.08,5,0
     .goto 124,53.62,58.01,5,0
@@ -2826,7 +2826,7 @@ step
     .use 142274
     .use 39371
 step
-    #arrowtext Quittez la Crypte
+    #arrowtext Sortez de la Crypt
     #completewith Ornately Jeweled Box
     .goto 124,54.53,58.36,10 >>Quittez la crypte
 step
@@ -2860,7 +2860,7 @@ step
     .disablecheckbox
     .target Prince Keleseth
 step
-    #arrowtext Entrez dans la Crypte
+    #arrowtext Entrez dans la Crypt
     #completewith Behind Scarlet Lines
     .goto 124,53.7,57.48,5 >>Entrez dans la Crypte
 step
@@ -2952,7 +2952,7 @@ step
     #completewith Patrol
     .goto 124,62.06,68.74,5 >>Montez à l'étage
 step
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r
     #requires Patrol
     .goto 124,62.98,68.31
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Livre|r.
@@ -3031,7 +3031,7 @@ step << Alliance Worgen
     .complete 28649,1 >>Complétez la quête Une surprise spéciale
     .mob Seigneur Harford
 step << Alliance Worgen
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith WorgenS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Entrez dans la maison
@@ -3050,7 +3050,7 @@ step << Alliance Worgen
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Chevalier-commandant Poing-du-Fléau|r.
     .turnin 28649,1 >>Rendez la quête Une surprise spéciale
 step << Alliance Worgen
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith WorgenS2
     .goto 124,54.46,83.03,5 >>Quittez la maison
 step << Alliance Worgen
@@ -3067,7 +3067,7 @@ step << Alliance NightElf
     >>Tuez |cRXP_ENEMY_Yazmina Roncechêne|r après le RP.
     .complete 12743,1 >>Complétez la quête Une surprise spéciale
 step << Alliance NightElf
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith NightElfS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Entrez dans la maison
@@ -3086,7 +3086,7 @@ step << Alliance NightElf
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Chevalier-commandant Poing-du-Fléau|r.
     .turnin 12743,1 >>Rendez la quête Une surprise spéciale << NightElf
 step << Alliance NightElf
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith NightElfS2
     .goto 124,54.46,83.03,5 >>Quittez la maison
 step << Alliance NightElf
@@ -3104,7 +3104,7 @@ step << Alliance Draenei
     .complete 12746,1 >>Complétez la quête Une surprise spéciale
     .mob Valok le Vertueux
 step << Alliance Draenei
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith DraeneiS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Entrez dans la maison
@@ -3123,7 +3123,7 @@ step << Alliance Draenei
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Chevalier-commandant Poing-du-Fléau|r.
     .turnin 12746,1 >>Rendez la quête Une surprise spéciale << Draenei
 step << Alliance Draenei
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith DraeneiS2
     .goto 124,54.46,83.03,5 >>Quittez la maison
 step << Alliance Draenei
@@ -3141,7 +3141,7 @@ step << Alliance Dwarf
     .complete 12744,1 >>Complétez la quête Une surprise spéciale
     .mob Donovan Tirgivre
 step << Alliance Dwarf
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith DwarfS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Entrez dans la maison
@@ -3160,7 +3160,7 @@ step << Alliance Dwarf
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Chevalier-commandant Poing-du-Fléau|r.
     .turnin 12744,1 >>Rendez la quête Une surprise spéciale << Dwarf
 step << Alliance Dwarf
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith DwarfS2
     .goto 124,54.46,83.03,5 >>Quittez la maison
 step << Alliance Dwarf
@@ -3178,7 +3178,7 @@ step << Alliance Gnome
     .complete 12745,1 >>Complétez la quête Une surprise spéciale
     .mob Goby Explonheimer
 step << Alliance Gnome
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith GnomeS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Entrez dans la maison
@@ -3197,7 +3197,7 @@ step << Alliance Gnome
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Chevalier-commandant Poing-du-Fléau|r.
     .turnin 12745,1 >>Rendez la quête Une surprise spéciale << Gnome
 step << Alliance Gnome
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith GnomeS2
     .goto 124,53.47,84.18,5 >>Quittez la maison
 step << Alliance Gnome
@@ -3216,7 +3216,7 @@ step << Alliance Human
     .complete 12742,1 >>Complétez la quête Une surprise spéciale
     .mob Ellen Perrepont
 step << Alliance Human
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith HumanS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Entrez dans la maison
@@ -3235,7 +3235,7 @@ step << Alliance Human
     .turnin 12742,1 >>Rendez la quête Une surprise spéciale
     .target Chevalier-commandant Poing-du-Fléau
 step << Alliance Human
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith HumanS2
     .goto 124,53.47,84.18,5 >>Quittez la maison
 step << Alliance Human
@@ -3267,7 +3267,7 @@ step << Horde BloodElf
     .complete 12747,1 >>Complétez la quête Une surprise spéciale
     .mob Dame Eonys
 step << Horde BloodElf
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith BloodElfS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Entrez dans la maison
@@ -3286,7 +3286,7 @@ step << Horde BloodElf
     .turnin 12747,1 >>Rendez la quête Une surprise spéciale
     .target Chevalier-commandant Poing-du-Fléau
 step << Horde BloodElf
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith BloodElfS2
     .goto 124,54.46,83.03,5 >>Quittez la maison
 step << Horde BloodElf
@@ -3303,7 +3303,7 @@ step << Horde Orc
     .complete 12748,1 >>Complétez la quête Une surprise spéciale
     .mob Kug Gueule-de-fer
 step << Horde Orc
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith OrcS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Entrez dans la maison
@@ -3322,7 +3322,7 @@ step << Horde Orc
     .turnin 12748,1 >>Rendez la quête Une surprise spéciale
     .target Chevalier-commandant Poing-du-Fléau
 step << Horde Orc
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith OrcS2
     .goto 124,53.47,84.18,5 >>Quittez la maison
 step << Horde Orc
@@ -3339,7 +3339,7 @@ step << Horde Undead
     .complete 12750,1 >>Complétez la quête Une surprise spéciale
     .mob Antoine Brack
 step << Horde Undead
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith UndeadS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Entrez dans la maison
@@ -3358,7 +3358,7 @@ step << Horde Undead
     .turnin 12750,1 >>Rendez la quête Une surprise spéciale
     .target Chevalier-commandant Poing-du-Fléau
 step << Horde Undead
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith UndeadS2
     .goto 124,53.47,84.18,5 >>Quittez la maison
 step << Horde Undead
@@ -3375,7 +3375,7 @@ step << Horde Troll
     .complete 12749,1 >>Complétez la quête Une surprise spéciale
     .mob Iggy Sombrebroche
 step << Horde Troll
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith TrollS
     .goto 124,53.47,84.15,5,0
     .goto 124,53.64,83.89,5 >>Entrez dans la maison
@@ -3394,7 +3394,7 @@ step << Horde Troll
     .turnin 12749,1 >>Rendez la quête Une surprise spéciale
     .target Chevalier-commandant Poing-du-Fléau
 step << Horde Human
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith TrollS2
     .goto 124,53.47,84.18,5 >>Quittez la maison
 step << Horde Troll
@@ -3411,7 +3411,7 @@ step << Horde Goblin
     .complete 28650,1 >>Complétez la quête Une surprise spéciale
     .mob Gally Grossetache
 step << Horde Goblin
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith GoblinS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Entrez dans la maison
@@ -3430,7 +3430,7 @@ step << Horde Goblin
     .turnin 28650,1 >>Rendez la quête Une surprise spéciale
     .target Chevalier-commandant Poing-du-Fléau
 step << Horde Goblin
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith GoblinS2
     .goto 124,54.46,83.03,5 >>Quittez la maison
 step << Horde Goblin
@@ -3447,7 +3447,7 @@ step << Horde Tauren
     .complete 12739,1 >>Complétez la quête Une surprise spéciale
     .mob Malar Corne-brave
 step << Horde Tauren
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith TaurenS
     .goto 124,54.46,83.14,5,0
     .goto 124,54.25,83.91,5 >>Entrez dans la maison
@@ -3466,7 +3466,7 @@ step << Horde Tauren
     .turnin 12739,1 >>Rendez la quête Une surprise spéciale
     .target Chevalier-commandant Poing-du-Fléau
 step << Horde Tauren
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith TaurenS2
     .goto 124,54.46,83.03,5 >>Quittez la maison
 step << Horde Tauren
@@ -3489,7 +3489,7 @@ step
     .turnin 12751 >>Rendez la quête Un retour au pays... en quelque sorte
     .target Thassarian
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Sort Of Homecoming
     .goto 124,56.18,79.97,5,0
     .goto 124,56.55,79.64,5 >>Entrez dans la maison
@@ -3538,7 +3538,7 @@ step
     .disablecheckbox
     .target Orbaz Sangreplaie
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Ambush At The Overlook
     .goto 124,56.12,79.98,5,0
     .goto 124,56.48,79.74,3 >>Entrez dans la maison
@@ -3560,7 +3560,7 @@ step
     .disablecheckbox
     .target Lynnia Abbendis
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith The Scarlet Onslaught Emerges
     .goto 124,56.12,79.92,5 >>Quittez la maison
 step
@@ -3581,7 +3581,7 @@ step
     .disablecheckbox
     .target Orbaz Sangreplaie
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     #completewith Armies Approach
     .goto 124,63.54,85.04,15,0
     .goto 124,62.2,83.96,15,0
@@ -3627,7 +3627,7 @@ step
     .accept 12779 >>Acceptez la quête La fin de toutes choses…
     .disablecheckbox
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Griffon|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Griffon|r
     #completewith An End To All Things...
     .goto 124,52.09,35.07,-1
     .goto 124,50.96,36.17,-1
@@ -3817,12 +3817,12 @@ step << Alliance
     .turnin 13188 >>Rendez la quête Là où marche le roi
     .target  Anduin Wrynn
 step << Alliance
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Hurlevent|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Hurlevent|r
     #completewith Where Kings Walk
     .goto 23,83.65,51.28
     .zone 37 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le|cRXP_PICK_Portail vers Hurlevent|r.
 step << Alliance
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Anduin Wrynn|r
     #requires Where Kings Walk
     .goto 84,85.91,31.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anduin Wrynn|r à l'intérieur du Donjon de Hurlevent
@@ -3838,7 +3838,7 @@ step << Horde
     .goto 85,48.53,70.71
     .target Haut seigneur Saurcroc
 step << Horde
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Orgrimmar|r
+    #arrowtext Clic\n|cRXP_PICK_Portail vers Orgrimmar|r
     #completewith Saurfang's Blessing
     .goto 23,84.56,50.45
     .zone 1 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail pour Orgrimmar|r.
@@ -3939,7 +3939,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Porte de la mort|r.
     .complete 58902,2 --1/1 Death Gate Used
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Tableau d'appel des héros|r
+    #arrowtext Cliquez |cRXP_PICK_Hero's Call Embarquement|r
     .goto 84,62.21,29.84
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Tableau de l’appel des héros|r
     .accept 40519 >>Acceptez la quête Legion : Le retour de la Légion
@@ -4136,7 +4136,7 @@ step
     .target Allari la Dévoreuse d'âmes
     .target Sevis Viveflamme
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     .goto 672,34.73,70.18,2,0
     .goto 672,34.86,70.21
     .turnin 39970 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r dans la grotte.
@@ -4149,7 +4149,7 @@ step
     .complete 38759,1 --1/1 Soulwrought Key
     .mob Geôlier de l'angoisse
 step
-    #arrowtext |cFFFCDC00Quitter la grotte|r
+    #arrowtext |cFFFCDC00Sortez de la grotte|r
     #completewith Anguish Jailer
     .goto 672,34.55,71.71,15 >>Quittez la grotte
 step
@@ -4164,7 +4164,7 @@ step
     .complete 38759,1 --1/1 Soulwrought Key
     .mob Geôlier de l'angoisse
 step
-    #arrowtext Cliquez |cRXP_PICK_Cage|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cage|r
     .goto 672,39.34,71.64
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Cage|r.
     .complete 38759,3 --1/1 Cyana Nightglaive freed
@@ -4215,7 +4215,7 @@ step
     #completewith Mannethrel Darkstar freed
     .goto 672,41.56,66.60,100 >>Gardez l’œil ouvert pour les |cRXP_WARN_Gangrecristaux verts|r dans la lave.
 step
-    #arrowtext Clic\n|cRXP_PICK_Cage|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cage|r
     #requires Mannethrel Darkstar freed
     .goto 672,41.56,66.60
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Cage|r.
@@ -4227,11 +4227,11 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Cage|r.
     .complete 38759,4 --1/1 Izal Whitemoon freed
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith Izal Whitemoon
     .goto 672,38.58,67.85,25 >>Entrez dans la Grotte
 step
-    #arrowtext Clic\n|cRXP_PICK_Cage|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cage|r
     #requires Izal Whitemoon
     .goto 672,38.58,67.85
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Cage|r.
@@ -4246,7 +4246,7 @@ step
     .turnin 40379 >>Rendez la quête Place aux Illidari : les Glissentailles
     .target Jace Sombretisse
 step
-    #arrowtext |cFFFCDC00Quitter la grotte|r
+    #arrowtext |cFFFCDC00Sortez de la grotte|r
     #completewith Set Them Free
     .goto 672,39.62,68.61,15 >>Quittez la grotte
 step
@@ -4425,7 +4425,7 @@ step
     .complete 39495,1 --1/1 Caza slain & power taken
     .target Gangreseigneur Caza
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith Caza slain
     .goto 673,43.2,27.72,10,0
     .goto 673,44.24,51.08,8,0
@@ -4495,7 +4495,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Bannière|r.
     .complete 38727,1 --1/1 Doom Fortress Devastator
 step
-    #arrowtext Clic\n|cRXP_PICK_Bannière|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Bannière|r
     #completewith Doom Fortress Devastator
     .goto 672,69.28,48.78
     .cast 6477 >>Cliquez sur la |cRXP_PICK_Bannière|r
@@ -4514,7 +4514,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Bannière|r.
     .complete 38727,2 --1/1 Forge of Corruption Devastator
 step
-    #arrowtext Clic\n|cRXP_PICK_Bannière|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Bannière|r
     #requires Doom Fortress Devastator
     #completewith Corruption Devastator
     .goto 672,75.01,41.07
@@ -4542,7 +4542,7 @@ step
     .complete 40222,1 --1/1 Tome of Fel Secrets
     .mob Prolifica
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith Prolifica
     .goto 672,77.05,28.04,130 >>Entrez dans la Grotte
 step
@@ -4562,7 +4562,7 @@ step
     .goto 672,73.61,32.16,15,0
     .complete 38727,3 --1/1 Soul Engine Devastator
 step
-    #arrowtext |cFFFCDC00Quitter la grotte|r
+    #arrowtext |cFFFCDC00Sortez de la grotte|r
     #completewith Soul Engine Devastator1
     .goto 672,66.42,30.41,275 >>Quittez la grotte
 step
@@ -4573,7 +4573,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Bannière|r.
     .complete 38727,3 --1/1 Soul Engine Devastator
 step
-    #arrowtext Clic\n|cRXP_PICK_Bannière|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Bannière|r
     #requires Soul Engine Devastator1
     #completewith Soul Engine Devastator2
     .goto 672,66.42,30.41
@@ -4613,7 +4613,7 @@ step
     .target Kayn Solfurie
     .target Kor'vas Roncesang Blodthorn
 step
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r
     .goto 672,60.56,44.76
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Livre|r et choisissez une spécialisation.
     *|cRXP_WARN_(Vous pourrez la changer plus tard)|r.
@@ -4752,7 +4752,7 @@ step
     .complete 38729,1 --1/1 Sargerite Keystone activated
     .use 133310 --The Brood Queen's Veil
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 672,69.85,37.54
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .turnin 38729 >>Rendez la quête Retourner au Temple noir
@@ -4829,7 +4829,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Cellule du gardien|r à l'étage.
     .complete 38690,1,3 --8/8 Imprisoned Illidari freed
 step
-    #arrowtext |cFFFCDC00Descendre|r
+    #arrowtext |cFFFCDC00Drop down|r
     .goto 677,67.07,42.56,5,0
     .goto 677,66.18,43.11
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Cellule du gardien|r |cRXP_WARN_en bas.|r.
@@ -4917,7 +4917,7 @@ step
     .target Altruis le Souffrant
     .target Kayn Solfurie
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Maiev Chantelombre|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Maiev Chantelombre|r
     .goto 677,49.46,49.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Maiev Chantelombre|r
     .acceptmultiple 38723,40253 >>Acceptez la quête Arrêtez Gul’dan !
@@ -5398,27 +5398,27 @@ step << Horde
     .turninmultiple 40256,39694 >>Rendez la quête La liberté à portée d’ailes
     .target Altruis le Souffrant
 step << Alliance
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .goto 679,85.98,84.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
     .accept 39689 >>Acceptez la quête Le départ des Illidari
     .turnin 39689 >>Rendez la quête Le départ des Illidari
     .target Archimage Khadgar
 step << Horde
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .goto 679,85.98,84.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
     .accept 39690 >>Acceptez la quête Le départ des Illidari
     .turnin 39690 >>Rendez la quête Le départ des Illidari
     .target Archimage Khadgar
 step << Horde
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .goto 85,52.53,88.17
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
     .accept 40976 >>Acceptez la quête Une audience avec le chef de guerre
     .target Archimage Khadgar
 step << Alliance
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .goto 84,72.55,47.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
     .accept 39691 >>Acceptez la quête L’appel de la guerre
@@ -5446,7 +5446,7 @@ step << Alliance
     .accept 44463 >>Acceptez la quête Des démons parmi eux
     .target Jace Sombretisse
 step << Alliance
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Anduin Wrynn|r
     .goto 84,85.90,31.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anduin Wrynn|r.
     .complete 44463,1 --1/1 Warn Anduin Wrynn
@@ -5462,7 +5462,7 @@ step << Alliance
     .complete 44463,2 --5/5 Demons slain
     .mob Assassin gangrelame
 step << Alliance
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Anduin Wrynn|r
     .goto 84,85.75,31.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anduin Wrynn|r.
     .turnin 44463 >>Rendez la quête Des démons parmi eux
@@ -5499,7 +5499,7 @@ step << Alliance
     .skipgossipid 51032
     .target Emissaire du Kirin Tor
 step << Alliance
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .goto 41,53.15,52.29,5,0
     .goto 41,49.84,48.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
@@ -5539,7 +5539,7 @@ step << Horde
     .accept 40983 >>Acceptez la quête Des démons parmi eux
     .target Allari la Dévoreuse d'âmes
 step << Horde
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
     .goto 1,45.7,15.9
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Dame Sylvanas Coursevent|r.
     .complete 40983,1 --1/1 Warn Warchief Sylvanas
@@ -5557,7 +5557,7 @@ step << Horde
     .mob Assassin gangrelame
     .mob Eclat de haine
 step << Horde
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
     .goto 1,45.68,15.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Dame Sylvanas Coursevent|r.
     .turnin 40983 >>Rendez la quête Des démons parmi eux
@@ -5666,7 +5666,7 @@ step << Evoker
     +test
     .usespell 1231411
 step << Evoker Horde
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Kodethi|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Kodethi|r
     .goto 2109,47.50,84.52,-1
     .goto 2109,46.28,79.52,-1
     .goto 2109,42.91,77.49,-1
@@ -5678,7 +5678,7 @@ step << Evoker Horde
     .accept 64864 >>Acceptez la quête Réveillez-vous, Dracthyrs !
     .target Kodethi
 step << Evoker Alliance
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Dervichane|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dervichane|r
     .goto 2109,47.50,84.52,-1
     .goto 2109,46.28,79.52,-1
     .goto 2109,42.91,77.49,-1
@@ -5798,7 +5798,7 @@ step << Evoker
     .timer 8.5,RP
     .target Azurathel
 step << Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
     #label TheForbiddenReachAwakenDracthyr
     .goto 2109,32.92,81.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Squammandant Azurathel|r.
@@ -5823,7 +5823,7 @@ step << Evoker
     #hidewindow
     .turnin 66010
 step << Evoker
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     #completewith Mysterious Wand
     .goto 2109,35.81,73.85
     .cast 6478 >>Cliquez sur le |cRXP_PICK_Cristal|r
@@ -5833,7 +5833,7 @@ step << Evoker
     #label Mysterious Wand2
     .turnin 66010 >>Cliquez sur la |cRXP_PICK_Baguette mystérieuse|r sur la table.
 step << Evoker
-    #arrowtext Cliquez sur\n|cRXP_PICK_Cristal Focalisation|r
+    #arrowtext Clic\n|cRXP_PICK_Cristal Focalisation|r
     #requires Mysterious Wand
     #completewith Mysterious Wand2
     .goto 2109,35.89,74.17
@@ -5879,7 +5879,7 @@ step << Evoker
     #completewith Stack of Weapons
     .goto 2109,38.67,51.35,25 >>Suivez la flèche
 step << Evoker
-    #arrowtext Cliquez sur |cRXP_PICK_Caisse|r
+    #arrowtext Cliquez |cRXP_PICK_Caisse|r
     #requires Stack of Weapons
     .goto 2109,38.67,51.35
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Caisse|r.
@@ -5911,7 +5911,7 @@ step << Evoker
     .turnin 64863 >>Rendez la quête Gardiens arcaniques
     .target Dervichane
 step << Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
     .goto 2109,46.45,57.07
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Squammandant Azurathel|r.
     .turnin 64865 >>Rendez la quête S’équiper
@@ -6130,7 +6130,7 @@ step << Evoker
     .accept 65060 >>Acceptez la quête La caldeira des Soigneurs
 	.target Squammandante Ardenthal
 step << Evoker
-    #arrowtext Cliquez sur\n|cRXP_PICK_Bag|r
+    #arrowtext Clic\n|cRXP_PICK_Bag|r
     .goto 2118,42.12,34.39
     .turnin 65909 >>Cliquez sur le |cRXP_PICK_Sac|r
 step << Evoker
@@ -6309,7 +6309,7 @@ step << Evoker
     .complete 66324,1,3 --3/3 Horn signets collected
     .target Tenezeth
 step << Evoker
-    #arrowtext Cliquez sur\n|cRXP_PICK_Pierre|r
+    #arrowtext Cliquez sur |cRXP_PICK_Pierre|r
     #completewith 10/10 Survivors Rescued
     .goto 2110,27.74,45.67
     .cast 6478 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Pierre|r.
@@ -6387,17 +6387,17 @@ step << Evoker
     .mob Foudroyeur tarasèke
     .mob Chaman de foudre tarasèke
 step << Evoker
-    #arrowtext Cliquez sur\n|cRXP_PICK_Pierre|r
+    #arrowtext Cliquez sur |cRXP_PICK_Pierre|r
     .goto 2118,71.87,60.20
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Pierre|r.
     .complete 65046,1 --1/1 Primalist intentions discovered
 step << Evoker
-    #arrowtext Cliquez sur\n|cRXP_PICK_Pierre|r
+    #arrowtext Cliquez sur |cRXP_PICK_Pierre|r
     .goto 2118,71.93,54.52
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Pierre|r.
     .complete 65046,3 --1/1 Primalist leaders discovered
 step << Evoker
-    #arrowtext Cliquez sur\n|cRXP_PICK_Pierre|r
+    #arrowtext Cliquez sur |cRXP_PICK_Pierre|r
     #label Primalist motivations
     .goto 2118,78.25,66.47
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Pierre|r.
@@ -6618,7 +6618,7 @@ step << Evoker
     .turnin 65100 >>Rendez la quête Les derniers ordres
     .target Squammandante Cendrécraz
 step << Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
     #label Final Orders
     .goto 2118,46.95,55.79
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Squammandant Azurathel|r.
@@ -6636,7 +6636,7 @@ step << Alliance Evoker
 	.target Irion
     .use 193916 << (Evoker) (Alliance Evoker) --Dragonkin Signet Ring
 step << Alliance Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
     #label Draconic Connections
     .goto 37,32.26,49.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Squammandant Azurathel|r.
@@ -6650,7 +6650,7 @@ step << Alliance Evoker
     .accept 332 >>Acceptez la quête Publicité pour la cave à vins Gallina
     .target Renato Gallina
 step << Alliance Evoker
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 84,62.63,77.65
     >>Entrez dans la banque
     .complete 66513,2 --Visit the Bank
@@ -6661,7 +6661,7 @@ step << Alliance Evoker
     .turnin 332 >>Rendez la quête Publicité pour la cave à vins Gallina
     .target Suzetta Gallina
 step << Alliance Evoker
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 84,61.60,72.29
     >>Entrez dans l'Hôtel des Ventes
     .complete 66513,1 --Visit the Auction House
@@ -6685,7 +6685,7 @@ step << Alliance Evoker
     .turnin 334 >>Rendez la quête Un paquet pour Thurman
     .target Thurman Schneider
 step << Alliance Evoker
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 84,49.05,87.11,5,0
     .goto 84,48.96,87.84,5,0
     .goto 84,48.69,87.19,5,0
@@ -6695,12 +6695,12 @@ step << Alliance Evoker
     >>Entrez dans la Salle des Portails
     .complete 66513,4 --Visit the Portal Room
 step << Alliance Evoker
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 84,52.39,13.83
     >>Entrez dans l'ambassade
     .complete 66513,3 --Visit the Embassy
 step << Alliance Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Squammandant Azurathel|r
     .goto 84,79.93,26.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Squammandant Azurathel|r.
     .turnin 66513 >>Rendez la quête Adieu à la terre ferme
@@ -6759,13 +6759,13 @@ step << Horde Evoker
     #completewith next
     +|cRXP_WARN_Rappel: Vous pouvez de nouveau utiliser votre monture|r.
 step << Horde Evoker
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 85,50.07,91.25,15,0
     .goto 85,55.77,90.01
     >>Entrez dans la Salle des Portails
     .complete 66534,4 --Visit the Portal Room
 step << Horde Evoker
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 85,52.92,90.16,15,0
     .goto 85,51.97,86.07,15,0
     .goto 85,49.51,81.29,10,0
@@ -6773,12 +6773,12 @@ step << Horde Evoker
     >>Entrez dans la banque
     .complete 66534,2 --Visit the Bank
 step << Horde Evoker
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 85,53.45,74.25
     >>Entrez dans l'Hôtel des Ventes
     .complete 66534,1 --Visit the Auction House
 step << Horde Evoker
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 85,38.26,80.72
     >>Entrez dans l'ambassade
     .complete 66534,3 --Visit the Embassy
@@ -6817,27 +6817,27 @@ step << Horde Evoker
     .accept 65437 >>Acceptez la quête L’invitation des Aspects
 	.target Squammandante Cendrécraz
 step << Horde Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Ébyssian|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Ébyssian|r
     .goto 85,44.08,37.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ebyssian|r
     .complete 65437,1 --1/1 Speak with Ebyssian
     .target Ébyssian
     .skipgossipid 55582
 step << Horde Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Ébyssian|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Ébyssian|r
     .goto 85,44.08,37.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ebyssian|r
     .turnin 65437 >>Rendez la quête L’invitation des Aspects
     .target Ébyssian
 step << Horde Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Ébyssian|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Ébyssian|r
     .goto 85,44.06,37.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ebyssian|r
     .accept 65613 >>Acceptez la quête Icône draconique
     .target Ébyssian
     .skipgossipid 55863
 step << Horde Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Ébyssian|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Ébyssian|r
     .goto 85,44.06,37.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ebyssian|r
     .complete 65613,1 --1/1 Ask Ebyssian about Visage Form
@@ -6856,7 +6856,7 @@ step << Horde Evoker
     .complete 65613,3 --1/1 Adopt a Visage Form
     .target Ébyssian
 step << Horde Evoker
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Ébyssian|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Ébyssian|r
     .goto 85,44.06,37.98
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ebyssian|r
     .turnin 65613 >>Rendez la quête Icône draconique
@@ -7098,7 +7098,7 @@ step
 	.mob Recrue tushui
 	.mob Recrue huojin
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Sparring Trainees
     .goto 378,59.71,19.21,20 >>Entrez dans la maison
 step
@@ -7137,7 +7137,7 @@ step
     #completewith Edict of Temperance
 	.goto 378,59.95,20.39,10 >>|cRXP_WARN_Sautez à travers l'écart entre les seconds escaliers pour atteindre le dernier étage plus rapidement|r.
 step
-    #arrowtext Clic\n|cRXP_PICK_Bannière|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Bannière|r
     #requires Edict of Temperance
     .goto 378,59.95,20.39
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Bannière|r.
@@ -7368,7 +7368,7 @@ step
     .complete 29414,1 --1/1 Protect Aysa while she meditates
 	.mob Fauteur de troubles feuilledambre
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith DefendAysa2
     .goto 378,57.88,36.52,30 >>Entrez dans la |cRXP_WARN_Grotte|r.
 	.timer 88,RP de la grotte
@@ -7470,7 +7470,7 @@ step
     #completewith Dry Dogwood Root
     .goto 378,48.4,29.47,50 >>Tuez les |cRXP_ENEMY_monstres|r en voyageant (|cRXP_WARN_si vous le pouvez(cela dépend de votre classe)|r.
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Racines|r
+    #arrowtext Cliquez\n|cRXP_PICK_Racines|r
     #requires Dry Dogwood Root
     #completewith Living Air 2
     .goto 378,49.16,30.51,15,0
@@ -7509,7 +7509,7 @@ step
     .use 131905 --Initiate's Greaves
     .use 73228 --Initiate's Britches
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Racines|r
+    #arrowtext Cliquez\n|cRXP_PICK_Racines|r
     #loop
     .goto 378,46.88,29.78,20,0
     .goto 378,45.31,30.06,20,0
@@ -7558,7 +7558,7 @@ step
     .disablecheckbox
 	.target Maître Li Fei
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith Spirit's Guardian
     .goto 378,38.81,25.50,75 >>Entrez dans la |cRXP_WARN_Grotte|r.
     *|cRXP_WARN_Si vous |cRXP_WARN_ne pouvez pas|r utiliser une monture et que vous |cRXP_WARN_êtes capable|r de tuer des monstres efficacement en marchant, vous devriez les tuer en chemin|r.
@@ -7781,7 +7781,7 @@ step << Warrior/Rogue/Monk
     .goto 378,63.72,44.92
     .vehicle >>Cliquez sur le |cRXP_PICK_Mât|r |cRXP_WARN_en vous plaçant à l'extérieur de l'eau|r
 step << Warrior/Rogue/Monk
-    #arrowtext Cliquez sur |cRXP_PICK_Sanctuaire|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Sanctuaire|r
     #requires MeleeRouteBell2
     #label MeleeRouteBell1
     .goto 378,61.41,47.81
@@ -8093,7 +8093,7 @@ step
     .complete 29770,2 --3/3 Stolen Carrot
     .mob Croqueur de carottes dodu
 step
-    #arrowtext Cliquez |cRXP_PICK_Pumpkins|r
+    #arrowtext Cliquez\n|cRXP_PICK_Pumpkins|r
     #loop
     .goto 378,77.42,71.47,20,0
     .goto 378,78.13,72.72,20,0
@@ -8109,7 +8109,7 @@ step
     .complete 29770,2 --3/3 Stolen Carrot
     .mob Croqueur de carottes dodu
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith Carrotcruncher
     .goto 378,76.79,71.1,20 >>Entrez dans la Grotte
 step
@@ -9128,7 +9128,7 @@ step
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 30767,1 --1/1 Shen-zin Su's Thorn Removed
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Ji Patte de Feu|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Ji Patte-de-Feu|r
     .goto 378,39.30,86.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ji Patte de Feu|r.
     .turnin 30767 >>Rendez la quête Le tout pour le tout
@@ -9154,14 +9154,14 @@ step
     .mob Déchireur écaille-profonde
     .mob Ravageur écaille-profonde
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Ji Patte de Feu|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Ji Patte-de-Feu|r
     .goto 378,39.30,86.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ji Patte de Feu|r.
     .turnin 29799 >>Rendez la quête La guérison de Shen Zin Su
 	.timer 18,RP de La guérison de Shen Zin Su
 	.target Ji Patte de Feu
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Ji Patte de Feu|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Ji Patte-de-Feu|r
     .goto 378,38.77,86.32
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ji Patte de Feu|r |cRXP_WARN_après le RP|r.
     .accept 29800 >>Acceptez la quête De nouveaux alliés
@@ -9226,11 +9226,11 @@ step << Alliance
     .turnin 30987 >>Rendez la quête Rejoindre l’Alliance
     .target Anduin Wrynn
 step << Alliance
-    #arrowtext Entrez dans le Château
+    #arrowtext Entrée du Château
     #completewith Joining the Alliance
     .goto 84,85.90,31.60,100 >>Entrez dans le château
 step << Alliance
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Anduin Wrynn|r
     #requires Joining the Alliance
     .goto 84,85.90,31.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anduin Wrynn|r.
@@ -9239,7 +9239,7 @@ step << Alliance
 step << Alliance
     #include RestedXP Montée en niveau rapide\a) GC Temps de Chromie Normal
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Ji Patte de Feu|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Ji Patte-de-Feu|r
     .zoneskip 1,1
     .goto 1,45.58,12.61
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ji Patte de Feu|r.
@@ -9375,7 +9375,7 @@ step
     .use 257528 --Entwined Haranir Cowl
     .use 257529 --Coarse Haranir Cowl
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Bouclier|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Bouclier|r
     .goto 2413,36.63,25.12
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Bouclier|r.
     .complete 90958,2 --1/1 Mysterious Voice Investigated
@@ -9399,7 +9399,7 @@ step
     .turnin 90958 >>Rendez la quête Les racines avant tout
     .target Dalnir <Soigne-racines> <Soigne-racines>
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Orweyna|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Orweyna|r
     .goto 2413,35.29,23.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Orweyna|r.
     .accept 90959 >>Acceptez la quête Devoirs traditionnels
@@ -9420,7 +9420,7 @@ step
     .complete 90959,3 --1/1 Outsider rescued
     .mob Cédraptor vicieux
 step << Alliance
-    #arrowtext Parlez à |cRXP_FRIENDLY_Orweyna|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Orweyna|r
     .goto 2413,35.61,27.97
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Orweyna|r.
     .complete 90959,4 --1/1 Outsider directed to safety
@@ -9434,7 +9434,7 @@ step << Horde
     .skipgossipid 134367
     .target Galtra Clive-Sang
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Orweyna|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Orweyna|r
     .goto 2413,35.36,27,15,0
     .goto 2413,34.01,26.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Orweyna|r.
@@ -9527,7 +9527,7 @@ step
     .skipgossipid 134394
     .target Hagar
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #label Enter the rootway
     .goto 2413,31.81,27.38
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r
@@ -9572,14 +9572,14 @@ step
     .collecttoy 253629,3
     .cooldown item,253629,>0,1
 step << Alliance
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Hurlevent|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Hurlevent|r
     .goto 2393,55.25,70.31,15,0
     .goto 2393,53.34,66.3,15,0
     .goto 2393,52.63,64.52
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le|cRXP_PICK_Portail vers Hurlevent|r.
     .collecttoy 253629,3
 step << Horde
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Orgrimmar|r
+    #arrowtext Clic\n|cRXP_PICK_Portail vers Orgrimmar|r
     .goto 2393,55.25,70.31,15,0
     .goto 2393,53.34,66.3,15,0
     .goto 2393,52.18,65.21
@@ -9594,13 +9594,13 @@ step
     .collecttoy 253629,1
     .achievementComplete 61506,1
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Portail vers Harandar|r
+    #arrowtext Clic\n|cRXP_PICK_Portail vers Harandar|r
     .goto 2541,50.36,85.52
     .zone 2393 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail vers Harandar|r
     .collecttoy 253629,1
     .achievementComplete 61506,1
 step << Alliance
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Hurlevent|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Hurlevent|r
     .goto 2393,52.54,67.08,15,0
     .goto 2393,53.34,66.3,15,0
     .goto 2393,52.63,64.52
@@ -9608,7 +9608,7 @@ step << Alliance
     .collecttoy 253629,1
     .achievementComplete 61506,1
 step << Horde
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Orgrimmar|r
+    #arrowtext Clic\n|cRXP_PICK_Portail vers Orgrimmar|r
     .goto 2393,52.54,67.08,15,0
     .goto 2393,53.34,66.3,15,0
     .goto 2393,52.18,65.21
@@ -9653,7 +9653,7 @@ step
     #completewith Diagnostics Scan1
     .goto 2322,86.91,48.95,15 >>Marchez sur le scanner
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Disque|r
+    #arrowtext Cliquez\n|cRXP_PICK_Disque|r
     #requires Diagnostics Scan1
     .goto 2322,86.91,48.95,5,0
     .goto 2322,87.04,49.47
@@ -9669,7 +9669,7 @@ step
     #completewith Anomaly Scan
     .goto 2322,83.72,60.39,30 >>Marchez sur le scanner
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Disque|r
+    #arrowtext Cliquez\n|cRXP_PICK_Disque|r
     #requires Anomaly Scan
     .goto 2322,83.72,60.39,5,0
     .goto 2322,83.71,60.94
@@ -9685,7 +9685,7 @@ step
     #completewith Cognitive Scan2
     .goto 2322,83.89,38.39,30 >>Marchez sur le scanner
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Disque|r
+    #arrowtext Cliquez\n|cRXP_PICK_Disque|r
     #requires Cognitive Scan2
     .goto 2322,83.89,38.39,5,0
     .goto 2322,83.78,37.91
@@ -9861,7 +9861,7 @@ step << Alliance
     .accept 81887 >>Acceptez la quête Terra incognita
     .disablecheckbox
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #completewith For the Alliance
     .goto 2322,8.18,47.91,2,0
     .goto 2322,7.3,46.27
@@ -9901,7 +9901,7 @@ step << Horde
     .accept 81889 >>Acceptez la quête Terra incognita
     .disablecheckbox
 step << Horde
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #completewith For the Horde
     .goto 2322,8.14,51.21,2,0
     .goto 2322,7.16,52.62
@@ -9937,14 +9937,14 @@ step
     .cooldown item,253629,>0,1
     .collecttoy 253629,3
 step << Alliance
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Hurlevent|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Hurlevent|r
     .goto 2393,55.25,70.31,15,0
     .goto 2393,53.34,66.3,15,0
     .goto 2393,52.63,64.52
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le|cRXP_PICK_Portail vers Hurlevent|r.
     .collecttoy 253629,3
 step << Horde
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Orgrimmar|r
+    #arrowtext Clic\n|cRXP_PICK_Portail vers Orgrimmar|r
     .goto 2393,55.25,70.31,15,0
     .goto 2393,53.34,66.3,15,0
     .goto 2393,52.18,65.21
@@ -9978,7 +9978,7 @@ step
     .zone 2451 >>Appuyez sur la macro dans la fenêtre des "Objets actifs"
     .macro Teleport to Arathi,236712 >>Téléportez-vous à Arathi
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r << Horde
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r << Horde
     #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Jaina Portvaillant|r << Alliance
     #requires Gnoll Way
     .goto 2451,69.82,40.76 << Horde
@@ -10002,7 +10002,7 @@ step
     .mob Eventreur gnoll
     .mob Hyène charognarde
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r << Horde
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r << Horde
     #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Jaina Portvaillant|r << Alliance
     .goto 2451,69.82,40.74 << Horde
     .goto 2451,69.97,40.65 << Alliance
@@ -10013,7 +10013,7 @@ step
     .target Thrall << Horde
     .target Dame Jaina Portvaillant << Alliance
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r << Horde
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r << Horde
     #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Jaina Portvaillant|r << Alliance
     .goto 2451,69.82,40.74
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r << Horde
@@ -10035,7 +10035,7 @@ step
     .target Fermier Bruvk
     .accept 90885 >>Acceptez la quête Mes citrouilles chéries
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Lady Jaina Portvaillant|r et |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Lady Jaina Portvaillant|r et |cRXP_FRIENDLY_Thrall|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Dame Jaina Portvaillant|r et à |cRXP_FRIENDLY_Thrall|r.
     .accept 90887 >>Acceptez la quête Le pire ennemi du fermier
     .goto 2451,56.45,59.71
@@ -10095,7 +10095,7 @@ step
     .mob Kobold garde-feu
     .mob Ogre destructeur
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r et |cRXP_FRIENDLY_Lady Jaina Portvaillant|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r et |cRXP_FRIENDLY_Lady Jaina Portvaillant|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r et à la |cRXP_FRIENDLY_Dame Jaina Portvaillant|r.
     .turnin 90885 >>Rendez la quête Mes citrouilles chéries
     .turnin 90886 >>Rendez la quête Stratagèmes ogres
@@ -10144,22 +10144,22 @@ step
     .mob Rôdeur gnoll
     .mob Écraseur ettin
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Catapulte|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Catapulte|r
     .goto 2451,21.68,51.86
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Catapulte|r
     .complete 90895,1,1 --4/4 Catapults destroyed
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Catapulte|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Catapulte|r
     .goto 2451,19,50.18
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Catapulte|r
     .complete 90895,1,2 --4/4 Catapults destroyed
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Catapulte|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Catapulte|r
     .goto 2451,18.61,45.59
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Catapulte|r
     .complete 90895,1,3 --4/4 Catapults destroyed
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Catapulte|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Catapulte|r
     #label Catapults destroyed
     .goto 2451,21.52,46.06
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Catapulte|r
@@ -10179,7 +10179,7 @@ step
     .mob Rôdeur gnoll
     .mob Écraseur ettin
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Lady Jaina Portvaillant|r et |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Lady Jaina Portvaillant|r et |cRXP_FRIENDLY_Thrall|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Dame Jaina Portvaillant|r et à |cRXP_FRIENDLY_Thrall|r.
     .turnin 90895 >>Rendez la quête Bombardement de catapultes
     .goto 2451,24.67,37.11
@@ -10207,14 +10207,14 @@ step
     .complete 90896,1 --1/1 Ro'grok slain
     .mob Ro'grok
 step << Horde
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .turnin 90896 >>Rendez la quête Un dernier Ogre
     .accept 90898 >>Acceptez la quête Retour au Trépas-d’Orgrim
     .goto 2451,24.59,37.07
     .target Thrall
 step << Alliance
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r et |cRXP_FRIENDLY_Lady Jaina Portvaillant|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r et |cRXP_FRIENDLY_Lady Jaina Portvaillant|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r et à la |cRXP_FRIENDLY_Dame Jaina Portvaillant|r.
     .turnin 90896 >>Rendez la quête Un dernier Ogre
     .goto 2451,24.59,37.07
@@ -10239,7 +10239,7 @@ step << Alliance
     .turnin 92028 >>Rendez la quête Pardon de vous interrompre
     .target Cindy Ressorenstock
 step << Horde
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .goto 2451,69.20,34.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .turnin 90898 >>Rendez la quête Retour au Trépas-d’Orgrim
@@ -10356,7 +10356,7 @@ step
     .accept 9283 >>Acceptez la quête Sauvez les rescapés !
 	.target Zalduun
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     .xp >10,1
     #completewith Urgent Delivery!
     .goto 468,52.1,41.05,40 >>Entrez dans la maison
@@ -10383,7 +10383,7 @@ step
     .accept 9371 >>Acceptez la quête La botaniste Taerix
 	.target Proenitus
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     .xp >10,1
     #completewith Botanist Taerix
     .goto 468,52.75,36.22,15 >>Quittez la maison
@@ -10396,7 +10396,7 @@ step
     .accept 9371 >>Acceptez la quête La botaniste Taerix
 	.target Proenitus
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Botaniste Taerix|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Botaniste Taerix|r
     .xp >10,1
     .goto 468,50.11,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Botaniste Taerix|r.
@@ -10561,7 +10561,7 @@ step
     .turnin 9283 >>Rendez la quête Sauvez les rescapés !
 	.target Zalduun
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     .xp >10,1
     #completewith Rescue the Survivors!
     .goto 468,52.1,41.05,40 >>Entrez dans la maison
@@ -10589,7 +10589,7 @@ step
 	.target Technicienne Zhanaa
     .target Redresseur de torts Aldar
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     .xp >10,1
     #completewith Spare Parts
     .goto 468,50.52,47.93,20 >>Quittez la maison
@@ -10751,7 +10751,7 @@ step
     .vendor >>Réparez et vendez des objets pour libérer de la place dans vos sacs.
     .target Mura
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Redresseur de torts Aldar|r et |cRXP_FRIENDLY_Technicienne Zhanaa|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Redresseur de torts Aldar|r et |cRXP_FRIENDLY_Technicienne Zhanaa|r
     #requires Turn in Spare Parts3
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Redresseur de torts Aldar|r et à la |cRXP_FRIENDLY_Technicienne Zhanaa|r.
     .turnin 37445 >>Rendez la quête Pièces de rechange << Draenei
@@ -10907,7 +10907,7 @@ step
     .goto 468,46.63,42.52
     .deathskip >>Ressuscitez au Gardien des âmes.
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Botaniste Taerix|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Botaniste Taerix|r
     #requires Healing the Lake2
     .xp >10,1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Botaniste Taerix|r.
@@ -10943,7 +10943,7 @@ step
     .accept 9312 >>Acceptez la quête L'émetteur
 	.target Redresseur de torts Aldar
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Technicienne Zhanaa|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Technicienne Zhanaa|r
     .xp >10,1
     .goto 468,50.5,48.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Technicienne Zhanaa|r.
@@ -11001,7 +11001,7 @@ step
     .use 5997 -- Elixir of Minor Defense
     .use 118 -- Minor Healing Potion
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Technicienne Zhanaa|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Technicienne Zhanaa|r
     .xp >10,1
     .goto 468,50.5,48.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Technicienne Zhanaa|r.
@@ -11023,7 +11023,7 @@ step
     .mob Mutation volatile
     .mob Phalène du val
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Aeun|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Aeun|r
     .xp >10,1
     #requires Word from Azure Watch
     .goto 97,64.5,54.04
@@ -11031,7 +11031,7 @@ step
     .accept 9314 >>Acceptez la quête Une demande du Guet d'azur
     .target Aeun
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Diktynna|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Diktynna|r
     .xp >10,1
     #xprate 1-1.10
     .goto 97,61.11,54.07
@@ -11039,14 +11039,14 @@ step
     .accept 9452 >>Acceptez la quête Le lutjan rouge, c'est bon !
     .target Diktynna
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Actéon|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Actéon|r
     .xp >10,1
     .goto 97,49.78,51.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Actéon|r.
     .accept 9454 >>Acceptez la quête La grande chasse aux frôle-lune
     .target Actéon
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Lehna|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Lehna|r
     .xp >10,1
     .goto 97,49.3,52.09
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Lehna|r.
@@ -11054,7 +11054,7 @@ step
     .skipgossipid 41206
     .target Lehna
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Valn|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Valn|r
     .xp >10,1
     .goto 97,48.68,52.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Valn|r.
@@ -11064,7 +11064,7 @@ step
     .skipgossipid 38919
     .target Valn
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Valn|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Valn|r
     .xp >10,1
     .goto 97,48.68,52.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Valn|r.
@@ -11081,7 +11081,7 @@ step
     .accept 9463 >>Acceptez la quête Usage médical
     .target Anachorète Fateema
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Otonambusi|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Otonambusi|r
     .xp >10,1
     #completewith next
     .goto 97,48.36,52.23,10,0
@@ -11091,7 +11091,7 @@ step
     .buy 4496,4
     .target Otonambusi
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Anachorète Fateema|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Anachorète Fateema|r
     .xp >10,1
     #requires Medicinal Purpose
     .goto 97,48.39,51.78
@@ -11099,7 +11099,7 @@ step
     .accept 9463 >>Acceptez la quête Usage médical
     .target Anachorète Fateema
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Technicien Dyvuun|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Technicien Dyvuun|r
     .isQuestComplete 9603 --Beds, Bandages, and Beyond
     .goto 97,48.72,50.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Technicien Dyvuun|r.
@@ -11117,7 +11117,7 @@ step
     .disablecheckbox
     .target Hôtesse Chellan
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     .isQuestComplete 9603 --Beds, Bandages, and Beyond
     #completewith Word from Azure Watch2
     .goto 97,48.65,49.69,5 >>Entrez dans la maison
@@ -11132,7 +11132,7 @@ step
     .disablecheckbox
     .target Hôtesse Chellan
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Hôtesse Chellan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Hôtesse Chellan|r
     .isQuestComplete 9603 --Beds, Bandages, and Beyond
     #requires Word from Azure Watch2
     #completewith Beds, Bandages, and Beyond
@@ -11142,7 +11142,7 @@ step
     .skipgossipid 29227
     .target Hôtesse Chellan
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Hôtesse Chellan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Hôtesse Chellan|r
     .isQuestComplete 9603 --Beds, Bandages, and Beyond
     #requires Beds, Bandages, and Beyond
     .goto 97,48.42,49.27
@@ -11161,12 +11161,12 @@ step
     .disablecheckbox
     .target Zaldaan
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     .isQuestComplete 9603 --Beds, Bandages, and Beyond
     #completewith Wings of a Hippogryph
     .goto 97,49.62,49.03,35 >>Quittez la maison
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Zaldaan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Zaldaan|r
     #requires Wings of a Hippogryph
     .isQuestComplete 9603 --Beds, Bandages, and Beyond
     .goto 97,49.62,49.03
@@ -11174,7 +11174,7 @@ step
     .turnin 9603 >>Rendez la quête Des lits, des bandages, etc.
     .target Zaldaan
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Zaldaan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Zaldaan|r
     .xp >10,1
     #requires Wings of a Hippogryph
     .goto 97,49.72,49.1
@@ -11194,7 +11194,7 @@ step
     .mob Cerf frôle-lune
     .mob Chevreuil frôle-lune
 step
-    #arrowtext Tuez |cRXP_ENEMY_Traquenuit chétif infecté|r
+    #arrowtext Tuez\n|cRXP_ENEMY_Infecté Traqueur nocturne Runt|r
     .xp >10,1
     #loop
     .goto 97,51.48,44.08,40,0
@@ -11321,7 +11321,7 @@ step
     .mob Muloc en colère
     .use 23654
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Diktynna|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Diktynna|r
     .goto 97,61.11,54.07
     #xprate 1-1.10
     .isQuestComplete 9452 --Red Snapper - Very Tasty!
@@ -11329,7 +11329,7 @@ step
     .turnin 9452 >>Rendez la quête Le lutjan rouge, c'est bon !
     .target Diktynna
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Diktynna|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Diktynna|r
     #xprate 1-1.10
     .xp >10,1
     .goto 97,61.06,54.23
@@ -11354,7 +11354,7 @@ step
     .mob Cerf frôle-lune
     .mob Chevreuil frôle-lune
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE]|r
     .isOnQuest 9454 --The Great Moongraze Hunt
     #xprate 1-1.10
     .xp >10,1
@@ -11420,7 +11420,7 @@ step
     #completewith The Great Moongraze Hunt
     .goto 97,49.78,51.94,60 >>Si vous |cRXP_WARN_ne pouvez pas|r prendre votre monture, tuez les |cRXP_ENEMY_monstres|r en traversant (|cRXP_WARN_si possible (dépend de la classe)|r.
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Actéon|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Actéon|r
     #xprate 1-1.10
     .isQuestComplete 9454 --The Great Moongraze Hunt
     #requires The Great Moongraze Hunt
@@ -11429,7 +11429,7 @@ step
     .turnin 9454 >>Rendez la quête La grande chasse aux frôle-lune
     .target Actéon
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Actéon|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Actéon|r
     #xprate 1-1.10
     .isQuestComplete 9453 --Find Acteon!
     .goto 97,49.78,51.94
@@ -11437,7 +11437,7 @@ step
     .turnin 9453 >>Rendez la quête Trouvez Actéon !
     .target Actéon
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Actéon|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Actéon|r
     .xp >10,1
     #xprate >1.10
     .goto 97,49.78,51.94
@@ -11445,14 +11445,14 @@ step
     .accept 10324 >>Acceptez la quête La grande chasse aux frôle-lune
     .target Actéon
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Anachorète Fateema|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Anachorète Fateema|r
     .isQuestComplete 9463 --Medicinal Purpose
     .goto 97,48.39,51.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Anachorète Fateema|r.
     .turnin 9463 >>Rendez la quête Usage médical
     .target Anachorète Fateema
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Daedal|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Daedal|r
     #xprate <1.30
     .xp >10,1
     .goto 97,48.3,51.59
@@ -11461,14 +11461,14 @@ step
     .accept 9473 >>Acceptez la quête Une tentative alternative
     .target Daedal
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exarque Menelaous|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exarque Menelaous|r
     .isQuestComplete 9616 --Bandits!
     .goto 97,47.24,50.63
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Exarque Menelaous|r
     .turnin 9616 >>Rendez la quête Bandits !
     .target Exarque Menelaous
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exarque Menelaous|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exarque Menelaous|r
     .isQuestComplete 9455 --Strange Findings
     .goto 97,47.24,50.63
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Exarque Menelaous|r.
@@ -11497,7 +11497,7 @@ step
 -- =========================
 
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Daedal|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Daedal|r
     .xp >10,1
     .goto 97,48.45,51.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Daedal|r.
@@ -11528,7 +11528,7 @@ step
     .vendor >>Vendez des objets pour libérer de la place dans vos sacs.
     .target Ziz
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_« Cuistot » McFadesauce|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_« Cuistot » McFadesauce|r
     #requires Cookie's Jumbo Gumbo
     .xp >10,1
     .goto 97,46.66,70.37
@@ -11536,7 +11536,7 @@ step
     .accept 9512 >>Acceptez la quête Jumbo gumbo du cuistot
     .target « Cuistot » McFadesauce
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_« Cuistot » McFadesauce|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_« Cuistot » McFadesauce|r
     .xp >10,1
     .goto 97,46.66,70.37
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_"Cuistot" McFadesauce|r
@@ -11544,7 +11544,7 @@ step
     .skipgossipid 30302
     .target « Cuistot » McFadesauce
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Amiral Odesyus|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Amiral Odesyus|r
     .isQuestComplete 9505 --The Prophecy of Velen
     .goto 97,46.94,70.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Admiral Odesyus|r
@@ -11559,7 +11559,7 @@ step
     .complete 9512,1 --6/6 Skittering Crawler Meat
     .mob Clampant grouillant
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_« Cuistot » McFadesauce|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_« Cuistot » McFadesauce|r
     .xp <9.8,1
     .goto 97,46.69,70.53
     .isNotOnQuest 9506 --A Small Start
@@ -11568,7 +11568,7 @@ step
     .turnin 9512 >>Rendez la quête Jumbo gumbo du cuistot
     .target « Cuistot » McFadesauce
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Amiral Odesyus|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Amiral Odesyus|r
     .xp >10,1
     .goto 97,47.03,70.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Admiral Odesyus|r
@@ -11592,20 +11592,20 @@ step
     .goto 97,59.94,70.42,40,0
     .goto 97,61.66,68.32,40 >>Suivez la flèche
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Compas de marine|r
+    #arrowtext Clic\n|cRXP_PICK_Compas de marine|r
     .xp >10,1
     #requires Skittering Crawler Meat2
     .goto 97,59.57,67.65
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Compas de marine|r|cRXP_WARN_dans le petit camp|r.
     .complete 9506,1 --1/1 Nautical Compass
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Carte nautique|r
+    #arrowtext Clic\n|cRXP_PICK_Carte nautique|r
     .xp >10,1
     .goto 97,58.60,66.36
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Carte nautique|r|cRXP_WARN_dans le petit camp|r.
     .complete 9506,2 --1/1 Nautical Map
 step
-    #arrowtext Tuez |cRXP_ENEMY_Skittering Crawlers|r
+    #arrowtext Mort\n|cRXP_ENEMY_Skittering Crawlers|r
     .xp >10,1
     #loop
     .goto 97,55.49,69.25,40,0
@@ -11618,20 +11618,20 @@ step
     .complete 9512,1 --6/6 Skittering Crawler Meat
     .mob Clampant grouillant
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Amiral Odesyus|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Amiral Odesyus|r
     .isQuestComplete 9506 --A Small Start
     .goto 97,47.03,70.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Admiral Odesyus|r
     .turnin 9506 >>Rendez la quête Il faut bien commencer quelque part
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_« Cuistot » McFadesauce|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_« Cuistot » McFadesauce|r
     .isQuestComplete 9512 --Cookie's Jumbo Gumbo
     .goto 97,46.69,70.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_"Cuistot" McFadesauce|r
     .turnin 9512 >>Rendez la quête Jumbo gumbo du cuistot
     .target +« Cuistot » McFadesauce
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Amiral Odesyus|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Amiral Odesyus|r
     .xp >10,1
     .goto 97,47.03,70.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Admiral Odesyus|r
@@ -11662,14 +11662,14 @@ step
     .complete 9530,2 --5/5 Pile of Leaves
     .complete 9530,1 --1/1 Hollowed Out Tree
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Amiral Odesyus|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Amiral Odesyus|r
     .isQuestComplete 9530 --I've Got a Plant
     .goto 97,47.04,70.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Amiral Odesyus|r
     .turnin 9530 >>Rendez la quête Un plan bourgeonne
     .target Amiral Odesyus
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Amiral Odesyus|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Amiral Odesyus|r
     .xp >10,1
     .goto 97,47.04,70.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Amiral Odesyus|r
@@ -11842,7 +11842,7 @@ step
     .deathskip >>Ressuscitez au cimetière.
     .target Gardien des âmes
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Amiral Odesyus|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Amiral Odesyus|r
     .isQuestComplete 9527 --All That Remains
     #requires Turn in Tree's Company2
     .goto 97,47.04,70.21
@@ -11863,11 +11863,11 @@ step
 step
     #label HousingDraenei
     .zoneskip 97,1
-    .zone 2352 >>Téléportation vers un quartier avec le chercheur de maison, pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Stormwind Portail|r.
+    .zone 2352 >>Téléportation vers un quartier avec le chercheur de propriétés, pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Portail de Entités de BC|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>CLIQUEZ ICI POUR LA VIDÉO
     .macro House Teleport, 975747 >>/run C_Housing.StartTutorial()
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 2352,57.43,26.65
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r
     .zoneskip 2352,1
@@ -11902,7 +11902,7 @@ step
     .disablecheckbox
     .target Nurguni
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Zaldaan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Zaldaan|r
     #completewith Above130 x1
     .zoneskip 103
     #xprate >1.30
@@ -11928,7 +11928,7 @@ step
     #hidewindow
     .goto 103,56.78,49.6,60 >>Suivez la flèche
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Nurguni|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Nurguni|r
     #xprate >1.30
     #requires Above130 x2
     .goto 103,56.78,49.6
@@ -11952,7 +11952,7 @@ step
     #hidewindow
     .goto 103,54.35,36.64,60 >>Suivez la flèche
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Stephanos|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Stephanos|r
     #requires Above130 x3
     #xprate >1.30
     .goto 103,54.35,36.64
@@ -11975,7 +11975,7 @@ step
     .cooldown item,6948,>0,1
     .use 6948
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Hôtesse Chellan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Hôtesse Chellan|r
     #xprate >1.30
     #requires Above130 x4
     .goto 97,48.42,49.27
@@ -12001,13 +12001,13 @@ step
     .accept 10324 >>Acceptez la quête La grande chasse aux frôle-lune
     .target Actéon
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #xprate >1.30
     .xp >10,1
     #completewith Above130Backup x1
     .goto 97,49.72,51.8,70 >>Quittez la maison
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Actéon|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Actéon|r
     .xp >10,1
     #xprate >1.30
     #requires Above130Backup x1
@@ -12016,7 +12016,7 @@ step
     .accept 10324 >>Acceptez la quête La grande chasse aux frôle-lune
     .target Actéon
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Daedal|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Daedal|r
     #xprate >1.30
     .xp >10,1
     .goto 97,48.43,51.33
@@ -12024,7 +12024,7 @@ step
     .accept 9473 >>Acceptez la quête Une tentative alternative
     .target Daedal
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exarque Menelaous|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exarque Menelaous|r
     #xprate >1.30
     .xp >10,1
     .goto 97,47.22,50.54
@@ -12130,7 +12130,7 @@ step
     .goto 97,47.17,50.46,60 >>Faites le tour de la montagne jusqu'au donneur de quête.
     *Si vous |cRXP_WARN_ne pouvez pas|r prendre votre monture, tuez les |cRXP_ENEMY_monstres|r en traversant (|cRXP_WARN_si possible (dépend de la classe)|r.
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exarque Menelaous|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exarque Menelaous|r
     #requires Above130Backup x5
     #xprate >1.30
     .isQuestComplete 9456 --Nightstalker Clean Up, Isle 2
@@ -12139,7 +12139,7 @@ step
     .turnin 9456 >>Rendez la quête Nettoyage des traquenuits, île n°2
     .target Exarque Menelaous
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Daedal|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Daedal|r
     #xprate >1.30
     .isQuestComplete 9473 --An Alternative Alternative
     .goto 97,48.43,51.4
@@ -12148,7 +12148,7 @@ step
     -- .timer 36,RP
     .target Daedal
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Actéon|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Actéon|r
     #xprate >1.30
     .isQuestComplete 10324 --The Great Moongraze Hunt
     .goto 97,49.67,51.9
@@ -12172,7 +12172,7 @@ RXPGuides.RegisterGuide([[
 -- =====================================
 
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exarque Menelaous|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exarque Menelaous|r
     #xprate <1.30
     .xp >10,1
     .goto 97,47.12,50.61
@@ -12309,7 +12309,7 @@ step
     .turnin 9456 >>Rendez la quête Nettoyage des traquenuits, île n°2
     .target Exarque Menelaous
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #xprate 1.25-1.30
     .isQuestComplete 9456 --Nightstalker Clean Up, Isle 2
     #requires Between2530 x1
@@ -12318,7 +12318,7 @@ step
     .goto 97,47.85,50.66,20,0
     .goto 97,47.14,50.61,40 >>Quittez la maison
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exarque Menelaous|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exarque Menelaous|r
     #requires Between2530 x2
     #xprate 1.25-1.30
     .goto 97,47.14,50.61
@@ -12327,7 +12327,7 @@ step
     .turnin 9456 >>Rendez la quête Nettoyage des traquenuits, île n°2
     .target Exarque Menelaous
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Daedal|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Daedal|r
     #xprate 1.25-1.30
     .goto 97,48.43,51.4
     .isQuestComplete 9473 --An Alternative Alternative
@@ -12336,7 +12336,7 @@ step
     .timer 36,RP
     .target Daedal
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Actéon|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Actéon|r
     #xprate 1.25-1.30
     .isQuestComplete 10324 --The Great Moongraze Hunt
     .goto 97,49.80,51.93
@@ -12361,7 +12361,7 @@ step
     .disablecheckbox
     .target Nurguni
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Zaldaan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Zaldaan|r
     #completewith Between2530Backup x1
     #xprate 1.25-1.30
     .goto 97,49.71,49.1
@@ -12370,7 +12370,7 @@ step
     .fly The Exodar >>Volez vers l'Exodar
     .target Zaldaan
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Nurguni|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Nurguni|r
     #xprate 1.25-1.30
     #requires Between2530Backup x1
     .goto 103,54.8,44.03,20,0
@@ -12397,7 +12397,7 @@ step
     #hidewindow
     .goto 103,54.51,36.93,60 >>Suivez la flèche
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Stephanos|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Stephanos|r
     #requires Between2530Backup x2
     #xprate 1.25-1.30
     .goto 103,54.51,36.93
@@ -12415,7 +12415,7 @@ step
     .turnin 9606 >>Rendez la quête Retourner voir l'hôtesse Chellan
     .target Hôtesse Chellan
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Stephanos|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Stephanos|r
     #xprate 1.25-1.30
     #completewith Between2530Backup x3
     .xp >10,1
@@ -12434,13 +12434,13 @@ step
     .turnin 9606 >>Rendez la quête Retourner voir l'hôtesse Chellan
     .target Hôtesse Chellan
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #requires Between2530Backup x3
     #xprate 1.25-1.30
     #completewith Between2530Backup x4
     .goto 97,48.42,49.27,15 >>Entrez dans la maison
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Hôtesse Chellan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Hôtesse Chellan|r
     #xprate 1.25-1.30
     #requires Between2530Backup x4
     .goto 97,48.42,49.27
@@ -12492,7 +12492,7 @@ step
     .disablecheckbox
     .target Nurguni
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Zaldaan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Zaldaan|r
     #requires Under125 x1
     #completewith Under125 x2
     #xprate <1.25
@@ -12519,7 +12519,7 @@ step
     #hidewindow
     .goto 103,56.78,49.6,60 >>Suivez la flèche
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Nurguni|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Nurguni|r
     #requires Under125 x3
     #xprate <1.25
     .goto 103,56.78,49.6
@@ -12528,7 +12528,7 @@ step
     .accept 9605 >>Acceptez la quête Le maître des hippogriffes Stephanos
     .target Nurguni
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Stephanos|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Stephanos|r
     #xprate <1.25
     .goto 103,54.51,36.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Stephanos|r
@@ -12553,7 +12553,7 @@ step
     .cooldown item,6948,>0,1
     .use 6948
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Hôtesse Chellan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Hôtesse Chellan|r
     #xprate <1.25
     #requires Under125 x4
     .isQuestComplete 9606 --Return to Caregiver Chellan
@@ -12573,14 +12573,14 @@ step
     .turnin 9456 >>Rendez la quête Nettoyage des traquenuits, île n°2
     .target Exarque Menelaous
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #xprate <1.25
     .xp >10,1
     .isQuestComplete 9456 --Nightstalker Clean Up, Isle 2
     #completewith Under125 x5
     .goto 97,47.24,50.63,45 >>Quittez la maison
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exarque Menelaous|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exarque Menelaous|r
     #xprate <1.25
     #requires Under125 x5
     .isQuestComplete 9456 --Nightstalker Clean Up, Isle 2
@@ -12589,7 +12589,7 @@ step
     .turnin 9456 >>Rendez la quête Nettoyage des traquenuits, île n°2
     .target Exarque Menelaous
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Daedal|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Daedal|r
     #xprate <1.25
     .isQuestComplete 9473 --An Alternative Alternative
     .goto 97,48.45,51.33
@@ -12597,7 +12597,7 @@ step
     .turnin 9473 >>Rendez la quête Une tentative alternative
     .target Daedal
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Actéon|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Actéon|r
     #xprate <1.25
     .isQuestComplete 10324 --The Great Moongraze Hunt
     .goto 97,49.66,51.9
@@ -13230,7 +13230,7 @@ step
     .goto 427,51.8,83.96,25,0
     .complete 218,1 --Grik'nir the Cold (1)
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     .xp >10,1
     #completewith Grik'nir the Cold
     .goto 428,52.39,13.39,120 >>Entrez dans la Grotte
@@ -13313,7 +13313,7 @@ step
     .disablecheckbox
     .target Grelin Blanchebarbe
 step
-    #arrowtext |cFFFCDC00Quitter la grotte|r
+    #arrowtext |cFFFCDC00Sortez de la grotte|r
     .xp >10,1
     #completewith Ice and Fire
     .goto 427,42.72,62.23,155 >>Quittez la grotte
@@ -13686,7 +13686,7 @@ step << Gnome Rogue
     #completewith The Future of Gnomeregan
     .goto 469,38.025,33.570,20 >>Suivez la flèche
 step << Gnome Rogue
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Kelsey Etinçacier|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Kelsey Etinçacier|r
     .xp >10,1
     #requires The Future of Gnomeregan
     .goto 469,38.18,33.94
@@ -14128,7 +14128,7 @@ step
     >>Tuez le |cRXP_ENEMY_Chef Bruggor|r.
     .complete 26318,2 --Boss Bruggor (1)
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     .xp >10,1
     #completewith Boss Bruggor
     .goto 469,33.8,66.29,15 >>Entrez la caverne du repaire des Crins-de-Givre
@@ -14150,7 +14150,7 @@ step
     .complete 26318,2 --Boss Bruggor (1)
     .mob Chef Bruggor
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #requires Boss Bruggor
     #completewith Detonate trogg tunnel
@@ -14575,7 +14575,7 @@ step
     .disablecheckbox
     .target Gremlock Pilsnor
 step
-    #arrowtext Entrez dans l'Auberge
+    #arrowtext Allez à l'auberge
     .xp >10,1
     #completewith Honor Students
     .goto 27,54.73,50.7,10 >>Entrez dans l'auberge
@@ -14804,7 +14804,7 @@ step << Dwarf
     .turnin 315 >>Rendez la quête La bière brune parfaite
 	.target Rejold Brasselorge
 step << Dwarf
-    #arrowtext Quittez l'auberge
+    #arrowtext Sortez de l'auberge
     .xp >10,1
     #completewith The Perfect Stout
     .goto 27,54.06,50.49,5 >>Sortez de l'auberge
@@ -14839,7 +14839,7 @@ step << Gnome
     .turnin 315 >>Rendez la quête La bière brune parfaite
 	.target Rejold Brasselorge
 step << Gnome
-    #arrowtext Quittez l'auberge
+    #arrowtext Sortez de l'auberge
     .xp >10,1
     #requires Bound for KharanosGnome
     #completewith The Perfect Stout2
@@ -14925,7 +14925,7 @@ step
     .complete 313,1 --Convey orders to Mountaineer Dunstan (1)
     .target Montagnard Dunstan
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     .xp >10,1
     #completewith Wendigo Cave
     .goto 29,51.81,48.44,185 >>Entrez dans la Grotte
@@ -15536,7 +15536,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur les |cRXP_PICK_Artéfacts|r.
     .complete 25937,1 --8/8 Frozen Artifact
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[COFFRE RARE]|r
     .xp >10,1
     #completewith Skullthumper
     .goto 27,74.24,58.34,30 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r; passez à autre chose s'il n'est pas présent.
@@ -15678,11 +15678,11 @@ step
     .target +Khurgorn Plume-rousse
 step
     .zoneskip 27,1
-    .zone 2352 >>Téléportation vers un quartier avec le chercheur de maison, pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Stormwind Portail|r.
+    .zone 2352 >>Téléportation vers un quartier avec le chercheur de propriétés, pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Portail de Entités de BC|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>CLIQUEZ ICI POUR LA VIDÉO
     .macro House Teleport, 975747 >>/run C_Housing.StartTutorial()
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 2352,57.43,26.65
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r
     .zoneskip 2352,1
@@ -15778,7 +15778,7 @@ step
     .accept 31139 >>Acceptez la quête Repoussez-les ! << Human Death Knight/KulTiran Death Knight/Human Monk/KulTiran Monk/KulTiran Druid/KulTiran Shaman
     .target Maréchal McBride
 step
-    #arrowtext Tuez |cRXP_ENEMY_Loups|r
+    #arrowtext Tuez\n|cRXP_ENEMY_Loups|r
     .xp >10,1
     #loop
     .goto 425,30.38,45.91,25,0
@@ -15948,7 +15948,7 @@ step
     .complete 63447,1 << Human Death Knight/Human Monk/KulTiran Death Knight/KulTiran Monk/KulTiran Druid/KulTiran Shaman --Revive Injured Soldiers (4)
     .target Soldat d'infanterie de Hurlevent blessé
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE]|r
     .xp >10,1
     #label Gug Fatcandle
     #completewith Gug Fatcandle2
@@ -16316,7 +16316,7 @@ step
     .mob Araignée forestière
     .mob Jeune loup
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Maréchal Dughan|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Maréchal Dughan|r
     .xp >10,1
     #requires Marshal Dughan
     .goto 37,42.12,65.93
@@ -16327,7 +16327,7 @@ step
     .isOnQuest 54 --Report to Goldshire
 	.target Maréchal Dughan
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Maréchal Dughan|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Maréchal Dughan|r
     .xp >10,1
     .isQuestAvailable 54 --Report to Goldshire
     .goto 37,42.12,65.93
@@ -16341,14 +16341,14 @@ step
     .use 57389 --Innkeeper's Longstockings
     .use 57391 --Pikeman Trousers
 step << Human/KulTiran
-    #arrowtext Parlez à |cRXP_FRIENDLY_Argus le forgeron|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Argus le forgeron|r
     .xp >10,1
     .goto 37,41.82,65.63
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Argus le forgeron|r.
     .accept 26393 >>Acceptez la quête Un message rapide
 	.target Argus le forgeron
 step << Human/KulTiran
-    #arrowtext Parlez à |cRXP_FRIENDLY_Bartlett le Brave|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Bartlett le Brave|r
     .xp >10,1
     .goto 37,41.81,64.8
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bartlett le Brave|r.
@@ -16371,7 +16371,7 @@ step
     .accept 60 >>Acceptez la quête Les bougies de Kobolds
 	.target William Pilon
 step
-    #arrowtext Entrez dans l'Auberge
+    #arrowtext Allez à l'auberge
     .xp >10,1
     #completewith Kobold Candles
     .goto 37,43.2,65.76,5,0
@@ -16386,14 +16386,14 @@ step
     .accept 60 >>Acceptez la quête Les bougies de Kobolds
 	.target William Pilon
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Aubergiste Farley|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Aubergiste Farley|r
     .xp >10,1
     .goto 37,43.63,65.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Aubergiste Farley |r.
     .turnin 37112 >>Rendez la quête Repos et détente
     .isOnQuest 37112 --Rest and Relaxation
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Aubergiste Farley|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Aubergiste Farley|r
     .xp >10,1
     .goto 37,43.63,65.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Aubergiste Farley |r.
@@ -16460,7 +16460,7 @@ step
     #hidewindow
     .goto 37,44.37,65.99,20 >>Suivez la flèche
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Tomas|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Tomas|r
     .xp >10,1
     #requires Cooking
     .goto 37,44.37,65.99
@@ -16485,7 +16485,7 @@ step
     #completewith Remy "Two Times"
     .goto 37,42.24,67.1,35 >>Quittez l'auberge
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Remy « Deux fois »|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Rémi « Deux fois »|r
     .xp >10,1
     #requires Remy "Two Times"
     .goto 37,42.24,67.1
@@ -16553,7 +16553,7 @@ step
     .mob Sanglier brocheroc
     .mob Tunnelier kobold
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Julia Stevens|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Julia Stevens|r
     .xp >10,1
     #requires Julia Stevens
     .goto 37,41.66,83.68
@@ -16572,7 +16572,7 @@ step
 	.target Julia Stevens
     .isOnQuest 31693 --Julia Stevens
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Julia Stevens|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Julia Stevens|r
     .xp >10,1
     #completewith Julia Stevens2
     .goto 37,41.66,83.68
@@ -16587,7 +16587,7 @@ step
 	.target Julia Stevens
     .isOnQuest 31693 --Julia Stevens
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Julia Stevens|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Julia Stevens|r
     .xp >10,1
     .goto 37,41.66,83.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Julia Stevens|r.
@@ -16605,7 +16605,7 @@ step
 	.mob Tunnelier kobold
 	.mob Mineur kobold
 step
-    #arrowtext Entrez dans la Mine
+    #arrowtext Entrez la mine
     .xp >10,1
     #label IntheMine
     #completewith Large Candle
@@ -16630,7 +16630,7 @@ step
     #title |cFFFCDC00Suivez la flèche|r
     .complete 62,1 --Scout through the Fargodeep Mine
 step
-    #arrowtext Tuez |cRXP_ENEMY_Kobolds|r
+    #arrowtext Tuez les\n|cRXP_ENEMY_Kobolds|r
     .xp >10,1
     .goto 38,53.11,39.87,20,0
     .goto 39,63.2,24.25,20,0
@@ -16662,7 +16662,7 @@ step
     #label Princess Must Die!2
     .accept 88 >>Acceptez la quête Princesse doit mourir !
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER & RARE CHEST]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE & COFFRE RARE]|r
     .xp >10,1
     #requires Princess Must Die!
     #completewith Princess Must Die!2
@@ -16671,7 +16671,7 @@ step
     *|cRXP_WARN_(1.5x d'expérience de quête)|r.
 	.unitscan Narg le Sous-chef
 step
-    #arrowtext Tuez |cRXP_ENEMY_Kobolds|r
+    #arrowtext Tuez les\n|cRXP_ENEMY_Kobolds|r
     .xp >10,1
     #requires Princess Must Die!2
     #loop
@@ -16690,7 +16690,7 @@ step
 	.mob Tunnelier kobold
 	.mob Mineur kobold
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Maman Champierreux|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Maman Champierreux|r
     .xp >10,1
     .goto 37,34.66,84.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Maman Champierreux|r.
@@ -16705,13 +16705,13 @@ step
     .complete 88,1 --1/1 Brass Collar
 	.mob Princesse
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[COFFRE RARE]|r
     .xp >10,1
     #completewith Princess
     .goto 37,33.64,87.76,15 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r à l'intérieur de la maison, passez à autre chose s'il n'est pas présent.
     *|cRXP_WARN_(1x XP de quête)|r.
 step
-    #arrowtext Tuez |cRXP_ENEMY_Princesse|r
+    #arrowtext Tuez\n|cRXP_ENEMY_Princesse|r
     .xp >10,1
     #requires Princess
     .goto 37,32.57,85.16
@@ -16720,7 +16720,7 @@ step
     .complete 88,1 --1/1 Brass Collar
 	.mob Princesse
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Maman Champierreux|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Maman Champierreux|r
     .xp >10,1
     .goto 37,34.53,84.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Maman Champierreux|r.
@@ -16750,7 +16750,7 @@ step
     .use 131197 --Rusty Chain Galoshes
     .use 1182 --Brass Studded Bracers
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Adjoint Rainer|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Adjoint Rainer|r
     .xp >10,1
     .goto 37,24.33,74.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Adjoint Rainer|r.
@@ -16775,7 +16775,7 @@ step
     >>Tuez |cRXP_ENEMY_Lardeur|r.
     .complete 176,1 --1/1 Dealt with "The Hogger Situation"
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER & RARE CHEST]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE & COFFRE RARE]|r
     .xp >10,1
     #completewith The Hogger Situation
     .goto 37,24.88,95.14,40 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r et tuez |cRXP_ENEMY_Gruff Mord-Vite|r; passez à autre chose s'il n'est pas présent.
@@ -16792,7 +16792,7 @@ step
     .mob Lardeur
     .mob Serviteur de Lardeur
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Titre de propriété de la marche de l'Ouest|r
+    #arrowtext Cliquez\n|cRXP_PICK_Marche de l'Ouest Titre de propriété de la marche de l'Ouest|r
     .xp >10,1
     .goto 37,24.78,95.26
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Titre de propriété de la marche de l'Ouest|r.
@@ -16829,7 +16829,7 @@ step
     .mob Estafette rivepatte
     .mob Longroin
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Adjoint Rainer|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Adjoint Rainer|r
     .xp >10,1
     #requires Riverpaw Gnoll Bounty
     .goto 37,24.27,74.66
@@ -16837,7 +16837,7 @@ step
     .turnin 11 >>Rendez la quête Une prime pour les Gnolls rivepatte
 	.target Adjoint Rainer
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Le vieux MacDonald|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Le vieux MacDonald|r
     .xp >10,1
     .goto 52,60.86,18.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Vieux MacDonald|r.
@@ -16858,7 +16858,7 @@ step
     .complete 31780,1 --Defeat Old MacDonald
     .isOnQuest 31780 --Old MacDonald
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Le vieux MacDonald|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Le vieux MacDonald|r
     .xp >10,1
     #completewith Defeat Old MacDonald
     .goto 52,60.86,18.32
@@ -16875,7 +16875,7 @@ step
     .skipgossipid 65648
     .isOnQuest 31780 --Old MacDonald
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Le vieux MacDonald|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Le vieux MacDonald|r
     .xp >10,1
     .goto 52,60.86,18.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Vieux MacDonald|r.
@@ -16883,7 +16883,7 @@ step
 	.target Le vieux MacDonald
     .isQuestComplete 31780 --Old MacDonald
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Lieutenant Horatio Laine|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Lieutenant Horatio Laine|r
     .xp >10,1
     .goto 52,60.09,19.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Lieutenant Horatio Laine|r.
@@ -16913,7 +16913,7 @@ step
     .skipgossip 42386,1 --Homeless Stormwind Citizen
     .skipgossip 42391,1 --West Plains Drifter
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Lieutenant Horatio Laine|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Lieutenant Horatio Laine|r
     .xp >10,1
     .goto 52,60.05,19.28,5,0
     .goto 52,60.18,19.37
@@ -16931,7 +16931,7 @@ step
 	.mob Eclaireur rivepatte
 	.mob Gnoll rivepatte
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[COFFRE RARE]|r
     .xp >10,1
     #completewith Riverpaw Gnoll Clue
     .goto 52,56.32,13.54,20 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r dans les camps; passez à autre chose s'il n'est pas présent.
@@ -16953,7 +16953,7 @@ step
 	.mob Eclaireur rivepatte
 	.mob Gnoll rivepatte
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Lieutenant Horatio Laine|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Lieutenant Horatio Laine|r
     .xp >10,1
     .goto 52,59.97,19.09
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Lieutenant Horatio Laine|r.
@@ -16980,7 +16980,7 @@ step
     .turnin 60 >>Rendez la quête Les bougies de Kobolds
     .target William Pilon
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Aubergiste Farley|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Aubergiste Farley|r
     .xp >10,1
     #requires Lion's Pride Inn
     #completewith Lion's Pride Inn 2
@@ -16990,7 +16990,7 @@ step
     .skipgossipid 28606
     .target Aubergiste Farley
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_William Pilon|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_William Pilon|r
     .xp >10,1
     #requires Lion's Pride Inn 2
     .goto 37,43.45,65.74
@@ -17012,7 +17012,7 @@ step
     .disablecheckbox
 	.target +Maréchal Dughan
 step
-    #arrowtext Quittez l'auberge
+    #arrowtext Sortez de l'auberge
     #completewith Turn in The Fargodeep Mine
     .goto 37,42.15,67.25,30 >>Sortez de l'auberge
 step
@@ -17037,7 +17037,7 @@ step
     .use 57400 --Gold Dust Belt
     .use 57401 --Jasperlode Chestguard
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Maréchal Dughan|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Maréchal Dughan|r
     .isQuestComplete 176 --WANTED: "Hogger"
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Maréchal Dughan|r.
     .turnin 176 >>Rendez la quête ON RECHERCHE : « Lardeur »
@@ -17051,7 +17051,7 @@ step
     .goto 37,46.62,63.02,20,0
     .turnin 35 >>Rendez la quête Inquiétudes supplémentaires
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE]|r
     .xp >10,1
     #completewith Further Concerns1
     .goto 37,52.27,62.95,30 >>Tuez |cRXP_ENEMY_Pattefolle le Pleurnicheur|r; passez à autre chose s'il n'est pas présent.
@@ -17071,7 +17071,7 @@ step
     .goto 37,65.78,64.13,30 >>Tuez |cRXP_ENEMY_Tarantis|r; passez à autre chose s'il n'est pas présent.
     .mob Tarantis
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Garde Thomas|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Garde Thomas|r
     .xp >10,1
     #requires Further Concerns2
     .goto 37,73.98,72.18
@@ -17165,7 +17165,7 @@ step
     .goto 37,83.67,69.74
     .deathskip >>Ressuscitez au Gardien des âmes.
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sara Timberlain|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Sara Timberlain|r
     .xp >10,1
     #requires Fine Linen Goods 2
     .goto 37,81.382,66.112
@@ -17190,14 +17190,14 @@ step
     .accept 123 >>Acceptez la quête Le collecteur
     .use 1307
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Superviseur Raelen|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Superviseur Raelen|r
     .xp >10,1
     .goto 37,81.382,66.112
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Superviseur Raelen|r.
     .accept 5545 >>Acceptez la quête Un sac d'embrouilles
     .target Superviseur Raelen
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Maréchal Patterson|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Maréchal Patterson|r
     .isQuestComplete 26152,123 --WANTED: James Clark; The Collector
     .goto 37,81.860,66.040
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Maréchal Patterson|r.
@@ -17205,7 +17205,7 @@ step
     .turnin 123 >>Rendez la quête Le collecteur
     .target Maréchal Patterson
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Maréchal Patterson|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Maréchal Patterson|r
     .goto 37,81.860,66.040
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Maréchal Patterson|r.
     .accept 147>>Acceptez la quête Chasse à l'homme
@@ -17216,7 +17216,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Bois|r.
     .complete 5545,1 -- Bundle of Wood (8)
 step
-    #arrowtext Cliquez sur\n|cRXP_PICK_Cadavre|r
+    #arrowtext Cliquez |cRXP_PICK_Cadavre|r
     .xp >10,1
     .goto 37,72.653,60.323
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cadavre|r.
@@ -17298,7 +17298,7 @@ step
     .disablecheckbox
     .target Garde Thomas
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Rallic Finn|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Rallic Finn|r
     .xp >10,1
     #completewith Bounty on Murlocs
     .goto 37,83.29,66.09
@@ -17306,7 +17306,7 @@ step
     .vendor >>Réparez et vendez des objets pour libérer de la place dans vos sacs.
     .target Rallic Finn
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Garde Thomas|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Garde Thomas|r
     #requires Bounty on Murlocs
     .isQuestComplete 46,52,71 --Bounty on Murlocs; Protect the Frontier; Report to Thomas
     .goto 37,73.973,72.177
@@ -17316,7 +17316,7 @@ step
     .turnin 71 >>Rendez la quête Faire son rapport au garde Thomas
     .target Garde Thomas
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Garde Thomas|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Garde Thomas|r
     .xp >10,1
     .goto 37,73.973,72.177
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Garde Thomas|r.
@@ -17351,12 +17351,12 @@ step
     .complete 147,1 --The Collector's Ring (1)
     .mob Morgan le Collecteur
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[COFFRE RARE]|r
     .xp >10,1
     #completewith Morgan the Collector
     .goto 37,71.02,80.67,10 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r derrière la maison, passez à autre chose s'il n'est pas présent.
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[COFFRE RARE]|r
     .xp >10,1
     #requires Morgan the Collector
     #label Bandits1
@@ -17375,14 +17375,14 @@ step
     .complete 83,1 --Collect Linen Scrap (6)
     .mob Bandit
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE]|r
     .xp >10,1
     #completewith Snoot the Rooter
     .goto 37,69.32,79.31,30 >>Tuez |cRXP_ENEMY_Groin le Fouinard|r; passez à autre chose s'il n'est pas présent.
     *|cRXP_WARN_(0.75x d'expérience de quête)|r.
 	.unitscan Groin le Fouinard
 step
-    #arrowtext Tuez\n|cRXP_ENEMY_Bandits|r
+    #arrowtext Tuez |cRXP_ENEMY_Bandits|r
     .xp >10,1
     #requires Snoot the Rooter
     #loop
@@ -17400,7 +17400,7 @@ step
     #hidewindow
     .turnin 147 >>Rendez la quête Chasse à l'homme
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE]|r
     .xp >10,1
     #completewith Manhunt 1
     .goto 37,69.43,85.37,20,0
@@ -17428,14 +17428,14 @@ step
     .goto 37,83.67,69.74
     .deathskip >>Ressuscitez au Gardien des âmes.
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Maréchal Patterson|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Maréchal Patterson|r
     .isQuestComplete 147 --Manhunt
     .goto 37,81.860,66.040
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Maréchal Patterson|r.
     .turnin 147 >>Rendez la quête Chasse à l'homme
     .target Maréchal Patterson
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Superviseur Raelen|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Superviseur Raelen|r
     .isQuestComplete 5545 --A Bundle of Trouble
     #label Turn in A Bundle of Trouble
     .goto 37,81.39,66.12
@@ -17447,7 +17447,7 @@ step
     .use 131198 --Wrangling Grips
     .use 1360 --Stormwind Plate Gloves
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sara Timberlain|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Sara Timberlain|r
     .isQuestComplete 83,59 --Fine Linen Goods; Cloth and Leather Armor
     .goto 37,79.462,68.715
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sara Timberlain|r
@@ -17469,7 +17469,7 @@ step
     .use 131194 --Hand Welded Leggings
     .use 2237 --Patched Pants
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Tableau d'appel des héros|r
+    #arrowtext Cliquez |cRXP_PICK_Hero's Call Embarquement|r
     .goto 84,62.21,29.84
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Tableau de l’appel des héros|r
     .accept 40519 >>Acceptez la quête Legion : Le retour de la Légion
@@ -17562,7 +17562,7 @@ step
     *Dépouillez-les pour leur |T134186:0|t[|cRXP_LOOT_Gangremousses|r].
     .complete 28714,1 --6/6 Fel Moss
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Fel Moss
     .goto 460,36.55,79.72,60 >>Dirigez-vous vers l'objectif.
@@ -17613,7 +17613,7 @@ step
     .turnin 28715 >>Rendez la quête Les démons voleurs
     .target Melithar Forteramure
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Demonic Thieves
     .goto 460,45.96,73.38,60 >>Dirigez-vous vers l'objectif.
@@ -17650,7 +17650,7 @@ step
     .accept 28724 >>Acceptez la quête Antidote d'Iverron
     .target Dentaria Reflet-d'Argent
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Moon
     .goto 460,42.69,50.87,70 >>Suivez la flèche
@@ -17707,7 +17707,7 @@ step
     .disablecheckbox
     .target Tarindrella
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Woodland Protector
     .goto 460,40.68,42.49,20,0
@@ -17823,7 +17823,7 @@ step
     .complete 28729,1 --1/1 Filled Crystal Phial
     .use 5185
 step << !Hunter
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Filled Crystal Phial
     .goto 460,49.97,34.37,60 >>Dirigez-vous vers l'objectif.
@@ -17862,7 +17862,7 @@ step
     .disablecheckbox
     .target Dentaria Reflet-d'Argent
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Crown of Azeroth
     .goto 460,42.49,50.49,60 >>Dirigez-vous vers l'objectif.
@@ -17945,7 +17945,7 @@ step
     .accept 2159 >>Acceptez la quête Livraison pour Dolanaar
     .target Porthannius
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #requires Dolanaar Delivery
     #completewith Dolanaar Delivery2
@@ -18027,7 +18027,7 @@ step
     .accept 488 >>Acceptez la quête Les commandements de Zenn
 	.target Zenn Vilsabot
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Zenn's Bidding
     .goto 57,59.56,49.09,60 >>Dirigez-vous vers l'objectif.
@@ -18072,7 +18072,7 @@ step
     .accept 489 >>Acceptez la quête En quête de rédemption !
 	.target Syral Feuillelame
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Seek Redemption!
     .goto 57,59.1,49.97,10,0
@@ -18261,7 +18261,7 @@ step
     .turnin 489 >>Rendez la quête En quête de rédemption !
     .target Zenn Vilsabot
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Turn in Seek Redemption!
     .goto 57,59.51,49.25,60 >>Dirigez-vous vers l'objectif.
@@ -18286,7 +18286,7 @@ step
     .complete 929,1 --1/1 Filled Jade Phial
     .use 5619
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Filled Jade Phial
     .goto 57,62.03,50.54,60 >>Dirigez-vous vers l'objectif.
@@ -18312,7 +18312,7 @@ step
     .accept 476 >>Acceptez la quête La corruption des Pins-tordus
 	.target Gaerolas Talvethren
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[COFFRE RARE]|r
     .xp >10,1
     #requires Jade Phial
     #completewith in A Troubling Breeze
@@ -18343,7 +18343,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Commode|r.
     .complete 2438,1 --1/1 Emerald Dreamcatcher
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE]|r
     .xp >10,1
     #completewith Emerald Dreamcatcher
     .goto 57,65.36,49.97,40,0
@@ -18360,7 +18360,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Commode|r.
     .complete 2438,1 --1/1 Emerald Dreamcatcher
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     .xp >10,1
     #requires Emerald Dreamcatcher
     #completewith Emerald Dreamcatcher2
@@ -18426,7 +18426,7 @@ step
     .accept 930 >>Acceptez la quête Le fruit luminescent
     .target Strange Fruited Planter
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Head to the Objective
     .goto 57,57.6,62.74,60 >>Dirigez-vous vers l'objectif.
@@ -18546,7 +18546,7 @@ step
     #hidewindow
     .complete 13946,1 --12/12 Fel Rock grellkin killed with Ireroot Seeds
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .xp >10,1
     #completewith Fel Rock
     .goto 57,56.9,49.05,20,0
@@ -18569,7 +18569,7 @@ step
     .mob Fée maudite
     .mob Fée des ombres
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE]|r
     .xp >10,1
     #requires Fel Rock
     #completewith Fel Rock2
@@ -18615,7 +18615,7 @@ step
     .subzoneskip 258,1
     .use 46716
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[COFFRE RARE]|r
     .xp >10,1
     #requires Fel Rock3
     #label Ireroot Seeds
@@ -18743,7 +18743,7 @@ step
     .complete 2459,1 --7/7 Gnarlpine Mystic slain
 	.mob Mystique pin-tordu
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[COFFRE RARE]|r
     .xp >10,1
     #completewith Ferocitas the Dream Eater
     .goto 57,59.35,48.04,20,0
@@ -18949,7 +18949,7 @@ step
     .mob Augure pin-tordu
     .mob Défenseur pin-tordu
 step
-    #arrowtext |cFFFCDC00[RARE MONSTER & RARE CHEST]|r
+    #arrowtext |cFFFCDC00[MONSTRE RARE & COFFRE RARE]|r
     .xp >10,1
     #completewith Gnarlpines1
     .goto 57,47.25,44.69,30 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r et tuez |cRXP_ENEMY_Agal|r dans la Grotte; passez à autre chose s'il n'est pas présent.
@@ -19019,7 +19019,7 @@ step
     #completewith Rune of Nesting
     .goto 61,54.84,75.26,30 >>Suivez la flèche
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coffre|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Coffre|r
     .xp >10,1
     #requires Rune of Nesting
     .goto 61,54.84,75.26
@@ -19039,7 +19039,7 @@ step
     #completewith Black Feather Quill
     .goto 61,51.93,86.47,30 >>Suivez la flèche
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coffre|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Coffre|r
     .xp >10,1
     #requires Black Feather Quill
     .goto 61,51.93,86.47
@@ -19060,25 +19060,25 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r.
     .complete 483,1 --1/1 Raven Claw Talisman
 step
-    #arrowtext |cFFFCDC00[RARE CHEST]|r
+    #arrowtext |cFFFCDC00[COFFRE RARE]|r
     .xp >10,1
     #completewith Raven Claw Talisman
     .goto 61,64.42,19.65,10 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r au centre de la pièce; passez à autre chose s'il n'est pas présent.
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coffre|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Coffre|r
     .xp >10,1
     #requires Raven Claw Talisman
     .goto 61,64.42,19.65
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r.
     .complete 483,1 --1/1 Raven Claw Talisman
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coffre|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Coffre|r
     .xp >10,1
     .goto 61,50.84,37.45
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r.
     .complete 483,3 --1/1 Sapphire of Sky
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coffre|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Coffre|r
     .xp >10,1
     .goto 61,54.91,74.04
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Coffre|r.
@@ -19219,14 +19219,14 @@ step
     .target Athridas Mantelours
 step
     .zoneskip 57,1
-    .zone 2352 >>Téléportation vers un quartier avec le chercheur de maison, pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Stormwind Portail|r.
+    .zone 2352 >>Téléportation vers un quartier avec le chercheur de propriétés, pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Portail de Entités de BC|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>CLIQUEZ ICI POUR LA VIDÉO
     .macro House Teleport, 975747 >>/run C_Housing.StartTutorial()
     .use 54869 --Thornroot Vest
     .use 131211 --Thornroot Hauberk
     .use 54870 --Thornroot Cord
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 2352,57.43,26.65
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r
     .zoneskip 2352,1
@@ -20003,7 +20003,7 @@ step
     .complete 14218,1 --Bloodfang Stalker slain (80)
     .mob Traqueur croc-de-sang
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Tobias Mantebrume|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Tobias Mantebrume|r
     .goto 202,40.51,39.42
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tobias Mantebrume|r.
     .turnin 14218 >>Rendez la quête Par le sang et les cendres
@@ -20078,7 +20078,7 @@ step
     .disablecheckbox
     .target Krennan Aranas
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Among Humans Again
     .goto 179,37.42,63.24,10 >>Entrez dans la maison
 step
@@ -20119,11 +20119,11 @@ step
     .turnin 14320 >>Rendez la quête Il nous faut des ingrédients
     .mob Assassin réprouvé
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith Need of Ingredients
     .goto 179,32.77,66.39,148 >>Quittez la maison
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Caisse|r
+    #arrowtext Cliquez |cRXP_PICK_Caisse|r
     #requires Need of Ingredients
     .goto 179,32.77,66.39
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Caisse|r.
@@ -20148,7 +20148,7 @@ step
     .disablecheckbox
     .target Gwen Armstead
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Invasion
     .goto 179,37.41,63.35,15 >>Entrez dans la maison
 step
@@ -20252,7 +20252,7 @@ step
     .disablecheckbox
     .target Gwen Armstead
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #requires The Allens' Storm Cellar
     #completewith The Allens' Storm Cellar2
     .goto 179,37.41,63.35,5 >>Entrez dans la maison
@@ -20832,7 +20832,7 @@ step
     .disablecheckbox
     .target Grand-maman Wahl
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Grandma Wahl
     .goto 179,32.52,75.49,8 >>Entrez dans la maison
 step
@@ -20846,7 +20846,7 @@ step
     .use 55020 --Lorna's Gloves
     .use 55021 --Crowley's Belt
 step
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r
     .goto 179,33.96,77.38
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Livre|r
     .complete 14399,1 --Linen-Wrapped Book (1)
@@ -20859,7 +20859,7 @@ step
     .disablecheckbox
     .target Grand-maman Wahl
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith I Can't Wear This
     .goto 179,32.52,75.49,8 >>Entrez dans la maison
 step
@@ -20878,7 +20878,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Corde à linge|r
     .complete 14400,1 --Grandma's Good Clothes (1)
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith Good Clothes
     .goto 179,32.04,75.45,15 >>Quittez la maison
 step
@@ -20898,7 +20898,7 @@ step
     .disablecheckbox
     .target Grand-maman Wahl
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Good Clothes2
     .goto 179,32.52,75.49,8 >>Entrez dans la maison
 step
@@ -20943,7 +20943,7 @@ step
     .turnin 14401 >>Rendez la quête Le chat de grand-maman
     .target Grand-maman Wahl
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Grandma's Cat
     .goto 179,32.52,75.49,8 >>Entrez dans la maison
 step
@@ -21277,7 +21277,7 @@ step
     #completewith Koroth's Banner
     .goto 179,46.74,83.20,50 >>Montez la montagne
 step
-    #arrowtext Clic\n|cRXP_PICK_Bannière|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Bannière|r
     #requires Koroth's Banner
     #label Koroth's Banner2
     .goto 179,46.74,83.20
@@ -21318,7 +21318,7 @@ step
     .disablecheckbox
     .target Gwen Armstead
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Stormglen
     .goto 179,59.86,91.71,5 >>Entrez dans la maison
 step
@@ -21402,7 +21402,7 @@ step
     .target Lorna Crowley
     .target Gwen Armstead
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Pieces of the Past2
     .goto 179,60.26,91.85,10 >>Entrez dans la maison
 step
@@ -21450,7 +21450,7 @@ step
     .target Gwen Armstead
     .target Lorna Crowley
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Queen-Sized Troubles
     .goto 179,59.86,91.71,15 >>Entrez dans la maison
 step
@@ -21558,7 +21558,7 @@ step
     .accept 24627 >>Acceptez la quête À nos portes
     .target Seigneur Darius Crowley
 step
-    #arrowtext Entrez dans le repaire
+    #arrowtext Entrez dans le Repaire
     #completewith Tal'doren, the Wild Home
     .goto 179,68.72,73.24,23 >>Entrez dans le repaire
 step
@@ -21636,7 +21636,7 @@ step
     .complete 24646,1 --Mysterious Artifact (1)
     .use 50134
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #requires Mysterious Artifact
     #completewith Mysterious Artifact2
     .goto 179,57.51,75.59,15 >>Entrez dans la maison
@@ -21657,7 +21657,7 @@ step
     .disablecheckbox
     .target Seigneur Darius Crowley
 step
-    #arrowtext Sortez de la maison
+    #arrowtext Sortez de la Maison
     #completewith Take Back What's Ours
     .goto 179,68.72,73.24,340 >>Quittez la maison
 step
@@ -21722,7 +21722,7 @@ step
     .accept 24672 >>Acceptez la quête En constante progression
     .target Gwen Armstead
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith Return to Stormglen2
     .goto 179,59.86,91.71,15 >>Entrez dans la maison
     .cooldown item,6948,<0
@@ -22123,7 +22123,7 @@ step
     .disablecheckbox
     .target Lorna Crowley
 step
-    #arrowtext Entrez dans la maison
+    #arrowtext Entrez la Maison
     #completewith The Hunt For Sylvanas
     .goto 202,38.62,60.25,15 >>Entrez dans la maison
 step
@@ -22427,7 +22427,7 @@ step
     .turnin 14434 >>Rendez la quête Rut’theran
     .target Amiral Ventenuit
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Hurlevent|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Hurlevent|r
     .goto 57,55.03,93.72
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le|cRXP_PICK_Portail vers Hurlevent|r.
 step << Alliance
@@ -22475,7 +22475,7 @@ step
     .accept 53500 >>Acceptez la quête Terra incognita
     .target Ambassadeur Mauregarde
 step
-    #arrowtext Cliquez |cRXP_PICK_Taupe mécanique|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Taupe mécanique|r
     #completewith For the Alliance
     .goto 1186,59.27,26.52
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Taupe mécanique|r.
@@ -22581,7 +22581,7 @@ RXPGuides.RegisterGuide([[
 << Alliance LightforgedDraenei !DK
 
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Capitaine Fareeya|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Capitaine Fareeya|r
     .goto 940,49.2,43.8
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Capitaine Fareeya|r.
     .accept 49772 >>Acceptez la quête Pour l’Alliance
@@ -22596,7 +22596,7 @@ step
     .accept 50313 >>Acceptez la quête Terra incognita
     .target Ambassadeur Mauregarde
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Hurlevent|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Hurlevent|r
     #completewith For the Alliance
     .goto 941,43.180,24.938
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le|cRXP_PICK_Portail vers Hurlevent|r.
@@ -22703,7 +22703,7 @@ step
     .disablecheckbox
     .target Ambassadeur Mauregarde
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Hurlevent|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Hurlevent|r
     #completewith For the Alliance
     .goto 971,27.99,21.50
     .zone 84 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le|cRXP_PICK_Portail vers Hurlevent|r.
@@ -22724,7 +22724,7 @@ step
     .turnin 50305 >>Rendez la quête Terra incognita
     .target Keira Noirfreux
 step << DemonHunter !VoidElf
-    #arrowtext Cliquez\n|cRXP_PICK_Tableau d'appel des héros|r
+    #arrowtext Cliquez |cRXP_PICK_Hero's Call Embarquement|r
     .goto 84,62.21,29.84
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Tableau de l’appel des héros|r
     .accept 40519 >>Acceptez la quête Legion : Le retour de la Légion
@@ -22740,7 +22740,7 @@ step << DemonHunter VoidElf
     .complete 95215,1 --1/1 Use the Scroll of Reflection to choose between Kayn and Altruis
     .use 268551
 step << DemonHunter VoidElf
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .goto 84,72.55,47.03
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
     .turnin 95215 >>Rendez la quête Une nouvelle direction
@@ -22769,7 +22769,7 @@ step << DemonHunter VoidElf
     .accept 44463 >>Acceptez la quête Des démons parmi eux
     .target Jace Sombretisse
 step << DemonHunter VoidElf
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Anduin Wrynn|r
     .goto 84,85.90,31.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anduin Wrynn|r.
     .complete 44463,1 --1/1 Warn Anduin Wrynn
@@ -22785,7 +22785,7 @@ step << DemonHunter VoidElf
     .complete 44463,2 --5/5 Demons slain
     .mob Assassin gangrelame
 step << DemonHunter VoidElf
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Anduin Wrynn|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Anduin Wrynn|r
     .goto 84,85.75,31.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anduin Wrynn|r.
     .turnin 44463 >>Rendez la quête Des démons parmi eux
@@ -22814,7 +22814,7 @@ step << DemonHunter VoidElf
     .skipgossipid 51032
     .target Emissaire du Kirin Tor
 step << DemonHunter VoidElf
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .goto 41,53.15,52.29,5,0
     .goto 41,49.84,48.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
@@ -22973,7 +22973,7 @@ step
 step
     #include RestedXP Montée en niveau rapide\a) Confins de l’Exil@HousingSelect1-HousingSelect2
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,61.88,82.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -22983,7 +22983,7 @@ step
 step
     #include RestedXP Montée en niveau rapide\a) Confins de l’Exil@Murlocs-Murlocs
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,61.88,82.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23005,7 +23005,7 @@ step
     .target Mithdran Traque-Aube
     .target Lana Jordan
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,61.88,82.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23015,7 +23015,7 @@ step
 step
     #include RestedXP Montée en niveau rapide\a) Confins de l’Exil@expedition survivors-expedition survivors
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur de guerre Breka Hache-Sinistre|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Seigneur de guerre Breka Hache-Sinistre|r
     .zoneskip 1409,1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur de guerre Breka Hache-Sinistre|r.
     .turnin 54952 >>Rendez la quête Les explorateurs disparus
@@ -23099,7 +23099,7 @@ step
     .goto 1409,56.17,59.12
     .target +Cork Popbulle
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coffre|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Coffre|r
     .zoneskip 1409,1
     .goto 1409,58.51,59.30
     .turnin 56579 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le|cRXP_PICK_Coffre|r.
@@ -23155,7 +23155,7 @@ step
     .mob Sanglier errant
     .use 170557
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,56.24,59.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23191,7 +23191,7 @@ step
     .turnin 55879,1 >>Rendez la quête Le remortifieur
     .target Irion
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur de guerre Breka Hache-Sinistre|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Seigneur de guerre Breka Hache-Sinistre|r
     .zoneskip 1409,1
     .goto 1409,52.17,55.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur de guerre Breka Hache-Sinistre|r.
@@ -23213,7 +23213,7 @@ step
     .complete 55194,1 --Any Item purchased from Provisioner Jin'hake
     .target Approvisionneur Jin'hake
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,52.17,55.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23342,7 +23342,7 @@ step << Warrior
     .turnin 58915 >>Rendez la quête La dernière exécution de Hjalmar
     .target Grunt Throg
 step << !Shaman
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,52.18,55.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23524,7 +23524,7 @@ step << Monk
     .complete 59349,1 --1/1 Touch of Death used on Bo
     .mob Bo
 step << Monk
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,52.17,55.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23677,7 +23677,7 @@ step << Shaman
     .goto 1409,52.18,55.35
     .target +Thrall
 step << !Shaman
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,52.18,55.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23697,7 +23697,7 @@ step
     .use 175236 << Hunter/Shaman --Expeditionary Mail Armbands
     .use 175225 << Shaman --Expeditionary Mail Leggings
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,52.18,55.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23721,7 +23721,7 @@ step << Druid
     .turnin 59350 >>Rendez la quête Les formes d’un druide
     .target Crenna Fille-de-la-Terre
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,52.18,55.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23743,7 +23743,7 @@ step
     #completewith DarkMaul Citadal Horde
     .goto 1409,48.9,49.51,90 >>Suivez la flèche
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     #requires DarkMaul Citadal Horde
     .goto 1409,48.9,49.51
@@ -23792,7 +23792,7 @@ step
     .complete 55981,6 --Reach the Citadel entrance
     .timer 7.5, RP
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     #requires Right Beneath Their Eyes3
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23875,7 +23875,7 @@ step
 step
     #include RestedXP Montée en niveau rapide\a) Confins de l’Exil@Controlling their Stones-Darkmaul Citadel
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .zoneskip 1409,1
     .goto 1409,39.65,31.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -23885,7 +23885,7 @@ step
 step
     #include RestedXP Montée en niveau rapide\a) Confins de l’Exil@Kalecgos1-Kalecgos1
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Kalecgos|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Kalecgos|r
     .goto 2022,81.23,28.06
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kalecgos|r.
     .turnin 55991 >>Rendez la quête Une page qui se tourne
@@ -23901,7 +23901,7 @@ step
     .use 175208 << Mage/Priest/Warlock --Expeditionary Cloth Robe
     .use 175209 << Warrior/Paladin --Expeditionary Plate Chestpiece
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Kalecgos|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Kalecgos|r
     .goto 2022,81.23,28.06
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kalecgos|r.
     .turnin 87547 >>Rendez la quête Quelle est votre spécialité ?
@@ -23928,7 +23928,7 @@ step
     .skipgossipid 55383
     .target Sil'nori Ombrécu
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Kalecgos|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Kalecgos|r
     #label ExilesEnd
     .goto 2022,81.23,28.06
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kalecgos|r.
@@ -23936,14 +23936,14 @@ step
     .target Kalecgos
     .accept 87562 >>Acceptez À l’aide des îles aux Dragons
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Naleïdéa Mirerive|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Naleïdéa Mirerive|r
     .goto 2022,80.63,27.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Naleïdéa Mirerive|r.
     .turnin 90843 >>Rendez la quête À l’aide des îles aux Dragons
     .target Naleïdéa Mirerive
 step
     .zoneskip 2022,1
-    .zone 2351 >>Téléportez-vous vers un Quartier avec le Détecteur d'habitation, pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Orgrimmar Portail|r.
+    .zone 2351 >>Téléportez-vous vers un Quartier avec le chercheur de maison, non pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Portail d'Orgrimmar|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>CLIQUEZ ICI POUR LA VIDÉO
     .macro House Teleport, 975747 >>/run C_Housing.StartTutorial()
     .skyriding
@@ -23976,21 +23976,21 @@ step
     .mob Proto-dragonnet primordial
     .noskyriding
 step
-    #arrowtext Cliquez sur\n|cRXP_PICK_Cage thoracique|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cage thoracique|r
     .goto 2022,80.05,28.48,25,0
     .goto 2022,80.37,26.34
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Thorax|r.
     .complete 65452,1 --1/1 Pathfinder Poppy rescued
     .noskyriding
 step
-    #arrowtext Cliquez sur\n|cRXP_PICK_Archiviste Fleur-de-Lance|r
+    #arrowtext Cliquez\n|cRXP_PICK_Archiviste Fleur-de-Lance|r
     .goto 2022,78.71,24.52
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur l' |cRXP_PICK_Archiviste Fleur-de-Lance|r.
     .complete 65452,2 --1/1 Archivist Spearblossom rescued
     .target Archiviste Fleur-de-Lance
     .noskyriding
 step
-    #arrowtext Cliquez sur\n|cRXP_PICK_Spéléologue Atone|r
+    #arrowtext Cliquez\n|cRXP_PICK_Spéléologue Atone|r
     #label WakingShoresExplorersInPeril
     .goto 2022,77.37,29.77
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Spéléologue Atone|r se tenant sur la chaîne.
@@ -24029,7 +24029,7 @@ step
     .mob Proto-drake primordial
     .noskyriding
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Naleïdéa Mirerive|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Naleïdéa Mirerive|r
     .goto 2022,76.61,33.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Naleïdéa Mirerive|r.
     .turnin 65452 >>Rendez la quête Périlleuse exploration
@@ -24074,13 +24074,13 @@ step
     .target Haephesta
     .noskyriding
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 2022,76.58,33.66
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 69910,1  --1/1 Inquire after the missing dragons
     .noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.58,33.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sendrax|r.
     .turnin 69910 >>Rendez la quête Où est Irion ?
@@ -24088,7 +24088,7 @@ step
     .target Sendrax
     .noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Ambassadeur Fastrasz|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Ambassadeur Fastrasz|r
     .goto 2022,76.33,35.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Ambassadeur Fastrasz|r.
     .complete 69911,1 --1/1 Speak with Ambassador Fastrasz
@@ -24096,7 +24096,7 @@ step
     .skipgossipid 55674
     .noskyriding
 step
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r
     .goto 2022,76.28,35.62
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Livre|r.
     .complete 69911,2 --1/1 Embassy Visitor Log signed
@@ -24118,7 +24118,7 @@ step
     .complete 69911,4 --1/1 Brazier of Kinship relit
     .noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.58,33.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sendrax|r.
     .turnin 69911 >>Rendez la quête Pardon pour le désordre
@@ -24133,14 +24133,14 @@ step
     .timer 33,Durée du RP
     .noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.22,34.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sendrax|r.
     .complete 69912,1 --1/1 Signal flare sent
     .skipgossipid 55637
     .noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Irion|r et |cRXP_FRIENDLY_Camériste Sélistra|r
+    #arrowtext Parler à\n|cRXP_FRIENDLY_Irion|r et |cRXP_FRIENDLY_Camériste Sélistra|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Irion|r et à la |cRXP_FRIENDLY_Camériste Sélistra|r.
     .turnin 69912 >>Rendez la quête Ma première urgence véritable !
     .goto 2022,76.18,34.50
@@ -24157,14 +24157,14 @@ step
     .skipgossipid 55872
     .noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.26,34.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sendrax|r.
     .turnin 69914 >>Rendez la quête Les Djaradins se sont réveillés
 	.target Sendrax
     .noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sendrax|r
     .goto 2022,76.26,34.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sendrax|r puis rendez directement les quêtes suivantes.
     .accept 65760 >>Acceptez la quête Au rapport
@@ -24181,7 +24181,7 @@ step
     .target Sendrax
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Commandant Léthanak|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Commandant Léthanak|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Commandant Léthanak|r.
     .goto 2022,71.20,40.77
     .turnin 65760 >>Rendez la quête Au rapport
@@ -24233,7 +24233,7 @@ step
     .mob Djaradin qalashi
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Commandant Léthanak|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Commandant Léthanak|r
     #requires WakingShoreInvaderDjaradin
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Commandant Léthanak|r.
     .goto 2022,71.20,40.77
@@ -24280,7 +24280,7 @@ step
     .goto 2022,65.65,35.16,20 >>Sautez en bas
 	.noskyriding
 step
-    #arrowtext Tuez |cRXP_ENEMY_Chasseur de Dragons Igordan|r
+    #arrowtext Tuez\n|cRXP_ENEMY_Chasseur de Dragons Igordan|r
     #label WakingShoreDragonHunderIgordan
     .goto 2022,64.26,33.05
     >>Tuez le |cRXP_ENEMY_Chasseur de Dragons Igordan|r
@@ -24289,7 +24289,7 @@ step
     .mob Chasseur de Dragons Igordan
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Droite|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Droite|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Droite|r.
     .goto 2022,65.09,29.35
     .complete 65992,3 --1/1 Right consulted
@@ -24306,7 +24306,7 @@ step
     .skipgossipid 55297
 	.noskyriding
 step
-    #arrowtext Tuez |cRXP_ENEMY_Hache-viande Sotok|r
+    #arrowtext Tuez\n|cRXP_ENEMY_Hache-viande Sotok|r
     >>Tuez le |cRXP_ENEMY_Hache-viande Sotok|r. Dépouillez-le pour les |T237451:0|t[|cRXP_LOOT_Plans de Qalashi|r].
     .goto 2022,62.96,29.43
     .complete 65993,1 --1/1 Meatgrinder Sotok slain
@@ -24315,7 +24315,7 @@ step
 	.mob Hache-viande Sotok
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Traque-serre Kavia|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Traque-serre Kavia|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Traque-serre Kavia|r.
     .goto 2022,64.58,30.57,30,0
     .goto 2022,64.41,33.29,30,0
@@ -24404,7 +24404,7 @@ step
     .target Drakônide blessé
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Gardienne Azkra|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Gardienne Azkra|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Gardienne Azkra|r.
     .goto 2022,54.99,30.76
     .turnin 65996 >>Rendez la quête Renforts de vétérans
@@ -24419,7 +24419,7 @@ step
 	.target Sendrax
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sendrax|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sendrax|r.
     .goto 2022,55.18,24.95
     .complete 65997,1 --1/1 Sendrax found
@@ -24427,7 +24427,7 @@ step
     .skipgossipid 55225
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sendrax|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sendrax|r.
     .goto 2022,55.18,24.95
     .turnin 65997 >>Rendez la quête À la recherche de Sendrax
@@ -24454,7 +24454,7 @@ step
     .mob Élémentaire de feu croissant
 	.noskyriding
 step
-    #arrowtext Tuez |cRXP_ENEMY_Firava le Raviveur|r
+    #arrowtext Tuez\n|cRXP_ENEMY_Firava le Raviveur|r
     #completewith WakingShoreFutureoftheFlight
     >>Tuez |cRXP_ENEMY_Firava le Raviveur|r quand vous le voyez (patrouille dans la zone)
     .goto 2022,56.97,25.28,0,0
@@ -24541,7 +24541,7 @@ step
     .turnin 65998 >>Rendez la quête La bibliothèque d'Alexstrasza
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sendrax|r
     #label WakingShoreRedInToothAndClawLibraryofAlexstrasza
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sendrax|r près de vous.
     .goto 2022,56.24,22.14
@@ -24550,7 +24550,7 @@ step
     .accept 66001 >>Acceptez la quête Un dernier espoir
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Sendrax|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Sendrax|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sendrax|r.
     .goto 2022,56.24,22.06
     .skipgossip
@@ -24582,7 +24582,7 @@ step
     .timer 18,Durée du RP
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Camériste Sélistra|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Camériste Sélistra|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Camériste Sélistra|r.
     .goto 2022,55.10,31.04
     .skipgossip 1
@@ -24591,7 +24591,7 @@ step
 	.target Camériste Sélistra
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Camériste Sélistra|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Camériste Sélistra|r
     .goto 2022,55.10,31.03
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Camériste Sélistra|r.
     .skipgossipid 54941
@@ -24599,7 +24599,7 @@ step
     .complete 66114,1 --1/1 Ride with Majordomo Selistra to the Ruby Lifeshrine
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Alexstraza the La Vie-Binder|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Alexstraza the La Vie-Binder|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Alexstrasza la Lieuse-de-Vie|r.
     .goto 2022,62.34,73.02
     .skipgossip 187290,1
@@ -24607,7 +24607,7 @@ step
 	.target Alexstrasza la Lieuse-de-Vie
 	.noskyriding
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Alexstrasza la Lieuse-de-Vie|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Alexstrasza la Lieuse-de-Vie|r
     .goto 2022,62.34,73.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Alexstrasza la Lieuse-de-Vie|r.
     .turnin 66114 >>Rendez la quête Pour le bénéfice de la reine
@@ -24615,7 +24615,7 @@ step
 	.target Alexstrasza la Lieuse-de-Vie
 	.noskyriding
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur Andestrasz|r.
     .goto 2022,59.92,69.98,40,0
     .goto 2022,58.37,67.12
@@ -24625,7 +24625,7 @@ step
 	.target Seigneur Andestrasz
 	.noskyriding
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     .goto 2022,57.66,66.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur Andestrasz|r.
     .turnin 68795 >>Rendez la quête Vol dynamique
@@ -25128,7 +25128,7 @@ step
     .turnin 9352 >>Rendez la quête Les intrusions darnassiennes
     .target Telluriste Velania
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Hathvelion Miresoleil|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Hathvelion Miresoleil|r
     .goto 94,30.26,58.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Hathvelion Miresoleil|r.
     .accept 8884 >>Acceptez la quête Des têtes de poisson à la pelle
@@ -25395,7 +25395,7 @@ step
 --     .zone 85 >>|cRXP_WARN_Mount up|r Take the portal to Orgrimmar.
 step
     .zoneskip 110,1
-    .zone 2351 >>Téléportation vers un quartier avec le chercheur de maison, pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Stormwind Portail|r.
+    .zone 2351 >>Téléportation vers un quartier avec le chercheur de propriétés, pas |T7252953:0|t[Téléportation vers la parcelle], puis prenez le |cRXP_PICK_Portail de Entités de BC|r.
     .link https://www.youtube.com/watch?v=uVkUB7z0njo >>CLIQUEZ ICI POUR LA VIDÉO
     .macro House Teleport, 975747 >>/run C_Housing.StartTutorial()
 
@@ -25723,7 +25723,7 @@ step
     >>Ramassez la [|cRXP_LOOT_Pioche de Thazz'ril|r] sur le sol
     .complete 25135,1 --1/1 Thazz'ril's Pick
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith ThazzrilsPickA
     .goto 1,45.37,56.22,15 >>Entrez dans la grotte
 step
@@ -26793,7 +26793,7 @@ step
     .accept 24215 >>Acceptez la quête Le rite des vents
     .target Dyami Plane-vent
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     #completewith RitesoftheEarthmother
     .goto 462,19.24,33.81,10,0
     .goto 462,11.91,27.64,10,0
@@ -27736,7 +27736,7 @@ step
     .mob Traqueur des ombres
     .mob Fermier de Solliden
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Nécrogarde Frémiss|r et |cRXP_FRIENDLY_Apothicaire Johaan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Nécrogarde Frémiss|r et |cRXP_FRIENDLY_Apothicaire Johaan|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Nécrogarde Simmer|r et à l' |cRXP_FRIENDLY_Apothicaire Johaan|r.
     .turnin 24978 >>Rendez la quête Faucher les faucheurs
     .accept 24980 >>Acceptez la quête La palissade Écarlate
@@ -27814,7 +27814,7 @@ step
     .goto 18,45.30,49.37,35 >>Gardez un œil ouvert pour |cRXP_ENEMY_Bayne|r sur le chemin du retour.
     .mob Bayne
 step
-    #arrowtext Cliquez |cRXP_PICK_Marrowpetal Stalks|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Marrowpetal Stalks|r
     #requires VarietyIsTheSpiceOfDeathA
     .goto 18,49.58,54.21
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur les |cRXP_PICK_Tiges de myéloflée|r.
@@ -27827,7 +27827,7 @@ step
     .turnin 24980 >>Rendez la quête La palissade Écarlate
     .target Nécrogarde Frémiss
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Apothicaire Johaan|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Apothicaire Johaan|r
     .goto 18,44.61,53.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Apothicaire Johaan|r.
     .turnin 24976 >>Rendez la quête La variété est le piment de la mort
@@ -27846,7 +27846,7 @@ step
     .turnin 24974 >>Rendez la quête Seul, tellement seul
     .target Sedrick Calston
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Zélote écarlate capturé|r
+    #arrowtext Parlez au\n|cRXP_FRIENDLY_Zélote écarlate capturé|r
     .goto 18,44.70,52.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Zélote écarlate capturé|r.
     .turnin 24977 >>Rendez la quête L'expérience de Johaan
@@ -27898,14 +27898,14 @@ step
     .accept 6321 >>Acceptez la quête Approvisionner Brill
     .target Nécrogarde Morris
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Apprenti apothicaire Holland|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Apprenti apothicaire Holland|r
     .goto 18,60.13,52.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Apprenti apothicaire Holland|r.
     .turnin 25038 >>Rendez la quête La tâche de Gordo
     .accept 24990 >>Acceptez la quête La pâtée des sombredogues
     .target Apprenti apothicaire Holland
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exécuteur Zygand|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exécuteur Zygand|r
     .goto 18,60.54,51.88
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Exécuteur Zygand|r.
     .accept 24981 >>Acceptez la quête Une épine dans notre flanc
@@ -27964,7 +27964,7 @@ step
     .cooldown item,6948,>0,1
     .use 6948
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exécuteur Zygand|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exécuteur Zygand|r
     .goto 18,60.54,51.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Exécuteur Zygand|r.
     .turnin 24992 >>Rendez la quête Échappé de Gilnéas
@@ -27982,13 +27982,13 @@ step
     .complete 24993,1 --5/5 Worgen Infiltrator slain
     .mob Infiltrateur worgen
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Exécuteur Zygand|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Exécuteur Zygand|r
     .goto 18,60.54,51.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Exécuteur Zygand|r.
     .turnin 24993 >>Rendez la quête Annihiler les worgens
     .target Exécuteur Zygand
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Apprenti apothicaire Holland|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Apprenti apothicaire Holland|r
     .goto 18,60.13,52.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Apprenti apothicaire Holland|r.
     .turnin 24990 >>Rendez la quête La pâtée des sombredogues
@@ -28248,7 +28248,7 @@ step
     .turnin 24982 >>Rendez la quête Les nouveaux Réprouvés
     .target Magistrat Sevren
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Orgrimmar|r
+    #arrowtext Clic\n|cRXP_PICK_Portail vers Orgrimmar|r
     .goto 18,60.74,58.67
     .zone 85 >>Cliquez sur le |cRXP_PICK_Portail pour Orgrimmar|r
 ]])
@@ -28992,7 +28992,7 @@ step
     .use 132516
     .itemcount 132516,1 --Gunshoes
 step
-    #arrowtext Suivez le chemin vers le haut de la montagne
+    #arrowtext Suivez le sentier jusqu'au sommet de la montagne
     #completewith next
     .goto 174,32.73,80.53,30,0
     .goto 174,34.36,80.78,30,0
@@ -29080,7 +29080,7 @@ step
     .complete 14242,1 --1/1 Precious Cargo located
     .target Thrall
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .goto 174,11.8,62.8
     .turnin 14242 >>Rendez la quête Une cargaison précieuse
@@ -29098,7 +29098,7 @@ step
     >>Concentrez-vous sur les petits bateaux avec votre |T237589:0|t[Foudre] (1). Sinon, éliminez simplement les |cRXP_FRIENDLY_marins qui nagent|r.
     .complete 14243,1 --50/50 Alliance Sailor slain
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .goto 174,35.92,66.72
     .turnin 14243 >>Rendez la quête La vengeance du chef de guerre
@@ -29255,7 +29255,7 @@ step
     .accept 24859 >>Acceptez la quête De la peau de Naga
     .target Brett « Pièces » McPognon
 step
-    #arrowtext Tuez |cRXP_ENEMY_Nagas|r
+    #arrowtext Mort\n|cRXP_ENEMY_Nagas|r
     #completewith next
     >>Tuez les |cRXP_ENEMY_Nagas|r en remplaçant les bannière. Dépouillez-les pour leur [|cRXP_LOOT_peaux|r].
     .goto 174,54.12,78.39,0,0
@@ -29273,7 +29273,7 @@ step
     .goto 174,53.53,76.90,10,0
     .complete 24858,1 --10/10 Naga Banners replaced
 step
-    #arrowtext Tuez |cRXP_ENEMY_Nagas|r
+    #arrowtext Mort\n|cRXP_ENEMY_Nagas|r
     >>Tuez les |cRXP_ENEMY_Nagas|r en remplaçant les bannière. Dépouillez-les pour leur [|cRXP_LOOT_peaux|r].
     .goto 174,54.27,83.49,30,0
     .goto 174,54.12,78.39,0,0
@@ -29603,7 +29603,7 @@ step
     .accept 25098 >>Acceptez la quête Le chef de guerre a besoin de vous
     .target Chipie Serrelavis
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .goto 174,36.79,43.13
     .turnin 25098 >>Rendez la quête Le chef de guerre a besoin de vous
@@ -29894,7 +29894,7 @@ step
     .accept 25265 >>Acceptez la quête Victoire !
     .target Chipie Serrelavis
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .goto 174,42.16,17.37
     .turnin 25265 >>Rendez la quête Victoire !
@@ -29948,7 +29948,7 @@ RXPGuides.RegisterGuide([[
 << Horde HighmountainTauren !DK
 
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Mayla Haut-Roc|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Mayla Haut-Roc|r
     .goto 652,54.85,63.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Mayla Haut-Roc|r.
     .accept 49773 >>Acceptez la quête Pour la Horde
@@ -30001,7 +30001,7 @@ RXPGuides.RegisterGuide([[
 << Horde Nightborne !DK
 
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Première arcaniste Thalyssra|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Première arcaniste Thalyssra|r
     .goto 680,59.34,85.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Première arcaniste Thalyssra|r.
     .accept 49933 >>Acceptez la quête Pour la Horde
@@ -30054,7 +30054,7 @@ RXPGuides.RegisterGuide([[
 << Horde ZandalariTroll !DK
 
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Reine Talanji|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Reine Talanji|r
     .goto 1165,49.93,46.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Reine Talanji|r.
     .accept 55137 >>Acceptez la quête Pour la Horde
@@ -30107,7 +30107,7 @@ RXPGuides.RegisterGuide([[
 << Horde MagharOrc !DK
 
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Commandant Geya'rah|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Suzerain Commandant Geya'rah|r
     .goto 85,70.6,44.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Commandant Geya'rah|r.
     .accept 51485 >>Acceptez la quête Pour la Horde
@@ -30320,7 +30320,7 @@ step
     .scenario 2897,1
     .mob Commandant gangrené Azgalor
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .isNotOnQuest 44184 --In the Blink of an Eye
     .isInScenario 1189
     .goto 619,54.54,69.52,20,0
@@ -30456,7 +30456,7 @@ step
     >>Attendez que l'objectif se complète.
     .complete 40522,3 --1/1 Learn the Fate of the Horde
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
     .isOnQuest 40522 --Fate of the Horde
     .isNotOnQuest 44184 --In the Blink of an Eye
     .goto 1,45.71,15.88
@@ -30465,7 +30465,7 @@ step
     .target Dame Sylvanas Coursevent
     .skipgossipid 44961
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
     .isOnQuest 40522 --Fate of the Horde
     .isNotOnQuest 44184 --In the Blink of an Eye
     .goto 1,45.71,15.88
@@ -30473,7 +30473,7 @@ step
     .turnin 40522 >>Rendez la quête Le destin de la Horde
     .target Dame Sylvanas Coursevent
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
     .isQuestTurnedIn 40522 --Fate of the Horde
     .isNotOnQuest 44184 --In the Blink of an Eye
     .goto 1,45.71,15.88
@@ -30512,7 +30512,7 @@ step
     .mob Eclat de haine
     .mob Assassin gangrelame
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
     .isOnQuest 40607 --Demons Among Us
     .isNotOnQuest 44184 --In the Blink of an Eye
     .goto 1,45.68,15.93
@@ -30520,7 +30520,7 @@ step
     .turnin 40607 >>Rendez la quête Des démons parmi nous
     .target Dame Sylvanas Coursevent
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Sylvanas Coursevent|r
     .isQuestTurnedIn 40605 --Keep Your Friends Close
     .isNotOnQuest 44184 --In the Blink of an Eye
     .goto 1,45.68,15.93
@@ -30569,14 +30569,14 @@ step
     .complete 44663,2 --1/1 Dalaran's Teleportation Witnessed
     .target Archimage Khadgar
 step
-    #arrowtext Entrez dans le centre de Dalaran
+    #arrowtext Entrez au centre de Dalaran
     .isOnQuest 44663 --In the Blink of an Eye
     .isNotOnQuest 44184 --In the Blink of an Eye
     #completewith Witnessed
     .goto 41,52.92,51.9,10,0
     .goto 41,49.58,47.83,30 >>Allez dans le centre de Dalaran
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .isOnQuest 44663 --In the Blink of an Eye
     .isNotOnQuest 44184 --In the Blink of an Eye
     #requires Witnessed

@@ -247,7 +247,7 @@ step << Alliance
     .subzoneskip 37,1
     .isOnQuest 7905 --The Darkmoon Faire
 step << Alliance
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Lien Farner|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Lien Farner|r
     #requires ProfessionsDmf1
     .goto 37,41.95,67.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Lien Farner|r.
@@ -275,7 +275,7 @@ step << Alliance
     .isOnQuest 7905 --The Darkmoon Faire
     .train 2366,3
 step << Alliance
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Lien Farner|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Lien Farner|r
     #requires ProfessionsDmf2
     .goto 37,41.95,67.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Lien Farner|r.
@@ -288,7 +288,7 @@ step << Alliance
     .isOnQuest 7905 --The Darkmoon Faire
     .dmf
 step << Alliance
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Tharynn Bouden|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Tharynn Bouden|r
     .goto 37,41.89,67.10
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tharynn Bouden|r.
     .collect 2604,1 --Red Dye (1)
@@ -306,7 +306,7 @@ step << Alliance
     .isOnQuest 7905 --The Darkmoon Faire
     .dmf
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 37,41.78,69.55
     .zone 407 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .subzoneskip 37,1
@@ -487,7 +487,7 @@ step
     .zoneskip 407,1
     .dmf
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Stamp Corne-Tonnerre|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Piaffement Corne-Tonnerre|r
     .goto 407,52.89,67.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Stamp Corne-Tonnerre|r.
     .accept 29509 >>Acceptez la quête Des grenouilles croustillantes
@@ -518,7 +518,7 @@ step
     .zoneskip 407,1
     .dmf
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Stamp Corne-Tonnerre|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Piaffement Corne-Tonnerre|r
     .goto 407,52.88,67.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Stamp Corne-Tonnerre|r.
     .turnin 29509 >>Rendez la quête Des grenouilles croustillantes
@@ -690,14 +690,14 @@ step << Alliance
     #completewith The Legion Returns
     .goto 84,56.257,17.311,812 >>Quittez la tour des Mages
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Tableau d'appel des héros|r
+    #arrowtext Cliquez |cRXP_PICK_Hero's Call Embarquement|r
     #requires The Legion Returns
     .goto 84,62.21,29.84
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Tableau de l’appel des héros|r
     .accept 40519 >>Acceptez la quête Legion : Le retour de la Légion
     .choose 1851120
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Tableau d'appel des héros|r
+    #arrowtext Cliquez |cRXP_PICK_Hero's Call Embarquement|r
     .goto 84,62.21,29.84
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Tableau de l’appel des héros|r
     .accept 62567 >>Acceptez la quête On recherche : des aventuriers pour l’Appel de Chromie
@@ -780,7 +780,7 @@ step
     .skipgossipid 51902
     .target Chromie
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Tableau d'appel des héros|r
+    #arrowtext Cliquez |cRXP_PICK_Hero's Call Embarquement|r
     #label CallBoardStart
     .goto 84,62.21,29.84
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Tableau de l’appel des héros|r
@@ -1084,12 +1084,12 @@ step
     .timer 5,RP
     .target Moratari
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 627,72.41,41.40
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .complete 90754,1 --1/1 Take Moratari's portal
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur Andestrasz|r et choisissez l'une des montures.
     *|cRXP_WARN_Vous pourrez toujours obtenir les autres montures à un autre moment|r.
@@ -1110,14 +1110,14 @@ step
     .use 194549
     .use 194705
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur Andestrasz|r.
     .complete 90754,4 --1/1 Speak to Lord Andestrasz about Skyriding
     .target Seigneur Andestrasz
     .skipgossipid 120916
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     .turnin 90754 >>Rendez la quête Vol dynamique
@@ -1156,14 +1156,14 @@ step
     >>Atterrissez sur la colline
     .complete 80013,3 --1/1 Land in the target area
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Célormu|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Célormu|r
     .goto 371,66.75,33.37
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Célormu|r.
     .turnin 80013 >>Rendez la quête Comment planer avec votre Dragon
     .timer 3,RP
     .target Célormu
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur Andestrasz|r.
     .accept 80015 >>Acceptez la quête Comment faire un piqué avec votre Dragon
@@ -1209,14 +1209,14 @@ step
     >>Suivez la flèche
     .complete 80015,3 --1/1 Land in the Target Area
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Célormu|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Célormu|r
     .goto 371,66.25,49.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Célormu|r.
     .turnin 80015 >>Rendez la quête Comment faire un piqué avec votre Dragon
     .timer 3,RP
     .target Célormu
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     .goto 371,65.27,37.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur Andestrasz|r.
     .accept 80016 >>Acceptez la quête Forcer l'allure
@@ -1256,14 +1256,14 @@ step
     >>Suivez la flèche
     .complete 80016,3 --1/1 Land in the Target Area
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Célormu|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Célormu|r
     .goto 371,64.98,24.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Célormu|r.
     .turnin 80016 >>Rendez la quête Forcer l'allure
     .timer 3,RP
     .target Célormu
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur Andestrasz|r.
     .accept 80017 >>Acceptez la quête Prendre de la hauteur
@@ -1302,14 +1302,14 @@ step
     >>Suivez la flèche
     .complete 80017,3 --1/1 Land in the Target Area
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Célormu|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Célormu|r
     .goto 371,62.47,28.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Célormu|r.
     .turnin 80017 >>Rendez la quête Prendre de la hauteur
     .timer 3,RP
     .target Célormu
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     .goto 371,65.27,37.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Seigneur Andestrasz|r.
     .accept 80018 >>Acceptez la quête Voler avec classe
@@ -1319,7 +1319,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Tribune de transformation|r |cRXP_WARN_et quittez-la immédiatement|r
     .complete 80018,1 --1/1 Rostrum of Transformation used
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Seigneur Andestrasz|r
+    #arrowtext Parler à |cRXP_FRIENDLY_Seigneur Andestrasz|r
     #label Skyriding Panda
     .goto 371,65.07,36.97,10,0
     .goto 371,65.28,37.18
@@ -1334,7 +1334,7 @@ step
     .turnin 90755 >>Rendez la quête Ô temps, reprends ton vol
     .target Moratari
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     #completewith TimeFliesA
     .goto 371,65.13,37.09
     .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r vers Dalaran
@@ -2270,7 +2270,7 @@ step
 step
     #include ac) Order Hall Death Knight Part 2@Plans and Preparations-Enlist Nazgrim
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .zoneskip 648,1
     .goto 648,24.76,33.70
     .zone 627 >>Cliquez sur le |cRXP_PICK_Portail pour Dalaran|r
@@ -2424,7 +2424,7 @@ step
     .turnin 40819 >>Rendez la quête Petits accords
     .accept 39051 >>Acceptez la quête Par tous les moyens
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestTurnedIn 40249 --Vengeance Will Be Ours
     #completewith Making Arrangements
     .goto 720,59.31,91.85
@@ -2512,13 +2512,13 @@ step
     .mob Felsoul Fleshcarver
     .mob Felsoul Berserker
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     .isInScenario 900
     .goto 680,28.18,64.48
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cristal|r
     .scenario 1822,1,1
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     .isInScenario 900
     .goto 680,29.16,61.02,10,0
     .goto 680,29.32,60.48
@@ -2539,7 +2539,7 @@ step
     .mob Living Flame
     .mob Felsoul Ritualist
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     .isInScenario 900
     .goto 680,31.25,66.26,10,0
     .goto 680,31.5,66.77
@@ -2578,7 +2578,7 @@ step
     .turnin 39247 >>Rendez la quête La chasse
     .target Kor'vas Roncesang
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #completewith Turn in The Hunt
     #label ArtifactWeaponHavocY
     .isQuestTurnedIn 40249 --Vengeance Will Be Ours
@@ -2723,7 +2723,7 @@ step
     .target Kayn Solfurie
     .target Altruis le Souffrant
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .isQuestAvailable 39247 --The Hunt
     .goto 627,28.53,48.31
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
@@ -2741,13 +2741,13 @@ step
     .disablecheckbox
     .target Archimage Khadgar
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestTurnedIn 39247 --The Hunt
     #completewith Turn in Asking a Favor
     .goto 720,59.25,91.82
     .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .isQuestTurnedIn 39247 --The Hunt
     #requires Turn in Asking a Favor
     .goto 627,28.53,48.31
@@ -2763,14 +2763,14 @@ step
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 41804,1 --1/1 Follow Archmage Khadgar
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Caisse|r
+    #arrowtext Cliquez |cRXP_PICK_Caisse|r
     #label Crystallized Soul
     .goto 627,26.78,44.84
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Caisse|r
     .complete 41804,2 --1/1 Crystallized Soul
     .timer 12.5,RP
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .goto 627,28.49,48.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
     .turnin 41804 >>Rendez la quête Il n’y a qu’à demander
@@ -2865,7 +2865,7 @@ step
     .scenario 1941,1 --Find Caria's trail.
     .usespell 188501
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Débris|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Débris|r
     .isInScenario 961
     .goto 676,21.92,61.12
     .cast 207965 >>Cliquez sur les |cRXP_PICK_Débris|r
@@ -3952,7 +3952,7 @@ step
     .accept 41782 >>Acceptez la quête En route pour les collines
     .target Lea Stonepaw
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith MistressOfTheClawA
     .goto 747,46.26,28.36,8,0
     .goto 747,41.55,16.90,8,0
@@ -3974,7 +3974,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Flacon d'eau de puits de lune|r
     .complete 41782,1 --1/1 Flask of Moonwell Water
 step
-    #arrowtext |cFFFCDC00Quitter la grotte|r
+    #arrowtext |cFFFCDC00Sortez de la grotte|r
     #completewith ToTheHillsA
     .goto 747,48.08,15.56,15,0
     .goto 747,41.99,9.50,8,0
@@ -4386,7 +4386,7 @@ step
     .accept 41436 >>Acceptez la quête Une profonde léthargie
     .target Naralex
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith JoinTheDreamerA
     .goto 747,46.26,28.36,8,0
     .goto 747,41.55,16.90,8,0
@@ -4457,7 +4457,7 @@ step
     .accept 41689 >>Acceptez la quête Purification de l’Arbre-mère
     .target Lyessa Bloomwatcher
 step
-    #arrowtext |cFFFCDC00Quitter la grotte|r
+    #arrowtext |cFFFCDC00Sortez de la grotte|r
     #completewith ReconveneA
     .goto 747,41.02,2.21,8,0
     .goto 747,48.08,15.56,15,0
@@ -4774,7 +4774,7 @@ step
 step
     #include ac) Order Hall Druid Part 2@Sowing The Seed-Making Trails
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .zoneskip 747,1
     .goto 747,56.51,43.15
     .zone 627 >>Cliquez sur le |cRXP_PICK_Portail pour Dalaran|r
@@ -4895,7 +4895,7 @@ step
     .accept 41541 >>Acceptez la quête Une expédition brutale
     .target Emmarel Ombregarde
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .isQuestTurnedIn 40959 --The Campaign Begins
     .isOnQuest 41541 --A Beastly Expedition
     .goto 739,48.66,43.46
@@ -5293,7 +5293,7 @@ step
     .accept 41540 >>Acceptez la quête Un rendez-vous avec le messager
     .target Emmarel Ombregarde
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .isQuestTurnedIn 40959 --The Campaign Begins
     .isOnQuest 41540 --Rendezvous with the Courier
     .goto 739,48.66,43.46
@@ -5581,7 +5581,7 @@ step
     .accept 41542 >>Acceptez la quête Préparatifs pour la chasse
     .target Emmarel Ombregarde
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .isQuestTurnedIn 40959 --The Campaign Begins
     .isOnQuest 41542 --Preparation for the Hunt
     .goto 739,48.66,43.46
@@ -5747,7 +5747,7 @@ step
     .scenario 1986,1 --Slay Dakarr.
     .mob Dakarr
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     #completewith SlayDakarrA
     .goto 694,57.88,34.53,8 >>|cRXP_WARN_Suivez la flèche dans la grotte.|r
 step
@@ -5766,7 +5766,7 @@ step
     .scenario 1987,1 --Take Talonclaw.
     .complete 40385,2 --1/1 Slay the Highmountain's Bane and reclaim Talonclaw
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .goto 694,58.58,33.65
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r vers Dalaran.
     .complete 40385,3 --1/1 Return to Dalaran
@@ -5909,7 +5909,7 @@ step
 step
     #include ac) Order Hall Hunter Part 2@Eagle's Wings-The Campaign Begins
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .zoneskip 739,1
     .goto 739,48.63,43.48
     .zone 627 >>Cliquez sur le |cRXP_PICK_Portail pour Dalaran|r
@@ -6041,7 +6041,7 @@ step
     .target Meryl Gangrorage
     .accept 41085 >>Acceptez la quête Une arme de mage
 step
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r
     .subzoneskip 7879,1
     .isQuestAvailable 41085 --A Mage's Weapon
     .isOnQuest 41085 --A Mage's Weapon
@@ -6077,7 +6077,7 @@ step
     .target Meryl Gangrorage
     .accept 42001 >>Acceptez la quête Aluneth, grand bâton de la magna
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestAvailable 41113 --The Only Way to Travel
     .goto 735,62.48,51.16
     .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
@@ -6107,7 +6107,7 @@ step
     #completewith Wyrmrest Temple
     .goto 627,49.47,47.22,10 >>Dirigez-vous vers le centre de Dalaran
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #requires Wyrmrest Temple
     .goto 629,30.71,84.37
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
@@ -6117,17 +6117,17 @@ step
     #title |cFFFCDC00Suivez la flèche|r
     .complete 42006,2 --1/1 Travel to the Azure Dragonshrine
 step
-    #arrowtext Clic\n|cRXP_PICK_Indice|r
+    #arrowtext Cliquez sur |cRXP_PICK_Clue|r
     .goto 115,56.4,65.86
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur l' |cRXP_PICK_Indice|r.
     .complete 42006,3,1 --3/3 Clues Found
 step
-    #arrowtext Clic\n|cRXP_PICK_Indice|r
+    #arrowtext Cliquez sur |cRXP_PICK_Clue|r
     .goto 115,56.29,66.46
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur l' |cRXP_PICK_Indice|r.
     .complete 42006,3,2 --3/3 Clues Found
 step
-    #arrowtext Clic\n|cRXP_PICK_Indice|r
+    #arrowtext Cliquez sur |cRXP_PICK_Clue|r
     .goto 115,56.04,67.53
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur l' |cRXP_PICK_Indice|r.
     .complete 42006,3,3 --3/3 Clues Found
@@ -6143,7 +6143,7 @@ step
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 42007,1 --1/1 Activate the communication device
 step
-    #arrowtext Clic\n|cRXP_PICK_Dispositif de communication|r
+    #arrowtext Cliquez\n|cRXP_PICK_Dispositif de communication|r
     #completewith Communication Device
     .goto 115,56.66,69.11
     .cast 3365 >>Cliquez sur le |cRXP_PICK_Système de communication|r
@@ -6238,7 +6238,7 @@ step
     .mob Scion of Ice
     .mob Scion of Magic
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .isInScenario 1101
     .goto 736,23.74,67.39,15,0
     .goto 736,22.07,66.29,15,0
@@ -6472,7 +6472,7 @@ step
     .target Meryl Gangrorage
     .accept 41085 >>Acceptez la quête Une arme de mage
 step
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r
     .zoneskip 735,1
     .isQuestAvailable 41085 --A Mage's Weapon
     .isOnQuest 41085 --A Mage's Weapon
@@ -6543,7 +6543,7 @@ step
     .turnin 44240 >>Rendez la quête Orange et des espoirs
     .target Jackson Watkins
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     #requires Crystal's Message
     .isQuestTurnedIn 41113 --The Only Way to Travel
     .goto 735,55.6,56.06,15,0
@@ -6551,19 +6551,19 @@ step
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 40267,1 --1/1 Discover the Crystal's Message
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     #requires Crystal's Message
     .isQuestAvailable 41113 --The Only Way to Travel
     .goto 735,62.63,51.41
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 40267,1 --1/1 Discover the Crystal's Message
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestAvailable 41113 --The Only Way to Travel
     .goto 735,62.63,51.41
     .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestTurnedIn 41113 --The Only Way to Travel
     .goto 734,57.31,90.48
     .zone 627 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
@@ -6585,7 +6585,7 @@ step
     >>Dirigez-vous vers le centre de Dalaran et |TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r
     .complete 40267,3 --Optional: Take Portal to Dalaran Crater
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #completewith Dalaran Crater
     .goto 734,57.28,90.47
     .zone 627 >>Cliquez sur le |cRXP_PICK_Portail|r.
@@ -6624,7 +6624,7 @@ step
     .accept 11997 >>Acceptez la quête La flamme gelée
     .timer 12,RP
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 25,28.76,37.26
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .complete 11997,1 --1/1 Mage Portal Taken
@@ -6834,7 +6834,7 @@ step
     .target Meryl Gangrorage
     .accept 41085 >>Acceptez la quête Une arme de mage
 step
-    #arrowtext Cliquez sur le\n|cRXP_PICK_Livre|r
+    #arrowtext Cliquez\n|cRXP_PICK_Livre|r
     .zoneskip 735,1
     .isQuestAvailable 41085 --A Mage's Weapon
     .isOnQuest 41085 --A Mage's Weapon
@@ -6939,7 +6939,7 @@ step
     #label Bank of Dalaran
     .complete 42455,1 --1/1 Go to the Bank of Dalaran
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestAvailable 41113 --The Only Way to Travel
     #completewith Bank of Dalaran
     .goto 735,63.77,49.66
@@ -6960,7 +6960,7 @@ step
     #label Bank of Dalaran2
     .complete 42455,1 --1/1 Go to the Bank of Dalaran
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestTurnedIn 41113 --The Only Way to Travel
     #completewith Bank of Dalaran2
     .goto 734,57.34,90.63
@@ -6996,7 +6996,7 @@ step
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 42455,2 --1/1 Speak with the manager
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 627,55.08,16.45
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .complete 42455,3 --1/1 Enter Alodi's personal vault
@@ -7035,7 +7035,7 @@ step
     .skipgossipid 45998
     .target Daio
 step
-    #arrowtext Tuez les vagues d'ennemis entrantes
+    #arrowtext Tuez les vagues d'ennemis qui arrivent
     #loop
     .goto 17,32.97,44.98,10,0
     .goto 17,32.22,45.76,10,0
@@ -7064,7 +7064,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Canne|r
     .complete 42476,3 --1/1 Find remaining ritual items
 step
-    #arrowtext Cliquez |cRXP_PICK_Remarque|r
+    #arrowtext Clic\n|cRXP_PICK_Remarque|r
     .goto 42,35.04,62.53
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Note|r dans la tente.
     .complete 42476,4 --1/1 Find any text on the ritual
@@ -7075,7 +7075,7 @@ step
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 42476,5 --1/1 Listen to Merina
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     .goto 42,34.14,59.69
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cristal|r
     .complete 42476,6 --1/1 Take the Ritual Focusing Crystal
@@ -7129,13 +7129,13 @@ step
 --     .cast 224869 >>Use |T1535374:0|t[Teleport: Dalaran - Broken Isles]
 --     .usespell 224869
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestAvailable 41113 --The Only Way to Travel
     #completewith Dalaran to Faronaar
     .goto 735,62.44,51.32
     .zone 627 >>Cliquez sur le |cRXP_PICK_Portail|r.
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestTurnedIn 41113 --The Only Way to Travel
     #completewith Dalaran to Faronaar
     .goto 734,57.39,90.1
@@ -7150,7 +7150,7 @@ step
     .skipgossipid 44179
     .target Aludane Nuage-Blanc
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .isOnQuest 42479 --The Mage Hunter
     .goto 630,26.79,49.02
     >>|cRXP_WARN_Attendez la fin du RP|r.
@@ -7187,20 +7187,20 @@ step
     .scenario 2529,1 --Go to the center of the Altar of End Times.
     .timer 50,RP
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     .goto 630,27.65,50.64
     .isInScenario 1122
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cristal|r
     .scenario 2529,2 --Activate the Ritual Focus
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     .goto 630,27.65,50.64
     .isInScenario 1122
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cristal|r, terminez la canalisation puis tuez les ennemis qui arrivent.
     .scenario 2530,1,15 --Activate the Ritual Focus
     .mob Garde-courroux
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     .goto 630,27.65,50.64
     .isInScenario 1122
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cristal|r, terminez la canalisation puis tuez les ennemis qui arrivent.
@@ -7208,7 +7208,7 @@ step
     .mob Garde-courroux
     .mob Netherflame Infernal
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     .goto 630,27.65,50.64
     .isInScenario 1122
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cristal|r, terminez la canalisation puis tuez les ennemis qui arrivent.
@@ -7217,7 +7217,7 @@ step
     .mob Legion Jailer
     .mob Entourloupeur diabolique
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     .goto 630,27.65,50.64
     .isInScenario 1122
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cristal|r, terminez la canalisation puis tuez les ennemis qui arrivent.
@@ -7752,7 +7752,7 @@ step
     .cast 217224 >>Cliquez sur la |cRXP_PICK_Banane|r
     .timer 10,RP
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Objects|r
+    #arrowtext Cliquez sur |cRXP_PICK_Objets|r
     .goto 371,55.28,58.5
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur les |cRXP_PICK_Objets|r.
     .complete 42868,2 --1/1 Brew Completed
@@ -7841,7 +7841,7 @@ step
     .isInScenario 1137
     .mob Belphiar
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 791,40.59,78.62
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .scenario 2684,1
@@ -8196,7 +8196,7 @@ step
     .macro Leave Instance,236367 >> Quittez l'instance
     .target Ponshu, le Corps de Fer
 step
-    #arrowtext Entrez le Temple
+    #arrowtext Entrez dans le Temple
     #completewith The Emperor's Gift
     .goto 709,49.76,47.48,15 >>Entrez dans le Temple
 step
@@ -8547,7 +8547,7 @@ step
     .countdown 34 >>Attendez l'apparition du |cRXP_ENEMY_Scion de Typhinius|r.
     .mob Scion of Typhinius
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     #requires Scion of Typhinius
     .isInScenario 983
     .goto 716,28.93,63.06
@@ -8782,13 +8782,13 @@ step
 step
     #include ac) Order Hall Monk Part 2@Matter of Planning-The Fight Begins
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 709,52.4,57.17
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .complete 39718,1 --1/1 Travel to Dalaran
     .timer 8,RP
 step << Horde
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 709,52.4,57.17
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .complete 39718,1 --1/1 Travel to Dalaran
@@ -8949,7 +8949,7 @@ step
     .target Seigneur Maxwell Tyrosus
     .accept 42231 >>Acceptez la quête Le mystérieux paladin
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Dame Liadrin|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Liadrin|r
     .isOnQuest 42881 --Champion: Lady Liadrin
     .goto 24,38.22,64.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Dame Liadrin|r
@@ -8958,13 +8958,13 @@ step
     .target Dame Liadrin
     .complete 42846,1 --1/1 Enlist Lady Liadrin
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .zoneskip 24,1
     .goto 24,37.63,63.97
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .complete 42231,1 --1/1 Travel to Dalaran
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .zoneskip 24,1
     .goto 24,37.63,63.97
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
@@ -9003,12 +9003,12 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .complete 42377,1 --1/1 Take the Portal to Wyrmrest Temple (Optional)
 step
-    #arrowtext Entrez dans le centre de Dalaran
+    #arrowtext Entrez au centre de Dalaran
     #completewith Wyrmrest Temple
     .goto 627,52.75,51.91,20,0
     .goto 627,49,47.36,5 >>Allez dans le centre de Dalaran
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #requires Wyrmrest Temple
     .goto 629,30.72,84.46
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
@@ -9121,7 +9121,7 @@ step
     .gossipoption 45511 >>Parlez à |cRXP_FRIENDLY_Travard|r.
     .target Travard
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 20,37.35,12.43,15,0
     .goto 20,35.12,20.33,15,0
     .goto 20,34.78,26.48,15,0
@@ -9229,13 +9229,13 @@ step
     .target Seigneur Maxwell Tyrosus
     .accept 38576 >>Acceptez la quête Rencontre à l’Espoir de Lumière
 step << Horde
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .goto 627,58.5,20.55,10,0
     .goto 627,61.89,13.63
     .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .isQuestTurnedIn 40408 --Weapons of Legend
     .goto 627,36.64,65.28,15,0
     .goto 627,32.64,69.87
@@ -9258,7 +9258,7 @@ step << Alliance
     #hidewindow
     .goto 627,32.65,69.91,30 >>Suivez la flèche
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #requires Light's Hope Sanctum
     .goto 627,32.65,69.91
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
@@ -9426,7 +9426,7 @@ step
     #completewith Orik and Tahu
     +|cRXP_WARN_Assurez-vous d'avoir une arme utilisable équipée. Sinon, équipez-en une jusqu'à ce que vous obteniez votre arme prodigieuse, ou basculez sur une spécialisation qui a déjà la sienne.|r
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Dame Liadrin|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Dame Liadrin|r
     .isOnQuest 42881 --Champion: Lady Liadrin
     .goto 24,38.22,64.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Dame Liadrin|r
@@ -9442,7 +9442,7 @@ step
     .accept 42000 >>Acceptez la quête À la recherche de la vérité
     .target Seigneur Maxwell Tyrosus
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .zoneskip 24,1
     .goto 24,37.63,63.97
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
@@ -9545,7 +9545,7 @@ step
     .goto 634,85.5,10.65,40 >>|cRXP_WARN_Attendez la fin du RP|r.
     .timer 16,RP
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 634,83.93,9.52
     .isOnQuest 42017 --Shrine of the Truthguard
     >>|cRXP_WARN_Attendez la fin du RP|r.
@@ -9606,7 +9606,7 @@ step
     .usespell 86659
     .usespell 31850
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Porte|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Porte|r
     #completewith magic and survive
     .goto 635,51.03,51.74
     .isInScenario 1082
@@ -9694,7 +9694,7 @@ step
     .turnin 42017 >>Rendez la quête Sanctuaire de Garde-Vérité
     .target Seigneur Maxwell Tyrosus
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #completewith Shrine of the Truthguard3
     .isOnQuest 42017 --Shrine of the Truthguard
     .isQuestTurnedIn 38576 --We Meet at Light's Hope
@@ -9702,7 +9702,7 @@ step << Alliance
     .goto 627,32.65,69.91
     .zone 24 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
 step << Horde
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #completewith Shrine of the Truthguard3
     .isOnQuest 42017 --Shrine of the Truthguard
     .isQuestTurnedIn 38576 --We Meet at Light's Hope
@@ -9730,7 +9730,7 @@ step << Alliance
     #hidewindow
     .goto 627,32.65,69.91,30 >>Suivez la flèche
 step << Alliance
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #requires Light's Hope Sanctum
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 627,32.65,69.91
@@ -9749,7 +9749,7 @@ step << Horde
     #hidewindow
     .goto 627,61.93,13.5,30 >>Suivez la flèche
 step << Horde
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #requires Light's Hope Sanctum
     .isQuestAvailable 38576 --We Meet at Light's Hope
     .goto 627,61.93,13.5
@@ -9988,7 +9988,7 @@ step
     .timer 27,RP
     .target Seigneur Maxwell Tyrosus
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 22,52.08,83.26
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 42773,1 --1/1 Join Maxwell Tyrosus in the tomb
@@ -10084,7 +10084,7 @@ step
     .scenario 1486,1 --Destroy Jailer Zerus
     .mob Jailer Zerus
 step
-    #arrowtext |cFFFCDC00Entrer dans la grotte|r
+    #arrowtext |cFFFCDC00Entrez dans la grotte|r
     .isInScenario 775
     .goto 676,22.26,61.13,15 >>Entrez dans la Grotte
 step
@@ -10438,7 +10438,7 @@ step
     .target Brother Larry
     .skipgossipid 45625
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .isOnQuest 41625 --The Light's Wrath
     .zoneskip 702,1
     .goto 702,49.79,80.78
@@ -10639,7 +10639,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Courroux de Lumière|r.
     .scenario 2280,1 --Subdue Light's Wrath
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     #completewith SubdueLightsWrathA
     .goto 736,60.64,20.51
     .subzone 8119 >>Cliquez sur le |cRXP_PICK_Portail|r.
@@ -10685,7 +10685,7 @@ step
     .accept 41632 >>Acceptez la quête Le don du temps
     .target Archimage Kalec
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .zoneskip 736,1
     #completewith TheNexusVaultA
     .goto 736,59.28,20.40
@@ -11392,7 +11392,7 @@ step
 step
     #include ac) Order Hall Priest Part 2@The Light and the Void-Recruit Ishanah
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .zoneskip 702,1
     .goto 702,49.79,80.59
     .zone 627 >>Cliquez sur le |cRXP_PICK_Portail pour Dalaran|r
@@ -11669,7 +11669,7 @@ step
     #completewith Blood of the Innocent2
     .goto 47,73.67,44.08,5 >>Entrez dans la maison et montez les escaliers
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Coupe|r
+    #arrowtext Cliquez sur |cRXP_PICK_Coupe|r
     #requires Blood of the Innocent2
     .goto 47,73.64,43.59
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Bol|r à l'étage.
@@ -11724,7 +11724,7 @@ step
     #completewith Skull of the Innocent
     .goto 47,73.99,48.27,10 >>Entrez dans la forge
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Crâne|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Crâne|r
     #requires Skull of the Innocent
     .goto 47,73.85,48.67
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Crâne|r.
@@ -11805,12 +11805,12 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Caisse|r
     .scenario 2549,1 --Obtain a smoke bomb from Elling Trias.
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .isInScenario 1123
     #completewith smoke bomb
     .goto 84,66.07,74.13,10 >>Entrez dans Hurlevent et la maison.
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Caisse|r
+    #arrowtext Cliquez |cRXP_PICK_Caisse|r
     #requires smoke bomb
     .isInScenario 1123
     .goto 84,66.81,73.89,8,0
@@ -11875,7 +11875,7 @@ step
     #title |cFFFCDC00Suivez la flèche|r
     .scenario 2558,1 --Meet Garona at the Pig and Whistle Tavern in Old Town.
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Porte|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Porte|r
     .goto 84,75.18,55.28
     .isInScenario 1123
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Porte|r
@@ -11891,7 +11891,7 @@ step
     .mob Gloom
     .mob Sister Althea Ebonlocke
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 84,75.04,55.42,5,0
     .goto 84,71.57,55.66,10,0
     .goto 84,70.08,52.68,15,0
@@ -11922,13 +11922,13 @@ step
     .complete 42504,1 --1/1 Obtain the Kingslayers
     .scenario 2563,1 --Wield the Kingslayers.
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 84,86.9,37.2
     .isInScenario 1123
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .scenario 2564,1 --Take the portal to Dalaran.
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .achievementComplete 42301,1
     .goto 627,28.48,48.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
@@ -11936,7 +11936,7 @@ step
     .turnin 45727 >>Rendez la quête L’union des îles
     .target Archimage Khadgar
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .achievementIncomplete 42301,1
     .goto 627,28.48,48.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
@@ -11980,7 +11980,7 @@ step
     .turnin 42504 >>Rendez la quête La lame invisible
     .target Garona Miorque
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     #requires Hall of Shadows
     #completewith Hall of Shadows2
     .goto 626,43.32,63.3,10 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Torche|r pour sortir de la salle secrète.
@@ -12230,7 +12230,7 @@ step
     .scenario 2132,1 --Defeat Lord Brinebeard
     .mob Lord Brinebeard
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 630,56.02,68.72,5,0
     .goto 630,55.27,69.92,5,0
     .goto 630,55.27,69.94,5,0
@@ -12265,7 +12265,7 @@ step
     .complete 40849,3 --1/1 Fly to Dalaran
     .target Bloodsail Gryphon
 step
-    #arrowtext Sortir du Temple
+    #arrowtext Sortez du Temple
     #completewith Fly to Dalaran
     .goto 630,56.25,67.9,35 >>Quittez le temple
 step
@@ -12277,7 +12277,7 @@ step
     .timer 12,RP
     .target Bloodsail Gryphon
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .achievementComplete 42301,1
     .goto 627,28.71,48.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
@@ -12285,7 +12285,7 @@ step
     .turnin 45727 >>Rendez la quête L’union des îles
     .target Archimage Khadgar
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Archimage Khadgar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Archimage Khadgar|r
     .achievementIncomplete 42301,1
     .goto 627,28.71,48.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Khadgar|r.
@@ -12477,7 +12477,7 @@ step
     #completewith Lucian Trias'
     +|cRXP_WARN_Assurez-vous d'avoir une arme utilisable équipée. Sinon, équipez-en une jusqu'à ce que vous obteniez votre arme prodigieuse, ou basculez sur une spécialisation qui a déjà la sienne.|r
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
     .goto 626,41.04,75.70
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Valeera Sanguinar|r
     .accept 41919 >>Acceptez la quête Les ombres révélatrices
@@ -12595,7 +12595,7 @@ step
     #completewith The Shadows Reveal2
     .goto 627,51.62,68.76,5 >>Entrez dans la Maison
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
     #requires The Shadows Reveal2
     .goto 627,51.67,70.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Valeera Sanguinar|r
@@ -12609,13 +12609,13 @@ step
     *|cRXP_WARN_Esquivez les Sentinelles des Arcanes et les tourbillons de feu|r.
     .complete 41920,1 --1/1 Rune of Portals
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     #completewith Rune of Portals
     .goto 627,56.97,46.87
     .cast 1784 >>Utilisez |T132320:0|t[Camouflage] avant de rentrer dans la maison.
     .usespell 1784
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Cristal|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cristal|r
     #requires Rune of Portals
     .goto 627,53.60,47.42
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Cristal|r
@@ -12643,7 +12643,7 @@ step
     .complete 41920,2 --1/1 Rune of Portals delivered
     .skipgossipid 45398 -- <Hand the Rune of Portals to Val'zuun.>
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
     .goto 628,67.82,63.07
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Valeera Sanguinar|r
     .turnin 41920 >>Rendez la quête Une question de subtilité
@@ -12671,7 +12671,7 @@ step
     .complete 41921,1 --1/1 Akaari confronted
     .mob Akaari Shadowgore
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
     .goto 627,49.48,41.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Valeera Sanguinar|r
     .turnin 41921 >>Rendez la quête Le piège se referme
@@ -12692,7 +12692,7 @@ step
     #completewith Traitor!
     .goto 628,67.53,62.39,5 >>Entrez dans les Égouts
 step
-    #arrowtext Parler à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Valeera Sanguinar|r
     #requires Traitor!
     .goto 628,67.53,62.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Valeera Sanguinar|r
@@ -12706,7 +12706,7 @@ step
     .timer 15,RP
     .target Val'zuun
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 628,66.73,61.50
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .complete 41924,1 --1/1 Use the Twisted Gateway
@@ -12744,13 +12744,13 @@ step
     .usespell 921
     .mob Soulkeeper
 step
-    #arrowtext Clic\n|cRXP_PICK_Cage|r
+    #arrowtext Cliquez\n|cRXP_PICK_Cage|r
     .goto 741,67.4,55.3
     .isInScenario 1078
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Cage|r
     .scenario 2473,1 --Escape the Jailer's Prison.
 step
-    #arrowtext Cliquez sur |cRXP_PICK_Caisse|r
+    #arrowtext Cliquez |cRXP_PICK_Caisse|r
     .goto 741,64.5,47.39
     .isInScenario 1078
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur la |cRXP_PICK_Caisse|r
@@ -13064,14 +13064,14 @@ step
     .turnin 43945 >>Rendez la quête Élargir vos horizons
     .target Aggramar
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .isQuestAvailable 41335 --The Elements Call
     .goto 725,36.23,74.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .accept 41335 >>Acceptez la quête L’appel des éléments
     .target Thrall
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .isQuestAvailable 41335 --The Elements Call
     .isOnQuest 41335 --The Elements Call
     .goto 725,36.23,74.90
@@ -13082,7 +13082,7 @@ step
     .target Thrall
     .skipgossipid 45219
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .isQuestAvailable 41335 --The Elements Call
     .isOnQuest 41335 --The Elements Call
     .goto 725,36.23,74.90
@@ -13114,7 +13114,7 @@ step
     .zone 379 >>Cliquez sur |cRXP_FRIENDLY_Graddoc|r
     .target Graddoc
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Xuen|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Xuen|r
     #label The Coming Storm
     .goto 379,66.90,56.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Xuen|r
@@ -13272,7 +13272,7 @@ step
     .goto 379,68.6,57.0
     .enterScenario 976 >>Entrez dans le scénario |cRXP_PICK_Maître des tempêtes|r
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Xuen|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Xuen|r
     .isInScenario 976
     .goto 379,68.6,57.0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Xuen|r
@@ -13287,7 +13287,7 @@ step
     .scenario 1993,1 --Defeat Sigurd the Giantslayer.
     .mob Sigurd the Giantslayer
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Xuen|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Xuen|r
     #completewith DefeatTheGiantslayerA
     .goto 379,69.32,52.72
     .gossipoption 45122 >>Parlez à |cRXP_FRIENDLY_Xuen|r
@@ -13302,7 +13302,7 @@ step
     .timer 53,RP de Xuen
     .mob Sigurd the Giantslayer
 step
-    #arrowtext Parlez à\n|cRXP_FRIENDLY_Xuen|r
+    #arrowtext Parlez à |cRXP_FRIENDLY_Xuen|r
     .isInScenario 976
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Xuen|r
     .goto 379,66.7,51.2
@@ -13435,14 +13435,14 @@ step
     .turnin 43945 >>Rendez la quête Élargir vos horizons
     .target Aggramar
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .isQuestAvailable 41335 --The Elements Call
     .goto 725,36.23,74.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .accept 41335 >>Acceptez la quête L’appel des éléments
     .target Thrall
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .isQuestAvailable 41335 --The Elements Call
     .isOnQuest 41335 --The Elements Call
     .goto 725,36.23,74.90
@@ -13453,7 +13453,7 @@ step
     .target Thrall
     .skipgossipid 45219
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .isQuestAvailable 41335 --The Elements Call
     .isOnQuest 41335 --The Elements Call
     .goto 725,36.23,74.90
@@ -13492,7 +13492,7 @@ step
     .complete 42931,1 --1/1 Use Stormbeak to Fly Into the Maelstrom
     .target Foudrebec
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     #label Where the Hammer Falls
     .goto 207,47.10,52.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
@@ -13594,7 +13594,7 @@ step
     .turnin 42937 >>Rendez la quête Interrogatoire musclé à Rochepointe
     .target Therazane
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .goto 207,56.54,12.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .accept 40224 >>Acceptez la quête Le marteau des profondeurs
@@ -13762,14 +13762,14 @@ step
     .turnin 43945 >>Rendez la quête Élargir vos horizons
     .target Aggramar
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .isQuestAvailable 41335 --The Elements Call
     .goto 725,36.23,74.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .accept 41335 >>Acceptez la quête L’appel des éléments
     .target Thrall
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .isQuestAvailable 41335 --The Elements Call
     .isOnQuest 41335 --The Elements Call
     .goto 725,36.23,74.90
@@ -13780,7 +13780,7 @@ step
     .target Thrall
     .skipgossipid 45219
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .isQuestAvailable 41335 --The Elements Call
     .isOnQuest 41335 --The Elements Call
     .goto 725,36.23,74.90
@@ -14069,7 +14069,7 @@ step
 step
     #include ab) Order Hall Shaman Part 1@A Ring Unbroken-Shaman at the Maelstrom
 step
-    #arrowtext Parlez à |cRXP_FRIENDLY_Thrall|r
+    #arrowtext Parlez à\n|cRXP_FRIENDLY_Thrall|r
     .goto 725,36.20,74.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .accept 41335 >>Acceptez la quête L’appel des éléments
@@ -14087,7 +14087,7 @@ step
 step
     #include ac) Order Hall Shaman Part 2@A Ring Reforged-Azeroth Needs You
 step
-    #arrowtext Cliquez |cRXP_PICK_Portail vers Dalaran|r
+    #arrowtext Cliquez sur\n|cRXP_PICK_Portail vers Dalaran|r
     .zoneskip 726,1
     .goto 726,29.81,52.02
     .zone 627 >>Cliquez sur le |cRXP_PICK_Portail pour Dalaran|r
@@ -14714,7 +14714,7 @@ step
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Crâne du Man'ari|r.
     .complete 42125,2 --1/1 Obtain the Skull of the Man'ari
 step
-    #arrowtext Cliquez\n|cRXP_PICK_Portail|r
+    #arrowtext Cliquez |cRXP_PICK_Portail|r
     .goto 680,31.36,65.90
     .isInScenario 1097
     >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
@@ -15402,7 +15402,7 @@ step
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .complete 41105,1 --1/1 Speak with Aerylia to go to Tirisfal Glades (Optional)
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .isOnQuest 41105 --The Sword of Kings
     .goto 18,13.5,56.65,100 >>Suivez la flèche
     *|cRXP_WARN_Si jamais vous êtes bloqué, reconnectez-vous|r
@@ -15421,13 +15421,13 @@ step
     .mob Ritualiste du Crépuscule
     .timer 62,RP
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 18,15.3,56.11
     .isInScenario 1037
     >>|cRXP_WARN_Attendez la fin du RP|r.
     .scenario 2204,1 --Follow and listen to Thoradin.
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 20,37.46,13.1,10,0
     .goto 20,37.29,13.18,15,0
     .goto 20,35.33,20.04,15,0
@@ -15458,7 +15458,7 @@ step
     .mob Soth'ozz the Guardian
     .mob Flesh Spawn
 step
-    #arrowtext |cFFFCDC00Suivez la flèche|r
+    #arrowtext |cFFFCDC00Suis la flèche|r
     .goto 20,37.61,67.86,15,0
     .goto 20,41.57,82.39,15,0
     .goto 20,44.23,89.03,15,0
