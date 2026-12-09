@@ -310,6 +310,15 @@ local GetContainerItemID = C_Container and C_Container.GetContainerItemID or _G.
 local GetContainerItemInfo = C_Container and C_Container.GetContainerItemInfo or _G.GetContainerItemInfo
 local GetItemCooldown = addon.GetItemCooldown
 
+local function IsBankOpened()
+    if C_Bank and C_Bank.CanUseBank and C_Bank.CanUseBank(0) then
+        return true
+    else
+        local _, isBankOpened = GetContainerNumFreeSlots(BANK_CONTAINER);
+        return isBankOpened
+    end
+end
+
 addon.recentTurnIn = {}
 addon.recentAccept = {}
 
@@ -5122,7 +5131,7 @@ end
 function addon.PutItemInBank(bagContents)
     if not addon.settings.profile.enableBankAutomation or not BANK_CONTAINER then return end
 
-    local _, isBankOpened = GetContainerNumFreeSlots(BANK_CONTAINER);
+    local isBankOpened = IsBankOpened();
     if CursorHasItem() and isBankOpened then
         local bank = {BANK_CONTAINER}
         local firstBankTab = Enum and Enum.BagIndex and Enum.BagIndex.CharacterBankTab_1
@@ -5223,7 +5232,7 @@ end
 function addon.DepositItems(itemList)
     if not addon.settings.profile.enableBankAutomation or not BANK_CONTAINER then return end
 
-    local _, isBankOpened = GetContainerNumFreeSlots(BANK_CONTAINER);
+    local isBankOpened = IsBankOpened();
     if itemList and isBankOpened then
         if type(itemList) ~= "table" then itemList = {itemList} end
     else
@@ -5253,7 +5262,7 @@ end
 function addon.IsItemInBags(itemList, reverseLogic)
     if not BANK_CONTAINER then return end
 
-    local _, isBankOpened = GetContainerNumFreeSlots(BANK_CONTAINER);
+    local isBankOpened = IsBankOpened();
     if itemList and isBankOpened then
         if type(itemList) ~= "table" then itemList = {itemList} end
     else
@@ -5316,7 +5325,7 @@ end
 function addon.WithdrawItems(itemList)
     if not addon.settings.profile.enableBankAutomation or not BANK_CONTAINER then return end
 
-    local _, isBankOpened = GetContainerNumFreeSlots(BANK_CONTAINER);
+    local isBankOpened = IsBankOpened();
     if itemList and isBankOpened then
         if type(itemList) ~= "table" then itemList = {itemList} end
     else
@@ -5346,7 +5355,7 @@ end
 function addon.IsItemInBank(itemList, reverseLogic)
     if not BANK_CONTAINER then return end
 
-    local _, isBankOpened = GetContainerNumFreeSlots(BANK_CONTAINER);
+    local isBankOpened = IsBankOpened();
     if itemList and isBankOpened then
         if type(itemList) ~= "table" then itemList = {itemList} end
     else
