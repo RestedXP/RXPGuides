@@ -348,7 +348,7 @@ step
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-2607.91,-475.180
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Darsok|r
-    >>Il est en haut de la tour
+    >>Il est au sommet de la tour
     .accept 867 >>Acceptez la quête Les harpies pillardes
     .target Darsok Swiftdagger
 step << Orc/Troll
@@ -397,7 +397,7 @@ step
     .goto 1413/1,-3021.35,-231.96,20,0
     .goto 1413/1,-3029.46,261.25
     .use 4926 >> Ramassez le |cRXP_PICK_Chen's Empty Keg|r sur le sol et commencez la quête
-    >>Attendez qu'il revienne si il n'est pas là
+    >>Attendez qu'il réapparaisse si il n'est pas là
     .collect 4926,1,819 --Collect Chen's Empty Keg
     .accept 819 >> Acceptez la quête Tonneau vide de Chen
     .isOnQuest 872
@@ -560,7 +560,7 @@ step << Orc Shaman/Troll Shaman/Tauren Shaman
 step << Orc Shaman/Troll Shaman/Tauren Shaman
     .goto 1413/1,-3029.46,261.25
     .use 4926 >> Ramassez le |cRXP_PICK_Chen's Empty Keg|r sur le sol et commencez la quête
-    >>Attendez qu'il revienne si il n'est pas là
+    >>Attendez qu'il réapparaisse si il n'est pas là
     .collect 4926,1,819 --Collect Chen's Empty Keg
     .accept 819 >> Acceptez la quête Tonneau vide de Chen
 step 
@@ -573,6 +573,7 @@ step
     #completewith RatchetEnter
     .goto 1413/1,-3851.27,-526.53,100,0
     >>Tuez les |cRXP_ENEMY_Zhevra Runners|r. Dépouillez-les pour leur |cRXP_LOOT_Hooves|r
+    >>|cRXP_WARN_Assurez-vous de tuer les |cRXP_ENEMY_Zhevra|r de niveau inférieur près de la rivière|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
     .isOnQuest 872
@@ -615,7 +616,7 @@ step << Undead Warrior/Skyborne Warrior
 step << Undead Warrior/Skyborne Warrior
     #optional
     #completewith BaronLongshore
-    +Équipez l'[Espadon] lorsque vous passez au niveau 16
+    +Équipez l'[Espadon] lorsque vous passez niveau 16
     .use 2024
     .itemcount 2024,1
     .itemStat 16,QUALITY,<7
@@ -730,7 +731,7 @@ step << Rogue
 step << skip
     #optional
     #completewith BaronLongshore
-    +|cRXP_WARN_Équipez la seconde|r |T135343:0|t[Cimeterre] |cRXP_WARN_dans votre main gauche|r
+    +Équipez la seconde [Cimeterre] dans votre main gauche
     .use 2027
     .itemcount 2027,1
     .itemStat 17,QUALITY,<7
@@ -776,7 +777,7 @@ step
 step << Orc Rogue/Troll Rogue
     #optional
 	#completewith SouthSea
-	>>Tuez |cRXP_ENEMY_Tazan|r. Dépouillez-le pour sa |cRXP_LOOT_Sacoche|r
+	>>Tuez |cRXP_ENEMY_Tazan|r. Dépouillez-le pour sa |cRXP_LOOT_Satchel|r
     >>|cRXP_WARN_Il apparaît dans le premier camp et patrouille en montant la colline|r
 	.complete 1963,1 --Tazan's Satchel (1)
     .unitscan Tazan
@@ -790,7 +791,7 @@ step
     .goto 1413/1,-3818.84,-1707.52,50,0
     .goto 1413/1,-3724.60,-1746.71,50,0
     >>Tuez |cRXP_ENEMY_Baron Longshore|r. Dépouillez-le pour sa |cRXP_LOOT_Tête|r
-    >>Il se trouve dans l'un des camps
+    >>Vous pourrez le trouver dans l'un des camps
     .complete 895,1 --Baron Longshore's Head (1)
     .unitscan Baron Longshore
 step
@@ -824,7 +825,7 @@ step << Orc Rogue/Troll Rogue
     .goto 1413/1,-3677.99,-1392.00,50,0
     .goto 1413/1,-3895.600,-1365.000,50,0
     .goto 1413/1,-3826.300,-1487.300,50,0
-	>>Tuez |cRXP_ENEMY_Tazan|r. Dépouillez-le pour sa |cRXP_LOOT_Sacoche|r
+	>>Tuez |cRXP_ENEMY_Tazan|r. Dépouillez-le pour sa |cRXP_LOOT_Satchel|r
     >>|cRXP_WARN_Il apparaît dans le premier camp et patrouille en montant la colline|r
 	.complete 1963,1 --Tazan's Satchel (1)
     .unitscan Tazan
@@ -847,7 +848,7 @@ step
     .turnin 1492 >>Rendez Maître des quais Dizzywig
     .turnin 890 >>Rendez la quête La livraison perdue
     .accept 892 >>Acceptez la quête La livraison perdue
-    --.accept 896 >>Accept Miner's Fortune
+    .accept 896 >>Acceptez la quête La bonne fortune d'un mineur pauvre << Tauren/Hunter/Orc Shaman/Troll Shaman
     .target Wharfmaster Dizzywig
 step
     .goto 1413/1,-3728.66,-835.29
@@ -866,7 +867,7 @@ step << Undead Warrior/Skyborne Warrior
 step << Undead Warrior/Skyborne Warrior
     #optional
     #completewith FlyToXroads1
-    +Équipez l'[Espadon] lorsque vous passez au niveau 16
+    +Équipez l'[Espadon] lorsque vous passez niveau 16
     .use 2024
     .itemcount 2024,1
     .itemStat 16,QUALITY,<7
@@ -1016,7 +1017,7 @@ step
     .mob Zhevra Runner
 step << Tauren Druid
     #completewith DruidTraining1
-    .cast 18960 >>Lancer [Téléportation : Reflet-de-Lune]
+    .cast 18960 >>Lancez [Téléportation : Reflet-de-Lune]
     .zoneskip Moonglade
 step << Tauren Druid
     .goto 1450/1,-2593.82,7866.90
@@ -1049,6 +1050,14 @@ step << Tauren
     .turnin 6362 >>Rendez la quête Voyage vers les Pitons-du-Tonnerre
     .accept 6363 >>Acceptez la quête Tal, le maître des coursiers du vent
     .target Ahanu
+    .isOnQuest 6362
+step << Tauren
+    #optional
+    .goto 1456/1,40.72,-1238.97--c:Thunder Bluff,45.6,55.9
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ahanu|r
+    .accept 6363 >>Acceptez la quête Tal, le maître des coursiers du vent
+    .target Ahanu
+    .isQuestTurnedIn 6362
 step << Tauren Shaman
     .goto 1456/1,269.92,-980.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tigor|r
@@ -1099,6 +1108,7 @@ step << Tauren
     .turnin 6363 >>Rendez la quête Tal, le maître des coursiers du vent
     .accept 6364 >>Acceptez la quête Retourner vers Jahan
     .target Tal
+    .isQuestTurnedIn 6362
 step << Tauren
     #label FlyXroads2
     #completewith HidesTurnIn
@@ -1138,20 +1148,20 @@ step << Tauren
 step << Troll Hunter/Orc Hunter
     .goto 1413/1,-2612.98,-411.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Barg|r
-    >>|cRXP_BUY_Achetez des|r [Flèche pointue] |cRXP_BUY_à Kayren|r
+    >>|cRXP_BUY_Achetez des|r [Flèche grossières] |cRXP_BUY_à Barg|r
     .collect 2515,1200,850,1 << Hunter --Sharp Arrow (1200)
     .target Barg
 step << Tauren Hunter
     .goto 1413/1,-2612.98,-411.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Barg|r
-    >>|cRXP_BUY_Achetez des|r [Balle lourde] |cRXP_BUY_à Barg|r
+    >>|cRXP_BUY_Achetez des|r [Balle lourde] |cRXP_BUY_à Kennah|r
     .collect 2519,1000,850,1 << Hunter --Heavy Shot (1000)
     .target Barg
 step << Troll Hunter/Orc Hunter/Skyborne Hunter
     .goto 1413/1,-2556.23,-351.54
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Uthrok|r
     .vendor >> |cRXP_BUY_Achetez un|r [|cRXP_FRIENDLY_Bon arc long|r] |cRXP_BUY_à Uthrok si il en a en stock et faites un stock de flèches|r
-    >>Si il n'est pas disponible, achetez un [Arc renforcé] à la place
+    >>Si il n'est pas disponible, achetez à la place un [Arc renforcé]
     .collect 2515,1200,870,1 << Hunter --Sharp Arrow (1200)
     .target Uthrok
     .isOnQuest 903
@@ -1729,12 +1739,12 @@ step
     .skill firstaid,<1,1
 step
     #completewith next
-    .skill firstaid,50 >> Fabriquez des [Bandages épais en lin] jusqu'à ce que votre compétence de [Premiers soins] soit de 50 ou plus
+    .skill firstaid,50 >> Créez des [Bandages épais en lin] jusqu'à ce que votre compétence en [Premiers soins] soit de 50 ou plus
     .skill firstaid,<1,1
 step
     .goto 1454/1,-4160.01,1483.17
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Arnok|r
-    >>Passez cette étape si vous avez pas assez d'[Étoffe de lin] pour monter votre compétence à 50
+    >>Passez cette étape si vous n'avez pas assez d'[Etoffe de lin] pour atteindre une compétence de 50
     .train 3274 >> Apprenez Premiers soins compagnon
     .target Arnok
     .skill firstaid,<40,1
@@ -1760,7 +1770,7 @@ step << Priest
     .xp <18,1
 step << Mage
     .goto 1454/1,-4218.64,1473.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |r |cRXP_FRIENDLY_Pephredo|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Pephredo|r
     .train 2120 >> Apprenez vos sorts de classe
     .target Pephredo
     .xp <16,1
@@ -1768,7 +1778,7 @@ step << Mage
 step << Mage
     #optional
     .goto 1454/1,-4218.64,1473.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |r |cRXP_FRIENDLY_Pephredo|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Pephredo|r
     .train 3140 >> Apprenez vos sorts de classe
     .target Pephredo
     .xp <18,1
@@ -1976,7 +1986,7 @@ step
 step << Rogue
     .goto 1454/1,-4284.42,1771.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Shenthul|r
-    .train 1804 >> Apprenez [Crochetage]
+    .train 1804 >> Montez le niveau de votre [Crochetage]
     .train 921 >> Apprenez [Vol à la tire]
     .accept 2379 >> Acceptez la quête Zando'zan
     .target Shenthul
@@ -2140,6 +2150,9 @@ step
     .mob Searing Blade Warlock
     .isOnQuest 5725
 step
+    #completewith OrgTurnins
+    .zone Orgrimmar >>Sortez du Gouffre de Ragefeu
+step
     .goto 1454/1,-4376.29,1802.43--c:Orgrimmar,49.6,50.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Neeru Fireblade|r
     .turnin 5761 >>Rendez la quête Tuer la bête
@@ -2166,6 +2179,7 @@ step
     .target Neeru Fireblade
     .isQuestTurnedIn 5728
 step
+    #label OrgTurnins
     .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
     .turnin 5730 >> Rendez la quête Ennemis cachés
@@ -2185,9 +2199,11 @@ RXPGuides.RegisterGuide([[
 #next 18-21 Les Tarides
 
 step
+    #optional
     #sticky
     #completewith EnterRoL
     .subzone 16611 >> Vous devriez maintenant trouver un groupe pour les Ruines de Lordaeron
+    .isQuestAvailable 447
 step
     #completewith next
     .zone Durotar >> Quittez Orgrimmar
@@ -2311,13 +2327,14 @@ step
     .target Theodore Griffs::11835
     .isQuestTurnedIn 451
 step
-    .goto 1458/0,415.400,1389.900,50,0
-    .goto 1458/0,373.500,1362.200,50,0
-    .goto 1458/0,341.400,1434.800,50,0
-    .goto 1458/0,369.400,1467.800,50,0
-    .goto 1458/0,427.900,1413.700,50,0
-    .goto 1458/0,438.100,1352.900,50,0
-    .goto 1458/0,396.100,1308.800,50,0
+    #completewith UCPickups
+    .goto 1458/0,374.41,1464.82,10,0
+    .goto 1458/0,429.48,1409.26,10,0
+    .goto 1458/0,438.40,1376.62,10,0
+    .goto 1458/0,429.39,1340.83,10,0
+    .goto 1458/0,402.81,1315.17,10,0
+    .goto 1458/0,365.30,1304.410,10 >>Entrez dans le Quartier Royal
+step
     .goto 1458/0,316.000,1304.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Morbin Plaie-lumineuse::266484|r
     .accept 92421 >>Acceptez la quête Justice de la Lumière
@@ -2441,6 +2458,12 @@ step
     .mob Vile Fin Lakestalker
     .mob Vile Fin Oracle
     .isQuestTurnedIn 447
+step
+    #optional
+    #sticky
+    #completewith EnterRoL
+    .subzone 16611 >> Vous devriez maintenant chercher un groupe pour les Ruines de Lordaeron
+    .isQuestComplete 451
 step
     #completewith EnterRoL
     .zone Undercity >>Voyagez à Undercity
@@ -2903,7 +2926,7 @@ step
 step << Hunter
     .goto 1413/1,-2612.98,-411.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Barg|r
-    >>|cRXP_BUY_Achetez des|r [Flèche pointue] |cRXP_BUY_à Kayren|r
+    >>|cRXP_BUY_Achetez des|r [Flèche grossières] |cRXP_BUY_à Barg|r
     .collect 2515,1800,888,1 << Hunter --Sharp Arrow (1800)
     .target Barg
 step
@@ -2938,7 +2961,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sputtervalve|r
     .turnin 902 >>Rendez la quête Samophlange
     .target Sputtervalve
-step << skip
+step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3796.55,-985.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dizzywig|r
     .turnin 896 >> Rendez la quête La bonne fortune d'un mineur pauvre
@@ -3194,13 +3217,13 @@ step
     .itemcount 5165,1
 step << Hunter
     .goto 1413/1,-2556.23,-351.54
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Uthrok|r|cRXP_BUY_. Achetez un|r [Carquois moyen] |cRXP_BUY_à Uthrok|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Uthrok|r|cRXP_BUY_. Achetez un|r [Carquoi moyen] |cRXP_BUY_à Uthrok|r
     .collect 11362,1,896,1 --Medium Quiver (1)
     .collect 2515,2200,896,1 --Sharp Arrow (2200)
     .target Uthrok
 step << Druid
     #completewith DruidTraining2
-    .cast 18960 >>Lancer [Téléportation : Reflet-de-Lune]
+    .cast 18960 >>Lancez [Téléportation : Reflet-de-Lune]
     .zoneskip Moonglade
 step << Druid
     .goto 1450/1,-2593.82,7866.90
@@ -3502,7 +3525,7 @@ step << Warrior
 step << Rogue/Hunter/Warrior/Shaman/Druid
     #optional
     #completewith FlytoXroads
-    +Équipez le [|cRXP_FRIENDLY_Wolf Bracers|r]
+    +Équipez les [|cRXP_FRIENDLY_Wolf Bracers|r]
     .use 4794
     .itemcount 4794,1
     .itemStat 9,ITEM_MOD_ARMOR_SHORT,<37
@@ -3706,7 +3729,7 @@ step << Warlock
     .dungeon DM
 step << Mage
     .goto 1454/1,-4218.64,1473.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |r |cRXP_FRIENDLY_Pephredo|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Pephredo|r
     .train 3140 >> Apprenez vos sorts de classe
     .target Pephredo
     .xp <18,1
@@ -3715,7 +3738,7 @@ step << Mage
 step << Mage
     #optional
     .goto 1454/1,-4218.64,1473.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |r |cRXP_FRIENDLY_Pephredo|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Pephredo|r
     .train 1953 >> Apprenez vos sorts de classe
     .target Pephredo
     .xp <20,1
@@ -4022,7 +4045,7 @@ step << !Tauren !Skyborne
     .goto 1413/1,-1891.48,-2391.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Mangletooth|r
     .aura 16618 >>|cRXP_WARN_S'il vous reste 10|r |T134128:0|t[|cRXP_LOOT_Joyaux de sang|r] |cRXP_WARN_, utilisez-les pour obtenir|r |T136022:0|t[L'esprit du vent] |cRXP_WARN_auprès de|r |cRXP_FRIENDLY_Mutiledent|r
-    >>Passez cette étape si vous pouvez voler jusqu'à Thunder Bluff
+    >>Passez cette étape si vous pouvez voler jusqu'à Pitons-du-Tonnerre
     .itemcount 5075,10
     .target Mangletooth
     .train 2645,1 << Shaman --skip if ghost wolf trained
@@ -4057,7 +4080,7 @@ step << Troll Hunter/Orc Hunter/Undead Warrior/Warlock/Priest
 step << Rogue !Skyborne
     .goto 1456/1,89.46,-1286.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ansekhwa|r
-    .train 198 >>Acheter la compétence pour porter des masses à deux mains
+    .train 198 >>Acheter la compétence pour porter des masses à une main
     .target Ansekhwa
 step << skip --Rogue
     .goto 1456/1,110.13,-1299.65
@@ -4101,7 +4124,6 @@ step
     .target Innkeeper Pala
     .bindlocation 1638
     .isQuestAvailable 6442
-    .dungeon !WC
 step << Hunter
     #completewith HunterTraining2
     .goto 1456/1,-123.26,-1394.49,60 >> Voyagez au sommet du chasseur
@@ -4220,18 +4242,18 @@ step << Shaman
     .isNotOnQuest 1528,2985,2986
 step
     #completewith next
-    .skill firstaid,80 >> Fabriquez des  [Bandages épais en lin] jusqu'à ce que votre compétence en [Premiers soins] soit de 80 ou plus
+    .skill firstaid,80 >> Fabriquez des [Bandages épais en lin] jusqu'à ce que votre compétence de [Premiers soins] soit de 80 ou plus
     .skill firstaid,<1,1
 step
     .goto 1456/1,206.88,-997.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Pand|r
-    >>Passez cette étape si vous n'avez pas assez d'Etoffe de lin pour atteindre un niveau de compétence de 80
-    .train 3277 >> Apprenez  [Bandage en laine]
-    .train 7934 >> Apprenez [Anti-venin] << Rogue
+    >>Passez cette étape si vous n'avez pas assez d'[Etoffe de lin] pour atteindre une compétence de 80
+    .train 3277 >> Apprenez [Bandage en laine]
+    .train 7934 >> Apprenez [Anti-Venin] << Rogue
     .target Pand Stonebinder
     .skill firstaid,<1,1
 step << Rogue
-    >>Fabriquez un [Anti-venin] si vous avez trouvé des [Petites glandes à venin]
+    >>Fabriquez des [Anti-Venin] si vous avez trouvé des [Petites glandes à venin]
     >>Gardez-les pour plus tard
     .collect 6452,1 --Anti Venom
     .itemcount 1475,1
@@ -4288,7 +4310,7 @@ step << Druid
     .target Turak Runetotem
 step << Druid
     #completewith next
-    .cast 18960 >>Lancer [Téléportation : Reflet-de-Lune]
+    .cast 18960 >>Lancez [Téléportation : Reflet-de-Lune]
     .zoneskip Moonglade
 step << Druid
     .goto 1450/1,-2678.76,8019.94
@@ -4365,7 +4387,7 @@ step << Druid Skyborne
     .accept 98738 >>Acceptez la quête Bénédiction de l’esprit du Grand félin du vent
 step << Druid
     #completewith next
-    .cast 18960 >>Lancer [Téléportation : Reflet-de-Lune]
+    .cast 18960 >>Lancez [Téléportation : Reflet-de-Lune]
     .zoneskip Moonglade
 step << Druid
     .goto 1450/1,-2678.200,8021.500
@@ -4391,7 +4413,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Turak|r
-    .turnin 98362 >>Rendez la quête Vers les Pitons-du-Tonnerre
+    .turnin 98362 >>Rendre la quête aux Pitons-du-Tonnerre
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05
@@ -4469,11 +4491,11 @@ step << Hunter
 step << Hunter
     .goto 1456/1,26.31,-1167.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Kuna|r
-    >>|cRXP_BUY_Achetez des|r [Flèche pointues] |cRXP_BUY_à Kuna|r
+    >>|cRXP_BUY_Achetez des|r [Flèche grossières] |cRXP_BUY_à Narina|r
     .collect 2515,1600,493,1 << Hunter --Sharp Arrow (1600)
     .target Kuna Corne-Tonnerre
 step
-    #completewith next
+    #completewith Leaders
     .goto 1456/1,26.1,-1196.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tal|r
     .fly Crossroads >>Volez à la Croisée
@@ -4701,7 +4723,7 @@ step
 step
     #requires Gems
     #completewith next
-    +|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Disciple of Naralex|r à l'entrée des Cavernes des Lamentations. Escortez-le jusqu'à |cRXP_FRIENDLY_Naralex|r
+    +|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Disciple of Naralex|r à l'entrée des Cavernes des Lamentations. Escortez-le sans qu'il ne meurt jusqu'à |cRXP_FRIENDLY_Naralex|r
     .target Disciple of Naralex
     .skipgossip
 step
@@ -4844,6 +4866,27 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Mebok|r
     .accept 1221 >> Acceptez la quête Racines de Feuillebleue
     .target Mebok Mizzyrix
+step
+    #label RatchetPickups
+    >>Ramassez le |cRXP_LOOT_Bâton de commandement de Sniffetarin|r, le |cRXP_LOOT_Manuel d'utilisateur de Sniffetarin|r et la |cRXP_LOOT_Caisse percée|r à côté de |cRXP_FRIENDLY_Mebok|r
+    .collect 6684,1,1221,1 -- Snufflenose Command Stick
+    .goto 1413/1,-3694.20,-928.32--c:The Barrens,62.340,37.607
+    .collect 5897,1,1221,1 -- Snufflenose Owner's Manual
+    .goto 1413/1,-3693.39,-929.40
+    .collect 5880,1,1221,1 -- Crate With Holes
+    .goto 1413/1,-3692.48,-929.200
+    .isOnQuest 1221
+step
+    .goto The Barrens,62.639,37.421,-1
+    .goto The Barrens,62.680,37.395,-1
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Plipluche|r ou à |cRXP_FRIENDLY_Zikkel|r
+    .bankdeposit 6684,5897,5880 >> Déposez les objets suivants dans votre banque:
+    >>|T135474:0|t[Bâton de commandement de Sniffetarin Bâton]
+    >>|T133735:0|t[Manuel du propriétaire de Snufflenose]
+    >>|T132765:0|t[Caisse avec des trous]
+    .target Fuzruckle
+    .target Zikkel
+    .isOnQuest 1221
 step
     .goto 1413/1,-3770.20,-928.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bigglefuzz|r
@@ -5181,7 +5224,7 @@ step << Warlock
     .use 6626
 step << Warlock
     .goto 1454/1,-4377.13,1804.77
-    >>Tuez les |cRXP_ENEMY_Summoned Succubus|r
+    >>Tuez la |cRXP_ENEMY_Summoned Succubus|r
     .complete 1513,1 --Kill Summoned Succubus (1)
     .mob Summoned Succubus
     .use 6626
@@ -5249,7 +5292,7 @@ step << Priest/Warlock
     .target Katis
 step << Mage
     .goto 1454/1,-4218.64,1473.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |r |cRXP_FRIENDLY_Pephredo|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Pephredo|r
     .train 2138 >> Apprenez vos sorts de classe
     .target Pephredo
     .xp <22,1
@@ -5257,14 +5300,14 @@ step << Mage
 step << Mage
     #optional
     .goto 1454/1,-4218.64,1473.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |r |cRXP_FRIENDLY_Pephredo|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Pephredo|r
     .train 2121 >> Apprenez vos sorts de classe
     .target Pephredo
     .xp <24,1
 step << Mage
     .goto 1454/1,-4222.85,1474.94
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Thuul|r en haut de la hutte
-    .train 3567 >> Apprenez [Téléportation: Orgrimmar]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à|r |cRXP_FRIENDLY_Thuul|r tout en haut de la hutte
+    .train 3567 >> Apprenez [Téléportation : Orgrimmar]
     .target Thuul
 step << Troll Priest
     .goto 1454/1,-4179.79,1452.580
@@ -5340,7 +5383,7 @@ step << Rogue
     .goto 1413/1,-2927.11,1236.18
     >>Au sommet de la tour vous trouverez |cRXP_ENEMY_Gallywix|r. Dépouillez-le pour sa |cRXP_LOOT_Tête|r
     >>Utilisez [Embuscade] pour réduire ses PV de moitié. Utilisez [Suriner] pour récupérer votre énergie et utilisez [Évasion]
-	>>Rappelez-vous d'utiliser une potion et un [Thé aux chardons] si nécessaire
+	>>N'oubliez pas d'utiliser une Potion et un [Thé aux chardons] si nécessaire
     .complete 2478,4 --Gallywix's Head (1)
     .mob Grand Foreman Puzik Gallywix
     --VV Video?
@@ -5451,13 +5494,13 @@ step << skip --Rogue
     .collect 3137,1,6544,1 --Deadly Throwing Axe (200)
     .target Trak'gen
 step << Rogue
-    >>Si vous avez un [Anti-Venin], utilisez-en un pour vous guérir du [Toucher de Zanzil]
+    >>Si vous avez des [Anti-Venin], utilisez-en un pour pour guérir du [Toucher de Zanzil]
     .itemcount 6452,1
     .use 6452
     .aura -9991
 step << Rogue
     #optional
-    .destroy 8051 >> Détruisez le [Lance-fusée] de vos sacs, il n'est plus utile
+    .destroy 8051 >> Détruisez le [Lance-fusée] de vos sacs, vous n'en aurez plus besoin
     .destroy 8066 >> Détruisez le [Sifflet de Fizzule] de vos sacs, il n'est plus nécessaire
 step
     #optional

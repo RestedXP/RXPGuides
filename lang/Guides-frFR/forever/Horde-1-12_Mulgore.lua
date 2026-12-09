@@ -206,7 +206,7 @@ step
 step
     .goto 1412/1,-247.00,-2899.21--c:Mulgore,44.67,76.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Brave Windfeather|r
-    >>Elle patrouille dans les alentours
+    >>Elle patrouille aux alentours
     .accept 3376 >>Acceptez la quête La fin de Brochaigu !
     .target Brave Windfeather
 step << Warrior
@@ -249,7 +249,7 @@ step << Shaman
 step << Druid
     .goto 1412/1,-279.37,-2893.73--c:Mulgore,45.30,76.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kawnie Softbreeze|r
-    >>|cRXP_BUY_Achetez des|r [Refreshing Spring Water] |cRXP_BUY_à Shara|r
+    >>|cRXP_BUY_Achetez des|r [Eau de source] |cRXP_BUY_à K'waii|r
 	.collect 159,5,383,1 --Collect Refreshing Spring Water (10)
     .target Kawnie Softbreeze
     .money <0.0025
@@ -375,7 +375,7 @@ step
     #optional
     #completewith next
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Brave Windfeather|r
-    >>Elle patrouille dans les alentours
+    >>Elle patrouille aux alentours
     .turnin 3376 >>Rendez la quête La fin de Brochaigu !
     .target Brave Windfeather
 step
@@ -386,7 +386,7 @@ step
 step
     .goto 1412/1,-247.00,-2899.21--c:Mulgore,44.67,76.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Brave Windfeather|r
-    >>Elle patrouille dans les alentours
+    >>Elle patrouille aux alentours
     .turnin 3376 >>Rendez la quête La fin de Brochaigu !
     .target Brave Windfeather
 step << Shaman
@@ -406,7 +406,7 @@ step
 step << Shaman
     #completewith CallofEarth
     #label Rock
-    .goto 1412/1,-712.98,-3018.05,30 >> Parlez vers le rocher--c:Mulgore,53.74,80.15
+    .goto 1412/1,-712.98,-3018.05,30 >> Voyagez vers le rocher--c:Mulgore,53.74,80.15
 step << Shaman
     #completewith next
     #requires Rock
@@ -506,7 +506,7 @@ step
     .goto 1412/1,-363.000,-2490.700
     >>|cRXP_WARN_Tapez /assis près du feu de camp et attendez une minute jusqu'à ce que vous obteniez le buff "Avantages du camp"|r
     .complete 96605,1 --|1/1 Use the /sit emote near the campfire
-    .macro Sit,134400 >>Asseyez-vous
+    .macro Sit,134400 >>Asseyez-vous 
     .timer 59, RP
     .complete 96605,2 --|Gain the Boosted Rest buff
 step
@@ -707,7 +707,7 @@ step
     .goto 1412/1,-363.000,-2490.700
     >>|cRXP_WARN_Tapez /assis près du feu de camp et attendez une minute jusqu'à ce que vous obteniez le buff "Avantages du camp"|r
     .complete 96605,1 --|1/1 Use the /sit emote near the campfire
-    .macro Sit,134400 >>Asseyez-vous
+    .macro Sit,134400 >>Asseyez-vous 
     .timer 59, RP
     .complete 96605,2 --|Gain the Boosted Rest buff
 step
@@ -841,7 +841,7 @@ step
     .goto 1412/1,-399.07,-2378.95--c:Mulgore,47.63,61.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Jhwana|r
     >>|cRXP_BUY_Achetez du|r [Lait frais] |cRXP_BUY_à Delaniel|r << Shaman/Druid
-    >>|cRXP_BUY_Achetez des|r [Pain sorti du four] |cRXP_BUY_à Delaniel|r << Warrior
+    >>|cRXP_BUY_Achetez des|r [Pain sorti du four] |cRXP_BUY_à Jhwana|r << Warrior
     .vendor >> Vendez tout ce dont nous n'avez pas besoin
     .collect 1179,10,746,1 << Shaman/Druid --Ice Cold Milk (10)
     .collect 4541,10,746,1 << Warrior --Freshly Baked Bread (10)
@@ -936,7 +936,7 @@ step
     #label Vision
     .goto 1412/1,-405.75,-2243.32--c:Mulgore,47.76,57.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Zarlman|r
-    >>Ne suivez pas le loup qui vient d'apparaître
+    >>Ne suivez pas le loup qui va apparaître
     .turnin 771 >>Rendez la quête Le Rite de vision
     .accept 772 >>Acceptez la quête Le Rite de vision
     .target Zarlman Two-Moons
@@ -1287,7 +1287,7 @@ step
     #label KyleFed2
     .goto 1412/1,-347.70,-2364.91--c:Mulgore,46.63,61.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Innkeeper Kauth|r
-    >>|cRXP_BUY_Achetez du|r [Lait frais] |cRXP_BUY_à Grosk|r << Shaman/Druid
+    >>|cRXP_BUY_Achetez du|r [Lait frais] |cRXP_BUY_à Kauth|r << Shaman/Druid
     >>|cRXP_BUY_Achetez des|r [Pain sorti du four] |cRXP_BUY_à Kauth|r << Warrior
     .vendor >> Vendez tout ce dont nous n'avez pas besoin << !Hunter
     .collect 1179,10,746,1 << Shaman/Druid --Ice Cold Milk (10)
@@ -1684,7 +1684,7 @@ step
 step << Hunter
     .goto 1412/1,-289.65,-2275.51--c:Mulgore,45.50,58.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Kennah|r
-    >>|cRXP_BUY_Achetez des|r [Balle lourde] |cRXP_BUY_à Barg|r << Hunter
+    >>|cRXP_BUY_Achetez des|r [Balle lourde] |cRXP_BUY_à Kennah|r << Hunter
     .collect 2519,1000,6061,1 << Hunter --Heavy Shot (1000)
     .target Kennah Hawkseye
 step
@@ -1729,7 +1729,7 @@ step << Hunter
     .goto 1412/1,-154.53,-2152.56,50,0--c:Mulgore,42.87,54.88
     .goto 1412/1,-44.59,-2177.22,50,0--c:Mulgore,40.73,55.60
     .goto 1412/1,24.77,-2239.89,50,0--c:Mulgore,39.38,57.43
-    .use 15914 >> Utilisez votre [Bâtonnet de domptage] sur un |cRXP_ENEMY_Adult Plainstrider|r à la portée maximale
+    .use 15914 >> Utilisez votre [Bâtonnet de domptage] sur un |cRXP_ENEMY_Adult Plainstrider|r à distance maximale
     .complete 6061,1 --Tame an Adult Plainstrider (1)
     .mob Adult Plainstrider
 step << Hunter
@@ -1774,7 +1774,7 @@ step
     .goto 1412/1,-399.07,-2378.95--c:Mulgore,47.63,61.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Jhwana|r
     >>|cRXP_BUY_Achetez du|r [Lait frais] |cRXP_BUY_à Delaniel|r << Shaman/Druid
-    >>|cRXP_BUY_Achetez des|r [Pain sorti du four] |cRXP_BUY_à Delaniel|r << Warrior
+    >>|cRXP_BUY_Achetez des|r [Pain sorti du four] |cRXP_BUY_à Jhwana|r << Warrior
     .collect 1179,20,818,1 << Shaman/Druid --Ice Cold Milk (20)
     .collect 4541,20,818,1 << Warrior --Freshly Baked Bread (20)
     .target Innkeeper Grosk
@@ -2008,7 +2008,7 @@ step << Hunter
     .target Hesuwa Thunderhorn
 step << Hunter
     #completewith ReturntoJahan
-    +Mettez [Dressage des bêtes] sur vos barres d'action. Pour apprendre des compétences à votre familier
+    +Mettez [Dressage des bêtes] sur vos Barres d'Action. Pour apprendre des compétences à votre familier
 step << Shaman/Druid
     .goto 1456/1,89.46,-1286.50--c:Thunder Bluff,40.93,62.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ansekhwa|r
@@ -2083,7 +2083,7 @@ step << Tauren Druid
     .skipgossip
 step << Tauren Druid
     #completewith next
-    .cast 18960 >>Lancer [Téléportation : Reflet-de-Lune]
+    .cast 18960 >>Lancez [Téléportation : Reflet-de-Lune]
 step << Tauren Druid
     .goto 1450/1,-2678.76,8019.94--c:Moonglade,56.21,30.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dendrite|r
@@ -2443,7 +2443,7 @@ step
 step
     .goto 1413/1,-2607.91,-475.18--c:The Barrens,51.62,30.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Darsok|r
-    >>Il est en haut de la tour
+    >>Il est au sommet de la tour
     .accept 867 >>Acceptez la quête Les harpies pillardes
     .target Darsok Swiftdagger
 step

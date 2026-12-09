@@ -139,10 +139,10 @@ step << Priest/Mage/Warlock
     .itemcount 11288,<1 --Greater Magic Wand (1)
 step << Rogue
     .goto StormwindClassic,74.64,52.82
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne l'homme de la nuit|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne|r
     >>|cRXP_WARN_Assurez-vous d'apprendre|r |T136058:0|t[Crochetage] |cRXP_WARN_comme vous en aurez besoin pour votre quête de classe Voleur bientôt|r
     .trainer >> Apprenez vos sorts de classe
-    .train 1804 >> Apprenez [Crochetage]
+    .train 1804 >> Montez le niveau de votre [Crochetage]
     .target Osborne the Night Man
 step << Rogue
     #completewith next
@@ -904,7 +904,7 @@ step << Rogue
     .zoneskip Westfall
 step << Rogue
     .goto StormwindClassic,74.64,52.82
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne l'homme de la nuit|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne|r
     >>|cRXP_WARN_Faites attention à la gestion de l'argent à partir de maintenant. Vous aurez besoin de 75 pièces d'argent de côté pour votre arrivée dans les Paluns afin de débloquer une rune|r
     .trainer >> Apprenez vos sorts de classe
     .target Osborne the Night Man
@@ -1015,7 +1015,7 @@ step << Rogue
     .goto Westfall,71.01,75.72,30,0
     .goto Westfall,69.58,73.07,30,0
     >>|T133644:0|tUtilisez [Vol à la tire] sur le |cRXP_ENEMY_Malformed Defias Drone|r. Volez-lui la |cRXP_LOOT_Defias Tower Key|r
-    >>Vous devez être en [Camouflage] pour utiliser [Vol à la tire]
+    >>Vous devez être en [Camouflage] pour utiliser votre [Vol à la tire]
     >>|cRXP_WARN_Le |cRXP_ENEMY_Malformed Defias Drone|r apparaissent à l'entrée de la tour, puis font le tour de celle-ci|r
     >>Faites attention car il fait BEAUCOUP de dégâts. Si vous perdez votre [Camouflage], utilisez vite votre [Sprint] pour vous enfuir
     .complete 2359,2 --Collect Defias Tower Key (x1)
@@ -1090,7 +1090,7 @@ step << !Dwarf Rogue
     .goto 1453,43.070,26.155
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Shaina Fuller|r
     >>Si vous avez un ami |cFFF48CBAPaladin|r ou |cFFFF7C0ADruid|r demandez-leur de vous enlever le debuff [Toucher de Zanzil]
-    .train 7934 >> Apprenez [Anti-Venin]
+    .train 7934 >> Apprenez [Anti-Venom]
     .aura -9991
     .itemcount 6452,<1 --Anti-Venom (<1)
 step << !Dwarf Rogue
@@ -1393,7 +1393,7 @@ step << Warrior
     .target Ilsa Corbin
 step << Rogue
     .goto StormwindClassic,74.65,52.83
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne l'homme de la nuit|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne|r
     >>|cRXP_WARN_Assurez-vous qu'il vous reste 75 pièces d'argent après avoir appris vos sorts. Vous en aurez besoin pour débloquer une rune bientôt. N'achetez que les sorts essentiels si vous en avez besoin|r
     .train 1856 >> |cRXP_WARN_Assurez-vous d'apprendre |T132331:0|t[Disparition].|r |cRXP_WARN_Vous en aurez besoin pour débloquer une rune bientôt|r
     .trainer >> Apprenez vos sorts de classe
@@ -1420,7 +1420,7 @@ step
 step << Warlock
     .goto Ironforge,51.1,8.7,15,0
     .goto Ironforge,50.343,5.657
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Briarthorn|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Eglantine|r
     .trainer >> Apprenez vos sorts de classe
     .target Briarthorn
 step << Warlock
