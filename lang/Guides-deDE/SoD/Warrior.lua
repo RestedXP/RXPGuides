@@ -46,7 +46,7 @@ step << Warrior
     .goto Dun Morogh,20.9,75.7,40,0
     .goto Dun Morogh,22.7,79.3,40,0
     .goto Dun Morogh,20.9,75.7
-    >>Tötet |cRXP_ENEMY_Frostmane Troll Whelps|r. Plündert sie für |T134419:0|t[|cRXP_FRIENDLY_Rune of Siegesrausch|r]
+    >>Tötet |cRXP_ENEMY_Trollwelpen der Frostmane|r. Plündert sie für die |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrauschs|r]
     .collect 204806,1
     .mob Frostmane Troll Whelp
     .train 403470,1

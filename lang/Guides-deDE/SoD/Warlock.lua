@@ -101,7 +101,7 @@ step << Undead
 step
     #season 2
     .goto Tirisfal Glades,24.60,59.45
-    >>Plündert |cRXP_PICK_Verlorenes Versteck|r in der Höhle für die |T134419:0|t[|cRXP_FRIENDLY_Rune der Heimsuchung|r]
+    >>Plündert die |cRXP_PICK_Verlorene Kiste|r in der Höhle für die |T134419:0|t[|cRXP_FRIENDLY_Rune der Heimsuchung|r]
     .collect 205230,1 --Rune of Haunting (1)
     .train 403919,1
 step

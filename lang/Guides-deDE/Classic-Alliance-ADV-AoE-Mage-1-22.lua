@@ -1101,7 +1101,7 @@ step
     .goto Ironforge,40.84,44.59,20,0
     .goto Ironforge,35.30,32.76,20,0
     .goto Ironforge,27.60,11.06,20,0
-    .goto Ironforge,27.17,8.58,10 >>Reist zu |cRXP_FRIENDLY_Dink|r
+    .goto Ironforge,27.17,8.58,10 >>Reist in Richtung |cRXP_FRIENDLY_Dink|r
 step
     .goto Ironforge,27.17,8.58
     >>Sprich mit |cRXP_FRIENDLY_Dink|r

@@ -32,14 +32,14 @@ step << Priest !NightElf
 step << Human Paladin
     #optional
     .goto StormwindClassic,39.80,29.77
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin -2998 >> Gebt die Quest Foliant der Offenbarung ab
     .accept 1641 >> Akzeptiert die Quest Der Foliant der Offenbarung
     .turnin 1641 >> Gebt die Quest Der Foliant der Offenbarung ab
     .target Duthorian Rall
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .accept 1641 >> Akzeptiert die Quest Der Foliant der Offenbarung
     .turnin 1641 >> Gebt die Quest Der Foliant der Offenbarung ab
     .target Duthorian Rall
@@ -50,7 +50,7 @@ step << Human Paladin
     .use 6775
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin 1642 >>Gebt die Quest Der Foliant der Offenbarung ab
     .accept 1643 >>Akzeptiert die Quest Der Foliant der Offenbarung
     .target Duthorian Rall

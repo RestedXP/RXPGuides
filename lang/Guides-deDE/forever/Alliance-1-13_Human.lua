@@ -846,27 +846,25 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sam Sarsaparilla|r
     .turnin 95998 >> Gebt die Quest Die große weite Welt ab
     .accept 96626 >> Akzeptiert die Quest Grundlagen des Zeltens: Kochkunst
-    .accept 97924 >> Akzeptiert Grundlagen des Zeltens: Kürschnerei
+--    .accept 97924 >> Accept Camping 101: Skinning
     .target Sam Sarsaparilla
-    .skill skinning,<1,1 -- shows if skinning is >1
-step
-    .goto 1429/0,-22.99,-9404.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Gebt die Quest Die große weite Welt ab
-    .accept 96626 >> Akzeptiert die Quest Grundlagen des Zeltens: Kochkunst
-    .accept 97921 >> Akzeptiert Grundlagen des Zeltens : Kräuterkunde
-    .target Sam Sarsaparilla
-    .skill herbalism,<1,1 -- shows if herbalism is >1
-step
-    .goto 1429/0,-22.99,-9404.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Gebt die Quest Die große weite Welt ab
-    .accept 96626 >> Akzeptiert die Quest Grundlagen des Zeltens: Kochkunst
-    .accept 97923 >> Akzeptiert Grundlagen des Zeltens: Bergbau
-    .target Sam Sarsaparilla
-    .skill mining,<1,1 -- shows if mining is >1
-
---Add turnins for skinning/herb/mining later
+--    .skill skinning,<1,1 -- shows if skinning is >1
+--step
+--    .goto 1429/0,-22.99,-9404.71
+--    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
+--    .turnin 95998 >> Turn in The Great Outdoors
+--    .accept 96626 >> Accept Camping 101: Cooking
+--    .accept 97921 >> Accept Camping 101: Herbalism
+--    .target Sam Sarsaparilla
+--    .skill herbalism,<1,1 -- shows if herbalism is >1
+--step
+--    .goto 1429/0,-22.99,-9404.71
+--    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
+--    .turnin 95998 >> Turn in The Great Outdoors
+--    .accept 96626 >> Accept Camping 101: Cooking
+--    .accept 97923 >> Accept Camping 101: Mining
+--    .target Sam Sarsaparilla
+--    .skill mining,<1,1 -- shows if mining is >1
 
 step
     .goto 1429/0,-22.99,-9404.71
@@ -1793,9 +1791,9 @@ step
     .goto 1429/0,-347.02,-9487.76,50,0--c:1429,54.236,66.888
     >>Tötet |cRXP_ENEMY_Murlocs|r und |cRXP_ENEMY_Murlocbachläufer|r. Plündert sie für |cRXP_LOOT_Kristalltangwedel|r
     >>Plündert die |cRXP_PICK_Schrotthaufen|r auf dem Boden für |cRXP_LOOT_Glänzender Plunder|r. |cRXP_WARN_Falls ihr diese aufgrund zu vieler|cRXP_ENEMY_Murlocs|r nicht plündern könnt, überspringt dieses Ziel|r
-    .complete 99128,2 -- Murloc slain (7)
+    .complete 99128,1 -- Murloc slain (7)
     .mob +Murloc
-    .complete 99128,1 -- Murloc Streamrunners slain (4)
+    .complete 99128,2 -- Murloc Streamrunners slain (4)
     .mob +Murloc Streamrunner
     .complete 112,1 --Collect Crystal Kelp Frond (x4)
     .mob +Murloc
@@ -1820,9 +1818,9 @@ step
     .goto 1429/0,-380.59,-9471.17,50,0--c:1429,55.203,66.171
     .goto 1429/0,-347.02,-9487.76,50,0--c:1429,54.236,66.888
     >>Tötet |cRXP_ENEMY_Murlocs|r und |cRXP_ENEMY_Murlocbachläufer|r. Plündert sie für |cRXP_LOOT_Kristalltangwedel|r
-    .complete 99128,2 -- Murloc slain (7)
+    .complete 99128,1 -- Murloc slain (7)
     .mob +Murloc
-    .complete 99128,1 -- Murloc Streamrunners slain (4)
+    .complete 99128,2 -- Murloc Streamrunners slain (4)
     .mob +Murloc Streamrunner
     .complete 112,1 --Collect Crystal Kelp Frond (x4)
     .mob +Murloc
@@ -3726,7 +3724,7 @@ step << Mage/Paladin
     .goto 1455/0,-992.68,-4742.08,20,0
     .goto 1455/0,-928.40,-4635.61,20,0 << Paladin
     .goto 1455/0,-931.8,-4627.59,20,0 << Mage
-    .goto 1455/0,-928.40,-4614.51,12 >>Reist zu |cRXP_FRIENDLY_Dink|r << Mage
+    .goto 1455/0,-928.40,-4614.51,12 >>Reist in Richtung |cRXP_FRIENDLY_Dink|r << Mage
     .goto 1455/0,-896.47,-4601.65,12 >>Reisen zu |cRXP_FRIENDLY_Brandur Ironhammer|r << Paladin
 step << Mage
     .goto 1455/0,-928.40,-4614.51
@@ -4762,7 +4760,7 @@ step << Priest/Paladin
     .goto 1453/0,809.52,-8579.22,20 >> Lauf zur Kathedrale in Sturmwind
 step << Human Paladin
     .goto 1453/0,845.95,-8545.70
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .accept 1641 >> Akzeptiert die Quest Der Foliant der Offenbarung
     .turnin 1641 >> Gebt die Quest Der Foliant der Offenbarung ab
     .target Duthorian Rall
@@ -4773,7 +4771,7 @@ step << Human Paladin
     .use 6775
 step << Human Paladin
     .goto 1453/0,845.95,-8545.70
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin 1642 >>Gebt die Quest Der Foliant der Offenbarung ab
     .accept 1643 >>Akzeptiert die Quest Der Foliant der Offenbarung
     .target Duthorian Rall

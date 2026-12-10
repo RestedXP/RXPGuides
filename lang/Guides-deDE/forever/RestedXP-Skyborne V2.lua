@@ -130,6 +130,7 @@ step << Skyborne
     .target Rorian the Dayseeker::251361
 step << Skyborne
     #completewith Harmony in Balance
+    .isOnQuest 92474 -- Falling With Style
     .goto 2521,42.06,23.48
     >>Während ihr vom Turm fallt, benutzt |T132845:0|t[Luftwandeln] und zielt auf den Questgeber.
     *Ihr könnt auch einfach springen und auf dem Boden den Knopf spammen.
@@ -610,6 +611,21 @@ step << Horde
     .goto 2521,42.07,23.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
     .turnin 92469,1 >>Gebt die Quest Rückkehr zu Rorian ab
+    .target Rorian the Dayseeker::251361
+step << Horde
+    #loop
+    .goto 2521/2991,1795.300,4142.800,40,0
+    .goto 2521/2991,1712.900,4141.200,40,0
+    .goto 2521/2991,1744.200,3977.300,40,0
+    .goto 2521/2991,1840.300,3911.600,40,0
+    >>Tötet |cRXP_ENEMY_Juvenile Vuldrens::250873|r und |cRXP_ENEMY_Pesky Cirrusflies::251169|r.
+    .xp 4 >>Farmt bis Stufe 4.
+    .mob Juvenile Vuldren::250873
+    .mob Pesky Cirrusfly::251169
+step << Horde
+    .xp <4,1
+    .goto 2521,42.07,23.49
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
     .accept 92471 >>Akzeptiert die Quest Aetheen von den Winden -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Horde Skyborne
@@ -665,12 +681,27 @@ step << Alliance
     .goto 2521,42.07,23.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
     .turnin 92469,1 >>Gebt die Quest Rückkehr zu Rorian ab
+    .target Rorian the Dayseeker::251361
+step << Alliance
+    #loop
+    .goto 2521/2991,1795.300,4142.800,40,0
+    .goto 2521/2991,1712.900,4141.200,40,0
+    .goto 2521/2991,1744.200,3977.300,40,0
+    .goto 2521/2991,1840.300,3911.600,40,0
+    >>Tötet |cRXP_ENEMY_Juvenile Vuldrens::250873|r und |cRXP_ENEMY_Pesky Cirrusflies::251169|r.
+    .xp 4 >>Farmt bis Stufe 4.
+    .mob Juvenile Vuldren::250873
+    .mob Pesky Cirrusfly::251169
+step << Alliance
+    .xp <4,1
+    .goto 2521,42.07,23.49
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
     .accept 92471 >>Akzeptiert die Quest Aetheen von den Winden -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Alliance Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian der Tagsucher::251361|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
     .target Rorian the Dayseeker::251361
     .turnin 92474 >>Gebt die Quest Fallen mit Stil ab
 step << Alliance Druid
@@ -1648,15 +1679,19 @@ step
 step
     #label Pilfered Windstone Finish
     #loop
-    .goto 2521/2991,1577.400,3611.000,40,0
-    .goto 2521/2991,1521.500,3516.300,70,0
-    .goto 2521/2991,1471.300,3518.700,60,0
+    .goto 2521/2991,1577.400,3611.000,50,0
+    .goto 2521/2991,1521.500,3516.300,60,0
+    .goto 2521/2991,1471.300,3518.700,40,0
+    .goto 2521/2991,1496.200,3470.400,60,0
     .goto 2521/2991,1510.100,3608.000,20,0
     .goto 2521/2991,1451.300,3628.200,25,0
     .goto 2521/2991,1460.200,3663.700,25,0
     .goto 2521/2991,1466.700,3695.500,25,0
     .goto 2521/2991,1411.300,3716.800,25,0
     .goto 2521/2991,1413.000,3683.500,25,0
+    .goto 2521/2991,1453.400,3647.800,20,0
+    .goto 2521/2991,1467.500,3619.800,20,0
+    .goto 2521/2991,1496.400,3622.700,20,0
     >>Tötet |cRXP_ENEMY_Hochlandbanditen::251918|r. Plündert sie für |T5172975:0|t[|cRXP_LOOT_Gestohlene Windsteine|r].
     .complete 92517,1 --|10/10 Highlands Bandit slain
     .complete 93319,1 --|10/10 Pilfered Windstone
@@ -6722,14 +6757,14 @@ step << Alliance
     #requires Magical City of Dalaran
     .isQuestComplete 94946
     .goto 1416/0,438.93,448.88
-    >>|cRXP_WARN_Springt nicht früh vom Zeppelin ab, da ihr von der Plattform gestoßen werden könnt|r.
+    >>|cRXP_WARN_Springt nicht zu früh vom Zeppelin ab, da ihr möglicherweise vom Podium heruntergestoßen werdet|r.
     *|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
     .target Denaaris Stargale::259084
     .turnin 94946 >>Gebt die Quest Die magische Stadt Dalaran ab
 step << Alliance
     #requires Magical City of Dalaran
     .goto 1416/0,438.93,448.88
-    >>|cRXP_WARN_Springt nicht zu früh vom Zeppelin ab, da ihr möglicherweise vom Podium heruntergestoßen werdet|r.
+    >>|cRXP_WARN_Springt nicht früh vom Zeppelin ab, da ihr von der Plattform gestoßen werden könnt|r.
     *|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
     .target Denaaris Stargale::259084
     .accept 94947 >>Akzeptiert die Quest Willkommen in Azeroth
@@ -6837,7 +6872,7 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Hochlord Bolvar Fordragon::1748|r |cRXP_WARN_in der Burg|r.
     .target Highlord Bolvar Fordragon::1748
     .turnin 94947 >>Gebt die Quest Willkommen in Azeroth ab
-    .accept 93963 >>Akzeptiert die Quest Erkundung der Allianz
+--    .accept 93963 >>Accept Exploring the Alliance
     .accept 98021 >>Akzeptiert die Quest Reise zur Späherkuppe << !Hunter
 
 

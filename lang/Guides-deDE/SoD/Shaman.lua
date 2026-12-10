@@ -61,7 +61,7 @@ step
     .goto Mulgore,31.59,48.19,40,0
     .goto Mulgore,33.10,47.69,40,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .collect 206975,1 --Artifact Storage Key (1)
     .mob Bael'dun Digger
     .mob Bael'dun Appraiser
@@ -84,7 +84,7 @@ step
     .goto The Barrens,55.44,27.35,50,0
     .goto The Barrens,54.99,26.79,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Razormane Thornweaver
     .mob Razormane Water Seeker
     .mob Razormane Hunter
@@ -102,7 +102,7 @@ step
     .goto The Barrens,55.09,15.00,50,0
     .goto The Barrens,55.62,14.86,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Hecklefang Hyena
     .mob Savannah Prowler
     .mob Savannah Huntress
@@ -126,7 +126,7 @@ step
     .goto The Barrens,37.33,16.23,50,0
     .goto The Barrens,38.64,17.49,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Witchwing Slayer
     .mob Witchwing Windcaller
     .mob Witchwing Ambusher
@@ -153,7 +153,7 @@ step
     .goto Stonetalon Mountains,69.89,53.54,50,0
     .goto Stonetalon Mountains,70.84,56.97,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Venture Co. Logger
     .mob Venture Co. Deforester
     .mob Venture Co. Operator
@@ -255,7 +255,7 @@ step
     .goto Durotar,58.41,58.17,50,0
     .goto Durotar,56.21,58.51,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Kul Tiras Sailor
     .mob Kul Tiras Marine
     .itemStat 18,QUALITY,2
@@ -278,7 +278,7 @@ step
     .goto The Barrens,55.44,27.35,50,0
     .goto The Barrens,54.99,26.79,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Razormane Thornweaver
     .mob Razormane Water Seeker
     .mob Razormane Hunter
@@ -296,7 +296,7 @@ step
     .goto The Barrens,55.09,15.00,50,0
     .goto The Barrens,55.62,14.86,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Hecklefang Hyena
     .mob Savannah Prowler
     .mob Savannah Huntress
@@ -320,7 +320,7 @@ step
     .goto The Barrens,37.33,16.23,50,0
     .goto The Barrens,38.64,17.49,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Witchwing Slayer
     .mob Witchwing Windcaller
     .mob Witchwing Ambusher
@@ -347,7 +347,7 @@ step
     .goto Stonetalon Mountains,69.89,53.54,50,0
     .goto Stonetalon Mountains,70.84,56.97,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde mit|r |T136026:0|t[Erdschock] |cRXP_WARN_auf ihnen mindestens einmal. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Effekt zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Venture Co. Logger
     .mob Venture Co. Deforester
     .mob Venture Co. Operator
@@ -767,7 +767,7 @@ step
     .goto The Barrens,37.33,16.23,50,0
     .goto The Barrens,38.64,17.49,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde, denen ihr Schaden mit einem Naturschaden-Zauber (|r|T136026:0|t[Erdschock]|cRXP_WARN_), einem Frostschaden-Zauber (|r|T135849:0|t[Frostschock]|cRXP_WARN_), und einem Feuer-Zauber (|r|T135813:0|t[Flammenschock]|cRXP_WARN_) mindestens einmal zugefügt habt. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Witchwing Slayer
     .mob Witchwing Windcaller
     .mob Witchwing Ambusher
@@ -794,7 +794,7 @@ step
     .goto Stonetalon Mountains,69.89,53.54,50,0
     .goto Stonetalon Mountains,70.84,56.97,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde, denen ihr Schaden mit einem Naturschaden-Zauber (|r|T136026:0|t[Erdschock]|cRXP_WARN_), einem Frostschaden-Zauber (|r|T135849:0|t[Frostschock]|cRXP_WARN_), und einem Feuer-Zauber (|r|T135813:0|t[Flammenschock]|cRXP_WARN_) mindestens einmal zugefügt habt. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Venture Co. Logger
     .mob Venture Co. Deforester
     .mob Venture Co. Operator
@@ -946,7 +946,7 @@ step
     .goto Silverpine Forest,45.81,86.37,50,0
     .goto Silverpine Forest,44.26,84.37,50,0
     .aura 408828 >>|cRXP_WARN_Tötet Feinde, denen ihr Schaden mit einem Naturschaden-Zauber (|r|T136026:0|t[Erdschock]|cRXP_WARN_), einem Frostschaden-Zauber (|r|T135849:0|t[Frostschock]|cRXP_WARN_), und einem Feuer-Zauber (|r|T135813:0|t[Flammenschock]|cRXP_WARN_) mindestens einmal zugefügt habt. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber zu erhalten|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Valdred Moray
     .mob Dalin Forgewright
     .mob Haggard Refugee
@@ -1379,7 +1379,7 @@ step
     .goto Durotar,58.41,58.17,50,0
     .goto Durotar,56.21,58.51,50,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Kul Tiras Sailor
     .mob Kul Tiras Marine
     .itemStat 18,QUALITY,2
@@ -1402,7 +1402,7 @@ step
     .goto The Barrens,55.44,27.35,50,0
     .goto The Barrens,54.99,26.79,50,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Razormane Thornweaver
     .mob Razormane Water Seeker
     .mob Razormane Hunter
@@ -1420,7 +1420,7 @@ step
     .goto The Barrens,55.09,15.00,50,0
     .goto The Barrens,55.62,14.86,50,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Hecklefang Hyena
     .mob Savannah Prowler
     .mob Savannah Huntress
@@ -1444,7 +1444,7 @@ step
     .goto The Barrens,37.33,16.23,50,0
     .goto The Barrens,38.64,17.49,50,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Witchwing Slayer
     .mob Witchwing Windcaller
     .mob Witchwing Ambusher
@@ -1471,7 +1471,7 @@ step
     .goto Stonetalon Mountains,69.89,53.54,50,0
     .goto Stonetalon Mountains,70.84,56.97,50,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Venture Co. Logger
     .mob Venture Co. Deforester
     .mob Venture Co. Operator
@@ -1572,7 +1572,7 @@ step
     .goto Mulgore,53.40,65.49,30,0
     .goto Mulgore,53.19,66.51,30,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Venture Co. Hireling
     .mob Venture Co. Laborer
     .itemStat 18,QUALITY,2
@@ -1589,7 +1589,7 @@ step
     .goto Mulgore,62.85,45.30,30,0
     .goto Mulgore,64.87,43.32,30,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Venture Co. Worker
     .mob Venture Co. Supervisor
     .itemStat 18,QUALITY,2
@@ -1612,7 +1612,7 @@ step
     .goto The Barrens,55.44,27.35,50,0
     .goto The Barrens,54.99,26.79,50,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Razormane Thornweaver
     .mob Razormane Water Seeker
     .mob Razormane Hunter
@@ -1630,7 +1630,7 @@ step
     .goto The Barrens,55.09,15.00,50,0
     .goto The Barrens,55.62,14.86,50,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Hecklefang Hyena
     .mob Savannah Prowler
     .mob Savannah Huntress
@@ -1654,7 +1654,7 @@ step
     .goto The Barrens,37.33,16.23,50,0
     .goto The Barrens,38.64,17.49,50,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Witchwing Slayer
     .mob Witchwing Windcaller
     .mob Witchwing Ambusher
@@ -1681,7 +1681,7 @@ step
     .goto Stonetalon Mountains,69.89,53.54,50,0
     .goto Stonetalon Mountains,70.84,56.97,50,0
     .aura 408828 >>|cRXP_WARN_Greift Feinde bis zur niedrigen Gesundheit an, wirkt|r |T136048:0|t[Blitzschlag] |cRXP_WARN_auf sie, um sie zu töten. Macht dies 10 Mal, um den|r |T136116:0|t[Inspiriert] |cRXP_WARN_Stärkungszauber|r
-    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde, die Erfahrung geben, anwenden, um Stapel zu erhalten|r
+    >>|cRXP_WARN_HINWEIS: Ihr müsst dies auf Feinde wirken, die Erfahrung geben, um Stapel zu erhalten|r
     .mob Venture Co. Logger
     .mob Venture Co. Deforester
     .mob Venture Co. Operator

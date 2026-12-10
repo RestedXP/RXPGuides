@@ -69,7 +69,7 @@ step
     .train 401760,1
     .xp <2,1
 step
-    .train 401760 >>|cRXP_WARN_Benutzt die|r |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r |cRXP_WARN_um zu erlernen|r |T133816:0|t[Handschuhe prägen - Eislanze]
+    .train 401760 >>|cRXP_WARN_Benutzt die|r |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r |cRXP_WARN_zum Erlernen von|r |T133816:0|t[Handschuhe prägen - Eislanze]
     .use 203751
     .itemcount 203751,1 -- Spell Notes: CALE ENCI (1)
     .xp <2,1
@@ -77,7 +77,7 @@ step
     #optional
     #label IceLance2
     #completewith Research2
-    .goto Elwynn Forest,48.33,41.90,15 >>Betretet Abtei von Nordhain
+    .goto Elwynn Forest,48.33,41.90,15 >>Betretet die Abtei von Nordhain
     .isOnQuest 77620
     .xp <2,1
 step
@@ -155,7 +155,7 @@ step
     .train 401760,1
     .xp <2,1
 step
-    .train 401760 >>|cRXP_WARN_Benutzt die|r |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r |cRXP_WARN_um zu erlernen|r |T133816:0|t[Handschuhe prägen - Eislanze]
+    .train 401760 >>|cRXP_WARN_Benutzt die|r |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r |cRXP_WARN_zum Erlernen von|r |T133816:0|t[Handschuhe prägen - Eislanze]
     .use 203751
     .itemcount 203751,1 -- Spell Notes: CALE ENCI (1)
     .xp <2,1
@@ -229,7 +229,7 @@ step
     .train 401760,1
     .xp <2,1
 step
-    .train 401760 >>|cRXP_WARN_Benutzt die|r |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r |cRXP_WARN_um zu erlernen|r |T133816:0|t[Handschuhe prägen - Eislanze]
+    .train 401760 >>|cRXP_WARN_Benutzt die|r |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r |cRXP_WARN_zum Erlernen von|r |T133816:0|t[Handschuhe prägen - Eislanze]
     .use 203751
     .itemcount 203751,1 -- Spell Notes: CALE ENCI (1)
     .xp <2,1
@@ -312,7 +312,7 @@ step
     .train 401760,1
     .xp <2,1
 step
-    .train 401760 >>|cRXP_WARN_Benutzt die|r |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r |cRXP_WARN_um zu erlernen|r |T133816:0|t[Handschuhe prägen - Eislanze]
+    .train 401760 >>|cRXP_WARN_Benutzt die|r |T134939:0|t|cRXP_FRIENDLY_[Zaubernotizen: NSZEIELA]|r |cRXP_WARN_zum Erlernen von|r |T133816:0|t[Handschuhe prägen - Eislanze]
     .use 203751
     .itemcount 203751,1 -- Spell Notes: CALE ENCI (1)
     .xp <2,1

@@ -67,8 +67,8 @@ step << Rogue
     .goto Teldrassil,59.674,42.613
     >>|cRXP_WARN_Geht die Rampe auf den Aldrassil-Baum hinauf und springt auf das Dach|r
     >>|cRXP_WARN_Der |cRXP_PICK_Götze|r befindet sich oben auf dem Dach|r
-    >>Öffnet |cRXP_PICK_Götze|r. Plündert |T134419:0|t|cRXP_LOOT_[Rune des Schattenschlags]|r
-    >>|cRXP_WARN_Falls ihr Schwierigkeiten habt, auf das Dach zu springen, versucht über das Geländer zu springen, während ihr die Rampe hinabläuft|r
+    >>Öffnet den |cRXP_PICK_Götzen|r. Plündert ihn für die |T134419:0|t|cRXP_LOOT_[Rune des Schattenschlags]|r
+    >>|cRXP_WARN_Falls ihr Schwierigkeiten habt, auf das Dach zu springen, versucht über das Geländer zu springen, während ihr die Rampe hinablauft|r
     .collect 204795,1 -- Rune of Shadowstrike (1)
     .train 400105,1
 step << Rogue
@@ -92,7 +92,7 @@ step << Rogue
     .goto Elwynn Forest,26.1,89.9,70,0
     .goto Elwynn Forest,25.2,92.7,70,0
     .goto Elwynn Forest,27.0,93.9
-    >>|T133644:0|t[Taschendiebstahl] |cRXP_ENEMY_Riverpaw Outrunners|r und |cRXP_ENEMY_Riverpaw Schlaffi|r. Plündert sie für |T134327:0|t[|cRXP_LOOT_Bottom-Links Karte Piece]|r
+    >>|T133644:0|t[Taschendiebstahl] |cRXP_ENEMY_Kundschafter der Flusspfoten|r und |cRXP_ENEMY_Wichte der Flusspfoten|r. Plündert sie für das |T134327:0|t[|cRXP_LOOT_Linke untere Kartenteil]|r
     >>|cRXP_WARN_Ihr müsst in|r |T132320:0|t[Verstohlenheit] |cRXP_WARN_sein, um|r |T133644:0|t[Taschendiebstahl] zu nutzen
     .collect 203787,1 -- Bottom-Left Map Piece (1)
     .mob Riverpaw Outrunner

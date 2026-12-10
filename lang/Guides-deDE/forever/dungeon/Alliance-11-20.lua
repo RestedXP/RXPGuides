@@ -14,7 +14,7 @@ RXPGuides.RegisterGuide([[
 step
     #include RestedXP Forever Route (A)\14-16 Dunkelküste@WashedA-DarkshoreEndNE
 step
-    #include RestedXP Forever Route (A)\15-16 Loch Modan@SWBoat-IFExit
+    #include RestedXP Forever Route (A)\14-16 Loch Modan@SWBoat-IFExit
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Feuerbräu|r
     .goto 1455/0,-856.69,-4841.490
@@ -103,7 +103,7 @@ step
     .turnin 96390 >> Gebt die Quest Erstickt sie im Keim ab
     .target Earthseer Farsen
 step
-    #include RestedXP Forever Route (A)\15-16 Loch Modan@LochEnter-LochEnd
+    #include RestedXP Forever Route (A)\14-16 Loch Modan@LochEnter-LochEnd
 step << NightElf Druid
     #completewith next
 	.cast 18960 >> Caste Teleportieren: Moonglade
@@ -113,6 +113,7 @@ step << Druid
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Silva Fil'naveth|r
 	.fly Teldrassil >>Fliegt nach Rutheran
 	.target Silva Fil'naveth
+    .skipgossipid 97066
 step << Druid
     #completewith next
     .goto 1438/1,965.7958,8780.9475
@@ -800,6 +801,7 @@ step
     .accept 92744 >>Akzeptiert die Quest Murlochkiemen
 step
     #optional
+    #sticky
     .abandon 102 >> Brecht die Quest Auf Patrouille durch Westfall ab
     >>|cRXP_WARN_Ihr werdet diese Quest in diesem Guide nicht abschließen|r
 step
@@ -835,6 +837,22 @@ step
     .goto 1436/0,1602.67,-10629.67,75 >> Reist zu Alexston's Bauernhof
     >>|cRXP_WARN_Arbeitet an der Vervollständigung der anderen Questziele, während ihr dorthin reist|r
 step
+    .goto 1436/0,1748.27,-10672.13
+    >>Öffne |cRXP_PICK_Alexstons Truhe|r. Plündert sie für |cRXP_LOOT_Ein einfacher Kompass|r
+    >>|cRXP_WARN_Vermeidet die Mobs vor dem brennenden Gebäude. Sammelt die Beute von hinten, neben dem Schornstein. Benutzt den Schornstein, um den Zaubern der |cRXP_ENEMY_Plünderer|r auszuweichen, falls nötig|r
+    .complete 399,1 --A Simple Compass (1)
+    .isOnQuest 399
+step
+    #optional
+    .goto 1436/0,1707.2116,-10583.0227
+    >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
+    .accept 79008 >> Akzeptiert die Quest ... und diese Notiz, die Ihr gefunden habt.
+    .subzoneskip 219,1 -- Alexston Farmstead
+step
+    .goto 1436/0,1404.200,-10290.900
+    .use 254545 >>|cRXP_WARN_Benutzt das|r |T236996:0|t[Set für Brunnenwasserproben] |cRXP_WARN_am Brunnen von Molsens-Hof|r
+    .complete 92742,2 --|1/1 Molsen Farm Water Sample
+step
     #optional
     .itemcount 255007,10 -- only accepting this quest if they bought a bunch of isosprings from AH
     .goto 1436/0,1213.400,-10153.800
@@ -862,12 +880,6 @@ step
     .collect 814,5,103,1,1 --Flask of Oil (5)
     .complete 92909,1 -- Golem Isosprings (14)
     .complete 92909,2 -- Harvester Gyrostabilizer (5)
-step
-    .goto 1436/0,1748.27,-10672.13
-    >>Öffne |cRXP_PICK_Alexstons Truhe|r. Plündert sie für |cRXP_LOOT_Ein einfacher Kompass|r
-    >>|cRXP_WARN_Vermeidet die Mobs vor dem brennenden Gebäude. Sammelt die Beute von hinten, neben dem Schornstein. Benutzt den Schornstein, um den Zaubern der |cRXP_ENEMY_Plünderer|r auszuweichen, falls nötig|r
-    .complete 399,1 --A Simple Compass (1)
-    .isOnQuest 399
 step
     #completewith bennytime
     >>Tötet |cRXP_ENEMY_Junger Geiferzahn|r und |cRXP_ENEMY_Junger Fleischreißer|r. Plündert sie für |cRXP_LOOT_Sehniges Geierfleisch|r, |cRXP_LOOT_Geiferzahnschnauze|r und |cRXP_LOOT_Geiferzahnleber|r
@@ -1119,21 +1131,6 @@ step
     .itemcount 255007,14 -- Golem Isospring (14)
     .itemcount 255010,5 -- Harvester Gyrostabilizer (5)
 step
-    #completewith next
-    >>Tötet |cRXP_ENEMY_Fallensteller der Defias|r und |cRXP_ENEMY_Schmuggler der Defias|r. Plündert sie für |T133694:0|t|cRXP_LOOT_Rotes Lederkopftuch|r
-    >>|cRXP_WARN_Dies ist ein dynamisches Respawn-Gebiet, was bedeutet, dass die Gegner erneut erscheinen, wenn ihr genug von ihnen tötet|r
-    .complete 12,1 -- Defias Trapper slain (15)
-    .mob +Defias Trapper
-    .complete 12,2 -- Defias Smuggler slain (15)
-    .mob +Defias Smuggler
-    .complete 153,1 -- Red Leather Bandana (15)
-    .mob +Defias Trapper
-    .mob +Defias Smuggler
-step
-    .goto 1436/0,1404.200,-10290.900
-    .use 254545 >>|cRXP_WARN_Benutzt das|r |T236996:0|t[Set für Brunnenwasserproben] |cRXP_WARN_am Brunnen von Molsens-Hof|r
-    .complete 92742,2 --|1/1 Molsen Farm Water Sample
-step
     .isOnQuest 153
     .goto 1436/0,1324.200,-10490.400
     >>Tötet |cRXP_ENEMY_Fallensteller der Defias|r und |cRXP_ENEMY_Schmuggler der Defias|r. Plündert sie für |T133694:0|t|cRXP_LOOT_Rotes Lederkopftuch|r
@@ -1295,7 +1292,7 @@ step << Priest/Paladin
 step << Human Paladin
     .isOnQuest 1780
     .goto 1453/0,845.800,-8545.800
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin 1780 >>Gebt die Quest Der Foliant der Offenbarung ab
     .target Duthorian Rall
 step << Paladin
@@ -1662,10 +1659,13 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Cerellean Whiteclaw|r
     .accept 963 >> Akzeptiert die Quest In ewiger Liebe
     .target Cerellean Whiteclaw
+--step
+--    #optional
+--    #completewith SeaT1
+--    .goto 1439/1,817.37,6423.18,15 >> Travel to the end of the dock, then jump into the water--c:1439,32.432,43.744
 step
-    #optional
     #completewith SeaT1
-    .goto 1439/1,817.37,6423.18,15 >> Reist zum Ende des Stegs, dann springt ins Wasser--c:1439,32.432,43.744
+    .goto 1439/1,856.08,6311.39,40 >> Schwimmt zu der |cRXP_PICK_skelettartigen Meeresschildkröte|r
 step
     #optional
     #completewith washed1
@@ -2295,16 +2295,18 @@ step
 
 ----Start of Druid Quest section----
 step << Druid
-    #completewith TotL
-    .goto 1439/1,766.22,6591.78--c:1439,33.213,39.883
-    .zone Teldrassil >> Nehmt das Boot nach Darnassus
-    .zoneskip Darnassus
+    #completewith next
+	.cast 18960 >> Caste Teleportieren: Moonglade
 step << Druid
-    #optional
-    #label DruidLesson
-    #completewith TotL
-    .goto 1438/1,965.80,8780.95
-    .zone Darnassus >> Nimm das Lila Portal nach Darnassus
+    #completewith next
+    .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Silva Fil'naveth|r
+    .fly Teldrassil >> Fliege nach Darnassus
+    .timer 153,Darnassus
+    .skipgossipid 97066
+    .target Silva Fil'naveth
+    .zoneskip Darnassus
+    .zoneskip Teldrassil
 step << Druid
     .goto 1457/1,2563.98,10179.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Mathrengyl Bärenfährte|r
@@ -2704,7 +2706,7 @@ step
 
 step << Shaman
     .goto 1455/0,-1086.500,-4642.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eldrun Stormbreaker::258098|r
     .target Eldrun Stormbreaker::258098
     .trainer >> Trainiere deine Klassenfähigkeiten
 step << Priest/Paladin/Mage
@@ -3468,7 +3470,7 @@ step
 step << Druid
     .goto 1436/0,1707.2116,-10583.0227
     >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
-    .accept 79008 >> Akzeptiert ...und diese Notiz, die Ihr gefunden habt
+    .accept 79008 >> Akzeptiert die Quest ... und diese Notiz, die Ihr gefunden habt.
 step << Druid
     #completewith next
     .goto 1436/0,2389.19,-10172.31,50 >> Schwimmt hinaus aufs Meer
@@ -3477,19 +3479,11 @@ step << Druid
     >>Öffnet die |cRXP_PICK_Merkwürdige Schließkassette|r.Plündert sie für den |cRXP_LOOT_Halber Anhänger der Wasser-Belastbarkeit|r
     .collect 15882,1,272,1 --Collect Half Pendant of Aquatic Endurance (x1)
 step << Druid
-    #completewith next
-	.cast 18960 >> Caste Teleportieren: Moonglade
-step << Druid
-    .goto 1450/1,-2593.82,7867.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Loganaar|r
-    .trainer >> Trainiere deine Klassenfähigkeiten
-    .target Loganaar
-step << Druid
     .hs >> Benutzt euren Ruhestein zur Späherkuppe
 step << !Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
-    .accept 79008 >> Akzeptiert ...und diese Notiz, die Ihr gefunden habt
+    >>Hebt |cRXP_PICK_Verbrannte Überreste|r vom Boden auf
+    .accept 79008 >> Akzeptiert ...und diese Notiz, die Ihr gefunden habt.
 step
     #completewith RSB
     .goto 1436/0,1045.12,-10508.80,100 >> Reist zur Späherkuppe
@@ -3661,7 +3655,7 @@ step << !Dwarf Rogue
     .goto 1431/0,404.03,-11014.47,60,0
     .goto 1431/0,432.11,-10878.75,50,0
     .goto 1431/0,551.72,-10688.13
-    >>Tötet |cRXP_ENEMY_Zwerggiftweberspinne|r und |cRXP_ENEMY_Giftweberspinne|r. Plündert sie für |cRXP_LOOT_kleiner Giftbeutel|r und ihre |cRXP_LOOT_Klebriges Spinnenbein|r
+    >>Tötet |cRXP_ENEMY_Zwerggiftweberspinnen|r und |cRXP_ENEMY_Giftweberspinnen|r. Plündert sie für einen |cRXP_LOOT_Kleinen Giftbeutel|r und ihre |cRXP_LOOT_Klebrigen Spinnenbeine|r
     >>|cRXP_WARN_You need a |cRXP_LOOT_kleiner Giftbeutel|r um das|r |T134437:0|t[Gegengift] herzustellen |cRXP_WARN_um später den|r |T136230:0|t[Die Berührung von Zanzil] |cRXP_WARN_debuff zu heilen|r
     >>|cRXP_WARN_Behaltet die |cRXP_LOOT_Klebriges Spinnenbeine|r für später|r
     >>|cRXP_WARN_Falls ihr einen|r |T626003:0|t|cFFF48CBAPaladin|r|cRXP_WARN_,|r |T625999:0|t|cFFFF7C0ADruide|r |cRXP_WARN_oder|r |T626006:0|t|cFF0070DDSchamane|r |cRXP_WARN_Freund habt, könnt ihr diesen Schritt überspringen und ihn bitten, es für euch zu entfernen|r
@@ -3862,7 +3856,7 @@ step << Shaman
     .zone Ironforge >> Geh zur Tiefeneisenbahn. Nehme sie in Richtung Ironforge
 step << Shaman
     .goto 1455/0,-1086.500,-4642.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eldrun Stormbreaker::258098|r
     .target Eldrun Stormbreaker::258098
     .accept 94494 >>Akzeptiert die Quest Ruf des Wassers
     .trainer >> Trainiere deine Klassenfähigkeiten
@@ -3870,7 +3864,7 @@ step << Shaman
 step << Shaman
     #label ShamTrain
     .goto 1455/0,-1086.500,-4642.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eldrun Stormbreaker::258098|r
     .target Eldrun Stormbreaker::258098
     .trainer >> Trainiere deine Klassenfähigkeiten
     .train 408342,1 -- fire nova r2
@@ -3963,8 +3957,8 @@ step << Druid
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Silva Fil'naveth|r
     .fly Teldrassil >> Fliege nach Darnassus
-    .skipgossip
     .timer 153,Darnassus
+    .skipgossipid 97066
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil
@@ -4052,8 +4046,8 @@ step << Druid
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Silva Fil'naveth|r
     .fly Teldrassil >> Fliege nach Darnassus
-    .skipgossip
     .timer 153,Darnassus
+    .skipgossipid 97066
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil
@@ -4062,8 +4056,8 @@ step << Druid
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Silva Fil'naveth|r
     .fly Teldrassil >> Fliege nach Darnassus
-    .skipgossip
     .timer 153,Darnassus
+    .skipgossipid 97066
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil

@@ -68,7 +68,7 @@ step << Warrior/Rogue/Mage/Warlock
     .target Rune Broker
     .skipgossip
 step << Warrior/Rogue/Mage
-    .train 400105 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Schattenschlags|r], um |T132323:0|t[Schattenschlag] zu trainieren, ihr werdet es bald gravieren << Rogue
+    .train 400105 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Schattenschlags|r], um |T132323:0|t[Schattenschlag] zu erlernen, ihr werdet es bald prägen << Rogue
     .train 403470 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Siegesrauschs|r] um |T132342:0|t[Siegesrausch] zu trainieren, ihr werdet sie bald eingravieren << Warrior
     .train 401768 >> Benutzt die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r], um |T135820:0|t[Lebende Flamme] zu erlernen << Mage
     .train 415936 >> Benutzt |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Bombe|r] um |T236220:0|t[Lebende Bombe] zu erlernen << Mage
@@ -228,7 +228,7 @@ step << Priest/Paladin
     .use 226398 << Paladin --Testament of martyrdom
     .use 205420 << Paladin --Libram of Judgement
     .train 402852 >> Benutzt die |T135975:0|t[|cRXP_FRIENDLY_Prophezeiung einer entweihten Zitadelle|r] um |T237570:0|t[Homunculi] zu erlernen << Priest
-    .train 407798 >> Benutzt das |T133745:0|t[|cRXP_FRIENDLY_Gegenstände|r], um |T135961:0|t[Siegel des Märtyrertums] zu trainieren. |cRXP_WARN_Benutzt es als euer primäres Siegel|r << Paladin
+    .train 407798 >> Benutzt das |T133745:0|t[|cRXP_FRIENDLY_Testament des Märtyrertums|r], um |T135961:0|t[Siegel des Märtyrertums] zu erlernen und |cRXP_WARN_benutzt es als euer primäres Siegel|r << Paladin
     .equip 18 >> Legt das |T134916:0|t[|cRXP_FRIENDLY_Buchband des Richturteils|r] an. Ihr könnt es nach 30 Sek. benutzen, um |T135891:0|t[Kreuzfahrerstoß] zu erlernen. << Paladin
     .engrave 7 >> Graviert |T237570:0|t[Homunculi] auf eure Hosen << Priest
 step << Paladin
@@ -1961,7 +1961,7 @@ step << Rogue
     .goto 1429,68.135,48.678,60,0
     .goto 1429,68.102,45.049,60,0
     .goto 1429,66.618,40.849
-    >>|T133644:0|t[Taschendiebstahl] |cRXP_ENEMY_Riverpaw Outrunners|r und |cRXP_ENEMY_Riverpaw Schlaffi|r. Plündert sie für |T134327:0|t[|cRXP_LOOT_Bottom-Links Karte Piece]|r
+    >>|T133644:0|t[Taschendiebstahl] |cRXP_ENEMY_Kundschafter der Flusspfoten|r und |cRXP_ENEMY_Wichte der Flusspfoten|r. Plündert sie für das |T134327:0|t[|cRXP_LOOT_Linke untere Kartenteil]|r
     >>|cRXP_WARN_Ihr müsst in|r |T132320:0|t[Verstohlenheit] |cRXP_WARN_sein, um|r |T133644:0|t[Taschendiebstahl] zu nutzen
     >>|cRXP_ENEMY_NOTE:HINWEIS:|r |cRXP_WARN_Alle die|r |T134327:0|t[|cRXP_LOOT_Map Piece|r] |cRXP_WARN_Schritte sind zum Freischalten der|r |T134536:0|t[Pistolenheld] |cRXP_WARN_Rune.|r |cRXP_WARN_Es ist nützlich, aber nicht erforderlich zum Leveln und wird etwa um Stufe 22 veraltet, nachdem ihr die Gifte von Euch freigeschaltet habt. Ihr könnt gerne alle diese Schritte überspringen, wenn ihr nicht daran interessiert seid, die Rune so schnell wie möglich zu bekommen, und Zeit sparen möchtet.|r
     >>|cRXP_WARN_Falls ihr beschließt, die Rune zu überspringen, könnt ihr den Weg nach Redridge auslassen und einfach euren Ruhestein benutzen oder deathskippen, um direkt nach Goldhain zurückzukehren.|r
@@ -2561,7 +2561,7 @@ step << Human Paladin
     #xprate >1.59
     #optional
     .goto StormwindClassic,39.80,29.77
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin 2998 >> Gebt die Quest Foliant der Offenbarung ab
     .accept 1641 >> Akzeptiert die Quest Der Foliant der Offenbarung
     .turnin 1641 >> Gebt die Quest Der Foliant der Offenbarung ab
@@ -2570,7 +2570,7 @@ step << Human Paladin
 step << Human Paladin
     #xprate >1.59
     .goto StormwindClassic,39.80,29.77
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .accept 1641 >> Akzeptiert die Quest Der Foliant der Offenbarung
     .turnin 1641 >> Gebt die Quest Der Foliant der Offenbarung ab
     .target Duthorian Rall
@@ -2583,7 +2583,7 @@ step << Human Paladin
 step << Human Paladin
     #xprate >1.59
     .goto StormwindClassic,39.80,29.77
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin 1642 >>Gebt die Quest Der Foliant der Offenbarung ab
     .accept 1643 >>Akzeptiert die Quest Der Foliant der Offenbarung
     .target Duthorian Rall
@@ -3246,7 +3246,7 @@ step << Mage/Paladin
     .goto Ironforge,35.30,32.76,20,0
     .goto Ironforge,27.17,12.58,20,0 << Paladin
     .goto Ironforge,27.60,11.06,20,0 << Mage
-    .goto Ironforge,26.8,8.6,12 >>Reist zu |cRXP_FRIENDLY_Dink|r << Mage
+    .goto Ironforge,26.8,8.6,12 >>Reist in Richtung |cRXP_FRIENDLY_Dink|r << Mage
     .goto Ironforge,23.131,6.143,12 >>Reisen zu |cRXP_FRIENDLY_Brandur Ironhammer|r << Paladin
 step << Mage
     #xprate >1.49

@@ -7028,7 +7028,7 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit Hochlord Bolvar Fordragon::1748|cRXP_FRIENDLY_ in der Burg|r.
     .target Highlord Bolvar Fordragon::1748
     .turnin 94947 >>Gebt die Quest Willkommen in Azeroth ab
-    .accept 93963 >>Akzeptiert die Quest Erkundung der Allianz
+--    .accept 93963 >>Accept Exploring the Alliance
     .accept 98021 >>Akzeptiert die Quest Reise zur Späherkuppe << !Hunter
 
 

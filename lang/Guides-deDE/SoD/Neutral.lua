@@ -1700,7 +1700,7 @@ step
     .skipgossip 217412,1
     .target Amaryllis Webb
 step
-    .train 416089 >> |cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Kräftigung|r] |cRXP_WARN_zum Trainieren von|r |T135125:0|t[Flügeldrachenstoß] << Hunter
+    .train 416089 >> |cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Kräftigung|r] |cRXP_WARN_zum Erlernen von|r |T135125:0|t[Flügeldrachenstoß] << Hunter
     .train 410027 >> |cRXP_WARN_Benutzt|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Instinkts|r] |cRXP_WARN_zum Trainieren von|r |T132266:0|t[Überlebensinstinkte] << Druid
     .use 213125 << Hunter
     .use 213119 << Druid
@@ -1724,14 +1724,14 @@ step << Alliance
     .zone Westfall >> Lauf nach Westfall
 step << Alliance
     .goto Westfall,37.413,50.701
-    >>Klickt auf die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
-    .accept 79008 >> Akzeptiert die Quest ...und diese Notiz, die Ihr gefunden habt.
+    >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
+    .accept 79008 >> Akzeptiert die Quest ... und diese Notiz, die Ihr gefunden habt.
 step << Alliance
     #completewith next
     .zone The Barrens >> Reist nach Das Brachland
 step << Alliance
     .goto The Barrens,46.361,73.904
-    >>Klickt auf die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
+    >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
     .turnin 79008 >> Gebt die Quest "...und diese Notiz, die ihr gefunden habt" ab
     .accept 79192 >> Akzeptiert die Quest Trittsteine.
 step << Horde
@@ -1739,14 +1739,14 @@ step << Horde
     .zone The Barrens >> Reist nach Das Brachland
 step << Horde
     .goto The Barrens,46.361,73.904
-    >>Klickt auf die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
-    .accept 79007 >> Akzeptiert die Quest ...und diese Notiz, die Ihr gefunden habt.
+    >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
+    .accept 79007 >> Akzeptiert die Quest ... und diese Notiz, die Ihr gefunden habt.
 step << Horde
     #completewith next
     .zone Westfall >> Lauf nach Westfall
 step << Horde
     .goto Westfall,37.413,50.701
-    >>Klickt auf die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
+    >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
     .turnin 79007 >> Gebt die Quest "...und diese Notiz, die ihr gefunden habt" ab
     .accept 79192 >> Akzeptiert die Quest Trittsteine.
 step
@@ -1853,9 +1853,9 @@ step
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 410098 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune of the Protector|r] |cRXP_WARN_zum Trainieren von|r |T132359:0|t[Schildmeisterschaft] << Warrior
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
-    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_um zu trainieren|r |T133713:0|t[T.N.T.] << Hunter
-    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_um zu trainieren|r |T304501:0|t[Aufspießen] << Druid
-    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_um zu trainieren|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
+    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_zum Erlernen von|r |T133713:0|t[T.N.T.] << Hunter
+    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_zum Erlernen von|r |T304501:0|t[Aufspießen] << Druid
+    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_zum Erlernen von|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
     .use 221480 << Mage -- Spell Notes: Molten Armor
     .use 221481 << Priest --Nihilist Epiphany
     .use 221482 << Warlock --Rune of Affliciton

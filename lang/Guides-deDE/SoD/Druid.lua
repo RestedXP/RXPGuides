@@ -68,7 +68,7 @@ step << Druid
     .collect 208609,3 -- Glade Flower (3)
     .train 416050,1
 step << Druid
-    >>|cRXP_WARN_Benutzt den|r |T133941:0|t|cRXP_LOOT_Glade Blumen|r |cRXP_WARN_um sie zu einer|r |T132767:0|t[Glade Krone] zu kombinieren
+    >>Benutzt die|cRXP_WARN_ |T133941:0|t|rLichtungsblumen|cRXP_LOOT_ um sie zu einer|r |T132767:0|t[Lichtungskrone]|cRXP_WARN_ zu kombinieren|r
     .collect 208760,1 -- Glade Flower (3)
     .train 416050,1
 step << Druid

@@ -43,7 +43,7 @@ step
     .goto Silverpine Forest,56.17,12.62,30,0
     .goto Silverpine Forest,53.46,13.45
     >>Eskortiert |cRXP_FRIENDLY_Erland|r sicher zu |cRXP_FRIENDLY_Rane Yorick|r
-    >>|cRXP_WARN_Passt auf!|r |cRXP_ENEMY_Worgs|r |cRXP_WARN_können übereinander spawnen, esst und trinkt, wann immer ihr könnt|r
+    >>|cRXP_WARN_Passt auf!|r |cRXP_ENEMY_Worgen|r |cRXP_WARN_können übereinander spawnen, esst und trinkt, wann immer ihr könnt|r
     .complete 435,1 --Erland must reach Rane Yorick (1)
     .mob Worg
 step

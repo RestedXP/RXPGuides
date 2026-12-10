@@ -61,9 +61,9 @@ step
     .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Gebrechens|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
-    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_um zu trainieren|r |T133713:0|t[T.N.T.] << Hunter
-    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_um zu trainieren|r |T304501:0|t[Aufspießen] << Druid
-    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_um zu trainieren|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
+    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_zum Erlernen von|r |T133713:0|t[T.N.T.] << Hunter
+    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_zum Erlernen von|r |T304501:0|t[Aufspießen] << Druid
+    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_zum Erlernen von|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
     .use 221480 << Mage -- Spell Notes: Molten Armor
     .use 221481 << Priest --Nihilist Epiphany
     .use 221482 << Warlock --Rune of Affliciton
@@ -403,9 +403,9 @@ step
     .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Gebrechens|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
-    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_um zu trainieren|r |T133713:0|t[T.N.T.] << Hunter
-    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_um zu trainieren|r |T304501:0|t[Aufspießen] << Druid
-    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_um zu trainieren|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
+    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_zum Erlernen von|r |T133713:0|t[T.N.T.] << Hunter
+    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_zum Erlernen von|r |T304501:0|t[Aufspießen] << Druid
+    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_zum Erlernen von|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
     .use 221480 << Mage -- Spell Notes: Molten Armor
     .use 221481 << Priest --Nihilist Epiphany
     .use 221482 << Warlock --Rune of Affliciton
@@ -809,9 +809,9 @@ step
     .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Gebrechens|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
-    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_um zu trainieren|r |T133713:0|t[T.N.T.] << Hunter
-    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_um zu trainieren|r |T304501:0|t[Aufspießen] << Druid
-    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_um zu trainieren|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
+    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_zum Erlernen von|r |T133713:0|t[T.N.T.] << Hunter
+    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_zum Erlernen von|r |T304501:0|t[Aufspießen] << Druid
+    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_zum Erlernen von|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
     .use 221480 << Mage -- Spell Notes: Molten Armor
     .use 221481 << Priest --Nihilist Epiphany
     .use 221482 << Warlock --Rune of Affliciton
@@ -1166,9 +1166,9 @@ step
     .train 431747 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Gebrechens|r] |cRXP_WARN_zum Erlernen von|r |T136228:0|t[Instabiles Gebrechen] << Warlock
     .train 416066 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Brandes|r] |cRXP_WARN_zum Erlernen von|r |T135822:0|t[Brand] << Shaman
     .train 432297 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Eifers|r] |cRXP_WARN_um zu trainieren|r |T236269:0|t[In Stücke schneiden] << Rogue
-    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_um zu trainieren|r |T133713:0|t[T.N.T.] << Hunter
-    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_um zu trainieren|r |T304501:0|t[Aufspießen] << Druid
-    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_um zu trainieren|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
+    .train 431611 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune der Detonation|r] |cRXP_WARN_zum Erlernen von|r |T133713:0|t[T.N.T.] << Hunter
+    .train 431447 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Blutvergießens|r] |cRXP_WARN_zum Erlernen von|r |T304501:0|t[Aufspießen] << Druid
+    .train 429261 >>|cRXP_WARN_Benutzt die|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Hammers|r] |cRXP_WARN_zum Erlernen von|r |T236262:0|t[Verbesserter Hammer des Zorns] << Paladin
     .use 221480 << Mage -- Spell Notes: Molten Armor
     .use 221481 << Priest --Nihilist Epiphany
     .use 221482 << Warlock --Rune of Affliciton

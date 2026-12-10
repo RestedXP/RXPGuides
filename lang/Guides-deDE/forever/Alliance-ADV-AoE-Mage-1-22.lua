@@ -1101,7 +1101,7 @@ step
     .goto 1455/0,-1036.48,-4804.50,20,0
     .goto 1455/0,-992.68,-4742.08,20,0
     .goto 1455/0,-931.8,-4627.59,20,0
-    .goto 1455/0,-928.40,-4614.51,10 >>Reist zu |cRXP_FRIENDLY_Dink|r
+    .goto 1455/0,-928.40,-4614.51,10 >>Reist in Richtung |cRXP_FRIENDLY_Dink|r
 step
     .goto 1455/0,-928.40,-4614.51
     >>Sprich mit |cRXP_FRIENDLY_Dink|r
@@ -2965,7 +2965,7 @@ step
     .goto 1455/0,-1036.48,-4804.50,20,0
     .goto 1455/0,-992.68,-4742.08,20,0
     .goto 1455/0,-931.8,-4627.59,20,0
-    .goto 1455/0,-928.40,-4614.51,10 >>Reist zu |cRXP_FRIENDLY_Dink|r
+    .goto 1455/0,-928.40,-4614.51,10 >>Reist in Richtung |cRXP_FRIENDLY_Dink|r
 step
     .goto 1455/0,-928.40,-4614.51
     >>Sprich mit |cRXP_FRIENDLY_Dink|r
@@ -4754,7 +4754,7 @@ step
     .goto 1453/0,949.86,-9009.380,10,0
     .goto 1453/0,942.34,-9001.49,8,0
     >>Verlasst den Magierturm
-    .goto 1453/0,948.65,-8994.50,10 >>Reist zu |cRXP_FRIENDLY_Charys|r
+    .goto 1453/0,948.65,-8994.50,10 >>Reisen zu |cRXP_FRIENDLY_Charys|r
 step
     .goto 1453/0,948.65,-8994.50
     >>Betretet das Gebäude
@@ -6182,7 +6182,7 @@ step
     .goto 1453/0,949.86,-9009.380,10,0
     .goto 1453/0,942.34,-9001.49,8,0
     >>Verlasst den Magierturm
-    .goto 1453/0,948.65,-8994.50,10 >>Reist zu |cRXP_FRIENDLY_Charys|r
+    .goto 1453/0,948.65,-8994.50,10 >>Reisen zu |cRXP_FRIENDLY_Charys|r
 step
     .goto 1453/0,948.65,-8994.50
     >>Betretet das Gebäude
@@ -7156,7 +7156,7 @@ step
     .goto 1453/0,949.86,-9009.380,10,0
     .goto 1453/0,942.34,-9001.49,8,0
     >>Verlasst den Magierturm
-    .goto 1453/0,948.65,-8994.50,10 >>Reist zu |cRXP_FRIENDLY_Charys|r
+    .goto 1453/0,948.65,-8994.50,10 >>Reisen zu |cRXP_FRIENDLY_Charys|r
 step
     .goto 1453/0,948.65,-8994.50
     >>Betretet das Gebäude
@@ -7968,7 +7968,7 @@ step
     .goto 1453/0,949.86,-9009.380,10,0
     .goto 1453/0,942.34,-9001.49,8,0
     >>Verlasst den Magierturm
-    .goto 1453/0,948.65,-8994.50,10 >>Reist zu |cRXP_FRIENDLY_Charys|r
+    .goto 1453/0,948.65,-8994.50,10 >>Reisen zu |cRXP_FRIENDLY_Charys|r
 step
     #completewith BankDeposit
     +|cRXP_WARN_Geht nicht unter 1g 43s 30c|r

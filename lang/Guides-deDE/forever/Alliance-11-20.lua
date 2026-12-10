@@ -174,6 +174,22 @@ step
     .goto 1436/0,1602.67,-10629.67,75 >> Reist zu Alexston's Bauernhof
     >>|cRXP_WARN_Arbeitet an der Vervollständigung der anderen Questziele, während ihr dorthin reist|r
 step
+    .goto 1436/0,1748.27,-10672.13
+    >>Öffne |cRXP_PICK_Alexstons Truhe|r. Plündert sie für |cRXP_LOOT_Ein einfacher Kompass|r
+    >>|cRXP_WARN_Vermeidet die Mobs vor dem brennenden Gebäude. Sammelt die Beute von hinten, neben dem Schornstein. Benutzt den Schornstein, um den Zaubern der |cRXP_ENEMY_Plünderer|r auszuweichen, falls nötig|r
+    .complete 399,1 --A Simple Compass (1)
+    .isOnQuest 399
+step
+    #optional
+    .goto 1436/0,1707.2116,-10583.0227
+    >>Hebt |cRXP_PICK_Verbrannte Überreste|r vom Boden auf
+    .accept 79008 >> Akzeptiert ...und diese Notiz, die Ihr gefunden habt.
+    .subzoneskip 219,1 -- Alexston Farmstead
+step
+    .goto 1436/0,1404.200,-10290.900
+    .use 254545 >>|cRXP_WARN_Benutzt das|r |T236996:0|t[Set für Brunnenwasserproben] |cRXP_WARN_am Brunnen von Molsens-Hof|r
+    .complete 92742,2 --|1/1 Molsen Farm Water Sample
+step
     #optional
     .itemcount 255007,10 -- only accepting this quest if they bought a bunch of isosprings from AH
     .goto 1436/0,1213.400,-10153.800
@@ -201,16 +217,6 @@ step
     .collect 814,5,103,1,1 --Flask of Oil (5)
     .complete 92909,1 -- Golem Isosprings (14)
     .complete 92909,2 -- Harvester Gyrostabilizer (5)
-step
-    .goto 1436/0,1748.27,-10672.13
-    >>Öffne |cRXP_PICK_Alexstons Truhe|r. Plündert sie für |cRXP_LOOT_Ein einfacher Kompass|r
-    >>|cRXP_WARN_Vermeidet die Mobs vor dem brennenden Gebäude. Sammelt die Beute von hinten, neben dem Schornstein. Benutzt den Schornstein, um den Zaubern der |cRXP_ENEMY_Plünderer|r auszuweichen, falls nötig|r
-    .complete 399,1 --A Simple Compass (1)
-    .isOnQuest 399
-step
-    .goto 1436/0,1404.200,-10290.900
-    .use 254545 >>|cRXP_WARN_Benutzt das|r |T236996:0|t[Set für Brunnenwasserproben] |cRXP_WARN_am Brunnen von Molsens-Hof|r
-    .complete 92742,2 --|1/1 Molsen Farm Water Sample
 step
     #completewith bennytime
     >>Tötet |cRXP_ENEMY_Junger Geiferzahn|r und |cRXP_ENEMY_Junger Fleischreißer|r. Plündert sie für |cRXP_LOOT_Sehniges Geierfleisch|r, |cRXP_LOOT_Geiferzahnschnauze|r und |cRXP_LOOT_Geiferzahnleber|r
@@ -655,18 +661,25 @@ step << Warrior
     .trainer >> Trainiere deine Klassenfähigkeiten
     .target Wu Shen
     .target Ilsa Corbin
-step << Hunter
-    .goto 1453/0,552.78,-8415.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich drinnen mit |cRXP_FRIENDLY_Enris Brightspear|r
-    >>|cRXP_WARN_Wenn ihr gerade zuvor trainiert habt, überspringt diesen Schritt|r
-    .trainer >> Trainiere deine Klassenfähigkeiten
-    .target Einris Brightspear
+step
+    .goto 1453/0,765.700,-8804.000
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Catherine Leland|r
+    >>|cRXP_BUY_Kauft ein|r |T134335:0|t[Glänzendes Schmuckstück] |cRXP_BUY_und drei|r |T134324:0|t[Nachtkriecher] |cRXP_BUY_von ihr. Dies ist für eine 900xp Quest|r
+    .collect 6529,1,95065,1 --|1/1 Shiny Bauble
+    .collect 6530,3,95065,1 --|3/3 Nightcrawlers
+    .target Catherine Leland
 step
     .goto 1453/0,719.67,-8550.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Baros Alexston|r
     .turnin 399 >> Gebt die Quest Ein bescheidener Anfang ab
     .target Baros Alexston
     .isQuestComplete 399
+step << Hunter
+    .goto 1453/0,552.78,-8415.71
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich drinnen mit |cRXP_FRIENDLY_Enris Brightspear|r
+    >>|cRXP_WARN_Wenn ihr gerade zuvor trainiert habt, überspringt diesen Schritt|r
+    .trainer >> Trainiere deine Klassenfähigkeiten
+    .target Einris Brightspear
 step << NightElf Druid
     .goto 1453/0,1095.500,-8741.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Theridran|r
@@ -701,7 +714,7 @@ step << Priest/Paladin
 step << Human Paladin
     .isOnQuest 1780
     .goto 1453/0,845.800,-8545.800
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin 1780 >>Gebt die Quest Der Foliant der Offenbarung ab
     .target Duthorian Rall
 step << Paladin
@@ -718,15 +731,6 @@ step << Priest
     .trainer >> Trainiere deine Klassenfähigkeiten
     .train 8122,1
     .target Brother Joshua
-step
-    #label NEWestfallEnd --hidden step for #include
-step
-    .goto 1453/0,765.700,-8804.000
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Catherine Leland|r
-    >>|cRXP_BUY_Kauft ein|r |T134335:0|t[Glänzendes Schmuckstück] |cRXP_BUY_und drei|r |T134324:0|t[Nachtkriecher] |cRXP_BUY_von ihr. Dies ist für eine 900xp Quest|r
-    .collect 6529,1,95065,1 --|1/1 Shiny Bauble
-    .collect 6530,3,95065,1 --|3/3 Nightcrawlers
-    .target Catherine Leland
 step << Shaman -- Shaman accepts now isntead of later due to arriving back from tram, not boat like the rest
     .goto 1453/0,1193.100,-8328.900
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ladungsbuchhalter Philmor::268511|r
@@ -1124,10 +1128,13 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Cerellean Whiteclaw|r
     .accept 963 >> Akzeptiert die Quest In ewiger Liebe
     .target Cerellean Whiteclaw
+--step
+--    #optional
+--    #completewith SeaT1
+--    .goto 1439/1,817.37,6423.18,15 >> Travel to the end of the dock, then jump into the water--c:1439,32.432,43.744
 step
-    #optional
     #completewith SeaT1
-    .goto 1439/1,817.37,6423.18,15 >> Reist zum Ende des Stegs, dann springt ins Wasser--c:1439,32.432,43.744
+    .goto 1439/1,856.08,6311.39,40 >> Schwimmt zu der |cRXP_PICK_skelettartigen Meeresschildkröte|r
 step
     #optional
     #completewith washed1
@@ -2347,14 +2354,14 @@ step
     .goto 1453/0,719.67,-8550.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Baros Alexston|r
     .turnin 97914 >> Gebt die Quest Neue Horizonte ab
-    .accept 97926 >> Akzeptiert die Quest Auf sich allein gestellt
+    .accept 97926 >> Akzeptiert die Auf sich allein gestellt
     .target Baros Alexston
 step
     #optional
     .isQuestTurnedIn 97914
     .goto 1453/0,719.67,-8550.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Baros Alexston|r
-    .accept 97926 >> Akzeptiert die Auf sich allein gestellt
+    .accept 97926 >> Akzeptiert die Quest Auf sich allein gestellt
     .target Baros Alexston
 step << Rogue/Warrior/Hunter
     .goto 1453/0,613.12,-8795.96
@@ -3313,13 +3320,13 @@ step
 step
     #optional
     .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>Klickt auf die |cRXP_PICK_Dröhnkiste 323|r auf dem Boden
+    >>Klickt auf die|cRXP_PICK_Dröhnkiste 323|r auf dem Boden
     .turnin 1002 >> Gebt die Quest Dröhnkiste 323 ab
     .accept 1003 >> Akzeptiert die Quest Dröhnkiste 525
     .isQuestComplete 1002
 step
     .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>Klickt auf die |cRXP_PICK_Dröhnkiste 323|r auf dem Boden
+    >>Klickt auf die|cRXP_PICK_Dröhnkiste 323|r auf dem Boden
     .accept 1003 >> Akzeptiert die Quest Dröhnkiste 525
     .isQuestTurnedIn 1002
 
@@ -3482,7 +3489,7 @@ step
 step
     #optional
     .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>Klickt auf die |cRXP_PICK_Dröhnkiste 323|r auf dem Boden
+    >>Klickt auf die|cRXP_PICK_Dröhnkiste 323|r auf dem Boden
     .turnin 1002 >> Gebt die Quest Dröhnkiste 323 ab
     .accept 1003 >> Akzeptiert die Quest Dröhnkiste 525
     .isQuestComplete 1002
@@ -3556,6 +3563,13 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thundris Windwirker|r
     .turnin 4762 >> Gebt die Quest Der Cliffspring ab
     .accept 4763 >> Akzeptiert die Quest Die verderbten Schwarzfelle
+    .target Thundris Windweaver
+step
+    #optional
+    .isOnQuest 97926
+    .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thundris Windwirker|r
+    .turnin 97926 >> Gebt die Quest Making Do ab
     .target Thundris Windweaver
 step
     .goto 1439/1,472.32,6556.100
@@ -4370,14 +4384,14 @@ step
     #label Buzzbox323End
     #requires SicklyDeers << Druid
     .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>Klickt auf die |cRXP_PICK_Dröhnkiste 323|r auf dem Boden
+    >>Klickt auf die|cRXP_PICK_Dröhnkiste 323|r auf dem Boden
     .turnin 1002 >> Gebt die Quest Dröhnkiste 323 ab
     .accept 1003 >> Akzeptiert die Quest Dröhnkiste 525
 step
     #optional
     .isQuestTurnedIn 1002
     .goto 1439/1,-417.70,7261.14--c:1439,51.288,24.554
-    >>Klickt auf die |cRXP_PICK_Dröhnkiste 323|r auf dem Boden
+    >>Klickt auf die|cRXP_PICK_Dröhnkiste 323|r auf dem Boden
     .accept 1003 >> Akzeptiert die Quest Dröhnkiste 525
 step << !Hunter !Druid
     .goto 1439/1,-659.06,7246.69--c:1439,54.973,24.885
@@ -4931,7 +4945,7 @@ step << Shaman
     .target Shellei Brondir
 step << Shaman
     .goto 1455/0,-1086.500,-4642.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Eldrun Stormbreaker::258098|r
     .target Eldrun Stormbreaker::258098
     .trainer >> Trainiere deine Klassenfähigkeiten
 step << Shaman
@@ -5035,7 +5049,7 @@ step << Paladin
     .target Arthur the Faithful
 step << Human Paladin
     .goto 1453/0,845.800,-8545.800
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin 1780 >>Gebt die Quest Der Foliant der Offenbarung ab
     .accept 1781 >>Akzeptiert die Quest Der Foliant der Offenbarung
     .target Duthorian Rall
@@ -5330,12 +5344,12 @@ step
     >>Tötet |cRXP_ENEMY_Terrorkondor|r. Plündert sie für ihr |cRXP_LOOT_Zähes Kondorfleisch|r
     >>|cRXP_WARN_Verkauft KEINE dieser Gegenstände, bis ihr die Quest Rotkammgulasch abgebt|r
     >>|cRXP_WARN_Sichert jeden|r |T133970:0|t|cRXP_LOOT_[Brocken Eberfleisch]|r |cRXP_WARN_, den ihr plündert, da ihr ihn zum Leveln von|r |T133971:0|t[Kochkunst] |cRXP_WARN_bis 50 verwenden könnt, was später im Dämmerwald erforderlich ist|r
-    .collect 2296,5,92,1
-    .collect 1080,5,92,1
-    .collect 1081,5,92,1
-    .mob Great Goretusk
-    .mob Tarantula
-    .mob Dire Condor
+    .collect 2296,5,92,1 -- Great Goretusk Snout
+    .mob +Great Goretusk
+    .collect 1080,5,92,1 -- Tough Condor Meat
+    .mob +Dire Condor
+    .collect 1081,5,92,1 -- Crisp Spider Meat
+    .mob +Tarantula
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Wache Parker|r
 	.target Guard Parker
@@ -5810,14 +5824,14 @@ step << Paladin/Priest
     .goto 1453/0,809.52,-8579.22,20 >> Lauf zur Kathedrale in Sturmwind
 step << Paladin
     .goto 1453/0,845.95,-8545.70
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r. Er wird dir den [|cRXP_LOOT_Foliant der Ehre|r] geben
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r. Er wird euch den |T133739:0|t[|cRXP_LOOT_Foliant der Ehre|r] geben
     .use 6776 >>|cRXP_WARN_Benutzt die |T133739:0|t[|cRXP_LOOT_Der Foliant der Ehre|r] um die Quest zu starten|r
     .collect 6776,1,1649 --Tome of Valor (1)
     .accept 1649 >>Der Foliant der Tapferkeit annehmen
     .target Duthorian Rall
 step << Paladin
     .goto 1453/0,845.95,-8545.70
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Duthorian Rall|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin 1649 >>Gebt die Quest Der Foliant der Ehre ab
     .accept 1650 >>Der Foliant der Tapferkeit annehmen
     .target Duthorian Rall
@@ -5882,7 +5896,7 @@ step << !Dwarf Rogue
     .goto 1431/0,404.03,-11014.47,60,0
     .goto 1431/0,432.11,-10878.75,50,0
     .goto 1431/0,551.72,-10688.13
-    >>Tötet |cRXP_ENEMY_Zwerggiftweberspinne|r und |cRXP_ENEMY_Giftweberspinne|r. Plündert sie für |cRXP_LOOT_kleiner Giftbeutel|r und ihre |cRXP_LOOT_Klebriges Spinnenbein|r
+    >>Tötet |cRXP_ENEMY_Zwerggiftweberspinnen|r und |cRXP_ENEMY_Giftweberspinnen|r. Plündert sie für einen |cRXP_LOOT_Kleinen Giftbeutel|r und ihre |cRXP_LOOT_Klebrigen Spinnenbeine|r
     >>|cRXP_WARN_You need a |cRXP_LOOT_kleiner Giftbeutel|r um das|r |T134437:0|t[Gegengift] herzustellen |cRXP_WARN_um später den|r |T136230:0|t[Die Berührung von Zanzil] |cRXP_WARN_debuff zu heilen|r
     >>|cRXP_WARN_Behaltet die |cRXP_LOOT_Klebriges Spinnenbeine|r für später|r
     >>|cRXP_WARN_Falls ihr einen|r |T626003:0|t|cFFF48CBAPaladin|r|cRXP_WARN_,|r |T625999:0|t|cFFFF7C0ADruide|r |cRXP_WARN_oder|r |T626006:0|t|cFF0070DDSchamane|r |cRXP_WARN_Freund habt, könnt ihr diesen Schritt überspringen und ihn bitten, es für euch zu entfernen|r
@@ -6174,6 +6188,15 @@ step
     +|cRXP_WARN_Falls ihr mehr|r |T133970:0|t|cRXP_LOOT_[Brocken Eberfleisch]|r braucht |cRXP_WARN_reist nach Westen in die nähe von|r |cRXP_ENEMY_Stopfwanst|r |cRXP_WARN_und tötet mehr|r |cRXP_ENEMY_Großer Geiferzahn|r
     .skill cooking,50,1
     .mob Great Goretusk
+step
+#optional
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Küchenchefin Breanna|r
+	.target Chef Breanna
+    .goto 1433/0,-2062.96,-9209.62
+    .turnin 92 >> Gebt die Quest Rotkammgulasch ab
+    .itemcount 2296,5 -- Great Goretusk Snout (5)
+    .itemcount 1080,5 -- Tough Condor Meat (5)
+    .itemcount 1081,5 -- Crisp Spider Meat (5)
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Verner Gutmark|r
 	.target Verner Osgood
@@ -6852,6 +6875,7 @@ step
     .abandon 2040 >> Brecht die Quest Unterirdischer Angriff ab
     .abandon 167 >> Brecht die Quest Oh Bruder... ab
     .abandon 168 >> Brecht die Quest Die Suche nach Andenken ab
+    .abandon 96393 >> Brecht die Quest Old Eisenschmiede Incursion ab
 step
     .goto 1439/1,504.41,6402.39
     >>Klickt das |cRXP_PICK_Gesucht-Plakat|r

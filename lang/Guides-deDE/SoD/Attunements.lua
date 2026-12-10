@@ -40,14 +40,14 @@ step
     .isOnQuest 86966
 step
     .goto Deadwind Pass,65.0,78.0
-    >>BETRETET die Höhle, sucht nach dem |cRXP_FRIENDLY_Verletzter Abenteurer|r, er sitzt in einem Käfig
+    >>Betretet die Höhle, sucht nach dem |cRXP_FRIENDLY_Verletzten Abenteurer|r, er ist in einem Käfig eingesperrt
     .turnin 86966 >> Gebt die Quest Die Überlebenden suchen ab
     .accept 86967 >> Akzeptiert die Quest Zur Hilfe
     .target Injured Adventurer
 step
     .goto Deadwind Pass,65.0,78.0
     >>Tötet sämtliche der |cRXP_ENEMY_Oger|r und plündert sie, bis ihr einen |cRXP_LOOT_"Schlüssel" für Totenwindkäfig|r findet. Benutzt ihn am Käfig, um die Quest abzuschließen
-    >>|cRXP_WARN_Falls jemand anderes diese Aufgabe abschließt, während ihr in der Nähe seid, erhaltet ihr Kredit, auch wenn ihr nicht in einer Gruppe mit dieser Person seid|r
+    >>|cRXP_WARN_Falls jemand anderes diese Aufgabe abschließt, während ihr in der Nähe seid, erhaltet ihr Fortschritt, auch wenn ihr nicht in einer Gruppe mit dieser Person seid|r
     .complete 86967,1
     .collect 235785,1 --Deadwind Cage "Key"
     .disablecheckbox
@@ -66,7 +66,7 @@ step
 step
     .goto Deadwind Pass,52.09,34.10
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Agentin Keanna|r
-    .turnin 86968 >> Gebt die Quest Angst vor der Dunkelheit ab
+    .turnin 86968 >> Gebt die Quest Angst vor der Dunkelheit? ab
     .accept 86969 >> Akzeptiert die Quest Die Hypothese
     .target Agent Keanna
 step
@@ -186,7 +186,7 @@ step
     >>Reist zum Dalaran-Agentenlager
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Agentin Keanna|r
     .turnin 86969 >> Gebt die Quest Die Hypothese ab
-    .accept 86970 >> Akzeptiert die Quest Testen unserer Hypothese
+    .accept 86970 >> Akzeptiert die Quest Überprüfung der Hypothese
 step
     .goto Deadwind Pass,45.10,77.96,20,0
     .goto Deadwind Pass,42.20,77.41,20,0
@@ -207,7 +207,7 @@ step
     .target Agent Keanna
 step
     >>|cRXP_WARN_Glückwunsch, ihr seid jetzt bestätigt für die Karazhan Krypten!|r
-    >>Ihr könnt |Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Harrison Jones|r, um eine Quest von ihm aufzunehmen, die in der Instanz abgeschlossen werden kann
+    >>Ihr könnt |Tinterface/worldmap/chatbubble_64grey.blp:20|tmit |cRXP_FRIENDLY_Harrison Jones|r sprechen, um eine Quest von ihm anzunehmen, die in der Instanz abgeschlossen werden kann
     .accept 86971 >> Akzeptiert die Quest Kuriose Karazhankuriositäten!
     .target Harrison Jones
 ]])

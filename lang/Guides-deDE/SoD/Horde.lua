@@ -49,8 +49,8 @@ RXPGuides.RegisterGuide([[
 #group RestedXP Runen & Bücher Guide
 #subgroup Handschuhe << Warrior
 #subgroup Beine << Hunter
-#name Rasanter Schlag - 18 (The Barrens) << Warrior
-#name Heckenschützentraining - 16 (The Barrens) << Hunter
+#name Rasanter Schlag - 18 (Brachland) << Warrior
+#name Scharfschützentraining - 16 (Brachland) << Hunter
 #title Rasanter Schlag << Warrior
 #title Heckenschützentraining << Hunter
 
@@ -59,8 +59,8 @@ RXPGuides.RegisterGuide([[
 step
     #season 2
     #completewith next
-    +|cRXP_WARN_Diese Rune ist sehr leicht, wenn ihr in einer Gruppe seid. Falls ihr alleine seid, wird Stufe 18+ empfohlen|r << Warrior
-    +|cRXP_WARN_Diese Rune ist sehr leicht, wenn ihr in einer Gruppe seid. Falls ihr alleine seid, wird Stufe 16+ empfohlen|r << Hunter
+    +|cRXP_WARN_Diese Rune ist sehr einfach in einer Gruppe. Falls ihr alleine seid, wird Stufe 18+ empfohlen|r << Warrior
+    +|cRXP_WARN_Diese Rune ist sehr einfach in einer Gruppe. Falls ihr alleine seid, wird Stufe 16+ empfohlen|r << Hunter
 step
     #season 2
     .goto The Barrens,62.77,38.24

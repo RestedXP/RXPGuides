@@ -64,7 +64,7 @@ step << Mage/Hunter/Priest/Paladin/Warrior/Warlock
     .use 226401 << Hunter --Treatise on the Heart of the Lion
     .use 228797 << Warlock --Grimoire of Fel Armor
     .train 402852 >> Benutzt die |T135975:0|t[|cRXP_FRIENDLY_Prophezeiung einer entweihten Zitadelle|r] um |T237570:0|t[Homunculi] zu erlernen << Priest
-    .train 407798 >> Benutzt das |T133745:0|t[|cRXP_FRIENDLY_Gegenstände|r], um |T135961:0|t[Siegel des Märtyrertums] zu trainieren. |cRXP_WARN_Benutzt es als euer primäres Siegel|r << Paladin
+    .train 407798 >> Benutzt das |T133745:0|t[|cRXP_FRIENDLY_Testament des Märtyrertums|r], um |T135961:0|t[Siegel des Märtyrertums] zu erlernen und |cRXP_WARN_benutzt es als euer primäres Siegel|r << Paladin
     .train 425447 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Rasenden Angriffs|r] << Warrior
     .train 401768 >> Benutzt die |T134939:0|t[|cRXP_FRIENDLY_Zaubernotizen: Lebende Flamme|r] << Mage
     .train 410111 >> Benutzt die |T134419:0|t[|cRXP_FRIENDLY_Rune des Tötungsbefehls|r] << Hunter
