@@ -38,11 +38,15 @@ end
 addon.questLog = {}
 
 local L = addon.locale.Get
+local questLogSizes = {CLASSIC = 20, FOREVER = 40}
 local maxQuests, lastQuestLogIndex
 
 function addon.questLog:Setup()
-    maxQuests = addon.settings.profile.questLogSize or
-                    (addon.game == "CLASSIC" and 20 or addon.game == "FOREVER" and 40 or 25)
+    maxQuests = self:GetMaxQuests()
+end
+
+function addon.questLog:GetMaxQuests()
+    return addon.settings.profile.questLogSize or questLogSizes[addon.game] or 25
 end
 
 function addon.questLog:EvaluateChoices(questID, numChoices, getQuestItemInfo, getQuestItemLink, getQuestLogChoiceInfo)
