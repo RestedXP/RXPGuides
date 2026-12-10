@@ -924,14 +924,14 @@ function addon.settings:CreateAceOptionsPanel()
                         name = L("Quest Reward Recommendation"),
                         desc = L("Automatically chooses the best calculated quest reward"),
                         type = "toggle",
-                        width = optionsWidth,
+                        width = optionsWidth * 1.5,
                         order = 4.8
                     },
                     enableQuestChoiceGoldRecommendation = {
                         name = L("Quest Sellable Recommendation"),
                         desc = L("Displays the best sellable quest reward"),
                         type = "toggle",
-                        width = optionsWidth,
+                        width = optionsWidth * 1.5,
                         order = 4.9,
                         hidden = addon.gameVersion > 40000
                     },
