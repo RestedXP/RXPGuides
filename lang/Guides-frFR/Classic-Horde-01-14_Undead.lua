@@ -2595,7 +2595,7 @@ step << Warrior/Rogue
     .goto Undercity,56.06,37.44
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Brom|r
     .train 2575 >> Apprenez [Minage]
-    >>Ceci vous permettra de trouver les |cRXP_LOOT_[Rough Stones]|r dans les Filons de cuivre pour fabriquer les [Pierre à aiguiser] (+2 au dégâts des armes pendant 30 minutes)
+    >>Ceci vous permettra de trouver des |cRXP_LOOT_[Rough Stones]|r sur les Filons pour fabriquer des [Pierre à aiguiser] (+2 dégâts des armes pendant 30 minutes)
     .target Brom Killian
 step << Warrior/Rogue
     .goto Undercity,56.72,36.92
@@ -8534,7 +8534,7 @@ step << Warrior/Rogue
     .goto Undercity,56.06,37.44
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Brom|r
     .train 2575 >> Apprenez [Minage]
-    >>Ceci vous permettra de trouver les |cRXP_LOOT_[Rough Stones]|r dans les Filons de cuivre pour fabriquer les [Pierre à aiguiser] (+2 au dégâts des armes pendant 30 minutes)
+    >>Ceci vous permettra de trouver des |cRXP_LOOT_[Rough Stones]|r sur les Filons pour fabriquer des [Pierre à aiguiser] (+2 dégâts des armes pendant 30 minutes)
     .target Brom Killian
 step << Warrior/Rogue
     .goto Undercity,56.72,36.92

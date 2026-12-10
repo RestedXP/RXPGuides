@@ -4774,7 +4774,7 @@ step << Rogue
     #optional
     #completewith QuarryEnd
     #requires Gladius
-    .equip 17,2494 >> Équipez le [Stylet] dans votre main gauche
+    .equip 17,2494 >> |cRXP_WARN_Equipez le|r |T135641:0|t[Stylet] |cRXP_WARN_dans votre main gauche|r
     .use 2494
     .itemcount 2494,1
     .itemStat 17,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3

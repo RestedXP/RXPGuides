@@ -846,27 +846,25 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sam Salsepareille|r
     .turnin 95998 >> Rendez la quête Les grands espaces sauvages
     .accept 96626 >> Acceptez la quête Introduction au camping : la cuisine
-    .accept 97924 >> Acceptez la quête Introduction au camping : le dépeçage
+--    .accept 97924 >> Accept Camping 101: Skinning
     .target Sam Sarsaparilla
-    .skill skinning,<1,1 -- shows if skinning is >1
-step
-    .goto 1429/0,-22.99,-9404.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sam Salsepareille|r
-    .turnin 95998 >> Rendez la quête Les grands espaces sauvages
-    .accept 96626 >> Acceptez la quête Introduction au camping : la cuisine
-    .accept 97921 >> Acceptez la quête Introduction au camping : l'herboristerie
-    .target Sam Sarsaparilla
-    .skill herbalism,<1,1 -- shows if herbalism is >1
-step
-    .goto 1429/0,-22.99,-9404.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Sam Salsepareille|r
-    .turnin 95998 >> Rendez la quête Les grands espaces sauvages
-    .accept 96626 >> Acceptez la quête Introduction au camping : la cuisine
-    .accept 97923 >> Acceptez la quête Introduction au camping : le minage
-    .target Sam Sarsaparilla
-    .skill mining,<1,1 -- shows if mining is >1
-
---Add turnins for skinning/herb/mining later
+--    .skill skinning,<1,1 -- shows if skinning is >1
+--step
+--    .goto 1429/0,-22.99,-9404.71
+--    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
+--    .turnin 95998 >> Turn in The Great Outdoors
+--    .accept 96626 >> Accept Camping 101: Cooking
+--    .accept 97921 >> Accept Camping 101: Herbalism
+--    .target Sam Sarsaparilla
+--    .skill herbalism,<1,1 -- shows if herbalism is >1
+--step
+--    .goto 1429/0,-22.99,-9404.71
+--    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
+--    .turnin 95998 >> Turn in The Great Outdoors
+--    .accept 96626 >> Accept Camping 101: Cooking
+--    .accept 97923 >> Accept Camping 101: Mining
+--    .target Sam Sarsaparilla
+--    .skill mining,<1,1 -- shows if mining is >1
 
 step
     .goto 1429/0,-22.99,-9404.71
@@ -1793,9 +1791,9 @@ step
     .goto 1429/0,-347.02,-9487.76,50,0--c:1429,54.236,66.888
     >>Tuez les |cRXP_ENEMY_Murlocs|r et les |cRXP_ENEMY_Murloc Streamrunners|r. Dépouillez-les pour leur |cRXP_LOOT_Crystal Kelp Fronds|r
     >>Ramassez les |cRXP_PICK_Tas de camelote|r au sol pour la |cRXP_LOOT_Camelote rutilante|r. |cRXP_WARN_Si vous ne pouvez pas les ramasser comme il y a trop de |cRXP_ENEMY_Murlocs|r, passez cet objectif|r
-    .complete 99128,2 -- Murloc slain (7)
+    .complete 99128,1 -- Murloc slain (7)
     .mob +Murloc
-    .complete 99128,1 -- Murloc Streamrunners slain (4)
+    .complete 99128,2 -- Murloc Streamrunners slain (4)
     .mob +Murloc Streamrunner
     .complete 112,1 --Collect Crystal Kelp Frond (x4)
     .mob +Murloc
@@ -1820,9 +1818,9 @@ step
     .goto 1429/0,-380.59,-9471.17,50,0--c:1429,55.203,66.171
     .goto 1429/0,-347.02,-9487.76,50,0--c:1429,54.236,66.888
     >>Tuez les |cRXP_ENEMY_Murlocs|r et les |cRXP_ENEMY_Murloc Streamrunners|r. Dépouillez-les pour leur |cRXP_LOOT_Crystal Kelp Fronds|r
-    .complete 99128,2 -- Murloc slain (7)
+    .complete 99128,1 -- Murloc slain (7)
     .mob +Murloc
-    .complete 99128,1 -- Murloc Streamrunners slain (4)
+    .complete 99128,2 -- Murloc Streamrunners slain (4)
     .mob +Murloc Streamrunner
     .complete 112,1 --Collect Crystal Kelp Frond (x4)
     .mob +Murloc

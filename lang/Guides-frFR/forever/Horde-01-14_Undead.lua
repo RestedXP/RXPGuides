@@ -456,7 +456,7 @@ step << Rogue/Warrior/Paladin
     >>|cRXP_BUY_Achetez-lui une|r |T134708:0|t[Pioche de mineur] |cRXP_BUY_|r |cRXP_BUY_|r
     .train 2575 >> Apprenez [Minage]
     .collect 2901,1,792,1 --Mining Pick (1)
-    >>Ceci vous permettra de trouver les |cRXP_LOOT_[Rough Stones]|r dans les Filons de cuivre pour fabriquer les [Pierre à aiguiser] (+2 au dégâts des armes pendant 30 minutes)
+    >>Ceci vous permettra de trouver des |cRXP_LOOT_[Rough Stones]|r sur les Filons pour fabriquer des [Pierre à aiguiser] (+2 dégâts des armes pendant 30 minutes)
     .target Walter Mason
 step
     #loop
@@ -784,7 +784,7 @@ step
     .goto 1411/1,-4715.200,140.100
     >>|cRXP_WARN_Tapez /assis près du feu de camp et attendez une minute jusqu'à ce que vous obteniez le buff "Avantages du camp"|r
     .complete 96607,1 --|1/1 Use the /sit emote near the campfire
-    .macro Sit,134400 >>Asseyez-vous 
+    .macro Sit,134400 >>Asseyez-vous
     .timer 59, RP
     .complete 96607,2 --|Gain the Boosted Rest buff
 step
@@ -2146,7 +2146,7 @@ step << Warrior/Rogue
     .goto 1458/0,335.37,1638.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Brom|r
     .train 2575 >> Apprenez [Minage]
-    >>Ceci vous permettra de trouver les |cRXP_LOOT_[Rough Stones]|r dans les Filons de cuivre pour fabriquer les [Pierre à aiguiser] (+2 au dégâts des armes pendant 30 minutes)
+    >>Ceci vous permettra de trouver des |cRXP_LOOT_[Rough Stones]|r sur les Filons pour fabriquer des [Pierre à aiguiser] (+2 dégâts des armes pendant 30 minutes)
     .target Brom Killian
 step << Warrior/Rogue
     .goto 1458/0,329.04,1641.62
@@ -4225,7 +4225,7 @@ step << Undead
     .zoneskip Durotar
 step << Druid
     #completewith DruidTraining1
-    .cast 18960 >>Lancez [Téléportation : Reflet-de-Lune]
+    .cast 18960 >>Lancer [Téléportation : Reflet-de-Lune]
     .zoneskip Moonglade
 step << Skyborne Druid
     .goto 1450/1,-2678.76,8019.94--c:Moonglade,56.21,30.64

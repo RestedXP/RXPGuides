@@ -130,6 +130,7 @@ step << Skyborne
     .target Rorian the Dayseeker::251361
 step << Skyborne
     #completewith Harmony in Balance
+    .isOnQuest 92474 -- Falling With Style
     .goto 2521,42.06,23.48
     >>En tombant de la tour, utilisez |T132845:0|t[Marche sur l’air] et visez le donneur de quête.
     *Vous pouvez aussi sauter et spammez sur votre bouton sur le sol.
@@ -610,6 +611,21 @@ step << Horde
     .goto 2521,42.07,23.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rorian le Cherchejour::251361|r.
     .turnin 92469,1 >>Rendez la quête Retour auprès de Rorian
+    .target Rorian the Dayseeker::251361
+step << Horde
+    #loop
+    .goto 2521/2991,1795.300,4142.800,40,0
+    .goto 2521/2991,1712.900,4141.200,40,0
+    .goto 2521/2991,1744.200,3977.300,40,0
+    .goto 2521/2991,1840.300,3911.600,40,0
+    >>Tuez |cRXP_ENEMY_Juvenile Vuldrens::250873|r et |cRXP_ENEMY_Pesky Cirrusflies::251169|r.
+    .xp 4 >>Montez au niveau 4.
+    .mob Juvenile Vuldren::250873
+    .mob Pesky Cirrusfly::251169
+step << Horde
+    .xp <4,1
+    .goto 2521,42.07,23.49
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rorian le Cherchejour::251361|r.
     .accept 92471 >>Acceptez la quête Aetheen des Trombes -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Horde Skyborne
@@ -665,12 +681,27 @@ step << Alliance
     .goto 2521,42.07,23.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rorian le Cherchejour::251361|r.
     .turnin 92469,1 >>Rendez la quête Retour auprès de Rorian
+    .target Rorian the Dayseeker::251361
+step << Alliance
+    #loop
+    .goto 2521/2991,1795.300,4142.800,40,0
+    .goto 2521/2991,1712.900,4141.200,40,0
+    .goto 2521/2991,1744.200,3977.300,40,0
+    .goto 2521/2991,1840.300,3911.600,40,0
+    >>Tuez |cRXP_ENEMY_Juvenile Vuldrens::250873|r et |cRXP_ENEMY_Pesky Cirrusflies::251169|r.
+    .xp 4 >>Montez au niveau 4.
+    .mob Juvenile Vuldren::250873
+    .mob Pesky Cirrusfly::251169
+step << Alliance
+    .xp <4,1
+    .goto 2521,42.07,23.49
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
     .accept 92471 >>Acceptez la quête Aetheen des Trombes -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Alliance Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rorian le Cherchejour::251361|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
     .target Rorian the Dayseeker::251361
     .turnin 92474 >>Rendez la quête Tomber avec panache
 step << Alliance Druid
@@ -1059,7 +1090,7 @@ step << !Rogue !Warrior
     .vendor 254358 >>|cRXP_WARN_Vendez votre camelote|r.
     *Ne vendez pas votre |T133970:0|t[Viande maigre], vos |T132832:0|t[Petit œufs], votre |T133972:0|t[Viande de trotteur] ou vos |T132889:0|t[Étoffes de lin]. << Alliance
     *Ne vendez pas vos |T132832:0|t[Petits œufs], votre |T133972:0|t[Viande de trotteur] ou vos |T132889:0|t[Étoffes de lin]. << Horde
-    *|cRXP_WARN_Nous en avons besoin pour Cuisine plus tard|r.
+    *|cRXP_WARN_Nous en aurons besoin pour notre Cuisine ultérieurement.|r
 step << Rogue/Warrior
     #completewith The Next Step
     #label VendorStep
@@ -1069,7 +1100,7 @@ step << Rogue/Warrior
     .vendor 254360 >>|cRXP_WARN_Vendez votre camelote|r.
     *Ne vendez pas votre |T133970:0|t[Viande maigre], vos |T132832:0|t[Petit œufs], votre |T133972:0|t[Viande de trotteur] ou vos |T132889:0|t[Étoffes de lin]. << Alliance
     *Ne vendez pas vos |T132832:0|t[Petits œufs], votre |T133972:0|t[Viande de trotteur] ou vos |T132889:0|t[Étoffes de lin]. << Horde
-    *|cRXP_WARN_Nous en aurons besoin pour notre Cuisine ultérieurement.|r
+    *|cRXP_WARN_Nous en avons besoin pour Cuisine plus tard|r.
     .target Belandiel Farflight::254360
 step
     #requires The Next Step
@@ -1648,15 +1679,19 @@ step
 step
     #label Pilfered Windstone Finish
     #loop
-    .goto 2521/2991,1577.400,3611.000,40,0
-    .goto 2521/2991,1521.500,3516.300,70,0
-    .goto 2521/2991,1471.300,3518.700,60,0
+    .goto 2521/2991,1577.400,3611.000,50,0
+    .goto 2521/2991,1521.500,3516.300,60,0
+    .goto 2521/2991,1471.300,3518.700,40,0
+    .goto 2521/2991,1496.200,3470.400,60,0
     .goto 2521/2991,1510.100,3608.000,20,0
     .goto 2521/2991,1451.300,3628.200,25,0
     .goto 2521/2991,1460.200,3663.700,25,0
     .goto 2521/2991,1466.700,3695.500,25,0
     .goto 2521/2991,1411.300,3716.800,25,0
     .goto 2521/2991,1413.000,3683.500,25,0
+    .goto 2521/2991,1453.400,3647.800,20,0
+    .goto 2521/2991,1467.500,3619.800,20,0
+    .goto 2521/2991,1496.400,3622.700,20,0
     >>Tuez les |cRXP_ENEMY_Bandits des hautes-terres::251918|r. Dépouillez-les pour les |T5172975:0|t[|cRXP_LOOT_Pierres de vent chapardées|r].
     .complete 92517,1 --|10/10 Highlands Bandit slain
     .complete 93319,1 --|10/10 Pilfered Windstone
@@ -2435,7 +2470,7 @@ step
     .goto 2521,41.67,44.79
     >>Cliquez sur la macro dans le cadre des Objets actifs pour vous asseoir.
     .complete 96101,1 --1/1 Use the /sit emote near the campfire
-    .macro Sit,134400 >>Asseyez-vous 
+    .macro Sit,134400 >>Asseyez-vous
     .timer 59,Durée jusqu'à la complétion 1
 step << Alliance
     .aura -1289723
@@ -2481,7 +2516,7 @@ step
     *|cRXP_WARN_Ne vous déplacez pas et ne sautez pas jusqu'à ce que la quête soit terminée|r.
     .complete 96101,2 --Gain the Boosted Rest buff
     -- .timer 59,Time until completion 2
-    .macro Sit,134400 >>Asseyez-vous 
+    .macro Sit,134400 >>Asseyez-vous
 step << Alliance
     .train 3273,3 -- First Aid Trained
     .itemcount 2589,20 -- Linen Cloth
@@ -4505,7 +4540,7 @@ step << Horde Hunter
     -- .goto 2521,53.799,72.161,35,0
     >>|cRXP_WARN_Lancez|r |T132164:0|t[Apprivoise une bête] |cRXP_WARN_sur un |cRXP_ENEMY_Clampant chantevent::254588|r pour le dompter|r -- .tame 1997
     *|cRXP_WARN_NOTE:|r Si tous les crabes sont morts, vous pouvez aussi dompter un |cRXP_ENEMY_Trotteur des trombes hargneux::251707|r jusqu'à ce que vous trouviez un crabe.
-    .train 2981 >> Attaquez des créatures avec pour qu'il apprenne [Griffe (Rang 2)]
+    .train 2981 >> Attaquez des mobs avec celui-ci pour qu'il apprenne [Claw (Rank 2)]
     .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_Cliquez ici pour plus d'information sur le dressage des familiers|r
 	.mob Windsong Crawler::254588
 step << Horde Hunter
@@ -4718,7 +4753,7 @@ step << Alliance Hunter
     .goto 2521,53.799,72.161,35,0
     >>|cRXP_WARN_Lancez|r |T132164:0|t[Apprivoise une bête] |cRXP_WARN_sur un |cRXP_ENEMY_Clampant chantevent::254588|r pour le dompter|r -- .tame 1997
     *|cRXP_WARN_NOTE:|r Si tous les crabes sont morts, vous pouvez aussi dompter un |cRXP_ENEMY_Trotteur des trombes hargneux::251707|r jusqu'à ce que vous trouviez un crabe.
-    .train 2981 >> Attaquez des créatures avec pour qu'il apprenne [Griffe (Rang 2)]
+    .train 2981 >> Attaquez des mobs avec celui-ci pour qu'il apprenne [Claw (Rank 2)]
     .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_Cliquez ici pour plus d'information sur le dressage des familiers|r
 	.mob Windsong Crawler::254588
 step << Mage
@@ -6070,7 +6105,7 @@ step
     #label Wounds of Betrayal
     .goto 2521,63.93,34.5,15,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Elegael Piquepatte::257944|r.
-    .turnin 94489 >>Rendez la quête La douleur de la trahison
+    .turnin 94489 >>Rendez la quête The Wounds of Trahison
     .target Elegael Thornpaw::257944
 step
     #completewith Wounds of Betrayal
@@ -6079,7 +6114,7 @@ step
     #requires Wounds of Betrayal
     .goto 2521,61.77,39.14
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Elegael Piquepatte::257944|r.
-    .turnin 94489 >>Rendez la quête The Wounds of Trahison
+    .turnin 94489 >>Rendez la quête La douleur de la trahison
     .turnin 94490 >>Rendez la quête Missive déchirée
     .turnin 94488 >>Rendez la quête Ces liens qui nous entravent
     .accept 94491 >>Acceptez la quête Le sort des druides
@@ -6837,7 +6872,7 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Généralissime Bolvar Fordragon::1748|r |cRXP_WARN_dans le Donjon|r.
     .target Highlord Bolvar Fordragon::1748
     .turnin 94947 >>Rendez la quête Bienvenue sur Azeroth
-    .accept 93963 >>Acceptez la quête À la découverte de l’Alliance
+--    .accept 93963 >>Accept Exploring the Alliance
     .accept 98021 >>Acceptez la quête En route pour la colline des Sentinelles << !Hunter
 
 
@@ -7088,7 +7123,7 @@ step << Horde Druid Skyborne
     .goto 1456/1,-110.500,-970.700,15,0
     .goto 1456/1,-76.900,-1026.000,15,0
     .goto 1456/1,-48.800,-1037.300,8,0
-    .goto 1456/1,-7.300,-1089.600,25 >>Entrez dans Thunder Bluff
+    .goto 1456/1,-7.300,-1089.600,25 >>Entrez dans Pitons-du-Tonnerre
 step << Horde Druid Skyborne
     #requires ChildOfNatureB
     #completewith ChildOfNatureA
@@ -7141,7 +7176,7 @@ step << Horde !Druid
     .goto 1456/1,-110.500,-970.700,15,0
     .goto 1456/1,-76.900,-1026.000,15,0
     .goto 1456/1,-48.800,-1037.300,8,0
-    .goto 1456/1,-7.300,-1089.600,25 >>Entrez dans Pitons-du-Tonnerre
+    .goto 1456/1,-7.300,-1089.600,25 >>Entrez dans Thunder Bluff
 step << Horde
     #requires WelcomeToAzerothA << !Druid
     .isOnQuest 95350 -- Welcome to Azeroth
