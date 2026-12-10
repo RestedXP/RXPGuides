@@ -170,7 +170,6 @@ local settingsDBDefaults = {
         xprate = 1,
         guideFontSize = 9,
         activeItemsScale = 1,
-        questLogSize = addon.game == "CLASSIC" and 20 or addon.game == "FOREVER" and 40 or 25,
 
         showEnabled = true,
 
@@ -3446,6 +3445,7 @@ function addon.settings:CreateAceOptionsPanel()
                         min = 20,
                         max = 40,
                         step = 1,
+                        get = function() return addon.questLog:GetMaxQuests() end,
                         set = function(info, value)
                             SetProfileOption(info, value)
                         end
