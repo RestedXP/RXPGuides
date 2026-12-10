@@ -1049,8 +1049,8 @@ step << !Rogue !Warrior
     #label VendorStep
     .goto 2521,44.72,45.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Veena Verinuvem::254358|r.
-    *|cRXP_BUY_Compre 5 a 10|r |T132815:0|t[Leite Gelado] |cRXP_BUY_se necessário e você puder pagar|r. << Shaman/Druid/Priest/Warlock/Paladin/Mage
-    *|cRXP_WARN_guarde 2 moedas de prata para seus feitiços de classe|r. << Shaman/Druid/Mage
+    *|cRXP_BUY_Compre de 5 a 10|r |T132815:0|t[Leite Gelado] |cRXP_BUY_se precisar e tiver dinheiro|r. << Shaman/Druid/Priest/Warlock/Paladin/Mage
+    *|cRXP_WARN_Reserve 2 moedas de prata para os feitiços da sua classe|r. << Shaman/Druid/Mage
     .vendor 254358 >>|cRXP_WARN_Venda os lixos|r.
     *Não venda |T133970:0|t[Acém], |T132832:0|t[Ovos Pequenos], |T133972:0|t[Carne de Moa] nem |T132889:0|t[Linho]. << Alliance
     *Não venda |T132832:0|t[Ovos Pequenos], |T133972:0|t[Carne de Moa] nem |T132889:0|t[Linho]. << Horde
@@ -1346,7 +1346,7 @@ step << Druid/Priest/Warlock/Mage
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,44.72,45.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Veena Verinuvem::254358|r.
-    .collect 1179,5 >>|cRXP_BUY_Compre o suficiente|r |T132815:0|t[Leite Gelado] |cRXP_BUY_para ter pelo menos 5|r.
+    .collect 1179,5 >>|cRXP_BUY_Compre|r |T132815:0|t[Leite Gelado] |cRXP_BUY_até ter pelo menos 5|r.
     *Não venda |T133970:0|t[Acém], |T132832:0|t[Ovos Pequenos], |T133972:0|t[Carne de Moa] nem |T132889:0|t[Linho]. << Alliance
     *Não venda |T132832:0|t[Ovos Pequenos], |T133972:0|t[Carne de Moa] nem |T132889:0|t[Linho]. << Horde
     *|cRXP_WARN_Precisaremos deles para Culinária mais tarde|r.
@@ -1631,7 +1631,7 @@ step
     .isQuestNotComplete 94413 << Alliance -- A Magical Affront
     .goto 2521,43.86,43.85
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zerril Brisabranda::251905|r.
-    .vendor 251905 >>|cRXP_BUY_Compre o suficiente|r |T134059:0|t[Temperos Suaves] |cRXP_BUY_para ter pelo menos 5|r.
+    .vendor 251905 >>|cRXP_BUY_Compre|r |T134059:0|t[Temperos Suaves] |cRXP_BUY_até ter pelo menos 5|r.
     .collect 2678,5 -- Mild Spices
     *Não venda |T133970:0|t[Acém], |T132832:0|t[Ovos Pequenos], |T133972:0|t[Carne de Moa] nem |T132889:0|t[Linho]. << Alliance
     *Não venda |T132832:0|t[Ovos Pequenos], |T133972:0|t[Carne de Moa] nem |T132889:0|t[Linho]. << Horde
@@ -2329,8 +2329,8 @@ step
     .isQuestComplete 92516 -- Hippogryph Harassment
     .isQuestComplete 92553 -- Restocking the Larders
     .goto 2521,43.851,43.848
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zerril Softbreeze::251905|r.
-    .vendor 251905 >>|cRXP_BUY_Compre o suficiente|r |T134059:0|t[Temperos Suaves] |cRXP_BUY_para ter pelo menos 5|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zerril Brisabranda::251905|r.
+    .vendor 251905 >>|cRXP_BUY_Compre|r |T134059:0|t[Temperos Suaves] |cRXP_BUY_até ter pelo menos 5|r.
     *Não venda |T133970:0|t[Acém], |T132832:0|t[Ovos Pequenos] ou |T133972:0|t[Carne de Moa]. << Alliance
     *Não venda |T132832:0|t[Ovos Pequenos] e |T133972:0|t[Carne de Moa]. << Horde
     *|cRXP_WARN_Precisaremos deles para Culinária mais tarde|r.
@@ -3082,7 +3082,7 @@ step
     #optional
     #completewith SkybornePart1End
     .isQuestComplete 92550 -- Havoc in the Highlands
-    +|cRXP_WARN_guarde|r |T132845:0|t[Andar no Ar] |cRXP_WARN_para o próximo trajeto fora de Shen'dar Village|r.
+    +|cRXP_WARN_Guarde|r |T132845:0|t[Andar no Ar] |cRXP_WARN_para a próxima vez que sair da Aldeia de Shen'dar|r.
 step
     .train 2550,3 -- Cooking Trained
     .isQuestComplete 96646 -- Camping 101: Cooking
@@ -3980,7 +3980,7 @@ step
     #optional
     #completewith WhatIsMyPurposeA
     >>Mate |cRXP_ENEMY_Vagaventos Turrões::251707|r. Pegue deles |T2066012:0|t[|cRXP_LOOT_Lombos de Vagaventos das Terras Baixas|r].
-    *|cRXP_WARN_cuidado: |cRXP_ENEMY_Galestriders Irritadiços|r usam|r |T132156:0|t[Nuvem de Poeira] |cRXP_WARN_para reduzir sua chance de acerto.|r
+    *|cRXP_WARN_Cuidado: os|cRXP_ENEMY_ Vagaventos Turrões|r usam|r |T132156:0|t[Nuvem de Poeira] |cRXP_WARN_para reduzir sua chance de acerto.|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4022,7 +4022,7 @@ step
     #optional
     #completewith next
     >>Mate |cRXP_ENEMY_Vagaventos Turrões::251707|r. Pegue deles |T2066012:0|t[|cRXP_LOOT_Lombos de Vagaventos das Terras Baixas|r].
-    *|cRXP_WARN_cuidado: |cRXP_ENEMY_Galestriders Irritadiços|r usam|r |T132156:0|t[Nuvem de Poeira] |cRXP_WARN_para reduzir sua chance de acerto.|r
+    *|cRXP_WARN_Cuidado: os|cRXP_ENEMY_ Vagaventos Turrões|r usam|r |T132156:0|t[Nuvem de Poeira] |cRXP_WARN_para reduzir sua chance de acerto.|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -4037,7 +4037,7 @@ step
 step
     #label GalestriderTenderloinA
     >>Mate |cRXP_ENEMY_Vagaventos Turrões::251707|r. Pegue deles |T2066012:0|t[|cRXP_LOOT_Lombos de Vagaventos das Terras Baixas|r].
-    *|cRXP_WARN_cuidado: |cRXP_ENEMY_Galestriders Irritadiços|r usam|r |T132156:0|t[Nuvem de Poeira] |cRXP_WARN_para reduzir sua chance de acerto.|r
+    *|cRXP_WARN_Cuidado: os|cRXP_ENEMY_ Vagaventos Turrões|r usam|r |T132156:0|t[Nuvem de Poeira] |cRXP_WARN_para reduzir sua chance de acerto.|r
     .complete 92684,1 --7/7 Lowlands Galestrider Tenderloin
     .mob Ornery Galestrider::251707
 step
@@ -6926,7 +6926,7 @@ step << Alliance
     .accept 94947 >>Aceite Boas-Vindas a Azeroth
 step << Alliance Druid
     .goto 1416/0,455.400,444.700
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alfina Nightgaze|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alfina Fitanoite|r.
     .accept 94912 >>Aceite Cria da natureza
     .target Alfina Nightgaze
 step << Alliance
@@ -7028,7 +7028,7 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grão-lorde Bolvar Fordragon::1748|r dentro da fortaleza.
     .target Highlord Bolvar Fordragon::1748
     .turnin 94947 >>Entregue Boas-Vindas a Azeroth
-    .accept 93963 >>Aceite Explorando a Aliança
+--    .accept 93963 >>Accept Exploring the Alliance
     .accept 98021 >>Aceite Jornada ao Morro da Sentinela << !Hunter
 
 

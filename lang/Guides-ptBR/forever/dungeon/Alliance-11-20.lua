@@ -14,7 +14,7 @@ RXPGuides.RegisterGuide([[
 step
     #include Guia RestedXP Forever (A)\14-16 Costa Negra@WashedA-DarkshoreEndNE
 step
-    #include RestedXP Forever Guide (A)\15-16 Loch Modan@SWBoat-IFExit
+    #include Guia RestedXP Forever (A)\14-16 Loch Modan@SWBoat-IFExit
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Estalajadeiro Aguardente|r
     .goto 1455/0,-856.69,-4841.490
@@ -103,7 +103,7 @@ step
     .turnin 96390 >> Entregue Nip 'Em in the Migo
     .target Earthseer Farsen
 step
-    #include RestedXP Forever Guide (A)\15-16 Loch Modan@LochEnter-LochEnd
+    #include Guia RestedXP Forever (A)\14-16 Loch Modan@LochEnter-LochEnd
 step << NightElf Druid
     #completewith next
 	.cast 18960 >> Lance Teleporte: Clareira da Lua
@@ -113,6 +113,7 @@ step << Druid
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Silva Fil'naveth|r
 	.fly Teldrassil >>Voe para Rutheran Village
 	.target Silva Fil'naveth
+    .skipgossipid 97066
 step << Druid
     #completewith next
     .goto 1438/1,965.7958,8780.9475
@@ -800,6 +801,7 @@ step
     .accept 92744 >>Aceite Brânquias de Murloc
 step
     #optional
+    #sticky
     .abandon 102 >> Abandone Patrulhando Cerro Oeste
     >>|cRXP_WARN_Você não vai completar esta missão neste guia|r
 step
@@ -835,6 +837,22 @@ step
     .goto 1436/0,1602.67,-10629.67,75 >> Vá para Alexston's Farmstead
     >>|cRXP_WARN_Complete os outros objetivos de missão conforme vai para lá|r
 step
+    .goto 1436/0,1748.27,-10672.13
+    >>Abra o |cRXP_PICK_Alexston's Baú|r. Saqueie-o para obter o |cRXP_LOOT_A Simple Compass|r
+    >>|cRXP_WARN_Evasão dos inimigos em frente ao edifício queimado. Saque-o da parte de trás, ao lado da chaminé. Usar a chaminé para se ocultar dos feitiços de |cRXP_ENEMY_Pillagers|r se necessário|r
+    .complete 399,1 --A Simple Compass (1)
+    .isOnQuest 399
+step
+    #optional
+    .goto 1436/0,1707.2116,-10583.0227
+    >>Clique nos |cRXP_PICK_Restos Queimados|r no chão
+    .accept 79008 >> Aceite ... e aquele bilhete, hein?
+    .subzoneskip 219,1 -- Alexston Farmstead
+step
+    .goto 1436/0,1404.200,-10290.900
+    .use 254545 >>|cRXP_WARN_Use o|r |T236996:0|t[Well Amostra de Água Kit] |cRXP_WARN_no poço Molsen Farm|r
+    .complete 92742,2 --|1/1 Molsen Farm Water Sample
+step
     #optional
     .itemcount 255007,10 -- only accepting this quest if they bought a bunch of isosprings from AH
     .goto 1436/0,1213.400,-10153.800
@@ -862,12 +880,6 @@ step
     .collect 814,5,103,1,1 --Flask of Oil (5)
     .complete 92909,1 -- Golem Isosprings (14)
     .complete 92909,2 -- Harvester Gyrostabilizer (5)
-step
-    .goto 1436/0,1748.27,-10672.13
-    >>Abra o |cRXP_PICK_Alexston's Baú|r. Saqueie-o para obter o |cRXP_LOOT_A Simple Compass|r
-    >>|cRXP_WARN_Evasão dos inimigos em frente ao edifício queimado. Saque-o da parte de trás, ao lado da chaminé. Usar a chaminé para se ocultar dos feitiços de |cRXP_ENEMY_Pillagers|r se necessário|r
-    .complete 399,1 --A Simple Compass (1)
-    .isOnQuest 399
 step
     #completewith bennytime
     >>Mate os |cRXP_ENEMY_Jovens Goretusks|r e os |cRXP_ENEMY_Jovens Fleshrippers|r. Saqueie-os para obter |cRXP_LOOT_Vulture Carne|r, |cRXP_LOOT_Snouts|r e |cRXP_LOOT_Livers|r
@@ -1118,21 +1130,6 @@ step
     .turnin 92909 >>Entregue Colhendo os Colhedores
     .itemcount 255007,14 -- Golem Isospring (14)
     .itemcount 255010,5 -- Harvester Gyrostabilizer (5)
-step
-    #completewith next
-    >>Mate os |cRXP_ENEMY_Defias Trapeiros|r e os |cRXP_ENEMY_Defias Contrabandistas|r. Saqueie-os para obter |T133694:0|t|cRXP_LOOT_Red Couro Bandanas|r
-    >>|cRXP_WARN_É uma área de ressurgimento dinâmico, significando que se você matar o suficiente, continuarão ressurgindo|r
-    .complete 12,1 -- Defias Trapper slain (15)
-    .mob +Defias Trapper
-    .complete 12,2 -- Defias Smuggler slain (15)
-    .mob +Defias Smuggler
-    .complete 153,1 -- Red Leather Bandana (15)
-    .mob +Defias Trapper
-    .mob +Defias Smuggler
-step
-    .goto 1436/0,1404.200,-10290.900
-    .use 254545 >>|cRXP_WARN_Use o|r |T236996:0|t[Well Amostra de Água Kit] |cRXP_WARN_no poço Molsen Farm|r
-    .complete 92742,2 --|1/1 Molsen Farm Water Sample
 step
     .isOnQuest 153
     .goto 1436/0,1324.200,-10490.400
@@ -1662,10 +1659,13 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Cerellean Garralva|r
     .accept 963 >> Aceite Por Amor Eterno
     .target Cerellean Whiteclaw
+--step
+--    #optional
+--    #completewith SeaT1
+--    .goto 1439/1,817.37,6423.18,15 >> Travel to the end of the dock, then jump into the water--c:1439,32.432,43.744
 step
-    #optional
     #completewith SeaT1
-    .goto 1439/1,817.37,6423.18,15 >> Viaje até o final da doca, depois pule na água--c:1439,32.432,43.744
+    .goto 1439/1,856.08,6311.39,40 >> Nade até a |cRXP_PICK_Tartaruga Marinha Esquelética|r
 step
     #optional
     #completewith washed1
@@ -2295,16 +2295,18 @@ step
 
 ----Start of Druid Quest section----
 step << Druid
-    #completewith TotL
-    .goto 1439/1,766.22,6591.78--c:1439,33.213,39.883
-    .zone Teldrassil >> Pegue o barco para Darnassus
-    .zoneskip Darnassus
+    #completewith next
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 step << Druid
-    #optional
-    #label DruidLesson
-    #completewith TotL
-    .goto 1438/1,965.80,8780.95
-    .zone Darnassus >> Entre no portal roxo para Darnassus
+    #completewith next
+    .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Silva Fil'naveth|r
+    .fly Teldrassil >> Voe para Darnassus
+    .timer 153,Darnassus
+    .skipgossipid 97066
+    .target Silva Fil'naveth
+    .zoneskip Darnassus
+    .zoneskip Teldrassil
 step << Druid
     .goto 1457/1,2563.98,10179.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mathrengyl Ursivagus|r
@@ -2515,7 +2517,7 @@ RXPGuides.RegisterGuide([[
 step << Skyborne
     .goto 1455/0,-1152.40,-4821.13
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
 step << !NightElf
     #completewith OII
@@ -3467,8 +3469,8 @@ step
     .isQuestComplete 104
 step << Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>Clique no |cRXP_PICK_Burned-Saída Remains|r no chão
-    .accept 79008 >> Aceite ...e aquele bilhete que você encontrou
+    >>Clique nos |cRXP_PICK_Restos Queimados|r no chão
+    .accept 79008 >> Aceite ... e aquele bilhete, hein?
 step << Druid
     #completewith next
     .goto 1436/0,2389.19,-10172.31,50 >> Nade mar adentro
@@ -3477,19 +3479,11 @@ step << Druid
     >>Abra o |cRXP_PICK_Caixa-forte Estranha|r. Saqueie-o para obter o |cRXP_LOOT_Meio-pingente da Resistência Aquática|r
     .collect 15882,1,272,1 --Collect Half Pendant of Aquatic Endurance (x1)
 step << Druid
-    #completewith next
-	.cast 18960 >> Lance Teleporte: Clareira da Lua
-step << Druid
-    .goto 1450/1,-2593.82,7867.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Loganaar|r
-    .trainer >> Treine suas magias de classe
-    .target Loganaar
-step << Druid
     .hs >> Use sua Pedra de Retorno para Colina do Sentinela
 step << !Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>Clique no |cRXP_PICK_Burned-Saída Remains|r no chão
-    .accept 79008 >> Aceite ...e aquele bilhete que você encontrou
+    >>Clique nos |cRXP_PICK_Restos Queimados|r no chão
+    .accept 79008 >> Aceite ... e aquele bilhete, hein?
 step
     #completewith RSB
     .goto 1436/0,1045.12,-10508.80,100 >> Viaje até a Colina da Sentinela
@@ -3963,8 +3957,8 @@ step << Druid
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Silva Fil'naveth|r
     .fly Teldrassil >> Voe para Darnassus
-    .skipgossip
     .timer 153,Darnassus
+    .skipgossipid 97066
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil
@@ -4052,8 +4046,8 @@ step << Druid
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Silva Fil'naveth|r
     .fly Teldrassil >> Voe para Darnassus
-    .skipgossip
     .timer 153,Darnassus
+    .skipgossipid 97066
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil
@@ -4062,8 +4056,8 @@ step << Druid
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Silva Fil'naveth|r
     .fly Teldrassil >> Voe para Darnassus
-    .skipgossip
     .timer 153,Darnassus
+    .skipgossipid 97066
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil

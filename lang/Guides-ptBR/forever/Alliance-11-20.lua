@@ -174,6 +174,22 @@ step
     .goto 1436/0,1602.67,-10629.67,75 >> Vá para Alexston's Farmstead
     >>|cRXP_WARN_Complete os outros objetivos de missão conforme vai para lá|r
 step
+    .goto 1436/0,1748.27,-10672.13
+    >>Abra o |cRXP_PICK_Alexston's Baú|r. Saqueie-o para obter o |cRXP_LOOT_A Simple Compass|r
+    >>|cRXP_WARN_Evasão dos inimigos em frente ao edifício queimado. Saque-o da parte de trás, ao lado da chaminé. Usar a chaminé para se ocultar dos feitiços de |cRXP_ENEMY_Pillagers|r se necessário|r
+    .complete 399,1 --A Simple Compass (1)
+    .isOnQuest 399
+step
+    #optional
+    .goto 1436/0,1707.2116,-10583.0227
+    >>Clique nos |cRXP_PICK_Restos Queimados|r no chão
+    .accept 79008 >> Aceite ... e aquele bilhete, hein?
+    .subzoneskip 219,1 -- Alexston Farmstead
+step
+    .goto 1436/0,1404.200,-10290.900
+    .use 254545 >>|cRXP_WARN_Use o|r |T236996:0|t[Well Amostra de Água Kit] |cRXP_WARN_no poço Molsen Farm|r
+    .complete 92742,2 --|1/1 Molsen Farm Water Sample
+step
     #optional
     .itemcount 255007,10 -- only accepting this quest if they bought a bunch of isosprings from AH
     .goto 1436/0,1213.400,-10153.800
@@ -201,16 +217,6 @@ step
     .collect 814,5,103,1,1 --Flask of Oil (5)
     .complete 92909,1 -- Golem Isosprings (14)
     .complete 92909,2 -- Harvester Gyrostabilizer (5)
-step
-    .goto 1436/0,1748.27,-10672.13
-    >>Abra o |cRXP_PICK_Alexston's Baú|r. Saqueie-o para obter o |cRXP_LOOT_A Simple Compass|r
-    >>|cRXP_WARN_Evasão dos inimigos em frente ao edifício queimado. Saque-o da parte de trás, ao lado da chaminé. Usar a chaminé para se ocultar dos feitiços de |cRXP_ENEMY_Pillagers|r se necessário|r
-    .complete 399,1 --A Simple Compass (1)
-    .isOnQuest 399
-step
-    .goto 1436/0,1404.200,-10290.900
-    .use 254545 >>|cRXP_WARN_Use o|r |T236996:0|t[Well Amostra de Água Kit] |cRXP_WARN_no poço Molsen Farm|r
-    .complete 92742,2 --|1/1 Molsen Farm Water Sample
 step
     #completewith bennytime
     >>Mate os |cRXP_ENEMY_Young Goretusks|r e os |cRXP_ENEMY_Young Fleshrippers|r. Saqueie-os para obter a |cRXP_LOOT_Vulture Carne|r, os |cRXP_LOOT_Snouts|r e os |cRXP_LOOT_Livers|r
@@ -556,7 +562,7 @@ step << Skyborne
 step << Skyborne
     .goto 1455/0,-1152.40,-4821.13
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
 step << Skyborne Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Bixi Bateagita|r e |cRXP_FRIENDLY_Bulif Manopedra|r
@@ -655,18 +661,25 @@ step << Warrior
     .trainer >> Treine suas magias de classe
     .target Wu Shen
     .target Ilsa Corbin
-step << Hunter
-    .goto 1453/0,552.78,-8415.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Einris Setalume|r dentro
-    >>|cRXP_WARN_Se você já treinou antes, pule este passo|r
-    .trainer >> Treine suas magias de classe
-    .target Einris Brightspear
+step
+    .goto 1453/0,765.700,-8804.000
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Catarina Gurjão|r
+    >>|cRXP_BUY_Compre um|r |T134335:0|t[Miçanga Brilhosa] |cRXP_BUY_e três|r |T134324:0|t[Reptantes] |cRXP_BUY_dela. Isto é para uma missão de 900xp|r
+    .collect 6529,1,95065,1 --|1/1 Shiny Bauble
+    .collect 6530,3,95065,1 --|3/3 Nightcrawlers
+    .target Catherine Leland
 step
     .goto 1453/0,719.67,-8550.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Baros Aleixo|r
     .turnin 399 >> Entregue Começos Humildes
     .target Baros Alexston
     .isQuestComplete 399
+step << Hunter
+    .goto 1453/0,552.78,-8415.71
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Einris Setalume|r dentro
+    >>|cRXP_WARN_Se você já treinou antes, pule este passo|r
+    .trainer >> Treine suas magias de classe
+    .target Einris Brightspear
 step << NightElf Druid
     .goto 1453/0,1095.500,-8741.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Theridran|r
@@ -718,15 +731,6 @@ step << Priest
     .trainer >> Treine suas magias de classe
     .train 8122,1
     .target Brother Joshua
-step
-    #label NEWestfallEnd --hidden step for #include
-step
-    .goto 1453/0,765.700,-8804.000
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Catarina Gurjão|r
-    >>|cRXP_BUY_Compre um|r |T134335:0|t[Miçanga Brilhosa] |cRXP_BUY_e três|r |T134324:0|t[Reptantes] |cRXP_BUY_dela. Isto é para uma missão de 900xp|r
-    .collect 6529,1,95065,1 --|1/1 Shiny Bauble
-    .collect 6530,3,95065,1 --|3/3 Nightcrawlers
-    .target Catherine Leland
 step << Shaman -- Shaman accepts now isntead of later due to arriving back from tram, not boat like the rest
     .goto 1453/0,1193.100,-8328.900
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Manifest Clerk Philmor::268511|r
@@ -1124,10 +1128,13 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Cerellean Garralva|r
     .accept 963 >> Aceite Por Amor Eterno
     .target Cerellean Whiteclaw
+--step
+--    #optional
+--    #completewith SeaT1
+--    .goto 1439/1,817.37,6423.18,15 >> Travel to the end of the dock, then jump into the water--c:1439,32.432,43.744
 step
-    #optional
     #completewith SeaT1
-    .goto 1439/1,817.37,6423.18,15 >> Viaje até o final da doca, depois pule na água--c:1439,32.432,43.744
+    .goto 1439/1,856.08,6311.39,40 >> Nade até a |cRXP_PICK_Tartaruga Marinha Esquelética|r
 step
     #optional
     #completewith washed1
@@ -2439,7 +2446,7 @@ step
 step
     .goto 1455/0,-1152.40,-4821.13
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
 step << Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Bilban Arremessaporca|r
@@ -3556,6 +3563,13 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trovejius Tecevento|r
     .turnin 4762 >> Entregue Rio Fontescarpa
     .accept 4763 >> Aceite A Corrupção de Bosque Negro
+    .target Thundris Windweaver
+step
+    #optional
+    .isOnQuest 97926
+    .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trovejius Tecevento|r
+    .turnin 97926 >> Entregue Making Do
     .target Thundris Windweaver
 step
     .goto 1439/1,472.32,6556.100
@@ -5330,12 +5344,12 @@ step
     >>Mate os |cRXP_ENEMY_Dire Condors|r. Saque-os para obter |cRXP_LOOT_Tough Condor Carne|r
     >>|cRXP_WARN_NÃO venda nenhum desses itens até você entregar a missão Gulache de Cristarrubra|r
     >>|cRXP_WARN_Guarde qualquer|r |T133970:0|t|cRXP_LOOT_[Naco de Carne de Javali]|r |cRXP_WARN_que você saqueia pois pode usá-los para subir|r |T133971:0|t[Culinária] |cRXP_WARN_até 50 que é necessário para Floresta do Crepúsculo depois|r
-    .collect 2296,5,92,1
-    .collect 1080,5,92,1
-    .collect 1081,5,92,1
-    .mob Great Goretusk
-    .mob Tarantula
-    .mob Dire Condor
+    .collect 2296,5,92,1 -- Great Goretusk Snout
+    .mob +Great Goretusk
+    .collect 1080,5,92,1 -- Tough Condor Meat
+    .mob +Dire Condor
+    .collect 1081,5,92,1 -- Crisp Spider Meat
+    .mob +Tarantula
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Capitão da Guarda Florestan|r
 	.target Guard Parker
@@ -6175,6 +6189,15 @@ step
     .skill cooking,50,1
     .mob Great Goretusk
 step
+#optional
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Mestre-cuca Breanna|r
+	.target Chef Breanna
+    .goto 1433/0,-2062.96,-9209.62
+    .turnin 92 >> Entregue Gulache de Cristarrubra
+    .itemcount 2296,5 -- Great Goretusk Snout (5)
+    .itemcount 1080,5 -- Tough Condor Meat (5)
+    .itemcount 1081,5 -- Crisp Spider Meat (5)
+step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vervo Obom|r
 	.target Verner Osgood
     .goto 1433/0,-2243.79,-9259.860
@@ -6852,6 +6875,7 @@ step
     .abandon 2040 >> Abandone Ataque Subterrâneo
     .abandon 167 >> Abandone Oh Brother. . .
     .abandon 168 >> Abandone Coletando Memórias
+    .abandon 96393 >> Abandone Old Ironforge Incursion
 step
     .goto 1439/1,504.41,6402.39
     >>Clique no |cRXP_PICK_Cartaz de Procurado|r

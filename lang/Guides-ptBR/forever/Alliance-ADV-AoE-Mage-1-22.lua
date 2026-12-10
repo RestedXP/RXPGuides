@@ -1092,7 +1092,7 @@ step
 step
     .goto 1455/0,-1152.39,-4820.914
     >>Fale com |cRXP_FRIENDLY_Gryth|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
 step
     #completewith next

@@ -846,27 +846,25 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sam Sarsaparilla|r
     .turnin 95998 >> Entregue Os Territórios Selvagens
     .accept 96626 >> Aceite Acampamento 101: Culinária
-    .accept 97924 >> Aceite Acampamento 101: Esfolamento
+--    .accept 97924 >> Accept Camping 101: Skinning
     .target Sam Sarsaparilla
-    .skill skinning,<1,1 -- shows if skinning is >1
-step
-    .goto 1429/0,-22.99,-9404.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Entregue Os Territórios Selvagens
-    .accept 96626 >> Aceite Acampamento 101: Culinária
-    .accept 97921 >> Aceite Acampamento 101: Herborismo
-    .target Sam Sarsaparilla
-    .skill herbalism,<1,1 -- shows if herbalism is >1
-step
-    .goto 1429/0,-22.99,-9404.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .turnin 95998 >> Entregue Os Territórios Selvagens
-    .accept 96626 >> Aceite Acampamento 101: Culinária
-    .accept 97923 >> Aceite Acampamento 101: Mineração
-    .target Sam Sarsaparilla
-    .skill mining,<1,1 -- shows if mining is >1
-
---Add turnins for skinning/herb/mining later
+--    .skill skinning,<1,1 -- shows if skinning is >1
+--step
+--    .goto 1429/0,-22.99,-9404.71
+--    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
+--    .turnin 95998 >> Turn in The Great Outdoors
+--    .accept 96626 >> Accept Camping 101: Cooking
+--    .accept 97921 >> Accept Camping 101: Herbalism
+--    .target Sam Sarsaparilla
+--    .skill herbalism,<1,1 -- shows if herbalism is >1
+--step
+--    .goto 1429/0,-22.99,-9404.71
+--    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sam Sarsaparilla|r
+--    .turnin 95998 >> Turn in The Great Outdoors
+--    .accept 96626 >> Accept Camping 101: Cooking
+--    .accept 97923 >> Accept Camping 101: Mining
+--    .target Sam Sarsaparilla
+--    .skill mining,<1,1 -- shows if mining is >1
 
 step
     .goto 1429/0,-22.99,-9404.71
@@ -1793,9 +1791,9 @@ step
     .goto 1429/0,-347.02,-9487.76,50,0--c:1429,54.236,66.888
     >>Mate os |cRXP_ENEMY_Murlocs|r e os |cRXP_ENEMY_Murloc Streamrunners|r. Saqueie-os para obter |cRXP_LOOT_Crystal Alga Fronds|r
     >>Pegue as |cRXP_PICK_Junk Piles|r no chão para obter |cRXP_LOOT_Shiny Sucata|r. |cRXP_WARN_Se você não conseguir pegá-las por haver |cRXP_ENEMY_Murlocs|r demais, pule este objetivo|r
-    .complete 99128,2 -- Murloc slain (7)
+    .complete 99128,1 -- Murloc slain (7)
     .mob +Murloc
-    .complete 99128,1 -- Murloc Streamrunners slain (4)
+    .complete 99128,2 -- Murloc Streamrunners slain (4)
     .mob +Murloc Streamrunner
     .complete 112,1 --Collect Crystal Kelp Frond (x4)
     .mob +Murloc
@@ -1820,9 +1818,9 @@ step
     .goto 1429/0,-380.59,-9471.17,50,0--c:1429,55.203,66.171
     .goto 1429/0,-347.02,-9487.76,50,0--c:1429,54.236,66.888
     >>Mate os |cRXP_ENEMY_Murlocs|r e os |cRXP_ENEMY_Murloc Streamrunners|r. Saqueie-os para obter |cRXP_LOOT_Crystal Alga Fronds|r
-    .complete 99128,2 -- Murloc slain (7)
+    .complete 99128,1 -- Murloc slain (7)
     .mob +Murloc
-    .complete 99128,1 -- Murloc Streamrunners slain (4)
+    .complete 99128,2 -- Murloc Streamrunners slain (4)
     .mob +Murloc Streamrunner
     .complete 112,1 --Collect Crystal Kelp Frond (x4)
     .mob +Murloc
@@ -3715,7 +3713,7 @@ step << Warrior
 step
     .goto 1455/0,-1152.40,-4821.13
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
 step << Mage/Paladin
     #optional

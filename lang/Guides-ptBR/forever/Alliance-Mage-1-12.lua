@@ -705,7 +705,7 @@ step
     .goto 1455/0,-1322.37,-4838.32,30 >>Entre em Ironforge
 step
     .goto 1455/0,-1152.40,-4821.13
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
 step
     #phase 3-6
     .goto 1455/0,-928.40,-4614.46

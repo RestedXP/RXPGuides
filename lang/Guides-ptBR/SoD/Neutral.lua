@@ -1724,14 +1724,14 @@ step << Alliance
     .zone Westfall >> Viaje até Cerro Oeste
 step << Alliance
     .goto Westfall,37.413,50.701
-    >>Clique no |cRXP_PICK_Burned-Saída Remains|r no chão
-    .accept 79008 >> Aceite ...e aquele bilhete que você encontrou
+    >>Clique nos |cRXP_PICK_Restos Queimados|r no chão
+    .accept 79008 >> Aceite ... e aquele bilhete, hein?
 step << Alliance
     #completewith next
     .zone The Barrens >> Viaje para os Sertões
 step << Alliance
     .goto The Barrens,46.361,73.904
-    >>Clique no |cRXP_PICK_Burned-Saída Remains|r no chão
+    >>Clique nos |cRXP_PICK_Restos Queimados|r no chão
     .turnin 79008 >> Entregue ... e aquele bilhete, hein?
     .accept 79192 >> Aceite Degraus
 step << Horde
@@ -1739,14 +1739,14 @@ step << Horde
     .zone The Barrens >> Viaje para os Sertões
 step << Horde
     .goto The Barrens,46.361,73.904
-    >>Clique no |cRXP_PICK_Burned-Saída Remains|r no chão
-    .accept 79007 >> Aceite ...e aquele bilhete que você encontrou
+    >>Clique nos |cRXP_PICK_Restos Queimados|r no chão
+    .accept 79007 >> Aceite ... e aquele bilhete, hein?
 step << Horde
     #completewith next
     .zone Westfall >> Viaje até Cerro Oeste
 step << Horde
     .goto Westfall,37.413,50.701
-    >>Clique no |cRXP_PICK_Burned-Saída Remains|r no chão
+    >>Clique nos |cRXP_PICK_Restos Queimados|r no chão
     .turnin 79007 >> Entregue ... e aquele bilhete, hein?
     .accept 79192 >> Aceite Degraus
 step

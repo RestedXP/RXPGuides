@@ -704,7 +704,7 @@ step
     .goto Ironforge,77.0,51.0,30 >>Entre em Ironforge
 step
     .goto Ironforge,55.501,47.742
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
 step
     #phase 3-6
     .goto Ironforge,27.17,8.57

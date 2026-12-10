@@ -4,8 +4,8 @@ RXPGuides.RegisterGuide([[
 #tbc
 #forever
 #group Guias de Fim de Jogo da RestedXP
-#subgroup Guia do Conjunto Feralheart << Druid
-#subgroup Guia do Conjunto Senhor das Feras << Hunter
+#subgroup Guia do Traje do Coração Feral << Druid
+#subgroup Guia da Armadura do Senhor das Feras << Hunter
 #subgroup Guia do Conjunto do Feiticeiro << Mage
 #subgroup Guia do Conjunto da Forja da Alma << Paladin
 #subgroup Guia do Conjunto Manto Sombrio << Rogue
@@ -16,21 +16,21 @@ RXPGuides.RegisterGuide([[
 #name Parte 1: Braçadeiras
 #guideKind gearset
 #guideIcon rxp-icon-quest
-#next Parte 2: Cinto e Luvas
+#next Parte 2: Cinturão e luvas
 
 
 step
     >>Obtenha as |T132608:0|t[|cRXP_LOOT_Braçadeiras do Coração Selvagem|r]. Este é um item que Vincula-se quando equipado |cFFfa9602Stratholme|r << Druid
-    >>Obtenha o |T132616:0|t[|cRXP_LOOT_Braceletes do Espreitador de Feras|r]. Este é um drop de Vincular ao Equipar em |cFFfa9602Stratholme|r e |cFFfa9602Blackrock Spire|r << Hunter
-    >>Obtenha o |T133365:0|t[|cRXP_LOOT_Braceletes do Magíster|r]. Este é um drop de Vincular ao Equipar em |cFFfa9602Blackrock Spire|r << Mage
-    >>Obtenha o |T132613:0|t[|cRXP_LOOT_Braçadeiras da Forja de Luz|r]. Este é um drop Vincular-ao-Equipar em |cFFfa9602Stratholme|r << Paladin
-    >>Obtenha o |T132520:0|t[|cRXP_LOOT_Braçadeiras do Devoto|r]. Este é um drop Vincular-ao-Equipar em |cFFfa9602Stratholme|r << Priest
-    >>Obtenha o |T132606:0|t[|cRXP_LOOT_Braçadeiras da Arte Sombria|r]. Este é um drop Vincular-ao-Equipar em |cFFfa9602Scolomântia|r << Rogue
-    >>Obtenha o |T132601:0|t[|cRXP_LOOT_Braceletes dos Elementos|r]. Este é um drop Vincular-ao-Equipar em |cFFfa9602Stratholme|r << Shaman
-    >>Obtenha o |T132612:0|t[|cRXP_LOOT_Braçadeiras de Brumedo|r]. Este é um drop Vincular-ao-Equipar em |cFFfa9602Blackrock Spire|r << Warlock
-    >>Obtenha o |T132617:0|t[|cRXP_LOOT_Braçadeiras do Bravura|r]. Este é um drop de Vincular ao Equipar em |cFFfa9602Blackrock Spire|r << Warrior
-    >>|cRXP_WARN_Alternativamente, compre-os na Casa de Leilões << !sod
-    >>|cRXP_WARN_Alternativamente, compre-os na Casa de Leilões ou de |cRXP_FRIENDLY_Pix Xizzix|r em Baía do Butim em troca de|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Inframina Real|r] << sod
+    >>Obtenha |T132616:0|t[|cRXP_LOOT_Braceletes do Espreitador de Feras|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r e no |cFFfa9602Pico da Rocha Negra|r << Hunter
+    >>Obtenha |T133365:0|t[|cRXP_LOOT_Braceletes do Magíster|r]. O item vincula-se ao equipar e pode cair no |cFFfa9602Pico da Rocha Negra|r << Mage
+    >>Obtenha |T132613:0|t[|cRXP_LOOT_Braçadeiras da Forja de Luz|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r << Paladin
+    >>Obtenha |T132520:0|t[|cRXP_LOOT_Braçadeiras do Devoto|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r << Priest
+    >>Obtenha |T132606:0|t[|cRXP_LOOT_Braçadeiras da Arte Sombria|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Scolomântia|r << Rogue
+    >>Obtenha |T132601:0|t[|cRXP_LOOT_Braceletes dos Elementos|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r << Shaman
+    >>Obtenha |T132612:0|t[|cRXP_LOOT_Braçadeiras de Brumedo|r]. O item vincula-se ao equipar e pode cair no |cFFfa9602Pico da Rocha Negra|r << Warlock
+    >>Obtenha |T132617:0|t[|cRXP_LOOT_Braçadeiras do Valor|r]. O item vincula-se ao equipar e pode cair no |cFFfa9602Pico da Rocha Negra|r << Warrior
+    >>Como alternativa, compre-os na Casa de Leilões|cRXP_WARN_ << !sod
+    >>|cRXP_WARN_Como alternativa, compre-os na Casa de Leilões ou com |cRXP_FRIENDLY_Pix Xizzix|r na Angra do Butim, em troca de|r |T133799:0|t[|cRXP_FRIENDLY_Real da Inframina Desgastado|r] << sod
     .collect 16714,1,84147,1 << Alliance Druid --Wildheart Bracers (x1)
     .collect 16681,1,84148,1 << Alliance Hunter --Beaststalker's Bindings (x1)
     .collect 16683,1,84149,1 << Alliance Mage --Magister's Bindings (x1)
@@ -60,23 +60,23 @@ step
     .equip 9,16671 << Shaman
 step << Alliance
     #completewith next
-    .zone Ironforge >>Voe para |cFFfa9602Ironforge|r
+    .zone Ironforge >>Vá para |cFFfa9602Altaforja|r
 step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Deliana|r
-    .accept 84147 >>Aceite Uma Proposta Sincera << Druid
-    .accept 84148 >>Aceite Uma Proposta Sincera << Hunter
-    .accept 84149 >>Aceite Uma Proposta Sincera << Mage
-    .accept 84150 >>Aceite Uma Proposta Sincera << Paladin
-    .accept 84151 >>Aceite Uma Proposta Sincera << Priest
-    .accept 84152 >>Aceite Uma Proposta Sincera << Rogue
-    .accept 84153 >>Aceite Uma Proposta Sincera << Warlock
-    .accept 84154 >>Aceite Uma Proposta Sincera << Warrior
-    .accept 97447 >>Aceite Uma Proposta Sincera << Shaman
+    .accept 84147 >>Aceite Uma proposta honesta << Druid
+    .accept 84148 >>Aceite Uma proposta honesta << Hunter
+    .accept 84149 >>Aceite Uma proposta honesta << Mage
+    .accept 84150 >>Aceite Uma proposta honesta << Paladin
+    .accept 84151 >>Aceite Uma proposta honesta << Priest
+    .accept 84152 >>Aceite Uma proposta honesta << Rogue
+    .accept 84153 >>Aceite Uma proposta honesta << Warlock
+    .accept 84154 >>Aceite Uma proposta honesta << Warrior
+    .accept 97447 >>Aceite Uma proposta honesta << Shaman
     .target Deliana
 step << Alliance
     #completewith next
-    .zone Winterspring >>Voe para |cFFfa9602Hibérnia|r
+    .zone Winterspring >>Vá para |cFFfa9602Hibérnia|r
 step << Alliance
     #loop
     .goto 1452/1,-3905.01,7857.89,0--c:Winterspring,50.54,14.27
@@ -87,7 +87,7 @@ step << Alliance
     .goto 1452/1,-3843.24,8200.58,50,0--c:Winterspring,49.67,7.03
     .goto 1452/1,-4004.41,8092.66,50,0--c:Winterspring,51.94,9.31
     .goto 1452/1,-3983.11,7996.57,50,0--c:Winterspring,51.64,11.34
-    >>Mate todos os tipos de |cRXP_ENEMY_Shardtooth Ursos|r e |cRXP_ENEMY_Frostsabers|r. Saqueie-os para obter |cRXP_LOOT_Amostras Sanguíneas de Hibérnia|r
+    >>Mate |cRXP_ENEMY_Ursos Dentilhaços|r e |cRXP_ENEMY_Sabres-de-gelo|r de todos os tipos. Pegue deles |cRXP_LOOT_Amostras de Sangue de Hibérnia|r
     .complete 84147,1 << Druid --Winterspring Blood Sample (x15)
     .complete 84148,1 << Hunter --Winterspring Blood Sample (x15)
     .complete 84149,1 << Mage --Winterspring Blood Sample (x15)
@@ -108,19 +108,19 @@ step << Alliance
     .mob Shardtooth Bear
 step << Alliance
     #completewith next
-    .zone Ironforge >>Voe para |cFFfa9602Ironforge|r
+    .zone Ironforge >>Vá para |cFFfa9602Altaforja|r
 step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Deliana|r
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132608:0|t[|cRXP_LOOT_Braçadeiras do Coração Selvagem|r] |cRXP_WARN_para entregar esta missão|r << Druid
-    >>|cRXP_WARN_Você precisará de 20 ouros e|r |T132616:0|t[|cRXP_LOOT_Braceletes do Espreitador de Feras|r] |cRXP_WARN_para entregar esta missão|r << Hunter
-    >>|cRXP_WARN_Você precisará de 20 ouros e|r |T133365:0|t[|cRXP_LOOT_Braceletes do Magíster|r] |cRXP_WARN_para entregar esta missão|r << Mage
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132613:0|t[|cRXP_LOOT_Braçadeiras da Forja de Luz|r] |cRXP_WARN_para entregar esta missão|r << Paladin
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132520:0|t[|cRXP_LOOT_Braçadeiras do Devoto|r] |cRXP_WARN_para entregar esta missão|r << Priest
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132606:0|t[|cRXP_LOOT_Braçadeiras da Arte Sombria|r] |cRXP_WARN_para entregar esta missão|r << Rogue
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132612:0|t[|cRXP_LOOT_Braçadeiras de Brumedo|r] |cRXP_WARN_para entregar esta missão|r << Warlock
-    >>|cRXP_WARN_Você precisará de 20 ouros e|r |T132617:0|t[|cRXP_LOOT_Braçadeiras do Bravura|r] |cRXP_WARN_para entregar esta missão|r << Warrior
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132601:0|t[|cRXP_LOOT_Braceletes dos Elementos|r] |cRXP_WARN_para entregar esta missão|r << Shaman
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132608:0|t[|cRXP_LOOT_Braçadeiras do Coração Selvagem|r] |cRXP_WARN_para entregar esta missão|r << Druid
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132616:0|t[|cRXP_LOOT_Braceletes do Espreitador de Feras|r] |cRXP_WARN_para entregar esta missão|r << Hunter
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T133365:0|t[|cRXP_LOOT_Braceletes do Magíster|r] |cRXP_WARN_para entregar esta missão|r << Mage
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132613:0|t[|cRXP_LOOT_Braçadeiras da Forja de Luz|r] |cRXP_WARN_para entregar esta missão|r << Paladin
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132520:0|t[|cRXP_LOOT_Braçadeiras do Devoto|r] |cRXP_WARN_para entregar esta missão|r << Priest
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132606:0|t[|cRXP_LOOT_Braçadeiras da Arte Sombria|r] |cRXP_WARN_para entregar esta missão|r << Rogue
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132612:0|t[|cRXP_LOOT_Braçadeiras de Brumedo|r] |cRXP_WARN_para entregar esta missão|r << Warlock
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132617:0|t[|cRXP_LOOT_Braçadeiras do Valor|r] |cRXP_WARN_para entregar esta missão|r << Warrior
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132601:0|t[|cRXP_LOOT_Braceletes dos Elementos|r] |cRXP_WARN_para entregar esta missão|r << Shaman
     .collect 16714,1,84147,1 << Druid --Wildheart Bracers (x1)
     .collect 16681,1,84148,1 << Hunter --Beaststalker's Bindings (x1)
     .collect 16683,1,84149,1 << Mage --Magister's Bindings (x1)
@@ -130,16 +130,16 @@ step << Alliance
     .collect 16703,1,84153,1 << Warlock --Dreadmist Bracers (x1)
     .collect 16735,1,84154,1 << Warrior --Bracers of Valor (x1)
     .collect 16671,1,97447,1 << Shaman --Bindings of Elements (x1)
-    .turnin 84147 >>Entregue Uma Proposta Sincera << Druid
-    .turnin 84148 >>Entregue Uma Proposta Sincera << Hunter
-    .turnin 84149 >>Entregue Uma Proposta Sincera << Mage
-    .turnin 84150 >>Entregue Uma Proposta Sincera << Paladin
-    .turnin 84151 >>Entregue Uma Proposta Sincera << Priest
-    .turnin 84152 >>Entregue Uma Proposta Sincera << Rogue
-    .turnin 84153 >>Entregue Uma Proposta Sincera << Warlock
-    .turnin 84154 >>Entregue Uma Proposta Sincera << Warrior
-    .turnin 97447 >>Entregue Uma Proposta Sincera << Shaman
-    .accept 8922 >>Aceite Um Dispositivo Sobrenatural
+    .turnin 84147 >>Entregue Uma proposta honesta << Druid
+    .turnin 84148 >>Entregue Uma proposta honesta << Hunter
+    .turnin 84149 >>Entregue Uma proposta honesta << Mage
+    .turnin 84150 >>Entregue Uma proposta honesta << Paladin
+    .turnin 84151 >>Entregue Uma proposta honesta << Priest
+    .turnin 84152 >>Entregue Uma proposta honesta << Rogue
+    .turnin 84153 >>Entregue Uma proposta honesta << Warlock
+    .turnin 84154 >>Entregue Uma proposta honesta << Warrior
+    .turnin 97447 >>Entregue Uma proposta honesta << Shaman
+    .accept 8922 >>Aceite Um dispositivo sobrenatural
     .target Deliana
 step << Horde
     #completewith next
@@ -147,15 +147,15 @@ step << Horde
 step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mokvar|r
-    .accept 84155 >>Aceite Uma Proposta Sincera << Druid
-    .accept 84156 >>Aceite Uma Proposta Sincera << Hunter
-    .accept 84157 >>Aceite Uma Proposta Sincera << Mage
-    .accept 84158 >>Aceite Uma Proposta Sincera << Priest
-    .accept 84159 >>Aceite Uma Proposta Sincera << Rogue
-    .accept 84160 >>Aceite Uma Proposta Sincera << Shaman
-    .accept 84161 >>Aceite Uma Proposta Sincera << Warlock
-    .accept 84162 >>Aceite Uma Proposta Sincera << Warrior
-    .accept 97411 >>Aceite Uma Proposta Sincera << Paladin
+    .accept 84155 >>Aceite Uma proposta honesta << Druid
+    .accept 84156 >>Aceite Uma proposta honesta << Hunter
+    .accept 84157 >>Aceite Uma proposta honesta << Mage
+    .accept 84158 >>Aceite Uma proposta honesta << Priest
+    .accept 84159 >>Aceite Uma proposta honesta << Rogue
+    .accept 84160 >>Aceite Uma proposta honesta << Shaman
+    .accept 84161 >>Aceite Uma proposta honesta << Warlock
+    .accept 84162 >>Aceite Uma proposta honesta << Warrior
+    .accept 97411 >>Aceite Uma proposta honesta << Paladin
     .target Mokvar
 step << Horde
     #completewith next
@@ -176,7 +176,7 @@ step << Horde
     .goto 1451/1,1544.05,-7763.94,90,0--c:Silithus,28.52,77.73
     .goto 1451/1,956.07,-7821.31,90,0--c:Silithus,45.40,80.20
     .goto 1451/1,489.30,-7398.31,90,0--c:Silithus,58.80,61.99
-    >>Mate todos os tipos de |cRXP_ENEMY_Aranhas|r e |cRXP_ENEMY_Scorpids|r. Saqueie-os para obter |cRXP_LOOT_Silithus Venenom Samples|r
+    >>Mate |cRXP_ENEMY_aranhas|r e |cRXP_ENEMY_escorpiões|r de todos os tipos. Pegue deles |cRXP_LOOT_Amostras de Peçonha de Silithus|r
     .complete 84155,1 << Druid --Silithus Venom Sample (x15)
     .complete 84156,1 << Hunter --Silithus Venom Sample (x15)
     .complete 84157,1 << Mage --Silithus Venom Sample (x15)
@@ -197,15 +197,15 @@ step << Horde
 step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mokvar|r
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132608:0|t[|cRXP_LOOT_Braçadeiras do Coração Selvagem|r] |cRXP_WARN_para entregar esta missão|r << Druid
-    >>|cRXP_WARN_Você precisará de 20 de ouro e|r |T132616:0|t[|cRXP_LOOT_Braceletes do Espreitador de Feras|r] |cRXP_WARN_para entregar esta missão|r << Hunter
-    >>|cRXP_WARN_Você precisará de 20 de ouro e|r |T133365:0|t[|cRXP_LOOT_Braceletes do Magíster|r] |cRXP_WARN_para entregar esta missão|r << Mage
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132520:0|t[|cRXP_LOOT_Braçadeiras do Devoto|r] |cRXP_WARN_para entregar esta missão|r << Priest
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132606:0|t[|cRXP_LOOT_Braçadeiras da Arte Sombria|r] |cRXP_WARN_para entregar esta missão|r << Rogue
-    >>|cRXP_WARN_Você precisará de 20 de ouro e|r |T132601:0|t[|cRXP_LOOT_Braceletes dos Elementos|r] |cRXP_WARN_para entregar esta missão|r << Shaman
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132612:0|t[|cRXP_LOOT_Braçadeiras de Brumedo|r] |cRXP_WARN_para entregar esta missão|r << Warlock
-    >>|cRXP_WARN_Você precisará de 20 de ouro e|r |T132617:0|t[|cRXP_LOOT_Braçadeiras do Bravura|r] |cRXP_WARN_para entregar esta missão|r << Warrior
-    >>|cRXP_WARN_Você precisará de 20 ouro e|r |T132613:0|t[|cRXP_LOOT_Braçadeiras da Forja de Luz|r] |cRXP_WARN_para entregar esta missão|r << Paladin
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132608:0|t[|cRXP_LOOT_Braçadeiras do Coração Selvagem|r] |cRXP_WARN_para entregar esta missão|r << Druid
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132616:0|t[|cRXP_LOOT_Braceletes do Espreitador de Feras|r] |cRXP_WARN_para entregar esta missão|r << Hunter
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T133365:0|t[|cRXP_LOOT_Braceletes do Magíster|r] |cRXP_WARN_para entregar esta missão|r << Mage
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132520:0|t[|cRXP_LOOT_Braçadeiras do Devoto|r] |cRXP_WARN_para entregar esta missão|r << Priest
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132606:0|t[|cRXP_LOOT_Braçadeiras da Arte Sombria|r] |cRXP_WARN_para entregar esta missão|r << Rogue
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132601:0|t[|cRXP_LOOT_Braceletes dos Elementos|r] |cRXP_WARN_para entregar esta missão|r << Shaman
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132612:0|t[|cRXP_LOOT_Braçadeiras de Brumedo|r] |cRXP_WARN_para entregar esta missão|r << Warlock
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132617:0|t[|cRXP_LOOT_Braçadeiras do Valor|r] |cRXP_WARN_para entregar esta missão|r << Warrior
+    >>|cRXP_WARN_Serão necessárias 20 moedas de ouro e|r |T132613:0|t[|cRXP_LOOT_Braçadeiras da Forja de Luz|r] |cRXP_WARN_para entregar esta missão|r << Paladin
     .collect 16714,1,84155,1 << Druid --Wildheart Bracers (x1)
     .collect 16681,1,84156,1 << Hunter --Beaststalker's Bindings (x1)
     .collect 16683,1,84157,1 << Mage --Magister's Bindings (x1)
@@ -215,16 +215,16 @@ step << Horde
     .collect 16703,1,84161,1 << Warlock --Dreadmist Bracers (x1)
     .collect 16735,1,84162,1 << Warrior --Bracers of Valor (x1)
     .collect 16722,1,97411,1 << Paladin --Lightforge Bracers (x1)
-    .turnin 84155 >>Entregue Uma Proposta Sincera << Druid
-    .turnin 84156 >>Entregue Uma Proposta Sincera << Hunter
-    .turnin 84157 >>Entregue Uma Proposta Sincera << Mage
-    .turnin 84158 >>Entregue Uma Proposta Sincera << Priest
-    .turnin 84159 >>Entregue Uma Proposta Sincera << Rogue
-    .turnin 84160 >>Entregue Uma Proposta Sincera << Shaman
-    .turnin 84161 >>Entregue Uma Proposta Sincera << Warlock
-    .turnin 84162 >>Entregue Uma Proposta Sincera << Warrior
-    .turnin 97411 >>Entregue Uma Proposta Sincera << Paladin
-    .accept 8923 >>Aceite Um Dispositivo Sobrenatural
+    .turnin 84155 >>Entregue Uma proposta honesta << Druid
+    .turnin 84156 >>Entregue Uma proposta honesta << Hunter
+    .turnin 84157 >>Entregue Uma proposta honesta << Mage
+    .turnin 84158 >>Entregue Uma proposta honesta << Priest
+    .turnin 84159 >>Entregue Uma proposta honesta << Rogue
+    .turnin 84160 >>Entregue Uma proposta honesta << Shaman
+    .turnin 84161 >>Entregue Uma proposta honesta << Warlock
+    .turnin 84162 >>Entregue Uma proposta honesta << Warrior
+    .turnin 97411 >>Entregue Uma proposta honesta << Paladin
+    .accept 8923 >>Aceite Um dispositivo sobrenatural
     .target Mokvar
 
     ]])
@@ -235,8 +235,8 @@ RXPGuides.RegisterGuide([[
 #tbc
 #forever
 #group Guias de Fim de Jogo da RestedXP
-#subgroup Guia do Conjunto Feralheart << Druid
-#subgroup Guia do Conjunto Senhor das Feras << Hunter
+#subgroup Guia do Traje do Coração Feral << Druid
+#subgroup Guia da Armadura do Senhor das Feras << Hunter
 #subgroup Guia do Conjunto do Feiticeiro << Mage
 #subgroup Guia do Conjunto da Forja da Alma << Paladin
 #subgroup Guia do Conjunto Manto Sombrio << Rogue
@@ -244,15 +244,15 @@ RXPGuides.RegisterGuide([[
 #subgroup Guia do Conjunto Bruma Mortal << Warlock
 #subgroup Guia do Conjunto Heroísmo << Warrior
 #subgroup Guia do Conjunto Virtuous << Priest
-#name Parte 2: Cinto e Luvas
+#name Parte 2: Cinturão e luvas
 #guideKind gearset
 #guideIcon rxp-icon-quest
-#next Parte 3: Calças, Ombros e Botas
+#next Parte 3: Calças, ombreiras e botas
 
 
 step
     #optional
-    +|cRXP_WARN_Você deve completar a Parte 1: Pulseiras antes de iniciar esta parte do guia|r
+    +|cRXP_WARN_Conclua a Parte 1: Braçadeiras antes de iniciar esta parte do guia|r
     .isQuestAvailable 84147 << Alliance Druid
     .isQuestAvailable 84148 << Alliance Hunter
     .isQuestAvailable 84149 << Alliance Mage
@@ -272,17 +272,17 @@ step
     .isQuestAvailable 84162 << Horde Warrior
     .isQuestAvailable 97411 << Horde Paladin
 step
-    >>Obtenha o |T132504:0|t[|cRXP_LOOT_Cinto do Coração Selvagem|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Scolomântia|r e |cFFfa9602Blackrock Spire|r << Druid
-    >>Obtenha o |T132517:0|t[|cRXP_LOOT_Cinto do Espreitador de Feras|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Blackrock Spire|r << Hunter
-    >>Obtenha o |T132497:0|t[|cRXP_LOOT_Cinto do Magíster|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Stratholme|r e |cFFfa9602Blackrock Spire|r << Mage
-    >>Obtenha o |T132500:0|t[|cRXP_LOOT_Cinto da Forja de Luz|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Stratholme|r << Paladin
-    >>Obtenha o |T132499:0|t[|cRXP_LOOT_Cinto do Devoto|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Blackrock Spire|r << Priest
-    >>Obtenha o |T132492:0|t[|cRXP_LOOT_Cinto da Arte Sombria|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Blackrock Spire|r << Rogue
-    >>Obtenha o |T132505:0|t[|cRXP_LOOT_Cordão dos Elementos|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Blackrock Spire|r << Shaman
-    >>Obtenha o |T132501:0|t[|cRXP_LOOT_Cinto de Brumedo|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Stratholme|r << Warlock
-    >>Obtenha o |T132523:0|t[|cRXP_LOOT_Cinto do Bravura|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Blackrock Spire|r e |cFFfa9602Stratholme|r << Warrior
-    >>|cRXP_WARN_Alternativamente, compre-os do Leilão << !sod
-    >>|cRXP_WARN_Alternativamente, compre-os na Casa de Leilões ou de |cRXP_FRIENDLY_Pix Xizzix|r em Booty Bay em troca de|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Inframina Real|r] << sod
+    >>Obtenha |T132504:0|t[|cRXP_LOOT_Cinto do Coração Selvagem|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Scolomântia|r e no |cFFfa9602Pico da Rocha Negra|r << Druid
+    >>Obtenha |T132517:0|t[|cRXP_LOOT_Cinto do Espreitador de Feras|r]. O item vincula-se ao equipar e pode cair no |cFFfa9602Pico da Rocha Negra|r << Hunter
+    >>Obtenha |T132497:0|t[|cRXP_LOOT_Cinto do Magíster|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r e no |cFFfa9602Pico da Rocha Negra|r << Mage
+    >>Obtenha |T132500:0|t[|cRXP_LOOT_Cinto da Forja de Luz|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r << Paladin
+    >>Obtenha |T132499:0|t[|cRXP_LOOT_Cinto do Devoto|r]. O item vincula-se ao equipar e pode cair no |cFFfa9602Pico da Rocha Negra|r << Priest
+    >>Obtenha |T132492:0|t[|cRXP_LOOT_Cinto da Arte Sombria|r]. O item vincula-se ao equipar e pode cair no |cFFfa9602Pico da Rocha Negra|r << Rogue
+    >>Obtenha |T132505:0|t[|cRXP_LOOT_Cordão dos Elementos|r]. O item vincula-se ao equipar e pode cair no |cFFfa9602Pico da Rocha Negra|r << Shaman
+    >>Obtenha |T132501:0|t[|cRXP_LOOT_Cinto de Brumedo|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r << Warlock
+    >>Obtenha |T132523:0|t[|cRXP_LOOT_Cinto do Valor|r]. O item vincula-se ao equipar e pode cair no |cFFfa9602Pico da Rocha Negra|r e em |cFFfa9602Stratholme|r << Warrior
+    >>Como alternativa, compre-os na Casa de Leilões|cRXP_WARN_ << !sod
+    >>|cRXP_WARN_Como alternativa, compre-os na Casa de Leilões ou com |cRXP_FRIENDLY_Pix Xizzix|r na Angra do Butim, em troca de|r |T133799:0|t[|cRXP_FRIENDLY_Real da Inframina Desgastado|r] << sod
     .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16680,1,84164,1 << Alliance Hunter --Beaststalker's Belt (x1)
     .collect 16685,1,84165,1 << Alliance Mage --Magister's Belt (x1)
@@ -311,17 +311,17 @@ step
     .equip 6,16736 << Warrior
     .equip 6,16673 << Shaman
 step
-    >>Obtenha as |T132951:0|t[|cRXP_LOOT_Luvas do Coração Selvagem|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Stratholme|r << Druid
-    >>Obtenha as |T132944:0|t[|cRXP_LOOT_Luvas do Espreitador de Feras|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Blackrock Spire|r << Hunter
-    >>Obtenha as |T132951:0|t[|cRXP_LOOT_Luvas do Magíster|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Scolomântia|r << Mage
-    >>Obtenha as |T132953:0|t[|cRXP_LOOT_Manoplas da Forja de Luz|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Stratholme|r << Paladin
-    >>Obtenha as |T132948:0|t[|cRXP_LOOT_Luvas do Devoto|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Stratholme|r << Priest
+    >>Obtenha |T132951:0|t[|cRXP_LOOT_Luvas do Coração Selvagem|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r << Druid
+    >>Obtenha |T132944:0|t[|cRXP_LOOT_Luvas do Espreitador de Feras|r]. O item vincula-se ao equipar e pode cair no |cFFfa9602Pico da Rocha Negra|r << Hunter
+    >>Obtenha |T132951:0|t[|cRXP_LOOT_Luvas do Magíster|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Scolomântia|r << Mage
+    >>Obtenha |T132953:0|t[|cRXP_LOOT_Manoplas da Forja de Luz|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r << Paladin
+    >>Obtenha |T132948:0|t[|cRXP_LOOT_Luvas do Devoto|r]. O item vincula-se ao equipar e pode cair em |cFFfa9602Stratholme|r << Priest
     >>Obtenha as |T132958:0|t[|cRXP_LOOT_Luvas da Arte Sombria|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Blackrock Spire|r << Rogue
     >>Obtenha as |T132945:0|t[|cRXP_LOOT_Manoplas dos Elementos|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Pico da Rocha Negra Superior|r << Shaman
     >>Obtenha os |T132966:0|t[|cRXP_LOOT_Guarda-braços de Brumedo|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Scolomântia|r << Warlock
     >>Obtenha as |T132960:0|t[|cRXP_LOOT_Manoplas do Bravura|r]. Este é um drop Vinculado ao Equipar em |cFFfa9602Stratholme|r << Warrior
-    >>|cRXP_WARN_Alternativamente, compre-os do Leilão << !sod
-    >>|cRXP_WARN_Alternativamente, compre-os na Casa de Leilões ou de |cRXP_FRIENDLY_Pix Xizzix|r em Booty Bay em troca de|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Inframina Real|r] << sod
+    >>Como alternativa, compre-os na Casa de Leilões|cRXP_WARN_ << !sod
+    >>|cRXP_WARN_Como alternativa, compre-os na Casa de Leilões ou com |cRXP_FRIENDLY_Pix Xizzix|r na Angra do Butim, em troca de|r |T133799:0|t[|cRXP_FRIENDLY_Real da Inframina Desgastado|r] << sod
     .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16676,1,84164,1 << Alliance Hunter --Beaststalker's Gloves (x1)
     .collect 16684,1,84165,1 << Alliance Mage --Magister's Gloves (x1)
@@ -465,8 +465,8 @@ step
     .zone Winterspring >>Vá para |cFFfa9602Hibérnia|r
 step
     #completewith next
-    .cast 27433 >>|cRXP_WARN_Coloque o|r |T133882:0|t[Destilador Ectoplásmico] |cRXP_WARN_no chão. Dura 5 minutos|r
-    .use 21946 >>|cRXP_WARN_Um|r |T132621:0|t[Combustível de Foguete Goblínico] |cRXP_WARN_é necessário cada vez que você usa o|r |T133882:0|t[Destilador Ectoplásmico]
+    .cast 27433 >>|cRXP_WARN_Coloque o|r |T133882:0|t[Destilador Ectoplásmico] |cRXP_WARN_no chão. Ele dura 5 minutos|r
+    .use 21946 >>|cRXP_WARN_É preciso 1|r |T132621:0|t[Combustível de Foguete Goblínico] |cRXP_WARN_a cada uso do|r |T133882:0|t[Destilador Ectoplásmico]
 step
     #loop
     .goto 1452/1,-4251.49,6478.59,0--c:Winterspring,55.42,43.41
@@ -475,126 +475,126 @@ step
     .goto 1452/1,-4251.49,6478.59,50,0--c:Winterspring,55.42,43.41
     .goto 1452/1,-4100.26,6459.19,50,0--c:Winterspring,53.29,43.82
     .goto 1452/1,-4051.27,6612.07,50,0--c:Winterspring,52.60,40.59
-    >>Mate os |cRXP_ENEMY_Altaneiro Sofredor|r e os |cRXP_ENEMY_Altaneiro Angustiado|r. Saqueie-os para obter seus |cRXP_LOOT_Ectoplasmas Congelados|r
-    >>|cRXP_WARN_Puxe-os para o|r |T133882:0|t[Destilador Ectoplásmico] |cRXP_WARN_enquanto você os mata|r
+    >>Mate |cRXP_ENEMY_Altaneiros Sofredores|r e |cRXP_ENEMY_Altaneiros Angustiados|r. Pegue deles |cRXP_LOOT_Ectoplasmas Congelados|r
+    >>|cRXP_WARN_Atraia-os até o|r |T133882:0|t[Destilador Ectoplásmico] |cRXP_WARN_enquanto os mata|r
     .complete 8924,2 --Frozen Ectoplasm (x12)
     .mob Suffering Highborne
     .mob Anguished Highborne
 step
     #completewith FelElemRod
-    .subzone 2256 >>Vá para Garganta do Sussurro Sombrio em |cFFfa9602Hibérnia|r
+    .subzone 2256 >>Vá para a Garganta do Sussurro Sombrio em |cFFfa9602Hibérnia|r
 step
     #hardcore
     #completewith next
-    +|cRXP_WARN_Cuidado! Você encontrará inimigos de nível 60 no caminho para|r |cRXP_FRIENDLY_Vi'el|r|cRXP_WARN_. Evite-os o máximo possível|r
+    +|cRXP_WARN_Cuidado! Há inimigos de nível 60 no caminho até|r |cRXP_FRIENDLY_Vi'el|r|cRXP_WARN_. Evite-os sempre que possível|r
 step
     #label FelElemRod
     .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vi'el|r
-    >>|cRXP_BUY_Compre um|r |T135155:0|t[|cRXP_LOOT_Fel Elemental Rod|r] |cRXP_BUY_dele|r
-    >>|cRXP_WARN_Isto custará 40 ouro|r
+    >>|cRXP_BUY_Compre um|r |T135155:0|t[|cRXP_LOOT_Bastão de Elemental Vil|r] |cRXP_BUY_com ele|r
+    >>|cRXP_WARN_Isso custará 40 moedas de ouro|r
     .collect 21939,1,8928,1 --Fel Elemental Rod (x1)
     .target Vi'el
 step
     #optional
-    >>|cRXP_WARN_Colete pelo menos 2|r |T132621:0|t[Combustível de Foguete Goblínico]|cRXP_WARN_. É feito por engenheiros|r
-    >>|cRXP_WARN_Compre da Casa de Leilões se possível|r
+    >>|cRXP_WARN_Consiga pelo menos 2|r |T132621:0|t[Combustível de Foguete Goblínico]|cRXP_WARN_. Engenheiros fabricam esse item|r
+    >>|cRXP_WARN_Compre-os na Casa de Leilões, se possível|r
     .collect 9061,2,8924,1 --Goblin Rocket Fuel (x2)
 step
     #completewith next
-    .subzone 2264 >>Vá para Corin's Crossing em |cFFfa9602Terras Pestilentas Orientais|r
+    .subzone 2264 >>Vá para o Cruzamento de Corin nas |cFFfa9602Terras Pestilentas Orientais|r
 step
     #completewith next
-    .cast 27433 >>|cRXP_WARN_Coloque o|r |T133882:0|t[Destilador Ectoplásmico] |cRXP_WARN_no chão. Dura 5 minutos|r
-    .use 21946 >>|cRXP_WARN_Um|r |T132621:0|t[Combustível de Foguete Goblínico] |cRXP_WARN_é necessário cada vez que você usa o|r |T133882:0|t[Destilador Ectoplásmico]
+    .cast 27433 >>|cRXP_WARN_Coloque o|r |T133882:0|t[Destilador Ectoplásmico] |cRXP_WARN_no chão. Ele dura 5 minutos|r
+    .use 21946 >>|cRXP_WARN_É preciso 1|r |T132621:0|t[Combustível de Foguete Goblínico] |cRXP_WARN_a cada uso do|r |T133882:0|t[Destilador Ectoplásmico]
 step
     #loop
     .goto Eastern Plaguelands,60.67,67.35,0
     .goto Eastern Plaguelands,60.67,67.35,50,0
     .goto Eastern Plaguelands,58.55,70.50,50,0
-    >>Mate os |cRXP_ENEMY_Servos Ocultos|r e os |cRXP_ENEMY_Gritadores de Ódio|r. Saqueie-os para obter seus |cRXP_LOOT_Ectoplasmas Estáveis|r
-    >>|cRXP_WARN_Puxe-os para o|r |T133882:0|t[Destilador Ectoplásmico] |cRXP_WARN_enquanto você os mata|r
+    >>Mate |cRXP_ENEMY_Serviçais Evanescentes|r e |cRXP_ENEMY_Guinchas Odiosas|r. Pegue deles |cRXP_LOOT_Ectoplasmas Estáveis|r
+    >>|cRXP_WARN_Atraia-os até o|r |T133882:0|t[Destilador Ectoplásmico] |cRXP_WARN_enquanto os mata|r
     .complete 8924,3 --Stable Ectoplasm (x12)
     .mob Unseen Servant
     .mob Hate Shrieker
 step
     #completewith next
-    .subzone 976 >>Vá para Gadgetzan em |cFFfa9602Tanaris|r
+    .subzone 976 >>Vá para Geringontzan em |cFFfa9602Tanaris|r
 step
     .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mux Zoamana|r
-    .turnin 8924 >>Entregue Caçando por Ectoplasma
-    .accept 8925 >>Aceite Uma Fonte Portátil de Poder
+    .turnin 8924 >>Entregue Em busca de ectoplasma
+    .accept 8925 >>Aceite Fonte de energia portátil
     .target Mux Manascrambler
 step
     #completewith next
     .zone Burning Steppes >>Vá às |cFFfa9602Estepes Ardentes|r
 step
     .goto Burning Steppes,35.38,57.73
-    >>Mate |cRXP_ENEMY_Bokk, Senhor do Magmático|r. Saqueie-o pelo seu |cRXP_LOOT_Núcleo Magmático|r
+    >>Mate |cRXP_ENEMY_Bokk, Senhor do Magma|r. Pegue dele |cRXP_LOOT_Núcleo de Magma|r
     .complete 8925,1 --Magma Core (x1)
     .mob Magma Lord Bokk
 step
     #completewith next
-    .subzone 976 >>Vá para Gadgetzan em |cFFfa9602Tanaris|r
+    .subzone 976 >>Vá para Geringontzan em |cFFfa9602Tanaris|r
 step
     .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mux Zoamana|r
-    .turnin 8925 >>Entregue Uma Fonte Portátil de Poder
-    .accept 8928 >>Aceite A Comerciante Astuta
+    .turnin 8925 >>Entregue Fonte de energia portátil
+    .accept 8928 >>Aceite Comerciante ardiloso
     .target Mux Manascrambler
 step
     #optional
     #completewith FelElemRod2
-    .subzone 2256 >>Vá para Garganta do Sussurro Sombrio em |cFFfa9602Hibérnia|r
+    .subzone 2256 >>Vá para a Garganta do Sussurro Sombrio em |cFFfa9602Hibérnia|r
 step
     #optional
     #hardcore
     #completewith next
-    +|cRXP_WARN_Cuidado! Você encontrará inimigos de nível 60 no caminho para|r |cRXP_FRIENDLY_Vi'el|r|cRXP_WARN_. Evite-os o máximo possível|r
+    +|cRXP_WARN_Cuidado! Há inimigos de nível 60 no caminho até|r |cRXP_FRIENDLY_Vi'el|r|cRXP_WARN_. Evite-os sempre que possível|r
 step
     #label FelElemRod2
     #optional --user should already have bought this during .complete 8924,2 earlier in Winterspring
     .goto 1452/1,-4496.44,4822.40--c:Winterspring,58.87,78.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vi'el|r
-    >>|cRXP_BUY_Compre um|r |T135155:0|t[|cRXP_LOOT_Fel Elemental Rod|r] |cRXP_BUY_dele|r
-    >>|cRXP_WARN_Isto custará 40 ouro|r
+    >>|cRXP_BUY_Compre um|r |T135155:0|t[|cRXP_LOOT_Bastão de Elemental Vil|r] |cRXP_BUY_com ele|r
+    >>|cRXP_WARN_Isso custará 40 moedas de ouro|r
     .collect 21939,1,8928,1 --Fel Elemental Rod (x1)
     .target Vi'el
 step
     #optional
     #completewith next
-    .subzone 976 >>Vá para Gadgetzan em |cFFfa9602Tanaris|r
+    .subzone 976 >>Vá para Geringontzan em |cFFfa9602Tanaris|r
     .zoneskip Winterspring,1
 step
     .goto 1446/1,-3839.18,-7127.58--c:Tanaris,52.47,27.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mux Zoamana|r
-    .turnin 8928 >>Entregue A Comerciante Astuta
-    .accept 8977 >>Aceite Retorno a Deliana << Alliance
-    .accept 8978 >>Aceite Retorno a Mokvar << Horde
+    .turnin 8928 >>Entregue Comerciante ardiloso
+    .accept 8977 >>Aceite Fale novamente com Deliana << Alliance
+    .accept 8978 >>Aceite Fale novamente com Mokvar << Horde
     .target Mux Manascrambler
 step << Alliance
     #completewith next
-    .zone Ironforge >>Voe para |cFFfa9602Ironforge|r
+    .zone Ironforge >>Vá para |cFFfa9602Altaforja|r
 step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Deliana|r
-    .turnin 8977 >>Entregue Retorno a Deliana
-    .accept 84163 >>Aceite Compensação Justa << Druid
-    .accept 84164 >>Aceite Compensação Justa << Hunter
-    .accept 84165 >>Aceite Compensação Justa << Mage
-    .accept 84166 >>Aceite Compensação Justa << Paladin
-    .accept 84167 >>Aceite Compensação Justa << Priest
-    .accept 84168 >>Aceite Compensação Justa << Rogue
-    .accept 84169 >>Aceite Compensação Justa << Warlock
-    .accept 84170 >>Aceite Compensação Justa << Warrior
-    .accept 97448 >>Aceite Compensação Justa << Shaman
+    .turnin 8977 >>Entregue Fale novamente com Deliana
+    .accept 84163 >>Aceite Recompensa justa << Druid
+    .accept 84164 >>Aceite Recompensa justa << Hunter
+    .accept 84165 >>Aceite Recompensa justa << Mage
+    .accept 84166 >>Aceite Recompensa justa << Paladin
+    .accept 84167 >>Aceite Recompensa justa << Priest
+    .accept 84168 >>Aceite Recompensa justa << Rogue
+    .accept 84169 >>Aceite Recompensa justa << Warlock
+    .accept 84170 >>Aceite Recompensa justa << Warrior
+    .accept 97448 >>Aceite Recompensa justa << Shaman
     .target Deliana
 step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Deliana|r
-    >>Você vai precisar de |T132504:0|t[|cRXP_LOOT_Cinto do Coração Selvagem|r] e |T132951:0|t[|cRXP_LOOT_Luvas do Coração Selvagem|r] para entregar esta missão << Druid
-    >>Você vai precisar de |T132517:0|t[|cRXP_LOOT_Cinto do Espreitador de Feras|r] e |T132944:0|t[|cRXP_LOOT_Luvas do Espreitador de Feras|r] para entregar esta missão << Hunter
+    >>Para entregar esta missão, é preciso ter |T132504:0|t[|cRXP_LOOT_Cinto do Coração Selvagem|r] e |T132951:0|t[|cRXP_LOOT_Luvas do Coração Selvagem|r] << Druid
+    >>Para entregar esta missão, é preciso ter |T132517:0|t[|cRXP_LOOT_Cinto do Espreitador de Feras|r] e |T132944:0|t[|cRXP_LOOT_Luvas do Espreitador de Feras|r] << Hunter
     >>Você vai precisar de |T132497:0|t[|cRXP_LOOT_Cinto do Magíster|r] e |T132951:0|t[|cRXP_LOOT_Luvas do Magíster|r] para entregar esta missão << Mage
     >>Você vai precisar de |T132500:0|t[|cRXP_LOOT_Cinto da Forja de Luz|r] e |T132953:0|t[|cRXP_LOOT_Manoplas da Forja de Luz|r] para entregar esta missão << Paladin
     >>Você vai precisar de |T132499:0|t[|cRXP_LOOT_Cinto do Devoto|r] e |T132948:0|t[|cRXP_LOOT_Luvas do Devoto|r] para entregar esta missão << Priest
@@ -651,7 +651,7 @@ step << Horde
 step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mokvar|r
-    >>Você vai precisar de |T132504:0|t[|cRXP_LOOT_Cinto do Coração Selvagem|r] e |T132951:0|t[|cRXP_LOOT_Luvas do Coração Selvagem|r] para entregar esta missão << Druid
+    >>Para entregar esta missão, é preciso ter |T132504:0|t[|cRXP_LOOT_Cinto do Coração Selvagem|r] e |T132951:0|t[|cRXP_LOOT_Luvas do Coração Selvagem|r] << Druid
     >>Você vai precisar de |T132517:0|t[|cRXP_LOOT_Cinto do Espreitador de Feras|r] e |T132944:0|t[|cRXP_LOOT_Luvas do Espreitador de Feras|r] para entregar esta missão << Hunter
     >>Você vai precisar de |T132497:0|t[|cRXP_LOOT_Cinto do Magíster|r] e |T132951:0|t[|cRXP_LOOT_Luvas do Magíster|r] para entregar esta missão << Mage
     >>Você vai precisar de |T132499:0|t[|cRXP_LOOT_Cinto do Devoto|r] e |T132948:0|t[|cRXP_LOOT_Luvas do Devoto|r] para entregar esta missão << Priest
@@ -698,8 +698,8 @@ RXPGuides.RegisterGuide([[
 #tbc
 #forever
 #group Guias de Fim de Jogo da RestedXP
-#subgroup Guia do Conjunto Feralheart << Druid
-#subgroup Guia do Conjunto Senhor das Feras << Hunter
+#subgroup Guia do Traje do Coração Feral << Druid
+#subgroup Guia da Armadura do Senhor das Feras << Hunter
 #subgroup Guia do Conjunto do Feiticeiro << Mage
 #subgroup Guia do Conjunto da Forja da Alma << Paladin
 #subgroup Guia do Conjunto Manto Sombrio << Rogue
@@ -707,14 +707,14 @@ RXPGuides.RegisterGuide([[
 #subgroup Guia do Conjunto Bruma Mortal << Warlock
 #subgroup Guia do Conjunto Heroísmo << Warrior
 #subgroup Guia do Conjunto Virtuous << Priest
-#name Parte 3: Calças, Ombros e Botas
+#name Parte 3: Calças, ombreiras e botas
 #guideKind gearset
 #guideIcon rxp-icon-quest
 #next Parte 4: Elmo e Peito
 
 step
     #optional
-    +|cRXP_WARN_Você deve completar Parte 2: Cinto e Luvas antes de começar esta parte do guia|r
+    +|cRXP_WARN_Conclua a Parte 2: Cinturão e luvas antes de iniciar esta parte do guia|r
     .isQuestAvailable 84163 << Alliance Druid
     .isQuestAvailable 84164 << Alliance Hunter
     .isQuestAvailable 84165 << Alliance Mage
@@ -734,17 +734,17 @@ step
     .isQuestAvailable 84178 << Horde Warrior
     .isQuestAvailable 97412 << Horde Paladin
 step
-    >>Obtenha as |T132542:0|t[|cRXP_LOOT_Botas do Coração Selvagem|r]. Este item é derrubado por |cRXP_ENEMY_Mother Smolderweb|r em |cFFfa9602Lower Blackrock Spire|r << Druid
-    >>Obtenha as |T132588:0|t[|cRXP_LOOT_Botas do Espreitador de Feras|r]. Este item é derrubado por |cRXP_ENEMY_Nerub'enkan|r em |cFFfa9602Stratholme|r << Hunter
-    >>Obtenha as |T132536:0|t[|cRXP_LOOT_Botas do Magíster|r]. Este item é derrubado por |cRXP_ENEMY_Hearthsinger Forresten|r (raro) em |cFFfa9602Stratholme|r << Mage
-    >>|cRXP_WARN_Note que antes do patch de AQ, este item deveria ser derrubado por|r |cRXP_ENEMY_Chefe do Correio Malown|r<<Mage
-    >>Obtenha as |T132584:0|t[|cRXP_LOOT_Botas da Forja de Luz|r]. Este item é derrubado por |cRXP_ENEMY_Grão-Cruzado Dathrohan|r e |cRXP_ENEMY_Balnazzar|r em |cFFfa9602Stratholme|r << Paladin
-    >>Obtenha as |T132539:0|t[|cRXP_LOOT_Sandálias do Devoto|r]. Este item é derrubado por |cRXP_ENEMY_Malaki, o Pálido|r em |cFFfa9602Stratholme| << Priest
-    >>Obtenha as |T132542:0|t[|cRXP_LOOT_Botas da Arte Sombria|r]. Este item é derrubado por |cRXP_ENEMY_Ossorrange|r em |cFFfa9602Scolomântia|r << Rogue
-    >>Obtenha as |T132592:0|t[|cRXP_LOOT_Botas dos Elementos|r]. Isto é solto por |cRXP_ENEMY_Grão-lorde Omokk|r em |cFFfa9602Lower Blackrock Spire|r << Shaman
-    >>Obtenha as |T132539:0|t[|cRXP_LOOT_Sandálias de Brumedo|r]. Isto é solto por |cRXP_ENEMY_Baroness Anastari|r em |cFFfa9602Stratholme|r << Warlock
-    >>Obtenha as |T132584:0|t[|cRXP_LOOT_Botas do Bravura|r]. Isto é solto por |cRXP_ENEMY_Kirtonos, o Arauto|r em |cFFfa9602Scolomântia|r << Warrior
-    >>|cRXP_WARN_Alternativamente compre-os de |cRXP_FRIENDLY_Pix Xizzix|r em Booty Bay em troca de|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Inframina Real|r] << sod
+    >>Obtenha |T132542:0|t[|cRXP_LOOT_Botas do Coração Selvagem|r]. O item cai da |cRXP_ENEMY_Mãe Queimateia|r no |cFFfa9602Pico da Rocha Negra Inferior|r << Druid
+    >>Obtenha |T132588:0|t[|cRXP_LOOT_Botas do Espreitador de Feras|r]. O item cai de |cRXP_ENEMY_Nerub'enkan|r em |cFFfa9602Stratholme|r << Hunter
+    >>Obtenha |T132536:0|t[|cRXP_LOOT_Botas do Magíster|r]. O item cai de |cRXP_ENEMY_Cantalar Forresten|r (raro) em |cFFfa9602Stratholme|r << Mage
+    >>|cRXP_WARN_Antes da atualização de Ahn'Qiraj, esse item deve cair do|r |cRXP_ENEMY_Chefe do Correio Malown|r<<Mage
+    >>Obtenha |T132584:0|t[|cRXP_LOOT_Botas da Forja de Luz|r]. O item cai de |cRXP_ENEMY_Grão-Cruzado Dathrohan|r e de |cRXP_ENEMY_Balnazzar|r em |cFFfa9602Stratholme|r << Paladin
+    >>Obtenha |T132539:0|t[Sandálias do Devoto|cRXP_LOOT_]. O item cai de |rMalaki, o Pálido|cRXP_ENEMY_ em |rStratholme|cFFfa9602 << Priest
+    >>Obtenha |T132542:0|t[|cRXP_LOOT_Botas da Arte Sombria|r]. O item cai de |cRXP_ENEMY_Ossorrange|r em |cFFfa9602Scolomântia|r << Rogue
+    >>Obtenha |T132592:0|t[|cRXP_LOOT_Botas dos Elementos|r]. O item cai do |cRXP_ENEMY_Grão-lorde Omokk|r no |cFFfa9602Pico da Rocha Negra Inferior|r << Shaman
+    >>Obtenha |T132539:0|t[|cRXP_LOOT_Sandálias de Brumedo|r]. O item cai da |cRXP_ENEMY_Baronesa Anastari|r em |cFFfa9602Stratholme|r << Warlock
+    >>Obtenha |T132584:0|t[|cRXP_LOOT_Botas do Valor|r]. O item cai de |cRXP_ENEMY_Kirtonos, o Arauto|r em |cFFfa9602Scolomântia|r << Warrior
+    >>|cRXP_WARN_Como alternativa, compre-os com |cRXP_FRIENDLY_Pix Xizzix|r na Angra do Butim, em troca de|r |T133799:0|t[|cRXP_FRIENDLY_Real da Inframina Desgastado|r] << sod
     .collect 16715,1,84179,1 << Alliance Druid --Wildheart Boots (x1)
     .collect 16675,1,84180,1 << Alliance Hunter --Beaststalker's Boots (x1)
     .collect 16682,1,84181,1 << Alliance Mage --Magister's Boots (x1)
@@ -773,13 +773,13 @@ step
     .equip 8,16734 << Warrior
     .equip 8,16670 << Shaman
 step
-    >>Obtenha o |T134588:0|t[|cRXP_LOOT_Kilt do Coração Selvagem|r]. Isto é solto por |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Druid
-    >>Obtenha as |T134583:0|t[|cRXP_LOOT_Calças do Espreitador de Feras|r]. Isto é solto por |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Hunter
-    >>Obtenha as |T134586:0|t[|cRXP_LOOT_Perneiras do Magíster|r]. Isto é solto por |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Mage
-    >>Obtenha os |T134584:0|t[|cRXP_LOOT_Coxotes da Forja de Luz|r]. Isto é solto por |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Paladin
-    >>Obtenha a |T134588:0|t[|cRXP_LOOT_Saia do Devoto|r]. Isto é solto por |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Priest
-    >>Obtenha as |T134582:0|t[|cRXP_LOOT_Calças da Arte Sombria|r]. Isto é solto por |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Rogue
-    >>Obtenha o |T134583:0|t[|cRXP_LOOT_Kilt dos Elementos|r]. Derrubado por |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Shaman
+    >>Obtenha |T134588:0|t[|cRXP_LOOT_Kilt do Coração Selvagem|r]. O item cai do |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Druid
+    >>Obtenha |T134583:0|t[|cRXP_LOOT_Calças do Espreitador de Feras|r]. O item cai do |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Hunter
+    >>Obtenha |T134586:0|t[|cRXP_LOOT_Perneiras do Magíster|r]. O item cai do |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Mage
+    >>Obtenha |T134584:0|t[|cRXP_LOOT_Coxotes da Forja de Luz|r]. O item cai do |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Paladin
+    >>Obtenha |T134588:0|t[|cRXP_LOOT_Saia do Devoto|r]. O item cai do |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Priest
+    >>Obtenha |T134582:0|t[|cRXP_LOOT_Calças da Arte Sombria|r]. O item cai do |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Rogue
+    >>Obtenha |T134583:0|t[|cRXP_LOOT_Kilt dos Elementos|r]. O item cai do |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Shaman
     >>Obtenha as |T134588:0|t[|cRXP_LOOT_Perneiras de Brumedo|r]. Derrubado por |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Warlock
     >>Obtenha os |T134584:0|t[|cRXP_LOOT_Coxotes do Bravura|r]. Derrubado por |cRXP_ENEMY_Barão Rivendare|r em |cFFfa9602Stratholme|r << Warrior
     >>|cRXP_WARN_Alternativamente, compre-os de |cRXP_FRIENDLY_Pix Xizzix|r na Baía do Butim em troca de|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Inframina Real|r] << sod
@@ -1203,8 +1203,8 @@ RXPGuides.RegisterGuide([[
 #tbc
 #forever
 #group Guias de Fim de Jogo da RestedXP
-#subgroup Guia do Conjunto Feralheart << Druid
-#subgroup Guia do Conjunto Senhor das Feras << Hunter
+#subgroup Guia do Traje do Coração Feral << Druid
+#subgroup Guia da Armadura do Senhor das Feras << Hunter
 #subgroup Guia do Conjunto do Feiticeiro << Mage
 #subgroup Guia do Conjunto da Forja da Alma << Paladin
 #subgroup Guia do Conjunto Manto Sombrio << Rogue

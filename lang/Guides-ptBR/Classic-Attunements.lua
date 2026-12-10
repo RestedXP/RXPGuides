@@ -1138,7 +1138,7 @@ step
 	.goto Western Plaguelands,43.40,64.40,60,0
 	.goto Western Plaguelands,45.80,65.80,60,0
 	.goto Western Plaguelands,46.40,70.00,60,0
-    >>Mate os |cRXP_ENEMY_Skeletal Executioners|r e os |cRXP_ENEMY_Skeletal Acólitos|r. Saqueie-os pelos |cRXP_LOOT_Fragmentos de Ossos|r.
+    >>Mate |cRXP_ENEMY_Carrascos Descarnados|r e |cRXP_ENEMY_Acólitos Descarnados|r. Pegue os |cRXP_LOOT_Fragmentos de Ossos|r
     .complete 5537,1 -- Collect Skeletal Fragments (x15)
     .mob Skeletal Executioner
     .mob Skeletal Acolyte
@@ -1397,7 +1397,7 @@ step
 	.goto Western Plaguelands,43.40,64.40,60,0
 	.goto Western Plaguelands,45.80,65.80,60,0
 	.goto Western Plaguelands,46.40,70.00,60,0
-    >>Mate os |cRXP_ENEMY_Skeletal Executioners|r e os |cRXP_ENEMY_Skeletal Acólitos|r. Saqueie-os pelos |cRXP_LOOT_Fragmentos de Ossos|r.
+    >>Mate |cRXP_ENEMY_Carrascos Descarnados|r e |cRXP_ENEMY_Acólitos Descarnados|r. Pegue os |cRXP_LOOT_Fragmentos de Ossos|r
     .complete 964,1 -- Collect Skeletal Fragments (x15)
     .mob Skeletal Executioner
     .mob Skeletal Acolyte
