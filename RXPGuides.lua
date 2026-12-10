@@ -813,7 +813,7 @@ function addon:QuestAutomation(event, arg1, arg2, arg3)
     elseif event == "QUEST_ACCEPT_CONFIRM" and addon.QuestAutoAccept(arg2) then
         ConfirmAcceptQuest()
     elseif event == "QUEST_COMPLETE" then
-        addon.HandleQuestRewards()
+        addon.questLog:HandleRewards()
     elseif event == "QUEST_PROGRESS" then
         local id = GetQuestID()
         if id and addon.disabledQuests[id] then
@@ -1173,7 +1173,7 @@ function addon:OnInitialize()
         RXPData.gameVersion = gameVersion
     end
     addon.settings:InitializeDatabase()
-    addon:SetupQuestLog()
+    addon.questLog:Setup()
     RXPCData.guideProgress = RXPCData.guideProgress or {}
     addon.CreateMetaDataTable()
     addon.settings:InitializeSettings()
@@ -1190,7 +1190,7 @@ function addon:OnInitialize()
 
     -- Retail has enough helpers and massive UI differences
     if addon.gameVersion < 40000 then
-        addon:SetupQuestLogIcons()
+        addon.questLog.ui:Setup()
     end
 
     RXPCData.completedWaypoints = RXPCData.completedWaypoints or {}

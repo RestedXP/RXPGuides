@@ -1815,7 +1815,9 @@ function addon:FetchGuide(guide,arg2,arg3)
             addon.guides[index] = newGuide
             addon.guideCache[key] = nil
             guide = newGuide
-            addon:ScheduleTask(addon.UpdateQuestButton)
+            addon:ScheduleTask(function()
+                addon.questLog.ui:UpdateButton()
+            end)
             addon:ScheduleTask(addon.RXPFrame.GenerateMenuTable)
         elseif not parser then
             --print(guide.name,guide.group)
