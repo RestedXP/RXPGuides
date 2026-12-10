@@ -130,6 +130,7 @@ step << Skyborne
     .target Rorian the Dayseeker::251361
 step << Skyborne
     #completewith Harmony in Balance
+    .isOnQuest 92474 -- Falling With Style
     .goto 2521,42.06,23.48
     >>从塔上坠落时，使用 |T132845:0|t[踏空而行] 并朝任务NPC飞过去。
     *你也可以跳起来并在地上狂按按钮。
@@ -206,7 +207,7 @@ step << Horde Shaman
     .xp <1,1
     .goto 2521,42.79,23.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塑风者波罗::251374|r 对话。
-    .train 8017 >>影袭 |T136086:0|t[石化武器]
+    .train 8017 >>学习 |T136086:0|t[石化武器]
     .target Windshaper Boro::251374
     .skipgossipid 136811
 step << Hunter
@@ -224,7 +225,7 @@ step << Alliance Rogue/Alliance Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德斯汀·三铸::251364|r 对话。
     .collect 2131,1 >>购买并装备 |T135274:0|t[农夫之剑] << Rogue
     .collect 1194,1 >>购买并装备 |T135276:0|t[损坏的双刃刀] << Warrior
-    .vendor 251364 >>|cRXP_WARN_出售垃圾物品|r
+    .vendor 251364 >>出售垃圾物品
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。
     .target Destin Thriceforged::251364
 step << Horde
@@ -240,7 +241,7 @@ step << Horde !Warrior !Rogue/Alliance !Warrior !Rogue !Hunter
     .goto 2521,42.749,24.496
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_乌阿莉亚·日冠::251537|r 对话
     >>|cRXP_BUY_从她那里|r|cRXP_BUY_购买|r |T132794:0|t[清凉的泉水] << !Hunter !Shaman
-    .vendor 251537 >>|cRXP_WARN_出售垃圾物品|r
+    .vendor 251537 >>出售垃圾物品
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。 << Alliance
     .collect 159,20 << !Hunter !Shaman --Refreshing Spring Water (20)
     .target Uualia Suncrest::251537
@@ -264,7 +265,7 @@ step << Alliance Hunter/Horde Rogue/Horde Warrior
     .goto 2521,43.41,23.51
     .collect 1194,1 >>购买并装备 |T135276:0|t[损坏的双刃刀] << Hunter/Horde Warrior
     .collect 2131,1 >>购买并装备 |T135274:0|t[农夫之剑] << Horde Rogue
-    .vendor 251364 >>|cRXP_WARN_出售垃圾物品|r
+    .vendor 251364 >>出售垃圾物品
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。
     .target Destin Thriceforged::251364
 step << Alliance
@@ -610,6 +611,21 @@ step << Horde
     .goto 2521,42.07,23.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
     .turnin 92469,1 >>交任务 向罗里安复命
+    .target Rorian the Dayseeker::251361
+step << Horde
+    #loop
+    .goto 2521/2991,1795.300,4142.800,40,0
+    .goto 2521/2991,1712.900,4141.200,40,0
+    .goto 2521/2991,1744.200,3977.300,40,0
+    .goto 2521/2991,1840.300,3911.600,40,0
+    >>杀死 |cRXP_ENEMY_Juvenile Vuldrens::250873|r 和 |cRXP_ENEMY_Pesky Cirrusflies::251169|r。
+    .xp 4 >>升至4级。
+    .mob Juvenile Vuldren::250873
+    .mob Pesky Cirrusfly::251169
+step << Horde
+    .xp <4,1
+    .goto 2521,42.07,23.49
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
     .accept 92471 >>接受任务 烈风之埃瑟恩 -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Horde Skyborne
@@ -665,12 +681,27 @@ step << Alliance
     .goto 2521,42.07,23.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
     .turnin 92469,1 >>交任务 向罗里安复命
+    .target Rorian the Dayseeker::251361
+step << Alliance
+    #loop
+    .goto 2521/2991,1795.300,4142.800,40,0
+    .goto 2521/2991,1712.900,4141.200,40,0
+    .goto 2521/2991,1744.200,3977.300,40,0
+    .goto 2521/2991,1840.300,3911.600,40,0
+    >>杀死 |cRXP_ENEMY_Juvenile Vuldrens::250873|r 和 |cRXP_ENEMY_Pesky Cirrusflies::251169|r。
+    .xp 4 >>升至4级。
+    .mob Juvenile Vuldren::250873
+    .mob Pesky Cirrusfly::251169
+step << Alliance
+    .xp <4,1
+    .goto 2521,42.07,23.49
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r 对话。
     .accept 92471 >>接受任务 烈风之埃瑟恩 -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Alliance Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r 对话。
     .target Rorian the Dayseeker::251361
     .turnin 92474 >>交任务 优雅坠落
 step << Alliance Druid
@@ -733,7 +764,7 @@ step
     #label AggressiveVendor
     #completewith Aggressive Encroachment
     .goto 2521,42.76,24.5
-    .vendor 251537 >>|cRXP_WARN_出售垃圾物品|r
+    .vendor 251537 >>出售垃圾物品
     *不要出售 |T133970:0|t[多汁肉] 或 |T132889:0|t[亚麻布]。 << Alliance
     .collect 2512,1200 << Hunter --Rough Arrow (1200)
     .collect 159,20 >>购买 |T132794:0|t[清凉的泉水] << Druid/Mage/Priest/Warlock/Paladin
@@ -864,7 +895,7 @@ step
 step
     #completewith Aggressive Encroachment2
     .goto 2521,42.76,24.52
-    .vendor 251537 >>|cRXP_WARN_出售垃圾物品|r
+    .vendor 251537 >>出售垃圾物品
     *不要出售 |T133970:0|t[多汁肉]、|T132832:0|t[小蛋] 或 |T132889:0|t[亚麻布]。 << Alliance
     *不要出售 |T132832:0|t[小蛋] 或 |T132889:0|t[亚麻布]。 << Horde
     *|cRXP_WARN_之后烹饪会用到它们|r。
@@ -1648,15 +1679,19 @@ step
 step
     #label Pilfered Windstone Finish
     #loop
-    .goto 2521/2991,1577.400,3611.000,40,0
-    .goto 2521/2991,1521.500,3516.300,70,0
-    .goto 2521/2991,1471.300,3518.700,60,0
+    .goto 2521/2991,1577.400,3611.000,50,0
+    .goto 2521/2991,1521.500,3516.300,60,0
+    .goto 2521/2991,1471.300,3518.700,40,0
+    .goto 2521/2991,1496.200,3470.400,60,0
     .goto 2521/2991,1510.100,3608.000,20,0
     .goto 2521/2991,1451.300,3628.200,25,0
     .goto 2521/2991,1460.200,3663.700,25,0
     .goto 2521/2991,1466.700,3695.500,25,0
     .goto 2521/2991,1411.300,3716.800,25,0
     .goto 2521/2991,1413.000,3683.500,25,0
+    .goto 2521/2991,1453.400,3647.800,20,0
+    .goto 2521/2991,1467.500,3619.800,20,0
+    .goto 2521/2991,1496.400,3622.700,20,0
     >>击杀 |cRXP_ENEMY_高地强盗::251918|r。拾取它们的战利品 |T5172975:0|t[|cRXP_LOOT_被偷走的风石|r]。
     .complete 92517,1 --|10/10 Highlands Bandit slain
     .complete 93319,1 --|10/10 Pilfered Windstone
@@ -3103,7 +3138,7 @@ step << Alliance Hunter
     .isQuestAvailable 92679 -- Blood Tithe
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.82
     .goto 2521,59.395,75.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_房子里|r |cRXP_WARN_法尔凡·半风::271465|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_法尔凡·半风::271465|r 对话。|cRXP_WARN_他在房子里|r。
     >>|cRXP_BUY_购买并装备一把|r |T7810733:0|t[泽风弓]
     .collect 277110,1 --Collect Zephrali Bow
     .vendor 271465 >>出售垃圾，需要时修理
@@ -3171,7 +3206,7 @@ step << Alliance Rogue
     .isQuestAvailable 92679 --Blood Tithe
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.35
     .goto 2521,59.395,75.730
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_法尔凡·半风::271465|r 对话。|cRXP_WARN_他在房子里|r。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_房子里|r |cRXP_WARN_法尔凡·半风::271465|r 对话。
     >>|cRXP_BUY_购买并装备|r |T7791298:0|t[泽风大头棒]。
     *如果你能负担而且还没买，就购买两把。保存第二把直到你可以双持。
     .collect 277107,1 --Zephrali Bludgeon
@@ -6632,7 +6667,7 @@ step << Alliance
 --     .xp <14,1
 
 step << Horde
-    >>放弃所有剩余的“露营基础”任务。
+    >>放弃任何剩余的 "露营基础" 任务。
     *点击主动物品框架中的宏来立即放弃全部。
     .abandon 97970 >>放弃任务 露营基础：采矿
     .abandon 97971 >>放弃任务 露营基础：剥皮
@@ -6650,7 +6685,7 @@ step << Horde
     .macro Abandon 101,130722 >>放弃任务 101
 step << Alliance
     #completewith Magical City of Dalaran
-    >>放弃任何剩余的 "露营基础" 任务。
+    >>放弃所有剩余的“露营基础”任务。
     *点击主动物品框架中的宏来立即放弃全部。
     .abandon 97970 >>放弃任务 露营基础：采矿
     .abandon 97971 >>放弃任务 露营基础：剥皮
@@ -6837,7 +6872,7 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_堡垒里的|r |cRXP_WARN_伯瓦尔·弗塔根公爵::1748|r 对话。
     .target Highlord Bolvar Fordragon::1748
     .turnin 94947 >>交任务 欢迎来到艾泽拉斯
-    .accept 93963 >>接受任务 联盟之旅
+--    .accept 93963 >>Accept Exploring the Alliance
     .accept 98021 >>接受任务 前往哨兵岭 << !Hunter
 
 

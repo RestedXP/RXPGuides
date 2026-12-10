@@ -741,7 +741,7 @@ step
 step
     .goto Teldrassil,58.40,94.02
     .fp Teldrassil >> 开启泰达希尔的飞行路径
-    .fly Auberdine >> 飞往奥伯丁
+    .fly Auberdine >> 飞往奥伯丁，黑海岸
 step
     .goto Darkshore,32.42,43.75,50,0
     .zone Wetlands >> 乘船前往米奈希尔
@@ -839,7 +839,7 @@ step
 step
     .goto Redridge Mountains,32.14,48.64
 .target Foreman Oslow
->>与|cRXP_FRIENDLY_工头奥斯洛|r 对话
+>>与|cRXP_FRIENDLY_工头奥斯洛|r交谈
     .accept 125 >>接受任务 丢失的工具
 step
     .goto Redridge Mountains,30.94,47.24
@@ -850,7 +850,7 @@ step
     >>在议政厅内
     .goto Redridge Mountains,29.72,44.26
 .target 拜里弗·科纳彻尔
->>与|cRXP_FRIENDLY_拜里弗·科纳彻尔|r 对话
+>>与|cRXP_FRIENDLY_拜里弗·科纳彻尔|r交谈
     .accept 91 >>接受任务所罗门的律法
 step
     .goto Redridge Mountains,29.99,44.45
@@ -938,7 +938,7 @@ step
     >>跑向哨兵岭
     .goto Westfall,56.33,47.52
 .target 格里安·斯托曼
->>与|cRXP_FRIENDLY_格里安·斯托曼|r交谈
+>>与|cRXP_FRIENDLY_格里安·斯托曼|r 对话
     .accept 65 >>接受任务 迪菲亚兄弟会
 step
     #completewith next
@@ -948,12 +948,12 @@ step
     #completewith hsLakeshire
     #label WFFP
     .goto Westfall,56.55,52.65
-    .fp Westfall >> 解锁西部荒野飞行路线 << Gnome
+    .fp Westfall >> 开启西部荒野的飞行路径 << Gnome
     .fly Redridge >> 飞往 Redridge
 step
     #requires WFFP
     .goto Redridge Mountains,30.97,47.27
->>与|cRXP_FRIENDLY_弗纳·奥斯古|r交谈
+>>与|cRXP_FRIENDLY_弗纳·奥斯古|r 对话
     .turnin 119 >>交任务 回复弗纳
 .target Verner Osgood
     .accept 122 >>接受任务 雏龙的鳞片
@@ -1054,7 +1054,7 @@ step
     .turnin 20 >>交任务黑石氏族的威胁
 step
     .goto Redridge Mountains,32.14,48.63
->>与|cRXP_FRIENDLY_工头奥斯洛|r 对话
+>>与|cRXP_FRIENDLY_工头奥斯洛|r交谈
     .turnin 125 >>交任务 丢失的工具
 .target Foreman Oslow
     .accept 89 >>接受任务 止水湖上的桥
@@ -1140,7 +1140,7 @@ step
 step
     .goto Redridge Mountains,32.15,48.64
 .target Foreman Oslow
->>与|cRXP_FRIENDLY_工头奥斯洛|r 对话
+>>与|cRXP_FRIENDLY_工头奥斯洛|r交谈
     .turnin 89 >>交任务 止水湖上的桥
 step
     .goto Redridge Mountains,30.98,47.28

@@ -68,7 +68,7 @@ step
     .goto 1413/1,-2595.75,-421.13
 .target 药剂师赫布瑞姆
 >>与 |cRXP_FRIENDLY_药剂师赫布瑞姆|r 对话
-    .accept 848 >>接受任务 菌类孢子
+    .accept 848 >>接受任务菌类孢子
     .accept 1492 >>接受任务 码头主管迪兹维格
 step
     #sticky
@@ -294,7 +294,7 @@ step
 step
     .goto 1413/1,-1972.55,-306.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷戈萨|r 对话
-    .turnin 850 >>交任务科卡尔首领
+    .turnin 850 >>交任务  科卡尔首领
     .accept 851 >>接受任务 狂热的维罗戈
     .turnin 855 >>交任务  半人马护腕
     .target 雷戈萨·死门
@@ -303,7 +303,7 @@ step
     #label KodobaneTurnin
     .goto 1413/1,-1972.55,-306.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷戈萨|r 对话
-    .turnin 850 >>交任务科卡尔首领
+    .turnin 850 >>交任务  科卡尔首领
     .accept 851 >>接受任务 狂热的维罗戈
     .target 雷戈萨·死门
 step
@@ -469,7 +469,7 @@ step
 step
     .goto 1413/1,-2666.68,-481.94
 >>与 |cRXP_FRIENDLY_图加·符文图腾|r 对话
-    .turnin 870 >> 交任务 遗忘之池
+    .turnin 870 >> 交任务  遗忘之池
 .target 图加·符文图腾
     .accept 877 >> 接受任务 死水绿洲
 step
@@ -489,7 +489,7 @@ step
     .goto 1413/1,-2595.75,-427.890
 .target 药剂师赫布瑞姆
 >>与 |cRXP_FRIENDLY_药剂师赫布瑞姆|r 对话
-    .turnin 848 >> 交任务 菌类孢子
+    .turnin 848 >> 交任务  菌类孢子
 step
     .goto 1413/1,-2595.75,-434.64
     .fly Ratchet >>飞往棘齿城
@@ -509,7 +509,7 @@ step
     .goto 1413/1,-3700.28,-934.610
 .target 麦伯克·米希瑞克斯
 >>与 |cRXP_FRIENDLY_麦伯克·米希瑞克斯|r 对话
-    .accept 1069 >> 接受任务 深苔蜘蛛的卵
+    .accept 1069 >> 接受任务深苔蜘蛛的卵
 step
     >>拾取箱子
     .goto 1413/1,-3821.88,-1711.58
@@ -614,9 +614,9 @@ step
 step
     .goto 1413/1,-2666.68,-481.94--??
 >>与 |cRXP_FRIENDLY_图加·符文图腾|r 对话
-    .turnin 877 >>交任务死水绿洲
+    .turnin 877 >>交任务  死水绿洲
 .target 图加·符文图腾
-    .accept 880 >>接受任务变异的生物
+    .accept 880 >>接受任务 变异的生物
 step
     .goto 1413/1,-2646.42,-522.48
 .target 曼科里克
@@ -698,9 +698,9 @@ step
 step
     .goto 1413/1,-954.15,-272.49
 >>与 |cRXP_FRIENDLY_希雷斯·碎石|r 对话
-    .turnin 1061 >> 交任务石爪之灵
+    .turnin 1061 >> 交任务  石爪之灵
 .target 希雷斯·碎石
-    .accept 1062 >> 接受任务 地精侵略者
+    .accept 1062 >> 接受任务地精侵略者
 .target 玛卡巴·扁蹄
 >>与 |cRXP_FRIENDLY_玛卡巴·扁蹄|r 对话
     .accept 6548 >> 接受任务 为我的村庄复仇
@@ -780,7 +780,7 @@ step
 >>与 |cRXP_FRIENDLY_菲兹克斯|r 对话
     .turnin 1483 >> 交任务菲兹克斯
 .target 菲兹克斯
-    .accept 1093 >> 接受任务 超级收割机6000
+    .accept 1093 >> 接受任务超级收割机6000
 step
     #sticky
     #requires deepmossegg
@@ -895,7 +895,7 @@ step
     .goto 1413/1,-3700.28,-927.85
 .target 麦伯克·米希瑞克斯
 >>与 |cRXP_FRIENDLY_麦伯克·米希瑞克斯|r 对话
-    .turnin 865 >>交任务一定是因为角
+    .turnin 865 >>交任务  一定是因为角
     .turnin 1069 >>交任务  深苔蜘蛛的卵
 step
     .goto 1413/1,-3690.15,-981.90
@@ -908,9 +908,9 @@ step
 step
     .goto 1413/1,-2666.68,-481.94--??
 >>与 |cRXP_FRIENDLY_图加·符文图腾|r 对话
-    .turnin 880 >>交任务  变异的生物
+    .turnin 880 >>交任务变异的生物
 .target 图加·符文图腾
-    .accept 1489 >>接受任务哈缪尔·符文图腾
+    .accept 1489 >>接受任务 哈缪尔·符文图腾
     .accept 3301 >>接受任务 茉拉·符文图腾
 step
     .goto 1413/1,-2646.42,-522.48
@@ -928,7 +928,7 @@ step
     >>这会开启一个限时任务
     .goto 1413/1,-2585.62,-427.89
 >>与 |cRXP_FRIENDLY_药剂师赫布瑞姆|r 对话
-    .turnin 848 >>交任务 菌类孢子
+    .turnin 848 >>交任务  菌类孢子
 .target 药剂师赫布瑞姆
     .accept 853 >>接受任务 药剂师扎玛
 step
@@ -1062,7 +1062,7 @@ step
 >>与 |cRXP_FRIENDLY_希雷斯·碎石|r 对话
     .turnin 1062 >>交任务地精侵略者
 >>与 |cRXP_FRIENDLY_玛卡巴·扁蹄|r 对话
-    .turnin 6629 >>交任务杀死格鲁迪格·黑云
+    .turnin 6629 >>交任务  杀死格鲁迪格·黑云
     .turnin 6523 >>交任务保护卡雅
 .target 玛卡巴·扁蹄
     .accept 6401 >>接受任务卡雅还活着
@@ -1073,7 +1073,7 @@ step
     .goto 1442/1,-235.98,-180.03
 .target 辛吉拉
 >>与 |cRXP_FRIENDLY_辛吉拉|r 对话
-    .turnin 6461 >>交任务  盗窃的蜘蛛
+    .turnin 6461 >>交任务盗窃的蜘蛛
 step
     .goto 1442/1,365.2,878.29
 .target 菲兹克斯
@@ -1099,7 +1099,7 @@ step
 step
     .goto 1456/1,-303.93,-1048.73
 >>与 |cRXP_FRIENDLY_大德鲁伊哈缪尔·符文图腾|r 对话
-    .turnin 1489 >> 交任务哈缪尔·符文图腾
+    .turnin 1489 >> 交任务  哈缪尔·符文图腾
 .target 大德鲁伊哈缪尔·符文图腾
     .accept 1490 >> 接受任务 纳拉·蛮鬃
 step
