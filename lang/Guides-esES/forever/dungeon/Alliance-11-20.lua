@@ -14,7 +14,7 @@ RXPGuides.RegisterGuide([[
 step
     #include RestedXP Guía Forever (A)\14-16 Costa Oscura@WashedA-DarkshoreEndNE
 step
-    #include RestedXP Forever Guide (A)\15-16 Loch Modan@SWBoat-IFExit
+    #include RestedXP Guía Forever (A)\14-16 Loch Modan@SWBoat-IFExit
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Tabernero Brebefuego|r
     .goto 1455/0,-856.69,-4841.490
@@ -103,7 +103,7 @@ step
     .turnin 96390 >> Entrega la misión Párteles el coco
     .target Earthseer Farsen
 step
-    #include RestedXP Forever Guide (A)\15-16 Loch Modan@LochEnter-LochEnd
+    #include RestedXP Guía Forever (A)\14-16 Loch Modan@LochEnter-LochEnd
 step << NightElf Druid
     #completewith next
 	.cast 18960 >> Lanza Teletransporte a: Claro de la Luna
@@ -113,6 +113,7 @@ step << Druid
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Silva Fil'naveth|r
 	.fly Teldrassil >>Vuela a la Aldea Rut'theran
 	.target Silva Fil'naveth
+    .skipgossipid 97066
 step << Druid
     #completewith next
     .goto 1438/1,965.7958,8780.9475
@@ -800,6 +801,7 @@ step
     .accept 92744 >>Acepta la misión Branquias de múrloc
 step
     #optional
+    #sticky
     .abandon 102 >> Abandona la misión En patrulla por los Páramos de Poniente
     >>|cRXP_WARN_No completarás esta misión en esta guía|r
 step
@@ -835,6 +837,22 @@ step
     .goto 1436/0,1602.67,-10629.67,75 >> Viaja a la Hacienda de Alexston
     >>|cRXP_WARN_Ve completando los otros objetivos de misión mientras te diriges hacia allí|r
 step
+    .goto 1436/0,1748.27,-10672.13
+    >>Abre el |cRXP_PICK_Cofre de Alexston|r. Despójalo para obtener |cRXP_LOOT_Una sencilla brújula|r
+    >>|cRXP_WARN_Evita a los enemigos frente al edificio quemado. Despoja esto desde atrás, junto a la chimenea. Usa la chimenea para evadir los hechizos de |cRXP_ENEMY_Saqueadores|r si es necesario|r
+    .complete 399,1 --A Simple Compass (1)
+    .isOnQuest 399
+step
+    #optional
+    .goto 1436/0,1707.2116,-10583.0227
+    >>Haz clic en los |cRXP_PICK_Restos quemados|r en el suelo
+    .accept 79008 >> Acepta la misión ... Y la nota que encontraste
+    .subzoneskip 219,1 -- Alexston Farmstead
+step
+    .goto 1436/0,1404.200,-10290.900
+    .use 254545 >>|cRXP_WARN_Usa el|r |T236996:0|t[Kit de muestra de agua de pozo] |cRXP_WARN_en el pozo de la Granja de Molsen|r
+    .complete 92742,2 --|1/1 Molsen Farm Water Sample
+step
     #optional
     .itemcount 255007,10 -- only accepting this quest if they bought a bunch of isosprings from AH
     .goto 1436/0,1213.400,-10153.800
@@ -862,12 +880,6 @@ step
     .collect 814,5,103,1,1 --Flask of Oil (5)
     .complete 92909,1 -- Golem Isosprings (14)
     .complete 92909,2 -- Harvester Gyrostabilizer (5)
-step
-    .goto 1436/0,1748.27,-10672.13
-    >>Abre el |cRXP_PICK_Cofre de Alexston|r. Despójalo para obtener |cRXP_LOOT_Una sencilla brújula|r
-    >>|cRXP_WARN_Evita a los enemigos frente al edificio quemado. Despoja esto desde atrás, junto a la chimenea. Usa la chimenea para evadir los hechizos de |cRXP_ENEMY_Saqueadores|r si es necesario|r
-    .complete 399,1 --A Simple Compass (1)
-    .isOnQuest 399
 step
     #completewith bennytime
     >>Mata |cRXP_ENEMY_Dentosangre jóvenes|r y |cRXP_ENEMY_Desgarradores jóvenes|r. Despójalos para obtener su |cRXP_LOOT_Carne de buitre|r, |cRXP_LOOT_Morros|r e |cRXP_LOOT_Hígados|r
@@ -1118,21 +1130,6 @@ step
     .turnin 92909 >>Entrega la misión Cosechar a los cosechadores
     .itemcount 255007,14 -- Golem Isospring (14)
     .itemcount 255010,5 -- Harvester Gyrostabilizer (5)
-step
-    #completewith next
-    >>Mata |cRXP_ENEMY_Tramperos Defias|r y |cRXP_ENEMY_Contrabandistas Defias|r. Despójalos para obtener sus |T133694:0|t|cRXP_LOOT_Pañuelos rojos de cuero|r
-    >>|cRXP_WARN_Es un área de reaparición dinámica, lo que significa que si matas a suficientes enemigos, seguirán reapareciendo|r
-    .complete 12,1 -- Defias Trapper slain (15)
-    .mob +Defias Trapper
-    .complete 12,2 -- Defias Smuggler slain (15)
-    .mob +Defias Smuggler
-    .complete 153,1 -- Red Leather Bandana (15)
-    .mob +Defias Trapper
-    .mob +Defias Smuggler
-step
-    .goto 1436/0,1404.200,-10290.900
-    .use 254545 >>|cRXP_WARN_Usa el|r |T236996:0|t[Kit de muestra de agua de pozo] |cRXP_WARN_en el pozo de la Granja de Molsen|r
-    .complete 92742,2 --|1/1 Molsen Farm Water Sample
 step
     .isOnQuest 153
     .goto 1436/0,1324.200,-10490.400
@@ -1662,10 +1659,13 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Cerellean Zarpablanca|r
     .accept 963 >> Acepta la misión Un amor eterno
     .target Cerellean Whiteclaw
+--step
+--    #optional
+--    #completewith SeaT1
+--    .goto 1439/1,817.37,6423.18,15 >> Travel to the end of the dock, then jump into the water--c:1439,32.432,43.744
 step
-    #optional
     #completewith SeaT1
-    .goto 1439/1,817.37,6423.18,15 >> Viaja al final del muelle, luego salta al agua--c:1439,32.432,43.744
+    .goto 1439/1,856.08,6311.39,40 >> Nada hacia la |cRXP_PICK_Esqueleto Tortuga marina|r
 step
     #optional
     #completewith washed1
@@ -2295,16 +2295,18 @@ step
 
 ----Start of Druid Quest section----
 step << Druid
-    #completewith TotL
-    .goto 1439/1,766.22,6591.78--c:1439,33.213,39.883
-    .zone Teldrassil >> Toma el barco hacia Darnassus
-    .zoneskip Darnassus
+    #completewith next
+	.cast 18960 >> Lanza Teletransporte a: Claro de la Luna
 step << Druid
-    #optional
-    #label DruidLesson
-    #completewith TotL
-    .goto 1438/1,965.80,8780.95
-    .zone Darnassus >> Toma el portal morado a Darnassus
+    #completewith next
+    .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Silva Fil'naveth|r
+    .fly Teldrassil >> Vuela a Darnassus
+    .timer 153,Darnassus
+    .skipgossipid 97066
+    .target Silva Fil'naveth
+    .zoneskip Darnassus
+    .zoneskip Teldrassil
 step << Druid
     .goto 1457/1,2563.98,10179.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mathrengyl Garroso|r
@@ -3477,19 +3479,11 @@ step << Druid
     >>Abre el |cRXP_PICK_Arcón extraño|r. Despójalo para obtener el |cRXP_LOOT_Medio colgante de Resistencia acuática|r
     .collect 15882,1,272,1 --Collect Half Pendant of Aquatic Endurance (x1)
 step << Druid
-    #completewith next
-	.cast 18960 >> Lanza Teletransporte a: Claro de la Luna
-step << Druid
-    .goto 1450/1,-2593.82,7867.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Loganaar|r
-    .trainer >> Aprende tus hechizos de clase
-    .target Loganaar
-step << Druid
     .hs >> Usa la Piedra de hogar para ir a Colina del Centinela
 step << !Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>Haz clic en los |cRXP_PICK_Restos quemados|r en el suelo
-    .accept 79008 >> Acepta la misión ... Y la nota que encontraste
+    >>Haz clic en los |cRXP_PICK_Quemados Restos|r en el suelo
+    .accept 79008 >> Acepta Y la nota que has encontrado
 step
     #completewith RSB
     .goto 1436/0,1045.12,-10508.80,100 >> Viaja a Colina del Centinela
@@ -3963,8 +3957,8 @@ step << Druid
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Silva Fil'naveth|r
     .fly Teldrassil >> Vuela a Darnassus
-    .skipgossip
     .timer 153,Darnassus
+    .skipgossipid 97066
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil
@@ -4052,8 +4046,8 @@ step << Druid
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Silva Fil'naveth|r
     .fly Teldrassil >> Vuela a Darnassus
-    .skipgossip
     .timer 153,Darnassus
+    .skipgossipid 97066
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil
@@ -4062,8 +4056,8 @@ step << Druid
     .goto 1450/1,-2400.33,7795.33--c:Moonglade,44.148,45.229
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Silva Fil'naveth|r
     .fly Teldrassil >> Vuela a Darnassus
-    .skipgossip
     .timer 153,Darnassus
+    .skipgossipid 97066
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil

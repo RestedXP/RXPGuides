@@ -7028,7 +7028,7 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Highlord Bolvar Fordragon::1748|r dentro del Keep.
     .target Highlord Bolvar Fordragon::1748
     .turnin 94947 >>Entrega la misión Welcome to Azeroth
-    .accept 93963 >>Acepta la misión Explorar la Alianza
+--    .accept 93963 >>Accept Exploring the Alliance
     .accept 98021 >>Acepta la misión Viaje a la Colina del Centinela << !Hunter
 
 

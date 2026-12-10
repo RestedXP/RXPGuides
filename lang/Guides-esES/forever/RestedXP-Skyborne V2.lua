@@ -130,6 +130,7 @@ step << Skyborne
     .target Rorian the Dayseeker::251361
 step << Skyborne
     #completewith Harmony in Balance
+    .isOnQuest 92474 -- Falling With Style
     .goto 2521,42.06,23.48
     >>Mientras caes desde la torre, usa |T132845:0|t[Caminar en el aire] y apunta hacia quien da la misión.
     *También puedes simplemente saltar y presionar el botón en el suelo.
@@ -610,6 +611,21 @@ step << Horde
     .goto 2521,42.07,23.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Rorian, el Buscadías::251361|r.
     .turnin 92469,1 >>Entrega la misión Vuelve con Rorian
+    .target Rorian the Dayseeker::251361
+step << Horde
+    #loop
+    .goto 2521/2991,1795.300,4142.800,40,0
+    .goto 2521/2991,1712.900,4141.200,40,0
+    .goto 2521/2991,1744.200,3977.300,40,0
+    .goto 2521/2991,1840.300,3911.600,40,0
+    >>Mata a los |cRXP_ENEMY_Juvenile Vuldrens::250873|r y a los |cRXP_ENEMY_Pesky Cirrusflies::251169|r.
+    .xp 4 >>Farmea hasta el nivel 4.
+    .mob Juvenile Vuldren::250873
+    .mob Pesky Cirrusfly::251169
+step << Horde
+    .xp <4,1
+    .goto 2521,42.07,23.49
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Rorian, el Buscadías::251361|r.
     .accept 92471 >>Acepta la misión Aetheen de los Vendavales -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Horde Skyborne
@@ -665,12 +681,27 @@ step << Alliance
     .goto 2521,42.07,23.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Rorian, el Buscadías::251361|r.
     .turnin 92469,1 >>Entrega la misión Vuelve con Rorian
+    .target Rorian the Dayseeker::251361
+step << Alliance
+    #loop
+    .goto 2521/2991,1795.300,4142.800,40,0
+    .goto 2521/2991,1712.900,4141.200,40,0
+    .goto 2521/2991,1744.200,3977.300,40,0
+    .goto 2521/2991,1840.300,3911.600,40,0
+    >>Mata a los |cRXP_ENEMY_Juvenile Vuldrens::250873|r y a los |cRXP_ENEMY_Pesky Cirrusflies::251169|r.
+    .xp 4 >>Farmea hasta el nivel 4.
+    .mob Juvenile Vuldren::250873
+    .mob Pesky Cirrusfly::251169
+step << Alliance
+    .xp <4,1
+    .goto 2521,42.07,23.49
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
     .accept 92471 >>Acepta la misión Aetheen de los Vendavales -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Alliance Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Rorian, el Buscadías::251361|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r.
     .target Rorian the Dayseeker::251361
     .turnin 92474 >>Entrega la misión Caer con estilo
 step << Alliance Druid
@@ -1648,15 +1679,19 @@ step
 step
     #label Pilfered Windstone Finish
     #loop
-    .goto 2521/2991,1577.400,3611.000,40,0
-    .goto 2521/2991,1521.500,3516.300,70,0
-    .goto 2521/2991,1471.300,3518.700,60,0
+    .goto 2521/2991,1577.400,3611.000,50,0
+    .goto 2521/2991,1521.500,3516.300,60,0
+    .goto 2521/2991,1471.300,3518.700,40,0
+    .goto 2521/2991,1496.200,3470.400,60,0
     .goto 2521/2991,1510.100,3608.000,20,0
     .goto 2521/2991,1451.300,3628.200,25,0
     .goto 2521/2991,1460.200,3663.700,25,0
     .goto 2521/2991,1466.700,3695.500,25,0
     .goto 2521/2991,1411.300,3716.800,25,0
     .goto 2521/2991,1413.000,3683.500,25,0
+    .goto 2521/2991,1453.400,3647.800,20,0
+    .goto 2521/2991,1467.500,3619.800,20,0
+    .goto 2521/2991,1496.400,3622.700,20,0
     >>Mata a los |cRXP_ENEMY_Bandidos de las Tierras Altas::251918|r. Despójalos para obtener |T5172975:0|t[|cRXP_LOOT_Piedras de viento saqueadas|r].
     .complete 92517,1 --|10/10 Highlands Bandit slain
     .complete 93319,1 --|10/10 Pilfered Windstone
@@ -5061,7 +5096,7 @@ step << Alliance !Druid
     #completewith Commander Belguilos2
     >>Mata a los |cRXP_ENEMY_Sanadores Al'Aketh::254596|r y a los |cRXP_ENEMY_Camorristas Al'Aketh::270201|r.
     *|cRXP_WARN_Los |cRXP_ENEMY_Sanadores Al'Aketh|r pueden curarse a sí mismos u otros. Aturde sus curaciones si puedes|r. << !Rogue
-    *|cRXP_WARN_Los |cRXP_ENEMY_Sanadores Al'Aketh|r pueden curarse a sí mismos o a otros. Acumula energía para aturdir sus curas si no puedes matarlos antes de que lancen el hechizo|r. << Rogue
+    *|cRXP_WARN_|cRXP_ENEMY_Sanadores Al'Aketh|r pueden curarse a sí mismos o a otros. Acumula energía para aturdir sus curas si no puedes matarlos antes de que lancen el hechizo|r. << Rogue
     .complete 92642,1 --4/4 Al'Aketh Healer slain
     .mob +Al'Aketh Healer::254596
     .complete 92642,2 --8/8 Al'Aketh Brawler slain
@@ -5092,7 +5127,7 @@ step << Alliance !Druid
     .goto 2521,66.59,67.5,40,0
     >>Mata a los |cRXP_ENEMY_Camorristas Al'Aketh::270201|r y a los |cRXP_ENEMY_Sanadores Al'Aketh::254596|r.
     *|cRXP_WARN_Los |cRXP_ENEMY_Sanadores Al'Aketh|r pueden curarse a sí mismos u otros. Aturde sus curaciones si puedes|r. << !Rogue
-    *|cRXP_WARN_|cRXP_ENEMY_Sanadores Al'Aketh|r pueden curarse a sí mismos o a otros. Acumula energía para aturdir sus curas si no puedes matarlos antes de que lancen el hechizo|r. << Rogue
+    *|cRXP_WARN_Los |cRXP_ENEMY_Sanadores Al'Aketh|r pueden curarse a sí mismos o a otros. Acumula energía para aturdir sus curas si no puedes matarlos antes de que lancen el hechizo|r. << Rogue
     .complete 92642,1 --4/4 Al'Aketh Healer slain
     .mob +Al'Aketh Healer::254596
     .complete 92642,2 --8/8 Al'Aketh Brawler slain
@@ -6708,7 +6743,7 @@ step << Alliance
     -- .goto 2521,65.82,81.18,15,0
     -- .goto 2521,65.44,80.46,15,0
     -- .goto 2521,65.25,81.64,25,0
-    *|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Denaaris Tempestrella::259084|r.
+    *|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
     .accept 94947 >>Acepta la misión Bienvenido a Azeroth
     .skipgossipid 137530
     .target Denaaris Stargale::259084
@@ -6722,15 +6757,15 @@ step << Alliance
     #requires Magical City of Dalaran
     .isQuestComplete 94946
     .goto 1416/0,438.93,448.88
-    >>|cRXP_WARN_No saltes del zepelín antes de tiempo, ya que podrías caer de la plataforma|r.
+    >>|cRXP_WARN_No saltes del zepelín demasiado pronto, ya que te pueden empujar de la plataforma|r.
     *|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Denaaris Tempestrella::259084|r.
     .target Denaaris Stargale::259084
     .turnin 94946 >>Entrega la misión The Magical City of Dalaran
 step << Alliance
     #requires Magical City of Dalaran
     .goto 1416/0,438.93,448.88
-    >>|cRXP_WARN_No saltes del zepelín demasiado pronto, ya que te pueden empujar de la plataforma|r.
-    *|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Denaaris Stargale::259084|r.
+    >>|cRXP_WARN_No saltes del zepelín antes de tiempo, ya que podrías caer de la plataforma|r.
+    *|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Denaaris Tempestrella::259084|r.
     .target Denaaris Stargale::259084
     .accept 94947 >>Acepta la misión Bienvenido a Azeroth
 step << Alliance Druid
@@ -6837,7 +6872,7 @@ step << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Alto señor Bolvar Fordragón::1748|r |cRXP_WARN_dentro del castillo|r.
     .target Highlord Bolvar Fordragon::1748
     .turnin 94947 >>Entrega la misión Bienvenido a Azeroth
-    .accept 93963 >>Acepta la misión Explorar la Alianza
+--    .accept 93963 >>Accept Exploring the Alliance
     .accept 98021 >>Acepta la misión Viaje a la Colina del Centinela << !Hunter
 
 

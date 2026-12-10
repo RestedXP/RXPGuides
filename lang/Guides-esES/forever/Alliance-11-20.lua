@@ -174,6 +174,22 @@ step
     .goto 1436/0,1602.67,-10629.67,75 >> Viaja a la Hacienda de Alexston
     >>|cRXP_WARN_Ve completando los otros objetivos de misión mientras te diriges hacia allí|r
 step
+    .goto 1436/0,1748.27,-10672.13
+    >>Abre el |cRXP_PICK_Cofre de Alexston|r. Despójalo para obtener |cRXP_LOOT_Una sencilla brújula|r
+    >>|cRXP_WARN_Evita a los enemigos frente al edificio quemado. Despoja esto desde atrás, junto a la chimenea. Usa la chimenea para evadir los hechizos de |cRXP_ENEMY_Saqueadores|r si es necesario|r
+    .complete 399,1 --A Simple Compass (1)
+    .isOnQuest 399
+step
+    #optional
+    .goto 1436/0,1707.2116,-10583.0227
+    >>Haz clic en los |cRXP_PICK_Quemados Restos|r en el suelo
+    .accept 79008 >> Acepta Y la nota que has encontrado
+    .subzoneskip 219,1 -- Alexston Farmstead
+step
+    .goto 1436/0,1404.200,-10290.900
+    .use 254545 >>|cRXP_WARN_Usa el|r |T236996:0|t[Kit de muestra de agua de pozo] |cRXP_WARN_en el pozo de la Granja de Molsen|r
+    .complete 92742,2 --|1/1 Molsen Farm Water Sample
+step
     #optional
     .itemcount 255007,10 -- only accepting this quest if they bought a bunch of isosprings from AH
     .goto 1436/0,1213.400,-10153.800
@@ -201,16 +217,6 @@ step
     .collect 814,5,103,1,1 --Flask of Oil (5)
     .complete 92909,1 -- Golem Isosprings (14)
     .complete 92909,2 -- Harvester Gyrostabilizer (5)
-step
-    .goto 1436/0,1748.27,-10672.13
-    >>Abre el |cRXP_PICK_Cofre de Alexston|r. Despójalo para obtener |cRXP_LOOT_Una sencilla brújula|r
-    >>|cRXP_WARN_Evita a los enemigos frente al edificio quemado. Despoja esto desde atrás, junto a la chimenea. Usa la chimenea para evadir los hechizos de |cRXP_ENEMY_Saqueadores|r si es necesario|r
-    .complete 399,1 --A Simple Compass (1)
-    .isOnQuest 399
-step
-    .goto 1436/0,1404.200,-10290.900
-    .use 254545 >>|cRXP_WARN_Usa el|r |T236996:0|t[Kit de muestra de agua de pozo] |cRXP_WARN_en el pozo de la Granja de Molsen|r
-    .complete 92742,2 --|1/1 Molsen Farm Water Sample
 step
     #completewith bennytime
     >>Mata |cRXP_ENEMY_Dentosangre jóvenes|r y |cRXP_ENEMY_Desgarradores jóvenes|r. Despójalos para obtener su |cRXP_LOOT_Carne de buitre|r, |cRXP_LOOT_Morros|r e |cRXP_LOOT_Hígados|r
@@ -655,18 +661,25 @@ step << Warrior
     .trainer >> Aprende tus hechizos de clase
     .target Wu Shen
     .target Ilsa Corbin
-step << Hunter
-    .goto 1453/0,552.78,-8415.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Einris Lanza Reluciente|r dentro
-    >>|cRXP_WARN_Si acabas de aprender habilidades antes, omite este paso|r
-    .trainer >> Aprende tus hechizos de clase
-    .target Einris Brightspear
+step
+    .goto 1453/0,765.700,-8804.000
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Catherine Leland|r
+    >>|cRXP_BUY_Cómprale un|r |T134335:0|t[Adorno lustroso] |cRXP_BUY_y tres|r |T134324:0|t[Reptadores nocturnos] |cRXP_BUY_. Esto es para una misión de 900xp|r
+    .collect 6529,1,95065,1 --|1/1 Shiny Bauble
+    .collect 6530,3,95065,1 --|3/3 Nightcrawlers
+    .target Catherine Leland
 step
     .goto 1453/0,719.67,-8550.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Baros Alexston|r
     .turnin 399 >> Entrega la misión Principios humildes
     .target Baros Alexston
     .isQuestComplete 399
+step << Hunter
+    .goto 1453/0,552.78,-8415.71
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Einris Lanza Reluciente|r dentro
+    >>|cRXP_WARN_Si acabas de aprender habilidades antes, omite este paso|r
+    .trainer >> Aprende tus hechizos de clase
+    .target Einris Brightspear
 step << NightElf Druid
     .goto 1453/0,1095.500,-8741.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Theridran|r
@@ -718,15 +731,6 @@ step << Priest
     .trainer >> Aprende tus hechizos de clase
     .train 8122,1
     .target Brother Joshua
-step
-    #label NEWestfallEnd --hidden step for #include
-step
-    .goto 1453/0,765.700,-8804.000
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Catherine Leland|r
-    >>|cRXP_BUY_Cómprale un|r |T134335:0|t[Adorno lustroso] |cRXP_BUY_y tres|r |T134324:0|t[Reptadores nocturnos] |cRXP_BUY_. Esto es para una misión de 900xp|r
-    .collect 6529,1,95065,1 --|1/1 Shiny Bauble
-    .collect 6530,3,95065,1 --|3/3 Nightcrawlers
-    .target Catherine Leland
 step << Shaman -- Shaman accepts now isntead of later due to arriving back from tram, not boat like the rest
     .goto 1453/0,1193.100,-8328.900
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Manifest Clerk Philmor::268511|r
@@ -1124,10 +1128,13 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Cerellean Zarpablanca|r
     .accept 963 >> Acepta la misión Un amor eterno
     .target Cerellean Whiteclaw
+--step
+--    #optional
+--    #completewith SeaT1
+--    .goto 1439/1,817.37,6423.18,15 >> Travel to the end of the dock, then jump into the water--c:1439,32.432,43.744
 step
-    #optional
     #completewith SeaT1
-    .goto 1439/1,817.37,6423.18,15 >> Viaja al final del muelle, luego salta al agua--c:1439,32.432,43.744
+    .goto 1439/1,856.08,6311.39,40 >> Nada hacia la |cRXP_PICK_Esqueleto Tortuga marina|r
 step
     #optional
     #completewith washed1
@@ -2347,14 +2354,14 @@ step
     .goto 1453/0,719.67,-8550.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Baros Alexston|r
     .turnin 97914 >> Entrega la misión Expandiendo tus horizontes
-    .accept 97926 >> Acepta la misión Acepto el reto
+    .accept 97926 >> Acepta la misión Making Do
     .target Baros Alexston
 step
     #optional
     .isQuestTurnedIn 97914
     .goto 1453/0,719.67,-8550.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Baros Alexston|r
-    .accept 97926 >> Acepta la misión Making Do
+    .accept 97926 >> Acepta la misión Acepto el reto
     .target Baros Alexston
 step << Rogue/Warrior/Hunter
     .goto 1453/0,613.12,-8795.96
@@ -3556,6 +3563,13 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Thundris Tejevientos|r
     .turnin 4762 >> Entrega la misión El Río Fonroca
     .accept 4763 >> Acepta la misión La corrupción de los Bosque Negro
+    .target Thundris Windweaver
+step
+    #optional
+    .isOnQuest 97926
+    .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Thundris Tejevientos|r
+    .turnin 97926 >> Entrega la misión Making Do
     .target Thundris Windweaver
 step
     .goto 1439/1,472.32,6556.100
@@ -5330,12 +5344,12 @@ step
     >>Mata a los |cRXP_ENEMY_Cóndors temibles|r. Despójalos para obtener su |cRXP_LOOT_Carne de cóndor dura|r
     >>|cRXP_WARN_NO vendas ninguno de estos objetos hasta que entregues la misión Estofado Crestagrana|r
     >>|cRXP_WARN_Guarda todos los|r |T133970:0|t|cRXP_LOOT_[Trozo de carne de jabalí]|r |cRXP_WARN_que despojes, ya que los puedes usar para subir|r |T133971:0|t[Cocina] |cRXP_WARN_al 50, lo cual es necesario para Bosque del Ocaso más adelante|r
-    .collect 2296,5,92,1
-    .collect 1080,5,92,1
-    .collect 1081,5,92,1
-    .mob Great Goretusk
-    .mob Tarantula
-    .mob Dire Condor
+    .collect 2296,5,92,1 -- Great Goretusk Snout
+    .mob +Great Goretusk
+    .collect 1080,5,92,1 -- Tough Condor Meat
+    .mob +Dire Condor
+    .collect 1081,5,92,1 -- Crisp Spider Meat
+    .mob +Tarantula
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Guardia Parker|r
 	.target Guard Parker
@@ -5414,7 +5428,7 @@ step
 step
     #completewith next
     >>Despoja los |cRXP_PICK_sacos de grano|r y los |cRXP_PICK_paletadas de carne|r en el suelo para los |cRXP_LOOT_Suministros robados|r
-    >>Despoja las |cRXP_PICK_rejillas de armas|r y las |cRXP_PICK_armas robadas|r en el suelo
+    >>Despoja los |cRXP_PICK_Expositores de armas|r y las |cRXP_PICK_Armas robadas|r del suelo
     .complete 98387,1 -- Stolen Supplies (10)
     .complete 98387,2 -- Stolen Weapon (8)
 step
@@ -5438,7 +5452,7 @@ step
     .goto 1433/0,-3092.80,-9694.82,60,0
     .goto 1433/0,-3177.25,-9718.85,60,0
     >>Despoja los |cRXP_PICK_sacos de grano|r y los |cRXP_PICK_paletadas de carne|r en el suelo para los |cRXP_LOOT_Suministros robados|r
-    >>Despoja los |cRXP_PICK_Expositores de armas|r y las |cRXP_PICK_Armas robadas|r del suelo
+    >>Despoja las |cRXP_PICK_rejillas de armas|r y las |cRXP_PICK_armas robadas|r en el suelo
     .complete 98387,1 -- Stolen Supplies (10)
     .complete 98387,2 -- Stolen Weapon (8)
 step
@@ -6175,6 +6189,15 @@ step
     .skill cooking,50,1
     .mob Great Goretusk
 step
+#optional
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Chef Breanna|r
+	.target Chef Breanna
+    .goto 1433/0,-2062.96,-9209.62
+    .turnin 92 >> Entrega la misión Estofado Crestagrana
+    .itemcount 2296,5 -- Great Goretusk Snout (5)
+    .itemcount 1080,5 -- Tough Condor Meat (5)
+    .itemcount 1081,5 -- Crisp Spider Meat (5)
+step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Verner Osbien|r
 	.target Verner Osgood
     .goto 1433/0,-2243.79,-9259.860
@@ -6852,6 +6875,7 @@ step
     .abandon 2040 >> Abandona la misión Asalto subterráneo
     .abandon 167 >> Abandona la misión Oh, hermano...
     .abandon 168 >> Abandona la misión Recolección de recuerdos
+    .abandon 96393 >> Abandona la misión Old Ironforge Incursion
 step
     .goto 1439/1,504.41,6402.39
     >>Haz clic en el |cRXP_PICK_Cartel de Se busca|r
