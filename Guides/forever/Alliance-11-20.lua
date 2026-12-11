@@ -2402,7 +2402,7 @@ step << Hunter
     .trainer >> Train your pet spells
     .target Karrina Mekenda
 step
-    .goto StormwindClassic,51.757,12.091
+    .goto 1453/0,685.22,-8387.23--c:StormwindClassic,51.757,12.091
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grimand Elmore|r
     .accept 353 >> Accept Stormpike's Delivery
     .target Grimand Elmore

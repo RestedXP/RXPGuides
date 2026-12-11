@@ -391,24 +391,24 @@ step
     .zone Burning Steppes >>Travel to |cFFfa9602Burning Steppes|r
 step
     #loop
-    .goto Burning Steppes,71.87,29.57,0
-    .goto Burning Steppes,64.74,33.56,0
-    .goto Burning Steppes,50.35,35.24,0
-    .goto Burning Steppes,52.08,42.58,0
-    .goto Burning Steppes,40.66,43.78,0
-    .goto Burning Steppes,34.95,47.61,0
-    .goto Burning Steppes,23.40,46.28,0
-    .goto Burning Steppes,34.32,58.78,0
-    .goto Burning Steppes,55.26,47.90,0
-    .goto Burning Steppes,71.87,29.57,60,0
-    .goto Burning Steppes,64.74,33.56,60,0
-    .goto Burning Steppes,50.35,35.24,60,0
-    .goto Burning Steppes,52.08,42.58,60,0
-    .goto Burning Steppes,40.66,43.78,60,0
-    .goto Burning Steppes,34.95,47.61,60,0
-    .goto Burning Steppes,23.40,46.28,60,0
-    .goto Burning Steppes,34.32,58.78,60,0
-    .goto Burning Steppes,55.26,47.90,60,0
+    .goto 1428/0,-2371.86,-7608.48,0--c:Burning Steppes,71.87,29.57
+    .goto 1428/0,-2163.01,-7686.37,0--c:Burning Steppes,64.74,33.56
+    .goto 1428/0,-1741.50,-7719.16,0--c:Burning Steppes,50.35,35.24
+    .goto 1428/0,-1792.18,-7862.45,0--c:Burning Steppes,52.08,42.58
+    .goto 1428/0,-1457.67,-7885.87,0--c:Burning Steppes,40.66,43.78
+    .goto 1428/0,-1290.41,-7960.64,0--c:Burning Steppes,34.95,47.61
+    .goto 1428/0,-952.09,-7934.67,0--c:Burning Steppes,23.40,46.28
+    .goto 1428/0,-1271.96,-8178.68,0--c:Burning Steppes,34.32,58.78
+    .goto 1428/0,-1885.32,-7966.30,0--c:Burning Steppes,55.26,47.90
+    .goto 1428/0,-2371.86,-7608.48,60,0--c:Burning Steppes,71.87,29.57
+    .goto 1428/0,-2163.01,-7686.37,60,0--c:Burning Steppes,64.74,33.56
+    .goto 1428/0,-1741.50,-7719.16,60,0--c:Burning Steppes,50.35,35.24
+    .goto 1428/0,-1792.18,-7862.45,60,0--c:Burning Steppes,52.08,42.58
+    .goto 1428/0,-1457.67,-7885.87,60,0--c:Burning Steppes,40.66,43.78
+    .goto 1428/0,-1290.41,-7960.64,60,0--c:Burning Steppes,34.95,47.61
+    .goto 1428/0,-952.09,-7934.67,60,0--c:Burning Steppes,23.40,46.28
+    .goto 1428/0,-1271.96,-8178.68,60,0--c:Burning Steppes,34.32,58.78
+    .goto 1428/0,-1885.32,-7966.30,60,0--c:Burning Steppes,55.26,47.90
     >>Loot |cRXP_LOOT_Volcanic Ash|r on the ground
     >>|cRXP_WARN_They look like large piles of grey dirt and can be found in mainly in Northern Burning Steppes among the lava pools and rivers|r
     .collect 22338,25,8921,1 --Volcanic Ash (x25)
@@ -509,9 +509,9 @@ step
     .use 21946 >>|cRXP_WARN_One|r |T132621:0|t[Goblin Rocket Fuel] |cRXP_WARN_is needed each time you use the|r |T133882:0|t[Ectoplasmic Distiller]
 step
     #loop
-    .goto Eastern Plaguelands,60.67,67.35,0
-    .goto Eastern Plaguelands,60.67,67.35,50,0
-    .goto Eastern Plaguelands,58.55,70.50,50,0
+    .goto 1423/0,-4533.85,2061.53,0--c:Eastern Plaguelands,60.67,67.35
+    .goto 1423/0,-4533.85,2061.53,50,0--c:Eastern Plaguelands,60.67,67.35
+    .goto 1423/0,-4451.79,1980.22,50,0--c:Eastern Plaguelands,58.55,70.50
     >>Kill |cRXP_ENEMY_Unseen Servants|r and |cRXP_ENEMY_Hate Shriekers|r. Loot them for their |cRXP_LOOT_Stable Ectoplasms|r
     >>|cRXP_WARN_Pull them to the|r |T133882:0|t[Ectoplasmic Distiller] |cRXP_WARN_as you kill them|r
     .complete 8924,3 --Stable Ectoplasm (x12)
@@ -530,7 +530,7 @@ step
     #completewith next
     .zone Burning Steppes >>Travel to |cFFfa9602Burning Steppes|r
 step
-    .goto Burning Steppes,35.38,57.73
+    .goto 1428/0,-1303.01,-8158.19--c:Burning Steppes,35.38,57.73
     >>Kill |cRXP_ENEMY_Magma Lord Bokk|r. Loot him for his |cRXP_LOOT_Magma Core|r
     .complete 8925,1 --Magma Core (x1)
     .mob Magma Lord Bokk
@@ -886,7 +886,7 @@ step
     .zone Eastern Plaguelands >>Travel to |cFFfa9602Eastern Plaguelands|r
 step
     #label FindingAnthion
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Anthion|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Anthion|r
     .turnin 8929 >>Turn in In Search of Anthion << Alliance
@@ -909,7 +909,7 @@ step
     .accept 8946 >>Accept Proof of Life
     .target Ysida Harmon
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Anthion|r outside Stratholme
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Anthion|r
     .turnin 8946 >>Turn in Proof of Life
@@ -930,7 +930,7 @@ step
     .collect 15407,4,8947,1 --Cured Rugged Hide (x4)
     .collect 20520,4,8950,1 --Dark Rune (x4)
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Anthion|r outside Stratholme
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Anthion|r
     .turnin 8947 >>Turn in Anthion's Strange Request
@@ -1051,7 +1051,7 @@ step
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
     #completewith next
-    .goto Eastern Kingdoms,48.07,62.42
+    .goto 1463/0,-560.82,-7788.69--c:Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>Enter Blackrock Depths
     >>|cRXP_WARN_Make sure you have a group ready|r
 step
@@ -1065,7 +1065,7 @@ step
     #completewith next
     .zone Eastern Plaguelands >>Travel to Eastern Plaguelands
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Anthion|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Anthion|r
     .turnin 9015 >>Turn in The Challenge
@@ -1343,7 +1343,7 @@ step << Alliance
     #completewith next
     .subzone 3197 >>Travel to Chillwind Camp in |cFFfa9602Western Plaguelands|r
 step << Alliance
-    .goto Western Plaguelands,42.84,83.71
+    .goto 1422/0,-1425.45,966.98--c:Western Plaguelands,42.84,83.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Argent Quartermaster Lightspark|r
     >>|cRXP_BUY_Buy a|r |T133879:0|t[Hallowed Brazier] |cRXP_BUY_from him|r
     >>|cRXP_WARN_This costs 120 gold|r
@@ -1353,7 +1353,7 @@ step << Horde
     #completewith next
     .subzone 2268 >>Travel to Light's Hope Chapel in |cFFfa9602Eastern Plaguelands|r
 step << Horde
-    .goto Eastern Plaguelands,81.63,60.00
+    .goto 1423/0,-5345.18,2251.25--c:Eastern Plaguelands,81.63,60.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Quartermaster Miranda Breechlock|r
     >>|cRXP_BUY_Buy a|r |T133879:0|t[Hallowed Brazier] |cRXP_BUY_from her|r
     >>|cRXP_WARN_This costs 120 gold|r
@@ -1363,7 +1363,7 @@ step
     #completewith next
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8960 >>Turn in Bodley's Unfortunate Fate
@@ -1371,7 +1371,7 @@ step
     .target Bodley
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Enter Upper Blackrock Spire
     >>|cRXP_WARN_This is a 10-man dungeon. You or somebody in your party must have the|r |T133343:0|t[|cRXP_LOOT_Seal of Ascension|r] |cRXP_WARN_to be able to enter Upper Blackrock Spire|r
 step
@@ -1381,7 +1381,7 @@ step
     .mob Pyroguard Emberseer
 step
     #completewith next
-    .goto Eastern Kingdoms,48.07,62.42
+    .goto 1463/0,-560.82,-7788.69--c:Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>Enter Blackrock Depths
     >>|cRXP_WARN_Make sure you have a group ready|r
 step
@@ -1482,7 +1482,7 @@ step
     #completewith next
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8961 >>Turn in Three Kings of Flame
@@ -1544,14 +1544,14 @@ step
     .isOnQuest 8964
 step
     #loop
-    .goto Eastern Plaguelands,84.17,83.38,0
-    .goto Eastern Plaguelands,84.17,83.38,60,0
-    .goto Eastern Plaguelands,86.39,84.86,20,0
-    .goto Eastern Plaguelands,87.36,85.57,15,0
-    .goto Eastern Plaguelands,85.23,86.80,30,0
-    .goto Eastern Plaguelands,87.16,87.39,30,0
-    .goto Eastern Plaguelands,86.36,82.80,30,0
-    .goto Eastern Plaguelands,87.69,81.23,40,0
+    .goto 1423/0,-5443.50,1647.75,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5443.50,1647.75,60,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5529.43,1609.55,20,0--c:Eastern Plaguelands,86.39,84.86
+    .goto 1423/0,-5566.98,1591.22,15,0--c:Eastern Plaguelands,87.36,85.57
+    .goto 1423/0,-5484.53,1559.47,30,0--c:Eastern Plaguelands,85.23,86.80
+    .goto 1423/0,-5559.23,1544.25,30,0--c:Eastern Plaguelands,87.16,87.39
+    .goto 1423/0,-5528.27,1662.72,30,0--c:Eastern Plaguelands,86.36,82.80
+    .goto 1423/0,-5579.75,1703.25,40,0--c:Eastern Plaguelands,87.69,81.23
     >>Kill |cRXP_ENEMY_Scarlet Praetorians|r (elite). Loot them for the |cRXP_ENEMY_Brilliant Sword of Zealotry|r
     >>|cRXP_WARN_This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group|r
     .complete 8964,1 --Brilliant Sword of Zealotry (x1)
@@ -1559,19 +1559,19 @@ step
     .isOnQuest 8964
 step
     #completewith next
-    .goto Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,437.23,-1240.96--c:Hillsbrad Foothills,19.67,76.92
     .subzone 896 >>Travel to Purgation Isle in |cFFfa9602Hillsbrad Foothills|r
     .isOnQuest 8965
 step
     #loop
-    .goto Hillsbrad Foothills,15.72,81.41,0
-    .goto Hillsbrad Foothills,19.67,76.92,30,0
-    .goto Hillsbrad Foothills,15.50,77.64,30,0
-    .goto Hillsbrad Foothills,13.16,81.53,30,0
-    .goto Hillsbrad Foothills,14.53,84.33,30,0
-    .goto Hillsbrad Foothills,16.14,84.13,30,0
-    .goto Hillsbrad Foothills,16.84,81.48,30,0
-    .goto Hillsbrad Foothills,15.72,81.41,40,0
+    .goto 1424/0,563.63,-1336.75,0--c:Hillsbrad Foothills,15.72,81.41
+    .goto 1424/0,437.23,-1240.96,30,0--c:Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,570.67,-1256.32,30,0--c:Hillsbrad Foothills,15.50,77.64
+    .goto 1424/0,645.55,-1339.31,30,0--c:Hillsbrad Foothills,13.16,81.53
+    .goto 1424/0,601.71,-1399.04,30,0--c:Hillsbrad Foothills,14.53,84.33
+    .goto 1424/0,550.19,-1394.77,30,0--c:Hillsbrad Foothills,16.14,84.13
+    .goto 1424/0,527.79,-1338.24,30,0--c:Hillsbrad Foothills,16.84,81.48
+    .goto 1424/0,563.63,-1336.75,40,0--c:Hillsbrad Foothills,15.72,81.41
     >>Kill |cRXP_ENEMY_Undead Ghosts|r (elite) on the island. Loot them for |cRXP_LOOT_Soul Ashes of the Banished|r
     >>|cRXP_WARN_This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group|r
     .complete 8965,1 --Soul Ashes of the Banished (x1)
@@ -1586,7 +1586,7 @@ step
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8962 >>Turn in Components of Importance
@@ -1594,7 +1594,7 @@ step
     .isQuestComplete 8962
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8963 >>Turn in Components of Importance
@@ -1602,14 +1602,14 @@ step
     .isQuestComplete 8963
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8964 >>Turn in Components of Importance
     .target Bodley
     .isQuestComplete 8964
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8965 >>Turn in Components of Importance
@@ -1617,7 +1617,7 @@ step
     .isQuestComplete 8965
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .acceptmultiple 8966,8967,8968,8969 >>Accept The Left Piece of Lord Valthalak's Amulet
@@ -1625,7 +1625,7 @@ step
     .isQuestTurnedIn 8962
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .acceptmultiple 8966,8967,8968,8969 >>Accept The Left Piece of Lord Valthalak's Amulet
@@ -1633,7 +1633,7 @@ step
     .isQuestTurnedIn 8963
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .acceptmultiple 8966,8967,8968,8969 >>Accept The Left Piece of Lord Valthalak's Amulet
@@ -1641,7 +1641,7 @@ step
     .isQuestTurnedIn 8964
 step
     #label LeftPiecePU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .acceptmultiple 8966,8967,8968,8969 >>Accept The Left Piece of Lord Valthalak's Amulet
@@ -1649,7 +1649,7 @@ step
     .isQuestTurnedIn 8965
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Enter Blackrock Spire
     >>|cRXP_WARN_Make sure you have a group ready|r
     .isOnQuest 8966
@@ -1686,7 +1686,7 @@ step
     .isOnQuest 8968
 step
     #completewith next
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     .subzone 2017 >>Enter Stratholme
     >>|cRXP_WARN_Make sure you have a group ready|r
     .isOnQuest 8968
@@ -1707,7 +1707,7 @@ step
     .isOnQuest 8969
 step
     #completewith next
-    .goto Eastern Kingdoms,52.75,26.41
+    .goto 1463/0,-1580.92,60.41--c:Eastern Kingdoms,52.75,26.41
     .subzone 2057 >>Enter Scholomance
     >>|cRXP_WARN_Make sure you have a group ready|r
     .isOnQuest 8969
@@ -1724,7 +1724,7 @@ step
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8966 >>Turn in The Left Piece of Lord Valthalak's Amulet
@@ -1733,7 +1733,7 @@ step
     .isQuestComplete 8966
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8967 >>Turn in The Left Piece of Lord Valthalak's Amulet
@@ -1742,7 +1742,7 @@ step
     .isQuestComplete 8967
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8968 >>Turn in The Left Piece of Lord Valthalak's Amulet
@@ -1750,7 +1750,7 @@ step
     .target Bodley
     .isQuestComplete 8968
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8969 >>Turn in The Left Piece of Lord Valthalak's Amulet
@@ -1759,7 +1759,7 @@ step
     .isQuestComplete 8969
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .accept 8970 >>Accept I See Alcaz Island In Your Future...
@@ -1767,7 +1767,7 @@ step
     .isQuestTurnedIn 8966
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .accept 8970 >>Accept I See Alcaz Island In Your Future...
@@ -1775,7 +1775,7 @@ step
     .isQuestTurnedIn 8967
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .accept 8970 >>Accept I See Alcaz Island In Your Future...
@@ -1783,7 +1783,7 @@ step
     .isQuestTurnedIn 8968
 step
     #label AlcazIslandPU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .accept 8970 >>Accept I See Alcaz Island In Your Future...
@@ -1791,17 +1791,17 @@ step
     .isQuestTurnedIn 8969
 step
     #completewith next
-    .goto Dustwallow Marsh,72.26,18.28
+    .goto 1445/1,-4768.65,-2673.13--c:Dustwallow Marsh,72.26,18.28
     .subzone 2079 >>Travel to Alcaz Island in |cFFfa9602Dustwallow Marsh|r
 step
     #loop
-    .goto Dustwallow Marsh,76.91,18.24,0
-    .goto Dustwallow Marsh,74.38,17.99,50,0
-    .goto Dustwallow Marsh,74.89,14.68,50,0
-    .goto Dustwallow Marsh,74.38,17.99,50,0
-    .goto Dustwallow Marsh,76.91,18.24,50,0
-    .goto Dustwallow Marsh,76.56,22.15,50,0
-    .goto Dustwallow Marsh,75.49,21.75,50,0
+    .goto 1445/1,-5012.77,-2671.73,0--c:Dustwallow Marsh,76.91,18.24
+    .goto 1445/1,-4879.95,-2662.98,50,0--c:Dustwallow Marsh,74.38,17.99
+    .goto 1445/1,-4906.72,-2547.13,50,0--c:Dustwallow Marsh,74.89,14.68
+    .goto 1445/1,-4879.95,-2662.98,50,0--c:Dustwallow Marsh,74.38,17.99
+    .goto 1445/1,-5012.77,-2671.73,50,0--c:Dustwallow Marsh,76.91,18.24
+    .goto 1445/1,-4994.40,-2808.58,50,0--c:Dustwallow Marsh,76.56,22.15
+    .goto 1445/1,-4938.22,-2794.58,50,0--c:Dustwallow Marsh,75.49,21.75
     >>Kill |cRXP_ENEMY_Strashaz Naga|r (elite). Loot them for their |cRXP_LOOT_Bloodkelp|r
     >>|cRXP_WARN_This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group|r
     .complete 8970,1 --Bloodkelp (x20)
@@ -1814,13 +1814,13 @@ step
     #completewith next
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8970 >>Turn in I See Alcaz Island In Your Future...
     .target Bodley
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .acceptmultiple 8985,8986,8987,8988 >>Accept More Components of Importance
@@ -1882,14 +1882,14 @@ step
     .isOnQuest 8987
 step
     #loop
-    .goto Eastern Plaguelands,84.17,83.38,0
-    .goto Eastern Plaguelands,84.17,83.38,60,0
-    .goto Eastern Plaguelands,86.39,84.86,20,0
-    .goto Eastern Plaguelands,87.36,85.57,15,0
-    .goto Eastern Plaguelands,85.23,86.80,30,0
-    .goto Eastern Plaguelands,87.16,87.39,30,0
-    .goto Eastern Plaguelands,86.36,82.80,30,0
-    .goto Eastern Plaguelands,87.69,81.23,40,0
+    .goto 1423/0,-5443.50,1647.75,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5443.50,1647.75,60,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5529.43,1609.55,20,0--c:Eastern Plaguelands,86.39,84.86
+    .goto 1423/0,-5566.98,1591.22,15,0--c:Eastern Plaguelands,87.36,85.57
+    .goto 1423/0,-5484.53,1559.47,30,0--c:Eastern Plaguelands,85.23,86.80
+    .goto 1423/0,-5559.23,1544.25,30,0--c:Eastern Plaguelands,87.16,87.39
+    .goto 1423/0,-5528.27,1662.72,30,0--c:Eastern Plaguelands,86.36,82.80
+    .goto 1423/0,-5579.75,1703.25,40,0--c:Eastern Plaguelands,87.69,81.23
     >>Kill |cRXP_ENEMY_Scarlet Praetorians|r (elite). Loot them for the |cRXP_ENEMY_Brilliant Sword of Zealotry|r
     >>|cRXP_WARN_This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group|r
     .complete 8987,1 --Brilliant Sword of Zealotry (x1)
@@ -1897,19 +1897,19 @@ step
     .isOnQuest 8987
 step
     #completewith next
-    .goto Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,437.23,-1240.96--c:Hillsbrad Foothills,19.67,76.92
     .subzone 896 >>Travel to Purgation Isle in |cFFfa9602Hillsbrad Foothills|r
     .isOnQuest 8988
 step
     #loop
-    .goto Hillsbrad Foothills,15.72,81.41,0
-    .goto Hillsbrad Foothills,19.67,76.92,30,0
-    .goto Hillsbrad Foothills,15.50,77.64,30,0
-    .goto Hillsbrad Foothills,13.16,81.53,30,0
-    .goto Hillsbrad Foothills,14.53,84.33,30,0
-    .goto Hillsbrad Foothills,16.14,84.13,30,0
-    .goto Hillsbrad Foothills,16.84,81.48,30,0
-    .goto Hillsbrad Foothills,15.72,81.41,40,0
+    .goto 1424/0,563.63,-1336.75,0--c:Hillsbrad Foothills,15.72,81.41
+    .goto 1424/0,437.23,-1240.96,30,0--c:Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,570.67,-1256.32,30,0--c:Hillsbrad Foothills,15.50,77.64
+    .goto 1424/0,645.55,-1339.31,30,0--c:Hillsbrad Foothills,13.16,81.53
+    .goto 1424/0,601.71,-1399.04,30,0--c:Hillsbrad Foothills,14.53,84.33
+    .goto 1424/0,550.19,-1394.77,30,0--c:Hillsbrad Foothills,16.14,84.13
+    .goto 1424/0,527.79,-1338.24,30,0--c:Hillsbrad Foothills,16.84,81.48
+    .goto 1424/0,563.63,-1336.75,40,0--c:Hillsbrad Foothills,15.72,81.41
     >>Kill |cRXP_ENEMY_Undead Ghosts|r (elite) on the island. Loot them for |cRXP_LOOT_Soul Ashes of the Banished|r
     >>|cRXP_WARN_This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group|r
     .complete 8988,1 --Soul Ashes of the Banished (x1)
@@ -1924,7 +1924,7 @@ step
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8985 >>Turn in More Components of Importance
@@ -1932,7 +1932,7 @@ step
     .isQuestComplete 8985
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8986 >>Turn in More Components of Importance
@@ -1940,14 +1940,14 @@ step
     .isQuestComplete 8986
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8987 >>Turn in More Components of Importance
     .target Bodley
     .isQuestComplete 8987
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8988 >>Turn in More Components of Importance
@@ -1955,7 +1955,7 @@ step
     .isQuestComplete 8988
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .acceptmultiple 8989,8990,8991,8992 >>Accept The Right Piece of Lord Valthalak's Amulet
@@ -1963,7 +1963,7 @@ step
     .isQuestTurnedIn 8985
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .acceptmultiple 8989,8990,8991,8992 >>Accept The Right Piece of Lord Valthalak's Amulet
@@ -1971,7 +1971,7 @@ step
     .isQuestTurnedIn 8986
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .acceptmultiple 8989,8990,8991,8992 >>Accept The Right Piece of Lord Valthalak's Amulet
@@ -1979,7 +1979,7 @@ step
     .isQuestTurnedIn 8987
 step
     #label RightPiecePU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .acceptmultiple 8989,8990,8991,8992 >>Accept The Right Piece of Lord Valthalak's Amulet
@@ -1987,7 +1987,7 @@ step
     .isQuestTurnedIn 8988
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Enter Blackrock Spire
     >>|cRXP_WARN_Make sure you have a group ready|r
     .isOnQuest 8989
@@ -2056,7 +2056,7 @@ step
     .isOnQuest 8991
 step
     #completewith next
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     .subzone 2017 >>Enter Stratholme
     >>|cRXP_WARN_Make sure you have a group ready|r
     .isOnQuest 8991
@@ -2093,7 +2093,7 @@ step
     .isOnQuest 8992
 step
     #completewith next
-    .goto Eastern Kingdoms,52.75,26.41
+    .goto 1463/0,-1580.92,60.41--c:Eastern Kingdoms,52.75,26.41
     .subzone 2057 >>Enter Scholomance
     >>|cRXP_WARN_Make sure you have a group ready|r
     .isOnQuest 8992
@@ -2126,7 +2126,7 @@ step
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8989 >>Turn in The Right Piece of Lord Valthalak's Amulet
@@ -2135,7 +2135,7 @@ step
     .isQuestComplete 8989
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8990 >>Turn in The Right Piece of Lord Valthalak's Amulet
@@ -2144,7 +2144,7 @@ step
     .isQuestComplete 8990
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8991 >>Turn in The Right Piece of Lord Valthalak's Amulet
@@ -2152,7 +2152,7 @@ step
     .target Bodley
     .isQuestComplete 8991
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8992 >>Turn in The Right Piece of Lord Valthalak's Amulet
@@ -2161,7 +2161,7 @@ step
     .isQuestComplete 8992
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .accept 8994 >>Accept Final Preparations
@@ -2169,7 +2169,7 @@ step
     .isQuestTurnedIn 8989
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .accept 8994 >>Accept Final Preparations
@@ -2177,7 +2177,7 @@ step
     .isQuestTurnedIn 8990
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .accept 8994 >>Accept Final Preparations
@@ -2185,7 +2185,7 @@ step
     .isQuestTurnedIn 8991
 step
     #label FinalPrepPU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .accept 8994 >>Accept Final Preparations
@@ -2193,7 +2193,7 @@ step
     .isQuestTurnedIn 8992
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Enter Blackrock Spire
     >>|cRXP_WARN_Make sure you have a group ready|r
 step
@@ -2208,7 +2208,7 @@ step
     #completewith next
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8994 >>Turn in Final Preparations
@@ -2216,7 +2216,7 @@ step
     .target Bodley
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Enter Upper Blackrock Spire
     >>|cRXP_WARN_This is a 10-man dungeon. You or somebody in your party must have the|r |T133343:0|t[|cRXP_LOOT_Seal of Ascension|r] |cRXP_WARN_to be able to enter Upper Blackrock Spire|r
 step
@@ -2235,7 +2235,7 @@ step
     #completewith next
     .subzone 254 >>Travel to |cFFfa9602Blackrock Mountain|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Use the|r |T133878:0|t[Extra-Dimensional Ghost Revealer] |cRXP_WARN_to reveal|r |cRXP_FRIENDLY_Bodley|r
     .turnin 8996 >>Turn in Accept Return to Bodley

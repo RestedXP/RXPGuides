@@ -38,6 +38,7 @@ def ReadCSV(fileName,validEntries,mapIdField,outputType):
                         mapId = int(v)
                     if column in validEntries:
                         entry[column] = outputType(v)
+                        #print(column,outputType(v))
                 output[mapId] = entry
     return output
 
@@ -177,7 +178,7 @@ for mapId in tMatrix.keys():
         mapIds[str(mapId)] = mapId
 
 def GetMapId(name):
-    name = name.split()[0]
+    name = name.split(",")[0]
     if name in mapIds:
         return mapIds[name]
     elif name and name.isdigit():

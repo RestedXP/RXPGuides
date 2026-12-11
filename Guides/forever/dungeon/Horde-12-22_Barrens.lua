@@ -2394,7 +2394,7 @@ step
     .accept 92401 >>Accept A Frightened Request
     .target Tabitha Heartweaver::250686
 step
-    .goto Silverpine Forest,42.98,73.22
+    .goto 1421/0,1644.84,-383.49--c:Silverpine Forest,42.98,73.22
     >>Kill |cRXP_ENEMY_Apothecary Berard|r. Loot his |cRXP_LOOT_Book|r located in the bookshelf
     >>|cRXP_WARN_This should be completed in a group|r
     .complete 450,1 --Berard's Journal (1)
@@ -4877,8 +4877,8 @@ step
     .goto 1413/1,-3692.48,-929.200
     .isOnQuest 1221
 step
-    .goto The Barrens,62.639,37.421,-1
-    .goto The Barrens,62.680,37.395,-1
+    .goto 1413/1,-3724.50,-915.76,-1--c:The Barrens,62.639,37.421
+    .goto 1413/1,-3728.66,-914.00,-1--c:The Barrens,62.680,37.395
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Fuzruckle|r or |cRXP_FRIENDLY_Zikkel|r
     .bankdeposit 6684,5897,5880 >> Deposit the following items into your bank:
     >>|T135474:0|t[Snufflenose Command Stick]
