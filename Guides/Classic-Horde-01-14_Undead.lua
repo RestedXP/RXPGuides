@@ -901,6 +901,13 @@ step
     .target Innkeeper Renee
     .bindlocation 2119
 step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Renee|r
+    .turnin 8 >>Turn in A Rogue's Deal
+    .target Innkeeper Renee
+    .isOnQuest 8
+step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gretchen|r
@@ -1223,7 +1230,8 @@ step
     #completewith BrillTurnin1
     .hs >> Hearth to Brill
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #hardcore
@@ -3160,6 +3168,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> Hearth to Brill
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
@@ -6628,6 +6637,13 @@ step
     .target Innkeeper Renee
     .bindlocation 2119
 step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Renee|r
+    .turnin 8 >>Turn in A Rogue's Deal
+    .target Innkeeper Renee
+    .isOnQuest 8
+step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gretchen|r
@@ -6942,13 +6958,13 @@ step
     #completewith BrillTurnin1
     .hs >> Hearth to Brill
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step
     #hardcore
     #completewith BrillTurnin1
     .subzone 159 >> Travel back to Brill
-    .subzoneskip 159
     .cooldown item,6948,<0
 step
     #softcore
@@ -8218,8 +8234,9 @@ step << skip
     #completewith FoodandWater2
     .hs >> Hearth to Brill
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step << skip
     #xprate <1.5
     #hardcore
@@ -8823,6 +8840,8 @@ step
     #completewith AgamandStart
     #xprate >2.09
     .hs >>Hearth to Brill
+    .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
 step
     #optional
@@ -9366,6 +9385,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> Hearth to Brill
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step

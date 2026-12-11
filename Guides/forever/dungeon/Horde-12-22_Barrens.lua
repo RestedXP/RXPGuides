@@ -2796,6 +2796,9 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .mob Echeyakee
     .use 10327
 step << !Tauren !Hunter !Shaman/Skyborne
+    #optional
+    .maxlevel 18,NorthBarrensSkip
+step << !Tauren !Hunter !Shaman/Skyborne
 	#label Samophlange
     .goto 1413/1,-2686.95,825.40
     >>Click on the |cRXP_PICK_Control Console|r
@@ -2883,6 +2886,9 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .mob Venture Co. Drudger
     .mob Overseer Glibby
     .isOnQuest 863
+step
+    #optional
+    #label NorthBarrensSkip
 step << !Tauren !Hunter !Shaman/Skyborne
     #loop
     .goto 1413/1,-2879.48,781.48,0
@@ -2891,6 +2897,7 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .goto 1413/1,-2666.500,719.600,90,0
     .goto 1413/1,-2965.400,1009.100,90,0
     >>Kill |cRXP_ENEMY_Raptors|r. Loot them for their |cRXP_LOOT_Heads|r
+    >>|cRXP_WARN_Skip this step if you are not almost done at this point|r
     .complete 869,1 --Raptor Head (12)
     .mob Sunscale Lashtail
     .mob Sunscale Screecher
@@ -2913,6 +2920,14 @@ step
     .turnin 869 >>Turn in Raptor Thieves
     .accept 3281 >>Accept Stolen Silver
     .target Gazrog
+    .isQuestComplete 869
+step
+    #optional
+    .goto 1413/1,-2639.32,-436.00
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gazrog|r
+    .accept 3281 >>Accept Stolen Silver
+    .target Gazrog
+    .isQuestTurnedIn 869
 step
     .goto 1413/1,-2670.74,-482.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sergra|r
@@ -2949,11 +2964,19 @@ step << Rogue
     .collect 7970,1,888,1 --E.C.A.C. (1)
     .collect 5060,1,888,1 --Thieves' Tools (1)
 step
+    .goto 1413/1,-3759.06,-902.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sputtervalve|r
     .turnin 902 >>Turn in Samophlange
     .turnin 863 >> Turn in The Escape
-    .target +Sputtervalve
+    .target Sputtervalve
+    .isQuestComplete 902
+    .isQuestComplete 863
+step
+    #optional
     .goto 1413/1,-3759.06,-902.18
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sputtervalve|r
+    .turnin 863 >> Turn in The Escape
+    .target Sputtervalve
     .isQuestComplete 863
 step
     #optional
@@ -2961,6 +2984,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sputtervalve|r
     .turnin 902 >>Turn in Samophlange
     .target Sputtervalve
+    .isQuestComplete 902
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3796.55,-985.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to  |cRXP_FRIENDLY_Dizzywig|r
@@ -3025,6 +3049,7 @@ step
     .goto 1413/1,-3258.47,-2027.09
     >>Loot the |cRXP_PICK_Stolen Silver|r on the ground
     .complete 3281,1 --Stolen Silver (1)
+    .isOnQuest 3281
 step
     #optional
     #completewith TestSeeds
@@ -3193,7 +3218,6 @@ step
     .target Apothecary Helbrim
     .isQuestComplete 848
 step
-    #label Xroadsturnins2
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mankrik|r, |cRXP_FRIENDLY_Tonga|r, |cRXP_FRIENDLY_Sergra|r and |cRXP_FRIENDLY_Gazrog|r
     .turnin 4921 >>Turn in Lost in Battle
     .accept 95774 >>Accept Her Name Is Olgra
@@ -3210,6 +3234,23 @@ step
     .turnin 3281 >>Turn in Stolen Silver
     .target +Gazrog
     .goto 1413/1,-2639.32,-436.00
+    .isQuestComplete 3281
+step
+    #optional
+    #label Xroadsturnins2
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mankrik|r, |cRXP_FRIENDLY_Tonga|r and |cRXP_FRIENDLY_Sergra|r
+    .turnin 4921 >>Turn in Lost in Battle
+    .accept 95774 >>Accept Her Name Is Olgra
+    .target +Mankrik
+    .goto 1413/1,-2641.35,-521.12
+    .turnin 877 >>Turn in The Stagnant Oasis
+    .accept 880 >>Accept Altered Beings
+    .target +Tonga Runetotem
+    .goto 1413/1,-2672.76,-544.77
+    .turnin 905 >>Turn in The Angry Scytheclaws
+    .accept 3261 >>Accept Jorn Skyseer
+    .target +Sergra Darkthorn
+    .goto 1413/1,-2670.74,-482.61
 step
     #optional
     #completewith Hezrul
@@ -3256,7 +3297,7 @@ step
     .subzoneskip 378
     .target Devrak
     .cooldown item,6948,<0
-step
+step << skip
     .goto 1413/1,-1995.86,-2375.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Byula|r
 	.vendor >>|cRXP_BUY_Sell your junk, then restock on food and water if necessary|r << !Rogue !Warrior
@@ -4549,7 +4590,7 @@ RXPGuides.RegisterGuide([[
 step
     #sticky
     #completewith EnterWC
-    .goto 1414/1,-2216.5,-742.43,30 >>Now you should be looking for a group to Wailing Caverns
+    .subzone 718 >>Now you should be looking for a group to Wailing Caverns
 step << Warlock
     #completewith EnterWC
     .zone The Barrens >>Run back into the Barrens

@@ -913,6 +913,7 @@ step
     .hs >> Hearth to Brill
     .use 6948
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0
 step << Priest

@@ -1049,17 +1049,17 @@ step
 step
     #label Gordo2
     #loop
-    .goto 1420/0,496.96,2256.54,40,0
-    .goto 1420/0,571.07,2251.42,40,0
-    .goto 1420/0,660.09,2196.29,40,0
-    .goto 1420/0,740.97,2112.24,40,0
-    .goto 1420/0,824.57,2092.36,40,0
-    .goto 1420/0,945.22,2127.00,40,0
-    .goto 1420/0,1063.61,2201.710,40,0
-    .goto 1420/0,1133.65,2177.31,40,0
-    .goto 1420/0,1191.04,2198.10,40,0
-    .goto 1420/0,1191.04,2198.10,0
     .goto 1420/0,496.96,2256.54,0
+    .goto 1420/0,1191.04,2198.10,0
+    .goto 1420/0,1191.04,2198.10,40,0
+    .goto 1420/0,1133.65,2177.31,40,0
+    .goto 1420/0,1063.61,2201.710,40,0
+    .goto 1420/0,945.22,2127.00,40,0
+    .goto 1420/0,824.57,2092.36,40,0
+    .goto 1420/0,740.97,2112.24,40,0
+    .goto 1420/0,660.09,2196.29,40,0
+    .goto 1420/0,571.07,2251.42,40,0
+    .goto 1420/0,496.96,2256.54,40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gordo|r
     >>|cRXP_WARN_He's an abomination that patrols along the road to Brill|r
     >>|cRXP_WARN_Select "I need a report for Executor Zygand|r"
@@ -1155,7 +1155,8 @@ step
     #completewith BrillTurnin1
     .hs >> Hearth to Brill
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #hardcore
@@ -1209,6 +1210,7 @@ step
     .xp <7,1
 step << Mage
     #label MetaBook
+    .goto 1420/0,349.900,2262.000
     >>Loot the |cRXP_PICK_Book|r in the shelf
     .collect 208185,1 --The Apothecary's Metaphysical Primer (x1
 step
@@ -1640,7 +1642,8 @@ step
     #completewith Brill3
     .hs >> Hearth to Brill
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #completewith Brill3
@@ -1941,12 +1944,6 @@ step
     #softcore
     #completewith FoodandWater2
     .deathskip >> Die and respawn at the |cRXP_FRIENDLY_Spirit Healer|r
-    .xp <10,1
-step
-    #softcore
-    #completewith FoodandWater2
-    .subzone 159 >> Travel back to Brill
-    .xp >10,1
 step
     .goto 1420/0,403.42,2287.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dillinger|r
@@ -2126,7 +2123,7 @@ step << Warlock
     >>Loot |cRXP_PICK_Perrine's Chest|r on the ground for |T133733:0|t[Egalin's Grimoire]
     .complete 1473,1 --Egalin's Grimoire (1)
 step << !Priest
-    #completewith UCHome
+    #completewith LogoutSkip1
     .goto 1458/0,714.8,1604.24,35,0
     .goto 1458/0,652.73,1623.44,35,0
     .goto 1458/0,634.02,1669.66,35,0
@@ -2372,19 +2369,12 @@ step
     .goto 1420/0,-130.500,1907.800
     >>Kill |cRXP_ENEMY_Dark Enforcers|r and |cRXP_ENEMY_Dark Neophytes|r. Loot them for |cRXP_LOOT_Necrotic Crystal Fragments|r
     >>|cRXP_LOOT_Necrotic Crystal Fragments|r |cRXP_WARN_can also be looted on the ground|r
-    >>|cRXP_WARN_Be careful! These mobs hit hard. |cRXP_ENEMY_Dark Enforcers|r also have an instant cast 50-70 damage ability|r
+    >>|cRXP_WARN_Be careful! These mobs hit hard. |cRXP_ENEMY_Dark Enforcers|r also have an instant cast 35-40 damage ability|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain
     .mob +Dark Neophyte
     .complete 96898,1 --|12/12 Necrotic Crystal Fragment
-step
-    .goto 1420/0,54.500,1996.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Hadric Harlson|r
-    .turnin 96897 >>Turn in The Cult of the Damned
-    .turnin 96898 >>Turn in Remnants of War
-    .accept 96899 >>Accept Bandarion Keep
-    .target Hadric Harlson
 step
     #label ArriveBalnir
     .goto 1420/0,-423.96,1976.68
@@ -2427,6 +2417,22 @@ step
     .goto 1420/0,-354.800,2049.000
     >>Loot the |cRXP_PICK_Tomb Weed|r on the ground
     .complete 99142,1 --|5/5 Tomb Weed
+step
+    .goto 1420/0,73.800,2022.300
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Linnea::1495|r
+    >>|cRXP_WARN_This is a prerequisite for a dungeon quest|r
+    .turnin 356 >>Turn in Rear Guard Patrol
+    .target Deathguard Linnea::1495
+    .accept 99156 >>Accept Rear Guard Patrol
+    .dungeon ROL
+step
+    .goto 1420/0,54.500,1996.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Hadric Harlson|r
+    .turnin 96897 >>Turn in The Cult of the Damned
+    .turnin 96898 >>Turn in Remnants of War
+    .accept 96899 >>Accept Bandarion Keep
+    .target Hadric Harlson
+    .dungeon ROL
 step << Paladin
     #completewith ViciousVenom
     >>|cRXP_WARN_Save 10|r |T132889:0|t[Linen Cloth] |cRXP_WARN_for a quest later. Make sure you do not sell it|r
@@ -2481,6 +2487,20 @@ step
     .complete 371,1 --Captain Vachon (1)
     .mob Captain Vachon
 step
+    #optional
+    #completewith next
+    >>Kill |cRXP_ENEMY_Vicious Night Web Spiders|r. Loot them for their |cRXP_LOOT_Venom|r
+    .complete 369,1 --Vicious Night Web Spider Venom (4)
+    .mob Vicious Night Web Spider
+    .dungeon ROL
+step
+    .goto 1420/0,-765.200,2518.700
+    >>Kill |cRXP_ENEMY_Riptear|r |cRXP_WARN_(level 13 elite)|r. Loot him for |T134339:0|t[|cRXP_LOOT_Riptear's Heart|r]
+    >>|cRXP_WARN_This is a prerequisite for a dungeon quest|r
+    .complete 99156,1 --|1/1 Riptear's Heart
+    .mob Riptear
+    .dungeon ROL
+step
     #label ViciousVenom
     #requires Friars2
     #loop
@@ -2500,6 +2520,27 @@ step
     >>Kill |cRXP_ENEMY_Vicious Night Web Spiders|r. Loot them for their |cRXP_LOOT_Venom|r
     .complete 369,1 --Vicious Night Web Spider Venom (4)
     .mob Vicious Night Web Spider
+step
+    .goto 1420/0,54.500,1996.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Hadric Harlson|r
+    .turnin 96897 >>Turn in The Cult of the Damned
+    .turnin 96898 >>Turn in Remnants of War
+    .accept 96899 >>Accept Bandarion Keep
+    .target Hadric Harlson
+    .dungeon !ROL
+step
+    .goto 1420/0,73.800,2022.300
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Linnea::1495|r
+    .turnin 356 >>Turn in Rear Guard Patrol
+    .target Deathguard Linnea::1495
+    .dungeon !ROL
+step
+    .goto 1420/0,74.200,2022.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Linnea::1495|r
+    >>|cRXP_WARN_This is a prerequisite for a dungeon quest|r
+    .turnin 99156 >>Turn in Rear Guard Patrol
+    .target Deathguard Linnea::1495
+    .dungeon ROL
 step << skip
     .goto 1420/0,-38.06,2569.54
     >>Loot |cRXP_PICK_Gunther's Books|r for |cRXP_LOOT_The Lich's Spellbook|r on the island in Brightwater Lake
@@ -2715,14 +2756,12 @@ step
     .goto 1420/0,2449.500,1857.600,10 >>Enter the Shadowvale Crypt
     .isOnQuest 99152,95314,99153
 step
-    #requires ShadowValeCrypt
     #completewith GlowingFragment
     >>Kill |cRXP_ENEMY_Shadowvale Lurchers|r and |cRXP_ENEMY_Shadowvale Mystics|r. Loot them for their |cRXP_LOOT_Faintly Glowing Bones|r
     .complete 99152,1 --|6/6 Faintly Glowing Bone
     .mob Shadowvale Lurcher
     .mob Shadowvale Mystic
 step
-    #requires ShadowValeCrypt
     #completewith GlowingBones
     >>Loot the |cRXP_PICK_Lumber Piles|r on the ground << Paladin
     >>Loot the |cRXP_PICK_Bottles of Whispering Elixir|r on the ground and on the walls
@@ -2736,13 +2775,11 @@ step
     .accept 95328 >>Accept Whispering Horror Residue
     .mob Whispering Horror
 step
-    #requires ShadowValeCrypt
     #label GlowingFragment
     .goto 1420/0,2592.400,1748.400
     >>Loot the |cRXP_PICK_Glowing Crystal Fragment|r on the ground
     .complete 99153,1 --|1/1 Glowing Crystal Fragment
 step
-    #requires ShadowValeCrypt
     #label GlowingBones
     .goto 1420/0,2556.100,1868.800
     >>Kill |cRXP_ENEMY_Shadowvale Lurchers|r and |cRXP_ENEMY_Shadowvale Mystics|r. Loot them for their |cRXP_LOOT_Faintly Glowing Bones|r
@@ -2750,7 +2787,6 @@ step
     .mob Shadowvale Lurcher
     .mob Shadowvale Mystic
 step
-    #requires ShadowValeCrypt
     .goto 1420/0,2647.800,1815.500
     >>Loot the |cRXP_PICK_Lumber Piles|r on the ground << Paladin
     >>Loot the |cRXP_PICK_Bottles of Whispering Elixir|r on the ground and on the walls
@@ -2783,13 +2819,14 @@ step << Paladin
     .accept 94427 >>Accept A Lesson in Divinity
     .target Danitha Morr
 step << !Paladin
-    #completewith BrillTurnin2
+    #completewith BandarionKeepSkip
     .hs >> Hearth to Brill
+    .subzoneskip 2119
     .subzoneskip 159
-    .bindlocation 1497,1
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step << !Paladin
-    #completewith BrillTurnin2
+    #completewith BandarionKeepSkip
     .subzone 159 >> Travel back to Brill
     .subzoneskip 159
     .cooldown item,6948,<0
@@ -2872,34 +2909,6 @@ step << Rogue
     .complete 1886,1 --Astor's Letter of Introduction (1)
     .unitscan Astor Hadren
     .isOnQuest 1886
-step << !Paladin
-    #label BrillTurnin2
-    .goto 1420/0,74.00,2022.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Linnea|r
-    .turnin 356 >>Turn in Rear Guard Patrol
-    .target Deathguard Linnea
-step << !Paladin
-    .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Linnea::1495|r
-    >>|cRXP_WARN_This is a pre-quest for "The Wrath of Rath'mael"|r
-    .turnin 356 >>Turn in Rear Guard Patrol
-    .target Deathguard Linnea::1495
-    .accept 99156 >>Accept Rear Guard Patrol
-    .dungeon ROL
-step << !Paladin
-    .goto 1420/0,-765.200,2518.700
-    >>Kill |cRXP_ENEMY_Riptear|r |cRXP_WARN_(level 13 elite)|r. Loot him for |T134339:0|t[|cRXP_LOOT_Riptear's Heart|r]
-    >>|cRXP_WARN_This is a pre-quest for "The Wrath of Rath'mael"|r
-    .complete 99156,1 --|1/1 Riptear's Heart
-    .mob Riptear
-    .dungeon ROL
-step << !Paladin
-    .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Linnea::1495|r
-    >>|cRXP_WARN_This is a pre-quest for "The Wrath of Rath'mael"|r
-    .turnin 99156 >>Turn in Rear Guard Patrol
-    .target Deathguard Linnea::1495
-    .dungeon ROL
 step << !Paladin
     #label EnterUC2
     #completewith Glix
@@ -3174,37 +3183,10 @@ step << Paladin
     --Paladin Ressurrect chain route
 
 step << Paladin
-    #completewith
+    #completewith PalaBrill
     .goto 1420/0,235.32,1883.89
     .zone Tirisfal Glades >> Exit Undercity
     .zoneskip Tirisfal Glades
-step << Paladin
-    .goto 1420/0,74.00,2022.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Linnea|r
-    .turnin 356 >>Turn in Rear Guard Patrol
-    .target Deathguard Linnea
-step << Paladin
-    .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Linnea::1495|r
-    >>|cRXP_WARN_This is a pre-quest for "The Wrath of Rath'mael"|r
-    .turnin 356 >>Turn in Rear Guard Patrol
-    .target Deathguard Linnea::1495
-    .accept 99156 >>Accept Rear Guard Patrol
-    .dungeon ROL
-step << Paladin
-    .goto 1420/0,-765.200,2518.700
-    >>Kill |cRXP_ENEMY_Riptear|r |cRXP_WARN_(level 13 elite)|r. Loot him for |T134339:0|t[|cRXP_LOOT_Riptear's Heart|r]
-    >>|cRXP_WARN_This is a pre-quest for "The Wrath of Rath'mael"|r
-    .complete 99156,1 --|1/1 Riptear's Heart
-    .mob Riptear
-    .dungeon ROL
-step << Paladin
-    .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Linnea::1495|r
-    >>|cRXP_WARN_This is a pre-quest for "The Wrath of Rath'mael"|r
-    .turnin 99156 >>Turn in Rear Guard Patrol
-    .target Deathguard Linnea::1495
-    .dungeon ROL
 step << Paladin
     .goto 1420/0,311.600,2251.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Shari Stilwell|r
@@ -3212,6 +3194,7 @@ step << Paladin
     .target Shari Stilwell
     .xp <12,1
 step << Paladin
+    #label PalaBrill
     .goto 1420/0,347.600,2265.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Carolai Anise|r
     .turnin 95314 >>Turn in That Shadowvale Green Elixir
@@ -3747,24 +3730,6 @@ step
 step
     #label Shackles
     #completewith Yorick3
-    .goto 1421/0,1609.1399,798.6667,50,0,0
-    .goto 1421/0,1609.1399,798.6667,50,0
-    .goto 1421/0,1592.7599,783.2667,50,0
-    .goto 1421/0,1622.5799,760.0267,50,0
-    .goto 1421/0,1660.3799,795.3067,50,0
-    .goto 1421/0,1716.2399,819.6667,50,0
-    .goto 1421/0,1782.5999,819.9467,50,0
-    .goto 1421/0,1813.6799,850.4667,50,0
-    .goto 1421/0,1842.2399,907.8667,50,0
-    .goto 1421/0,1870.7999,990.1867,50,0
-    .goto 1421/0,1851.0599,1019.0267,50,0
-    .goto 1421/0,1830.4799,1052.6267,50,0
-    .goto 1421/0,1781.3399,1015.3867,50,0
-    .goto 1421/0,1707.4199,1008.3867,50,0
-    .goto 1421/0,1722.1199,952.6667,50,0
-    .goto 1421/0,1720.8599,875.3867,50,0
-    .goto 1421/0,1685.5799,847.1067,50,0
-    .goto 1421/0,1609.1399,798.6667,50,0
     >>Kill |cRXP_ENEMY_Moonrage Gluttons|r and |cRXP_ENEMY_Moonrage Darksouls|r. Loot them for their |cRXP_LOOT_Shackles|r
     >>|cRXP_WARN_Be careful!|r |cRXP_ENEMY_Moonrage Darksouls|r |cRXP_WARN_enrage when they are below 25% health. Kill them quickly when they are low|r
     .complete 423,1 --Glutton Shackle (6)
@@ -4067,7 +4032,16 @@ step
     .goto 1458/0,391.97,1442.87
     .dungeon ROL
 step
-    .goto 1458/0,334.02,1262.17--c:Undercity,56.2,96.2
+    #completewith next
+    .goto 1458/0,374.41,1464.82,10,0
+    .goto 1458/0,429.48,1409.26,10,0
+    .goto 1458/0,438.40,1376.62,10,0
+    .goto 1458/0,429.39,1340.83,10,0
+    .goto 1458/0,402.81,1315.17,10,0
+    .goto 1458/0,365.30,1304.410,10 >>Enter the Royal Quarter
+    .dungeon RFC
+step
+    .goto 1458/0,333.200,1287.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Varimathras|r
     .accept 5725 >>Accept The Power to Destroy...
     .target Varimathras
