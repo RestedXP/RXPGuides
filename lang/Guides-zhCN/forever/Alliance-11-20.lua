@@ -182,8 +182,8 @@ step
 step
     #optional
     .goto 1436/0,1707.2116,-10583.0227
-    >>点击地上的 |cRXP_PICK_Burned-休息 Remains|r
-    .accept 79008 >> 接受 ……你所找到的纸条
+    >>点击地面上的|cRXP_PICK_烧焦的残骸|r
+    .accept 79008 >> 接受任务 ……你所找到的纸条
     .subzoneskip 219,1 -- Alexston Farmstead
 step
     .goto 1436/0,1404.200,-10290.900
@@ -1134,7 +1134,7 @@ step
 --    .goto 1439/1,817.37,6423.18,15 >> Travel to the end of the dock, then jump into the water--c:1439,32.432,43.744
 step
     #completewith SeaT1
-    .goto 1439/1,856.08,6311.39,40 >> 游向 |cRXP_PICK_Skeletal 大海 海龟|r
+    .goto 1439/1,856.08,6311.39,40 >> 游向 |cRXP_PICK_海龟骨头|r
 step
     #optional
     #completewith washed1
@@ -3569,7 +3569,7 @@ step
     .isOnQuest 97926
     .goto 1439/1,492.36,6581.08--c:1439,37.394,40.128
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_桑迪斯·织风|r 对话
-    .turnin 97926 >> 交任务 Making Do
+    .turnin 97926 >> 交任务 勉强度日
     .target 桑迪斯·织风
 step
     .goto 1439/1,472.32,6556.100
@@ -5339,7 +5339,7 @@ step
 step
     #sticky
     #completewith orcs
-    >>杀死 |cRXP_ENEMY_巨型血牙野猪|r。拾取它们的 |cRXP_LOOT_巨型血牙野猪头|r
+    >>击杀 |cRXP_ENEMY_巨型血牙野猪|r。拾取它们的 |cRXP_LOOT_巨型血牙野猪头|r
     >>杀死 |cRXP_ENEMY_狼蛛|r。拾取它们的 |cRXP_LOOT_香脆蜘蛛肉|r
     >>杀死 |cRXP_ENEMY_恐鹫|r。拾取它们的 |cRXP_LOOT_硬秃鹫肉|r
     >>|cRXP_WARN_在交赤脊山炖肉任务之前不要卖掉这些物品|r
@@ -5945,7 +5945,7 @@ step << Rogue
 step << Rogue
     #label Mortwake
     .goto 1436/0,551.93,-11127.39--c:1436,70.421,74.031
-    >>|cRXP_WARN_前往塔楼的第2层顶楼。在|r |T132320:0|t[潜行] |cRXP_WARN_状态下，并且 |cRXP_ENEMY_迪菲亚哨兵|r 不在你身旁时，跳到椅子上，再跳到灯上，最后跳到路径点位置顶部的书架上|r
+    >>|cRXP_WARN_往上走到塔的倒数第二层。在|r|T132320:0|t[潜行]|cRXP_WARN_状态下，趁|cRXP_ENEMY_迪菲亚哨兵|r不在你身边时，跳到椅子上，再跳到灯上，然后跳到位于坐标点正上方的书架上|r
     >>|cRXP_WARN_手动|r |T132320:0|t[取消潜行]|cRXP_WARN_，然后按下你的 "与目标互动" 快捷键来打开 |cRXP_PICK_暮色森林宝箱|r。拾取其中的|r |cRXP_LOOT_克拉文·摩特维克的日志|r
     >>|cRXP_WARN_注意：你的|r |T132320:0|t[潜行] |cRXP_WARN_在拾取|r |cRXP_LOOT_克拉文·摩特维克的日志|r 后会暂时失效
     >>|cRXP_WARN_如果你在第2层没有击杀 |cRXP_ENEMY_迪菲亚哨兵|r，请做好逃跑的准备。当你站在书架顶部时，他们很可能会一直对你产生仇恨 (但不会攻击你) ，因为那里是一个脱战点|r
@@ -5974,7 +5974,7 @@ step << Dwarf Rogue
     #optional
     #sticky
     #label AntiVenomEnd2
-    .cast 20594 >>|cRXP_WARN_施放 |T136225:0|t[石像形态] ，来移除 |T136230:0|t[赞吉尔之触] 的减益效果|r
+    .cast 20594 >>|cRXP_WARN_施放 |T136225:0|t[石像形态] 来移除 |T136230:0|t[赞吉尔之触] 的减益效果|r
     .aura -9991
 step << Rogue
     #optional
@@ -6131,7 +6131,7 @@ step
     .mob Black Dragon Whelp
 step
     .isOnQuest 92
-    >>杀死 |cRXP_ENEMY_巨型血牙野猪|r。拾取它们的 |cRXP_LOOT_巨型血牙野猪头|r
+    >>击杀 |cRXP_ENEMY_巨型血牙野猪|r。拾取它们的 |cRXP_LOOT_巨型血牙野猪头|r
     >>|cRXP_WARN_保留你拾取到的所有|r|T133970:0|t|cRXP_LOOT_[大块野猪肉]|r，|cRXP_WARN_因为你可以用它们将|r|T133971:0|t[烹饪]|cRXP_WARN_提升到50级，这是稍后去暮色森林所必需的|r
     .goto 1433/0,-1912.31,-9339.93,60,0
     .goto 1433/0,-2270.93,-9591.440,60,0
@@ -6875,7 +6875,7 @@ step
     .abandon 2040 >> 放弃任务 地底突袭
     .abandon 167 >> 放弃任务 我的兄弟……
     .abandon 168 >> 放弃任务 收集记忆
-    .abandon 96393 >> 放弃任务 Old 铁炉堡 Incursion
+    .abandon 96393 >> 放弃任务 旧铁炉堡入侵
 step
     .goto 1439/1,504.41,6402.39
     >>点击 |cRXP_PICK_通缉布告|r

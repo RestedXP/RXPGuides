@@ -1665,7 +1665,7 @@ step
 --    .goto 1439/1,817.37,6423.18,15 >> Travel to the end of the dock, then jump into the water--c:1439,32.432,43.744
 step
     #completewith SeaT1
-    .goto 1439/1,856.08,6311.39,40 >> 游向 |cRXP_PICK_Skeletal 大海 海龟|r
+    .goto 1439/1,856.08,6311.39,40 >> 游向 |cRXP_PICK_海龟骨头|r
 step
     #optional
     #completewith washed1
@@ -3482,8 +3482,8 @@ step << Druid
     .hs >> 炉石到哨兵岭
 step << !Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>点击地上的 |cRXP_PICK_Burned-休息 Remains|r
-    .accept 79008 >> 接受 ……你所找到的纸条
+    >>点击地面上的|cRXP_PICK_烧焦的残骸|r
+    .accept 79008 >> 接受任务 ……以及你找到的那张字条
 step
     #completewith RSB
     .goto 1436/0,1045.12,-10508.80,100 >> 前往哨兵岭
@@ -3704,7 +3704,7 @@ step << Rogue
 step << Rogue
     #label Mortwake
     .goto 1436/0,551.93,-11127.39--c:1436,70.421,74.031
-    >>|cRXP_WARN_前往塔楼的第2层顶楼。在|r |T132320:0|t[潜行] |cRXP_WARN_状态下，并且 |cRXP_ENEMY_迪菲亚哨兵|r 不在你身旁时，跳到椅子上，再跳到灯上，最后跳到路径点位置顶部的书架上|r
+    >>|cRXP_WARN_往上走到塔的倒数第二层。在|r|T132320:0|t[潜行]|cRXP_WARN_状态下，趁|cRXP_ENEMY_迪菲亚哨兵|r不在你身边时，跳到椅子上，再跳到灯上，然后跳到位于坐标点正上方的书架上|r
     >>|cRXP_WARN_手动|r |T132320:0|t[取消潜行]|cRXP_WARN_，然后按下你的 "与目标互动" 快捷键来打开 |cRXP_PICK_暮色森林宝箱|r。拾取其中的|r |cRXP_LOOT_克拉文·摩特维克的日志|r
     >>|cRXP_WARN_注意：你的|r |T132320:0|t[潜行] |cRXP_WARN_在拾取|r |cRXP_LOOT_克拉文·摩特维克的日志|r 后会暂时失效
     >>|cRXP_WARN_如果你在第2层没有击杀 |cRXP_ENEMY_迪菲亚哨兵|r，请做好逃跑的准备。当你站在书架顶部时，他们很可能会一直对你产生仇恨 (但不会攻击你) ，因为那里是一个脱战点|r
@@ -3733,7 +3733,7 @@ step << Dwarf Rogue
     #optional
     #sticky
     #label AntiVenomEnd2
-    .cast 20594 >>|cRXP_WARN_施放 |T136225:0|t[石像形态] ，来移除 |T136230:0|t[赞吉尔之触] 的减益效果|r
+    .cast 20594 >>|cRXP_WARN_施放 |T136225:0|t[石像形态] 来移除 |T136230:0|t[赞吉尔之触] 的减益效果|r
     .aura -9991
 step << Rogue
     #completewith KlavenEnd

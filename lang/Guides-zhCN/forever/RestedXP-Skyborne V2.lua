@@ -618,8 +618,8 @@ step << Horde
     .goto 2521/2991,1712.900,4141.200,40,0
     .goto 2521/2991,1744.200,3977.300,40,0
     .goto 2521/2991,1840.300,3911.600,40,0
-    >>杀死 |cRXP_ENEMY_Juvenile Vuldrens::250873|r 和 |cRXP_ENEMY_Pesky Cirrusflies::251169|r。
-    .xp 4 >>升至4级。
+    >>击杀 |cRXP_ENEMY_幼年瓦尔德伦::250873|r 和 |cRXP_ENEMY_烦人的卷云蝇::251169|r。
+    .xp 4 >>刷怪升级到 4 级。
     .mob Juvenile Vuldren::250873
     .mob Pesky Cirrusfly::251169
 step << Horde
@@ -688,20 +688,20 @@ step << Alliance
     .goto 2521/2991,1712.900,4141.200,40,0
     .goto 2521/2991,1744.200,3977.300,40,0
     .goto 2521/2991,1840.300,3911.600,40,0
-    >>杀死 |cRXP_ENEMY_Juvenile Vuldrens::250873|r 和 |cRXP_ENEMY_Pesky Cirrusflies::251169|r。
-    .xp 4 >>升至4级。
+    >>击杀 |cRXP_ENEMY_幼年瓦尔德伦::250873|r 和 |cRXP_ENEMY_烦人的卷云蝇::251169|r。
+    .xp 4 >>刷怪升级到 4 级。
     .mob Juvenile Vuldren::250873
     .mob Pesky Cirrusfly::251169
 step << Alliance
     .xp <4,1
     .goto 2521,42.07,23.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
     .accept 92471 >>接受任务 烈风之埃瑟恩 -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Alliance Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Rorian the Dayseeker::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
     .target Rorian the Dayseeker::251361
     .turnin 92474 >>交任务 优雅坠落
 step << Alliance Druid
@@ -7459,7 +7459,7 @@ step << Horde !Hunter
     .goto 1458/0,224.300,1648.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拍卖师凯恩::15682|r 对话
     >>|cRXP_BUY_从拍卖行|r |cRXP_BUY_购买三个|r |T133884:0|t[鱼人的眼球]
-    >>|cRXP_WARN_如果你愿意的话可以跳过，这只是个小捷径|r
+    >>|cRXP_WARN_如果你愿意，可以跳过这一步，这只能节省一点点时间|r
     .collect 730,3,91920,1 --Collect Murloc Eyes (x3)
     .target Auctioneer Cain::15682
 step << Horde !Hunter
