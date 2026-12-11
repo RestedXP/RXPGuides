@@ -28,6 +28,7 @@
     <Script file="Guides/forever/dungeon/Horde-12-22_Barrens.lua"/>
 
 	<Script file="Guides/forever/Forever-0.5.lua"/>
+	<Script file="Guides/forever/Forever-Attunements.lua"/>
 	
 	
 	<Script file="Guides/SurvivalGuide/A-Classic-Alliance-1-10_NightElf.lua"/>
@@ -44,5 +45,4 @@
 	<Script file="Guides/SurvivalGuide/H-Classic-Horde-13-15_Silverpine.lua"/>
 	<Script file="Guides/SurvivalGuide/H-Classic-Horde-15-23_Barrens.lua"/>
 
-	<Script file="Guides/Classic-Attunements.lua"/>
 </Ui>
