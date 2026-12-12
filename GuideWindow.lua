@@ -427,13 +427,17 @@ RXPFrame:SetScript("OnMouseUp", RXPFrame.OnMouseUp)
 RXPFrame:EnableMouse(1)
 
 local stepPos = {}
+local legacyScrollGuide
 
 local lastScrollValue
 function BottomFrame:StepScroll(n)
     if addon.v2:IsEnabled() then return end
 
+    local guide = addon.currentGuide
+    if not guide or guide ~= legacyScrollGuide then return end
+
     local value
-    local step = addon.currentGuide.steps[n]
+    local step = guide.steps[n]
     if not step or not IsFrameShown(nil,step) then
          return
     end
@@ -754,8 +758,10 @@ function addon.SetStep(n, n2, loopback)
     if type(n) ~= "number" then return end
     local guide = addon.currentGuide
     if not guide then return end
-    local group = guide.group
+    local useV2GuideWindow = addon.v2:IsEnabled()
+    if not useV2GuideWindow and guide ~= legacyScrollGuide then return end
 
+    local group = guide.group
     addon.lastStepUpdate = GetTime()
 
     -- print(n)
@@ -821,7 +827,6 @@ function addon.SetStep(n, n2, loopback)
     table.wipe(addon.activeMacros)
     addon.inventoryManager:OpenItems(nil, true)
 
-    local useV2GuideWindow = addon.v2:IsEnabled()
     if useV2GuideWindow then
         local playerState = addon.v2.state.player[addon.player.name]
         if playerState and playerState.childContainer then
@@ -898,7 +903,7 @@ function addon.SetStep(n, n2, loopback)
         step.completed = false
         addon.settings.ReplaceColors(step)
         tinsert(activeSteps, step)
-        if not addon.v2:IsEnabled() then ScrollChild.framePool[n]:SetAlpha(1) end
+        if not useV2GuideWindow then ScrollChild.framePool[n]:SetAlpha(1) end
         step.active = true
         scrollHeight = n
         if step.tipWindow then
@@ -1893,6 +1898,7 @@ function addon:LoadGuide(guide, OnLoad)
     table.wipe(addon.scheduledTasks)
     table.wipe(addon.stepUpdateList)
     addon.updateTipWindow = false
+    legacyScrollGuide = nil
     addon.currentGuide = nil
 
     addon.currentGuide = addon.ProcessGuideTable(guide)
@@ -2110,6 +2116,7 @@ function addon:LoadGuide(guide, OnLoad)
         ScrollChild.f1:Hide()
 
         ScrollChild:SetHeight(200)
+        legacyScrollGuide = guide
     end
 
     addon.SetStep(addon.GetGuideProgress())
@@ -2134,6 +2141,12 @@ end
 
 function BottomFrame.UpdateFrame(self, stepn, startFrom, skip)
     if addon.v2:IsEnabled() then return end
+
+    local guide = addon.currentGuide
+    if not guide or guide ~= legacyScrollGuide then
+        addon.updateBottomFrame = false
+        return
+    end
 
     local level = UnitLevel("player")
     local currentStep = addon.GetGuideProgress()
@@ -2337,12 +2350,8 @@ function BottomFrame.UpdateFrame(self, stepn, startFrom, skip)
         -- print(ScrollChild.framePool[#ScrollChild.framePool]:GetBottom(),totalHeight)
     end
 
-    local guide = addon.currentGuide
-
-    if guide then
-        ScrollChild:SetHeight(ScrollChild.f1:GetHeight() -
-                                  (BottomFrame.hiddenFrames or 1) * 4)
-    end
+    ScrollChild:SetHeight(ScrollChild.f1:GetHeight() -
+                              (BottomFrame.hiddenFrames or 1) * 4)
 
     local w = RXPFrame:GetWidth() - 35
     ScrollChild:SetWidth(w)
@@ -2351,7 +2360,7 @@ function BottomFrame.UpdateFrame(self, stepn, startFrom, skip)
     if bottomFrameHeight < 30 then
         BottomFrame:Hide()
         if RXPFrame:GetHeight() < 28 then RXPFrame:SetHeight(28) end
-    elseif guide and guide.hidewindow then
+    elseif guide.hidewindow then
         if RXPFrame:GetHeight() > 50 then
             addon.settings.profile.frameHeight = RXPFrame:GetHeight()
         end
