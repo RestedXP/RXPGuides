@@ -13,8 +13,11 @@ addon.v2 = addon.v2 or {}
 
 -- Locale doesn't exist yet
 local L
+local v2InterfaceEnabled = false
 
 function addon.ui.v2:Initialize()
+    -- The guide window is initialized once per UI reload.
+    v2InterfaceEnabled = not not addon.settings.profile.enableV2Interface
 
     -- Locales.lua loads after this file is included
     L = addon.locale.Get
@@ -1928,9 +1931,7 @@ function addon.ui.v2.HideFrameTopEdge(this, frame)
 end
 
 function addon.v2:IsEnabled()
-    local profile = addon.settings and addon.settings.profile
-
-    return profile and profile.enableV2Interface
+    return v2InterfaceEnabled
 end
 
 function addon.v2:GetGuideFontSize()
