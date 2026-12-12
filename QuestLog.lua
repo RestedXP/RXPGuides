@@ -69,22 +69,15 @@ function addon.questLog:EvaluateChoices(questID, numChoices, getQuestItemInfo, g
         end
 
         itemLink = getQuestItemLink("choice", i)
+        itemData = addon.GetItemData(itemLink) or {}
+        itemData.isUsable = isUsable
 
         if addon.itemUpgrades and addon.settings:IsEnabled("enableTips", "enableItemUpgrades") then
-            itemData = addon.itemUpgrades:GetItemData(itemLink)
-
-            if itemData then
-                itemData.comparisons = addon.itemUpgrades:CompareItemWeight(itemLink) or {}
-                itemData.isUsable = isUsable
-
-                options[i] = itemData
-            end
+            itemData.comparisons = addon.itemUpgrades:CompareItemWeight(itemLink) or {}
         else
-            itemData = addon.GetItemData(itemLink) or {}
             itemData.comparisons = {}
-            itemData.isUsable = isUsable
-            options[i] = itemData
         end
+        options[i] = itemData
     end
 
     local bestSellOption, bestSellValue = -1, -1
@@ -506,8 +499,8 @@ function addon.questLog.ui:DisplayRewards(questLogIndex)
         end
     end
 
-    if addon.settings.profile.enableQuestChoiceGoldRecommendation then
-        local bestSellFrame = _G["QuestLogItem" .. bestRatioOption] or
+    if addon.settings.profile.enableQuestChoiceGoldRecommendation and bestSellOption > 0 then
+        local bestSellFrame = _G["QuestLogItem" .. bestSellOption] or
                                   QuestInfo_GetRewardButton(QuestInfoFrame.rewardsFrame, bestSellOption)
 
         if bestSellFrame then
