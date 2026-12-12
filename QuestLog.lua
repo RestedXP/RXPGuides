@@ -2,24 +2,25 @@ local addonName, addon = ...
 local _G = _G
 local fmt, strlower = _G.format, _G.strlower
 
-local AbandonQuest = _G.C_QuestLog.AbandonQuest or _G.AbandonQuest
+local AbandonQuest = _G.C_QuestLog and _G.C_QuestLog.AbandonQuest or _G.AbandonQuest
 local AddTooltipPostCall = _G.TooltipDataProcessor and _G.TooltipDataProcessor.AddTooltipPostCall
-local CanAbandonQuest = _G.C_QuestLog.CanAbandonQuest
+local CanAbandonQuest = _G.C_QuestLog and _G.C_QuestLog.CanAbandonQuest
 local GetDifficultyColor = _G.GetDifficultyColor
-local GetNumQuests = _G.C_QuestLog.GetNumQuestLogEntries or _G.GetNumQuestLogEntries
+local GetNumQuests = _G.C_QuestLog and _G.C_QuestLog.GetNumQuestLogEntries or _G.GetNumQuestLogEntries
 local GetQuestDifficulty = _G.C_PlayerInfo and _G.C_PlayerInfo.GetContentDifficultyQuestForPlayer
 local GetQuestDifficultyColor = _G.GetQuestDifficultyColor
 local GetQuestID, GetNumQuestChoices, GetQuestReward = _G.GetQuestID, _G.GetNumQuestChoices, _G.GetQuestReward
 local GetQuestItemInfo, GetQuestItemLink = _G.GetQuestItemInfo, _G.GetQuestItemLink
 local GetQuestLogChoiceInfo, GetQuestLogItemLink = _G.GetQuestLogChoiceInfo, _G.GetQuestLogItemLink
-local GetQuestLogInfo = _G.C_QuestLog.GetInfo
+local GetQuestLogInfo = _G.C_QuestLog and _G.C_QuestLog.GetInfo
+local GetSelectedQuest = _G.C_QuestLog and _G.C_QuestLog.GetSelectedQuest
 local GetQuestLogSelection, GetNumQuestLogChoices = _G.GetQuestLogSelection, _G.GetNumQuestLogChoices
-local IsOnQuest = _G.C_QuestLog.IsOnQuest
+local IsOnQuest = _G.C_QuestLog and _G.C_QuestLog.IsOnQuest
 local ItemTooltipType = _G.Enum and _G.Enum.TooltipDataType and _G.Enum.TooltipDataType.Item
 local QuestLogSetSelection = _G.QuestLog_SetSelection
 local SelectQuestLogEntry = _G.SelectQuestLogEntry
-local SetAbandonQuest = _G.C_QuestLog.SetAbandonQuest or _G.SetAbandonQuest
-local SetSelectedQuest = _G.C_QuestLog.SetSelectedQuest
+local SetAbandonQuest = _G.C_QuestLog and _G.C_QuestLog.SetAbandonQuest or _G.SetAbandonQuest
+local SetSelectedQuest = _G.C_QuestLog and _G.C_QuestLog.SetSelectedQuest
 
 local GetQuestLogTitle
 if GetQuestLogInfo then
