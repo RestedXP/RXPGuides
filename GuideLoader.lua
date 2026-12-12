@@ -1440,7 +1440,7 @@ function addon.GroupOverride(guide,arg2)
                     subgrp = "TBC Survival Guide"..range
                     swap = true
                 else
-                    range = subgrp and subgrp:match("^RestedXP [AH][lo][lr][id][ea]%w*( %d+%-%d+)")
+                    range = subgrp and (subgrp:match("^RestedXP Horde( %d+%-%d+)") or subgrp:match("^RestedXP Alliance( %d+%-%d+)"))
                     if range then
                         subgrp = "TBC Speedrun Guide"..range
                         swap = true
