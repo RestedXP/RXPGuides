@@ -2443,6 +2443,7 @@ step
     .accept 2039 >> Accept Find Bingles
     .target Gnoarn
     .goto 1455/0,-1260.5616,-4835.9769
+    .maxlevel 14
 step
     .goto 1455/0,-1152.40,-4821.13
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gryth Thurden|r
@@ -2517,6 +2518,8 @@ step
     .goto 1432/0,-2586.74,-5735.47--c:1432,21.498,67.840
     .subzone 924 >> Travel through the South Gate Pass into Loch Modan
     .zoneskip Loch Modan
+step
+    .maxlevel 15,LochEnd --Skips questing in Loch if level 16 without skipping getting the flight path
 step
     .goto 1432/0,-2602.54,-5832.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r
@@ -2842,6 +2845,7 @@ step
     .turnin 418 >> Turn in Thelsamar Blood Sausages
     .target Vidra Hearthstove
 step
+    .maxlevel 15
     #label FlintTinder
     .goto 1432/0,-3019.0224,-5369.3961,8,0
     .goto 1432/0,-3020.9532,-5359.0944
@@ -2861,6 +2865,8 @@ step
     >>|cRXP_FRIENDLY_Mountaineer Kadrell|r |cRXP_WARN_patrols the road through Thelsamar|r
     .target Mountaineer Kadrell
     .turnin 416 >> Turn in Rat Catching
+step
+    .maxlevel 15,LochEnd --Skips east loch if already 16
 step
     #loop
     .goto 1432/0,-3319.800,-5217.600,20,0
@@ -3018,10 +3024,14 @@ step
     .target Thorgrum Borrelson
     .zoneskip Ironforge
 step
+    #optional
+    .abandon 2039 >>Abandon Find Bingles
+step
     .goto 1455/0,-1303.75,-4631.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Prospector Stormpike|r
     .turnin 301 >> Turn in Report to Ironforge
     .target Prospector Stormpike
+    .isOnQuest 301
 step << Hunter
     .goto 1455/0,-1266.100,-5006.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Belia Thundergranite|r

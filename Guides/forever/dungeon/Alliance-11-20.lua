@@ -103,8 +103,30 @@ step
     .turnin 96390 >> Turn in Nip 'Em in the Bud
     .target Earthseer Farsen
 step
+    .maxlevel 14,LochSkip --Skips questing in Loch if level 15 without skipping getting the flight path
+step
     #include RestedXP Forever Guide (A)\14-16 Loch Modan@LochEnter-LochEnd
-step << NightElf Druid
+step
+    #label LochSkip
+step
+    #optional
+    .goto 1432/0,-2448.71,-5562.26,20,0--c:1432,16.494,58.424
+    .goto 1432/0,-2534.22,-5641.56,20,0--c:1432,19.594,62.735
+    .goto 1432/0,-2566.08,-5670.83,20,0--c:1432,20.749,64.326
+    .goto 1432/0,-2575.92,-5683.36,20,0--c:1432,21.106,65.007
+    .goto 1432/0,-2583.70,-5708.19,20,0--c:1432,21.388,66.357
+    .goto 1432/0,-2586.74,-5735.47--c:1432,21.498,67.840
+    .subzone 924 >> Travel through the South Gate Pass into Loch Modan
+    .zoneskip Loch Modan
+    .zoneeskip Ironforge
+step
+    #optional
+    .goto 1432/0,-2929.87,-5424.84
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thorgrum Borrelson|r
+    .fp Thelsamar >> Get the Thelsamar flight path if you haven't already
+    .target Thorgrum Borrelson
+    .zoneskip Loch Modan,1
+step << Druid
     #completewith next
 	.cast 18960 >> Cast Teleport: Moonglade
 	.zoneskip Moonglade
@@ -157,10 +179,13 @@ step << Druid
     .turnin 29 >> Turn in Trial of the Lake
     .accept 272 >> Accept Trial of the Sea Lion
     .target Tajarri
-step << NightElf
+step
     .hs >>Hearthstone to Ironforge
     .zoneskip Ironforge
-step << NightElf Priest/NightElf Druid
+step
+    #optional
+    .abandon 2039 >>Abandon Find Bingles
+step << Priest/Druid
     #ah
     #label OilWandFood
     #completewith AHCheck
@@ -176,31 +201,32 @@ step << NightElf Priest/NightElf Druid
     .target Auctioneer Lympkin
     .target Auctioneer Redmuse
     .target Auctioneer Buckler
-step << NightElf Hunter
+step << Hunter
     .goto 1455/0,-1266.100,-5006.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Belia Thundergranite|r
     .trainer >> Train your class spells
     .target Regnus Thundergranite
-step << NightElf Priest
+step << Priest
     .goto 1455/0,-897.200,-4607.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_High Priest Rohan|r
     .trainer >> Train your class spells
     .target High Priest Rohan
-step << NightElf Rogue
+step << Rogue
     .goto 1455/0,-1120.72,-4650.120
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Fenthwick|r
     .trainer >> Train your class spells
     .target Fenthwick
-step << NightElf Warrior
+step << Warrior
     .goto 1455/0,-1234.65,-5035.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bilban Tosslespanner|r
     .trainer >> Train your class spells
     .target Bilban Tosslespanner
-step << NightElf
+step
     .goto 1455/0,-1303.75,-4631.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Prospector Stormpike|r
     .turnin 301 >> Turn in Report to Ironforge
     .target Prospector Stormpike
+    .isOnQuest 301
 
 
 
