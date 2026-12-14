@@ -1388,7 +1388,7 @@ step
     .target Gilbert Gray::267118
     .accept 95065 >>Accept Fishin' Time
     .turnin 95065 >>Turn in Fishin' Time
-step
+step << skip
     #optional
     #requires DockTravel
     #label DarkshoreCook1
@@ -1402,7 +1402,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook1
     #label DarkshoreCook2
@@ -1416,7 +1416,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook2
     #label DarkshoreCook3
@@ -1430,7 +1430,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook3
     #label DarkshoreCook4
@@ -1445,7 +1445,7 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook4
     #label DarkshoreCook5
@@ -1458,7 +1458,7 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook5
     #label DarkshoreCook6
