@@ -325,15 +325,6 @@ function addon.questLog.ui:Setup()
     end
 end
 
-function addon.questLog.ui:CreateRewardChoiceGlow(parent, icon)
-    icon.glow = parent:CreateTexture(nil, "OVERLAY", nil, 0)
-
-    icon.glow:SetTexture("Interface/Minimap/UI-Minimap-ZoomButton-Highlight")
-    icon.glow:SetBlendMode("ADD")
-    icon.glow:SetVertexColor(1, 0.72, 0.1, 0.9)
-    icon.glow:SetSize(32, 32)
-end
-
 function addon.questLog.ui:ShowRewardChoiceIcon(icon, rewardButton, point, offsetY, anchor)
     local overlay = icon.overlay
 
@@ -352,25 +343,16 @@ function addon.questLog.ui:ShowRewardChoiceIcon(icon, rewardButton, point, offse
     icon:ClearAllPoints()
     icon:SetPoint(point, anchor or rewardButton, point, 0, offsetY)
 
-    if icon.glow and not anchor then
-        icon.glow:SetParent(overlay)
-        icon.glow:ClearAllPoints()
-        icon.glow:SetPoint("CENTER", icon, "CENTER")
-        icon.glow:Show()
-    end
-
     icon:Show()
 end
 
 function addon.questLog.ui:HideRewardChoiceIcons()
     for _, icon in pairs(self.rewardChoiceIcons.questInfo) do
-        if icon.glow then icon.glow:Hide() end
         if icon.overlay then icon.overlay:Hide() end
         if not icon:IsForbidden() then icon:Hide() end
     end
 
     for _, icon in pairs(self.rewardChoiceIcons.questLog) do
-        if icon.glow then icon.glow:Hide() end
         if icon.overlay then icon.overlay:Hide() end
         if not icon:IsForbidden() then icon:Hide() end
     end
@@ -395,11 +377,6 @@ function addon.questLog.ui:CreateRewardChoiceIcons()
                                                     "Interface/GossipFrame/VendorGossipIcon.blp")
         self.rewardChoiceIcons.questInfo.value:SetSize(20, 20)
         self.rewardChoiceIcons.questInfo.value:SetDrawLayer("OVERLAY", 1)
-    end
-
-    if addon.v2:IsEnabled() then
-        self:CreateRewardChoiceGlow(_G.QuestInfoRewardsFrame, self.rewardChoiceIcons.questInfo.ratio)
-        self:CreateRewardChoiceGlow(_G.QuestInfoRewardsFrame, self.rewardChoiceIcons.questInfo.value)
     end
 
     _G.QuestInfoRewardsFrame:HookScript("OnHide", function()
@@ -457,11 +434,6 @@ function addon.questLog.ui:CreateLogRewardChoiceIcons()
     if not _G.QuestLogDetailScrollFrame then
         self.rewardChoiceIcons.questLog.ratio.isHooked = true
         return
-    end
-
-    if addon.v2:IsEnabled() then
-        self:CreateRewardChoiceGlow(_G.QuestLogDetailScrollFrame, self.rewardChoiceIcons.questLog.ratio)
-        self:CreateRewardChoiceGlow(_G.QuestLogDetailScrollFrame, self.rewardChoiceIcons.questLog.value)
     end
 
     if SelectQuestLogEntry then
