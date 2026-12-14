@@ -73,7 +73,7 @@ function addon.questLog:EvaluateChoices(questID, numChoices, isQuestLog)
         itemData = addon.GetItemData(itemLink) or {}
         itemData.isUsable = isUsable
 
-        if addon.itemUpgrades and addon.settings:IsEnabled("enableTips", "enableItemUpgrades") then
+        if addon.itemUpgrades and addon.settings:IsEnabled("enableItemUpgrades") then
             itemData.comparisons = addon.itemUpgrades:CompareItemWeight(itemLink) or {}
         else
             itemData.comparisons = {}
@@ -133,7 +133,7 @@ function addon.questLog:HandleRewards()
         return
     end
 
-    if not addon.settings.profile.enableTips or not addon.settings.profile.enableItemUpgrades then return end
+    if not addon.settings.profile.enableItemUpgrades then return end
 
     if not self.turnInRewards or self.turnInRewards.questID ~= questID then
         local sell, upgrade, options = self:EvaluateChoices(questID, numChoices)
@@ -141,21 +141,17 @@ function addon.questLog:HandleRewards()
         self.turnInRewards = {questID = questID, sell = sell, upgrade = upgrade, options = options}
     end
 
+    if not addon.settings.profile.enableQuestChoiceRecommendation then return end
+
     local rewards = self.turnInRewards
 
-    if not (addon.settings.profile.enableQuestChoiceRecommendation and addon.questTurnIn[questID]) then return end
+    local rewardChoice = rewards.upgrade
+    if not (rewardChoice > 0 and rewards.options[rewardChoice] and rewards.options[rewardChoice].isUsable) then
+        rewardChoice = addon.settings.profile.enableQuestChoiceGoldRecommendation and rewards.sell
+    end
 
-    -- Prefer an upgrade to the sellable reward.
-    if rewards.upgrade > 0 then
-        if rewards.options[rewards.upgrade] and rewards.options[rewards.upgrade].isUsable then
-            GetQuestReward(rewards.upgrade)
-
-            addon:SendEvent("RXP_QUEST_TURNIN", questID, numChoices, rewards.upgrade)
-        end
-    elseif rewards.sell > 0 then
-        GetQuestReward(rewards.sell)
-
-        addon:SendEvent("RXP_QUEST_TURNIN", questID, numChoices, rewards.sell)
+    if rewardChoice and rewardChoice > 0 then
+        addon:SendEvent("RXP_QUEST_TURNIN", questID, numChoices, rewardChoice)
     end
 end
 
@@ -420,20 +416,44 @@ function addon.questLog.ui:CreateLogRewardChoiceIcons()
     if _G.QuestInfo_Display then
         hooksecurefunc("QuestInfo_Display", function()
             local questInfoFrame = _G.QuestInfoFrame
+
             if questInfoFrame.questLog then
                 if not GetSelectedQuest or (_G.QuestLogDetailScrollFrame and not questInfoFrame.mapView) then return end
+
                 self:DisplayRewards(GetSelectedQuest(), questInfoFrame.rewardsFrame)
             elseif questInfoFrame.chooseItems then
                 local questID, numChoices = GetQuestID(), GetNumQuestChoices()
+
                 if not questID or questID <= 0 or numChoices <= 1 then return end
 
                 if not addon.questLog.turnInRewards or addon.questLog.turnInRewards.questID ~= questID then
                     local sell, upgrade, options = addon.questLog:EvaluateChoices(questID, numChoices)
+
                     addon.questLog.turnInRewards = {questID = questID, sell = sell, upgrade = upgrade, options = options}
                 end
 
                 local rewards = addon.questLog.turnInRewards
                 self:DisplayRewards(questID, questInfoFrame.rewardsFrame, rewards.sell, rewards.upgrade)
+
+                if not (addon.settings.profile.enableItemUpgrades and
+                        addon.settings.profile.enableQuestChoiceRecommendation) then return end
+
+                local rewardChoice = rewards.upgrade
+                if not (rewardChoice > 0 and rewards.options[rewardChoice] and rewards.options[rewardChoice].isUsable) then
+                    rewardChoice = addon.settings.profile.enableQuestChoiceGoldRecommendation and rewards.sell
+                end
+
+                local rewardsFrame = questInfoFrame.rewardsFrame
+                local rewardButton
+                if rewardsFrame and rewardsFrame.RewardButtons then
+                    rewardButton = rewardsFrame.RewardButtons[rewardChoice]
+                else
+                    local prefix = rewardsFrame and rewardsFrame:GetName() .. "QuestInfoItem" or "QuestInfoItem"
+
+                    rewardButton = rewardChoice and rewardChoice > 0 and _G[prefix .. rewardChoice]
+                end
+
+                if rewardButton and _G.QuestInfoItem_OnClick then _G.QuestInfoItem_OnClick(rewardButton) end
             end
         end)
     end
