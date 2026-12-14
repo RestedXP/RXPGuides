@@ -313,7 +313,14 @@ function addon.questLog.ui:Setup()
     self:CreateLogRewardChoiceIcons()
 
     if QuestLogSetSelection then
-        hooksecurefunc("QuestLog_SetSelection", function(index) addon.questLog.ui:UpdateButton(index) end)
+        hooksecurefunc("QuestLog_SetSelection", function(index)
+            addon.questLog.ui:UpdateButton(index)
+            if index and index > 0 then
+                addon.questLog.ui:DisplayRewards(select(8, GetQuestLogTitle(index)))
+            else
+                addon.questLog.ui:HideRewardChoiceIcons()
+            end
+        end)
     end
 
     if AddTooltipPostCall and ItemTooltipType then
@@ -436,7 +443,7 @@ function addon.questLog.ui:CreateLogRewardChoiceIcons()
         return
     end
 
-    if SelectQuestLogEntry then
+    if SelectQuestLogEntry and not QuestLogSetSelection then
         hooksecurefunc("SelectQuestLogEntry", function(questLogIndex)
             if questLogIndex and questLogIndex > 0 then
                 self:DisplayRewards(select(8, GetQuestLogTitle(questLogIndex)))
