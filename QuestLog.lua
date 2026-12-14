@@ -50,7 +50,7 @@ function addon.questLog:GetMaxQuests()
     return addon.settings.profile.questLogSize or questLogSizes[addon.game] or 25
 end
 
-function addon.questLog:EvaluateChoices(questID, numChoices, getQuestItemInfo, getQuestItemLink, getQuestLogChoiceInfo)
+function addon.questLog:EvaluateChoices(questID, numChoices, isQuestLog)
     local hardCodedReward = addon.GetStepQuestReward(questID)
 
     if hardCodedReward > 0 then return -1, hardCodedReward, {} end
@@ -62,13 +62,14 @@ function addon.questLog:EvaluateChoices(questID, numChoices, getQuestItemInfo, g
     local itemLink, isUsable, itemData
 
     for i = 1, numChoices do
-        if getQuestItemInfo then
-            isUsable = select(5, getQuestItemInfo("choice", i))
+        if isQuestLog then
+            isUsable = select(5, GetQuestLogChoiceInfo(i, questID))
+            itemLink = GetQuestLogItemLink("choice", i)
         else
-            isUsable = select(5, getQuestLogChoiceInfo(i, questID))
+            isUsable = select(5, GetQuestItemInfo("choice", i))
+            itemLink = GetQuestItemLink("choice", i)
         end
 
-        itemLink = getQuestItemLink("choice", i)
         itemData = addon.GetItemData(itemLink) or {}
         itemData.isUsable = isUsable
 
@@ -77,6 +78,7 @@ function addon.questLog:EvaluateChoices(questID, numChoices, getQuestItemInfo, g
         else
             itemData.comparisons = {}
         end
+
         options[i] = itemData
     end
 
@@ -108,9 +110,9 @@ end
 
 function addon.questLog:HandleRewards()
     local questID = GetQuestID()
-    if not questID or questID <= 0 or addon.questTurnIn[questID] == false or addon.disabledQuests[questID] then
-        return
-    end
+    if not questID or questID <= 0 then return end
+
+    if addon.questTurnIn[questID] == false or addon.disabledQuests[questID] then return end
 
     local numChoices = GetNumQuestChoices()
 
@@ -118,58 +120,42 @@ function addon.questLog:HandleRewards()
     if numChoices <= 1 then
         GetQuestReward(1)
         addon:SendEvent("RXP_QUEST_TURNIN", questID, numChoices, 1)
+
         return
     end
 
-    local hardCodedReward = addon.GetStepQuestReward(questID)
-
     -- Keep explicit .turnin rewards ahead of recommendations.
+    local hardCodedReward = addon.GetStepQuestReward(questID)
     if hardCodedReward > 0 then
         GetQuestReward(hardCodedReward)
         addon:SendEvent("RXP_QUEST_TURNIN", questID, numChoices, hardCodedReward)
+
         return
     end
 
     if not addon.settings.profile.enableTips or not addon.settings.profile.enableItemUpgrades then return end
 
-    local bestSellOption, bestRatioOption, options = self:EvaluateChoices(questID, numChoices, GetQuestItemInfo,
-                                                                          GetQuestItemLink)
+    if not self.turnInRewards or self.turnInRewards.questID ~= questID then
+        local sell, upgrade, options = self:EvaluateChoices(questID, numChoices)
 
-    if addon.gameVersion < 40000 and addon.settings.profile.enableQuestChoiceRecommendation then
-        if bestRatioOption > 0 then
-            local bestRatioFrame = QuestInfo_GetRewardButton(QuestInfoFrame.rewardsFrame, bestRatioOption)
-
-            if bestRatioFrame then
-                self.ui:ShowRewardChoiceIcon(self.ui.rewardChoiceIcons.questInfo.ratio, bestRatioFrame, "TOPRIGHT", 0, 2)
-            end
-        end
+        self.turnInRewards = {questID = questID, sell = sell, upgrade = upgrade, options = options}
     end
 
-    if addon.gameVersion < 40000 and addon.settings.profile.enableQuestChoiceGoldRecommendation then
-        local bestSellFrame = QuestInfo_GetRewardButton(QuestInfoFrame.rewardsFrame, bestSellOption)
-
-        if bestSellFrame then
-            if bestSellOption > 0 then
-                self.ui:ShowRewardChoiceIcon(self.ui.rewardChoiceIcons.questInfo.value, bestSellFrame, "BOTTOMRIGHT", 0, 0)
-            end
-
-            if addon.itemUpgrades and bestRatioOption < 1 then
-                self.ui:ShowRewardChoiceIcon(self.ui.rewardChoiceIcons.questInfo.ratio, bestSellFrame, "TOPRIGHT", 0, 2)
-            end
-        end
-    end
+    local rewards = self.turnInRewards
 
     if not (addon.settings.profile.enableQuestChoiceRecommendation and addon.questTurnIn[questID]) then return end
 
     -- Prefer an upgrade to the sellable reward.
-    if bestRatioOption > 0 then
-        if options and options[bestRatioOption].isUsable then
-            GetQuestReward(bestRatioOption)
-            addon:SendEvent("RXP_QUEST_TURNIN", questID, numChoices, bestRatioOption)
+    if rewards.upgrade > 0 then
+        if rewards.options[rewards.upgrade] and rewards.options[rewards.upgrade].isUsable then
+            GetQuestReward(rewards.upgrade)
+
+            addon:SendEvent("RXP_QUEST_TURNIN", questID, numChoices, rewards.upgrade)
         end
-    elseif bestSellOption > 0 then
-        GetQuestReward(bestSellOption)
-        addon:SendEvent("RXP_QUEST_TURNIN", questID, numChoices, bestSellOption)
+    elseif rewards.sell > 0 then
+        GetQuestReward(rewards.sell)
+
+        addon:SendEvent("RXP_QUEST_TURNIN", questID, numChoices, rewards.sell)
     end
 end
 
@@ -348,7 +334,7 @@ function addon.questLog.ui:CreateRewardChoiceGlow(parent, icon)
     icon.glow:SetSize(32, 32)
 end
 
-function addon.questLog.ui:ShowRewardChoiceIcon(icon, rewardButton, point, x, y)
+function addon.questLog.ui:ShowRewardChoiceIcon(icon, rewardButton, point, offsetY, anchor)
     local overlay = icon.overlay
 
     if not overlay then
@@ -364,9 +350,9 @@ function addon.questLog.ui:ShowRewardChoiceIcon(icon, rewardButton, point, x, y)
 
     icon:SetParent(overlay)
     icon:ClearAllPoints()
-    icon:SetPoint(point, rewardButton, x, y)
+    icon:SetPoint(point, anchor or rewardButton, point, 0, offsetY)
 
-    if icon.glow then
+    if icon.glow and not anchor then
         icon.glow:SetParent(overlay)
         icon.glow:ClearAllPoints()
         icon.glow:SetPoint("CENTER", icon, "CENTER")
@@ -416,18 +402,20 @@ function addon.questLog.ui:CreateRewardChoiceIcons()
         self:CreateRewardChoiceGlow(_G.QuestInfoRewardsFrame, self.rewardChoiceIcons.questInfo.value)
     end
 
-    _G.QuestInfoRewardsFrame:HookScript("OnHide", function() self:HideRewardChoiceIcons() end)
-
-    -- QuestAutomation handles the equivalent of OnShow.
+    _G.QuestInfoRewardsFrame:HookScript("OnHide", function()
+        self:HideRewardChoiceIcons()
+        addon.questLog.turnInRewards = nil
+    end)
 
     self.rewardChoiceIcons.questInfo.ratio.isHooked = true
 end
 
 function addon.questLog.ui:CreateLogRewardChoiceIcons()
-    if not _G.QuestLogDetailScrollFrame then return end
+    local parent = _G.QuestLogDetailScrollFrame or _G.QuestInfoRewardsFrame or _G.MapQuestInfoRewardsFrame
+    if not parent then return end
 
     if not self.rewardChoiceIcons.questLog.ratio then
-        self.rewardChoiceIcons.questLog.ratio = _G.QuestLogDetailScrollFrame:CreateTexture()
+        self.rewardChoiceIcons.questLog.ratio = parent:CreateTexture()
         self.rewardChoiceIcons.questLog.ratio:SetTexture(
             addon.v2:IsEnabled() and addon.ui.v2:GetTexture("rxp-reward-upgrade") or "Interface/AddOns/" .. addonName ..
                 "/Textures/rxp_logo-64")
@@ -438,11 +426,37 @@ function addon.questLog.ui:CreateLogRewardChoiceIcons()
     if self.rewardChoiceIcons.questLog.ratio.isHooked then return end
 
     if not self.rewardChoiceIcons.questLog.value then
-        self.rewardChoiceIcons.questLog.value = _G.QuestLogDetailScrollFrame:CreateTexture()
+        self.rewardChoiceIcons.questLog.value = parent:CreateTexture()
         self.rewardChoiceIcons.questLog.value:SetTexture(addon.v2:IsEnabled() and addon.ui.v2:GetTexture("rxp-reward-gold") or
                                                        "Interface/GossipFrame/VendorGossipIcon.blp")
         self.rewardChoiceIcons.questLog.value:SetSize(20, 20)
         self.rewardChoiceIcons.questLog.value:SetDrawLayer("OVERLAY", 1)
+    end
+
+    if _G.QuestInfo_Display then
+        hooksecurefunc("QuestInfo_Display", function()
+            local questInfoFrame = _G.QuestInfoFrame
+            if questInfoFrame.questLog then
+                if not GetSelectedQuest or (_G.QuestLogDetailScrollFrame and not questInfoFrame.mapView) then return end
+                self:DisplayRewards(GetSelectedQuest(), questInfoFrame.rewardsFrame)
+            elseif questInfoFrame.chooseItems then
+                local questID, numChoices = GetQuestID(), GetNumQuestChoices()
+                if not questID or questID <= 0 or numChoices <= 1 then return end
+
+                if not addon.questLog.turnInRewards or addon.questLog.turnInRewards.questID ~= questID then
+                    local sell, upgrade, options = addon.questLog:EvaluateChoices(questID, numChoices)
+                    addon.questLog.turnInRewards = {questID = questID, sell = sell, upgrade = upgrade, options = options}
+                end
+
+                local rewards = addon.questLog.turnInRewards
+                self:DisplayRewards(questID, questInfoFrame.rewardsFrame, rewards.sell, rewards.upgrade)
+            end
+        end)
+    end
+
+    if not _G.QuestLogDetailScrollFrame then
+        self.rewardChoiceIcons.questLog.ratio.isHooked = true
+        return
     end
 
     if addon.v2:IsEnabled() then
@@ -452,64 +466,63 @@ function addon.questLog.ui:CreateLogRewardChoiceIcons()
 
     if SelectQuestLogEntry then
         hooksecurefunc("SelectQuestLogEntry", function(questLogIndex)
-            self:HideRewardChoiceIcons()
-
-            self:DisplayRewards(questLogIndex)
+            if questLogIndex and questLogIndex > 0 then
+                self:DisplayRewards(select(8, GetQuestLogTitle(questLogIndex)))
+            else
+                self:HideRewardChoiceIcons()
+            end
         end)
     end
 
     _G.QuestLogDetailScrollFrame:HookScript("OnHide", function() self:HideRewardChoiceIcons() end)
 
-    if addon.gameVersion > 20000 then
-        _G.QuestLogDetailScrollFrame:HookScript("OnShow", function() self:DisplayRewards() end)
+    if GetSelectedQuest or GetQuestLogSelection then
+        _G.QuestLogDetailScrollFrame:HookScript("OnShow", function()
+            if GetSelectedQuest then return self:DisplayRewards(GetSelectedQuest()) end
+
+            local index = GetQuestLogSelection()
+            if index and index > 0 then self:DisplayRewards(select(8, GetQuestLogTitle(index))) end
+        end)
     end
 
     self.rewardChoiceIcons.questLog.ratio.isHooked = true
 end
 
-function addon.questLog.ui:DisplayRewards(questLogIndex)
-    if not questLogIndex or type(questLogIndex) == "table" then questLogIndex = GetQuestLogSelection() end
-    if type(questLogIndex) ~= "number" or questLogIndex < 1 then return end
+function addon.questLog.ui:DisplayRewards(questID, rewardsFrame, bestSellOption, bestRatioOption)
+    self:HideRewardChoiceIcons()
+    if not questID or questID <= 0 then return end
 
-    local questID
-    local numChoices
+    local icons = bestSellOption and self.rewardChoiceIcons.questInfo or self.rewardChoiceIcons.questLog
+    if not icons.ratio then return end
 
-    if GetQuestLogInfo then
-        local questInfo = GetQuestLogInfo(questLogIndex)
-        if not questInfo or not questInfo.questID then return end
-        questID = questInfo.questID
-        numChoices = GetNumQuestLogChoices(questID)
+    if not bestSellOption then
+        local numChoices = GetQuestLogInfo and GetNumQuestLogChoices(questID) or GetNumQuestLogChoices()
+        if numChoices <= 1 then return end
+
+        bestSellOption, bestRatioOption = addon.questLog:EvaluateChoices(questID, numChoices, true)
+    end
+
+    local isMap = rewardsFrame and rewardsFrame == _G.MapQuestInfoRewardsFrame
+    local upgradeButton, sellButton
+    if rewardsFrame and rewardsFrame.RewardButtons then
+        upgradeButton = rewardsFrame.RewardButtons[bestRatioOption]
+        sellButton = rewardsFrame.RewardButtons[bestSellOption]
     else
-        questID = select(8, GetQuestLogTitle(questLogIndex))
-        numChoices = GetNumQuestLogChoices()
+        local prefix = rewardsFrame and rewardsFrame:GetName() .. "QuestInfoItem" or "QuestLogItem"
+        upgradeButton = _G[prefix .. bestRatioOption]
+        sellButton = _G[prefix .. bestSellOption]
     end
 
-    if numChoices <= 1 then return end
+    if addon.settings.profile.enableQuestChoiceGoldRecommendation and sellButton and sellButton:IsShown() then
+        self:ShowRewardChoiceIcon(icons.value, sellButton, "BOTTOMRIGHT", 0, isMap and sellButton.Icon)
 
-    local bestSellOption, bestRatioOption = addon.questLog:EvaluateChoices(questID, numChoices, nil,
-                                                                           GetQuestLogItemLink, GetQuestLogChoiceInfo)
-
-    if addon.settings.profile.enableQuestChoiceRecommendation then
-        -- Classic is QuestLogItem, Wrath+ is QuestInfoRewardsFrameQuestInfoItem
-        local bestRatioFrame = _G["QuestLogItem" .. bestRatioOption] or
-                                   QuestInfo_GetRewardButton(QuestInfoFrame.rewardsFrame, bestRatioOption)
-
-        if bestRatioFrame then
-            self:ShowRewardChoiceIcon(self.rewardChoiceIcons.questLog.ratio, bestRatioFrame, "TOPRIGHT", 0, 2)
-        end
+        if addon.itemUpgrades and bestRatioOption < 1 then upgradeButton = sellButton end
     end
 
-    if addon.settings.profile.enableQuestChoiceGoldRecommendation and bestSellOption > 0 then
-        local bestSellFrame = _G["QuestLogItem" .. bestSellOption] or
-                                  QuestInfo_GetRewardButton(QuestInfoFrame.rewardsFrame, bestSellOption)
-
-        if bestSellFrame then
-            self:ShowRewardChoiceIcon(self.rewardChoiceIcons.questLog.value, bestSellFrame, "BOTTOMRIGHT", 0, 0)
-
-            if addon.itemUpgrades and bestRatioOption < 1 then
-                self:ShowRewardChoiceIcon(self.rewardChoiceIcons.questLog.ratio, bestSellFrame, "TOPRIGHT", 0, 2)
-            end
-        end
+    if upgradeButton and upgradeButton:IsShown() and
+        (addon.settings.profile.enableQuestChoiceRecommendation or bestRatioOption < 1) then
+        self:ShowRewardChoiceIcon(icons.ratio, upgradeButton, isMap and "TOPLEFT" or "TOPRIGHT",
+                                  isMap and 0 or 2, isMap and upgradeButton.Icon)
     end
 end
 
