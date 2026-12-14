@@ -13,6 +13,7 @@ local IsAddOnLoaded = C_AddOns and C_AddOns.IsAddOnLoaded or _G.IsAddOnLoaded
 local GetNumAddOns =  C_AddOns and C_AddOns.GetNumAddOns or _G.GetNumAddOns
 local GetAddOnInfo = C_AddOns and C_AddOns.GetAddOnInfo or _G.GetAddOnInfo
 
+
 local fmt, tostr, next, GetTime = string.format, tostring, next, GetTime
 
 local INV_HEIRLOOM = _G.Enum.ItemQuality.Heirloom
@@ -169,7 +170,6 @@ local settingsDBDefaults = {
         xprate = 1,
         guideFontSize = 9,
         activeItemsScale = 1,
-        questLogSize = addon.game == "CLASSIC" and 20 or addon.game == "FOREVER" and 40 or 25,
 
         showEnabled = true,
 
@@ -887,14 +887,6 @@ function addon.settings:CreateAceOptionsPanel()
                         width = optionsWidth,
                         order = 4.1
                     },
-                    enableQuestRewardAutomation = { -- Hard-coded .turnin reward choices
-                        name = L("Quest auto rewards"), -- TODO locale
-                        desc =
-                            L"Allows guides to choose quest rewards automatically",
-                        type = "toggle",
-                        width = optionsWidth,
-                        order = 4.2
-                    },
                     enableTrainerAutomation = {
                         name = L("Trainer automation"),
                         desc =
@@ -926,6 +918,21 @@ function addon.settings:CreateAceOptionsPanel()
                         type = "toggle",
                         width = optionsWidth,
                         order = 4.7
+                    },
+                    enableQuestChoiceRecommendation = {
+                        name = L("Quest Reward Recommendation"),
+                        desc = L("Automatically chooses the best calculated quest reward"),
+                        type = "toggle",
+                        width = optionsWidth * 1.5,
+                        order = 4.8
+                    },
+                    enableQuestChoiceGoldRecommendation = {
+                        name = L("Quest Sellable Recommendation"),
+                        desc = L("Displays the best sellable quest reward"),
+                        type = "toggle",
+                        width = optionsWidth * 1.5,
+                        order = 4.9,
+                        hidden = addon.gameVersion > 40000
                     },
                     v2UIHeader = {
                         name = L("Interface Version 2"),
@@ -2379,14 +2386,6 @@ function addon.settings:CreateAceOptionsPanel()
                         end,
                         hidden = true -- TODO Zarant
                     },
-                    enableQuestChoiceGoldRecommendation = {
-                        name = L("Quest Sellable Recommendation"), -- TODO locale
-                        desc = L("Displays the best sellable quest reward"),
-                        type = "toggle",
-                        width = optionsWidth,
-                        order = 1.3,
-                        hidden = addon.gameVersion > 40000
-                    },
                     drowningHeader = {
                         name = _G.STRING_ENVIRONMENTAL_DAMAGE_DROWNING,
                         type = "header",
@@ -2662,44 +2661,12 @@ function addon.settings:CreateAceOptionsPanel()
                                        addon.player.level == addon.player.maxlevel
                         end
                     },
-                    enableQuestChoiceRecommendation = {
-                        name = L("Quest Reward Recommendation"), -- TODO locale
-                        desc = L("Displays the best calculated item upgrade"),
-                        type = "toggle",
-                        width = optionsWidth * 1.5,
-                        order = 5.4,
-                        hidden = function()
-                            return not addon.itemUpgrades
-                        end,
-                        disabled = function()
-                            return not (self.profile.enableTips and
-                                       self.profile.enableItemUpgrades) or
-                                       addon.player.level == addon.player.maxlevel
-                        end
-                    },
-                    enableQuestChoiceAutomation = {
-                        name = L("Quest Reward Automation"), -- TODO locale
-                        desc =
-                            L"Automatically chooses the best calculated quest reward",
-                        type = "toggle",
-                        width = optionsWidth * 1.5,
-                        order = 5.5,
-                        hidden = function()
-                            return not addon.itemUpgrades
-                        end,
-                        disabled = function()
-                            return not (self.profile.enableTips and
-                                       self.profile.enableItemUpgrades and
-                                       self.profile.enableQuestChoiceRecommendation) or
-                                       addon.player.level == addon.player.maxlevel
-                        end
-                    },
                     disableUpgradeTooltip = {
                         name = L("Disable Tooltips"), -- TODO locale
                         --desc = L("Displays upgrade information on items"),
                         type = "toggle",
                         width = optionsWidth * 1.5,
-                        order = 5.6,
+                        order = 5.5,
                         hidden = function()
                             return not addon.itemUpgrades
                         end,
@@ -2715,7 +2682,7 @@ function addon.settings:CreateAceOptionsPanel()
                         desc = L("Include untrained weapon recommendations"),
                         type = "toggle",
                         width = optionsWidth * 1.5,
-                        order = 5.7,
+                        order = 5.6,
                         hidden = function()
                             return not addon.itemUpgrades
                         end,
@@ -2731,7 +2698,7 @@ function addon.settings:CreateAceOptionsPanel()
                         desc = L("Auction Item Search"),
                         type = "toggle",
                         width = optionsWidth,
-                        order = 5.8,
+                        order = 5.7,
                         hidden = function()
                             return not addon.itemUpgrades or addon.game == "CATA"
                         end,
@@ -3478,6 +3445,7 @@ function addon.settings:CreateAceOptionsPanel()
                         min = 20,
                         max = 40,
                         step = 1,
+                        get = function() return addon.questLog:GetMaxQuests() end,
                         set = function(info, value)
                             SetProfileOption(info, value)
                         end
@@ -3901,7 +3869,6 @@ function addon.GetXPBonuses(ignoreBuffs,playerLevel)
         return
     end
     local calculatedRate = not ignoreBuffs and CheckBuff(377749) and 1.5 or 1.0 -- Joyous Journeys
-
 
     --Fast track guild perk
     if addon.IsPlayerSpell(78632) then

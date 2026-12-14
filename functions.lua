@@ -529,7 +529,7 @@ function addon.ClearQuestCache()
 
     if not guideQuests then
         guideQuests = {}
-        addon.ScanGuideQuests(guide, function(tag, id)
+        addon.questLog:ScanGuide(guide, function(tag, id)
             if tag == "complete" then
                 guideQuests[id] = bit.bor(guideQuests[id] or 0, 0x1)
             elseif tag == "accept" then
