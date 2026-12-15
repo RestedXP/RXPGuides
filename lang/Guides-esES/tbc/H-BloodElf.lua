@@ -647,7 +647,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto Eversong Woods,47.26,46.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jarondis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jaronis|r
     .accept 8472 >> Acepta la misión Avería grave
     .target Magister Jaronis
 step
@@ -823,7 +823,7 @@ step
     .complete 8472,1 --Collect Arcane Core (x6)
     .mob +Arcane Patroller
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jarondis|r, |cRXP_FRIENDLY_Kan'ren|r y |cRXP_FRIENDLY_Aeldon|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r y |cRXP_FRIENDLY_Aeldon|r
     .turnin 8472 >> Entrega la misión Avería grave
     .accept 8895 >> Acepta la misión Entrega para el Sagrario del Norte
     .target +Magister Jaronis

@@ -1312,11 +1312,11 @@ step
     .goto 378,38.44,86.07
     >>Haz clic en los |cRXP_PICK_Escombros Sueltos|r y ayuda a los |cRXP_FRIENDLY_Alianza Sacerdotes|r y a los |cRXP_FRIENDLY_Horda Druidas|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con los |cRXP_FRIENDLY_Alianza Sacerdotes|r y los |cRXP_FRIENDLY_Horda Druidas|r
-    *|cRXP_WARN_Mata a los |cRXP_ENEMY_Dampscale Fleshrippers|r si los están atacando|r
+    *|cRXP_WARN_Mata a los |cRXP_ENEMY_Deepscale Fleshrippers|r si los están atacando|r
     .complete 29799,1 --1/1 Protect the healers
 	.target Alliance Priest
 	.target Horde Druid
-	.mob Dampscale Fleshripper
+	.mob Deepscale Fleshripper
 step
     .goto 378,39.30,86.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ji Zarpa Ígnea|r

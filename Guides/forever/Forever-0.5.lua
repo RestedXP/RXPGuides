@@ -29,7 +29,7 @@ step
     >>Obtain the |T132601:0|t[|cRXP_LOOT_Bindings of Elements|r]. This is a Bind-on-Equip drop in |cFFfa9602Stratholme|r << Shaman
     >>Obtain the |T132612:0|t[|cRXP_LOOT_Dreadmist Bracers|r]. This is a Bind-on-Equip drop in |cFFfa9602Blackrock Spire|r << Warlock
     >>Obtain the |T132617:0|t[|cRXP_LOOT_Bracers of Valor|r]. This is a Bind-on-Equip drop in |cFFfa9602Blackrock Spire|r << Warrior
-    >>|cRXP_WARN_Alternatively buy them from the Auction House << !sod
+    >>|cRXP_WARN_Alternatively buy them from the Auction House|r << !sod
     >>|cRXP_WARN_Alternatively buy them from the Auction House or from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
     .collect 16714,1,84147,1 << Alliance Druid --Wildheart Bracers (x1)
     .collect 16681,1,84148,1 << Alliance Hunter --Beaststalker's Bindings (x1)
@@ -281,7 +281,7 @@ step
     >>Obtain the |T132505:0|t[|cRXP_LOOT_Cord of Elements|r]. This is a Bind-on-Equip drop in |cFFfa9602Blackrock Spire|r << Shaman
     >>Obtain the |T132501:0|t[|cRXP_LOOT_Dreadmist Belt|r]. This is a Bind-on-Equip drop in |cFFfa9602Stratholme|r << Warlock
     >>Obtain the |T132523:0|t[|cRXP_LOOT_Belt of Valor|r]. This is a Bind-on-Equip drop in |cFFfa9602Blackrock Spire|r and |cFFfa9602Stratholme|r << Warrior
-    >>|cRXP_WARN_Alternatively buy them from the Auction House << !sod
+    >>|cRXP_WARN_Alternatively buy them from the Auction House|r << !sod
     >>|cRXP_WARN_Alternatively buy them from the Auction House or from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
     .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16680,1,84164,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -320,7 +320,7 @@ step
     >>Obtain the |T132945:0|t[|cRXP_LOOT_Gauntlets of Elements|r]. This is a Bind-on-Equip drop in |cFFfa9602Upper Blackrock Spire|r << Shaman
     >>Obtain the |T132966:0|t[|cRXP_LOOT_Dreadmist Wraps|r]. This is a Bind-on-Equip drop in |cFFfa9602Scholomance|r << Warlock
     >>Obtain the |T132960:0|t[|cRXP_LOOT_Gauntlets of Valor|r]. This is a Bind-on-Equip drop in |cFFfa9602Stratholme|r << Warrior
-    >>|cRXP_WARN_Alternatively buy them from the Auction House << !sod
+    >>|cRXP_WARN_Alternatively buy them from the Auction House|r << !sod
     >>|cRXP_WARN_Alternatively buy them from the Auction House or from |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay in exchange for|r |T133799:0|t[|cRXP_FRIENDLY_Tarnished Undermine Real|r] << sod
     .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16676,1,84164,1 << Alliance Hunter --Beaststalker's Gloves (x1)
@@ -600,7 +600,7 @@ step << Alliance
     >>You will need |T132499:0|t[|cRXP_LOOT_Devout Belt|r] and |T132948:0|t[|cRXP_LOOT_Devout Gloves|r] to turn in this quest << Priest
     >>You will need |T132492:0|t[|cRXP_LOOT_Shadowcraft Belt|r] and |T132958:0|t[|cRXP_LOOT_Shadowcraft Gloves|r] to turn in this quest << Rogue
     >>You will need |T132501:0|t[|cRXP_LOOT_Dreadmist Belt|r] and |T132966:0|t[|cRXP_LOOT_Dreadmist Wraps|r] to turn in this quest << Warlock
-    >>You will need |T132523:0|t[|cRXP_LOOT_Belt of Valor|r] and |T132960:0|t[|cRXP_LOOT_Gauntlets of Valor|r]r to turn in this quest << Warrior
+    >>You will need |T132523:0|t[|cRXP_LOOT_Belt of Valor|r] and |T132960:0|t[|cRXP_LOOT_Gauntlets of Valor|r] to turn in this quest << Warrior
     >>You will need |T132505:0|t[|cRXP_LOOT_Cord of Elements|r] and |T132945:0|t[|cRXP_LOOT_Gauntlets of Elements|r] to turn in this quest << Shaman
     .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
@@ -658,7 +658,7 @@ step << Horde
     >>You will need |T132492:0|t[|cRXP_LOOT_Shadowcraft Belt|r] and |T132958:0|t[|cRXP_LOOT_Shadowcraft Gloves|r] to turn in this quest << Rogue
     >>You will need |T132505:0|t[|cRXP_LOOT_Cord of Elements|r] and |T132945:0|t[|cRXP_LOOT_Gauntlets of Elements|r] to turn in this quest << Shaman
     >>You will need |T132501:0|t[|cRXP_LOOT_Dreadmist Belt|r] and |T132966:0|t[|cRXP_LOOT_Dreadmist Wraps|r] to turn in this quest << Warlock
-    >>You will need |T132523:0|t[|cRXP_LOOT_Belt of Valor|r] and |T132960:0|t[|cRXP_LOOT_Gauntlets of Valor|r]r to turn in this quest << Warrior
+    >>You will need |T132523:0|t[|cRXP_LOOT_Belt of Valor|r] and |T132960:0|t[|cRXP_LOOT_Gauntlets of Valor|r] to turn in this quest << Warrior
     >>You will need |T132500:0|t[|cRXP_LOOT_Lightforge Belt|r] and |T132953:0|t[|cRXP_LOOT_Lightforge Gauntlets|r] to turn in this quest << Paladin
     .collect 16716,1,84171,1 << Horde Druid --Wildheart Belt (x1)
     .collect 16717,1,84171,1 << Horde Druid --Wildheart Gloves (x1)
@@ -739,7 +739,7 @@ step
     >>Obtain the |T132536:0|t[|cRXP_LOOT_Magister's Boots|r]. This gets dropped by |cRXP_ENEMY_Hearthsinger Forresten|r (rare) in |cFFfa9602Stratholme|r << Mage
     >>|cRXP_WARN_Note that before the AQ patch, this item is supposed to drop from|r |cRXP_ENEMY_Postmaster Malown|r<<Mage
     >>Obtain the |T132584:0|t[|cRXP_LOOT_Lightforge Boots|r]. This gets dropped by |cRXP_ENEMY_Grand Crusader Dathrohan|r and |cRXP_ENEMY_Balnazzar|r in |cFFfa9602Stratholme|r << Paladin
-    >>Obtain the |T132539:0|t[|cRXP_LOOT_Devout Sandals|r]. This gets dropped by |cRXP_ENEMY_Maleki the Pallid|r in |cFFfa9602Stratholme| << Priest
+    >>Obtain the |T132539:0|t[|cRXP_LOOT_Devout Sandals|r]. This gets dropped by |cRXP_ENEMY_Maleki the Pallid|r in |cFFfa9602Stratholme|r << Priest
     >>Obtain the |T132542:0|t[|cRXP_LOOT_Shadowcraft Boots|r]. This gets dropped by |cRXP_ENEMY_Rattlegore|r in |cFFfa9602Scholomance|r << Rogue
     >>Obtain the |T132592:0|t[|cRXP_LOOT_Boots of Elements|r]. This gets dropped by |cRXP_ENEMY_Highlord Omokk|r in |cFFfa9602Lower Blackrock Spire|r << Shaman
     >>Obtain the |T132539:0|t[|cRXP_LOOT_Dreadmist Sandals|r]. This gets dropped by |cRXP_ENEMY_Baroness Anastari|r in |cFFfa9602Stratholme|r << Warlock

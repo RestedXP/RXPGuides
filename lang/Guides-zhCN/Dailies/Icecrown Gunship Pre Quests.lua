@@ -809,8 +809,8 @@ step
 step
     .goto IcecrownGlacier,60.8,62.2
 	>>在莫德雷萨中杀死蝎虫污染者科普罗斯。这个任务非常困难，如果需要的话，组队完成。
-    .complete 13298,1 << Alliance --Coprous the Defiler Slain (1)
-    .complete 13278,1 << Horde --Coprous the Defiler Slain (1)
+    .complete 13298,1 << Alliance --Coprous the Defiled Slain (1)
+    .complete 13278,1 << Horde --Coprous the Defiled Slain (1)
 step
 	#sticky
 	#label darksub

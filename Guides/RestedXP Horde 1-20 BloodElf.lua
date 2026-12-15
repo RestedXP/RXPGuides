@@ -646,7 +646,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto Eversong Woods,47.26,46.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jarondis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r
     .accept 8472 >> Accept Major Malfunction
     .target Magister Jaronis
 step
@@ -848,7 +848,7 @@ step
     .complete 8472,1 --Collect Arcane Core (x6)
     .mob Arcane Patroller
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jarondis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r
     .turnin 8472 >> Turn in Major Malfunction
     .accept 8895 >> Accept Delivery to the North Sanctum
     .goto Eversong Woods,47.26,46.31

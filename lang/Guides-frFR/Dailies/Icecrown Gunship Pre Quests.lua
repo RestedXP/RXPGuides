@@ -809,8 +809,8 @@ step
 step
     .goto IcecrownGlacier,60.8,62.2
 	>>Tuez Coprous le Profané à l'intérieur de Mord'rethar. Cette quête est TRÈS difficile, groupez-vous si nécessaire.
-    .complete 13298,1 << Alliance --Coprous the Defiler Slain (1)
-    .complete 13278,1 << Horde --Coprous the Defiler Slain (1)
+    .complete 13298,1 << Alliance --Coprous the Defiled Slain (1)
+    .complete 13278,1 << Horde --Coprous the Defiled Slain (1)
 step
 	#sticky
 	#label darksub
@@ -1130,14 +1130,14 @@ step << Horde
 	.turnin 13312 >>Rendre la quête Le rempart Mur-de-fer
 	.turnin 13307 >>Rendre la quête Bannières tachées de sang
 step << Horde
-	>>Parlez à Krom Blackscar à côté de vous
+	>>Parlez à Korm Blackscar à côté de vous
 	.accept 13313 >>Acceptez la quête Aveugler les yeux dans le ciel
 step << Horde
 	.goto IcecrownGlacier,48.85,40.44
 	.use 44212 >>Utilisez le SGM-3 dans vos sacs sur les Chasseurs de reconnaissance du Casse-ciel dans les airs.
 	.complete 13313,1 --Skybreaker Recon Fighters shot down (6)
 step << Horde
-	>> Envolez-vous vers Le Marteau d'Orgrim, le grand navire de la Horde qui vole haut dans les airs. Entrez dans la grande salle à l'avant. Parlez à Krom Blackscar
+	>> Envolez-vous vers Le Marteau d'Orgrim, le grand navire de la Horde qui vole haut dans les airs. Entrez dans la grande salle à l'avant. Parlez à Korm Blackscar
 	.turnin 13313 >>Rendre la quête Aveugler les yeux dans le ciel
 step
 	+Si vous avez sauté ou n'avez pas terminé l'une des quêtes de ce guide, veuillez recommencer le guide et les terminer. Pour ce faire, cliquez sur l'engrenage et retournez au guide La Couronne de glace Gunship Déverrouiller Quêtes journalières Quêtes.

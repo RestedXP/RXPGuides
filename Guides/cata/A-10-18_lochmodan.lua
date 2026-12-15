@@ -782,7 +782,7 @@ step
     .mob Mudbelly Boar
 step
     .isOnQuest 27016,27028,13660,27025,27030,27031
-    .hs >> Hearth to Farstrider's Lodge
+    .hs >> Hearth to Farstrider Lodge
     .cooldown item,6948,>2,1
 step
 #requires doc5
@@ -864,7 +864,7 @@ step
     .mob Bobcat
 step
     .isOnQuest 27026,27036
-    .hs >> Hearth to Farstrider's Lodge
+    .hs >> Hearth to Farstrider Lodge
     .cooldown item,6948,>2,1
 step
     .goto 48,82.789,63.459

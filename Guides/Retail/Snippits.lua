@@ -1745,7 +1745,7 @@ step
     .scenario 1973,1 --1/1 Enter Icecrown Citadel
 step
     #completewith next
-    +|cRXP_WARN_To open the door, kill the |cRXP_ENEMY_Stoneskin Gatekeeper|r on top of at least one button (or use |T237532:0|t|r[Death Grip] |cRXP_WARN_to grip them onto one) and stand on top of the second one.
+    +|cRXP_WARN_To open the door, kill the |cRXP_ENEMY_Stoneskin Gatekeeper|r on top of at least one button (or use |T237532:0|t|r[Death Grip] |cRXP_WARN_to grip them onto one) and stand on top of the second one.|r
 step
     #arrowtext Click\n|cRXP_PICK_Fragments of Frostmourne|r
     #label Fragments of Frostmourne
@@ -11513,7 +11513,7 @@ step
     .isQuestAvailable 40840 --A Worthy Blade
     .goto 626,41.45,77.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
-    .accept 40840 >>Accept Worthy Blade
+    .accept 40840 >>Accept A Worthy Blade
     .target Lord Jorach Ravenholdt
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
@@ -12107,7 +12107,7 @@ step
     .isQuestAvailable 40840 --A Worthy Blade
     .goto 626,41.45,77.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
-    .accept 40840 >>Accept Worthy Blade
+    .accept 40840 >>Accept A Worthy Blade
     .target Lord Jorach Ravenholdt
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
@@ -12450,7 +12450,7 @@ step
     .isQuestAvailable 40840 --A Worthy Blade
     .goto 626,41.45,77.99
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
-    .accept 40840 >>Accept Worthy Blade
+    .accept 40840 >>Accept A Worthy Blade
     .target Lord Jorach Ravenholdt
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
@@ -13042,7 +13042,7 @@ step
     .isQuestAvailable 43334 --The Coming Storm
     .goto 726,36.16,80.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aggramar|r.
-    .accept 43945 >>Accept Expanding Your Horizon
+    .accept 43945 >>Accept Expanding Your Horizons
     .target Aggramar
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Aggramar|r
@@ -13061,7 +13061,7 @@ step
     .isOnQuest 43945 --Expanding Your Horizon
     .goto 726,36.16,80.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aggramar|r.
-    .turnin 43945 >>Turn in Expanding Your Horizon
+    .turnin 43945 >>Accept Expanding Your Horizons
     .target Aggramar
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Thrall|r
@@ -13413,7 +13413,7 @@ step
     .isQuestAvailable 42931 --Where the Hammer Falls
     .goto 726,36.16,80.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aggramar|r.
-    .accept 43945 >>Accept Expanding Your Horizon
+    .accept 43945 >>Accept Expanding Your Horizons
     .target Aggramar
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Aggramar|r
@@ -13432,7 +13432,7 @@ step
     .isOnQuest 43945 --Expanding Your Horizon
     .goto 726,36.16,80.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aggramar|r.
-    .turnin 43945 >>Turn in Expanding Your Horizon
+    .turnin 43945 >>Accept Expanding Your Horizons
     .target Aggramar
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Thrall|r
@@ -13740,7 +13740,7 @@ step
     .isQuestAvailable 43644 --To the Deeps
     .goto 726,36.16,80.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aggramar|r.
-    .accept 43945 >>Accept Expanding Your Horizon
+    .accept 43945 >>Accept Expanding Your Horizons
     .target Aggramar
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Aggramar|r
@@ -13759,7 +13759,7 @@ step
     .isOnQuest 43945 --Expanding Your Horizon
     .goto 726,36.16,80.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Aggramar|r.
-    .turnin 43945 >>Turn in Expanding Your Horizon
+    .turnin 43945 >>Accept Expanding Your Horizons
     .target Aggramar
 step
     #arrowtext Talk to\n|cRXP_FRIENDLY_Thrall|r

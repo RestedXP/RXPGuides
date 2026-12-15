@@ -1965,7 +1965,7 @@ step
     #xprate <1.2
     #completewith AmbRobes
     >>Despoja la |cRXP_LOOT_Briaroot Cerveza|r en el suelo
-    >>|cRXP_ENEMY_Blackmaw Timbermaw|r |cRXP_WARN_también puede soltar|r |cRXP_LOOT_Briaroot Cerveza|r
+    >>|cRXP_ENEMY_Blackmaw|r |cRXP_WARN_también puede soltar|r |cRXP_LOOT_Briaroot Cerveza|r
     .complete 14432,1 --Briaroot Brew (10)
     .mob Blackmaw Pathfinder
     .mob Blackmaw Warrior
@@ -1998,7 +1998,7 @@ step
     .waypoint 76,31.073,34.994,30,0
     .waypoint 76,31.171,33.729,30,0
     >>Despoja la |cRXP_LOOT_Briaroot Cerveza|r en el suelo
-    >>|cRXP_ENEMY_Blackmaw Timbermaw|r |cRXP_WARN_también puede soltar|r |cRXP_LOOT_Briaroot Cerveza|r
+    >>|cRXP_ENEMY_Blackmaw|r |cRXP_WARN_también puede soltar|r |cRXP_LOOT_Briaroot Cerveza|r
     .complete 14432,1 --Briaroot Brew (10)
     .mob Blackmaw Pathfinder
     .mob Blackmaw Warrior
@@ -2141,7 +2141,7 @@ step
     .mob Sable Drakonid
 step
     #completewith LaborerRescue
-    .use 49596 >>Usa tu |T133146:0|t[Cryomatic 16] en los |cRXP_ENEMY_Sable Dragons|r
+    .use 49596 >>Usa tu |T133146:0|t[Cryomatic 16] en los |cRXP_ENEMY_Sable Drakes|r
     >>|cRXP_WARN_Esto los matará casi instantáneamente|r
     .complete 14261,1 --Sable Drake (8)
     .mob Sable Drake
@@ -2181,7 +2181,7 @@ step
     .waypoint 76,67.157,14.734,40,0
     .waypoint 76,65.900,16.034,40,0
     .waypoint 76,69.595,19.144,40,0
-    .use 49596 >>Usa tu |T133146:0|t[Cryomatic 16] en los |cRXP_ENEMY_Sable Dragons|r
+    .use 49596 >>Usa tu |T133146:0|t[Cryomatic 16] en los |cRXP_ENEMY_Sable Drakes|r
     >>|cRXP_WARN_Esto los matará casi instantáneamente|r
     .complete 14261,1 --Sable Drake (8)
     .mob Sable Drake

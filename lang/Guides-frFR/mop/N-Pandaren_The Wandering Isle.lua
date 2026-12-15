@@ -1312,11 +1312,11 @@ step
     .goto 378,38.44,86.07
     >>Cliquez sur les |cRXP_PICK_Loose Wreckages|r et aide |cRXP_FRIENDLY_Alliance Priests|r et |cRXP_FRIENDLY_Horde Druids|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Alliance Priests|r et |cRXP_FRIENDLY_Horde Druids|r
-    *|cRXP_WARN_Tuez les |cRXP_ENEMY_Dampscale Fleshrippers|r s'ils les attaquent|r
+    *|cRXP_WARN_Tuez les |cRXP_ENEMY_Deepscale Fleshrippers|r s'ils les attaquent|r
     .complete 29799,1 --1/1 Protect the healers
 	.target Alliance Priest
 	.target Horde Druid
-	.mob Dampscale Fleshripper
+	.mob Deepscale Fleshripper
 step
     .goto 378,39.30,86.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ji Patte de Feu|r.

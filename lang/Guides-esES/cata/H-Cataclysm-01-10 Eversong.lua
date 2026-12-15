@@ -559,7 +559,7 @@ step
     .subzone 3665 >>Viaja a Falconwing Square
 step
     .goto Eversong Woods,47.256,46.314
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jarondis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jaronis|r
     .accept 8472 >>Acepta la misión Avería grave
     .target Magister Jaronis
 step << !Undead
@@ -669,7 +669,7 @@ step
     .mob Arcane Patroller
 step
     .goto Eversong Woods,47.256,46.314
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jarondis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jaronis|r
     .turnin 8472 >>Entrega la misión Avería grave
     .accept 8895 >>Acepta la misión Entrega para el Sagrario del Norte
     .target Magister Jaronis

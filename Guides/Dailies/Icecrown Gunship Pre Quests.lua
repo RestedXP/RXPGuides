@@ -808,9 +808,9 @@ step
     .complete 13279,1 << Horde --Batch of Plague Neutralized (1)
 step
     .goto IcecrownGlacier,60.8,62.2
-	>>Kill Coprous the Defiler inside of Mord'rethar. This quest is VERY hard, so group up for it if needed.
-    .complete 13298,1 << Alliance --Coprous the Defiler Slain (1)
-    .complete 13278,1 << Horde --Coprous the Defiler Slain (1)
+	>>Kill Coprous the Defiled inside of Mord'rethar. This quest is VERY hard, so group up for it if needed.
+    .complete 13298,1 << Alliance --Coprous the Defiled Slain (1)
+    .complete 13278,1 << Horde --Coprous the Defiled Slain (1)
 step
 	#sticky
 	#label darksub
@@ -1130,14 +1130,14 @@ step << Horde
 	.turnin 13312 >>Turn in The Ironwall Rampart
 	.turnin 13307 >>Turn in Bloodspattered Banners
 step << Horde
-	>>Talk to Krom Blackscar beside you
+	>>Talk to Korm Blackscar beside you
 	.accept 13313 >>Accept Blinding the Eyes in the Sky
 step << Horde
 	.goto IcecrownGlacier,48.85,40.44
 	.use 44212 >>Use the SGM-3 in your bags on the Skybreaker Recon Fighters in the air
 	.complete 13313,1 --Skybreaker Recon Fighters shot down (6)
 step << Horde
-	>> Fly to Orgrim's Hammer, the big Horde ship that's flying around high up in the air. Go into the big room in the front. Talk to Krom Blackscar
+	>> Fly to Orgrim's Hammer, the big Horde ship that's flying around high up in the air. Go into the big room in the front. Talk to Korm Blackscar
 	.turnin 13313 >>Turn in Blinding the Eyes in the Sky
 step
 	+If you skipped or did not finish any of the quests in this guide please restart the guide and finish them. To do this click on the cog wheel and navigate back to the Icecrown Gunship Unlock Daily Quests guide

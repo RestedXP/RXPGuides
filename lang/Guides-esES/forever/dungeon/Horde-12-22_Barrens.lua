@@ -2436,7 +2436,7 @@ step
     .goto 1421/0,499.300,645.000,0
     .goto 1421/0,499.300,645.000,35,0
     .goto 1421/0,300.300,724.800,35,0
-    >>Mata al |cRXP_ENEMY_Lake Skulker|r. Despójalo para obtener |T134186:0|t[|cRXP_LOOT_Lake Skuler Moss|r]
+    >>Mata al |cRXP_ENEMY_Lake Skulker|r. Despójalo para obtener |T134186:0|t[|cRXP_LOOT_Lake Skulker Moss|r]
     .complete 451,1 --|6/6 Lake Skulker Moss
     .mob Lake Skulker
     .mob Elder Lake Skulker

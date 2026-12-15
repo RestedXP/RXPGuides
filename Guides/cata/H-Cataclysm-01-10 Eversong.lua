@@ -559,7 +559,7 @@ step
     .subzone 3665 >>Travel to Falconwing Square
 step
     .goto Eversong Woods,47.256,46.314
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jarondis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r
     .accept 8472 >>Accept Major Malfunction
     .target Magister Jaronis
 step << !Undead
@@ -669,7 +669,7 @@ step
     .mob Arcane Patroller
 step
     .goto Eversong Woods,47.256,46.314
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jarondis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r
     .turnin 8472 >>Turn in Major Malfunction
     .accept 8895 >>Accept Delivery to the North Sanctum
     .target Magister Jaronis

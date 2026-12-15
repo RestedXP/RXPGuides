@@ -1783,13 +1783,13 @@ step
     .goto 179,60.44,91.30,8,0
     .goto 179,68.80,85.65,45,0
     .goto 179,72.02,82.07,30,0
-    .goto 179,72.73,80.05,12 >>Reisen toward |cRXP_FRIENDLY_Krennas Aranas|r
+    .goto 179,72.73,80.05,12 >>Reisen toward |cRXP_FRIENDLY_Krennan Aranas|r
 step
     .goto 179,72.73,80.05
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Krennas Aranas|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Krennan Aranas|r
     .turnin 24672 >>Gebt die Quest Vorwärts und hoch hinaus ab
     .accept 24592 >>Akzeptiert die Quest Verrat an der Witterfront
-	.target Krennas Aranas
+	.target Krennan Aranas
 step
     #optional
     #label Walden1

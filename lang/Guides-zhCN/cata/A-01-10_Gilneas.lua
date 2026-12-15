@@ -1789,7 +1789,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_克雷南·阿朗纳斯|r 对话
     .turnin 24672 >>交任务 勇敢向前
     .accept 24592 >>接受任务 风暴海崖的背叛
-	.target Krennas Aranas
+	.target Krennan Aranas
 step
     #optional
     #label Walden1

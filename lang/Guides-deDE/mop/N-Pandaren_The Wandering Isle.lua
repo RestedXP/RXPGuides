@@ -1316,7 +1316,7 @@ step
     .complete 29799,1 --1/1 Protect the healers
 	.target Alliance Priest
 	.target Horde Druid
-	.mob Dampscale Fleshripper
+	.mob Deepscale Fleshripper
 step
     .goto 378,39.30,86.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ji Feuerpfötchen|r

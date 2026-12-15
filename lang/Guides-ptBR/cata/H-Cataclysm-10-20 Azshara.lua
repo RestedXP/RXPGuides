@@ -1965,7 +1965,7 @@ step
     #xprate <1.2
     #completewith AmbRobes
     >>Pegue |cRXP_LOOT_Briaroot Preparar|r no chão
-    >>|cRXP_ENEMY_Blackmaw Timbermaw|r |cRXP_WARN_também pode soltar|r |cRXP_LOOT_Briaroot Preparar|r
+    >>|cRXP_ENEMY_Blackmaw|r |cRXP_WARN_também pode soltar|r |cRXP_LOOT_Briaroot Preparar|r
     .complete 14432,1 --Briaroot Brew (10)
     .mob Blackmaw Pathfinder
     .mob Blackmaw Warrior
@@ -1998,7 +1998,7 @@ step
     .waypoint 76,31.073,34.994,30,0
     .waypoint 76,31.171,33.729,30,0
     >>Pegue o |cRXP_LOOT_Briaroot Preparar|r no chão
-    >>|cRXP_ENEMY_Blackmaw Timbermaw|r |cRXP_WARN_também podem soltar|r |cRXP_LOOT_Briaroot Preparar|r
+    >>|cRXP_ENEMY_Blackmaw|r |cRXP_WARN_também podem soltar|r |cRXP_LOOT_Briaroot Preparar|r
     .complete 14432,1 --Briaroot Brew (10)
     .mob Blackmaw Pathfinder
     .mob Blackmaw Warrior
@@ -2141,7 +2141,7 @@ step
     .mob Sable Drakonid
 step
     #completewith LaborerRescue
-    .use 49596 >>Usar seu |T133146:0|t[Cryomatic 16] no |cRXP_ENEMY_Sable Dragons|r
+    .use 49596 >>Usar seu |T133146:0|t[Cryomatic 16] no |cRXP_ENEMY_Sable Drakes|r
     >>|cRXP_WARN_Isso os matará quase instantaneamente|r
     .complete 14261,1 --Sable Drake (8)
     .mob Sable Drake

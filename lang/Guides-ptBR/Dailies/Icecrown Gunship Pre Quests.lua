@@ -809,8 +809,8 @@ step
 step
     .goto IcecrownGlacier,60.8,62.2
 	>>Mate Coprous, o Profanador dentro de Mord'rethar. Esta missão é MUITO difícil, então forme um grupo se necessário.
-    .complete 13298,1 << Alliance --Coprous the Defiler Slain (1)
-    .complete 13278,1 << Horde --Coprous the Defiler Slain (1)
+    .complete 13298,1 << Alliance --Coprous the Defiled Slain (1)
+    .complete 13278,1 << Horde --Coprous the Defiled Slain (1)
 step
 	#sticky
 	#label darksub
@@ -1130,14 +1130,14 @@ step << Horde
 	.turnin 13312 >>Entregue A Muralha de Ferro
 	.turnin 13307 >>Entregue Estandartes Salpicados de Sangue
 step << Horde
-	>>Fale com Krom Blackscar ao seu lado
+	>>Fale com Korm Blackscar ao seu lado
 	.accept 13313 >>Aceite Cegando os Olhos no Céu
 step << Horde
 	.goto IcecrownGlacier,48.85,40.44
 	.use 44212 >>Usar o SGM-3 na mochila nos Skybreaker Recon Fighters no ar
 	.complete 13313,1 --Skybreaker Recon Fighters shot down (6)
 step << Horde
-	>> Voe para Martelo de Orgrim, o grande navio da Horda que está voando bem alto. Entre na grande sala na frente. Fale com Krom Blackscar
+	>> Voe para Martelo de Orgrim, o grande navio da Horda que está voando bem alto. Entre na grande sala na frente. Fale com Korm Blackscar
 	.turnin 13313 >>Entregue Cegando os Olhos no Céu
 step
 	+Se você pulou ou não completou qualquer uma das missões neste guia, reinicie o guia e complete-as. Para fazer isso, clique na roda de engrenagem e navegue de volta para o guia Desbloqueio de Missões Diárias do Canhoneiro da Coroa de Gelo

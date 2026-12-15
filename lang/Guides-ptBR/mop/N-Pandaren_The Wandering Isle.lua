@@ -1312,11 +1312,11 @@ step
     .goto 378,38.44,86.07
     >>Clique em |cRXP_PICK_Loose Wreckages|r e ajude os |cRXP_FRIENDLY_Alliance Priests|r e os |cRXP_FRIENDLY_Horde Druids|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com os |cRXP_FRIENDLY_Alliance Priests|r e os |cRXP_FRIENDLY_Horde Druids|r
-    *|cRXP_WARN_Abate |cRXP_ENEMY_Dampscale Fleshrippers|r se estiverem atacando|r
+    *|cRXP_WARN_Abate |cRXP_ENEMY_Deepscale Fleshrippers|r se estiverem atacando|r
     .complete 29799,1 --1/1 Protect the healers
 	.target Alliance Priest
 	.target Horde Druid
-	.mob Dampscale Fleshripper
+	.mob Deepscale Fleshripper
 step
     .goto 378,39.30,86.22
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ji Pata de Fogo|r

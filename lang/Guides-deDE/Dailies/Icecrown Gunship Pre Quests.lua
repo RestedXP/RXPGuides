@@ -809,8 +809,8 @@ step
 step
     .goto IcecrownGlacier,60.8,62.2
 	>>Tötet Coprous den Schänder im Inneren von Mord'rethar. Diese Quest ist SEHR schwierig, daher bildet eine Gruppe, wenn nötig.
-    .complete 13298,1 << Alliance --Coprous the Defiler Slain (1)
-    .complete 13278,1 << Horde --Coprous the Defiler Slain (1)
+    .complete 13298,1 << Alliance --Coprous the Defiled Slain (1)
+    .complete 13278,1 << Horde --Coprous the Defiled Slain (1)
 step
 	#sticky
 	#label darksub
@@ -1130,14 +1130,14 @@ step << Horde
 	.turnin 13312 >>Gebt die Quest Das Eisenwallbollwerk ab
 	.turnin 13307 >>Gebt die Quest Blutbespritzte Banner ab
 step << Horde
-	>>Sprecht mit Krom Blackscar neben euch
+	>>Sprecht mit Korm Blackscar neben euch
 	.accept 13313 >>Akzeptiert die Quest Die Augen im Himmel erblinden lassen
 step << Horde
 	.goto IcecrownGlacier,48.85,40.44
 	.use 44212 >>Benutzt die SGM-3 in von Euch Taschen auf den Skybreaker Recon Fighters in der Luft.
 	.complete 13313,1 --Skybreaker Recon Fighters shot down (6)
 step << Horde
-	>> Fliegt nach Orgrims Hammer, das große Horde-Schiff, das hoch in der Luft herumfliegt. Geht in den großen Raum an der Front. Sprecht mit Krom Blackscar
+	>> Fliegt nach Orgrims Hammer, das große Horde-Schiff, das hoch in der Luft herumfliegt. Geht in den großen Raum an der Front. Sprecht mit Korm Blackscar
 	.turnin 13313 >>Gebt die Quest Die Augen im Himmel erblinden lassen ab
 step
 	+Falls ihr einige Quests in diesem Guide übersprungen oder nicht abgeschlossen habt, startet bitte den Guide neu und schließt sie ab. Klickt dazu auf das Zahnrad und navigiert zurück zum Eiskrone Gunship Aufsperren Täglich Quests Guide

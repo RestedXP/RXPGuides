@@ -809,8 +809,8 @@ step
 step
     .goto IcecrownGlacier,60.8,62.2
 	>>Mata a Coprous el Profanador dentro de Mord'rethar. Esta misión es MUY difícil, así que agrúpate si es necesario.
-    .complete 13298,1 << Alliance --Coprous the Defiler Slain (1)
-    .complete 13278,1 << Horde --Coprous the Defiler Slain (1)
+    .complete 13298,1 << Alliance --Coprous the Defiled Slain (1)
+    .complete 13278,1 << Horde --Coprous the Defiled Slain (1)
 step
 	#sticky
 	#label darksub
@@ -1130,14 +1130,14 @@ step << Horde
 	.turnin 13312 >>Entrega la misión La Fortificación del Muro de Hierro
 	.turnin 13307 >>Entrega la misión Estandartes cubiertos de sangre
 step << Horde
-	>>Habla con Krom Blackscar junto a ti
+	>>Habla con Korm Blackscar junto a ti
 	.accept 13313 >>Acepta la misión Cerrar los ojos en el cielo
 step << Horde
 	.goto IcecrownGlacier,48.85,40.44
 	.use 44212 >>Usa el SGM-3 de tu inventario en los Skybreaker Recon Fighters en el aire
 	.complete 13313,1 --Skybreaker Recon Fighters shot down (6)
 step << Horde
-	>> Vuela a El Martillo de Orgrim, el gran barco de la Horda que está volando alto en el aire. Entra en la gran sala al frente. Habla con Krom Blackscar
+	>> Vuela a El Martillo de Orgrim, el gran barco de la Horda que está volando alto en el aire. Entra en la gran sala al frente. Habla con Korm Blackscar
 	.turnin 13313 >>Entrega la misión Cerrar los ojos en el cielo
 step
 	+Si omitiste o no completaste ninguna de las misiones en esta guía, reinicia la guía y complétalas. Para hacerlo, haz clic en la rueda de engranajes y navega de vuelta a la guía de Misiones Diarias Desbloqueadas del Barco Volante de Corona de Hielo

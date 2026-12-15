@@ -559,7 +559,7 @@ step
     .subzone 3665 >>Dirigez-vous vers la place de l'Epervier
 step
     .goto Eversong Woods,47.256,46.314
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Jarondis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Jaronis|r
     .accept 8472 >>Acceptez la quête Un mauvais fonctionnement
     .target Magister Jaronis
 step << !Undead
@@ -669,7 +669,7 @@ step
     .mob Arcane Patroller
 step
     .goto Eversong Woods,47.256,46.314
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Jarondis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Jaronis|r
     .turnin 8472 >>Rendez la quête Un mauvais fonctionnement
     .accept 8895 >>Acceptez la quête Une livraison au sanctum septentrional
     .target Magister Jaronis
