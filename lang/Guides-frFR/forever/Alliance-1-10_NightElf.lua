@@ -335,7 +335,7 @@ step
     .goto 1438/1,926.08,10773.42,25 >> Entrez dans la Grotte de Sombrefil
 step
     .goto 1438/1,912.33,10935.30
-    >>Tuez |cRXP_ENEMY_Githyiss la Vil|r, ramassez-la pour son |T134298:0|t[|cRXP_LOOT_Crok|r]
+    >>Tuez |cRXP_ENEMY_Githyiss la Vile|r et dépouillez-la pour son |T134298:0|t[|cRXP_LOOT_Crochet|r]
     >>Ramassez un |cRXP_LOOT_Webwood Egg|r sur le sol au fond de la Grotte
     .collect 277190,1 --Fang of Githyiss (x1)
     .complete 917,1 --Collect Webwood Egg (x1)
@@ -479,7 +479,7 @@ step
     #sticky
 	#completewith DenlansEarth
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -534,7 +534,7 @@ step << !Rogue
 step
     .goto 1438/1,984.94,9898.58
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .accept 932 >> Acceptez la quête Haine folle
     .accept 2438 >> Acceptez la quête Le Capturêve d'émeraude
 step << Hunter
@@ -678,7 +678,7 @@ step
     #sticky
 	#completewith DenlanStart
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -700,7 +700,7 @@ step << Druid
 step << Priest
     .goto 1438/1,900.01,9675.85
     >>Ciblez |cRXP_FRIENDLY_Sentinel Shaya|r
-    >>Lancez [Soins inférieurs (Rang 2)] |cRXP_WARN_and|r [Mot de pouvoir : Robustesse] sur |cRXP_FRIENDLY_Sentinel Shaya|r
+    >>Lancez |T135929:0|t[Soins inférieurs (Rang 2)] et |T135987:0|t[Mot de pouvoir : Robustesse] sur |cRXP_FRIENDLY_Sentinel Shaya|r
     .complete 5621,1 --Heal and fortify Sentinel Shaya
     .target Sentinel Shaya
 step
@@ -749,7 +749,7 @@ step
     #sticky
 	#completewith Starbreeze
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -760,7 +760,7 @@ step
 step
     .goto 1438/1,351.23,9806.54
     >>Ouvrez le |cRXP_PICK_Tallonkai's Dresser|r. Récupérez le |cRXP_LOOT_Emerald Dreamcatcher|r
-    >>|cRXP_WARN_Terminez|r le ramassage des |cRXP_LOOT_Owl Plumes|r sur les hiboux à côté des Furbolgs
+    >>|cRXP_WARN_Essayez de terminer|r de récupérer les |cRXP_LOOT_Plumes de Hibou Strigid|r sur les hiboux à côté des furlbogs
     .complete 488,2 --Collect Strigid Owl Feather (x3)
     .disablecheckbox
     .complete 2438,1 --Collect Emerald Dreamcatcher (x1)
@@ -780,7 +780,7 @@ step
     #sticky
 	#completewith GnarlpineCorruption
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -848,7 +848,7 @@ step
     .isQuestComplete 87288
 step
     .goto 1438/1,984.94,9898.58
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .turnin 2438 >> Rendez la quête Le Capturêve d'émeraude
     .target Tallonkai Swiftroot
     .accept 2459 >> Acceptez la quête Ferocitas le Mangeur de rêves
@@ -991,7 +991,7 @@ step
     #sticky
 	#completewith jewel
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -1083,7 +1083,7 @@ step
     #sticky
 	#completewith spiderLegs
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -1280,7 +1280,7 @@ step << Priest/Druid
 step << Priest/Druid
     .goto 1438/1,984.94,9898.58
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .turnin 932 >> Rendez la quête Haine folle
     .turnin 2459 >> Rendez la quête Ferocitas le Mangeur de rêves
 step
@@ -1334,7 +1334,7 @@ step
 step << Druid/Priest
     #completewith next
     >>Tuez les |cRXP_ENEMY_Bloodfeather Harpies|r. Dépouillez les pour leur |cRXP_LOOT_Belts|r
-    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent [Vague de soins] et [Éclair] qui inflige énormément de dégâts. Essayez de les tuer rapidement
+    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent |T136052:0|t[Vague de soins] et |T136048:0|t[Éclair] qui inflige des dégâts importants. Essayez de les tuer rapidement
     >>|cRXP_WARN_Évitez-les autant que possible|r
     .complete 937,1 --Collect Bloodfeather Belt (x6)
     .mob Bloodfeather Harpy
@@ -1360,7 +1360,7 @@ step
 	#label harpies
     .goto 1438/1,2102.82,10819.27,0,0
     >>Tuez les |cRXP_ENEMY_Bloodfeather Harpies|r. Dépouillez les pour leur |cRXP_LOOT_Belts|r
-    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent [Vague de soins] et [Éclair] qui inflige énormément de dégâts. Essayez de les tuer rapidement
+    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent |T136052:0|t[Vague de soins] et |T136048:0|t[Éclair] qui inflige des dégâts importants. Essayez de les tuer rapidement
     >>|cRXP_WARN_Évitez-les autant que possible|r
     .complete 937,1 --Collect Bloodfeather Belt (x6)
     .mob Bloodfeather Harpy
@@ -1670,7 +1670,7 @@ step
 step
     .goto 1438/1,984.94,9898.58
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .turnin 932 >> Rendez la quête Haine folle
     .turnin 2459 >> Rendez la quête Ferocitas le Mangeur de rêves
 step
@@ -2028,8 +2028,8 @@ step << Hunter
 	.goto 1438/1,1492.78,10765.61,0
 	.goto 1438/1,1900.12,10853.85,0
     >>Lancez [Apprivoiser une bête] |cRXP_WARN_sur un |cRXP_ENEMY_Strigid Hunter|r pour le dompter|r -- .tame 1997
-    .train 2981 >> Attaquez des mobs avec celui-ci pour qu'il apprenne [Claw (Rank 2)]
-    .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_Cliquez ici pour plus d'information sur le dressage des familiers|r
+    .train 2981 >> Attaquez des créatures avec pour qu'il apprenne [Griffe (Rang 2)]
+    .link https://www.wow-petopia.com/classic/training.php >> Cliquez ici pour plus d'information sur le dressage des familiers
 	.unitscan Strigid Hunter
 step
     .goto 1438/1,1691.36,10412.66
@@ -2063,7 +2063,7 @@ step
 	#label harpies2
     .goto 1438/1,2102.82,10819.27,0,0
     >>Tuez les |cRXP_ENEMY_Bloodfeather Harpies|r. Dépouillez les pour leur |cRXP_LOOT_Belts|r
-    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent [Vague de soins] et [Éclair] qui inflige énormément de dégâts. Essayez de les tuer rapidement
+    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent |T136052:0|t[Vague de soins] et |T136048:0|t[Éclair] qui inflige des dégâts importants. Essayez de les tuer rapidement
     .complete 937,1 --Collect Bloodfeather Belt (x6)
     .mob Bloodfeather Harpy
     .mob Bloodfeather Rogue
@@ -2369,7 +2369,7 @@ step << Warrior
 step << Warrior
     .goto 1457/1,2316.49,9924.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ariyell Skyshadow|r
-	>>|cRXP_BUY_Achetez et équipez un|r [Coutelas] |cRXP_BUY_si vous ne pouvez pas acheter un|r [Bâton]
+	>>|cRXP_BUY_Achetez et équipez un|r |T135346:0|t[Sabre d’abordage] |cRXP_BUY_si vous ne pouvez pas vous offrir un|r |T135154:0|t[Bâton de combat]
 	.collect 851,1
     .target Ariyell Skyshadow
     .money <0.2023

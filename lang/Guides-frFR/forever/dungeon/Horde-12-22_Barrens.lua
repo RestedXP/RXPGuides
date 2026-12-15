@@ -573,7 +573,7 @@ step
     #completewith RatchetEnter
     .goto 1413/1,-3851.27,-526.53,100,0
     >>Tuez les |cRXP_ENEMY_Zhevra Runners|r. Dépouillez-les pour leur |cRXP_LOOT_Hooves|r
-    >>|cRXP_WARN_Assurez-vous de tuer les |cRXP_ENEMY_Zhevra|r de niveau inférieur près de la rivière|r
+    >>|cRXP_WARN_Faites bien en sorte de tuer les |cRXP_ENEMY_Zhévras|r de niveau plus bas près de la rivière|r
     .complete 845,1 --Zhevra Hooves (4)
     .mob Zhevra Runner
     .isOnQuest 872
@@ -777,7 +777,7 @@ step
 step << Orc Rogue/Troll Rogue
     #optional
 	#completewith SouthSea
-	>>Tuez |cRXP_ENEMY_Tazan|r. Dépouillez-le pour sa |cRXP_LOOT_Satchel|r
+	>>Tuez |cRXP_ENEMY_Tazan|r. Dépouillez-le pour sa |cRXP_LOOT_Sacoche|r
     >>|cRXP_WARN_Il apparaît dans le premier camp et patrouille en montant la colline|r
 	.complete 1963,1 --Tazan's Satchel (1)
     .unitscan Tazan
@@ -825,7 +825,7 @@ step << Orc Rogue/Troll Rogue
     .goto 1413/1,-3677.99,-1392.00,50,0
     .goto 1413/1,-3895.600,-1365.000,50,0
     .goto 1413/1,-3826.300,-1487.300,50,0
-	>>Tuez |cRXP_ENEMY_Tazan|r. Dépouillez-le pour sa |cRXP_LOOT_Satchel|r
+	>>Tuez |cRXP_ENEMY_Tazan|r. Dépouillez-le pour sa |cRXP_LOOT_Sacoche|r
     >>|cRXP_WARN_Il apparaît dans le premier camp et patrouille en montant la colline|r
 	.complete 1963,1 --Tazan's Satchel (1)
     .unitscan Tazan
@@ -2462,7 +2462,7 @@ step
     #optional
     #sticky
     #completewith EnterRoL
-    .subzone 16611 >> Vous devriez maintenant chercher un groupe pour les Ruines de Lordaeron
+    .subzone 16611 >> Vous devriez maintenant trouver un groupe pour les Ruines de Lordaeron
     .isQuestComplete 451
 step
     #completewith EnterRoL
@@ -4253,7 +4253,7 @@ step
     .target Pand Stonebinder
     .skill firstaid,<1,1
 step << Rogue
-    >>Fabriquez un [Anti-venin] si vous avez trouvé des [Petites glandes à venin]
+    >>Fabriquez des [Anti-venin] si vous avez trouvé des [Petites glandes à venin]
     >>Gardez-les pour plus tard
     .collect 6452,1 --Anti Venom
     .itemcount 1475,1
@@ -4413,7 +4413,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Turak|r
-    .turnin 98362 >>Rendre la quête aux Pitons-du-Tonnerre
+    .turnin 98362 >>Rendez la quête Vers les Pitons-du-Tonnerre
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05
@@ -4881,9 +4881,9 @@ step
     .goto The Barrens,62.680,37.395,-1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Plipluche|r ou à |cRXP_FRIENDLY_Zikkel|r
     .bankdeposit 6684,5897,5880 >> Déposez les objets suivants dans votre banque:
-    >>|T135474:0|t[Bâton de commandement de Sniffetarin Bâton]
-    >>|T133735:0|t[Manuel du propriétaire de Snufflenose]
-    >>|T132765:0|t[Caisse avec des trous]
+    >>|T135474:0|t[Bâton de commandement de Sniffetarin]
+    >>|T133735:0|t[Manuel d'utilisateur de Sniffetarin]
+    >>|T132765:0|t[Caisse percée]
     .target Fuzruckle
     .target Zikkel
     .isOnQuest 1221
@@ -5425,7 +5425,7 @@ step << Rogue
     .target Shenthul
 step << Rogue
     .goto 1454/1,-4271.1,1810.94
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Rekkul|r|cRXP_BUY_. Achetez des |r [Poudre de délabrement] |cRXP_BUY_et des|r [Fioles vides] |cRXP_BUY_à Rekkul|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Rekkul|r|cRXP_BUY_. Achetez des |r [Poudre de délabrement] |cRXP_BUY_et des|r [Fioles vide] |cRXP_BUY_à Rekkul|r
     .collect 2928,20,2479,1 --Collect Dust of Decay (20)
     .collect 3371,20,2479,1 --Collect Empty Vial (20)
     .target Rekkul
@@ -5494,7 +5494,7 @@ step << skip --Rogue
     .collect 3137,1,6544,1 --Deadly Throwing Axe (200)
     .target Trak'gen
 step << Rogue
-    >>Si vous avez des [Anti-Venin], utilisez-en un pour vous guérir du [Toucher de Zanzil]
+    >>Si vous avez un [Anti-Venin], utilisez-en un pour vous guérir du [Toucher de Zanzil]
     .itemcount 6452,1
     .use 6452
     .aura -9991

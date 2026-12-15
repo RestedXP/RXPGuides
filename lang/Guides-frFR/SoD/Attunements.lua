@@ -231,7 +231,7 @@ step
 step
     #optional
     #completewith next
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Jessica Chambers|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Jessica Chambers|r
     .home >> Si vous le voulez, |cRXP_WARN_vous pouvez lier votre Pierre de foyer à cet endroit|r. Cela vous aidera à revenir plus vite des Clairières de Tirisfal
     .target Jessica Chambers
 step << Alliance

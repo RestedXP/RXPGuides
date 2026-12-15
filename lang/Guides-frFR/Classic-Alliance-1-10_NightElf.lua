@@ -449,7 +449,7 @@ step
     #sticky
 	#completewith DenlansEarth
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -481,14 +481,14 @@ step
 #xprate <1.99 << Hunter/Warrior/Druid
     .goto Teldrassil,55.574,56.948
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .accept 932 >> Acceptez la quête Haine folle
     .accept 2438 >> Acceptez la quête Le Capturêve d'émeraude
 step << Hunter/Warrior/Druid
 #xprate >1.99
     .goto Teldrassil,55.574,56.948
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .accept 2438 >> Acceptez la quête Le Capturêve d'émeraude
 step << Hunter
     .goto Teldrassil,55.890,59.205
@@ -606,7 +606,7 @@ step
     #sticky
 	#completewith DenlanStart
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -649,7 +649,7 @@ step << Druid
 step << Priest
     .goto Teldrassil,57.242,63.511
     >>Ciblez |cRXP_FRIENDLY_Sentinel Shaya|r
-    >>Lancez [Soins inférieurs (Rang 2)] |cRXP_WARN_and|r [Mot de pouvoir : Robustesse] sur |cRXP_FRIENDLY_Sentinel Shaya|r
+    >>Lancez |T135929:0|t[Soins inférieurs (Rang 2)] et |T135987:0|t[Mot de pouvoir : Robustesse] sur |cRXP_FRIENDLY_Sentinel Shaya|r
     .complete 5621,1 --Heal and fortify Sentinel Shaya
     .target Sentinel Shaya
 step
@@ -697,7 +697,7 @@ step
     #sticky
 	#completewith Starbreeze
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -725,7 +725,7 @@ step
     #sticky
 	#completewith SeekRedemption
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -782,7 +782,7 @@ step << Priest
 	.trainer >> Apprenez vos sorts de classe
 step
     .goto Teldrassil,55.574,56.948
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .turnin 2438 >> Rendez la quête Le Capturêve d'émeraude
     .target Tallonkai Swiftroot
     .accept 2459 >> Acceptez la quête Ferocitas le Mangeur de rêves
@@ -888,7 +888,7 @@ step
     #sticky
 	#completewith jewel
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -968,7 +968,7 @@ step
     #sticky
 	#completewith next
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -1003,7 +1003,7 @@ step
     #sticky
 	#completewith spiderLegs
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r et les |cRXP_ENEMY_Webwood Venomfangs|r. Dépouillez les pour leur |cRXP_LOOT_Small Spider Legs|r
-    >>Vous en aurez besoin pour une quête plus tard
+    >>Vous en avez besoin pour une quête plus tard
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -1069,7 +1069,7 @@ step << Warrior/Rogue
 step
     .goto Teldrassil,55.574,56.948
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .turnin 932 >> Rendez la quête Haine folle
     .turnin 2459 >> Rendez la quête Ferocitas le Mangeur de rêves
 step
@@ -1199,7 +1199,7 @@ step
     #completewith xp10
 	#label harpies
     >>Tuez les |cRXP_ENEMY_Bloodfeather Harpies|r. Dépouillez les pour leur |cRXP_LOOT_Belts|r
-    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent [Vague de soins] et [Éclair] qui inflige énormément de dégâts. Essayez de les tuer rapidement
+    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent |T136052:0|t[Vague de soins] et |T136048:0|t[Éclair] qui inflige des dégâts importants. Essayez de les tuer rapidement
     .complete 937,1 --Collect Bloodfeather Belt (x6)
     .mob Bloodfeather Harpy
     .mob Bloodfeather Rogue
@@ -1655,8 +1655,8 @@ step << Hunter
 	.goto Teldrassil,45.6,31.4,0
 	.goto Teldrassil,37.6,28.8,0
     >>Lancez [Apprivoiser une bête] |cRXP_WARN_sur un |cRXP_ENEMY_Strigid Hunter|r pour le dompter|r -- .tame 1997
-    .train 2981 >> Attaquez des mobs avec celui-ci pour qu'il apprenne [Claw (Rank 2)]
-    .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_Cliquez ici pour plus d'information sur le dressage des familiers|r
+    .train 2981 >> Attaquez des créatures avec pour qu'il apprenne [Griffe (Rang 2)]
+    .link https://www.wow-petopia.com/classic/training.php >> Cliquez ici pour plus d'information sur le dressage des familiers
 	.unitscan Strigid Hunter
 step
     #sticky
@@ -1707,7 +1707,7 @@ step
 	#label harpies2
     .goto Teldrassil,33.619,29.819,0,0
     >>Tuez les |cRXP_ENEMY_Bloodfeather Harpies|r. Dépouillez les pour leur |cRXP_LOOT_Belts|r
-    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent [Vague de soins] et [Éclair] qui inflige énormément de dégâts. Essayez de les tuer rapidement
+    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent |T136052:0|t[Vague de soins] et |T136048:0|t[Éclair] qui inflige des dégâts importants. Essayez de les tuer rapidement
     .complete 937,1 --Collect Bloodfeather Belt (x6)
     .mob Bloodfeather Harpy
     .mob Bloodfeather Rogue

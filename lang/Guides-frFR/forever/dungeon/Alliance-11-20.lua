@@ -1409,7 +1409,7 @@ step
     #requires DarkshoreCook3
     #label DarkshoreCook4
     #completewith DarkshoreBoat
-    >>Vous avez besoin de 50 en [Cuisine] pour une quête au Bois de la Pénombre plus tard
+    >>Vous aurez besoin d'un niveau de compétence de 50 en [Cuisine] pour une quête au Bois de la Pénombre plus tard
     >>|T133971:0|t[Cuisiner] les objets suivants:
     >>|T133971:0|t[Cuisiner] les |cRXP_LOOT_[Morceau de viande de sanglier]|r en [Viande de sanglier rôtie]
     >>|T133971:0|t[Cuisinez] les |cRXP_LOOT_[Stringy Wolf Meat]|r en [Viande de loup grillée]
@@ -1424,7 +1424,7 @@ step
     #requires DarkshoreCook4
     #label DarkshoreCook5
     #completewith DarkshoreBoat
-    >>Vous avez besoin de 50 en [Cuisine] pour une quête au Bois de la Pénombre plus tard
+    >>Vous aurez besoin d'un niveau de compétence de 50 en [Cuisine] pour une quête au Bois de la Pénombre plus tard
     >>|T133971:0|t[Cuisinez] les |cRXP_LOOT_[Stringy Wolf Meat]|r en [Viande de loup grillée]
     .usespell 2550
     .zoneskip Darkshore
@@ -1437,7 +1437,7 @@ step
     #requires DarkshoreCook5
     #label DarkshoreCook6
     #completewith DarkshoreBoat
-    >>Vous avez besoin de 50 en [Cuisine] pour une quête au Bois de la Pénombre plus tard
+    >>Vous aurez besoin d'un niveau de compétence de 50 en [Cuisine] pour une quête au Bois de la Pénombre plus tard
     >>|T133971:0|t[Cuisiner] les |cRXP_LOOT_[Morceau de viande de sanglier]|r en [Viande de sanglier rôtie]
     .usespell 2550
     .zoneskip Darkshore
@@ -1665,7 +1665,7 @@ step
 --    .goto 1439/1,817.37,6423.18,15 >> Travel to the end of the dock, then jump into the water--c:1439,32.432,43.744
 step
     #completewith SeaT1
-    .goto 1439/1,856.08,6311.39,40 >> Nagez vers la |cRXP_PICK_Tortue de mer squelettique|r
+    .goto 1439/1,856.08,6311.39,40 >> Nagez vers le |cRXP_PICK_Squelette de tortue de mer|r
 step
     #optional
     #completewith washed1
@@ -2481,7 +2481,7 @@ step
     .zoneskip Dun Morogh
 step
     >>Prenez le Tram des profondeurs pour Ironforge
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Monty|r sur la plateforme du milieu du Tram des Profondeurs du côté d'Ironforge
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Monty|r sur la plateforme du milieu du côté Ironforge dans le Tram des Profondeurs
     >>|cRXP_WARN_Passez cette étape si vous êtes au niveau 18 ou plus|r
     .accept 6661 >> Acceptez la quête Chasse au rat dans les profondeurs
     .target Monty
@@ -3482,8 +3482,8 @@ step << Druid
     .hs >> Utilisez votre Pierre de foyer pour revenir à la Colline des Sentinelles
 step << !Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>Cliquez sur les |cRXP_PICK_Restes calcinés|r sur le sol
-    .accept 79008 >> Acceptez la quête... et cette note que vous avez trouvée
+    >>Cliquez sur les |cRXP_PICK_Restes brûlés|r au sol
+    .accept 79008 >> Acceptez la quête … et cette note que vous avez trouvée
 step
     #completewith RSB
     .goto 1436/0,1045.12,-10508.80,100 >> Voyagez vers la Colline des Sentinelles
@@ -3691,7 +3691,7 @@ step << Rogue
     >>|T133644:0|tUtilisez [Vol à la tire] sur le |cRXP_ENEMY_Malformed Defias Drone|r. Volez-lui la |cRXP_LOOT_Defias Tower Key|r
     >>Vous devez être en [Camouflage] pour utiliser votre [Vol à la tire]
     >>|cRXP_WARN_Le |cRXP_ENEMY_Malformed Defias Drone|r apparaissent à l'entrée de la tour, puis font le tour de celle-ci|r
-    >>Faites attention, il tape TRÈS fort. Si vous perdez votre [Camouflage], utilisez rapidement votre [Sprint] et enfuyez-vous
+    >>Faites attention car il fait BEAUCOUP de dégâts. Si vous perdez votre [Camouflage], utilisez vite votre [Sprint] pour vous enfuir
     .complete 2359,2 --Collect Defias Tower Key (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> Cliquez ICI pour un guide vidéo
     .mob Malformed Defias Drone
@@ -3764,7 +3764,7 @@ step << !Dwarf Rogue
     .goto 1453/0,801.99,-8513.29--c:1453,43.070,26.155
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Shaina Fuller|r
     >>|cRXP_WARN_Si vous avez un ami|r |T626003:0|t|cFFF48CBAPaladin|r|cRXP_WARN_,|r |T625999:0|t|cFFFF7C0ADruide|r |cRXP_WARN_ou|r |T626006:0|t|cFF0070DDChaman|r |cRXP_WARN_, demandez-leur de vous enlever le|r |T136230:0|t[Toucher de Zanzil] |cRXP_WARN_à la place|r
-    .train 7934 >> Apprenez [Anti-Venin]
+    .train 7934 >> Apprenez [Anti-Venom]
     .aura -9991
     .itemcount 6452,<1 --Anti-Venom (<1)
 step << !Dwarf Rogue

@@ -1394,9 +1394,9 @@ step
 step
     .goto 1428/0,-2426.500,-8329.200,30,0
     .goto 1428/0,-2392.500,-8377.000
-    >>Cliquez sur |cRXP_PICK_Forgotten Brasero|r dans la grotte
-    >>Tuez |cRXP_ENEMY_Executor Asharell|r (62 élite) lorsqu'il apparaît. Dépouillez-le pour obtenir |cRXP_LOOT_Ash of Asharell|r
-    >>|cRXP_WARN_Il est recommandé de faire cela en groupe d'au moins 3 joueurs|r
+    >>Cliquez sur le |cRXP_PICK_Brasero oublié|r dans la grotte
+    >>Tuez l' |cRXP_ENEMY_Exécuteur Asharell|r (élite 62) lorsqu'il apparaît. Dépouillez-le pour la |cRXP_LOOT_Cendre d’Asharell|r
+    >>|cRXP_WARN_Il est recommandé de faire cette quête avec un groupe d'au moins 3 joueurs|r
     .complete 8961,3 --Ash of Asharell (x1)
     .mob Executor Asharell
 step << skip

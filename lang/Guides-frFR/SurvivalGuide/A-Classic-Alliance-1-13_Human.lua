@@ -60,7 +60,7 @@ step
 step << Warrior
     .goto Elwynn Forest,46.4,40.3,35,0
     >>Tuez les |cRXP_ENEMY_Young Wolves|r jusqu'à ce que vous puissiez vendre jusqu'à 10+ pièces de cuivre au marchand
-    >>Vous allez apprendre [Cri de guerre] qui vous fera aller bien plus vite dans les premiers niveaux
+    >>Vous allez apprendre [Cri de guerre] qui augmente votre efficacité de manière considérable dans les premiers niveaux
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Brother Danil|r
     .vendor >> Vendez tout ce dont nous n'avez pas besoin
     .target +Brother Danil
@@ -531,7 +531,7 @@ step
 step
     #completewith next
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
+    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -558,7 +558,7 @@ step
 step
     #completewith next
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
+    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -591,7 +591,7 @@ step
 step
     #completewith next
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
+    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -606,7 +606,7 @@ step
 step
     #completewith KillGoldtooth
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
+    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -627,7 +627,7 @@ step
 step
     #completewith next
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
+    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -644,7 +644,7 @@ step
     .goto Elwynn Forest,37.71,83.76,25,0
     .goto Elwynn Forest,40.5,82.3
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
+    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -862,7 +862,7 @@ step
     >>Engagez les 2 |cRXP_ENEMY_Murlocs|r devant les huttes, écartez-vous et lancez [Métamorphone] sur l'un d'entre eux avant de tuer l'autre. Tuez ensuite celui qui était métamorphosé << Mage
     >>Gardez 100 points de rage. Engagez les 2 |cRXP_ENEMY_Murlocs|r devant les huttes, écartez-vous et maintenez [Brise-genou] sur l'un des deux avant de tuer l'autre. Utilisez le [Sac de billes] sur celui que vous tuez. Enfuyez-vous de celui que vous avez ralenti après avoir tué le premier << Warrior
     >>Engagez les 2 |cRXP_ENEMY_Murlocs|r devant les huttes, écartez-vous et concentrez-vous sur l'un des deux. Utilisez [Évasion] une fois qu'ils vous attaquent tous les deux. C'est une bonne opportunité pour utiliser votre [Sac de billes]. Enfuyez-vous après avoir tué le premier << Rogue
-    >>Engagez les 2 |cRXP_ENEMY_Murlocs|r devant la hutte, écartez-vous et maintenez [Peur] sur l'un des deux, et essayez de maintenir vos DoTs sur les deux << Warlock
+    >>Engagez les 2  |cRXP_ENEMY_Murlocs|r devant les huttes, sortez et maintenez [Peur] sur l'un d'entre eux en boucle, en essayant de maintenir vos DoTs sur les deux << Warlock
     >>Engagez les 2 |cRXP_ENEMY_Murlocs|r devant les huttes, écartez-vous et tuez rapidement l'un des deux. Utilisez [Protection Divine] et vos soins lorsque ceux-ci sont requis. C'est une bonne opportunité pour utiliser votre [Sac de billes]. Enfuyez-vous après avoir tué le premier << Paladin
     >>Rappelez-vous que vous ne pouvez pas attaquer après avoir lancé [Protection Divine] << Paladin
     .turnin 45 >> Rendez la quête La destinée de Rolf
@@ -1142,7 +1142,7 @@ step
     #completewith GnollEnd
     >>Tuez |cRXP_ENEMY_Riverpaw Runts|r et les |cRXP_ENEMY_Riverpaw Outrunners|r. Dépouillez-les pour leur [|cRXP_LOOT_Gold Pickup Schedule|r]
     .use 1307 >>|cRXP_WARN_Utilisez le [|cRXP_LOOT_Gold Pickup Schedule|r] pour commencer la quête|r
-    >>Le [|cRXP_LOOT_Gold Pickup Schedule|r] ne tombe que très rarement. Ignorez cette étape si vous n'arrivez pas à l'avoir
+    >>Le [|cRXP_LOOT_Gold Pickup Schedule|r] tombe très rarement. Ignorez cette étape si vous n'arrivez pas à l'avoir
     >>|cRXP_ENEMY_Gruff Swiftbite|r est un mob rare, qui possède un taux de chance de tomber cet objet de 100%
     .collect 1307,1,123 --Collect Gold Pickup Schedule (x1)
     .accept 123 >> Acceptez la quête Le collecteur
@@ -1790,7 +1790,7 @@ step
     .goto Dun Morogh,70.7,56.4,40,0
     .goto Dun Morogh,70.62,52.39,25,0
     .goto Dun Morogh,70.7,56.4
-    >>Tuez les |cRXP_ENEMY_Brise-crânes Mâcherocs|r et les |cRXP_ENEMY_Briseurs d'os Mâcherocs|r
+    >>Tuez les |cRXP_ENEMY_Rockjaw Skullthumpers|r et les |cRXP_ENEMY_Rockjaw Bonesnappers|r
     .complete 432,1 --Kill Rockjaw Skullthumper (x6)
     .mob +Rockjaw Skullthumper
     .complete 433,1 --Kill Rockjaw Bonesnapper (x10)
