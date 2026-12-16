@@ -2319,8 +2319,6 @@ step
     .isQuestTurnedIn 447
 step
     #optional
-    .goto 1458/0,344.000,1423.800,50,0
-    .goto 1458/0,373.200,1362.100,50,0
     .goto 1458/0,428.400,1417.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Theodore Griffs::11835|r
     .accept 95216 >>Accept The New Plague
@@ -2388,7 +2386,7 @@ step << !Tauren !Hunter !Shaman/Skyborne
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Michael Garrett::4551|r
     .fly Sepulcher >>Fly to Sepulcher
     .target Michael Garrett::4551
-step
+step 
     .goto 1421/0,1579.600,461.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Tabitha Heartweaver::250686|r
     .accept 92401 >>Accept A Frightened Request
@@ -2615,8 +2613,6 @@ step
     .target Ezekiel Graves::4585
 step
     .isQuestComplete 95216
-    .goto 1458/0,344.000,1423.800,15,0
-    .goto 1458/0,373.200,1362.100,15,0
     .goto 1458/0,428.400,1417.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Theodore Griffs::11835|r
     .turnin 95216 >>Turn in The New Plague
@@ -2710,6 +2706,9 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Morbin Lightbane::266484|r
     .turnin 92421 >>Turn in Light's Justice
     .target Morbin Lightbane::266484
+step
+    #optional
+    .destroy 268580 >>Destroy any leftover |T458717:0|t[|cRXP_LOOT_Intact Limbs|r] you have
 step << Rogue
     #completewith RuinsRogueTurnin
     #optional
@@ -2764,7 +2763,7 @@ step << Orc/Troll
     .target Zargh
     .isOnQuest 6386
 step << !Tauren !Hunter !Shaman/Skyborne
-    #completewith Ignition
+    #completewith NorthBarrensSkip
     >>Kill every |cRXP_ENEMY_Raptor|r you see. Loot them for their |cRXP_LOOT_Heads|r
     .complete 869,1 --Raptor Head (12)
     .mob Sunscale Lashtail
@@ -2795,6 +2794,17 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .complete 881,1 --Echeyakee's Hide (1)
     .mob Echeyakee
     .use 10327
+step
+    #loop
+    .goto 1413/1,-2783.900,568.700,0
+    .goto 1413/1,-2783.900,568.700,50,0
+    .goto 1413/1,-2859.800,565.900,50,0
+    .goto 1413/1,-3023.000,530.700,50,0
+    .goto 1413/1,-2897.500,642.200,50,0
+    >>Kill |cRXP_ENEMY_Savannah Prowlers|r. Loot them for their |cRXP_LOOT_Claws|r and |cRXP_LOOT_Tusks|r
+    .complete 821,1 --Savannah Lion Tusk (5)
+    .mob Savannah Prowler
+    .isQuestTurnedIn 819
 step << !Tauren !Hunter !Shaman/Skyborne
     #optional
     .maxlevel 18,NorthBarrensSkip
