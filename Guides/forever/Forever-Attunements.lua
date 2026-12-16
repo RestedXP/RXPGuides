@@ -491,8 +491,7 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Rexxar|r
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrols North to South through |cFFfa9602Desolace|r. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover his entire patrol path|r
-    >>|cRXP_WARN_He despawns once he reaches The Twin Colossals in |cFFfa9602Feralas|r. After a 5 minute timer he respawns at the |cFFfa9602Stonetalon/Desolace border|r
+    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrols through |cFFfa9602Desolace|r. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover his entire patrol path|r
     .turnin 6567 >>Turn in The Champion of the Horde
     .accept 6568 >>Accept The Testament of Rexxar
     .unitscan Rexxar
@@ -722,8 +721,7 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Rexxar|r
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrols North to South through |cFFfa9602Desolace|r. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover his entire patrol path|r
-    >>|cRXP_WARN_He despawns once he reaches The Twin Colossals in |cFFfa9602Feralas|r. After a 5 minute timer he respawns at the |cFFfa9602Stonetalon/Desolace border|r
+    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrols through |cFFfa9602Desolace|r. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover his entire patrol path|r
     .turnin 6601 >>Turn in Ascension...
     .accept 6602 >>Accept Blood of the Black Dragon Champion
     .unitscan Rexxar
@@ -784,8 +782,7 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Rexxar|r
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrols North to South through |cFFfa9602Desolace|r. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover his entire patrol path|r
-    >>|cRXP_WARN_He despawns once he reaches The Twin Colossals in |cFFfa9602Feralas|r. After a 5 minute timer he respawns at the |cFFfa9602Stonetalon/Desolace border|r
+    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrols through |cFFfa9602Desolace|r. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover his entire patrol path|r
     .turnin 6602 >>Turn in Blood of the Black Dragon Champion
     .unitscan Rexxar
 
