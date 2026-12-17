@@ -103,8 +103,30 @@ step
     .turnin 96390 >> Entrega la misión Párteles el coco
     .target Earthseer Farsen
 step
+    .maxlevel 14,LochSkip --Skips questing in Loch if level 15 without skipping getting the flight path
+step
     #include RestedXP Guía Forever (A)\14-16 Loch Modan@LochEnter-LochEnd
-step << NightElf Druid
+step
+    #label LochSkip
+step
+    #optional
+    .goto 1432/0,-2448.71,-5562.26,20,0--c:1432,16.494,58.424
+    .goto 1432/0,-2534.22,-5641.56,20,0--c:1432,19.594,62.735
+    .goto 1432/0,-2566.08,-5670.83,20,0--c:1432,20.749,64.326
+    .goto 1432/0,-2575.92,-5683.36,20,0--c:1432,21.106,65.007
+    .goto 1432/0,-2583.70,-5708.19,20,0--c:1432,21.388,66.357
+    .goto 1432/0,-2586.74,-5735.47--c:1432,21.498,67.840
+    .subzone 924 >> Viaja a Loch Modan a través del Paso de la Puerta Sur
+    .zoneskip Loch Modan
+    .zoneeskip Ironforge
+step
+    #optional
+    .goto 1432/0,-2929.87,-5424.84
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Thorgrum Borrelson|r
+    .fp Thelsamar >> Aprende la ruta de vuelo hacia Thelsamar si no lo has hecho ya
+    .target Thorgrum Borrelson
+    .zoneskip Loch Modan,1
+step << Druid
     #completewith next
 	.cast 18960 >> Lanza Teletransporte a: Claro de la Luna
 	.zoneskip Moonglade
@@ -157,10 +179,13 @@ step << Druid
     .turnin 29 >> Entrega la misión La prueba del lago
     .accept 272 >> Acepta la misión La prueba del león marino
     .target Tajarri
-step << NightElf
+step
     .hs >>Usa tu Piedra de hogar para ir a Forjaz
     .zoneskip Ironforge
-step << NightElf Priest/NightElf Druid
+step
+    #optional
+    .abandon 2039 >>Abandona la misión Encuentra a Bingles
+step << Priest/Druid
     #ah
     #label OilWandFood
     #completewith AHCheck
@@ -176,31 +201,32 @@ step << NightElf Priest/NightElf Druid
     .target Auctioneer Lympkin
     .target Auctioneer Redmuse
     .target Auctioneer Buckler
-step << NightElf Hunter
+step << Hunter
     .goto 1455/0,-1266.100,-5006.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Belia Tronagranito|r
     .trainer >> Aprende tus hechizos de clase
     .target Regnus Thundergranite
-step << NightElf Priest
+step << Priest
     .goto 1455/0,-897.200,-4607.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Sumo sacerdote Rohan|r
     .trainer >> Aprende tus hechizos de clase
     .target High Priest Rohan
-step << NightElf Rogue
+step << Rogue
     .goto 1455/0,-1120.72,-4650.120
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Fenthwick|r
     .trainer >> Aprende tus hechizos de clase
     .target Fenthwick
-step << NightElf Warrior
+step << Warrior
     .goto 1455/0,-1234.65,-5035.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Bilban Cálculo|r
     .trainer >> Aprende tus hechizos de clase
     .target Bilban Tosslespanner
-step << NightElf
+step
     .goto 1455/0,-1303.75,-4631.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Prospector Pico Tormenta|r
     .turnin 301 >> Entrega la misión Informe a Forjaz
     .target Prospector Stormpike
+    .isOnQuest 301
 
 
 
@@ -1362,7 +1388,7 @@ step
     .target Gilbert Gray::267118
     .accept 95065 >>Acepta la misión Hora de la pesca
     .turnin 95065 >>Entrega la misión Hora de la pesca
-step
+step << skip
     #optional
     #requires DockTravel
     #label DarkshoreCook1
@@ -1376,7 +1402,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook1
     #label DarkshoreCook2
@@ -1390,7 +1416,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook2
     #label DarkshoreCook3
@@ -1404,7 +1430,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook3
     #label DarkshoreCook4
@@ -1419,7 +1445,7 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook4
     #label DarkshoreCook5
@@ -1432,7 +1458,7 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook5
     #label DarkshoreCook6
@@ -2528,7 +2554,7 @@ step << !NightElf
 step << !NightElf
     #label QuarryStart
     .goto 1426/0,-1394.24,-5797.83
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Earthseer Farsen|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Videnterra Farsen|r
     .accept 96392 >> Acepta la misión La vigilancia de Farsen
     .target Earthseer Farsen
 step << !NightElf
@@ -2576,7 +2602,7 @@ step << !NightElf
     #optional
     .isQuestComplete 96390
     .goto 1426/0,-1394.24,-5797.83
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Videnterra Farsen|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Earthseer Farsen|r
     .turnin 96390 >> Entrega la misión Párteles el coco
     .target Earthseer Farsen
 
@@ -3239,7 +3265,7 @@ step << Rogue
     .goto 1433/0,-2696.32,-9228.24--c:1433,51.846,45.116
     >>|cRXP_WARN_DEBES hacer esto para tu misión de|r |T132290:0|t[Venenos] |cRXP_WARN_más adelante|r
     >>|cRXP_WARN_Colócate en el punto marcado de la ruta. Posiciona tu cámara y cursor hasta que puedas hacer clic en 3 |cRXP_PICK_Arcones de prácticas|r de una vez sin tener que mover nada|r
-    .skill lockpicking,80 >>|cRXP_WARN_Abre los |cRXP_PICK_Arcones de prácticas|r del suelo en Molino de Alther hasta que tu habilidad de|r |T136058:0|t[Forzar cerraduras] sea 80|r
+    .skill lockpicking,80 >>|cRXP_WARN_Abre los |cRXP_PICK_Cofres de práctica|r del suelo en Molino de Alther hasta que tu|r |T136058:0|t[Forzar cerraduras] |cRXP_WARN_destreza sea 80|r
 step << Rogue
 	.goto 1433/0,-2700.75,-9222.07
     >>Abre el |cRXP_PICK_Arcón de Lucius|r. Despójalo para obtener la |cRXP_LOOT_Muestra de robo|r
@@ -3469,8 +3495,8 @@ step
     .isQuestComplete 104
 step << Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>Haz clic en los |cRXP_PICK_Restos quemados|r en el suelo
-    .accept 79008 >> Acepta la misión ... Y la nota que encontraste
+    >>Haz clic en los |cRXP_PICK_Quemados Restos|r en el suelo
+    .accept 79008 >> Acepta Y la nota que has encontrado
 step << Druid
     #completewith next
     .goto 1436/0,2389.19,-10172.31,50 >> Nada hacia mar adentro
@@ -3482,8 +3508,8 @@ step << Druid
     .hs >> Usa la Piedra de hogar para ir a Colina del Centinela
 step << !Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>Haz clic en los |cRXP_PICK_Quemados Restos|r en el suelo
-    .accept 79008 >> Acepta Y la nota que has encontrado
+    >>Haz clic en los |cRXP_PICK_Restos quemados|r en el suelo
+    .accept 79008 >> Acepta la misión ... Y la nota que encontraste
 step
     #completewith RSB
     .goto 1436/0,1045.12,-10508.80,100 >> Viaja a Colina del Centinela
@@ -3996,7 +4022,7 @@ step << Druid Skyborne
     .goto 1450/1,-2394.300,7361.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Avatar de Saeyleenan::272054|r
     .target Avatar of Saeyleenan::272054
-    .turnin 98341 >>Entrega la misión El gran espíritu felino natoviento
+    .turnin 98341 >>Entrega la misión El gran espíritu felino del viento
     .accept 98404 >>Acepta la misión El gran espíritu felino natoviento
 step << Druid
     #completewith next
@@ -4031,7 +4057,7 @@ step << Druid Skyborne
     .goto 1450/1,-2395.400,7361.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Avatar de Saeyleenan::272054|r
     .target Avatar of Saeyleenan::272054
-    .turnin 98404 >>Entrega la misión El gran espíritu felino del viento
+    .turnin 98404 >>Entrega la misión El gran espíritu felino natoviento
     .accept 98738 >>Acepta la misión Bendiciones del gran espíritu felino natoviento
 step << Druid
     .goto 1450/1,-2678.200,8021.500

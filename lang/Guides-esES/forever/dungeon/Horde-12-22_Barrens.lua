@@ -2319,8 +2319,6 @@ step
     .isQuestTurnedIn 447
 step
     #optional
-    .goto 1458/0,344.000,1423.800,50,0
-    .goto 1458/0,373.200,1362.100,50,0
     .goto 1458/0,428.400,1417.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Theodore Griffs::11835|r
     .accept 95216 >>Acepta la misión La nueva peste
@@ -2388,13 +2386,13 @@ step << !Tauren !Hunter !Shaman/Skyborne
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Michael Garrett::4551|r
     .fly Sepulcher >>Vuela a El Sepulcro
     .target Michael Garrett::4551
-step
+step 
     .goto 1421/0,1579.600,461.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Tabitha Tejecorazones::250686|r
     .accept 92401 >>Acepta la misión Una pregunta con miedo
     .target Tabitha Heartweaver::250686
 step
-    .goto Silverpine Forest,42.98,73.22
+    .goto 1421/0,1644.84,-383.49--c:Silverpine Forest,42.98,73.22
     >>Mata al |cRXP_ENEMY_Boticario Berard|r. Despoja su |cRXP_LOOT_Libro|r ubicado en la estantería
     >>|cRXP_WARN_Esto debería completarse en grupo|r
     .complete 450,1 --Berard's Journal (1)
@@ -2436,7 +2434,7 @@ step
     .goto 1421/0,499.300,645.000,0
     .goto 1421/0,499.300,645.000,35,0
     .goto 1421/0,300.300,724.800,35,0
-    >>Mata al |cRXP_ENEMY_Lake Skulker|r. Despójalo para obtener |T134186:0|t[|cRXP_LOOT_Lake Skulker Moss|r]
+    >>Mata a los |cRXP_ENEMY_Vagador del Lago|r. Despójalos para obtener el |T134186:0|t[|cRXP_LOOT_Vagador del Lago Moss|r]
     .complete 451,1 --|6/6 Lake Skulker Moss
     .mob Lake Skulker
     .mob Elder Lake Skulker
@@ -2615,8 +2613,6 @@ step
     .target Ezekiel Graves::4585
 step
     .isQuestComplete 95216
-    .goto 1458/0,344.000,1423.800,15,0
-    .goto 1458/0,373.200,1362.100,15,0
     .goto 1458/0,428.400,1417.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Theodore Griffs::11835|r
     .turnin 95216 >>Entrega la misión La nueva peste
@@ -2710,6 +2706,9 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Morbin Flageluz::266484|r
     .turnin 92421 >>Entrega la misión Justicia de la Luz
     .target Morbin Lightbane::266484
+step
+    #optional
+    .destroy 268580 >>Destruye los |T458717:0|t[|cRXP_LOOT_Intact Limbs|r] sobrantes
 step << Rogue
     #completewith RuinsRogueTurnin
     #optional
@@ -2764,7 +2763,7 @@ step << Orc/Troll
     .target Zargh
     .isOnQuest 6386
 step << !Tauren !Hunter !Shaman/Skyborne
-    #completewith Ignition
+    #completewith NorthBarrensSkip
     >>Mata a cada |cRXP_ENEMY_Raptor|r que veas. Despójalos para obtener sus |cRXP_LOOT_Cabezas|r
     .complete 869,1 --Raptor Head (12)
     .mob Sunscale Lashtail
@@ -2795,6 +2794,20 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .complete 881,1 --Echeyakee's Hide (1)
     .mob Echeyakee
     .use 10327
+step
+    #loop
+    .goto 1413/1,-2783.900,568.700,0
+    .goto 1413/1,-2783.900,568.700,50,0
+    .goto 1413/1,-2859.800,565.900,50,0
+    .goto 1413/1,-3023.000,530.700,50,0
+    .goto 1413/1,-2897.500,642.200,50,0
+    >>Mata |cRXP_ENEMY_Merodeadores de la sabana|r. Despójalos para obtener sus |cRXP_LOOT_Garras|r y |cRXP_LOOT_Colmillos|r
+    .complete 821,1 --Savannah Lion Tusk (5)
+    .mob Savannah Prowler
+    .isQuestTurnedIn 819
+step << !Tauren !Hunter !Shaman/Skyborne
+    #optional
+    .maxlevel 18,NorthBarrensSkip
 step << !Tauren !Hunter !Shaman/Skyborne
 	#label Samophlange
     .goto 1413/1,-2686.95,825.40
@@ -2883,6 +2896,9 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .mob Venture Co. Drudger
     .mob Overseer Glibby
     .isOnQuest 863
+step
+    #optional
+    #label NorthBarrensSkip
 step << !Tauren !Hunter !Shaman/Skyborne
     #loop
     .goto 1413/1,-2879.48,781.48,0
@@ -2891,6 +2907,7 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .goto 1413/1,-2666.500,719.600,90,0
     .goto 1413/1,-2965.400,1009.100,90,0
     >>Mata a los |cRXP_ENEMY_Raptores|r. Despójalos para obtener sus |cRXP_LOOT_Cabezas|r
+    >>|cRXP_WARN_Omite este paso si aún no estás casi terminado|r
     .complete 869,1 --Raptor Head (12)
     .mob Sunscale Lashtail
     .mob Sunscale Screecher
@@ -2913,6 +2930,14 @@ step
     .turnin 869 >>Entrega la misión Raptores ladrones
     .accept 3281 >>Acepta la misión La plata robada
     .target Gazrog
+    .isQuestComplete 869
+step
+    #optional
+    .goto 1413/1,-2639.32,-436.00
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gazrog|r
+    .accept 3281 >>Acepta la misión La plata robada
+    .target Gazrog
+    .isQuestTurnedIn 869
 step
     .goto 1413/1,-2670.74,-482.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Sergra|r
@@ -2949,11 +2974,19 @@ step << Rogue
     .collect 7970,1,888,1 --E.C.A.C. (1)
     .collect 5060,1,888,1 --Thieves' Tools (1)
 step
+    .goto 1413/1,-3759.06,-902.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Petardol|r
     .turnin 902 >>Entrega la misión El churumbele
     .turnin 863 >> Entrega la misión La fuga
-    .target +Sputtervalve
+    .target Sputtervalve
+    .isQuestComplete 902
+    .isQuestComplete 863
+step
+    #optional
     .goto 1413/1,-3759.06,-902.18
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Petardol|r
+    .turnin 863 >> Entrega la misión La fuga
+    .target Sputtervalve
     .isQuestComplete 863
 step
     #optional
@@ -2961,6 +2994,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Petardol|r
     .turnin 902 >>Entrega la misión El churumbele
     .target Sputtervalve
+    .isQuestComplete 902
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3796.55,-985.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con  |cRXP_FRIENDLY_Vertipeluca|r
@@ -3025,6 +3059,7 @@ step
     .goto 1413/1,-3258.47,-2027.09
     >>Despoja la |cRXP_PICK_Plata robada|r del suelo
     .complete 3281,1 --Stolen Silver (1)
+    .isOnQuest 3281
 step
     #optional
     #completewith TestSeeds
@@ -3193,7 +3228,6 @@ step
     .target Apothecary Helbrim
     .isQuestComplete 848
 step
-    #label Xroadsturnins2
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mankrik|r, |cRXP_FRIENDLY_Tonga|r, |cRXP_FRIENDLY_Sergra|r y |cRXP_FRIENDLY_Gazrog|r
     .turnin 4921 >>Entrega la misión Perdida en la batalla
     .accept 95774 >>Acepta la misión Su nombre es Olgra
@@ -3210,6 +3244,23 @@ step
     .turnin 3281 >>Entrega la misión La plata robada
     .target +Gazrog
     .goto 1413/1,-2639.32,-436.00
+    .isQuestComplete 3281
+step
+    #optional
+    #label Xroadsturnins2
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mankrik|r, |cRXP_FRIENDLY_Tonga|r y |cRXP_FRIENDLY_Sergra|r
+    .turnin 4921 >>Entrega la misión Perdida en la batalla
+    .accept 95774 >>Acepta la misión Her Name Is Olgra
+    .target +Mankrik
+    .goto 1413/1,-2641.35,-521.12
+    .turnin 877 >>Entrega la misión El Oasis Estancado
+    .accept 880 >>Acepta la misión Seres alterados
+    .target +Tonga Runetotem
+    .goto 1413/1,-2672.76,-544.77
+    .turnin 905 >>Entrega la misión Los segadores furiosos
+    .accept 3261 >>Acepta la misión Jorn Vidente del Cielo
+    .target +Sergra Darkthorn
+    .goto 1413/1,-2670.74,-482.61
 step
     #optional
     #completewith Hezrul
@@ -3256,7 +3307,7 @@ step
     .subzoneskip 378
     .target Devrak
     .cooldown item,6948,<0
-step
+step << skip
     .goto 1413/1,-1995.86,-2375.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Tabernero Byula|r
 	.vendor >>|cRXP_BUY_Vende la basura y luego reabastécete de comida y agua si es necesario|r << !Rogue !Warrior
@@ -4549,7 +4600,7 @@ RXPGuides.RegisterGuide([[
 step
     #sticky
     #completewith EnterWC
-    .goto 1414/1,-2216.5,-742.43,30 >>Ahora debes buscar un grupo para Cuevas de los Lamentos
+    .subzone 718 >>Ahora debes buscar un grupo para Cuevas de los Lamentos
 step << Warlock
     #completewith EnterWC
     .zone The Barrens >>Vuelve corriendo a Los Baldíos
@@ -4877,8 +4928,8 @@ step
     .goto 1413/1,-3692.48,-929.200
     .isOnQuest 1221
 step
-    .goto The Barrens,62.639,37.421,-1
-    .goto The Barrens,62.680,37.395,-1
+    .goto 1413/1,-3724.50,-915.76,-1--c:The Barrens,62.639,37.421
+    .goto 1413/1,-3728.66,-914.00,-1--c:The Barrens,62.680,37.395
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Fuzruckle|r o |cRXP_FRIENDLY_Zikkel|r
     .bankdeposit 6684,5897,5880 >> Deposita los siguientes objetos en tu banco:
     >>|T135474:0|t[Orden de husmeador Palo]

@@ -6769,10 +6769,10 @@ step << Alliance
     .target Denaaris Stargale::259084
     .accept 94947 >>Acepta la misión Bienvenido a Azeroth
 step << Alliance Druid
-    .goto 1416/0,385.700,385.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Archimago Ansirem Tejerruna::2543|r.
+    .goto 1416/0,455.400,444.700
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Alfina Nightgaze|r.
     .accept 94912 >>Acepta la misión Hijos de la naturaleza
-    .target Archmage Ansirem Runeweaver::2543
+    .target Alfina Nightgaze
 step << Alliance
     .goto 1416/0,445.93,450.00
     >>|TInterface/cursor/crosshair/interact.blp:20|tHaz clic en el |cRXP_PICK_Portal|r
@@ -7207,6 +7207,7 @@ step << Horde
 step << Horde
     .goto 1454/1,-4466.800,1954.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Kor'geld::3348|r
+    >>|cRXP_WARN_Está ubicado en el camino superior de The Arrastrar|r
     .accept 97242 >>Acepta la misión La mezcla de Yelmak
     .target Kor'geld::3348
 step << Horde
@@ -7424,7 +7425,7 @@ step << Horde !Hunter
     .goto 1420/0,-130.500,1907.800
     >>Mata |cRXP_ENEMY_Déspotas oscuros::275437|r y |cRXP_ENEMY_Neófitos oscuros|r. Despójalos para obtener los |cRXP_LOOT_Trozos de cristal necrótico|r
     >>|cRXP_LOOT_Los|r Trozos de cristal necróticos|cRXP_WARN_ también se pueden despojar del suelo|r
-    >>|cRXP_WARN_¡Ten cuidado! Estos enemigos golpean fuerte. Los |cRXP_ENEMY_Déspotas oscuros::275437|r también tienen una habilidad de lanzamiento instantáneo de 50-70 de daño|r
+    >>|cRXP_WARN_¡Ten cuidado! Estos mobs golpean fuerte. |cRXP_ENEMY_Dark Enforcers::275437|r también tienen una habilidad de lanzamiento instantáneo de 35-40 de daño|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer::275437
     .complete 96897,1 --|8/8 Dark Neophyte slain

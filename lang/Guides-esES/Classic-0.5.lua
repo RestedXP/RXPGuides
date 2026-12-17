@@ -29,7 +29,7 @@ step
     >>Obtén las |T132601:0|t[|cRXP_LOOT_Ataduras de elementos|r]. Este objeto se liga al equipar y cae como botín en |cFFfa9602Stratholme|r << Shaman
     >>Obtén los |T132612:0|t[|cRXP_LOOT_Brazales calígine|r]. Este objeto se liga al equipar y cae como botín en |cFFfa9602Cumbre de Roca Negra|r << Warlock
     >>Obtén los |T132617:0|t[|cRXP_LOOT_Brazales de valor|r]. Este objeto se liga al equipar y cae como botín en |cFFfa9602Cumbre de Roca Negra|r << Warrior
-    >>Como alternativa, cómpralos en la Casa de Subastas|cRXP_WARN_ << !sod
+    >>|cRXP_WARN_Alternativamente cómpralos en Auction House|r << !sod
     >>|cRXP_WARN_Como alternativa, cómpralos en la Casa de Subastas o a |cRXP_FRIENDLY_Pix Xizzix|r en Bahía del Botín a cambio de|r |T133799:0|t[|cRXP_FRIENDLY_Real de Minahonda deslustrado|r] << sod
     .collect 16714,1,8905,1 << Alliance Druid --Wildheart Bracers (x1)
     .collect 16681,1,8906,1 << Alliance Hunter --Beaststalker's Bindings (x1)
@@ -267,7 +267,7 @@ step
     >>Obtén el |T132505:0|t[|cRXP_LOOT_Cordón de elementos|r]. Este objeto se liga al equipar y cae como botín en |cFFfa9602Cumbre de Roca Negra|r << Shaman
     >>Obtén el |T132501:0|t[|cRXP_LOOT_Cinturón calígine|r]. Este objeto se liga al equipar y cae como botín en |cFFfa9602Stratholme|r << Warlock
     >>Obtén el |T132523:0|t[|cRXP_LOOT_Cinturón de valor|r]. Este objeto se liga al equipar y cae como botín en |cFFfa9602Cumbre de Roca Negra|r y |cFFfa9602Stratholme|r << Warrior
-    >>Como alternativa, cómpralos en la Casa de Subastas|cRXP_WARN_ << !sod
+    >>|cRXP_WARN_Alternativamente cómpralos en Auction House|r << !sod
     >>|cRXP_WARN_Como alternativa, cómpralos en la Casa de Subastas o a |cRXP_FRIENDLY_Pix Xizzix|r en Bahía del Botín a cambio de|r |T133799:0|t[|cRXP_FRIENDLY_Real de Minahonda deslustrado|r] << sod
     .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16680,1,8931,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -304,7 +304,7 @@ step
     >>Obtén los |T132945:0|t[|cRXP_LOOT_Guanteletes de elementos|r]. Este objeto se liga al equipar y cae como botín en |cFFfa9602Cumbre de Roca Negra Superior|r << Shaman
     >>Obtén los |T132966:0|t[|cRXP_LOOT_Brazaletes calígine|r]. Este objeto se liga al equipar y cae como botín en |cFFfa9602Scholomance|r << Warlock
     >>Obtén los |T132960:0|t[|cRXP_LOOT_Guanteletes de valor|r]. Este objeto se liga al equipar y cae como botín en |cFFfa9602Stratholme|r << Warrior
-    >>Como alternativa, cómpralos en la Casa de Subastas|cRXP_WARN_ << !sod
+    >>|cRXP_WARN_Alternativamente cómpralos en Auction House|r << !sod
     >>|cRXP_WARN_Como alternativa, cómpralos en la Casa de Subastas o a |cRXP_FRIENDLY_Pix Xizzix|r en Bahía del Botín a cambio de|r |T133799:0|t[|cRXP_FRIENDLY_Real de Minahonda deslustrado|r] << sod
     .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16676,1,8931,1 << Alliance Hunter --Beaststalker's Gloves (x1)
@@ -581,7 +581,7 @@ step << Alliance
     >>Necesitarás el |T132499:0|t[|cRXP_LOOT_Cinturón de devoto|r] y los |T132948:0|t[|cRXP_LOOT_Guantes de devoto|r] para entregar esta misión << Priest
     >>Necesitarás el |T132492:0|t[|cRXP_LOOT_Cinturón arte sombrío|r] y los |T132958:0|t[|cRXP_LOOT_Guantes arte sombrío|r] para entregar esta misión << Rogue
     >>Necesitarás el |T132501:0|t[|cRXP_LOOT_Cinturón calígine|r] y los |T132966:0|t[|cRXP_LOOT_Brazaletes calígine|r] para entregar esta misión << Warlock
-    >>Necesitarás el |T132523:0|t[|cRXP_LOOT_Cinturón de valor|r] y los |T132960:0|t[|cRXP_LOOT_Guanteletes de valor|r]r para entregar esta misión << Warrior
+    >>Necesitarás |T132523:0|t[|cRXP_LOOT_Cinturón de valor|r] y |T132960:0|t[|cRXP_LOOT_Guanteletes de valor|r] para entregar esta misión << Warrior
     .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16680,1,8931,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -634,7 +634,7 @@ step << Horde
     >>Necesitarás el |T132492:0|t[|cRXP_LOOT_Cinturón arte sombrío|r] y los |T132958:0|t[|cRXP_LOOT_Guantes arte sombrío|r] para entregar esta misión << Rogue
     >>Necesitarás el |T132505:0|t[|cRXP_LOOT_Cordón de elementos|r] y los |T132945:0|t[|cRXP_LOOT_Guanteletes de elementos|r] para entregar esta misión << Shaman
     >>Necesitarás el |T132501:0|t[|cRXP_LOOT_Cinturón calígine|r] y los |T132966:0|t[|cRXP_LOOT_Brazaletes calígine|r] para entregar esta misión << Warlock
-    >>Necesitarás el |T132523:0|t[|cRXP_LOOT_Cinturón de valor|r] y los |T132960:0|t[|cRXP_LOOT_Guanteletes de valor|r]r para entregar esta misión << Warrior
+    >>Necesitarás |T132523:0|t[|cRXP_LOOT_Cinturón de valor|r] y |T132960:0|t[|cRXP_LOOT_Guanteletes de valor|r] para entregar esta misión << Warrior
     .collect 16716,1,8927,1 << Horde Druid --Wildheart Belt (x1)
     .collect 16717,1,8927,1 << Horde Druid --Wildheart Gloves (x1)
     .collect 16680,1,8938,1 << Horde Hunter --Beaststalker's Belt (x1)
@@ -709,7 +709,7 @@ step
     >>Obtén las |T132536:0|t[|cRXP_LOOT_Botas de magister|r]. Las suelta |cRXP_ENEMY_Cantachimeneas Forresten|r (raro) en |cFFfa9602Stratholme|r << Mage
     >>|cRXP_WARN_Ten en cuenta que, antes del parche de Ahn'Qiraj, se supone que este objeto lo suelta el|r |cRXP_ENEMY_Jefe de correos Gassol|r<<Mage
     >>Obtén las |T132584:0|t[|cRXP_LOOT_Botas Forjaluz|r]. Las sueltan el |cRXP_ENEMY_Gran cruzado Dathrohan|r y |cRXP_ENEMY_Balnazzar|r en |cFFfa9602Stratholme|r << Paladin
-    >>Obtén las |T132539:0|t[|cRXP_LOOT_Sandalias de devoto|r]. Las suelta |cRXP_ENEMY_Maleki el Pálido|r en |cFFfa9602Stratholme| << Priest
+    >>Obtén |T132539:0|t[|cRXP_LOOT_Sandalias de devoto|r]. Lo suelta |cRXP_ENEMY_Maleki el Pálido|r en |cFFfa9602Stratholme|r << Priest
     >>Obtén las |T132542:0|t[|cRXP_LOOT_Botas arte sombrío|r]. Las suelta |cRXP_ENEMY_Traquesangre|r en |cFFfa9602Scholomance|r << Rogue
     >>Obtén las |T132592:0|t[|cRXP_LOOT_Botas de elementos|r]. Las suelta el |cRXP_ENEMY_Alto señor Omokk|r en |cFFfa9602Cumbre de Roca Negra Inferior|r << Shaman
     >>Obtén las |T132539:0|t[|cRXP_LOOT_Sandalias calígine|r]. Las suelta |cRXP_ENEMY_Baronesa Anastari|r en |cFFfa9602Stratholme|r << Warlock

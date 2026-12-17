@@ -2967,6 +2967,7 @@ step << Hunter/Shaman
 step << Hunter/Shaman
     .goto 1454/1,-4568.100,1855.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Kamari|r
+    >>|cRXP_WARN_Está ubicado en el camino superior de The Arrastrar|r
     .turnin 96877 >>Entrega la misión Pezuña de Halikor
     .target Kamari
     .isOnQuest 96877
@@ -3544,6 +3545,7 @@ step
 step
     .goto 1454/1,-4568.100,1855.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Kamari|r
+    >>|cRXP_WARN_Está ubicado en el camino superior de The Arrastrar|r
     .turnin 96877 >>Entrega la misión Pezuña de Halikor
     .target Kamari
     .isOnQuest 96877
@@ -3964,7 +3966,7 @@ step
     .goto 1420/0,-130.500,1907.800
     >>Mata |cRXP_ENEMY_Déspotas oscuros|r y |cRXP_ENEMY_Neófitos oscuros|r. Despójalos para obtener los |cRXP_LOOT_Trozos de cristal necrótico|r
     >>|cRXP_LOOT_Los|r Trozos de cristal necróticos|cRXP_WARN_ también se pueden despojar del suelo|r
-    >>|cRXP_WARN_¡Ten cuidado! Estos enemigos golpean fuerte. Los |cRXP_ENEMY_Déspotas oscuros|r también tienen una habilidad de lanzamiento instantáneo de 50-70 de daño|r
+    >>|cRXP_WARN_¡Ten cuidado! Estos enemigos golpean fuerte. |cRXP_ENEMY_Dark Enforcers|r también tienen una habilidad de daño instantáneo de 35-40|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain

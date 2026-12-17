@@ -1049,17 +1049,17 @@ step
 step
     #label Gordo2
     #loop
-    .goto 1420/0,496.96,2256.54,40,0
-    .goto 1420/0,571.07,2251.42,40,0
-    .goto 1420/0,660.09,2196.29,40,0
-    .goto 1420/0,740.97,2112.24,40,0
-    .goto 1420/0,824.57,2092.36,40,0
-    .goto 1420/0,945.22,2127.00,40,0
-    .goto 1420/0,1063.61,2201.710,40,0
-    .goto 1420/0,1133.65,2177.31,40,0
-    .goto 1420/0,1191.04,2198.10,40,0
-    .goto 1420/0,1191.04,2198.10,0
     .goto 1420/0,496.96,2256.54,0
+    .goto 1420/0,1191.04,2198.10,0
+    .goto 1420/0,1191.04,2198.10,40,0
+    .goto 1420/0,1133.65,2177.31,40,0
+    .goto 1420/0,1063.61,2201.710,40,0
+    .goto 1420/0,945.22,2127.00,40,0
+    .goto 1420/0,824.57,2092.36,40,0
+    .goto 1420/0,740.97,2112.24,40,0
+    .goto 1420/0,660.09,2196.29,40,0
+    .goto 1420/0,571.07,2251.42,40,0
+    .goto 1420/0,496.96,2256.54,40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gordo|r
     >>|cRXP_WARN_Es una abominación que patrulla por el camino a Rémol|r
     >>|cRXP_WARN_Selecciona "Necesito un reporte para el Ejecutor Zygand"|r
@@ -1155,7 +1155,8 @@ step
     #completewith BrillTurnin1
     .hs >> Usa tu Piedra de Hogar para ir a Rémol
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #hardcore
@@ -1209,6 +1210,7 @@ step
     .xp <7,1
 step << Mage
     #label MetaBook
+    .goto 1420/0,349.900,2262.000
     >>Despoja el |cRXP_PICK_Libro|r del estante
     .collect 208185,1 --The Apothecary's Metaphysical Primer (x1
 step
@@ -1640,7 +1642,8 @@ step
     #completewith Brill3
     .hs >> Usa tu Piedra de Hogar para ir a Rémol
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #completewith Brill3
@@ -1941,12 +1944,6 @@ step
     #softcore
     #completewith FoodandWater2
     .deathskip >> Muere y reaparece en el |cRXP_FRIENDLY_Ángel de la Resurrección|r
-    .xp <10,1
-step
-    #softcore
-    #completewith FoodandWater2
-    .subzone 159 >> Viaja de vuelta a Rémol
-    .xp >10,1
 step
     .goto 1420/0,403.42,2287.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Dillinger|r
@@ -2126,7 +2123,7 @@ step << Warlock
     >>Despoja |cRXP_PICK_Cofre de Perrine|r del suelo para obtener |T133733:0|t[Grimorio Egalin]
     .complete 1473,1 --Egalin's Grimoire (1)
 step << !Priest
-    #completewith UCHome
+    #completewith LogoutSkip1
     .goto 1458/0,714.8,1604.24,35,0
     .goto 1458/0,652.73,1623.44,35,0
     .goto 1458/0,634.02,1669.66,35,0
@@ -2372,19 +2369,12 @@ step
     .goto 1420/0,-130.500,1907.800
     >>Mata |cRXP_ENEMY_Déspotas oscuros|r y |cRXP_ENEMY_Neófitos oscuros|r. Despójalos para obtener los |cRXP_LOOT_Trozos de cristal necrótico|r
     >>|cRXP_LOOT_Los|r Trozos de cristal necróticos|cRXP_WARN_ también se pueden despojar del suelo|r
-    >>|cRXP_WARN_¡Ten cuidado! Estos enemigos golpean fuerte. Los |cRXP_ENEMY_Déspotas oscuros|r también tienen una habilidad de lanzamiento instantáneo de 50-70 de daño|r
+    >>|cRXP_WARN_¡Ten cuidado! Estos enemigos golpean fuerte. |cRXP_ENEMY_Dark Enforcers|r también tienen una habilidad de daño instantáneo de 35-40|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain
     .mob +Dark Neophyte
     .complete 96898,1 --|12/12 Necrotic Crystal Fragment
-step
-    .goto 1420/0,54.500,1996.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Hadric Harlson|r
-    .turnin 96897 >>Entrega la misión El Culto de los Malditos
-    .turnin 96898 >>Entrega la misión Los restos de la guerra
-    .accept 96899 >>Acepta la misión Fuerte de Bandarion
-    .target Hadric Harlson
 step
     #label ArriveBalnir
     .goto 1420/0,-423.96,1976.68
@@ -2427,6 +2417,22 @@ step
     .goto 1420/0,-354.800,2049.000
     >>Despoja la |cRXP_PICK_Tumbalíseas|r del suelo
     .complete 99142,1 --|5/5 Tomb Weed
+step
+    .goto 1420/0,73.800,2022.300
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Guardia de la Muerte Linnea::1495|r
+    >>|cRXP_WARN_Esto es un requisito previo para una misión de mazmorra|r
+    .turnin 356 >>Entrega la misión Patrulla de la retaguardia
+    .target Deathguard Linnea::1495
+    .accept 99156 >>Acepta la misión Patrulla de la retaguardia
+    .dungeon ROL
+step
+    .goto 1420/0,54.500,1996.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Hadric Harlson|r
+    .turnin 96897 >>Entrega la misión El Culto de los Malditos
+    .turnin 96898 >>Entrega la misión Los restos de la guerra
+    .accept 96899 >>Acepta la misión Fuerte de Bandarion
+    .target Hadric Harlson
+    .dungeon ROL
 step << Paladin
     #completewith ViciousVenom
     >>|cRXP_WARN_Guarda 10|r |T132889:0|t[Paño de lino] |cRXP_WARN_para una misión después. Asegúrate de no venderlo|r
@@ -2481,6 +2487,20 @@ step
     .complete 371,1 --Captain Vachon (1)
     .mob Captain Vachon
 step
+    #optional
+    #completewith next
+    >>Mata |cRXP_ENEMY_Nocturácnidas sañosas|r. Despójalas para obtener su |cRXP_LOOT_Veneno|r
+    .complete 369,1 --Vicious Night Web Spider Venom (4)
+    .mob Vicious Night Web Spider
+    .dungeon ROL
+step
+    .goto 1420/0,-765.200,2518.700
+    >>Mata al |cRXP_ENEMY_Riptear|r |cRXP_WARN_(nivel 13 élite)|r. Despójalo para obtener |T134339:0|t[|cRXP_LOOT_Riptear's Corazón|r]
+    >>|cRXP_WARN_Esto es un requisito previo para una misión de mazmorra|r
+    .complete 99156,1 --|1/1 Riptear's Heart
+    .mob Riptear
+    .dungeon ROL
+step
     #label ViciousVenom
     #requires Friars2
     #loop
@@ -2500,6 +2520,27 @@ step
     >>Mata |cRXP_ENEMY_Nocturácnidas sañosas|r. Despójalas para obtener su |cRXP_LOOT_Veneno|r
     .complete 369,1 --Vicious Night Web Spider Venom (4)
     .mob Vicious Night Web Spider
+step
+    .goto 1420/0,54.500,1996.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Hadric Harlson|r
+    .turnin 96897 >>Entrega la misión The Cult of the Maldito
+    .turnin 96898 >>Entrega la misión Remnants of Guerra
+    .accept 96899 >>Acepta la misión Bandarion Keep
+    .target Hadric Harlson
+    .dungeon !ROL
+step
+    .goto 1420/0,73.800,2022.300
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Guardia de la Muerte Linnea::1495|r
+    .turnin 356 >>Entrega la misión Patrulla de la retaguardia
+    .target Deathguard Linnea::1495
+    .dungeon !ROL
+step
+    .goto 1420/0,74.200,2022.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Guardia de la Muerte Linnea::1495|r
+    >>|cRXP_WARN_Esto es un requisito previo para una misión de mazmorra|r
+    .turnin 99156 >>Entrega la misión Patrulla de la retaguardia
+    .target Deathguard Linnea::1495
+    .dungeon ROL
 step << skip
     .goto 1420/0,-38.06,2569.54
     >>Despoja |cRXP_PICK_Libros de Gunther|r para obtener |cRXP_LOOT_El libro de hechizos del Exánime|r en la isla en el Lago Aguasclaras
@@ -2715,14 +2756,12 @@ step
     .goto 1420/0,2449.500,1857.600,10 >>Entra en la Cripta de Vallesombra
     .isOnQuest 99152,95314,99153
 step
-    #requires ShadowValeCrypt
     #completewith GlowingFragment
     >>Mata |cRXP_ENEMY_Merodeadores vallesombra|r y |cRXP_ENEMY_Místicos vallesombra|r. Despójalos para obtener sus |cRXP_LOOT_Huesos con resplandor tenue|r
     .complete 99152,1 --|6/6 Faintly Glowing Bone
     .mob Shadowvale Lurcher
     .mob Shadowvale Mystic
 step
-    #requires ShadowValeCrypt
     #completewith GlowingBones
     >>Despoja los |cRXP_PICK_Montones de madera|r del suelo << Paladin
     >>Despoja las |cRXP_PICK_Botellas de elixir susurrante|r en el suelo y en las paredes
@@ -2736,13 +2775,11 @@ step
     .accept 95328 >>Acepta la misión Residuo de horror susurrante
     .mob Whispering Horror
 step
-    #requires ShadowValeCrypt
     #label GlowingFragment
     .goto 1420/0,2592.400,1748.400
     >>Despoja el |cRXP_PICK_Fragmento de cristal resplandeciente|r del suelo
     .complete 99153,1 --|1/1 Glowing Crystal Fragment
 step
-    #requires ShadowValeCrypt
     #label GlowingBones
     .goto 1420/0,2556.100,1868.800
     >>Mata |cRXP_ENEMY_Merodeadores vallesombra|r y |cRXP_ENEMY_Místicos vallesombra|r. Despójalos para obtener sus |cRXP_LOOT_Huesos con resplandor tenue|r
@@ -2750,7 +2787,6 @@ step
     .mob Shadowvale Lurcher
     .mob Shadowvale Mystic
 step
-    #requires ShadowValeCrypt
     .goto 1420/0,2647.800,1815.500
     >>Despoja los |cRXP_PICK_Montones de madera|r del suelo << Paladin
     >>Despoja las |cRXP_PICK_Botellas de elixir susurrante|r en el suelo y en las paredes
@@ -2783,13 +2819,14 @@ step << Paladin
     .accept 94427 >>Acepta la misión Una lección de divinidad
     .target Danitha Morr
 step << !Paladin
-    #completewith BrillTurnin2
+    #completewith BandarionKeepSkip
     .hs >> Usa tu Piedra de Hogar para ir a Rémol
+    .subzoneskip 2119
     .subzoneskip 159
-    .bindlocation 1497,1
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step << !Paladin
-    #completewith BrillTurnin2
+    #completewith BandarionKeepSkip
     .subzone 159 >> Viaja de vuelta a Rémol
     .subzoneskip 159
     .cooldown item,6948,<0
@@ -2872,34 +2909,6 @@ step << Rogue
     .complete 1886,1 --Astor's Letter of Introduction (1)
     .unitscan Astor Hadren
     .isOnQuest 1886
-step << !Paladin
-    #label BrillTurnin2
-    .goto 1420/0,74.00,2022.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Linnea|r
-    .turnin 356 >>Entrega la misión Patrulla de la retaguardia
-    .target Deathguard Linnea
-step << !Paladin
-    .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Guardia de la Muerte Linnea::1495|r
-    >>|cRXP_WARN_Esta es una misión previa para "La furia de Rath'mael"|r
-    .turnin 356 >>Entrega la misión Patrulla de la retaguardia
-    .target Deathguard Linnea::1495
-    .accept 99156 >>Acepta la misión Patrulla de la retaguardia
-    .dungeon ROL
-step << !Paladin
-    .goto 1420/0,-765.200,2518.700
-    >>Mata al |cRXP_ENEMY_Riptear|r |cRXP_WARN_(nivel 13 élite)|r. Despójalo para obtener |T134339:0|t[|cRXP_LOOT_Riptear's Corazón|r]
-    >>|cRXP_WARN_Esta es una misión previa para "La furia de Rath'mael"|r
-    .complete 99156,1 --|1/1 Riptear's Heart
-    .mob Riptear
-    .dungeon ROL
-step << !Paladin
-    .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Guardia de la Muerte Linnea::1495|r
-    >>|cRXP_WARN_Esta es una misión previa para "La furia de Rath'mael"|r
-    .turnin 99156 >>Entrega la misión Patrulla de la retaguardia
-    .target Deathguard Linnea::1495
-    .dungeon ROL
 step << !Paladin
     #label EnterUC2
     #completewith Glix
@@ -3174,37 +3183,10 @@ step << Paladin
     --Paladin Ressurrect chain route
 
 step << Paladin
-    #completewith
+    #completewith PalaBrill
     .goto 1420/0,235.32,1883.89
     .zone Tirisfal Glades >> Sal de Entrañas
     .zoneskip Tirisfal Glades
-step << Paladin
-    .goto 1420/0,74.00,2022.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Linnea|r
-    .turnin 356 >>Entrega la misión Patrulla de la retaguardia
-    .target Deathguard Linnea
-step << Paladin
-    .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Guardia de la Muerte Linnea::1495|r
-    >>|cRXP_WARN_Esta es una misión previa para "La furia de Rath'mael"|r
-    .turnin 356 >>Entrega la misión Patrulla de la retaguardia
-    .target Deathguard Linnea::1495
-    .accept 99156 >>Acepta la misión Patrulla de la retaguardia
-    .dungeon ROL
-step << Paladin
-    .goto 1420/0,-765.200,2518.700
-    >>Mata al |cRXP_ENEMY_Riptear|r |cRXP_WARN_(nivel 13 élite)|r. Despójalo para obtener |T134339:0|t[|cRXP_LOOT_Riptear's Corazón|r]
-    >>|cRXP_WARN_Esta es una misión previa para "La furia de Rath'mael"|r
-    .complete 99156,1 --|1/1 Riptear's Heart
-    .mob Riptear
-    .dungeon ROL
-step << Paladin
-    .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Guardia de la Muerte Linnea::1495|r
-    >>|cRXP_WARN_Esta es una misión previa para "La furia de Rath'mael"|r
-    .turnin 99156 >>Entrega la misión Patrulla de la retaguardia
-    .target Deathguard Linnea::1495
-    .dungeon ROL
 step << Paladin
     .goto 1420/0,311.600,2251.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Shari Fontana|r
@@ -3212,6 +3194,7 @@ step << Paladin
     .target Shari Stilwell
     .xp <12,1
 step << Paladin
+    #label PalaBrill
     .goto 1420/0,347.600,2265.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Carolai Anise|r
     .turnin 95314 >>Entrega la misión Aquel elixir verde de Vallesombra
@@ -3747,24 +3730,6 @@ step
 step
     #label Shackles
     #completewith Yorick3
-    .goto 1421/0,1609.1399,798.6667,50,0,0
-    .goto 1421/0,1609.1399,798.6667,50,0
-    .goto 1421/0,1592.7599,783.2667,50,0
-    .goto 1421/0,1622.5799,760.0267,50,0
-    .goto 1421/0,1660.3799,795.3067,50,0
-    .goto 1421/0,1716.2399,819.6667,50,0
-    .goto 1421/0,1782.5999,819.9467,50,0
-    .goto 1421/0,1813.6799,850.4667,50,0
-    .goto 1421/0,1842.2399,907.8667,50,0
-    .goto 1421/0,1870.7999,990.1867,50,0
-    .goto 1421/0,1851.0599,1019.0267,50,0
-    .goto 1421/0,1830.4799,1052.6267,50,0
-    .goto 1421/0,1781.3399,1015.3867,50,0
-    .goto 1421/0,1707.4199,1008.3867,50,0
-    .goto 1421/0,1722.1199,952.6667,50,0
-    .goto 1421/0,1720.8599,875.3867,50,0
-    .goto 1421/0,1685.5799,847.1067,50,0
-    .goto 1421/0,1609.1399,798.6667,50,0
     >>Mata |cRXP_ENEMY_Glotones Furia Lunar|r y |cRXP_ENEMY_Almanegras Furia Lunar|r. Despójalos para obtener sus |cRXP_LOOT_Grilletes|r
     >>|cRXP_WARN_¡Ten cuidado! Los|r |cRXP_ENEMY_Almanegras Furia Lunar|r |cRXP_WARN_se enfurecen cuando están por debajo del 25% de salud. Mátalos rápidamente cuando están débiles|r
     .complete 423,1 --Glutton Shackle (6)
@@ -4067,7 +4032,16 @@ step
     .goto 1458/0,391.97,1442.87
     .dungeon ROL
 step
-    .goto 1458/0,334.02,1262.17--c:Undercity,56.2,96.2
+    #completewith next
+    .goto 1458/0,374.41,1464.82,10,0
+    .goto 1458/0,429.48,1409.26,10,0
+    .goto 1458/0,438.40,1376.62,10,0
+    .goto 1458/0,429.39,1340.83,10,0
+    .goto 1458/0,402.81,1315.17,10,0
+    .goto 1458/0,365.30,1304.410,10 >>Entra en el Barrio Real
+    .dungeon RFC
+step
+    .goto 1458/0,333.200,1287.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Varimathras|r
     .accept 5725 >>Acepta la misión Poder destructivo
     .target Varimathras
