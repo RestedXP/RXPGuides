@@ -939,14 +939,14 @@ step
     #xprate >1.49
     .goto Teldrassil,55.574,56.948
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .turnin 932 >> Rendez la quête Haine folle << !Hunter
     .turnin 2459 >> Rendez la quête Ferocitas le Mangeur de rêves
 step
     #xprate <1.5
     .goto Teldrassil,55.574,56.948
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
     .turnin 932 >> Rendez la quête Haine folle
     .turnin 2459 >> Rendez la quête Ferocitas le Mangeur de rêves
 step
@@ -1166,7 +1166,7 @@ step << !Rogue
     .target Denalan
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Denalan|r
     .use 5179 >> Utilisez le [|cRXP_LOOT_Moss-twined Heart|r] pour commencer la quête
-    .accept 927 >> Accept The Moss-twined Heart
+    .accept 927 >> Accept Les Moss-twined Heart
 	.turnin 927 >> Rendez la quête Le cœur moussu
     .itemcount 5179,1
 step << Hunter
@@ -1239,7 +1239,7 @@ step << Rogue
     .target Denalan
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Denalan|r
     .use 5179 >> Utilisez le [|cRXP_LOOT_Moss-twined Heart|r] pour commencer la quête
-    .accept 927 >> Accept The Moss-twined Heart
+    .accept 927 >> Accept Les Moss-twined Heart
 	.turnin 927 >> Rendez la quête Le cœur moussu
     .itemcount 5179,1
 step << Rogue
@@ -1359,7 +1359,7 @@ step
 step
     .isOnQuest 938
     .goto Teldrassil,38.32,34.36
-    >>|cRXP_WARN_Escort |cRXP_FRIENDLY_Mist|r to|r |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
+    >>|cRXP_WARN_Escortez |cRXP_FRIENDLY_Brume|r vers|r |cRXP_FRIENDLY_Sentinelle Arynia Eclairciel|r
     .complete 938,1
 step
     .isQuestComplete 938
@@ -1378,7 +1378,7 @@ step
     #xprate >1.49 << !Hunter
     #completewith harpies2
     >>Tuez les |cRXP_ENEMY_Bloodfeather Harpies|r. Dépouillez les pour leur |cRXP_LOOT_Belts|r
-    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent [Vague de soins] et [Éclair] qui inflige énormément de dégâts. Essayez de les tuer rapidement
+    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent |T136052:0|t[Vague de soins] et |T136048:0|t[Éclair] qui inflige des dégâts importants. Essayez de les tuer rapidement
     .complete 937,1 --Collect Bloodfeather Belt (x6)
     .mob Bloodfeather Harpy
     .mob Bloodfeather Rogue
@@ -1405,7 +1405,7 @@ step
     #xprate >1.49 << !Hunter
     .goto Teldrassil,33.619,29.819
     >>Tuez les |cRXP_ENEMY_Bloodfeather Harpies|r. Dépouillez les pour leur |cRXP_LOOT_Belts|r
-    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent [Vague de soins] et [Éclair] qui inflige énormément de dégâts. Essayez de les tuer rapidement
+    >>Les |cRXP_ENEMY_Bloodfeather Matriarchs|r lancent |T136052:0|t[Vague de soins] et |T136048:0|t[Éclair] qui inflige des dégâts importants. Essayez de les tuer rapidement
     .complete 937,1 --Collect Bloodfeather Belt (x6)
     .mob Bloodfeather Harpy
     .mob Bloodfeather Rogue

@@ -46,7 +46,7 @@ step
 step
     .goto Wetlands,10.69,60.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Innkeeper Helbrek|r
-    .home >> Liez votre Pierre de foyer au Port de Menethil
+    .home >> Liez votre Pierre de Foyer au Port de Menethil
     .target Innkeeper Helbrek
     .bindlocation 2104
 step
@@ -438,7 +438,7 @@ step << !NightElf !Draenei
     .bindlocation 2104,1
 step << NightElf/Draenei
     .goto Loch Modan,25.11,8.99
-    .hs >> |cRXP_WARN_Hearthstone back to Menethil or run there if you wish to travel to Ironforge via the website unstuck method|r
+    .hs >> |cRXP_WARN_Utilisez votre Pierre de foyer pour vous téléporter à Menethil ou courez-y si vous souhaitez vous rendre à Forgefer en utilisant le service de dépannage du site|r
     >>Voyagez à travers le tunnel Dun Algaz vers le Loch Modan si vous voulez aller à Ironforge à la marche
     .zoneskip Loch Modan --Completes if you run to Loch
     .subzoneskip 150 --Completes if u hearth to Menethil
@@ -460,7 +460,7 @@ step << NightElf/Draenei
 	.goto Loch Modan,19.85,63.04,40,0
 	.goto Dun Morogh,86.2,47.0
     >>Commencez à retirer votre équipement en courant vers Dun Morogh
-    .deathskip >> aggro the |cRXP_ENEMY_Scarred Crag Boars|r to die and respawn at the |cRXP_FRIENDLY_Spirit Healer|r once you are in Dun Morogh
+    .deathskip >> Attirez l'attention du |cRXP_ENEMY_Scarred Crag Boars|r pour mourir et réapparaître au |cRXP_FRIENDLY_Esprit Gardien des âmes|r une fois que vous êtes à Dun Morogh
     .mob Scarred Crag Boar
     .subzoneskip 150 --Completes if u hearth to Menethil
 step << skip --logout skip NightElf/Draenei
@@ -768,7 +768,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 #name 24-27 Carmines/Bois de la Pénombre
 #subgroup RestedXP Alliance 20-32
-#next 27-30 Paluns/Contreforts d'Hillsbrad;28-30 Duskwood
+#next 27-30 Paluns/Contreforts d'Hillsbrad;28-30 Bois de la Pénombre
 
 step
     .goto Stormwind City,55.21,7.04
@@ -783,7 +783,7 @@ step << Draenei
 step << Draenei
     .goto Stormwind City,78.508,18.312
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Emissary Taluun|r
-    .accept 9429 >> Accept Travel to Darkshire
+    .accept 9429 >> Accept Voyagez vers Goldshire
     .target Emissary Taluun
 step << Rogue
     .goto StormwindClassic,74.65,52.83
@@ -882,7 +882,7 @@ step
     #optional
     .goto Stormwind City,64.201,60.575
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Felicia Gump|r
-    >>|cRXP_WARN_If you do not plan on leveling your |T133971:0|t[Cooking] to at least 50, skip this step|r
+    >>|cRXP_WARN_Si vous n'avez pas l'intention de monter votre |T133971:0|t[Cuisine] à au moins 50, sautez cette étape|r
     >>|cRXP_BUY_Achetez les|r [Herbes aromatiques de Stormwind]
     .collect 2665,1,90,1 --Stormwind Seasoning Herbs (1)
     .target Felicia Gump
@@ -1201,7 +1201,7 @@ step
 step << Draenei
     .goto Duskwood,71.815,46.373
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anchorite Delan|r
-    .turnin 9429 >> Turn in Travel to Darkshire
+    .turnin 9429 >> Turn in Voyagez vers Goldshire
     .target Anchorite Delan
 step
     .goto Duskwood,75.302,48.046
@@ -2596,7 +2596,7 @@ step
 .dungeon Stockades
     #ah
     >>Ramassez les |cRXP_LOOT_Clara's Fresh Apples|r sur la table
-    >>Si vous avez besoin d'[Etoffe de soie] achetez-en à l'Hôtel des Ventes
+    >>Si vous avez toujours besoin d' [Etoffe de soie] vous pouvez en acheter à l'Hôtel des Ventes
     .complete 2746,2 -- Clara's Fresh Apple (2)
     .goto Elwynn Forest,33.952,57.162
     .complete 2746,1 -- Silk Cloth (3)
@@ -3137,7 +3137,7 @@ step
     .goto Wetlands,10.69,60.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Innkeeper Helbrek|r
     .target Innkeeper Helbrek
-    .home >> Liez votre Pierre de foyer au Port de Menethil
+    .home >> Liez votre Pierre de Foyer au Port de Menethil
     .bindlocation 2104
 step
     .goto Wetlands,10.585,60.592
@@ -4575,7 +4575,7 @@ step
 step
     .goto Stranglethorn Vale,38.237,4.034
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Nizzle|r
-    .fp Rebel >> Get the Rebel Camp flight path
+    .fp Rebel >> Apprenez le trajet aérien vers Camp Rebelle
     .target Nizzle
 step
     #completewith stvEnd2
@@ -5011,7 +5011,7 @@ step
 step
     .goto Wetlands,10.69,60.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Innkeeper Helbrek|r
-    .home >> Liez votre Pierre de foyer au Port de Menethil
+    .home >> Liez votre Pierre de Foyer au Port de Menethil
     .target Innkeeper Helbrek
     .bindlocation 2104
 step
@@ -5125,7 +5125,7 @@ step << Draenei !Paladin
 step << Shaman
     #completewith next
     .goto The Exodar,42.29,71.54
-    .zone The Exodar >> Enter The Exodar through the back entrance
+    .zone The Exodar >> Entrez à Exodar par l'entrée arrière
 step << Shaman
     #completewith next
     .goto The Exodar,27.90,29.43,10 >> Dirigez-vous vers |cRXP_FRIENDLY_Farseer Nobundo|r en haut de la rampe
@@ -5160,7 +5160,7 @@ step << Shaman
     #completewith next
     .goto The Exodar,68.351,63.490
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Stephanos|r
-    .fly Blood Watch >> Fly to Blood Watch
+    .fly Blood Watch >> Envolez-vous vers Le Guet du sang
     .target Stephanos
     .zoneskip Bloodmyst Isle
 step << Shaman
@@ -5284,11 +5284,11 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 << Alliance
-#name 28-30 Duskwood
+#name 28-30 Bois de la Pénombre
 #version 7
 #group RestedXP Guide TBC (A)
 #subgroup RestedXP Alliance 20-32
-#next 30-32 Hillsbrad
+#next 30-32 Hautebrande
 #xprate >1.49
 
 step << !Mage
@@ -5799,10 +5799,10 @@ step << !Mage
     .zoneskip Duskwood,1
 step
     #completewith next
-    .zone Stormwind City >> Return to Stormwind City
+    .zone Stormwind City >> Retour à Hurlevent
 step << Shaman
 	.goto Stormwind City,61.822,83.991
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Farseer Umbrua|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Long-voyante Umbrua|r
     .accept 10491 >> Acceptez la quête L'appel de l'air
 	.trainer >> Apprenez vos sorts de classe
     .target Farseer Umbrua
@@ -5946,7 +5946,7 @@ step << skip
     .goto StormwindClassic,60.5,12.3,0
     .link https://www.youtube.com/watch?v=M_tXROi9nMQ >> Cliquez ici pour un "logout skip" à l'intérieur du tram
     .zone Ironforge >> Prenez le tram pour Ironforge
-    >>Teleport to Ironforge instead if you have that spell trained << Mage
+    >>Téléportez-vous vers Forgefer à la place si vous avez ce sort entraîné << Mage
     .zoneskip Wetlands
 step
     .goto Ironforge,69.540,50.325
@@ -5964,7 +5964,7 @@ step << skip
 	.goto Ironforge,61.34,89.25
 	.train 197 >> Acheter la compétence pour porter des haches à deux mains << !Rogue
 	.train 266 >> Apprenez la compétence pour porter des Fusils << Hunter/Warrior/Rogue
-    .train 199 >> Acheter la compétence pour porter des masses à deux mains << Warrior/Shaman
+    .train 199 >> Achetez la compétence pour porter des masses à deux mains << Warrior/Shaman
     .train 198 >> Acheter la compétence pour porter des masses à une main << Rogue/Shaman
     .train 44 >> Acheter la compétence pour porter des haches à une main << Warrior wotlk/Shaman/Rogue wotlk
     .zoneskip Wetlands
@@ -6128,7 +6128,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 #group RestedXP Guide TBC (A)
 #subgroup RestedXP Alliance 20-32
-#name 30-32 Hillsbrad
+#name 30-32 Hautebrande
 #next 32-33 Les Salines
 #xprate >1.49
 
@@ -6149,7 +6149,7 @@ step
     .goto Wetlands,10.69,60.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Innkeeper Helbrek|r
     .target Innkeeper Helbrek
-    .home >> Liez votre Pierre de foyer au Port de Menethil
+    .home >> Liez votre Pierre de Foyer au Port de Menethil
     .bindlocation 2104
 step
     .goto Wetlands,10.585,60.592
@@ -6168,7 +6168,7 @@ step
     .mob Tapoke "Slim" Jahn
 step
     .goto Wetlands,10.795,59.616
-    >>Courez vite à l'extérieur !
+    >>Sortez rapidement !
     >>|cRXP_WARN_Vainquez contre |cRXP_ENEMY_Tapoke "Slim" Jahn|r. |cRXP_ENEMY_Slim's Friend|r s'enfuira une fois que |cRXP_ENEMY_Tapoke "Slim" Jahn|r se rendra|r
     >>|cRXP_WARN_Utilisez n'importe lequel contrôle des foules (CC) sur |cRXP_ENEMY_Slim's Friend|r si nécessaire|r
     .complete 1249,1 --1/1 Defeat Tapoke Jahn
@@ -6300,7 +6300,7 @@ step << Draenei !Paladin
 step << Shaman
     #completewith next
     .goto The Exodar,42.29,71.54
-    .zone The Exodar >> Enter The Exodar through the back entrance
+    .zone The Exodar >> Entrez à Exodar par l'entrée arrière
 step << Shaman
     #completewith next
     .goto The Exodar,27.90,29.43,10 >> Dirigez-vous vers |cRXP_FRIENDLY_Farseer Nobundo|r en haut de la rampe
@@ -6335,7 +6335,7 @@ step << Shaman
     #completewith next
     .goto The Exodar,68.351,63.490
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Stephanos|r
-    .fly Blood Watch >> Fly to Blood Watch
+    .fly Blood Watch >> Envolez-vous vers Le Guet du sang
     .target Stephanos
     .zoneskip Bloodmyst Isle
 step << Shaman
@@ -6426,7 +6426,7 @@ step << Draenei
     .zoneskip Wetlands
     .bindlocation 2104,1
 step << Shaman
-    .cast 556 >> |T136010:0|t[Astral Recall] to Wetlands
+    .cast 556 >> |T136010:0|t[Rappel astral] vers Les Paluns
     .cooldown spell,556,>0,1
     .zoneskip Wetlands
 step << Draenei
@@ -6674,7 +6674,7 @@ step << Hunter
     .goto Hillsbrad Foothills,56.6,53.8
     >>|cRXP_WARN_Lancez|r |T132164:0|t[Apprivoiser la bête] |cRXP_WARN_sur une |cRXP_ENEMY_Ancienne Rampemousse|r pour le dompter|r -- .tame 2348
     .train 17264 >>Attaquez des créatures pour apprendre [Morsure (Rang 4)]
-    .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_Cliquez ici pour plus d'information sur le dressage des familiers|r
+    .link https://www.wow-petopia.com/classic/training.php >> Cliquez ici pour plus d'information sur le dressage des familiers
 	.unitscan Elder Moss Creeper
 step
     #loop

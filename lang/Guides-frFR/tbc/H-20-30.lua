@@ -91,16 +91,16 @@ step << !Shaman !Troll !Orc
 step << !Shaman
     .goto Orgrimmar,31.62,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thrall|r
-    .turnin 9626 >> Turn in Meeting the Warchief << BloodElf
+    .turnin 9626 >> Rendez Meeting the Warchief << BloodElf
     --.accept 9627 >> Accept Allegiance to the Horde << BloodElf
-    .turnin 9813 >> Turn in Meeting the Warchief << !BloodElf
+    .turnin 9813 >> Rendez Meeting the Warchief << !BloodElf
     .target Thrall
     .isOnQuest 9626 << BloodElf
     .isOnQuest 9813 << !BloodElf
 step << BloodElf
     .goto Orgrimmar,31.62,38.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dawnsinger|r
-    .accept 9428 >> Accept Report to Splintertree Post
+    .accept 9428 >> Accept Voyagez au poste de Bois-brisé
     .target Ambassador Dawnsinger
     .isQuestTurnedIn 9626
 step << Paladin
@@ -135,7 +135,7 @@ step << Priest
 step << Rogue
     .goto Orgrimmar,43.05,53.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Shenthul|r
-    .turnin 10794 >> Turn in Rogues of the Shattered Hand
+    .turnin 10794 >> Rendez Rogues of the Shattered Hand
     .accept 2460 >> Acceptez la quête Le Salut brisé
     .target Shenthul
 step << Rogue
@@ -193,8 +193,8 @@ step << skip --Warlock
 step << skip --Warlock
     .goto Orgrimmar,63.65,49.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Magar|r
-    .turnin 65601 >> Turn in Love Hurts
-    .accept 65610 >> Accept Wish You Were Here
+    .turnin 65601 >> Rendez Love Hurts
+    .accept 65610 >> Acceptez Wish You Were Here
     .target Magar
 step << Mage
     #completewith next
@@ -966,7 +966,7 @@ step << !Tauren
     .subzoneskip 378,1
 step << Warlock
     #completewith next
-    >>Kill |cRXP_ENEMY_Bristleback Quilboars|r. Loot them for their |cRXP_LOOT_Tusks|r
+    >>Tuez les |cRXP_ENEMY_Quilboars Dos-hirsutes|r. Ramassez-les pour leurs |cRXP_LOOT_Défenses|r
     >>Gardez tous les [|cRXP_LOOT_Joyau de sang|r] que vous récupérez
 	.complete 878,1 --Kill Bristleback Water Seeker (x6)
     .mob +Bristleback Water Seeker
@@ -999,7 +999,7 @@ step
     .goto The Barrens,43.11,48.70,60,0
     .goto The Barrens,43.40,52.22,60,0
     .goto The Barrens,43.00,55.21,60,0
-    >>Kill |cRXP_ENEMY_Bristleback Quilboars|r. Loot them for their |cRXP_LOOT_Tusks|r
+    >>Tuez les |cRXP_ENEMY_Quilboars Dos-hirsutes|r. Ramassez-les pour leurs |cRXP_LOOT_Défenses|r
     >>Gardez tous les [|cRXP_LOOT_Joyau de sang|r] que vous récupérez
 	.complete 878,1 --Kill Bristleback Water Seeker (x6)
     .mob +Bristleback Water Seeker
@@ -1248,7 +1248,7 @@ step
     #label Zamah
     .goto Thunder Bluff,28.55,25.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Clarice|r
-    >>Elle patrouille aux alentours
+    >>Elle patrouille dans les alentours
     .accept 264 >> Acceptez la quête Jusqu'à ce que la mort nous sépare
     .target Clarice Foster
 step << Shaman
@@ -2372,7 +2372,7 @@ step
     #xprate <1.5
     #completewith EnterBFD
     .goto Ashenvale,11.56,34.29,0
-    >>|cRXP_WARN_Optionally talk to|r |cRXP_FRIENDLY_Je'neu Sancrea|r |cRXP_WARN_back at Zoram'gar Outpost to get another BFD follow-up quest|r
+    >>|cRXP_WARN_Optionnellement parlez à|r |cRXP_FRIENDLY_Je'neu Sancrea|r |cRXP_WARN_à Avant-poste de Zoram'gar pour obtenir une autre quête de suivi BFD|r
     .turnin 6564 >>Rendez la quête Allégeance aux Dieux très anciens
     .accept 6565 >>Acceptez la quête Allégeance aux Dieux très anciens
     .target Je'neu Sancrea
@@ -2517,7 +2517,7 @@ step
     #xprate >1.49
     #completewith EnterBFD
     .goto Ashenvale,11.56,34.29,0
-    >>|cRXP_WARN_Optionally talk to|r |cRXP_FRIENDLY_Je'neu Sancrea|r |cRXP_WARN_back at Zoram'gar Outpost to get another BFD follow-up quest|r
+    >>|cRXP_WARN_Optionnellement parlez à|r |cRXP_FRIENDLY_Je'neu Sancrea|r |cRXP_WARN_à Avant-poste de Zoram'gar pour obtenir une autre quête de suivi BFD|r
     .turnin 6564 >>Rendez la quête Allégeance aux Dieux très anciens
     .accept 6565 >>Acceptez la quête Allégeance aux Dieux très anciens
     .target Je'neu Sancrea
@@ -2581,19 +2581,19 @@ step
     .dungeon BFD
 step
     #completewith BFDTurnins
-    .zone Ashenvale >>Exit the dungeon
+    .zone Ashenvale >>Quittez le donjon
     >>Tuez |cRXP_ENEMY_Aku'mai|r en premier si vous le voulez. C'est le dernier boss du donjon
     .dungeon BFD
 step
     #xprate <1.5
     #optional
     #completewith ZoramTurnins
-    .subzone 2897 >>Travel to Zoram'gar Outpost
+    .subzone 2897 >>Rendez-vous à Avant-poste de Zoram'gar
 step
     #xprate >1.49
     #optional
     #completewith ZoramTurnins
-    .subzone 2897 >>Travel to Zoram'gar Outpost
+    .subzone 2897 >>Rendez-vous à Avant-poste de Zoram'gar
     .dungeon BFD
 step
     #xprate <1.5
@@ -2680,12 +2680,12 @@ step
     #xprate <1.5
     #optional
     #completewith JourneytoTM
-    .destroy 16784 >>|cRXP_WARN_Delete your remaining|r |T134133:0|t[|cRXP_LOOT_Sapphire of Aku'Mai|r] |cRXP_WARN_as they're no longer needed|r
+    .destroy 16784 >>|cRXP_WARN_Supprimez vos|r |T134133:0|t[|cRXP_LOOT_Saphir d'Aku'Mai|r] |cRXP_WARN_restants puisqu'ils ne sont plus nécessaires|r
 step
     #xprate >1.49
     #optional
     #completewith JourneytoTM
-    .destroy 16784 >>|cRXP_WARN_Delete your remaining|r |T134133:0|t[|cRXP_LOOT_Sapphire of Aku'Mai|r] |cRXP_WARN_as they're no longer needed|r
+    .destroy 16784 >>|cRXP_WARN_Supprimez vos|r |T134133:0|t[|cRXP_LOOT_Saphir d'Aku'Mai|r] |cRXP_WARN_restants puisqu'ils ne sont plus nécessaires|r
     .dungeon BFD
 step
     #xprate <1.5
@@ -3360,7 +3360,7 @@ step
 step
     .goto Silverpine Forest,45.62,42.58
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Karos|r
-    .fp Sepulcher >> Get The Sepulcher flight path
+    .fp Sepulcher >> Get Les Sepulcher flight path
     .target Karos Razok
 step
     .goto Silverpine Forest,44.22,39.81
@@ -3375,7 +3375,7 @@ step
     .target Apothecary Renferrel
 step
     .goto Silverpine Forest,43.43,40.85
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Hadrec|r downstairs in the crypt
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Hadrec|r en bas dans la crypte
     .accept 1098 >>Acceptez la quête Des nécrotraqueurs à Ombrecroc
     .target High Executor Hadrec
     .dungeon SFK
@@ -3524,7 +3524,7 @@ step
 step << BloodElf
     .goto Hillsbrad Foothills,62.58,20.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Duskingdawn|r
-    .turnin 9425 >> Turn in Report to Tarren Mill
+    .turnin 9425 >> Turn in Retournez à Moulin-de-Tarren
     .target Advisor Duskingdawn
     .isOnQuest 9425
 step
@@ -4540,20 +4540,25 @@ step
     #ah
     .goto Orgrimmar,55.59,62.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Thathung|r
-    >>|cRXP_BUY_Achetez les|r |T134332:0|t[Pages du manuel d'utilisation du Déchiqueteur] |cRXP_BUY_à l'Hôtel des ventes si elles sont disponibles|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_BUY_Achetez les|r |T134332:0|t[Pages du manuel d'utilisation du Déchiqueteur] |cRXP_BUY_manquantes à l'Hôtel des ventes si elles sont disponibles|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_WARN_Combine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r] (NOT TRANSLATED IN :frFR YET)
+    >>|cRXP_WARN_Passez cette étape si vous n'arrivez pas à toutes les obtenir|r
 	.target Auctioneer Thathung
-	.collect 16645,1,6504,1 -- Page 1
-    .collect 16646,1,6504,1 -- Page 2
-    .collect 16647,1,6504,1 -- Page 3
-    .collect 16648,1,6504,1 -- Page 4
-    .collect 16649,1,6504,1 -- Page 5
-    .collect 16650,1,6504,1 -- Page 6
-    .collect 16651,1,6504,1 -- Page 7
-    .collect 16652,1,6504,1 -- Page 8
-    .collect 16653,1,6504,1 -- Page 9
-    .collect 16654,1,6504,1 -- Page 10
-    .collect 16655,1,6504,1 -- Page 11
-    .collect 16656,1,6504,1 -- Page 12
+    .collect 16642,1,6504,1 --Shredder Operating Manual - Chapter 1
+    .collect 16643,1,6504,1 --Shredder Operating Manual - Chapter 2
+    .collect 16644,1,6504,1 --Shredder Operating Manual - Chapter 3
+	--.collect 16645,1,6504,1 -- Page 1
+    --.collect 16646,1,6504,1 -- Page 2
+    --.collect 16647,1,6504,1 -- Page 3
+    --.collect 16648,1,6504,1 -- Page 4
+    --.collect 16649,1,6504,1 -- Page 5
+    --.collect 16650,1,6504,1 -- Page 6
+    --.collect 16651,1,6504,1 -- Page 7
+    --.collect 16652,1,6504,1 -- Page 8
+    --.collect 16653,1,6504,1 -- Page 9
+    --.collect 16654,1,6504,1 -- Page 10
+    --.collect 16655,1,6504,1 -- Page 11
+    --.collect 16656,1,6504,1 -- Page 12
 step << Paladin
     #optional
     .goto Orgrimmar,32.29,35.74
@@ -4716,7 +4721,7 @@ RXPGuides.RegisterGuide([[
 #name 25-27 Orneval
 #version 7
 #subgroup RestedXP Horde 1-30
-#next 27-30 South Barrens/Thousand Needles
+#next 27-30 South Barrens/Mille pointes
 
 step << Rogue
     #optional
@@ -4802,7 +4807,7 @@ step
     .accept 6503 >> Acceptez la quête Les estafettes d'Ashenvale
     .target +Kuray'bin
     .goto Ashenvale,71.10,68.12
-    .turnin 9428 >> Turn in Report to Splintertree Post << BloodElf
+    .turnin 9428 >> Turn in Voyagez au poste de Bois-brisé << BloodElf
     .target +Advisor Sunsworn << BloodElf
     .goto Ashenvale,71.33,67.69 << BloodElf
     .isOnQuest 9428 << BloodElf
@@ -4927,7 +4932,7 @@ step
     .goto Ashenvale,68.34,75.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Torek|r pour commencer une escorte
     >>|cRXP_FRIENDLY_Torek|r a un temps de réapparition de 5 minutes
-    .accept 6544 >> Acceptez la quête L'assaut de Torek
+    .accept 6544,1 >> Acceptez la quête L'assaut de Torek
     .target Torek
 step
     .goto Ashenvale,66.08,74.50,60,0
@@ -4941,6 +4946,7 @@ step
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step
     .goto Ashenvale,59.73,62.81,80,0
     .goto Ashenvale,62.99,44.16,50 >> Voyagez vers l'entrée de l'ouest pour aller au défilé de la Nuit
@@ -5257,7 +5263,7 @@ step
     .line Ashenvale,71.46,70.10,72.08,70.47,72.50,70.60,72.94,70.67,73.33,70.61,74.36,70.10,74.86,70.06,75.26,69.96,75.94,69.80,76.11,68.95,76.93,68.04,77.35,66.96,77.60,66.33,77.93,65.93,78.24,65.72
     >>Tuez |cRXP_ENEMY_Sharptalon|r. Dépouillez-le pour sa [|cRXP_LOOT_Sharptalon's Claw|r] et utilisez-la pour commence la quête
     >>|cRXP_WARN_Attention !|r |cRXP_ENEMY_Serres-tranchantes|r |cRXP_WARN_est de niveau 31 et patrouille aux alentours. Vous pouvez l'attirer jusqu'au Poste de Bois-Brisé ou jusqu'au Campement des Réprouvés si vous avez du mal à le tuer. Si vous le faites, assurez-vous d'infliger plus de 50% des dégâts pour le valider|r
-    >>|cRXP_WARN_Skip this if you are unable to kill him|r
+    >>|cRXP_WARN_Passez ceci si vous ne pouvez pas le tuer|r
     .collect 16305,1,2 --Sharptalon's Claw (1)
     .accept 2 >> Acceptez la quête La griffe de Serres-tranchantes
     .unitscan Sharptalon
@@ -5267,6 +5273,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ertog|r
     .turnin 6544 >> Rendez la quête L'assaut de Torek
     .target Ertog Ragetusk
+    .isQuestComplete 6544
 step
     .goto Ashenvale,73.78,61.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Senani|r
@@ -5502,7 +5509,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 #group RestedXP Guide TBC (H)
 << Horde
-#name 27-30 South Barrens/Thousand Needles
+#name 27-30 South Barrens/Mille pointes
 #version 7
 #subgroup RestedXP Horde 1-30
 #next 30-33 Hautebrande/Arathi partie 1
@@ -5511,7 +5518,7 @@ step << Shaman/Warrior
     #ah
     .goto Thunder Bluff,54.06,57.25
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Delgo|r
-    .vendor >> |cRXP_BUY_Achetez une|r [Hache impitoyable] |cRXP_BUY_à Delgo si elle est disponible et que vous ne l'avez pas encore|r
+    .vendor >> |cRXP_BUY_Achetez une|r [Hache impitoyable] |cRXP_BUY_à Ott si elle est disponible et que vous ne l'avez pas encore|r
     >>Sinon, vous pouvez vérifier à l'Hôtel des Ventes si vous trouvez une meilleure baguette
     .money <3.0195
     .itemStat 16,QUALITY,<7
@@ -5523,7 +5530,7 @@ step << Shaman/Warrior
     #ssf
     .goto Thunder Bluff,54.06,57.25
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Delgo|r
-    .vendor >> |cRXP_BUY_Achetez une|r [Hache impitoyable] |cRXP_BUY_à Ott si elle est disponible et que vous ne l'avez pas encore|r
+    .vendor >> |cRXP_BUY_Achetez une|r [Hache impitoyable] |cRXP_BUY_à Delgo si elle est disponible et que vous ne l'avez pas encore|r
     .money <3.0195
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<21.0
@@ -6300,7 +6307,7 @@ step
     .isQuestComplete 1144
     .dungeon RFK
 step
-    .zone The Barrens >>Exit RFK
+    .zone The Barrens >>Quittez RFK
     .zoneskip Thousand Needles
     .zoneskip Thunder Bluff
     .dungeon RFK
@@ -6338,8 +6345,8 @@ step
     .isQuestAvailable 4821,4841,1149
 step
     .goto Thousand Needles,46.1,50.5
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Elosai|r
-    .accept 9431 >> Accept A Different Approach
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Elosai|r
+    .accept 9431 >> Acceptez la quête Une approche différente
     .target Magistrix Elosai
 step
     .goto Thousand Needles,46.00,50.80
@@ -6620,7 +6627,7 @@ step
     .goto Thousand Needles,26.69,55.62,15,0
     .goto Thousand Needles,25.90,55.23
     >>Tuez |cRXP_ENEMY_Grenka Bloodscreech|r. Dépouillez-la pour sa |cRXP_LOOT_Grenka's Claw|r
-    >>|cRXP_WARN_This quest was nerfed in TBC. No adds will spawn|r
+    >>|cRXP_WARN_Cette quête a été affaiblie dans TBC. Aucun renfort ne réapparaîtra|r
     .complete 1150,1 --Collect Grenka's Claw (x1)
     .mob Grenka Bloodscreech
     .isOnQuest 1150
@@ -6741,8 +6748,8 @@ step
 step
     .goto Thousand Needles,21.43,32.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Wizlo|r
-    .turnin 9431 >> Turn in A Different Approach
-    .accept 9433 >> A Dip in the Moonwell
+    .turnin 9431 >> Rendez la quête Une approche différente
+    .accept 9433 >> Puiser dans le puits de lune
     .accept 5151 >> Acceptez la quête Hypercapaciteur bidulotron
     .target Wizlo Bearingshiner
 step
@@ -6865,8 +6872,8 @@ step
 step
     .goto Thousand Needles,21.43,32.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Wizlo|r
-    .turnin 9433 >> Turn in A Dip in the Moonwell
-    .accept 9434 >> Accept Testing the Tonic
+    .turnin 9433 >> Rendez A Dip in the Moonwell
+    .accept 9434 >> Acceptez Testing the Tonic
     .turnin 5151 >> Rendez la quête Hypercapaciteur bidulotron
     .target Wizlo Bearingshiner
     .isQuestComplete 5151
@@ -6874,8 +6881,8 @@ step
     #optional
     .goto Thousand Needles,21.43,32.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Wizlo|r
-    .turnin 9433 >> Turn in A Dip in the Moonwell
-    .accept 9434 >> Accept Testing the Tonic
+    .turnin 9433 >> Rendez A Dip in the Moonwell
+    .accept 9434 >> Acceptez Testing the Tonic
     .target Wizlo Bearingshiner
 step
     #loop
@@ -7190,7 +7197,7 @@ step << Rogue
 step << Rogue
     #ah
     .goto Thunder Bluff,53.00,56.63
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Kard|r|cRXP_BUY_. Achetez une|r [Main Gauche] |cRXP_BUY_à Kard et équipez-la en main gauche|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Kard|r|cRXP_BUY_. Achetez une|r [Main Gauche] |cRXP_BUY_à Kard et mettez-la dans votre main gauche|r
     >>Sinon, vous pouvez vérifier à l'Hôtel des Ventes si vous trouvez une meilleure arme
     .collect 2526,1,1153,1 --Collect Main Gauche (1)
     .money <2.0353
@@ -7202,7 +7209,7 @@ step << Rogue
 step << Rogue
     #ssf
     .goto Thunder Bluff,53.00,56.63
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Kard|r|cRXP_BUY_. Achetez une|r [Main Gauche] |cRXP_BUY_à Kard et mettez-la dans votre main gauche|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Parlez à|r |cRXP_FRIENDLY_Kard|r|cRXP_BUY_. Achetez une|r [Main Gauche] |cRXP_BUY_à Kard et équipez-la en main gauche|r
     .collect 2526,1,1153,1 --Collect Main Gauche (1)
     .money <2.0353
     .target Kard Ragetotem
@@ -7341,7 +7348,7 @@ step
     #optional
     .goto Dustwallow Marsh,36.41,31.88
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Krog|r
-    .turnin 1251 >> Rendez la quête Le Bouclier noir
+    .turnin 1251 >> Rendez Le Bouclier noir
     .accept 1321 >> Acceptez Le Bouclier noir
     .target Krog
     .isOnQuest 1251
@@ -7356,7 +7363,7 @@ step
     #optional
     .goto Dustwallow Marsh,36.50,30.80
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Do'gol|r
-    .turnin 1321 >> Rendez la quête Le Bouclier noir
+    .turnin 1321 >> Rendez Le Bouclier noir
     .target Do'gol
     .isQuestTurnedIn 1251
 step << Warrior/Shaman
@@ -7426,7 +7433,7 @@ step
 step
     .goto Thousand Needles,46.1,50.5
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Longhorn|r
-    .turnin 9434 >> Turn in Testing the Tonic
+    .turnin 9434 >> Rendez Testing the Tonic
     .target Magistrix Elosai
 step
     #softcore
@@ -7497,12 +7504,12 @@ step
     .maxlevel 31
 step
     .goto Thousand Needles,33.80,39.90
-    >>Open the |cRXP_PICK_Document Chest|r inside the big tent. Loot it for |cRXP_LOOT_Secret Note #2|r
+    >>Ouvrez le |cRXP_PICK_Document Chest|r à l'intérieur de la grande tente. Ramassez la |cRXP_LOOT_Secret Note #1|r
     .complete 5064,2 --Secret Note #2 (1)
     .maxlevel 31
 step
     .goto Thousand Needles,39.20,41.60
-    >>Open the |cRXP_PICK_Document Chest|r inside the tent on the eastern plateau. Loot it for |cRXP_LOOT_Secret Note #3|r
+    >>Ouvrez le |cRXP_PICK_Document Chest|r à l'intérieur de la tente sur le plateau à l'est. Ramassez la |cRXP_LOOT_Secret Note #1|r
     .complete 5064,3 --Secret Note #3 (1)
     .maxlevel 31
 step
@@ -7738,7 +7745,7 @@ step
     .abandon 5088 >>Abandonnez la quête Arikara
 step
     #optional
-    .abandon 1152 >>Abandon Test of Lore
+    .abandon 1152 >>Abandonnez la quête L'épreuve de la Connaissance
 step
     #optional
     .goto Thousand Needles,43.12,36.86

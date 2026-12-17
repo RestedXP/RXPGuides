@@ -4774,7 +4774,7 @@ step << Rogue
     #optional
     #completewith QuarryEnd
     #requires Gladius
-    .equip 17,2494 >> Équipez le [Stylet] dans votre main gauche
+    .equip 17,2494 >> |cRXP_WARN_Equipez le|r |T135641:0|t[Stylet] |cRXP_WARN_dans votre main gauche|r
     .use 2494
     .itemcount 2494,1
     .itemStat 17,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -4799,7 +4799,7 @@ step
 step << Warrior/Paladin/Rogue
     .goto Dun Morogh,69.324,55.456
     #requires RogueWep << Rogue
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dank Drizzlecut|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dank Coupebruine|r.
     .train 2575 >>Apprenez [Minage]
     >>Il sera utilisé avec votre [Forge] pour fabriquer les [Pierre à aiguiser brute] et les [Caillou brut] pour augmenter votre dégâts des armes
     >>Si vous ne voulez pas le faire, vous pouvez passer cette étape
