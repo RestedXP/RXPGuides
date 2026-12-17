@@ -2441,7 +2441,8 @@ function addon.settings:CreateAceOptionsPanel()
                         name = L("Emergency Actions"), -- TODO locale
                         type = "header",
                         width = "full",
-                        order = 3.0
+                        order = 3.0,
+                        hidden = not (addon.tips and addon.tips:CanEmergencyActions())
                     },
                     enableEmergencyActions = {
                         name = L("Enable Warning"), -- TODO locale
@@ -2450,7 +2451,8 @@ function addon.settings:CreateAceOptionsPanel()
                         order = 3.1,
                         disabled = function()
                             return not self.profile.enableTips
-                        end
+                        end,
+                        hidden = not (addon.tips and addon.tips:CanEmergencyActions())
                     },
                     emergencyThreshold = {
                         name = L("Threshold"), -- TODO locale
@@ -2464,7 +2466,8 @@ function addon.settings:CreateAceOptionsPanel()
                         disabled = function()
                             return not self.profile.enableTips or
                                        not self.profile.enableEmergencyActions
-                        end
+                        end,
+                        hidden = not (addon.tips and addon.tips:CanEmergencyActions())
                     },
                     enableEmergencyIconAnimations = {
                         name = L("Enable Animations"), -- TODO locale
@@ -2474,7 +2477,8 @@ function addon.settings:CreateAceOptionsPanel()
                         disabled = function()
                             return not self.profile.enableTips or
                                        not self.profile.enableEmergencyActions
-                        end
+                        end,
+                        hidden = not (addon.tips and addon.tips:CanEmergencyActions())
                     },
                     enableEmergencyScreenFlash = {
                         name = _G.SHOW_FULLSCREEN_STATUS_TEXT,
@@ -2486,7 +2490,8 @@ function addon.settings:CreateAceOptionsPanel()
                         disabled = function()
                             return not self.profile.enableTips or
                                        not self.profile.enableEmergencyActions
-                        end
+                        end,
+                        hidden = not (addon.tips and addon.tips:CanEmergencyActions())
                     },
                     dangerousMobsHeader = {
                         name = addon.gameVersion < 30000 and L("Dangerous Mobs Tracking") or L("Rare Tracker"),
