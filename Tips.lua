@@ -10,6 +10,7 @@ local IsSpellKnown = C_Spell and C_Spell.IsSpellKnown or _G.IsSpellKnown
 local IsPlayerSpell = C_Spell and C_Spell.IsPlayerSpell or _G.IsPlayerSpell
 local GetTime, GetMirrorTimerProgress = _G.GetTime, _G.GetMirrorTimerProgress
 local UnitHealth, UnitHealthMax, UnitIsDead = _G.UnitHealth, _G.UnitHealthMax, _G.UnitIsDead
+local CreateCurve = issecretvalue and UnitHealthPercent and C_CurveUtil and C_CurveUtil.CreateCurve
 local HasAction, GetActionInfo, GetMacroSpell = HasAction, GetActionInfo, GetMacroSpell
 local IsOnBarOrSpecialBar = C_ActionBar.IsOnBarOrSpecialBar
 local tinsert, fmt = tinsert, string.format
@@ -41,13 +42,13 @@ function addon.tips:Setup()
     self:RegisterEvent("MIRROR_TIMER_START")
     self:RegisterEvent("MIRROR_TIMER_STOP")
 
-    self:CatalogInventory()
-
-    self:RegisterEvent("PLAYER_STARTED_MOVING")
-    self:UpdateEmergencySpells()
-
-    self:CatalogActionBars()
-    self:RegisterEvent("ACTIONBAR_SLOT_CHANGED")
+    if self:CanEmergencyActions() then
+        self:CatalogInventory()
+        self:RegisterEvent("PLAYER_STARTED_MOVING")
+        self:UpdateEmergencySpells()
+        self:CatalogActionBars()
+        self:RegisterEvent("ACTIONBAR_SLOT_CHANGED")
+    end
 
     WorldFrame:HookScript("OnUpdate", self.CheckEvents)
 
@@ -55,6 +56,11 @@ function addon.tips:Setup()
         self:LoadDangerousMobs()
         self:RegisterEvent("ZONE_CHANGED_NEW_AREA")
     end
+end
+
+-- EmergencyActions requires UnitHealth and UnitMaxHealth to not be secret
+function addon.tips:CanEmergencyActions()
+    return not CreateCurve
 end
 
 function addon.tips:PLAYER_STARTED_MOVING()
@@ -114,7 +120,7 @@ function addon.tips.CheckEvents()
         end
     end
 
-    addon.tips:CheckEmergencyActions()
+    if addon.tips:CanEmergencyActions() then addon.tips:CheckEmergencyActions() end
 
     session.checkLast = GetTime()
 end
