@@ -1638,7 +1638,7 @@ step
 step
     >>|cRXP_WARN_Die Rune von|r |T135978:0|t[|cRXP_FRIENDLY_Vampirberührung|r] |cRXP_WARN_fällt vom letzten Boss des Dämonensturz, das in SoD hinzugefügt wurde. Fangt an, nach einer Gruppe zu suchen, während ihr nach Eschental geht.|r
     >>Falls ihr fliegt, fliegt zum Talendris-Punkt in Azshara statt nach Astranaar. Es liegt näher am Verlieseingang << Alliance
-    .zone Ashenvale >> Reist nach Eschental
+    .zone Ashenvale >> Reist nach Ashenvale
 step
     .goto Ashenvale,84.5,75.0,50 >> Geht zum Eingang des Dämonensturz-Verlieses
 step

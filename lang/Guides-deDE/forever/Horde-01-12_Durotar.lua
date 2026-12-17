@@ -2967,6 +2967,7 @@ step << Hunter/Shaman
 step << Hunter/Shaman
     .goto 1454/1,-4568.100,1855.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kamari|r
+    >>|cRXP_WARN_Er befindet sich auf dem oberen Pfad von Die Gasse|r
     .turnin 96877 >>Gebt die Quest Halikors Huf ab
     .target Kamari
     .isOnQuest 96877
@@ -3195,7 +3196,7 @@ RXPGuides.RegisterGuide([[
 --#groupid RXP-SRGCE-H1
 #defaultfor Troll/Orc
 #next 10-12 Tirisfal (Orc/Troll) << !Hunter !Shaman !Tauren !Skyborne
-#next 12-17 Das Brachland << Orc Hunter/Troll Hunter/Orc Shaman/Troll Shaman
+#next 12-17 das Brachland << Orc Hunter/Troll Hunter/Orc Shaman/Troll Shaman
 
 
 step << Shaman/Hunter
@@ -3544,6 +3545,7 @@ step
 step
     .goto 1454/1,-4568.100,1855.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kamari|r
+    >>|cRXP_WARN_Er befindet sich auf dem oberen Pfad von Die Gasse|r
     .turnin 96877 >>Gebt die Quest Halikors Huf ab
     .target Kamari
     .isOnQuest 96877
@@ -3964,7 +3966,7 @@ step
     .goto 1420/0,-130.500,1907.800
     >>Tötet |cRXP_ENEMY_Dunkler Vollstrecker|r und |cRXP_ENEMY_Dunkler Neophyt|r. Plündert sie für |cRXP_LOOT_Nekrotisches Kristallfragment|r
     >>|cRXP_LOOT_Nekrotische Kristallfragmente|r |cRXP_WARN_können auch vom Boden gelootet werden|r
-    >>|cRXP_WARN_Passt auf! Diese Mobs schlagen hart zu. |cRXP_ENEMY_Dunkler Vollstrecker|r haben auch eine sofort wirkende Fähigkeit mit 50-70 Schaden|r
+    >>|cRXP_WARN_Passt auf! Diese Gegner schlagen hart zu. |cRXP_ENEMY_Dark Enforcers|r haben außerdem eine Sofortzauber-Fähigkeit, die 35-40 Schaden verursacht|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain
@@ -4023,7 +4025,7 @@ step
 step
     #label LinneaTurnin
     .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Linnea::1495|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Todeswache Linnea::1495|r
     >>|cRXP_WARN_Dies ist eine Vorquest für "Der Zorn von Rath'mael"|r
     .turnin 356 >>Gebt die Quest Patrouille zur Rückendeckung ab
     .target Deathguard Linnea::1495
@@ -4038,7 +4040,7 @@ step
     .dungeon ROL
 step
     .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Linnea::1495|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Todeswache Linnea::1495|r
     >>|cRXP_WARN_Dies ist eine Vorquest für "Der Zorn von Rath'mael"|r
     .turnin 99156 >>Gebt die Quest Patrouille zur Rückendeckung ab
     .target Deathguard Linnea::1495
@@ -4159,7 +4161,7 @@ step << Warlock
     #optional
     #completewith next
     .goto 1420/0,726.06,1801.95
-    >>Beute |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
+    >>Plündert |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
     .complete 1473,1 --Egalin's Grimoire (1)
     .isQuestAvailable 1504
 step << Warlock

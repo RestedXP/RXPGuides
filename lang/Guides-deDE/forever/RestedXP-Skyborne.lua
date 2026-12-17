@@ -3238,7 +3238,7 @@ RXPGuides.RegisterGuide([[
 #next 13-15 Westfall << Alliance !Hunter
 #next 14-16 Dunkelküste << Alliance Hunter
 #next 12-14 Silberwald << Horde !Hunter
-#next 12-17 Das Brachland << Horde Hunter
+#next 12-17 das Brachland << Horde Hunter
 #internal
 
 step
@@ -7580,7 +7580,7 @@ step << Horde !Hunter
     .goto 1420/0,-130.500,1907.800
     >>Tötet |cRXP_ENEMY_Dunkler Vollstrecker::275437|r und |cRXP_ENEMY_Dunkler Neophyt|r. Plündert sie für |cRXP_LOOT_Nekrotisches Kristallfragment|r
     >>|cRXP_LOOT_Nekrotische Kristallfragmente|r |cRXP_WARN_können auch vom Boden gelootet werden|r
-    >>|cRXP_WARN_Passt auf! Diese Mobs schlagen hart zu. |cRXP_ENEMY_Dunkler Vollstrecker::275437|r haben auch eine sofort wirkende Fähigkeit mit 50-70 Schaden|r
+    >>|cRXP_WARN_Be careful! These mobs hit hard. |cRXP_ENEMY_Dark Enforcers::275437|r also have an instant cast 35-40 damage ability|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer::275437
     .complete 96897,1 --|8/8 Dark Neophyte slain

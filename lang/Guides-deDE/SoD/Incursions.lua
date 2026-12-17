@@ -347,7 +347,7 @@ RXPGuides.RegisterGuide([[
 #classic
 #season 2
 #group RestedXP Alptraum Incursion Dailies
-#name (40-49) Eschental Alptraum Incursion
+#name (40-49) Ashenvale Alptraumeinfall
 
 step
     #optional
@@ -358,7 +358,7 @@ step
     .xp >53,1
 step
     #ah
-    >>Kauft 10 |T132106:0|t[|cRXP_LOOT_Traumwurzel|r], 10 |T134306:0|t[|cRXP_LOOT_Traum-Energieerfüllte Drachenschuppen|r] und 10 |T133848:0|t[|cRXP_LOOT_Dummkopfs Goldstaub|r] vom Auktionshaus, bevor ihr nach Eschental geht
+    >>Kauft 10 |T132106:0|t[|cRXP_LOOT_Traumwurzel|r], 10 |T134306:0|t[|cRXP_LOOT_Traumerfüllte Drachenschuppen|r] und 10 |T133848:0|t[|cRXP_LOOT_Katzengoldstaub|r] vom Auktionshaus, bevor ihr nach Ashenvale geht
     >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr nicht in der Nähe eines Auktionshaus-Ortes seid, oder die Preise scheinen nicht lohnenswert. Diese drei Quests geben eine kombinierte Menge von 25.875 XP und 225 Ruf|r
     .collect 219444,10 --Dreamroot
     .collect 219446,10 --Dream-Infused Dragonscale
@@ -368,7 +368,7 @@ step
     #season 2
     #label travel
     .zone Ashenvale >> Reist nach Ashenvale. |cRXP_WARN_Stellt sicher, dass ihr genug Platz in eurem Questlog habt. Ihr werdet 12 bis 15 Quests gleichzeitig aus dem Alptraumeinfall halten müssen|r
-    >>Wenn ihr die Azshara-Flugroute habt, fliegt dorthin und lauft dann zu Eschental – das ist schneller als nach Astranaar zu fliegen << Alliance
+    >>Wenn ihr die Azshara-Flugroute habt, fliegt dorthin und lauft dann nash Ashenvale – das ist schneller als nach Astranaar zu fliegen << Alliance
     .maxlevel 53
 step
     .goto Ashenvale,88.9,42.0,65 >>Reist zum Smaragdgrüner-Alptraum-Portalgebiet im Nordosten von Eschental

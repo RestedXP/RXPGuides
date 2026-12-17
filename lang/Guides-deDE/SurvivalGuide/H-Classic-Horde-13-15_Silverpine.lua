@@ -756,7 +756,7 @@ step << Undead
     .goto Undercity,63.27,48.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
     .turnin 6322 >>Gebt die Quest Michael Garrett ab
-    .accept 6324 >>Akzeptiert die Quest Zurückkehren zu Podrig
+    .accept 6324 >>Akzeptiert die Quest Rückkehr zu Podrig
     .target Michael Garrett
 step
     #completewith GrimsonthePale
@@ -777,7 +777,7 @@ step << Undead
 step << Undead
     .goto Silverpine Forest,43.43,41.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Podrig|r
-    .turnin 6324 >>Gebt die Quest Zurückkehren zu Podrig ab
+    .turnin 6324 >>Gebt die Quest Rückkehr zu Podrig ab
 step
     .goto Silverpine Forest,43.98,39.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gwyn|r

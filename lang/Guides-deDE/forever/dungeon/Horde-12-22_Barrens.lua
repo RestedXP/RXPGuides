@@ -2235,7 +2235,7 @@ step
     .isQuestTurnedIn 440
 step
     .goto 1420/0,74.200,2022.700
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Linnea::1495|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Todeswache Linnea::1495|r
     >>|cRXP_WARN_Dies ist eine Vorquest für "Der Zorn von Rath'mael"|r
     .accept 356 >>Akzeptiert die Quest Patrouille zur Rückendeckung
     .target Deathguard Linnea::1495
@@ -2258,7 +2258,7 @@ step
     .mob +Wandering Spirit
 step
     .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Linnea::1495|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Todeswache Linnea::1495|r
     >>|cRXP_WARN_Dies ist eine Vorquest für "Der Zorn von Rath'mael"|r
     .turnin 356 >>Gebt die Quest Patrouille zur Rückendeckung ab
     .target Deathguard Linnea::1495
@@ -2271,20 +2271,20 @@ step
     .mob Riptear
 step
     .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Linnea::1495|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Todeswache Linnea::1495|r
     >>|cRXP_WARN_Dies ist eine Vorquest für "Der Zorn von Rath'mael"|r
     .turnin 99156 >>Gebt die Quest Patrouille zur Rückendeckung ab
     .target Deathguard Linnea::1495
 step
     .goto 1420/0,84.900,2023.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Kristof::251001|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Todeswache Kristof::251001|r
     .accept 92422 >>Akzeptiert die Quest Der Zorn von Rath'mael
     .target Deathguard Kristof::251001
     .isQuestTurnedIn 99156
 step
     #completewith UCPickups
     >>|cRXP_WARN_Falls möglich, bittet jemanden in eurer Gruppe, die folgende Quest zu teilen|r
-    .accept 92401 >>Akzeptiert die Quest Eine erschrockene Anfrage
+    .accept 92401 >>Akzeptiert die Quest Eine verängstigte Bitte
 step
     #completewith UCPickups
     .goto 1420/0,240.75,1877.57
@@ -2319,8 +2319,6 @@ step
     .isQuestTurnedIn 447
 step
     #optional
-    .goto 1458/0,344.000,1423.800,50,0
-    .goto 1458/0,373.200,1362.100,50,0
     .goto 1458/0,428.400,1417.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Theodore Griffs::11835|r
     .accept 95216 >>Akzeptiert die Quest Die neue Seuche
@@ -2337,7 +2335,7 @@ step
 step
     .goto 1458/0,316.000,1304.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Morbin Lightbane::266484|r
-    .accept 92421 >>Akzeptiert die Quest Gerechtigkeit des Lichts
+    .accept 92421 >>Akzeptiert die Quest Die Gerechtigkeit des Lichts
     .target Morbin Lightbane::266484
 step
     #label UCPickups
@@ -2388,13 +2386,13 @@ step << !Tauren !Hunter !Shaman/Skyborne
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Michael Garrett::4551|r
     .fly Sepulcher >>Fliege zum Grabmal
     .target Michael Garrett::4551
-step
+step 
     .goto 1421/0,1579.600,461.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tabitha Heartweaver::250686|r
-    .accept 92401 >>Akzeptiert die Quest Eine erschrockene Anfrage
+    .accept 92401 >>Akzeptiert die Quest Eine verängstigte Bitte
     .target Tabitha Heartweaver::250686
 step
-    .goto Silverpine Forest,42.98,73.22
+    .goto 1421/0,1644.84,-383.49--c:Silverpine Forest,42.98,73.22
     >>Tötet |cRXP_ENEMY_Apotheker Berard|r. Plündert sein |cRXP_LOOT_Buch|r im Bücherregal
     >>|cRXP_WARN_Dies sollte in einer Gruppe abgeschlossen werden|r
     .complete 450,1 --Berard's Journal (1)
@@ -2402,7 +2400,7 @@ step
     .isQuestTurnedIn 447
 step
     .goto 1421/0,1649.400,522.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothecary Renferrel::1937|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apotheker Renferrel::1937|r
     >>|cRXP_WARN_Dies ist eine Vorquest für "Die neue Seuche"|r
     .turnin 450 >>Gebt die Quest Rezept für den Tod ab
     .accept 451 >>Akzeptiert die Quest Rezept für den Tod
@@ -2436,7 +2434,7 @@ step
     .goto 1421/0,499.300,645.000,0
     .goto 1421/0,499.300,645.000,35,0
     .goto 1421/0,300.300,724.800,35,0
-    >>Tötet die |cRXP_ENEMY_Seeschleicher|r. Plündert sie für das |T134186:0|t[|cRXP_LOOT_Seeschleichermoos|r]
+    >>Tötet die |cRXP_ENEMY_Lake Skulker|r. Plündert sie für |T134186:0|t[|cRXP_LOOT_Lake Skulker Moss|r]
     .complete 451,1 --|6/6 Lake Skulker Moss
     .mob Lake Skulker
     .mob Elder Lake Skulker
@@ -2471,7 +2469,7 @@ step
     .goto 1458/0,344.000,1423.800,50,0
     .goto 1458/0,373.200,1362.100,50,0
     .goto 1458/0,404.500,1434.700
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Master Apothecary Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothekermeister Faranell::2055|r
     >>|cRXP_WARN_Dies ist eine Vorquest für "Die neue Seuche"|r
     .target Master Apothecary Faranell::2055
     .turnin 451 >>Gebt die Quest Rezept für den Tod ab
@@ -2499,8 +2497,8 @@ step
 step
     #completewith RuinsRathma
     .isOnQuest 92421
-    >>Tötet |cRXP_ENEMY_Undead|r. Plündert sie für |T458717:0|t[|cRXP_LOOT_Intact Limbs|r]
-    >>|cRXP_WARN_Stellt sicher, dass ihr alle Mobs im Verlies tötet, sonst könnte die Quest scheitern|r
+    >>Tötet |cRXP_ENEMY_Untote|r. Plündert sie für ihre |T458717:0|t[|cRXP_LOOT_Intakten Gliedmaßen|r]
+    >>|cRXP_WARN_Stellt sicher, dass ihr alle Mobs im Dungeon tötet, sonst könnte die Quest nicht abgeschlossen werden|r
     .complete 92421,1 --Intact Limbs (25)
     .mob Skeleton::250618
     --.mob Cadaver::250621
@@ -2518,14 +2516,14 @@ step
     #completewith RuinsLimbs
     .isQuestAvailable 95204
     .isNotOnQuest 95204
-    >>Sammelt |T4504543:0|t[|cRXP_LOOT_Wappenschild von Lordaeron|r] und benutzt es, um die Quest zu starten
-    >>|cRXP_WARN_Es gibt 5 mögliche Spawnorte|r
+    >>Sammelt das |T4504543:0|t[|cRXP_LOOT_Wappen von Lordaeron|r] und benutzt es, um die Quest zu starten
+    >>|cRXP_WARN_Es gibt 5 mögliche Spawnpunkte|r
     .collect 275521,1,95204 --Crest of Lordaeron (1)
-    .accept 95204 >>Akzeptiert die Quest Crest of Lordaeron
+    .accept 95204 >>Akzeptiert die Quest Wappen von Lordaeron
     .use 275521
 step
     .isOnQuest 95216
-    >>Tötet |cRXP_ENEMY_Witherfang::250483|r. Plündert sie für |T132108:0|t[|cRXP_LOOT_Highly Toxisch Belastung|r]
+    >>Tötet |cRXP_ENEMY_Welkzahn::250483|r. Plündert sie für einen |T132108:0|t[|cRXP_LOOT_Hochgiftigen Erreger|r]
     .complete 95216,1 --Highly Toxic Strain (1)
     .mob Witherfang::250483
 step
@@ -2551,8 +2549,8 @@ step
 step
     #label RuinsLimbs
     .isOnQuest 92421
-    >>Tötet |cRXP_ENEMY_Undead|r. Plündert sie für |T458717:0|t[|cRXP_LOOT_Intact Limbs|r]
-    >>|cRXP_WARN_Stellt sicher, dass ihr alle Mobs im Verlies tötet, sonst könnte die Quest scheitern|r
+    >>Tötet |cRXP_ENEMY_Untote|r. Plündert sie für ihre |T458717:0|t[|cRXP_LOOT_Intakten Gliedmaßen|r]
+    >>|cRXP_WARN_Stellt sicher, dass ihr alle Mobs im Dungeon tötet, sonst könnte die Quest nicht abgeschlossen werden|r
     .complete 92421,1 --Intact Limbs (25)
     .mob Skeleton::250618
     --.mob Cadaver::250621
@@ -2569,10 +2567,10 @@ step
 step
     .isQuestAvailable 95204
     .isNotOnQuest 95204
-    >>Sammelt |T4504543:0|t[|cRXP_LOOT_Wappenschild von Lordaeron|r] und benutzt es, um die Quest zu starten
-    >>|cRXP_WARN_Es gibt 5 mögliche Spawnorte|r
+    >>Sammelt das |T4504543:0|t[|cRXP_LOOT_Wappen von Lordaeron|r] und benutzt es, um die Quest zu starten
+    >>|cRXP_WARN_Es gibt 5 mögliche Spawnpunkte|r
     .collect 275521,1,95204 --Crest of Lordaeron (1)
-    .accept 95204 >>Akzeptiert die Quest Crest of Lordaeron
+    .accept 95204 >>Akzeptiert die Quest Wappen von Lordaeron
     .use 275521
 step
     .goto 1458/0,188.400,1804.500
@@ -2580,7 +2578,7 @@ step
 step
     .isQuestComplete 92422
     .goto 1420/0,84.900,2023.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deathguard Kristof::251001|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Todeswache Kristof::251001|r
     .turnin 92422 >>Gebt die Quest Der Zorn von Rath'mael ab
     .target Deathguard Kristof::251001
 step
@@ -2597,7 +2595,7 @@ step
 step
     .goto 1458/0,241.700,1633.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tawny Grisette::4554|r
-    >>|cRXP_WARN_Sie patrouilliert im Handelsviertel|r
+    >>|cRXP_WARN_Sie patrouilliert im Handwerksviertel|r
     >>|cRXP_BUY_Kauft eine|r |T134522:0|t[|cRXP_LOOT_Giftige Schädelkappe|r]
     .collect 281246,1,97291,1 --Toxic Skullcap (1)
     .target Tawny Grisette::4554
@@ -2605,7 +2603,7 @@ step
     .isOnQuest 95204
     .goto 1458/0,172.100,1667.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Oran Snakewrithe::7825|r
-    .turnin 95204 >>Gebt die Quest Crest of Lordaeron ab
+    .turnin 95204 >>Gebt die Quest Wappen von Lordaeron ab
     .target Oran Snakewrithe::7825
 step
     .goto 1458/0,151.500,1550.200
@@ -2615,8 +2613,6 @@ step
     .target Ezekiel Graves::4585
 step
     .isQuestComplete 95216
-    .goto 1458/0,344.000,1423.800,15,0
-    .goto 1458/0,373.200,1362.100,15,0
     .goto 1458/0,428.400,1417.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Theodore Griffs::11835|r
     .turnin 95216 >>Gebt die Quest Die neue Seuche ab
@@ -2624,7 +2620,7 @@ step
 step
     .isOnQuest 97288
     .goto 1458/0,404.800,1434.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Master Apothecary Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothekermeister Faranell::2055|r
     .turnin 97288 >>Gebt die Quest Endlose Qual ab
     .accept 97289 >>Akzeptiert die Quest Endlose Qual
     .target Master Apothecary Faranell::2055
@@ -2632,13 +2628,13 @@ step
     #optional
     .isQuestTurnedIn 97288
     .goto 1458/0,404.800,1434.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Master Apothecary Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothekermeister Faranell::2055|r
     .accept 97289 >>Akzeptiert die Quest Endlose Qual
     .target Master Apothecary Faranell::2055
 step
     .isOnQuest 97289
     .goto 1458/0,433.300,1482.600
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Unfinished Monstrosität::271613|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Unfertige Monstrosität::271613|r
     .turnin 97289 >>Gebt die Quest Endlose Qual ab
     .accept 97290 >>Akzeptiert die Quest Endlose Qual
     .target Unfinished Abomination::271613
@@ -2646,13 +2642,13 @@ step
     #optional
     .isQuestTurnedIn 97289
     .goto 1458/0,433.300,1482.600
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Unfinished Monstrosität::271613|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Unfertige Monstrosität::271613|r
     .accept 97290 >>Akzeptiert die Quest Endlose Qual
     .target Unfinished Abomination::271613
 step
     .isOnQuest 97290
     .goto 1458/0,404.800,1434.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Master Apothecary Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothekermeister Faranell::2055|r
     .turnin 97290 >>Gebt die Quest Endlose Qual ab
     .accept 97291 >>Akzeptiert die Quest Endlose Qual
     .target Master Apothecary Faranell::2055
@@ -2660,7 +2656,7 @@ step
     #optional
     .isQuestTurnedIn 97290
     .goto 1458/0,404.800,1434.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Master Apothecary Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothekermeister Faranell::2055|r
     .accept 97291 >>Akzeptiert die Quest Endlose Qual
     .target Master Apothecary Faranell::2055
 step
@@ -2676,7 +2672,7 @@ step
 step
     .isOnQuest 97291
     .goto 1458/0,404.800,1434.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Master Apothecary Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothekermeister Faranell::2055|r
     .turnin 97291 >>Gebt die Quest Endlose Qual ab
     .accept 97292 >>Akzeptiert die Quest Endlose Qual
     .target Master Apothecary Faranell::2055
@@ -2684,7 +2680,7 @@ step
     #optional
     .isQuestTurnedIn 97291
     .goto 1458/0,404.800,1434.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Master Apothecary Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothekermeister Faranell::2055|r
     .accept 97292 >>Akzeptiert die Quest Endlose Qual
     .target Master Apothecary Faranell::2055
 step
@@ -2697,7 +2693,7 @@ step
 step
     .isQuestComplete 97292
     .goto 1458/0,404.800,1434.500
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Master Apothecary Faranell::2055|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Apothekermeister Faranell::2055|r
     .turnin 97292 >>Gebt die Quest Endlose Qual ab
     .target Master Apothecary Faranell::2055
 step
@@ -2708,8 +2704,11 @@ step
     .goto 1458/0,368.600,1305.000,10,0
     .goto 1458/0,315.600,1304.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Morbin Lightbane::266484|r
-    .turnin 92421 >>Gebt die Quest Gerechtigkeit des Lichts ab
+    .turnin 92421 >>Gebt die Quest Die Gerechtigkeit des Lichts ab
     .target Morbin Lightbane::266484
+step
+    #optional
+    .destroy 268580 >>Zerstört alle |T458717:0|t[|cRXP_LOOT_Intact Limbs|r] die ihr habt
 step << Rogue
     #completewith RuinsRogueTurnin
     #optional
@@ -2727,7 +2726,7 @@ step << Rogue
     >>|cRXP_WARN_Nur jetzt abgeben für ein Off-Hand-Upgrade|r
     >>Geht durch die Abwässer und folgt der Straße zum Sepulcher, falls ihr nicht fliegen könnt
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tabitha Heartweaver::250686|r
-    .turnin 92401 >>Gebt die Quest Ein beängstigendes Gesuch ab
+    .turnin 92401 >>Gebt die Quest Eine verängstigte Bitte ab
     .target Tabitha Heartweaver::250686
 
 
@@ -2764,7 +2763,7 @@ step << Orc/Troll
     .target Zargh
     .isOnQuest 6386
 step << !Tauren !Hunter !Shaman/Skyborne
-    #completewith Ignition
+    #completewith NorthBarrensSkip
     >>Tötet jeden |cRXP_ENEMY_Raptor|r, den ihr seht. Plündert sie für ihren |cRXP_LOOT_Kopf|r
     .complete 869,1 --Raptor Head (12)
     .mob Sunscale Lashtail
@@ -2795,6 +2794,20 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .complete 881,1 --Echeyakee's Hide (1)
     .mob Echeyakee
     .use 10327
+step
+    #loop
+    .goto 1413/1,-2783.900,568.700,0
+    .goto 1413/1,-2783.900,568.700,50,0
+    .goto 1413/1,-2859.800,565.900,50,0
+    .goto 1413/1,-3023.000,530.700,50,0
+    .goto 1413/1,-2897.500,642.200,50,0
+    >>Tötet |cRXP_ENEMY_Savannenstreuner|r. Plündert sie für |cRXP_LOOT_Klauen|r und |cRXP_LOOT_Hauer|r
+    .complete 821,1 --Savannah Lion Tusk (5)
+    .mob Savannah Prowler
+    .isQuestTurnedIn 819
+step << !Tauren !Hunter !Shaman/Skyborne
+    #optional
+    .maxlevel 18,NorthBarrensSkip
 step << !Tauren !Hunter !Shaman/Skyborne
 	#label Samophlange
     .goto 1413/1,-2686.95,825.40
@@ -2883,6 +2896,9 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .mob Venture Co. Drudger
     .mob Overseer Glibby
     .isOnQuest 863
+step
+    #optional
+    #label NorthBarrensSkip
 step << !Tauren !Hunter !Shaman/Skyborne
     #loop
     .goto 1413/1,-2879.48,781.48,0
@@ -2891,6 +2907,7 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .goto 1413/1,-2666.500,719.600,90,0
     .goto 1413/1,-2965.400,1009.100,90,0
     >>Tötet |cRXP_ENEMY_Raptoren|r. Plündert sie für ihre |cRXP_LOOT_Köpfe|r
+    >>|cRXP_WARN_Überspringt diesen Schritt wenn ihr bis hier nicht fast fertig seid|r
     .complete 869,1 --Raptor Head (12)
     .mob Sunscale Lashtail
     .mob Sunscale Screecher
@@ -2913,6 +2930,14 @@ step
     .turnin 869 >>Gebt die Quest Raptordiebe ab
     .accept 3281 >>Akzeptiert die Quest Gestohlenes Silber
     .target Gazrog
+    .isQuestComplete 869
+step
+    #optional
+    .goto 1413/1,-2639.32,-436.00
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gazrog|r
+    .accept 3281 >>Akzeptiert die Quest Gestohlenes Silber
+    .target Gazrog
+    .isQuestTurnedIn 869
 step
     .goto 1413/1,-2670.74,-482.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r
@@ -2949,11 +2974,19 @@ step << Rogue
     .collect 7970,1,888,1 --E.C.A.C. (1)
     .collect 5060,1,888,1 --Thieves' Tools (1)
 step
+    .goto 1413/1,-3759.06,-902.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Sputtervalve|r
     .turnin 902 >>Gebt die Quest Samophlang ab
     .turnin 863 >> Gebt die Quest Die Flucht ab
-    .target +Sputtervalve
+    .target Sputtervalve
+    .isQuestComplete 902
+    .isQuestComplete 863
+step
+    #optional
     .goto 1413/1,-3759.06,-902.18
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Sputtervalve|r
+    .turnin 863 >> Gebt die Quest Die Flucht ab
+    .target Sputtervalve
     .isQuestComplete 863
 step
     #optional
@@ -2961,6 +2994,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Sputtervalve|r
     .turnin 902 >>Gebt die Quest Samophlang ab
     .target Sputtervalve
+    .isQuestComplete 902
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3796.55,-985.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Dizzywig|r
@@ -3025,6 +3059,7 @@ step
     .goto 1413/1,-3258.47,-2027.09
     >>Plündert das |cRXP_PICK_Gestohlene Silber|r auf dem Boden
     .complete 3281,1 --Stolen Silver (1)
+    .isOnQuest 3281
 step
     #optional
     #completewith TestSeeds
@@ -3193,10 +3228,9 @@ step
     .target Apothecary Helbrim
     .isQuestComplete 848
 step
-    #label Xroadsturnins2
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mankrik|r, |cRXP_FRIENDLY_Tonga|r, |cRXP_FRIENDLY_Sergra|r und |cRXP_FRIENDLY_Gazrog|r
     .turnin 4921 >>Gebt die Quest In der Schlacht vermisst ab
-    .accept 95774 >>Nehmt Her Name Is Olgra an
+    .accept 95774 >>Akzeptiert die Quest Her Name Is Olgra
     .target +Mankrik
     .goto 1413/1,-2641.35,-521.12
     .turnin 877 >>Gebt die Quest Die Brackige Oase ab
@@ -3210,6 +3244,23 @@ step
     .turnin 3281 >>Gebt die Quest Gestohlenes Silber ab
     .target +Gazrog
     .goto 1413/1,-2639.32,-436.00
+    .isQuestComplete 3281
+step
+    #optional
+    #label Xroadsturnins2
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mankrik|r, |cRXP_FRIENDLY_Tonga|r und |cRXP_FRIENDLY_Sergra|r
+    .turnin 4921 >>Gebt die Quest In der Schlacht vermisst ab
+    .accept 95774 >>Akzeptiert die Quest Her Name Is Olgra
+    .target +Mankrik
+    .goto 1413/1,-2641.35,-521.12
+    .turnin 877 >>Gebt die Quest Die Brackige Oase ab
+    .accept 880 >>Akzeptiert die Quest Veränderte Wesen
+    .target +Tonga Runetotem
+    .goto 1413/1,-2672.76,-544.77
+    .turnin 905 >>Gebt die Quest Die wütenden Sensenklauen ab
+    .accept 3261 >>Akzeptiert die Quest Jorn Skyseer
+    .target +Sergra Darkthorn
+    .goto 1413/1,-2670.74,-482.61
 step
     #optional
     #completewith Hezrul
@@ -3256,7 +3307,7 @@ step
     .subzoneskip 378
     .target Devrak
     .cooldown item,6948,<0
-step
+step << skip
     .goto 1413/1,-1995.86,-2375.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Byula|r
 	.vendor >>|cRXP_BUY_Verkauft euren trash, dann füllt euer Essen und Trinken auf, wenn nötig|r << !Rogue !Warrior
@@ -3775,7 +3826,7 @@ step
 step
     #label ZepptoSTVforDM
     .goto 1411/1,-4648.55,1321.88,40 >>Geh auf den Zeppelin-Turm
-    .zone Stranglethorn Vale >>Nehmt den Zeppelin nach Schlingendorntal
+    .zone Stranglethorn Vale >>Nehmt den Zeppelin zum Schlingendorntal
     .zoneskip Stranglethorn Vale
     .dungeon DM
 step
@@ -4221,7 +4272,7 @@ step
     #label DeathDUPpickup
 step << Shaman
     .goto 1456/1,269.92,-980.40
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tigor|r |cRXP_WARN_outside|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tigor|r |cRXP_WARN_draußen|r
     .train 2645 >> Trainiere deine Klassenfähigkeiten
     .target Tigor Skychaser
     .xp <20,1
@@ -4229,7 +4280,7 @@ step << Shaman
 step << Shaman
     #optional
     .goto 1456/1,269.92,-980.40
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tigor|r |cRXP_WARN_outside|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Tigor|r |cRXP_WARN_draußen|r
     .train 8498 >> Trainiere deine Klassenfähigkeiten
     .target Tigor Skychaser
     .xp <22,1
@@ -4413,7 +4464,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Turak|r
-    .turnin 98362 >>Gebt die Quest Nach Donnerfels ab
+    .turnin 98362 >>Gebt die Quest Nach Thunder Bluff ab
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05
@@ -4549,7 +4600,7 @@ RXPGuides.RegisterGuide([[
 step
     #sticky
     #completewith EnterWC
-    .goto 1414/1,-2216.5,-742.43,30 >>Ihr solltet euch jetzt eine Gruppe für die Höhlen des Wehklagens suchen
+    .subzone 718 >>Ihr solltet euch jetzt eine Gruppe für die Höhlen des Wehklagens suchen
 step << Warlock
     #completewith EnterWC
     .zone The Barrens >>Lauft zurück ins Brachland
@@ -4877,8 +4928,8 @@ step
     .goto 1413/1,-3692.48,-929.200
     .isOnQuest 1221
 step
-    .goto The Barrens,62.639,37.421,-1
-    .goto The Barrens,62.680,37.395,-1
+    .goto 1413/1,-3724.50,-915.76,-1--c:The Barrens,62.639,37.421
+    .goto 1413/1,-3728.66,-914.00,-1--c:The Barrens,62.680,37.395
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Fuzzruckel|r oder |cRXP_FRIENDLY_Zikkel|r
     .bankdeposit 6684,5897,5880 >> Pack folgende Items in deine Bank:
     >>|T135474:0|t[Schnüffelnase-Befehl Stock]

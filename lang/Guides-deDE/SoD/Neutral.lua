@@ -343,7 +343,7 @@ RXPGuides.RegisterGuide([[
 
 step << Druid
     #completewith next
-    .zone Ashenvale >> Reist nach Eschental
+    .zone Ashenvale >> Reist nach Ashenvale
 step << Druid
     .goto Ashenvale,86.963,43.159
     >>Zwickt |cRXP_PICK_Eulenstatue|r um das Ereignis zu starten
@@ -515,7 +515,7 @@ step << Warrior
     .train 425444,1
 step << Warrior
     #completewith next
-    .subzone 209,2 >> Find a group und enter Burg Schattenfang
+    .subzone 209,2 >> Findet eine Gruppe und betretet Burg Shadowfang
 step << Warrior
     >>Öffnet die |cRXP_PICK_Discarded Helm|r. Plündert sie für das |cRXP_LOOT_Helm des Drachentöters|r
     >>|cRXP_WARN_Dies ist auf einer Bank hinter|r Commander Springvale|cRXP_ENEMY_ zu finden|r
@@ -523,7 +523,7 @@ step << Warrior
     .train 425444,1
 step << Warrior
     #completewith next
-    .zone Ashenvale >> Reist nach Eschental
+    .zone Ashenvale >> Reist nach Ashenvale
     .train 425444,1
 step << Warrior
     .goto Ashenvale,43.513,70.463
@@ -749,7 +749,7 @@ step
 step
     #season 2
     #completewith next
-    .zone Ashenvale >>Reist nach Eschental
+    .zone Ashenvale >>Reist nach Ashenvale
 step
     #season 2
     .goto Ashenvale,37.91,34.49,40,0
@@ -1732,8 +1732,8 @@ step << Alliance
 step << Alliance
     .goto The Barrens,46.361,73.904
     >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
-    .turnin 79008 >> Gebt die Quest "...und diese Notiz, die ihr gefunden habt" ab
-    .accept 79192 >> Akzeptiert die Quest Trittsteine.
+    .turnin 79008 >> Gebt die Quest ... und diese Notiz, die Ihr gefunden habt. ab
+    .accept 79192 >> Akzeptiert die Quest Trittsteine
 step << Horde
     #completewith next
     .zone The Barrens >> Reist nach Das Brachland
@@ -1747,17 +1747,17 @@ step << Horde
 step << Horde
     .goto Westfall,37.413,50.701
     >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
-    .turnin 79007 >> Gebt die Quest "...und diese Notiz, die ihr gefunden habt" ab
-    .accept 79192 >> Akzeptiert die Quest Trittsteine.
+    .turnin 79007 >> Gebt die Quest ... und diese Notiz, die Ihr gefunden habt. ab
+    .accept 79192 >> Akzeptiert die Quest Trittsteine
 step
     #completewith next
     .zone Stonetalon Mountains >> Reist ins Steinkrallengebirge
 step
     #completewith next
-    .goto Stonetalon Mountains,50.29,52.94,25 >> Reist hinauf und entlang dem Feldweg nördlich von Sonnenfels
+    .goto Stonetalon Mountains,50.29,52.94,25 >> Reist hinauf und entlang dem Trampelpfad nördlich von Sonnenfels
 step
     .goto Stonetalon Mountains,40.748,52.576
-    >>Klickt |cRXP_PICK_Pocket Litter|r auf der Kiste an
+    >>Klickt den |cRXP_PICK_Taschenmüll|r auf der Kiste an
     .turnin 79192 >> Gebt die Quest Trittsteine ab
     .accept 79980 >> Akzeptiert die Quest Weg hier
 step
@@ -1778,7 +1778,7 @@ step
     .goto Loch Modan,49.4,12.9,8 >> |cRXP_WARN_Begebt euch auf die Mauer des Loch-Modan-Damms und fällt vorsichtig auf das Sims in der Mitte des Damms. Folgt dem Pfeil|r
 step
     .goto Loch Modan,49.421,12.917
-    >>Klickt |cRXP_PICK_Geschnitzte Figur|r auf dem Sims
+    >>Klickt die |cRXP_PICK_Geschnitzte Figure|r auf dem Vorsprung
     .turnin 79974 >> Gebt die Quest Feuchte Angelegenheit ab
     .accept 79975 >> Akzeptiert die Quest Adlerfaust
 step
@@ -2200,7 +2200,7 @@ step
     #completewith next
     .zone 25 >> Reist zum Der Schwarzfels entweder durch Sengende Schlucht oder die Brennende Steppe
 step
-    .goto 1415/0,-1232.500,-7612.600,20 >> Reist zur Ostseite des Molten Span-Kreises, bis ihr einen Durchgang findet, der zu einem Weg zur Unteren Schwarzfelsspitze führt
+    .goto 1415/0,-1232.500,-7612.600,20 >> Reist zur Ostseite des Molten Span-Kreises, bis ihr einen Durchgang findet, der zu einem Weg zur Unteren Blackrockspitze führt
 step
     .goto 1415/0,-1294.200,-7574.700,5 >> Reist den Pfad hinauf und betretet den ersten Seitenraum zu eurer Rechten. |cRXP_WARN_Ihr müsst möglicherweise Elite-Mobs bekämpfen, die euch im Weg stehen, da ihr das Buch nicht im Kampf plündern könnt|r
 step

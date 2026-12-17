@@ -4137,7 +4137,7 @@ step
     #requires TramCook1
     #label TramCook2
     #completewith TramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Ironforge

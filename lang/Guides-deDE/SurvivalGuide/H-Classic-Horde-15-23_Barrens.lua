@@ -2926,7 +2926,7 @@ step
 step
     #label ZepptoSTVforDM
     .goto Durotar,50.8,13.8,40 >>Geh auf den Zeppelin-Turm
-    .zone Stranglethorn Vale >>Nehmt den Zeppelin nach Schlingendorntal
+    .zone Stranglethorn Vale >>Nehmt den Zeppelin zum Schlingendorntal
     .zoneskip Stranglethorn Vale
     .dungeon DM
 step

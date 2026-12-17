@@ -1797,7 +1797,7 @@ step
     .isQuestAvailable 79095
 step
     #completewith next
-    .zone Silverpine Forest >>Reist zu Fuß nach |cFFfa9602Silberwald|r, |cRXP_WARN_falls ihr in|r |cFFfa9602Tirisfal|r seid.
+    .zone Silverpine Forest >>Reist zu Fuß nach |cFFfa9602Silberwald|r , |cRXP_WARN_falls ihr in|r |cFFfa9602Tirisfal|r seid.
     .fly Silverpine Forest >>Erlernt die Flugroute nach |cFFfa9602Silberwald|r |cRXP_WARN_falls ihr in|r |cFFfa9602Undercity|r seid.
     .disablecheckbox
     .isQuestAvailable 79096
@@ -2282,7 +2282,7 @@ step << Horde
 step
     .train 401757,1
     #completewith next
-    .zone Ashenvale >>Reist nach |cFFfa9602Eschental|r
+    .zone Ashenvale >>Reist nach |cFFfa9602Ashenvale|r
 step
     .aura 430139,1 >>|cRXP_WARN_Wirkt|r |T136116:0|t[Arkane Explosion] |cRXP_WARN_neben dem|r |cRXP_PICK_Violett Kristall|r |cRXP_WARN_um die|r |T135734:0|t[Arkane Aufladung] |cRXP_WARN_Stärkungszauber|r
     .goto Ashenvale,13.06,24.84

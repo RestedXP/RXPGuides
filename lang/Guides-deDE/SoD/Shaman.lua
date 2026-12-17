@@ -2094,7 +2094,7 @@ step
     .xp <25,1
 step
     #completewith next
-    .zone Ashenvale >> Reist nach Eschental
+    .zone Ashenvale >> Reist nach Ashenvale
     .train 410101,1
     .xp <25,1
 step
@@ -2120,13 +2120,13 @@ step
 step
     #completewith Baron
     >>|cRXP_WARN_Beendet den Raid wenn ihr wollt, dann verlasst die Blackfathom-Tiefe|r
-    .zone Ashenvale >> Reist nach Eschental
+    .zone Ashenvale >> Reist nach Ashenvale
     .zoneskip 221,1
     .train 410101,1
     .xp <25,1
 step
     #completewith next
-    .zone Ashenvale >> Reist nach Eschental
+    .zone Ashenvale >> Reist nach Ashenvale
     .train 410101,1
     .xp <25,1
 step
@@ -2253,7 +2253,7 @@ step
     .xp <25,1
 step
     #completewith next
-    .zone Ashenvale >>Reist nach Eschental
+    .zone Ashenvale >>Reist nach Ashenvale
     .train 410101,1
     .xp <25,1
 step
@@ -2301,7 +2301,7 @@ step
 --XX Objective IDs (,1 and ,2) need testing
 step
     #completewith next
-    .zone Ashenvale >>Reist nach Eschental
+    .zone Ashenvale >>Reist nach Ashenvale
     .train 410101,1
     .xp <25,1
 step

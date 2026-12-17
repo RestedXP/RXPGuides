@@ -8,7 +8,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #era/som--h
 << Alliance
-#name 1-6 Das Eisklammtal
+#name 1-6 Das Coldridgetal
 #version 1
 #group RestedXP Überlebens-Guide (A)
 #subgroup RXP Überlebens-Guide 1-20
@@ -100,7 +100,7 @@ step << Warlock
 step << Warlock
     #hardcore
     #completewith next
-    .hs >> Benutzt euren Ruhestein in Das Eisklammtal
+    .hs >> Ruhestein zum Coldridgetal
 step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Alamar Grimm|r
     .goto Dun Morogh,28.650,66.145
@@ -152,7 +152,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talin Keeneye|r
     .target Talin Keeneye
     .goto Dun Morogh,22.601,71.433
-    .turnin 233 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 233 >> Ruhestein zum Coldridgetal
     .accept 183 >> Akzeptiert die Quest Der Eberjäger
     .accept 234 >> Akzeptiert die Quest Postbeförderung im Coldridgetal
 step
@@ -184,7 +184,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Grelin Whitebeard|r
     .target Grelin Whitebeard
     .goto Dun Morogh,25.076,75.713
-    .turnin 234 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 234 >> Gebt die Quest Postbeförderung im Coldridgetal ab
     .accept 182 >> Akzeptiert die Quest Die Trollhöhle
 step << Paladin/Mage/Warlock/Hunter
     .xp 4

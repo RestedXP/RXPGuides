@@ -9,9 +9,9 @@ RXPGuides.RegisterGuide([[
 << Alliance
 #group RestedXP Allianz 1-20
 #groupid RXP-SRGCE-A1
-#name 1-7 Das Eisklammtal
+#name 1-7 Das Coldridgetal
 #next 6-11 Dun Morogh SoD
-#displayname 1-7 Das Eisklammtal
+#displayname 1-7 Das Coldridgetal
 #defaultfor Dwarf/Gnome
 
 step << !Gnome !Dwarf
@@ -494,7 +494,7 @@ step
     #label Talin
     .goto Dun Morogh,22.601,71.433
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talin Keeneye|r
-    .turnin 233 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 233 >> Gebt die Quest Postbeförderung im Coldridgetal ab
     .accept 234 >> Akzeptiert die Quest Postbeförderung im Coldridgetal
     .target Talin Keeneye
 step << Paladin/Warlock/Hunter
@@ -547,7 +547,7 @@ step
     #label Rockjaw
     .goto 1426,25.077,75.711
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Grelin Whitebeard|r
-    .turnin 234 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 234 >> Gebt die Quest Postbeförderung im Coldridgetal ab
     .accept 182 >> Akzeptiert die Quest Die Trollhöhle
     .target Grelin Whitebeard
 step << Paladin/Warlock/Hunter

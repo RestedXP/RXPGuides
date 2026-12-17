@@ -29,7 +29,7 @@ step
     >>Sammelt die |T132601:0|t[|cRXP_LOOT_Bindungen der Elemente|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Stratholme|r << Shaman
     >>Sammelt die |T132612:0|t[|cRXP_LOOT_Armschienen der Furcht|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Blackrockspitze|r << Warlock
     >>Sammelt die |T132617:0|t[|cRXP_LOOT_Armschienen der Ehre|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Blackrockspitze|r << Warrior
-    >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus << !sod
+    >>|cRXP_WARN_Alternativ kauft sie vom Auktionshaus|r << !sod
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus oder von |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay gegen|r |T133799:0|t[|cRXP_FRIENDLY_Angelaufener Real aus Undermine|r] << sod
     .collect 16714,1,84147,1 << Alliance Druid --Wildheart Bracers (x1)
     .collect 16681,1,84148,1 << Alliance Hunter --Beaststalker's Bindings (x1)
@@ -113,7 +113,7 @@ step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132608:0|t[|cRXP_LOOT_Armschienen des Wildherzens|r] |cRXP_WARN_um diese Quest abzugeben|r << Druid
-    >>|cRXP_WARN_Ihr werdet 20 Gold benötigen und|r |T132616:0|t[|cRXP_LOOT_Bestienjägerbindungen|r] |cRXP_WARN_um diese Quest abzugeben|r << Hunter
+    >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132616:0|t[|cRXP_LOOT_Bestienjägerbindungen|r] |cRXP_WARN_um diese Quest abzugeben|r << Hunter
     >>|cRXP_WARN_Ihr werdet 20 Gold benötigen und|r |T133365:0|t[|cRXP_LOOT_Bindungen des Magisters|r] |cRXP_WARN_um diese Quest abzugeben|r << Mage
     >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132613:0|t[|cRXP_LOOT_Armschienen des Lichts|r] |cRXP_WARN_um diese Quest abzugeben|r << Paladin
     >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132520:0|t[|cRXP_LOOT_Armschienen des Gläubigen|r] |cRXP_WARN_um diese Quest abzugeben|r << Priest
@@ -198,7 +198,7 @@ step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132608:0|t[|cRXP_LOOT_Armschienen des Wildherzens|r] |cRXP_WARN_um diese Quest abzugeben|r << Druid
-    >>|cRXP_WARN_Ihr werdet 20 Gold benötigen und|r |T132616:0|t[|cRXP_LOOT_Bestienjägerbindungen|r] |cRXP_WARN_um diese Quest abzugeben|r << Hunter
+    >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132616:0|t[|cRXP_LOOT_Bestienjägerbindungen|r] |cRXP_WARN_um diese Quest abzugeben|r << Hunter
     >>|cRXP_WARN_Ihr werdet 20 Gold benötigen und|r |T133365:0|t[|cRXP_LOOT_Bindungen des Magisters|r] |cRXP_WARN_um diese Quest abzugeben|r << Mage
     >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132520:0|t[|cRXP_LOOT_Armschienen des Gläubigen|r] |cRXP_WARN_um diese Quest abzugeben|r << Priest
     >>|cRXP_WARN_Ihr benötigt 20 Gold und|r |T132606:0|t[|cRXP_LOOT_Armschienen der Schattenkunst|r] |cRXP_WARN_um diese Quest abzugeben|r << Rogue
@@ -272,16 +272,16 @@ step
     .isQuestAvailable 84162 << Horde Warrior
     .isQuestAvailable 97411 << Horde Paladin
 step
-    >>Erhaltet den |T132504:0|t[|cRXP_LOOT_Gürtel des Wildherzens|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Scholomance|r und |cFFfa9602Schwarzfelsspitze|r << Druid
-    >>Erhaltet den |T132517:0|t[|cRXP_LOOT_Gürtel des Bestienjägers|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Schwarzfelsspitze|r << Hunter
-    >>Erhaltet den |T132497:0|t[|cRXP_LOOT_Gürtel des Magisters|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Stratholme|r und |cFFfa9602Schwarzfelsspitze|r << Mage
+    >>Erhaltet den |T132504:0|t[|cRXP_LOOT_Gürtel des Wildherzens|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Scholomance|r und |cFFfa9602Blackrockspitze|r << Druid
+    >>Erhaltet den |T132517:0|t[|cRXP_LOOT_Gürtel des Bestienjägers|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Blackrockspitze|r << Hunter
+    >>Erhaltet den |T132497:0|t[|cRXP_LOOT_Gürtel des Magisters|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Stratholme|r und |cFFfa9602Blackrockspitze|r << Mage
     >>Erhaltet den |T132500:0|t[|cRXP_LOOT_Gürtel der Lichts|r]. Das ist ein beim Anlegen gebunden Loot aus |cFFfa9602Stratholme|r << Paladin
     >>Sammelt den |T132499:0|t[|cRXP_LOOT_Gürtel des Gläubigen|r]. Er ist ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Blackrockspitze|r << Priest
     >>Sammelt den |T132492:0|t[|cRXP_LOOT_Gürtel der Schattenkunst|r]. Er ist ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Blackrockspitze|r << Rogue
     >>Sammelt die |T132505:0|t[|cRXP_LOOT_Kordel der Elemente|r]. Sie ist ein beim-Anlegen-gebunden-Drop (BoE) aus|cFFfa9602Blackrockspitze|r << Shaman
     >>Sammelt den|T132501:0|t[|cRXP_LOOT_Gürtel der Furcht|r]. Er ist ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Stratholme|r << Warlock
     >>Sammelt den |T132523:0|t[|cRXP_LOOT_Gürtel der Ehre|r]. Er ist ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Blackrockspitze|r und |cFFfa9602Stratholme|r << Warrior
-    >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus << !sod
+    >>|cRXP_WARN_Alternativ kauft sie vom Auktionshaus|r << !sod
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus oder von |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay gegen|r |T133799:0|t[|cRXP_FRIENDLY_Angelaufener Real aus Undermine|r] << sod
     .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16680,1,84164,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -320,7 +320,7 @@ step
     >>Sammelt die |T132945:0|t[|cRXP_LOOT_Stulpen der Elemente|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Obere Blackrockspitze|r << Shaman
     >>Sammelt die |T132966:0|t[|cRXP_LOOT_Wickeltücher der Furcht|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Scholomance|r << Warlock
     >>Sammelt die |T132960:0|t[|cRXP_LOOT_Stulpen der Ehre|r]. Sie sind ein beim-Anlegen-gebunden-Drop (BoE) aus |cFFfa9602Stratholme|r << Warrior
-    >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus << !sod
+    >>|cRXP_WARN_Alternativ kauft sie vom Auktionshaus|r << !sod
     >>|cRXP_WARN_Alternativ kauft sie aus dem Auktionshaus oder von |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay gegen|r |T133799:0|t[|cRXP_FRIENDLY_Angelaufener Real aus Undermine|r] << sod
     .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16676,1,84164,1 << Alliance Hunter --Beaststalker's Gloves (x1)
@@ -391,24 +391,24 @@ step
     .zone Burning Steppes >>Reist in die |cFFfa9602Brennende Steppe|r
 step
     #loop
-    .goto Burning Steppes,71.87,29.57,0
-    .goto Burning Steppes,64.74,33.56,0
-    .goto Burning Steppes,50.35,35.24,0
-    .goto Burning Steppes,52.08,42.58,0
-    .goto Burning Steppes,40.66,43.78,0
-    .goto Burning Steppes,34.95,47.61,0
-    .goto Burning Steppes,23.40,46.28,0
-    .goto Burning Steppes,34.32,58.78,0
-    .goto Burning Steppes,55.26,47.90,0
-    .goto Burning Steppes,71.87,29.57,60,0
-    .goto Burning Steppes,64.74,33.56,60,0
-    .goto Burning Steppes,50.35,35.24,60,0
-    .goto Burning Steppes,52.08,42.58,60,0
-    .goto Burning Steppes,40.66,43.78,60,0
-    .goto Burning Steppes,34.95,47.61,60,0
-    .goto Burning Steppes,23.40,46.28,60,0
-    .goto Burning Steppes,34.32,58.78,60,0
-    .goto Burning Steppes,55.26,47.90,60,0
+    .goto 1428/0,-2371.86,-7608.48,0--c:Burning Steppes,71.87,29.57
+    .goto 1428/0,-2163.01,-7686.37,0--c:Burning Steppes,64.74,33.56
+    .goto 1428/0,-1741.50,-7719.16,0--c:Burning Steppes,50.35,35.24
+    .goto 1428/0,-1792.18,-7862.45,0--c:Burning Steppes,52.08,42.58
+    .goto 1428/0,-1457.67,-7885.87,0--c:Burning Steppes,40.66,43.78
+    .goto 1428/0,-1290.41,-7960.64,0--c:Burning Steppes,34.95,47.61
+    .goto 1428/0,-952.09,-7934.67,0--c:Burning Steppes,23.40,46.28
+    .goto 1428/0,-1271.96,-8178.68,0--c:Burning Steppes,34.32,58.78
+    .goto 1428/0,-1885.32,-7966.30,0--c:Burning Steppes,55.26,47.90
+    .goto 1428/0,-2371.86,-7608.48,60,0--c:Burning Steppes,71.87,29.57
+    .goto 1428/0,-2163.01,-7686.37,60,0--c:Burning Steppes,64.74,33.56
+    .goto 1428/0,-1741.50,-7719.16,60,0--c:Burning Steppes,50.35,35.24
+    .goto 1428/0,-1792.18,-7862.45,60,0--c:Burning Steppes,52.08,42.58
+    .goto 1428/0,-1457.67,-7885.87,60,0--c:Burning Steppes,40.66,43.78
+    .goto 1428/0,-1290.41,-7960.64,60,0--c:Burning Steppes,34.95,47.61
+    .goto 1428/0,-952.09,-7934.67,60,0--c:Burning Steppes,23.40,46.28
+    .goto 1428/0,-1271.96,-8178.68,60,0--c:Burning Steppes,34.32,58.78
+    .goto 1428/0,-1885.32,-7966.30,60,0--c:Burning Steppes,55.26,47.90
     >>Sammelt die |cRXP_LOOT_Vulkanasche|r auf dem Boden
     >>|cRXP_WARN_Sie sehen aus wie große Haufen grauer Erde und befinden sich hauptsächlich in der Nördlichen Brennenden Steppe zwischen den Lava-Pools und Flüssen|r
     .collect 22338,25,8921,1 --Volcanic Ash (x25)
@@ -509,9 +509,9 @@ step
     .use 21946 >>|cRXP_WARN_Eins|r |T132621:0|t[Goblin-Raketentreibstoff] |cRXP_WARN_wird jedesmal benötigt, wenn ihr |r |T133882:0|t[Ektoplasmadestillierer] benutzt
 step
     #loop
-    .goto Eastern Plaguelands,60.67,67.35,0
-    .goto Eastern Plaguelands,60.67,67.35,50,0
-    .goto Eastern Plaguelands,58.55,70.50,50,0
+    .goto 1423/0,-4533.85,2061.53,0--c:Eastern Plaguelands,60.67,67.35
+    .goto 1423/0,-4533.85,2061.53,50,0--c:Eastern Plaguelands,60.67,67.35
+    .goto 1423/0,-4451.79,1980.22,50,0--c:Eastern Plaguelands,58.55,70.50
     >>Tötet |cRXP_ENEMY_Ungesehener Diener|r und |cRXP_ENEMY_Hassschriller|r. Plündert sie für |cRXP_LOOT_Stabiles Ektoplasma|r
     >>|cRXP_WARN_Zieht sie zum|r |T133882:0|t[Ektoplasmadestillierer] |cRXP_WARN_während ihr sie tötet|r
     .complete 8924,3 --Stable Ectoplasm (x12)
@@ -530,7 +530,7 @@ step
     #completewith next
     .zone Burning Steppes >>Reist in die |cFFfa9602Brennende Steppe|r
 step
-    .goto Burning Steppes,35.38,57.73
+    .goto 1428/0,-1303.01,-8158.19--c:Burning Steppes,35.38,57.73
     >>Tötet |cRXP_ENEMY_Magma Lord Bokk|r. Plündert sie für |cRXP_LOOT_Magmakern|r
     .complete 8925,1 --Magma Core (x1)
     .mob Magma Lord Bokk
@@ -600,7 +600,7 @@ step << Alliance
     >>Ihr benötigt |T132499:0|t[|cRXP_LOOT_Gürtel des Gläubigen|r] und |T132948:0|t[|cRXP_LOOT_Handschuhe des Gläubigen|r] um diese Quest abzugeben << Priest
     >>Ihr benötigt |T132492:0|t[|cRXP_LOOT_Gürtel der Schattenkunst|r] und |T132958:0|t[|cRXP_LOOT_Handschuhe der Schattenkunst|r] um diese Quest abzugeben << Rogue
     >>Ihr benötigt |T132501:0|t[|cRXP_LOOT_Gürtel der Furcht|r] und |T132966:0|t[|cRXP_LOOT_Wickeltücher der Furcht|r], um diese Quest abzugeben << Warlock
-    >>Ihr benötigt |T132523:0|t[|cRXP_LOOT_Gürtel der Ehre|r] und |T132960:0|t[|cRXP_LOOT_Stulpen der Ehre|r] um diese Quest abzugeben << Warrior
+    >>Ihr braucht |T132523:0|t[|cRXP_LOOT_Gürtel der Ehre|r] und |T132960:0|t[|cRXP_LOOT_Stulpen der Ehre|r], um diese Quest abzugeben << Warrior
     >>Ihr benötigt |T132505:0|t[|cRXP_LOOT_Kordel der Elemente|r] und |T132945:0|t[|cRXP_LOOT_Stulpen der Elemente|r], um diese Quest abzugeben << Shaman
     .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
@@ -658,7 +658,7 @@ step << Horde
     >>Ihr benötigt |T132492:0|t[|cRXP_LOOT_Gürtel der Schattenkunst|r] und |T132958:0|t[|cRXP_LOOT_Handschuhe der Schattenkunst|r] um diese Quest abzugeben << Rogue
     >>Ihr benötigt |T132505:0|t[|cRXP_LOOT_Kordel der Elemente|r] und |T132945:0|t[|cRXP_LOOT_Stulpen der Elemente|r], um diese Quest abzugeben << Shaman
     >>Ihr benötigt |T132501:0|t[|cRXP_LOOT_Gürtel der Furcht|r] und |T132966:0|t[|cRXP_LOOT_Wickeltücher der Furcht|r], um diese Quest abzugeben << Warlock
-    >>Ihr benötigt |T132523:0|t[|cRXP_LOOT_Gürtel der Ehre|r] und |T132960:0|t[|cRXP_LOOT_Stulpen der Ehre|r] um diese Quest abzugeben << Warrior
+    >>Ihr braucht |T132523:0|t[|cRXP_LOOT_Gürtel der Ehre|r] und |T132960:0|t[|cRXP_LOOT_Stulpen der Ehre|r], um diese Quest abzugeben << Warrior
     >>Ihr benötigt |T132500:0|t[|cRXP_LOOT_Gürtel des Lichts|r] und |T132953:0|t[|cRXP_LOOT_Stulpen des Lichts|r], um diese Quest abzugeben << Paladin
     .collect 16716,1,84171,1 << Horde Druid --Wildheart Belt (x1)
     .collect 16717,1,84171,1 << Horde Druid --Wildheart Gloves (x1)
@@ -734,14 +734,14 @@ step
     .isQuestAvailable 84178 << Horde Warrior
     .isQuestAvailable 97412 << Horde Paladin
 step
-    >>Sammelt |T132542:0|t[|cRXP_LOOT_Stiefel des Wildherzens|r]. Diese werden von |cRXP_ENEMY_Mutter Glimmernetz|r in der |cFFfa9602Unteren Schwarzfelsspitze|r fallen gelassen << Druid
+    >>Sammelt |T132542:0|t[|cRXP_LOOT_Stiefel des Wildherzens|r]. Diese werden von |cRXP_ENEMY_Mutter Glimmernetz|r in der |cFFfa9602Unteren Blackrockspitze|r fallen gelassen << Druid
     >>Sammelt |T132588:0|t[|cRXP_LOOT_Bestienjägerstiefel|r]. Diese werden von |cRXP_ENEMY_Nerub'enkan|r in |cFFfa9602Stratholme|r fallen gelassen << Hunter
     >>Sammelt |T132536:0|t[|cRXP_LOOT_Stiefel des Magisters|r]. Diese werden von |cRXP_ENEMY_Herdsinger Forresten|r (rar mob) in |cFFfa9602Stratholme|r fallen gelassen << Mage
     >>|cRXP_WARN_Hinweis: Vor dem AQ-Patch soll dieser Gegenstand von|r |cRXP_ENEMY_Postmeister Malown|r fallen gelassen werden<<Mage
     >>Erhalte die |T132584:0|t[|cRXP_LOOT_Stiefel des Lichts|r]. Diese werden von |cRXP_ENEMY_Oberster Kreuzzügler Dathrohan|r und |cRXP_ENEMY_Balnazzar|r in |cFFfa9602Stratholme|r fallen gelassen << Paladin
-    >>Sammelt |T132539:0|t[Sandalen des Gläubigen|cRXP_LOOT_]. Diese werden von |rMaleki der Leichenblasse|cRXP_ENEMY_ in |rStratholme|cFFfa9602 fallen gelassen << Priest
+    >>Beschafft die |T132539:0|t[|cRXP_LOOT_Sandalen des Gläubigen|r]. Diese werden von |cRXP_ENEMY_Maleki der Leichenblasse|r in |cFFfa9602Stratholme|r fallen gelassen. << Priest
     >>Sammelt |T132542:0|t[|cRXP_LOOT_Stiefel der Schattenkunst|r]. Diese werden von |cRXP_ENEMY_Blutrippe|r in |cFFfa9602Scholomance|r fallen gelassen << Rogue
-    >>Sammelt |T132592:0|t[|cRXP_LOOT_Stiefel der Elemente|r]. Diese werden von |cRXP_ENEMY_Hochlord Omokk|r in der |cFFfa9602Unteren Schwarzfelsspitze|r fallen gelassen << Shaman
+    >>Sammelt |T132592:0|t[|cRXP_LOOT_Stiefel der Elemente|r]. Diese werden von |cRXP_ENEMY_Hochlord Omokk|r in der |cFFfa9602Unteren Blackrockspitze|r fallen gelassen << Shaman
     >>Sammelt |T132539:0|t[|cRXP_LOOT_Sandalen der Furcht|r]. Diese werden von |cRXP_ENEMY_Baroness Anastari|r in |cFFfa9602Stratholme|r fallen gelassen << Warlock
     >>Sammelt |T132584:0|t[|cRXP_LOOT_Stiefel der Ehre|r]. Diese werden von |cRXP_ENEMY_Kirtonos der Herold|r in |cFFfa9602Scholomance|r fallen gelassen << Warrior
     >>|cRXP_WARN_Alternativ kauft sie von |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay gegen|r |T133799:0|t[|cRXP_FRIENDLY_Angelaufener Real aus Undermine|r] << sod
@@ -811,15 +811,15 @@ step
     .equip 7,16732 << Warrior
     .equip 7,16668 << Shaman
 step
-    >>Erhaltet die |T135032:0|t[|cRXP_LOOT_Schiftung des Wildherzens|r]. Diese wird von |cRXP_ENEMY_Gizrul der Geifernde|r in der |cFFfa9602Untere Schwarzfelsspitze|r gedroppt << Druid
-    >>Erhaltet den |T135041:0|t[|cRXP_LOOT_Bestienjägermantel|r]. Dieser wird von |cRXP_ENEMY_Oberanführer Wyrmthalak|r in der|cFFfa9602Untere Schwarzfelsspitze|r Fallen gelassen << Hunter
+    >>Erhaltet die |T135032:0|t[|cRXP_LOOT_Schiftung des Wildherzens|r]. Diese wird von |cRXP_ENEMY_Gizrul der Geifernde|r in der |cFFfa9602Untere Blackrockspitze|r gedroppt << Druid
+    >>Erhaltet den |T135041:0|t[|cRXP_LOOT_Bestienjägermantel|r]. Dieser wird von |cRXP_ENEMY_Oberanführer Wyrmthalak|r in der|cFFfa9602Untere Blackrockspitze|r Fallen gelassen << Hunter
     >>Erhaltet den|T135054:0|t[|cRXP_LOOT_Mantel des Magisters|r]. Dieser wird von |cRXP_ENEMY_Ras Frostraunen|r in |cFFfa9602Scholomance|r Fallen gelassen << Mage
-    >>Erhaltet die|T135041:0|t[|cRXP_LOOT_Schiftung des Lichts|r]. Diese wird von |cRXP_ENEMY_Die Bestie|r in der |cFFfa9602Oberen Schwarzfelsspitze|r Fallen gelassen << Paladin
-    >>Erhaltet den|T135033:0|t[|cRXP_LOOT_Mantel des Gläubigen|r]. Dieser wird von |cRXP_ENEMY_Solakar Feuerkrone|r in der|cFFfa9602Oberen Schwarzfelsspitze|r Fallen gelassen << Priest
+    >>Erhaltet die|T135041:0|t[|cRXP_LOOT_Schiftung des Lichts|r]. Diese wird von |cRXP_ENEMY_Die Bestie|r in der |cFFfa9602Oberen Blackrockspitze|r Fallen gelassen << Paladin
+    >>Erhaltet den|T135033:0|t[|cRXP_LOOT_Mantel des Gläubigen|r]. Dieser wird von |cRXP_ENEMY_Solakar Feuerkrone|r in der|cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Priest
     >>Erhaltet die|T135038:0|t[|cRXP_LOOT_Schiftung der Schattenkunst|r]. Diese wird von |cRXP_ENEMY_Kanonenmeister Willey|r in |cFFfa9602Stratholme|r Fallen gelassen << Rogue
-    >>Erhaltet die|T135060:0|t[|cRXP_LOOT_Schulterstücke der Elemente|r]. Diese werden von |cRXP_ENEMY_Gyth|r in der |cFFfa9602Oberen Schwarzfelsspitze|r Fallen gelassen << Shaman
+    >>Erhaltet die|T135060:0|t[|cRXP_LOOT_Schulterstücke der Elemente|r]. Diese werden von |cRXP_ENEMY_Gyth|r in der |cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Shaman
     >>Sammelt |T133732:0|t[|cRXP_LOOT_Mantel der Furcht|r]. Diesen Gegenstand lässt |cRXP_ENEMY_Jandice Barov|r in |cFFfa9602Scholomance|r fallen << Warlock
-    >>Sammelt die|T135061:0|t[|cRXP_LOOT_Schiftung der Ehre|r]. Diese werden von |cRXP_ENEMY_Kriegshäuptling Rend Blackhand|r in der|cFFfa9602Oberen Schwarzfelsspitze|r fallen gelassen << Warrior
+    >>Sammelt die|T135061:0|t[|cRXP_LOOT_Schiftung der Ehre|r]. Diese werden von |cRXP_ENEMY_Kriegshäuptling Rend Blackhand|r in der|cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Warrior
     >>|cRXP_WARN_Alternativ kauft sie von |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay gegen|r |T133799:0|t[|cRXP_FRIENDLY_Angelaufener Real aus Undermine|r] << sod
     .collect 16718,1,84179,1 << Alliance Druid --Wildheart Spaulders (x1)
     .collect 16679,1,84180,1 << Alliance Hunter --Beaststalker's Mantle (x1)
@@ -883,10 +883,10 @@ step
     +|cRXP_WARN_Fangt an, nach einer soliden 5er-Gruppe zu suchen, die die Untotenseite von Stratholme in 45 Minuten abschließen kann|r
 step
     #completewith next
-    .zone Eastern Plaguelands >>Reist in die |cFFfa9602Die Östlichen Pestländer|r
+    .zone Eastern Plaguelands >>Reist in die |cFFfa9602Östlichen Pestländer|r
 step
     #label FindingAnthion
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anthion|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Anthion|r zu enthüllen
     .turnin 8929 >>Gebt die Quest Suche nach Anthion ab << Alliance
@@ -909,7 +909,7 @@ step
     .accept 8946 >>Akzeptiert die Quest Lebensbeweis
     .target Ysida Harmon
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anthion|r außerhalb von Stratholme
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Anthion|r zu enthüllen
     .turnin 8946 >>Gebt die Quest Lebensbeweis ab
@@ -930,7 +930,7 @@ step
     .collect 15407,4,8947,1 --Cured Rugged Hide (x4)
     .collect 20520,4,8950,1 --Dark Rune (x4)
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anthion|r außerhalb von Stratholme
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Anthion|r zu enthüllen
     .turnin 8947 >>Gebt die Quest Anthions merkwürdige Anforderung ab
@@ -972,7 +972,7 @@ step
     --VV TODO: Library skip video
 step
     >>Tötet|cRXP_ENEMY_Gordok Oger|r in|cFFfa9602Düsterbruch Nord|r. lootet sie für ihre|cRXP_LOOT_Kriegsperlen|r
-    >>|cRXP_WARN_Alternativ könnt ihr|r |cRXP_ENEMY_Felsspitzoger|r |cRXP_WARN_in der|r |cFFfa9602Unteren Schwarzfelsspitze|r töten
+    >>|cRXP_WARN_Alternativ könnt ihr|r |cRXP_ENEMY_Felsspitzoger|r |cRXP_WARN_in der|r |cFFfa9602Unteren Blackrockspitze|r töten
     .complete 8949,1 --Ogre Warbeads (x25)
     .mob Gordok Mage-Lord
     .mob Gordok Brute
@@ -1051,7 +1051,7 @@ step
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
     #completewith next
-    .goto Eastern Kingdoms,48.07,62.42
+    .goto 1463/0,-560.82,-7788.69--c:Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>Schwarzfelstiefen betreten
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
 step
@@ -1065,7 +1065,7 @@ step
     #completewith next
     .zone Eastern Plaguelands >>Lauf in die Östlichen Pestländer
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anthion|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Anthion|r zu enthüllen
     .turnin 9015 >>Gebt die Quest Die Herausforderung ab
@@ -1277,15 +1277,15 @@ step
     .equip 1,16686 << Mage
     .equip 1,16667 << Shaman
 step
-    >>Sammelt die |T132741:0|t[|cRXP_LOOT_Weste des Wildherzens|r]. Sie dropt von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Schwarzfelsspitze|r << Druid
-    >>Sammelt die |T132625:0|t[|cRXP_LOOT_Bestienjägertunika|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Schwarzfelsspitze|r fallen gelassen << Hunter
-    >>Sammelt |T132738:0|t[|cRXP_LOOT_Brustplatte des Lichts|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Schwarzfelsspitze|r fallen gelassen << Paladin
-    >>Sammelt |T132652:0|t[|cRXP_LOOT_Robe des Gläubigen|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Schwarzfelsspitze|r fallen gelassen << Priest
-    >>Sammelt die|T132722:0|t[|cRXP_LOOT_Tunika der Schattenkunst|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Schwarzfelsspitze|r fallen gelassen << Rogue
-    >>Sammelt die |T132633:0|t[|cRXP_LOOT_Weste der Elemente|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Schwarzfelsspitze|r fallen gelassen << Shaman
-    >>Sammelt die |T132690:0|t[|cRXP_LOOT_Robe der Furcht|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Schwarzfelsspitze|r fallen gelassen << Warlock
-    >>Sammelt die |T132738:0|t[|cRXP_LOOT_Brustplatte der Ehre|r]. Diees wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Schwarzfelsspitze|r fallen gelassen << Warrior
-    >>Sammelt die |T132666:0|t[|cRXP_LOOT_Roben des Magisters|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Schwarzfelsspitze|r fallen gelassen << Mage
+    >>Sammelt die |T132741:0|t[|cRXP_LOOT_Weste des Wildherzens|r]. Sie dropt von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Blackrockspitze|r << Druid
+    >>Sammelt die |T132625:0|t[|cRXP_LOOT_Bestienjägertunika|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Hunter
+    >>Sammelt |T132738:0|t[|cRXP_LOOT_Brustplatte des Lichts|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Paladin
+    >>Sammelt |T132652:0|t[|cRXP_LOOT_Robe des Gläubigen|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Priest
+    >>Sammelt die|T132722:0|t[|cRXP_LOOT_Tunika der Schattenkunst|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Rogue
+    >>Sammelt die |T132633:0|t[|cRXP_LOOT_Weste der Elemente|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Shaman
+    >>Sammelt die |T132690:0|t[|cRXP_LOOT_Robe der Furcht|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Warlock
+    >>Sammelt die |T132738:0|t[|cRXP_LOOT_Brustplatte der Ehre|r]. Diees wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Warrior
+    >>Sammelt die |T132666:0|t[|cRXP_LOOT_Roben des Magisters|r]. Diese wird von |cRXP_ENEMY_General Drakkisath|r in der |cFFfa9602Oberen Blackrockspitze|r fallen gelassen << Mage
     >>|cRXP_WARN_Alternativ kauft sie von |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay gegen|r |T133799:0|t[|cRXP_FRIENDLY_Angelaufener Real aus Undermine|r] << sod
     .collect 16726,1,84198,1 << Alliance Paladin --Lightforge Breastplate (x1)
     .collect 16706,1,84195,1 << Alliance Druid --Wildheart Vest (x1)
@@ -1343,7 +1343,7 @@ step << Alliance
     #completewith next
     .subzone 3197 >>Reist ins Zugwindlager in den |cFFfa9602Westliche Pestländern|r
 step << Alliance
-    .goto Western Plaguelands,42.84,83.71
+    .goto 1422/0,-1425.45,966.98--c:Western Plaguelands,42.84,83.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Argentumrüstmeister Lightspark|r
     >>|cRXP_BUY_Kauft ein|r |T133879:0|t[Geheiligtes Räuchergefäß] |cRXP_BUY_von ihm|r
     >>|cRXP_WARN_Das kostet 120 Gold|r
@@ -1353,7 +1353,7 @@ step << Horde
     #completewith next
     .subzone 2268 >>Reist zur Kapelle des Hoffnungsvollen Lichts in den |cFFfa9602Die Östlichen Pestländern|r
 step << Horde
-    .goto Eastern Plaguelands,81.63,60.00
+    .goto 1423/0,-5345.18,2251.25--c:Eastern Plaguelands,81.63,60.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Rüstmeisterin Miranda Breechlock|r
     >>|cRXP_BUY_Kauft ein|r |T133879:0|t[Geheiligtes Räuchergefäß] |cRXP_BUY_von ihr|r
     >>|cRXP_WARN_Das kostet 120 Gold|r
@@ -1363,7 +1363,7 @@ step
     #completewith next
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8960 >>Gebt die Quest Bodleys trauriges Schicksal ab
@@ -1371,17 +1371,17 @@ step
     .target Bodley
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Obere Schwarzfelsspitze
-    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in der Gruppe von Euch muss das folgende haben|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_um die Obere Schwarzfelsspitze betreten zu können|r
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
+    .subzone 1583 >>Betretet die Obere Blackrockspitze
+    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in eurer Gruppe muss das|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_haben, um die Obere Blackrockspitze betreten zu können|r
 step
     >>Tötet |cRXP_ENEMY_Feuerwache Glutseher|r. Plündert ihn für das |cRXP_LOOT_Glutsehers Glut|r
-    >>|cRXP_WARN_Dies ist der erste Boss in der|r |cFFfa9602Oberen Schwarzfelsspitze|r
+    >>|cRXP_WARN_Dies ist der erste Boss in der|r |cFFfa9602Oberen Blackrockspitze|r
     .complete 8961,2 --Ember of Emberseer (x1)
     .mob Pyroguard Emberseer
 step
     #completewith next
-    .goto Eastern Kingdoms,48.07,62.42
+    .goto 1463/0,-560.82,-7788.69--c:Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>Schwarzfelstiefen betreten
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
 step
@@ -1482,7 +1482,7 @@ step
     #completewith next
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8961 >>Gebt die Quest Die drei Könige der Flammen ab
@@ -1544,14 +1544,14 @@ step
     .isOnQuest 8964
 step
     #loop
-    .goto Eastern Plaguelands,84.17,83.38,0
-    .goto Eastern Plaguelands,84.17,83.38,60,0
-    .goto Eastern Plaguelands,86.39,84.86,20,0
-    .goto Eastern Plaguelands,87.36,85.57,15,0
-    .goto Eastern Plaguelands,85.23,86.80,30,0
-    .goto Eastern Plaguelands,87.16,87.39,30,0
-    .goto Eastern Plaguelands,86.36,82.80,30,0
-    .goto Eastern Plaguelands,87.69,81.23,40,0
+    .goto 1423/0,-5443.50,1647.75,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5443.50,1647.75,60,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5529.43,1609.55,20,0--c:Eastern Plaguelands,86.39,84.86
+    .goto 1423/0,-5566.98,1591.22,15,0--c:Eastern Plaguelands,87.36,85.57
+    .goto 1423/0,-5484.53,1559.47,30,0--c:Eastern Plaguelands,85.23,86.80
+    .goto 1423/0,-5559.23,1544.25,30,0--c:Eastern Plaguelands,87.16,87.39
+    .goto 1423/0,-5528.27,1662.72,30,0--c:Eastern Plaguelands,86.36,82.80
+    .goto 1423/0,-5579.75,1703.25,40,0--c:Eastern Plaguelands,87.69,81.23
     >>Tötet |cRXP_ENEMY_Scharlachroter Prätorianer|r (elite). Plündert sie für |cRXP_ENEMY_Gleißendes Schwert des Zeloten|r
     >>|cRXP_WARN_Dies hat eine sehr niedrige droprate und kann ziemlich lange dauern. Es wird empfohlen, sie in einer 5er-Gruppe zu farmen|r
     .complete 8964,1 --Brilliant Sword of Zealotry (x1)
@@ -1559,19 +1559,19 @@ step
     .isOnQuest 8964
 step
     #completewith next
-    .goto Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,437.23,-1240.96--c:Hillsbrad Foothills,19.67,76.92
     .subzone 896 >>Reist zur Fegefeuerinsel im |cFFfa9602Vorgebirge von Hillsbrad|r
     .isOnQuest 8965
 step
     #loop
-    .goto Hillsbrad Foothills,15.72,81.41,0
-    .goto Hillsbrad Foothills,19.67,76.92,30,0
-    .goto Hillsbrad Foothills,15.50,77.64,30,0
-    .goto Hillsbrad Foothills,13.16,81.53,30,0
-    .goto Hillsbrad Foothills,14.53,84.33,30,0
-    .goto Hillsbrad Foothills,16.14,84.13,30,0
-    .goto Hillsbrad Foothills,16.84,81.48,30,0
-    .goto Hillsbrad Foothills,15.72,81.41,40,0
+    .goto 1424/0,563.63,-1336.75,0--c:Hillsbrad Foothills,15.72,81.41
+    .goto 1424/0,437.23,-1240.96,30,0--c:Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,570.67,-1256.32,30,0--c:Hillsbrad Foothills,15.50,77.64
+    .goto 1424/0,645.55,-1339.31,30,0--c:Hillsbrad Foothills,13.16,81.53
+    .goto 1424/0,601.71,-1399.04,30,0--c:Hillsbrad Foothills,14.53,84.33
+    .goto 1424/0,550.19,-1394.77,30,0--c:Hillsbrad Foothills,16.14,84.13
+    .goto 1424/0,527.79,-1338.24,30,0--c:Hillsbrad Foothills,16.84,81.48
+    .goto 1424/0,563.63,-1336.75,40,0--c:Hillsbrad Foothills,15.72,81.41
     >>Tötet |cRXP_ENEMY_Untote Geister|r (elite) auf der Insel. Plündert sie für |cRXP_LOOT_Seelenasche der Verbannten|r
     >>|cRXP_WARN_Dies hat eine sehr niedrige droprate und kann ziemlich lange dauern. Es wird empfohlen, sie in einer 5er-Gruppe zu farmen|r
     .complete 8965,1 --Soul Ashes of the Banished (x1)
@@ -1586,7 +1586,7 @@ step
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8962 >>Gebt Komponenten von großer Wichtigkeit ab
@@ -1594,7 +1594,7 @@ step
     .isQuestComplete 8962
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8963 >>Gebt Komponenten von großer Wichtigkeit ab
@@ -1602,14 +1602,14 @@ step
     .isQuestComplete 8963
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8964 >>Gebt Komponenten von großer Wichtigkeit ab
     .target Bodley
     .isQuestComplete 8964
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8965 >>Gebt Komponenten von großer Wichtigkeit ab
@@ -1617,7 +1617,7 @@ step
     .isQuestComplete 8965
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .acceptmultiple 8966,8967,8968,8969 >>Akzeptiert die Quest Das linke Stück von Lord Valthalaks Amulett
@@ -1625,7 +1625,7 @@ step
     .isQuestTurnedIn 8962
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .acceptmultiple 8966,8967,8968,8969 >>Akzeptiert die Quest Das linke Stück von Lord Valthalaks Amulett
@@ -1633,7 +1633,7 @@ step
     .isQuestTurnedIn 8963
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .acceptmultiple 8966,8967,8968,8969 >>Akzeptiert die Quest Das linke Stück von Lord Valthalaks Amulett
@@ -1641,7 +1641,7 @@ step
     .isQuestTurnedIn 8964
 step
     #label LeftPiecePU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .acceptmultiple 8966,8967,8968,8969 >>Akzeptiert die Quest Das linke Stück von Lord Valthalaks Amulett
@@ -1649,8 +1649,8 @@ step
     .isQuestTurnedIn 8965
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
+    .subzone 1583 >>Betretet die Blackrockspitze
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
     .isOnQuest 8966
 step
@@ -1681,12 +1681,12 @@ step
     .isOnQuest 8967
 step
     #completewith next
-    .zone Eastern Plaguelands >>Reist in die |cFFfa9602Die Östlichen Pestländer|r
+    .zone Eastern Plaguelands >>Reist in die |cFFfa9602Östlichen Pestländer|r
     .subzoneskip 2017
     .isOnQuest 8968
 step
     #completewith next
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     .subzone 2017 >>Betretet Stratholme
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
     .isOnQuest 8968
@@ -1707,7 +1707,7 @@ step
     .isOnQuest 8969
 step
     #completewith next
-    .goto Eastern Kingdoms,52.75,26.41
+    .goto 1463/0,-1580.92,60.41--c:Eastern Kingdoms,52.75,26.41
     .subzone 2057 >>Betretet Scholomance
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
     .isOnQuest 8969
@@ -1724,7 +1724,7 @@ step
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8966 >>Gebt die Quest Das linke Stück von Lord Valthalaks Amulett ab
@@ -1733,7 +1733,7 @@ step
     .isQuestComplete 8966
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8967 >>Gebt die Quest Das linke Stück von Lord Valthalaks Amulett ab
@@ -1742,7 +1742,7 @@ step
     .isQuestComplete 8967
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8968 >>Gebt die Quest Das linke Stück von Lord Valthalaks Amulett ab
@@ -1750,7 +1750,7 @@ step
     .target Bodley
     .isQuestComplete 8968
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8969 >>Gebt die Quest Das linke Stück von Lord Valthalaks Amulett ab
@@ -1759,7 +1759,7 @@ step
     .isQuestComplete 8969
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .accept 8970 >>Akzeptiert die Quest Ich sehe die Insel Alcaz in Eurer Zukunft...
@@ -1767,7 +1767,7 @@ step
     .isQuestTurnedIn 8966
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .accept 8970 >>Akzeptiert die Quest Ich sehe die Insel Alcaz in Eurer Zukunft...
@@ -1775,7 +1775,7 @@ step
     .isQuestTurnedIn 8967
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .accept 8970 >>Akzeptiert die Quest Ich sehe die Insel Alcaz in Eurer Zukunft...
@@ -1783,7 +1783,7 @@ step
     .isQuestTurnedIn 8968
 step
     #label AlcazIslandPU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .accept 8970 >>Akzeptiert die Quest Ich sehe die Insel Alcaz in Eurer Zukunft...
@@ -1791,17 +1791,17 @@ step
     .isQuestTurnedIn 8969
 step
     #completewith next
-    .goto Dustwallow Marsh,72.26,18.28
+    .goto 1445/1,-4768.65,-2673.13--c:Dustwallow Marsh,72.26,18.28
     .subzone 2079 >>Reist nach Die Insel Alcaz in |cFFfa9602Düstermarschen|r
 step
     #loop
-    .goto Dustwallow Marsh,76.91,18.24,0
-    .goto Dustwallow Marsh,74.38,17.99,50,0
-    .goto Dustwallow Marsh,74.89,14.68,50,0
-    .goto Dustwallow Marsh,74.38,17.99,50,0
-    .goto Dustwallow Marsh,76.91,18.24,50,0
-    .goto Dustwallow Marsh,76.56,22.15,50,0
-    .goto Dustwallow Marsh,75.49,21.75,50,0
+    .goto 1445/1,-5012.77,-2671.73,0--c:Dustwallow Marsh,76.91,18.24
+    .goto 1445/1,-4879.95,-2662.98,50,0--c:Dustwallow Marsh,74.38,17.99
+    .goto 1445/1,-4906.72,-2547.13,50,0--c:Dustwallow Marsh,74.89,14.68
+    .goto 1445/1,-4879.95,-2662.98,50,0--c:Dustwallow Marsh,74.38,17.99
+    .goto 1445/1,-5012.77,-2671.73,50,0--c:Dustwallow Marsh,76.91,18.24
+    .goto 1445/1,-4994.40,-2808.58,50,0--c:Dustwallow Marsh,76.56,22.15
+    .goto 1445/1,-4938.22,-2794.58,50,0--c:Dustwallow Marsh,75.49,21.75
     >>Tötet |cRXP_ENEMY_Strashaz Naga|r (elite). Plündert sie für |cRXP_LOOT_Bluttang|r
     >>|cRXP_WARN_Dies hat eine sehr niedrige droprate und kann ziemlich lange dauern. Es wird empfohlen, sie in einer 5er-Gruppe zu farmen|r
     .complete 8970,1 --Bloodkelp (x20)
@@ -1814,13 +1814,13 @@ step
     #completewith next
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8970 >>Gebt die Quest Ich sehe die Insel Alcaz in Eurer Zukunft ab
     .target Bodley
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .acceptmultiple 8985,8986,8987,8988 >>Akzeptiert die Quest Mehr Komponenten von großer Wichtigkeit
@@ -1882,14 +1882,14 @@ step
     .isOnQuest 8987
 step
     #loop
-    .goto Eastern Plaguelands,84.17,83.38,0
-    .goto Eastern Plaguelands,84.17,83.38,60,0
-    .goto Eastern Plaguelands,86.39,84.86,20,0
-    .goto Eastern Plaguelands,87.36,85.57,15,0
-    .goto Eastern Plaguelands,85.23,86.80,30,0
-    .goto Eastern Plaguelands,87.16,87.39,30,0
-    .goto Eastern Plaguelands,86.36,82.80,30,0
-    .goto Eastern Plaguelands,87.69,81.23,40,0
+    .goto 1423/0,-5443.50,1647.75,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5443.50,1647.75,60,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5529.43,1609.55,20,0--c:Eastern Plaguelands,86.39,84.86
+    .goto 1423/0,-5566.98,1591.22,15,0--c:Eastern Plaguelands,87.36,85.57
+    .goto 1423/0,-5484.53,1559.47,30,0--c:Eastern Plaguelands,85.23,86.80
+    .goto 1423/0,-5559.23,1544.25,30,0--c:Eastern Plaguelands,87.16,87.39
+    .goto 1423/0,-5528.27,1662.72,30,0--c:Eastern Plaguelands,86.36,82.80
+    .goto 1423/0,-5579.75,1703.25,40,0--c:Eastern Plaguelands,87.69,81.23
     >>Tötet |cRXP_ENEMY_Scharlachroter Prätorianer|r (elite). Plündert sie für |cRXP_ENEMY_Gleißendes Schwert des Zeloten|r
     >>|cRXP_WARN_Dies hat eine sehr niedrige droprate und kann ziemlich lange dauern. Es wird empfohlen, sie in einer 5er-Gruppe zu farmen|r
     .complete 8987,1 --Brilliant Sword of Zealotry (x1)
@@ -1897,19 +1897,19 @@ step
     .isOnQuest 8987
 step
     #completewith next
-    .goto Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,437.23,-1240.96--c:Hillsbrad Foothills,19.67,76.92
     .subzone 896 >>Reist zur Fegefeuerinsel im |cFFfa9602Vorgebirge von Hillsbrad|r
     .isOnQuest 8988
 step
     #loop
-    .goto Hillsbrad Foothills,15.72,81.41,0
-    .goto Hillsbrad Foothills,19.67,76.92,30,0
-    .goto Hillsbrad Foothills,15.50,77.64,30,0
-    .goto Hillsbrad Foothills,13.16,81.53,30,0
-    .goto Hillsbrad Foothills,14.53,84.33,30,0
-    .goto Hillsbrad Foothills,16.14,84.13,30,0
-    .goto Hillsbrad Foothills,16.84,81.48,30,0
-    .goto Hillsbrad Foothills,15.72,81.41,40,0
+    .goto 1424/0,563.63,-1336.75,0--c:Hillsbrad Foothills,15.72,81.41
+    .goto 1424/0,437.23,-1240.96,30,0--c:Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,570.67,-1256.32,30,0--c:Hillsbrad Foothills,15.50,77.64
+    .goto 1424/0,645.55,-1339.31,30,0--c:Hillsbrad Foothills,13.16,81.53
+    .goto 1424/0,601.71,-1399.04,30,0--c:Hillsbrad Foothills,14.53,84.33
+    .goto 1424/0,550.19,-1394.77,30,0--c:Hillsbrad Foothills,16.14,84.13
+    .goto 1424/0,527.79,-1338.24,30,0--c:Hillsbrad Foothills,16.84,81.48
+    .goto 1424/0,563.63,-1336.75,40,0--c:Hillsbrad Foothills,15.72,81.41
     >>Tötet |cRXP_ENEMY_Untote Geister|r (elite) auf der Insel. Plündert sie für |cRXP_LOOT_Seelenasche der Verbannten|r
     >>|cRXP_WARN_Dies hat eine sehr niedrige droprate und kann ziemlich lange dauern. Es wird empfohlen, sie in einer 5er-Gruppe zu farmen|r
     .complete 8988,1 --Soul Ashes of the Banished (x1)
@@ -1924,7 +1924,7 @@ step
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8985 >>Gebt die Quest Mehr Komponenten von großer Wichtigkeit ab
@@ -1932,7 +1932,7 @@ step
     .isQuestComplete 8985
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8986 >>Gebt die Quest Mehr Komponenten von großer Wichtigkeit ab
@@ -1940,14 +1940,14 @@ step
     .isQuestComplete 8986
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8987 >>Gebt die Quest Mehr Komponenten von großer Wichtigkeit ab
     .target Bodley
     .isQuestComplete 8987
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8988 >>Gebt die Quest Mehr Komponenten von großer Wichtigkeit ab
@@ -1955,7 +1955,7 @@ step
     .isQuestComplete 8988
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .acceptmultiple 8989,8990,8991,8992 >>Akzeptiert die Quest Das rechte Stück von Lord Valthalaks Amulett
@@ -1963,7 +1963,7 @@ step
     .isQuestTurnedIn 8985
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .acceptmultiple 8989,8990,8991,8992 >>Akzeptiert die Quest Das rechte Stück von Lord Valthalaks Amulett
@@ -1971,7 +1971,7 @@ step
     .isQuestTurnedIn 8986
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .acceptmultiple 8989,8990,8991,8992 >>Akzeptiert die Quest Das rechte Stück von Lord Valthalaks Amulett
@@ -1979,7 +1979,7 @@ step
     .isQuestTurnedIn 8987
 step
     #label RightPiecePU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .acceptmultiple 8989,8990,8991,8992 >>Akzeptiert die Quest Das rechte Stück von Lord Valthalaks Amulett
@@ -1987,8 +1987,8 @@ step
     .isQuestTurnedIn 8988
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
+    .subzone 1583 >>Betretet die Blackrockspitze
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
     .isOnQuest 8989
 step
@@ -2051,12 +2051,12 @@ step
     .isOnQuest 8990
 step
     #completewith next
-    .zone Eastern Plaguelands >>Reist in die |cFFfa9602Die Östlichen Pestländer|r
+    .zone Eastern Plaguelands >>Reist in die |cFFfa9602Östlichen Pestländer|r
     .subzoneskip 2017
     .isOnQuest 8991
 step
     #completewith next
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     .subzone 2017 >>Betretet Stratholme
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
     .isOnQuest 8991
@@ -2093,7 +2093,7 @@ step
     .isOnQuest 8992
 step
     #completewith next
-    .goto Eastern Kingdoms,52.75,26.41
+    .goto 1463/0,-1580.92,60.41--c:Eastern Kingdoms,52.75,26.41
     .subzone 2057 >>Betretet Scholomance
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
     .isOnQuest 8992
@@ -2126,7 +2126,7 @@ step
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8989 >>Gebt die Quest Das rechte Stück von Lord Valthalaks Amulett ab
@@ -2135,7 +2135,7 @@ step
     .isQuestComplete 8989
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8990 >>Gebt die Quest Das rechte Stück von Lord Valthalaks Amulett ab
@@ -2144,7 +2144,7 @@ step
     .isQuestComplete 8990
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8991 >>Gebt die Quest Das rechte Stück von Lord Valthalaks Amulett ab
@@ -2152,7 +2152,7 @@ step
     .target Bodley
     .isQuestComplete 8991
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8992 >>Gebt die Quest Das rechte Stück von Lord Valthalaks Amulett ab
@@ -2161,7 +2161,7 @@ step
     .isQuestComplete 8992
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .accept 8994 >>Akzeptiert die Quest Letzte Vorbereitungen
@@ -2169,7 +2169,7 @@ step
     .isQuestTurnedIn 8989
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .accept 8994 >>Akzeptiert die Quest Letzte Vorbereitungen
@@ -2177,7 +2177,7 @@ step
     .isQuestTurnedIn 8990
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .accept 8994 >>Akzeptiert die Quest Letzte Vorbereitungen
@@ -2185,7 +2185,7 @@ step
     .isQuestTurnedIn 8991
 step
     #label FinalPrepPU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .accept 8994 >>Akzeptiert die Quest Letzte Vorbereitungen
@@ -2193,11 +2193,11 @@ step
     .isQuestTurnedIn 8992
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
+    .subzone 1583 >>Betretet die Blackrockspitze
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
 step
-    >>Tötet die |cRXP_ENEMY_Orcs|r in der Schwarzfelsspitze. Plündert sie für ihre |cRXP_LOOT_Blackrockarmschienen|r
+    >>Tötet die |cRXP_ENEMY_Orcs|r in der Blackrockspitze. Plündert sie für ihre |cRXP_LOOT_Blackrockarmschienen|r
     .complete 8994,1 --Blackrock Bracer (x40)
     --too many .mobs, would cause clutter
 step
@@ -2208,7 +2208,7 @@ step
     #completewith next
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8994 >>Gebt die Quest Letzte Vorbereitungen ab
@@ -2216,9 +2216,9 @@ step
     .target Bodley
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Obere Schwarzfelsspitze
-    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in der Gruppe von Euch muss das folgende haben|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_um die Obere Schwarzfelsspitze betreten zu können|r
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
+    .subzone 1583 >>Betretet die Obere Blackrockspitze
+    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in eurer Gruppe muss das|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_haben, um die Obere Blackrockspitze betreten zu können|r
 step
     .use 22048 >>Tötet |cRXP_ENEMY_Lord Valthalak|r. |cRXP_WARN_dann benutzt|r |T133314:0|t[Lord Valthalaks Amulett] |cRXP_WARN_auf seiner Leiche|r
     .use 22056 >>|cRXP_WARN_Benutzt das|r |T133881:0|t[Räuchergefäß der Beschwörung] |cRXP_WARN_im Raum von|r Der Bestie|cRXP_ENEMY_ Zimmer, um|r |cRXP_WARN_Lord Valthalak|r |cRXP_ENEMY_zu beschwören|r
@@ -2235,7 +2235,7 @@ step
     #completewith next
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Benutzt den|r |T133878:0|t[Extradimensionaler Geisterdetektor] |cRXP_WARN_um|r |cRXP_FRIENDLY_Bodley|r zu enthüllen
     .turnin 8996 >>Gebt die Quest Akzeptiert die Quest Rückkehr zu Bodley ab
@@ -2263,7 +2263,7 @@ step << Alliance
     .goto 1455/0,-1057.83,-4847.18--c:Ironforge,43.54,52.68
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Deliana|r
     >>Ihr benötigt |T133129:0|t[|cRXP_LOOT_Kutte des Wildherzens|r] und |T132741:0|t[|cRXP_LOOT_Weste des Wildherzens|r], um diese Quest abzugeben << Druid
-    >>Ihr benötigt |T133126:0|t[|cRXP_LOOT_Bestienjägerkappe|r] und |T132625:0|t[|cRXP_LOOT_Bestienjägertunika|r], um diese Quest abzugeben <<  Hunter
+    >>Ihr benötigt |T133126:0|t[|cRXP_LOOT_Bestienjägerkappe|r] und |T132625:0|t[|cRXP_LOOT_Bestienjägertunika|r] um diese Quest abzugeben <<  Hunter
     >>Ihr benötigt |T132768:0|t[|cRXP_LOOT_Krone des Magisters|r] und |T132666:0|t[|cRXP_LOOT_Roben des Magisters|r], um diese Quest abzugeben << Mage
     >>Ihr braucht |T133076:0|t[|cRXP_LOOT_Helm des Lichts|r] und |T132738:0|t[|cRXP_LOOT_Brustplatte des Lichts|r], um diese Quest abzugeben << Paladin
     >>Ihr benötigt |T132767:0|t[|cRXP_LOOT_Krone des Gläubigen|r] und |T132652:0|t[|cRXP_LOOT_Robe des Gläubigen|r] um diese Quest abzugeben << Priest
@@ -2320,7 +2320,7 @@ step << Horde
     .goto 1454/1,-4170.95,1915.80--c:Orgrimmar,34.96,38.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Mokvar|r
     >>Ihr benötigt |T133129:0|t[|cRXP_LOOT_Kutte des Wildherzens|r] und |T132741:0|t[|cRXP_LOOT_Weste des Wildherzens|r], um diese Quest abzugeben << Druid
-    >>Ihr benötigt |T133126:0|t[|cRXP_LOOT_Bestienjägerkappe|r] und |T132625:0|t[|cRXP_LOOT_Bestienjägertunika|r], um diese Quest abzugeben <<  Hunter
+    >>Ihr benötigt |T133126:0|t[|cRXP_LOOT_Bestienjägerkappe|r] und |T132625:0|t[|cRXP_LOOT_Bestienjägertunika|r] um diese Quest abzugeben <<  Hunter
     >>Ihr benötigt |T132768:0|t[|cRXP_LOOT_Krone des Magisters|r] und |T132666:0|t[|cRXP_LOOT_Roben des Magisters|r], um diese Quest abzugeben << Mage
     >>Ihr benötigt |T132767:0|t[|cRXP_LOOT_Krone des Gläubigen|r] und |T132652:0|t[|cRXP_LOOT_Robe des Gläubigen|r] um diese Quest abzugeben << Priest
     >>Ihr benötigt |T133143:0|t[|cRXP_LOOT_Kappe der Schattenkunst|r] und |T132722:0|t[|cRXP_LOOT_Tunika der Schattenkunst|r], um diese Quest abzugeben << Rogue

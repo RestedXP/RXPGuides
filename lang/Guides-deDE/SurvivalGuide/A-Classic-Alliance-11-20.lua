@@ -90,7 +90,7 @@ step
 	.target Innkeeper Heather
 step
 	#completewith bennytime
-    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert es für eine |cRXP_LOOT_Handvoll Hafer|r
+    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert sie für die |cRXP_LOOT_Handvoll Hafer|r
     >>|cRXP_WARN_Ihr findet sie normalerweise in der nähe von Farmzäunen oder Gebäuden|r
     .complete 151,1 --Handful of Oats (8)
 step
@@ -131,7 +131,7 @@ step
     .complete 64,1 --Furlbrow's Pocket Watch
 step
 	#completewith next
-    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert es für eine |cRXP_LOOT_Handvoll Hafer|r
+    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert sie für die |cRXP_LOOT_Handvoll Hafer|r
 	>>|cRXP_WARN_Ihr findet sie normalerweise in der nähe von Farmzäunen oder Gebäuden|r
 	.complete 151,1 --Handful of Oats (8)
 step
@@ -165,7 +165,7 @@ step
     .goto Westfall,52.13,33.22,60,0
     .goto Westfall,57.06,34.47,60,0
     .goto Westfall,57.23,19.78
-    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert es für eine |cRXP_LOOT_Handvoll Hafer|r
+    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert sie für die |cRXP_LOOT_Handvoll Hafer|r
 	>>|cRXP_WARN_Ihr findet sie normalerweise in der nähe von Farmzäunen oder Gebäuden|r
 	.complete 151,1 --Handful of Oats (8)
 step
@@ -394,7 +394,7 @@ step << !NightElf
 step << !NightElf
     .goto Wetlands,10.43,61.01,10,0
     .goto Wetlands,10.496,60.201
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Samor Festivus|r eine Etage drüber
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich oben mit |cRXP_FRIENDLY_Samor Festivus|r
     .vendor >> |cRXP_BUY_Kaufe alle|r |T134831:0|t[Heiltrank] |cRXP_BUY_die du kriegen kannst|r
     >>|cRXP_WARN_Dieses Item hat limitierte Verfügbarkeit. Überspringe den Schritt, wenn |cRXP_FRIENDLY_Samor Festivus|r keine hat|r
     .target Samor Festivus
@@ -1989,7 +1989,7 @@ step
     .complete 5321,1 -- Horn of Awakening (1)
 step
     #completewith tower
-    .zone Ashenvale >> Reist südlich ins Eschental
+    .zone Ashenvale >> Reist südlich nach Ashenvale
     .goto Ashenvale,29.7,13.6
 step
     .goto Ashenvale,27.26,35.58

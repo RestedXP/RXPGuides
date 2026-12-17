@@ -3001,7 +3001,7 @@ RXPGuides.RegisterGuide([[
 #next 13-15 Westfall << Alliance !Hunter
 #next 14-16 Dunkelküste << Alliance Hunter
 #next 12-14 Silberwald << Horde !Hunter
-#next 12-17 Das Brachland << Horde Hunter
+#next 12-17 das Brachland << Horde Hunter
 #defaultfor Skyborne
 
 step
@@ -6769,10 +6769,10 @@ step << Alliance
     .target Denaaris Stargale::259084
     .accept 94947 >>Akzeptiert die Quest Willkommen in Azeroth
 step << Alliance Druid
-    .goto 1416/0,385.700,385.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Erzmagier Ansirem Runeweaver::2543|r.
+    .goto 1416/0,455.400,444.700
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Alfina Nightgaze|r.
     .accept 94912 >>Akzeptiert die Quest Kind der Natur
-    .target Archmage Ansirem Runeweaver::2543
+    .target Alfina Nightgaze
 step << Alliance
     .goto 1416/0,445.93,450.00
     >>|TInterface/cursor/crosshair/interact.blp:20|tKlickt auf das |cRXP_PICK_Portal|r
@@ -7207,6 +7207,7 @@ step << Horde
 step << Horde
     .goto 1454/1,-4466.800,1954.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kor'geld::3348|r
+    >>|cRXP_WARN_Er befindet sich auf dem oberen Pfad von Die Gasse|r
     .accept 97242 >>Akzeptiert die Quest Yelmaks Mischmasch
     .target Kor'geld::3348
 step << Horde
@@ -7424,7 +7425,7 @@ step << Horde !Hunter
     .goto 1420/0,-130.500,1907.800
     >>Tötet |cRXP_ENEMY_Dunkler Vollstrecker::275437|r und |cRXP_ENEMY_Dunkler Neophyt|r. Plündert sie für |cRXP_LOOT_Nekrotisches Kristallfragment|r
     >>|cRXP_LOOT_Nekrotische Kristallfragmente|r |cRXP_WARN_können auch vom Boden gelootet werden|r
-    >>|cRXP_WARN_Passt auf! Diese Mobs schlagen hart zu. |cRXP_ENEMY_Dunkler Vollstrecker::275437|r haben auch eine sofort wirkende Fähigkeit mit 50-70 Schaden|r
+    >>|cRXP_WARN_Passt auf! Diese Gegner treffen hart. |cRXP_ENEMY_Dark Enforcers::275437|r verfügen außerdem über eine Fähigkeit mit sofortiger Zauberzeit, die 35-40 Schaden verursacht|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer::275437
     .complete 96897,1 --|8/8 Dark Neophyte slain
@@ -7446,12 +7447,12 @@ step << Horde !Hunter
     .goto 1458/0,240.68,1706.97,10,0
     .goto 1458/0,241.06,1660.12,10,0
     .goto 1458/0,257.08,1623.38,10,0
-    .goto 1458/0,244.51,1598.73,15 >> Nehmt den Aufzug hinab nach Unterstadt
+    .goto 1458/0,244.51,1598.73,15 >> Nehmt den Aufzug hinab nach Undercity
 step << Horde !Hunter
     #label UCflightpath1
     .goto 1458/0,266.39,1567.11
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Michael Garrett::4551|r
-    .fp Undercity >> Erlernt die Flugroute Unterstadt
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett::4551
 step << Horde !Hunter
     #ah
@@ -7473,7 +7474,7 @@ step << Horde !Hunter
     .goto 1458/0,610.42,1684.44,35,0
     .goto 1458/0,663.19,1600.46,35,0
     .goto 1420/0,724.25,1682.66,50,0
-    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
+    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
 step << Horde !Hunter
     #label Entersilverpine
     .zoneskip Silverpine Forest

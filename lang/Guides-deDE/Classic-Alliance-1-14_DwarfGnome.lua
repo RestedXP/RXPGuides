@@ -10,9 +10,9 @@ RXPGuides.RegisterGuide([[
 << Alliance
 #group RestedXP Allianz 1-20
 #groupid RXP-SRGCE-A1
-#name 1-6 Das Eisklammtal
-#displayname 1-6 Das Eisklammtal << !SoD
-#displayname 1-7 Das Eisklammtal << SoD
+#name 1-6 Das Coldridgetal
+#displayname 1-6 Das Coldridgetal << !SoD
+#displayname 1-7 Das Coldridgetal << SoD
 #next 6-11 Dun Morogh << !Hunter
 #next 6-11 Dun Morogh (Jäger);6-11 Dun Morogh << Hunter
 #defaultfor Dwarf/Gnome
@@ -98,7 +98,7 @@ step << Warrior/Warlock
     #softcore << Warlock
     #label WarriorHS
     #completewith WolfMeat
-    .hs >> Benutzt euren Ruhestein in Das Eisklammtal
+    .hs >> Ruhestein zum Coldridgetal
     .subzoneskip 77,1
 --XX All era warriors, era softcore warlocks
 step << Warrior/Warlock
@@ -369,7 +369,7 @@ step << Warlock
     #hardcore
     #label BeginningsHS
     #completewith BeginningsEnd
-    .hs >> Benutzt euren Ruhestein in Das Eisklammtal
+    .hs >> Ruhestein zum Coldridgetal
     .subzoneskip 77,1
 --XX Era hardcore warlocks
 step << Warlock
@@ -431,7 +431,7 @@ step
     #label Talin
     .goto Dun Morogh,22.601,71.433
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talin Keeneye|r
-    .turnin 233 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 233 >> Gebt die Quest Postbeförderung im Coldridgetal ab
     .accept 183 >> Akzeptiert die Quest Der Eberjäger
     .accept 234 >> Akzeptiert die Quest Postbeförderung im Coldridgetal
     .target Talin Keeneye
@@ -3270,7 +3270,7 @@ step
     #requires Headhunters
     .goto Dun Morogh,22.86,52.16
     >>|cRXP_WARN_Lasst euch in den kleinen, als Sackgasse endenden Raum der Höhle fallen|r
-    >>|cRXP_WARN_Keine Sorge wenn ihr sterbt, da ihr gleich nach Kharanos zurückkehrt|r
+    >>|cRXP_WARN_Keine Sorge wenn ihr sterbt, da ihr gleich nach Kharanos deathskipt|r
     .complete 287,2 --Fully explore Frostmane Hold
 step
     #softcore
@@ -4601,7 +4601,7 @@ step
     #optional
     #label TramCook1
     #completewith TramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City
@@ -4615,7 +4615,7 @@ step
     #requires TramCook1
     #label TramCook2
     #completewith TramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City
@@ -6690,7 +6690,7 @@ step << Warrior
     #optional
     #completewith Deeprun
     .goto 1455,67.400,84.909,15,0
-    .goto Ironforge,65.905,88.405,12 >> Reist in Richtung |cRXP_FRIENDLY_Bilban Tosslespanner|r
+    .goto Ironforge,65.905,88.405,12 >> Reise in Richtung |cRXP_FRIENDLY_Bilban Tosslespanner|r
 step << Warrior
     #xprate <1.5
     .goto Ironforge,65.905,88.405
@@ -6734,7 +6734,7 @@ step << !Paladin
     #optional
     #label WestfallTramCook1
     #completewith WestfallTramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City
@@ -6749,7 +6749,7 @@ step << !Paladin
     #requires WestfallTramCook1
     #label WestfallTramCook2
     #completewith WestfallTramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City
@@ -7174,7 +7174,7 @@ step << Warrior
     #optional
     #completewith Deeprun
     .goto 1455,67.400,84.909,15,0
-    .goto Ironforge,65.905,88.405,12 >> Reist in Richtung |cRXP_FRIENDLY_Bilban Tosslespanner|r
+    .goto Ironforge,65.905,88.405,12 >> Reise in Richtung |cRXP_FRIENDLY_Bilban Tosslespanner|r
 step << Warrior
     #xprate >1.49
     .goto Ironforge,65.905,88.405
@@ -8813,7 +8813,7 @@ step
 step
     .goto Wetlands,10.43,61.01,10,0
     .goto Wetlands,10.496,60.201
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Samor Festivus|r eine Etage drüber
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich oben mit |cRXP_FRIENDLY_Samor Festivus|r
     .vendor >> |cRXP_BUY_Kaufe alle|r |T134831:0|t[Heiltrank] |cRXP_BUY_die du kriegen kannst|r
     >>|cRXP_WARN_Dieses Item hat limitierte Verfügbarkeit. Überspringe den Schritt, wenn |cRXP_FRIENDLY_Samor Festivus|r keine hat|r
     .target Samor Festivus

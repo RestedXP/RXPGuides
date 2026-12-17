@@ -913,7 +913,7 @@ step
 step
     #completewith Delgren1
     #label AshenvaleT
-    .zone Ashenvale >> Reist nach Eschental
+    .zone Ashenvale >> Reist nach Ashenvale
     .train 410014,1
 step
     #completewith next
@@ -1051,7 +1051,7 @@ step
 step
     #completewith Motes
     #label AshenvaleT
-    .zone Ashenvale >> Reist nach Eschental
+    .zone Ashenvale >> Reist nach Ashenvale
     .train 410014,1
 step
     #completewith next

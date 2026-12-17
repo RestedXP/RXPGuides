@@ -901,6 +901,13 @@ step
     .target Innkeeper Renee
     .bindlocation 2119
 step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gastwirtin Renee|r
+    .turnin 8 >>Gebt die Quest Ein Schurkenhandel ab
+    .target Innkeeper Renee
+    .isOnQuest 8
+step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gretchen|r
@@ -1223,7 +1230,8 @@ step
     #completewith BrillTurnin1
     .hs >> Benutzt euren Ruhestein nach Brill
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #hardcore
@@ -2658,7 +2666,7 @@ step << Warlock
 step << Warrior
     #ssf
     .goto Undercity,77.08,49.40
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft eine|r |T135350:0|t[Claymore] |cRXP_BUY_von ihm|r
     .collect 1198,1,371,1 --Collect Claymore (1)
     .money <0.2676
@@ -2696,7 +2704,7 @@ step << Rogue
 step << Rogue
     #ah
     .goto Undercity,77.08,49.40
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
     >>|cRXP_BUY_Kauft einen|r |T135346:0|t[Entersäbel] |cRXP_BUY_von ihm|r
     >>|cRXP_WARN_Alternativ könnt ihr bald das Auktionshaus nach etwas Besserem oder Billigerem durchsuchen|r
     .collect 851,1,371,1 --Collect Cutlass (1)
@@ -3160,6 +3168,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> Benutzt euren Ruhestein nach Brill
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
@@ -6628,6 +6637,13 @@ step
     .target Innkeeper Renee
     .bindlocation 2119
 step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gastwirtin Renee|r
+    .turnin 8 >>Gebt die Quest Ein Schurkenhandel ab
+    .target Innkeeper Renee
+    .isOnQuest 8
+step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gretchen|r
@@ -6942,13 +6958,13 @@ step
     #completewith BrillTurnin1
     .hs >> Benutzt euren Ruhestein nach Brill
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step
     #hardcore
     #completewith BrillTurnin1
     .subzone 159 >> Reist zurück nach Brill
-    .subzoneskip 159
     .cooldown item,6948,<0
 step
     #softcore
@@ -8218,8 +8234,9 @@ step << skip
     #completewith FoodandWater2
     .hs >> Benutzt euren Ruhestein nach Brill
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step << skip
     #xprate <1.5
     #hardcore
@@ -8823,6 +8840,8 @@ step
     #completewith AgamandStart
     #xprate >2.09
     .hs >>Benutzt euren Ruhestein nach Brill
+    .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
 step
     #optional
@@ -9366,6 +9385,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> Benutzt euren Ruhestein nach Brill
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step

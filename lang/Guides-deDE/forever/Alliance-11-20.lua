@@ -143,7 +143,7 @@ step
     .accept 92744 >>Akzeptiert die Quest Murlochkiemen
 step
 	#completewith bennytime
-    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert es für eine |cRXP_LOOT_Handvoll Hafer|r
+    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert sie für die |cRXP_LOOT_Handvoll Hafer|r
     >>|cRXP_WARN_Ihr findet sie normalerweise in der nähe von Farmzäunen oder Gebäuden|r
     .complete 151,1 --Handful of Oats (8)
 step
@@ -284,7 +284,7 @@ step
     .goto 1436/0,1192.12,-10175.13,60,0
     .goto 1436/0,1019.57,-10204.30,60,0
     .goto 1436/0,1013.62,-9861.53
-    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert es für eine |cRXP_LOOT_Handvoll Hafer|r
+    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert sie für die |cRXP_LOOT_Handvoll Hafer|r
 	>>|cRXP_WARN_Ihr findet sie normalerweise in der nähe von Farmzäunen oder Gebäuden|r
 	.complete 151,1 --Handful of Oats (8)
 step
@@ -742,7 +742,7 @@ step
     .target Gilbert Gray::267118
     .accept 95065 >>Akzeptiert die Quest Zeit zu fischen
     .turnin 95065 >>Gebt die Quest Zeit zu fischen ab
-step
+step << skip
     #optional
     #requires DockTravel
     #label DarkshoreCook1
@@ -756,7 +756,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook1
     #label DarkshoreCook2
@@ -770,7 +770,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook2
     #label DarkshoreCook3
@@ -784,7 +784,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook3
     #label DarkshoreCook4
@@ -799,7 +799,7 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook4
     #label DarkshoreCook5
@@ -812,7 +812,7 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook5
     #label DarkshoreCook6
@@ -2402,7 +2402,7 @@ step << Hunter
     .trainer >> Erlernt eure Begleiterfähigkeiten
     .target Karrina Mekenda
 step
-    .goto StormwindClassic,51.757,12.091
+    .goto 1453/0,685.22,-8387.23--c:StormwindClassic,51.757,12.091
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Grimand Elmore|r
     .accept 353 >> Akzeptiert die Quest Stormpikes Lieferung
     .target Grimand Elmore
@@ -2443,6 +2443,7 @@ step
     .accept 2039 >> Akzeptiert die Quest Sucht Bingles
     .target Gnoarn
     .goto 1455/0,-1260.5616,-4835.9769
+    .maxlevel 14
 step
     .goto 1455/0,-1152.40,-4821.13
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gryth Thurden|r
@@ -2517,6 +2518,8 @@ step
     .goto 1432/0,-2586.74,-5735.47--c:1432,21.498,67.840
     .subzone 924 >> Reist durch den Südtorpass nach Loch Modan
     .zoneskip Loch Modan
+step
+    .maxlevel 15,LochEnd --Skips questing in Loch if level 16 without skipping getting the flight path
 step
     .goto 1432/0,-2602.54,-5832.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gebirgsjäger Cobbleflint|r
@@ -2842,6 +2845,7 @@ step
     .turnin 418 >> Gebt die Blutwurst in Thelsamar ab
     .target Vidra Hearthstove
 step
+    .maxlevel 15
     #label FlintTinder
     .goto 1432/0,-3019.0224,-5369.3961,8,0
     .goto 1432/0,-3020.9532,-5359.0944
@@ -2861,6 +2865,8 @@ step
     >>|cRXP_FRIENDLY_Gebirgsjäger Kadrell|r |cRXP_WARN_patrouilliert auf der Straße durch Thelsamar|r
     .target Mountaineer Kadrell
     .turnin 416 >> Gebt die Quest Rattenfang ab
+step
+    .maxlevel 15,LochEnd --Skips east loch if already 16
 step
     #loop
     .goto 1432/0,-3319.800,-5217.600,20,0
@@ -3018,10 +3024,14 @@ step
     .target Thorgrum Borrelson
     .zoneskip Ironforge
 step
+    #optional
+    .abandon 2039 >>Brecht die Quest Sucht Bingles ab
+step
     .goto 1455/0,-1303.75,-4631.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Ausgrabungsleiter Sturmlanze|r
     .turnin 301 >> Gebt die Quest Meldung in Eisenschmiede ab
     .target Prospector Stormpike
+    .isOnQuest 301
 step << Hunter
     .goto 1455/0,-1266.100,-5006.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Belia Donnerstein|r
@@ -5422,7 +5432,7 @@ step
     #label IncineratorGarim
     .waypoint 1433/0,-3261.400,-9824.700
     >>Tötet |cRXP_ENEMY_Verbrenner Gar'im|r in der Höhle. Plündert ihn, um |cRXP_LOOT_Zerbrochener Stab von Verbrenner Gar'im|r zu erhalten
-    >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr keine Gruppe für ihn findet|r
+    >>|cRXP_WARN_Überspringt diesen Schritt, falls ihr keine Gruppe für ihn findet|r
     .complete 95999,1 -- Broken Staff of Incinerator Gar'im (1)
     .mob Incinerator Gar'im
 step
@@ -5480,7 +5490,7 @@ step << Rogue
     .goto 1433/0,-2696.32,-9228.24--c:1433,51.846,45.116
     >>|cRXP_WARN_Ihr MÜSST dies für eure|r |T132290:0|t[Gifte]|cRXP_WARN_ Quest später machen|r
     >>|cRXP_WARN_Steht auf dem Wegpunkt. Positioniert eure Kamera und euren Cursor, bis ihr 3 |cRXP_PICK_Übungsschließkisten|r gleichzeitig anklicken könnt, ohne das ihr euch bewegen müsst|r
-    .skill lockpicking,80 >>|cRXP_WARN_Öffnet die |cRXP_PICK_Übungsschließkassette|r am Boden in Althers Mühle, bis euer|r |T136058:0|t[Schlossknacken] 80 erreicht|r
+    .skill lockpicking,80 >>|cRXP_WARN_Öffnet die |cRXP_PICK_Übungsschlosskästchen|r auf dem Boden in Althers Mühle, bis eure|r |T136058:0|t[Schlossknacken] |cRXP_WARN_Fertigkeit 80 ist|r
 step << Rogue
 	.goto 1433/0,-2700.75,-9222.07
     >>Öffnet die |cRXP_PICK_Lucius's Schließkassette|r. Sammelt die Beute für die |cRXP_LOOT_Marke der Diebeskunst|r
@@ -6389,7 +6399,7 @@ step
 step
     #label AshenStart
     #completewith tower
-    .zone Ashenvale >> Reist südlich ins Eschental
+    .zone Ashenvale >> Reist südlich nach Ashenvale
     .goto 1440/1,-12.70,4150.17
 step
     #sticky
@@ -7182,7 +7192,7 @@ step
     .isOnQuest 5321
 step
     #completewith tower
-    .zone Ashenvale >> Reist südlich ins Eschental
+    .zone Ashenvale >> Reist südlich nach Ashenvale
     .goto 1440/1,-12.70,4150.17
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Liladris Moonriver|r

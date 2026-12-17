@@ -103,8 +103,30 @@ step
     .turnin 96390 >> Gebt die Quest Erstickt sie im Keim ab
     .target Earthseer Farsen
 step
+    .maxlevel 14,LochSkip --Skips questing in Loch if level 15 without skipping getting the flight path
+step
     #include RestedXP Forever Route (A)\14-16 Loch Modan@LochEnter-LochEnd
-step << NightElf Druid
+step
+    #label LochSkip
+step
+    #optional
+    .goto 1432/0,-2448.71,-5562.26,20,0--c:1432,16.494,58.424
+    .goto 1432/0,-2534.22,-5641.56,20,0--c:1432,19.594,62.735
+    .goto 1432/0,-2566.08,-5670.83,20,0--c:1432,20.749,64.326
+    .goto 1432/0,-2575.92,-5683.36,20,0--c:1432,21.106,65.007
+    .goto 1432/0,-2583.70,-5708.19,20,0--c:1432,21.388,66.357
+    .goto 1432/0,-2586.74,-5735.47--c:1432,21.498,67.840
+    .subzone 924 >> Reist durch den Südtorpass nach Loch Modan
+    .zoneskip Loch Modan
+    .zoneeskip Ironforge
+step
+    #optional
+    .goto 1432/0,-2929.87,-5424.84
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thorgrum Borrelson|r
+    .fp Thelsamar >> Erlernt die Flugroute nach Thelsamar, falls ihr das noch nicht getan habt
+    .target Thorgrum Borrelson
+    .zoneskip Loch Modan,1
+step << Druid
     #completewith next
 	.cast 18960 >> Caste Teleportieren: Moonglade
 	.zoneskip Moonglade
@@ -157,10 +179,13 @@ step << Druid
     .turnin 29 >> Gebt die Quest Prüfung des Sees ab
     .accept 272 >> Akzeptiert die Quest Prüfung des Seelöwen
     .target Tajarri
-step << NightElf
+step
     .hs >>Ruhestein nach Eisenschmiede
     .zoneskip Ironforge
-step << NightElf Priest/NightElf Druid
+step
+    #optional
+    .abandon 2039 >>Brecht die Quest Sucht Bingles ab
+step << Priest/Druid
     #ah
     #label OilWandFood
     #completewith AHCheck
@@ -176,31 +201,32 @@ step << NightElf Priest/NightElf Druid
     .target Auctioneer Lympkin
     .target Auctioneer Redmuse
     .target Auctioneer Buckler
-step << NightElf Hunter
+step << Hunter
     .goto 1455/0,-1266.100,-5006.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Belia Donnerstein|r
     .trainer >> Trainiere deine Klassenfähigkeiten
     .target Regnus Thundergranite
-step << NightElf Priest
+step << Priest
     .goto 1455/0,-897.200,-4607.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Hohepriester Rohan|r
     .trainer >> Trainiere deine Klassenfähigkeiten
     .target High Priest Rohan
-step << NightElf Rogue
+step << Rogue
     .goto 1455/0,-1120.72,-4650.120
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Fenthwick|r
     .trainer >> Trainiere deine Klassenfähigkeiten
     .target Fenthwick
-step << NightElf Warrior
+step << Warrior
     .goto 1455/0,-1234.65,-5035.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Bilban Tosslespanner|r
     .trainer >> Trainiere deine Klassenfähigkeiten
     .target Bilban Tosslespanner
-step << NightElf
+step
     .goto 1455/0,-1303.75,-4631.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Ausgrabungsleiter Sturmlanze|r
     .turnin 301 >> Gebt die Quest Meldung in Eisenschmiede ab
     .target Prospector Stormpike
+    .isOnQuest 301
 
 
 
@@ -806,7 +832,7 @@ step
     >>|cRXP_WARN_Ihr werdet diese Quest in diesem Guide nicht abschließen|r
 step
 	#completewith MurlocEyeGills
-    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert es für eine |cRXP_LOOT_Handvoll Hafer|r
+    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert sie für die |cRXP_LOOT_Handvoll Hafer|r
     >>|cRXP_WARN_Ihr findet sie normalerweise in der nähe von Farmzäunen oder Gebäuden|r
     .complete 151,1 --Handful of Oats (8)
 step
@@ -959,7 +985,7 @@ step
     .goto 1436/0,1192.12,-10175.13,60,0
     .goto 1436/0,1019.57,-10204.30,60,0
     .goto 1436/0,1013.62,-9861.53
-    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert es für eine |cRXP_LOOT_Handvoll Hafer|r
+    >>Öffnet die |cRXP_PICK_Sack Hafer|r auf dem Boden. Plündert sie für die |cRXP_LOOT_Handvoll Hafer|r
 	>>|cRXP_WARN_Ihr findet sie normalerweise in der nähe von Farmzäunen oder Gebäuden|r
 	.complete 151,1 --Handful of Oats (8)
 step << Human Warlock
@@ -1362,7 +1388,7 @@ step
     .target Gilbert Gray::267118
     .accept 95065 >>Akzeptiert die Quest Zeit zu fischen
     .turnin 95065 >>Gebt die Quest Zeit zu fischen ab
-step
+step << skip
     #optional
     #requires DockTravel
     #label DarkshoreCook1
@@ -1376,7 +1402,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook1
     #label DarkshoreCook2
@@ -1390,7 +1416,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook2
     #label DarkshoreCook3
@@ -1404,7 +1430,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook3
     #label DarkshoreCook4
@@ -1419,7 +1445,7 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook4
     #label DarkshoreCook5
@@ -1432,7 +1458,7 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook5
     #label DarkshoreCook6
@@ -3239,7 +3265,7 @@ step << Rogue
     .goto 1433/0,-2696.32,-9228.24--c:1433,51.846,45.116
     >>|cRXP_WARN_Ihr MÜSST dies für eure|r |T132290:0|t[Gifte]|cRXP_WARN_ Quest später machen|r
     >>|cRXP_WARN_Steht auf dem Wegpunkt. Positioniert eure Kamera und euren Cursor, bis ihr 3 |cRXP_PICK_Übungsschließkisten|r gleichzeitig anklicken könnt, ohne das ihr euch bewegen müsst|r
-    .skill lockpicking,80 >>|cRXP_WARN_Öffnet die |cRXP_PICK_Übungsschließkassette|r am Boden in Althers Mühle, bis euer|r |T136058:0|t[Schlossknacken] 80 erreicht|r
+    .skill lockpicking,80 >>|cRXP_WARN_Öffnet die |cRXP_PICK_Übungsschlosskästchen|r auf dem Boden in Althers Mühle, bis eure|r |T136058:0|t[Schlossknacken] |cRXP_WARN_Fertigkeit 80 ist|r
 step << Rogue
 	.goto 1433/0,-2700.75,-9222.07
     >>Öffnet die |cRXP_PICK_Lucius's Schließkassette|r. Sammelt die Beute für die |cRXP_LOOT_Marke der Diebeskunst|r
@@ -3469,8 +3495,8 @@ step
     .isQuestComplete 104
 step << Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
-    .accept 79008 >> Akzeptiert die Quest ... und diese Notiz, die Ihr gefunden habt.
+    >>Hebt |cRXP_PICK_Verbrannte Überreste|r vom Boden auf
+    .accept 79008 >> Akzeptiert ...und diese Notiz, die Ihr gefunden habt.
 step << Druid
     #completewith next
     .goto 1436/0,2389.19,-10172.31,50 >> Schwimmt hinaus aufs Meer
@@ -3482,8 +3508,8 @@ step << Druid
     .hs >> Benutzt euren Ruhestein zur Späherkuppe
 step << !Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>Hebt |cRXP_PICK_Verbrannte Überreste|r vom Boden auf
-    .accept 79008 >> Akzeptiert ...und diese Notiz, die Ihr gefunden habt.
+    >>Klickt die |cRXP_PICK_Ausgebrannten Überreste|r auf dem Boden
+    .accept 79008 >> Akzeptiert die Quest ... und diese Notiz, die Ihr gefunden habt.
 step
     #completewith RSB
     .goto 1436/0,1045.12,-10508.80,100 >> Reist zur Späherkuppe
@@ -3554,7 +3580,7 @@ step
     #label IncineratorGarim
     .waypoint 1433/0,-3261.400,-9824.700
     >>Tötet |cRXP_ENEMY_Verbrenner Gar'im|r in der Höhle. Plündert ihn, um |cRXP_LOOT_Zerbrochener Stab von Verbrenner Gar'im|r zu erhalten
-    >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr keine Gruppe für ihn findet|r
+    >>|cRXP_WARN_Überspringt diesen Schritt, falls ihr keine Gruppe für ihn findet|r
     .complete 95999,1 -- Broken Staff of Incinerator Gar'im (1)
     .mob Incinerator Gar'im
 step

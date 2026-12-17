@@ -1151,7 +1151,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP ADV AoE Allianz Magier
 #defaultfor none Human Mage
-#next 10-12 Fortgeschrittender Dunkelküste 1 Magier AoE Guide
+#next 10-12 ADV Dunkelküste 1 Magier AoE
 
 step
     #completewith Rudra
@@ -1309,7 +1309,7 @@ step
     #requires Shortcut2
     #completewith next
     .goto 1426/0,-2198.49,-5277.75,50,0
-    .goto 1426/0,-2286.16,-5200.59,30 >>Zieht einen |cRXP_ENEMY_Vernarbter Klippeneber|r durch den Tunnel
+    .goto 1426/0,-2286.16,-5200.59,30 >>Lockt einen |cRXP_ENEMY_Vernarbter Klippeneber|r durch den Tunnel
     >>|cRXP_WARN_Seid vorsichtig, da sie|r |T132337:0|t[Ansturm] wirken|cRXP_WARN_(Selbst Sofort: Erhöht die Bewegungsgeschwindigkeit für 3 Sek., verursacht 40-100 Nahkampfschaden bei Treffer. Nur in der Ferne wirkbar)|r
     .mob Scarred Crag Boar
 step
@@ -1356,7 +1356,7 @@ step
     .mob Scarred Crag Boar
 step
     .goto 1432/0,-2518.11,-5625.83
-    >>Zieht einen |cRXP_ENEMY_Vernarbter Klippeneber|r durch den Tunnel
+    >>Lockt einen |cRXP_ENEMY_Vernarbter Klippeneber|r durch den Tunnel
     >>|cRXP_WARN_Seid vorsichtig, da sie|r |T132337:0|t[Ansturm] wirken|cRXP_WARN_(Selbst Sofort: Erhöht die Bewegungsgeschwindigkeit für 3 Sek., verursacht 40-100 Nahkampfschaden bei Treffer. Nur in der Ferne wirkbar)|r
     .zone Loch Modan >> Reist durch den Tunnel nach Loch Modan
     .mob Scarred Crag Boar
@@ -1443,7 +1443,7 @@ RXPGuides.RegisterGuide([[
 #version 2
 #group RestedXP ADV AoE Allianz Magier
 #defaultfor none Gnome Mage
-#next 10-12 Fortgeschrittender Dunkelküste 1 Magier AoE Guide
+#next 10-12 ADV Dunkelküste 1 Magier AoE
 
 
 step << !Gnome Mage
@@ -1605,7 +1605,7 @@ step
     #label Talin
     .goto 1426/0,688.98,-6222.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talin Keeneye|r
-    .turnin 233 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 233 >> Gebt die Quest Postbeförderung im Coldridgetal ab
     .accept 183 >> Akzeptiert die Quest Der Eberjäger
     .accept 234 >> Akzeptiert die Quest Postbeförderung im Coldridgetal
     .target Talin Keeneye
@@ -1638,7 +1638,7 @@ step
     #label Rockjaw
     .goto 1426/0,567.04,-6362.93--c:1426,25.077,75.711
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Grelin Whitebeard|r
-    .turnin 234 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 234 >> Gebt die Quest Postbeförderung im Coldridgetal ab
     .accept 182 >> Akzeptiert die Quest Die Trollhöhle
     .target Grelin Whitebeard
 step
@@ -2751,7 +2751,7 @@ step
     #requires Shortcut2
     #completewith next
     .goto 1426/0,-2198.49,-5277.75,50,0
-    .goto 1426/0,-2286.16,-5200.59,30 >>Zieht einen |cRXP_ENEMY_Vernarbter Klippeneber|r durch den Tunnel
+    .goto 1426/0,-2286.16,-5200.59,30 >>Lockt einen |cRXP_ENEMY_Vernarbter Klippeneber|r durch den Tunnel
     >>|cRXP_WARN_Seid vorsichtig, da sie|r |T132337:0|t[Ansturm] wirken|cRXP_WARN_(Selbst Sofort: Erhöht die Bewegungsgeschwindigkeit für 3 Sek., verursacht 40-100 Nahkampfschaden bei Treffer. Nur in der Ferne wirkbar)|r
     .mob Scarred Crag Boar
 step
@@ -2829,7 +2829,7 @@ step
     #label CragB1
     #completewith Cobbleflint
     .goto 1432/0,-2447.50,-5564.39,20,0
-    .goto 1432/0,-2534.11,-5642.02,30 >>Zieht einen |cRXP_ENEMY_Vernarbter Klippeneber|r durch den Tunnel
+    .goto 1432/0,-2534.11,-5642.02,30 >>Lockt einen |cRXP_ENEMY_Vernarbter Klippeneber|r durch den Tunnel
     >>|cRXP_WARN_Seid vorsichtig, da sie|r |T132337:0|t[Ansturm] wirken|cRXP_WARN_(Selbst Sofort: Erhöht die Bewegungsgeschwindigkeit für 3 Sek., verursacht 40-100 Nahkampfschaden bei Treffer. Nur in der Ferne wirkbar)|r
     .mob Scarred Crag Boar
 step
@@ -2999,7 +2999,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #disabledungeons
 << Alliance Mage
-#name 10-12 Fortgeschrittender Dunkelküste 1 Magier AoE Guide
+#name 10-12 ADV Dunkelküste 1 Magier AoE
 #version 2
 #group RestedXP ADV AoE Allianz Magier
 #defaultfor none Mage
@@ -3221,7 +3221,7 @@ step
 step
     .goto 1439/1,393.72,5993.24
     >>Lauft zum Furbolg Camp
-    >>|cRXP_WARN_Versucht nicht gegen die, |rWindsprecher der Schwarzfelle|cRXP_ENEMY_ zu kämpfen|r
+    >>|cRXP_WARN_Versucht nicht gegen den|r |cRXP_ENEMY_Windsprecher der Schwarzfelle|r zu kämpfen
     .complete 984,1 --Find a corrupt furbolg camp (1)
 step
     .goto 1439/1,411.40,5873.15,60,0
@@ -3245,7 +3245,7 @@ step
 step
     #completewith Fall
     >>Tötet |cRXP_ENEMY_Verfluchte Hochgeborene|r und |cRXP_ENEMY_Zuckender Hochgeborener|r. Plündert sie für |cRXP_LOOT_Hochgeborenenrelikt|r
-    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Wailing Highbornes|r nur falls sie sich auf euren Weg befinden|r
+    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Klagende Hochgeborene|r nur, wenn sie euch im Weg sind|r
     .complete 958,1 --Highborne Relic (7)
     .mob Cursed Highborne
     .mob Writhing Highborne
@@ -3276,7 +3276,7 @@ step
     .goto 1439/1,242.41,5641.72,50,0
     .goto 1439/1,206.39,5802.41
     >>Tötet |cRXP_ENEMY_Verfluchte Hochgeborene|r und |cRXP_ENEMY_Zuckender Hochgeborener|r
-    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Wailing Highbornes|r nur falls sie sich auf euren Weg befinden|r
+    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Klagende Hochgeborene|r nur, wenn sie euch im Weg sind|r
     .complete 958,1 --Highborne Relic (7)
     .mob Cursed Highborne
     .mob Writhing Highborne
@@ -3899,7 +3899,7 @@ step
     #requires Gwennyth
     .goto 1439/1,393.72,5993.24
     >>Lauft zum Furbolg Camp
-    >>|cRXP_WARN_Versucht nicht gegen die, |rWindsprecher der Schwarzfelle|cRXP_ENEMY_ zu kämpfen|r
+    >>|cRXP_WARN_Versucht nicht gegen den|r |cRXP_ENEMY_Windsprecher der Schwarzfelle|r zu kämpfen
     .complete 984,1 --Find a corrupt furbolg camp (1)
 step
     .goto 1439/1,302.02,5726.433
@@ -3919,7 +3919,7 @@ step
 step
     #completewith Fall
     >>Tötet |cRXP_ENEMY_Verfluchte Hochgeborene|r und |cRXP_ENEMY_Zuckender Hochgeborener|r. Plündert sie für |cRXP_LOOT_Hochgeborenenrelikt|r
-    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Wailing Highbornes|r nur falls sie sich auf euren Weg befinden|r
+    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Klagende Hochgeborene|r nur, wenn sie euch im Weg sind|r
     .complete 958,1 --Highborne Relic (7)
     .mob Cursed Highborne
     .mob Writhing Highborne
@@ -3955,7 +3955,7 @@ step
     .goto 1439/1,242.41,5641.72,50,0
     .goto 1439/1,206.39,5802.41
     >>Tötet |cRXP_ENEMY_Verfluchte Hochgeborene|r und |cRXP_ENEMY_Zuckender Hochgeborener|r
-    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Wailing Highbornes|r nur falls sie sich auf euren Weg befinden|r
+    >>|cRXP_WARN_Tötet |cRXP_ENEMY_Klagende Hochgeborene|r nur, wenn sie euch im Weg sind|r
     .complete 958,1 --Highborne Relic (7)
     .mob Cursed Highborne
     .mob Writhing Highborne
@@ -4770,7 +4770,7 @@ step
     .goto 1453/0,758.31,-8878.78,20,0
     .goto 1453/0,810.33,-8832.44,20,0
     .goto 1453/0,827.54,-8850.19,15,0
-    .goto 1453/0,822.16,-8865.60,10 >>Reist zu |cRXP_FRIENDLY_Adair|r
+    .goto 1453/0,822.16,-8865.60,10 >>Reisen zu |cRXP_FRIENDLY_Adair|r
     .money <0.0090
 step
     .goto 1453/0,822.16,-8865.60
@@ -7184,7 +7184,7 @@ step
     .goto 1453/0,758.31,-8878.78,20,0
     .goto 1453/0,810.33,-8832.44,20,0
     .goto 1453/0,827.54,-8850.19,15,0
-    .goto 1453/0,822.16,-8865.60,10 >>Reist zu |cRXP_FRIENDLY_Adair|r
+    .goto 1453/0,822.16,-8865.60,10 >>Reisen zu |cRXP_FRIENDLY_Adair|r
 step
     .goto 1453/0,822.16,-8865.60
     >>Betretet das Gebäude
@@ -8012,7 +8012,7 @@ step
     .goto 1453/0,758.31,-8878.78,20,0
     .goto 1453/0,810.33,-8832.44,20,0
     .goto 1453/0,827.54,-8850.19,15,0
-    .goto 1453/0,822.16,-8865.60,10 >>Reist zu |cRXP_FRIENDLY_Adair|r
+    .goto 1453/0,822.16,-8865.60,10 >>Reisen zu |cRXP_FRIENDLY_Adair|r
 step
     #label AdairX
     .goto 1453/0,822.16,-8865.60

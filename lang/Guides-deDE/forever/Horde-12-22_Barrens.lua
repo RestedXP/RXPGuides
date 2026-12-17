@@ -6,7 +6,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #disabledungeons
 << Horde
-#name 12-17 Das Brachland
+#name 12-17 das Brachland
 #displayname 14-18 Das Brachland << !Shaman !Hunter !Tauren
 #displayname 15-18 Das Brachland << Paladin
 #version 11
@@ -3974,7 +3974,7 @@ step << Druid
 step << Druid
     .goto 1456/1,-281.59,-1039.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Turak|r
-    .turnin 98362 >>Gebt die Quest Nach Donnerfels ab
+    .turnin 98362 >>Gebt die Quest Nach Thunder Bluff ab
     .target Turak Runetotem
 step << Rogue
     .goto 1456/1,-36.52,-1244.05
@@ -4481,7 +4481,7 @@ step
     .goto 1442/1,332.44,1218.86,80,0
     .goto 1442/1,-202.900,1088.600
     >>Tötet |cRXP_ENEMY_XT:9|r
-    >>|cRXP_WARN_Es patrulliert auf der südlichen Seite des Flusses|r
+    >>|cRXP_WARN_Es patrouilliert auf der südlichen Seite des Flusses|r
     >>|cRXP_WARN_Sein Spawnpunkt ist auf eurer Karte markiert|r
     .complete 1068,2 --XT:9 (1)
     .unitscan XT:9
@@ -4512,7 +4512,7 @@ step << skip --better to do in stonetalon part 2
     .goto 1442/1,80.46,1378.74,80,0
     .goto 1442/1,80.46,1378.74,0
     >>Tötet |cRXP_ENEMY_XT:4|r
-    >>|cRXP_WARN_Es patrulliert auf der nördlichen Seite des Flusses|r
+    >>|cRXP_WARN_Es patrouilliert auf der nördlichen Seite des Flusses|r
     >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr ihn nicht finden könnt|r
     .complete 1068,1 --XT:4 (1)
     .unitscan XT:4

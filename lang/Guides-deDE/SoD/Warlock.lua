@@ -587,7 +587,7 @@ step << Horde
 step
     #completewith next
     .zone Darkshore >>Reist zur Dunkelküste (nehmt das Boot von Hafen von Menethil) << Alliance
-    .zone Darkshore >>Reist zur Dunkelküste (walk through Eschental) << Horde
+    .zone Darkshore >>Reist zur Dunkelküste (lauft durch Ashenvale) << Horde
 step
     .train 403938,1
     >>Plündert die |cRXP_PICK_Bough of Altek|r an der Spitze des Turms um das |T135153:0|t[Bough of Altek] zu bekommen
@@ -605,7 +605,7 @@ step
     .target Doan Karhan
 step
     #completewith next
-    .zone Ashenvale >>Reist nach Eschental
+    .zone Ashenvale >>Reist nach Ashenvale
 step
     .train 403938,1
     >>Tötet die |cRXP_ENEMY_Zwielicht Akolythen|r nahe beim BFD-Raideingang. Plündert sie für die |cRXP_LOOT_Soran'ruk Fragmente|r
@@ -632,7 +632,7 @@ step
     .target Doan Karhan
 step
     #completewith next
-    .zone Ashenvale >>Reist nach Eschental
+    .zone Ashenvale >>Reist nach Ashenvale
 step
     .train 403938,1
     .goto Ashenvale,83.07,70.56,40,0
@@ -741,7 +741,7 @@ step
     .train 126,3 -- skips step if they don't have eye of killrog trained
     .isOnQuest 78994
     .goto Ashenvale,88.82,41.52
-    >>|cRXP_WARN_Reist zum Pfeil-Ort in Eschental|r
+    >>|cRXP_WARN_Reist zum Pfeil-Ort in Ashenvale|r
     .cast 126 >> |cRXP_WARN_Wirkt|r |T136155:0|t[Auge von Kilrogg] |cRXP_WARN_und geht ins Schattengrün damit (das Gebiet mit alle den Stufe 60+ Elites) und sucht nach einem |cRXP_PICK_Bough of Schatten|r Baum. Es gibt mehrere Spawns im ganzen Schattengrün, und idealerweise möchtet ihr einen finden, der nicht viele Elites in der Nähe hat, damit ihr ihn plündern könnt|r
 step
     .train 426445,1
@@ -1386,7 +1386,7 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith next
-    .zone Ashenvale >> Reist nach Eschental
+    .zone Ashenvale >> Reist nach Ashenvale
 step
     .goto Ashenvale,93.5,38.0,100 >> Geht zum Bereich des Alptraumeinbruchs im Eschental, der auf eurer Karte markiert ist
     .train 431758,1

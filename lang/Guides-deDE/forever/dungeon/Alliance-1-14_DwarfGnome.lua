@@ -9,12 +9,12 @@ RXPGuides.RegisterGuide([[
 #group RestedXP Forever Dungeonführer (A)
 #subgroup Dungeonführer 1-20
 --#groupid RXP-SRGCE-A1
-#name 1-5 Das Eisklammtal
+#name 1-5 Das Coldridgetal
 #next 5-11 Dun Morogh
 #defaultfor Dwarf/Gnome
 
 step
-#include RestedXP Forever Route (A)\1-5 Das Eisklammtal
+#include RestedXP Forever Route (A)\1-5 Das Coldridgetal
 ]])
 
 RXPGuides.RegisterGuide([[

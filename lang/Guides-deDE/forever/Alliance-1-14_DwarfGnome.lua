@@ -11,7 +11,7 @@ RXPGuides.RegisterGuide([[
 #group RestedXP Forever Route (A)
 #subgroup Schnellste Route 1-20
 --#groupid RXP-SRGCE-A1
-#name 1-5 Das Eisklammtal
+#name 1-5 Das Coldridgetal
 #next 5-11 Dun Morogh
 #defaultfor Dwarf/Gnome
 
@@ -78,7 +78,7 @@ step << Warrior/Warlock
     #softcore << Warlock
     #label WarriorHS
     #completewith WolfMeat
-    .hs >> Benutzt euren Ruhestein in Das Eisklammtal
+    .hs >> Ruhestein zum Coldridgetal
     .subzoneskip 77,1
 step << Warrior/Warlock
     #season 0,1
@@ -197,7 +197,7 @@ step << Warlock
     #hardcore
     #label BeginningsHS
     #completewith BeginningsEnd
-    .hs >> Benutzt euren Ruhestein in Das Eisklammtal
+    .hs >> Ruhestein zum Coldridgetal
     .subzoneskip 77,1
 --XX Era hardcore warlocks
 step << Warlock
@@ -214,7 +214,7 @@ step << Warlock
     #label BeginningsHS
     #completewith BeginningsEnd
     .deathskip >> Stirb und beleb dich am |cRXP_FRIENDLY_Geistheiler|r wieder
-    >>|cRXP_WARN_Stelle sicher, dass du dich beim Sterben im Teilgebiet „Das Eisklammtal“ befindest! Andernfalls wirst du zum Friedhof in Kharanos geschickt.|r
+    >>|cRXP_WARN_Stelle sicher, dass du dich beim Sterben im Teilgebiet „Das Coldridgetal“ befindest! Andernfalls wirst du zum Friedhof in Kharanos geschickt.|r
     .target Geistheiler
 step << Warlock
     #season 0,1
@@ -238,7 +238,7 @@ step
     #label Talin
     .goto 1426/0,688.98,-6222.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Talin Keeneye|r
-    .turnin 233 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 233 >> Gebt die Quest Postbeförderung im Coldridgetal ab
     .accept 183 >> Akzeptiert die Quest Der Eberjäger
     .accept 234 >> Akzeptiert die Quest Postbeförderung im Coldridgetal
     .target Talin Keeneye
@@ -286,7 +286,7 @@ step << Paladin/Warlock/Shaman
 step
     .goto 1426/0,567.04,-6362.93--c:1426,25.077,75.711
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Grelin Whitebeard|r
-    .turnin 234 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 234 >> Gebt die Quest Postbeförderung im Coldridgetal ab
     .accept 182 >> Akzeptiert die Quest Die Trollhöhle << !Warlock
     .target Grelin Whitebeard
 step << Hunter
@@ -375,7 +375,7 @@ step << Warlock
 step << Paladin/Warlock/Hunter
     #completewith next
     .goto 1426/0,497.300,-6118.500,20,0
-    .goto 1426/0,467.700,-6012.800,20 >> Reist zu den Hügeln im Norden des Eisklammtals
+    .goto 1426/0,467.700,-6012.800,20 >> Reist zu den Hügeln im Norden des Coldridgetal
 step << Paladin/Warlock/Hunter
     >>Tötet die |cRXP_ENEMY_Schneeleopardenpirscher|r
     >>Plündert |cRXP_PICK_Gozwins Mechanikerlogbuch|r auf dem Boden
@@ -578,7 +578,7 @@ step << !Paladin !Warlock !Hunter
 step << !Paladin !Warlock !Hunter
     #completewith next
     .goto 1426/0,497.300,-6118.500,20,0
-    .goto 1426/0,467.700,-6012.800,20 >> Reist zu den Hügeln im Norden des Eisklammtals
+    .goto 1426/0,467.700,-6012.800,20 >> Reist zu den Hügeln im Norden des Coldridgetal
 step << !Paladin !Warlock !Hunter
     >>Tötet die |cRXP_ENEMY_Schneeleopardenpirscher|r
     >>Plündert |cRXP_PICK_Gozwins Mechanikerlogbuch|r auf dem Boden
@@ -2585,7 +2585,7 @@ step << !Hunter skip
     #optional
     #label TramCook1
     #completewith TramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City
@@ -2599,7 +2599,7 @@ step << !Hunter skip
     #requires TramCook1
     #label TramCook2
     #completewith TramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City
@@ -2613,7 +2613,7 @@ step << !Hunter skip
     #requires TramCook2
     #label TramCook3
     #completewith TramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City
@@ -4243,7 +4243,7 @@ step << Warrior
     #optional
     #completewith Deeprun
     .goto 1455/0,-1246.47,-5017.22,15,0--c:1455,67.400,84.909
-    .goto 1455/0,-1234.65,-5035.67,12 >> Reist in Richtung |cRXP_FRIENDLY_Bilban Tosslespanner|r
+    .goto 1455/0,-1234.65,-5035.67,12 >> Reise in Richtung |cRXP_FRIENDLY_Bilban Tosslespanner|r
 step << Warrior
     .goto 1455/0,-1234.65,-5035.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Bilban Tosslespanner|r
@@ -4283,7 +4283,7 @@ step << skip
     #optional
     #label WestfallTramCook1
     #completewith WestfallTramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City
@@ -4297,7 +4297,7 @@ step << skip
     #requires WestfallTramCook1
     #label WestfallTramCook2
     #completewith WestfallTramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City
@@ -4311,7 +4311,7 @@ step << skip
     #requires WestfallTramCook2
     #label WestfallTramCook3
     #completewith WestfallTramEnd
-    >>|cRXP_WARN_Auf der Tiefenbahn, wenn sie ankommt:|r
+    >>|cRXP_WARN_Geht auf die Tiefenbahn wenn sie ankommt:|r
     .cast 818 >>|cRXP_WARN_Erstellt eine|r |T135805:0|t[Einfaches Lagerfeuer] |cRXP_WARN_(unter dem Allgemeinen-Reiter eures Zauberbuches)|r
     .usespell 818
     .zoneskip Stormwind City

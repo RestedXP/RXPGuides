@@ -294,8 +294,8 @@ step
 step
     #completewith next
     .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
-    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in der Gruppe von Euch muss das folgende haben|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_um die Obere Schwarzfelsspitze betreten zu können|r
+    .subzone 1583 >>Betretet die Blackrockspitze
+    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in eurer Gruppe muss das|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_haben, um die Obere Blackrockspitze betreten zu können|r
 step
     .isQuestTurnedIn 6403
     >>Tötet |cRXP_ENEMY_General Drakkisath|r. Plündert ihn für |cRXP_LOOT_Blut des schwarzen Großdrachenhelden|r
@@ -367,7 +367,7 @@ step
 step
     #completewith next
     .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
+    .subzone 1583 >>Betretet die Blackrockspitze
     >>|cRXP_WARN_Dies ist ein 5-10-Mann-Dungeon|r
 step
     #sticky
@@ -415,8 +415,8 @@ step
     .subzone 254 >>Reist zum |cFFfa9602Der Schwarzfels|r
 step
     #completewith next
-    .subzone 1583,2 >>Betretet die Schwarzfelsspitze
-    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in der Gruppe von Euch muss das folgende haben|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_um die Obere Schwarzfelsspitze betreten zu können|r
+    .subzone 1583,2 >>Betretet die Blackrockspitze
+    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in eurer Gruppe muss das|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_haben, um die Obere Blackrockspitze betreten zu können|r
 step
     >>Tötet |cRXP_ENEMY_Kriegshäuptling Rend Blackhand|r. Plündert ihn für seinen |cRXP_LOOT_Kopf|r
     .complete 4974,1 --Head of Rend Blackhand 1/1
@@ -511,11 +511,11 @@ step
 step
     #completewith next
     .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
-    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in der Gruppe von Euch muss das folgende haben|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_um die Obere Schwarzfelsspitze betreten zu können|r
+    .subzone 1583 >>Betretet die Blackrockspitze
+    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in eurer Gruppe muss das|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_haben, um die Obere Blackrockspitze betreten zu können|r
 step
     >>Tötet alle Arten von |cRXP_ENEMY_Drachkin|r. Plündert |cRXP_LOOT_Schwarzes Drachenbrutauge|r von ihnen
-    >>Nur die |cRXP_WARN_Drachkin|cRXP_ENEMY_ in Obere Schwarzfelsspitze können die |rAugen|cRXP_LOOT_ droppen|r
+    >>Nur die |cRXP_WARN_Drachkin|cRXP_ENEMY_ in der Oberen Blackrockspitze können die |rAugen|cRXP_LOOT_ droppen|r
     .complete 6569,1 --Black Dragonspawn Eye 20/20
 step
     #completewith next
@@ -733,8 +733,8 @@ step
 step
     #completewith next
     .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
-    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in der Gruppe von Euch muss das folgende haben|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_um die Obere Schwarzfelsspitze betreten zu können|r
+    .subzone 1583 >>Betretet die Blackrockspitze
+    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in eurer Gruppe muss das|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_haben, um die Obere Blackrockspitze betreten zu können|r
 step
     .isQuestTurnedIn 6601
     >>Tötet |cRXP_ENEMY_General Drakkisath|r. Plündert ihn für |cRXP_LOOT_Blut des schwarzen Großdrachenhelden|r
@@ -857,7 +857,7 @@ step
     .goto Eastern Kingdoms,49.12,64.09
     .use 18987 >>Tötet |cRXP_ENEMY_Rüstmeister der Schmetterschilde|r. Plündert ihn für |T133473:0|t[|cRXP_LOOT_Blackhands Befehl|r]. Benutzt es, um die Quest anzunehmen.
     >>|cRXP_WARN_Das ist ein starker Elite der Stufe 55. Macht das aus Sicherheitsgründen mit einer Gruppe|r
-    >>|cRXP_WARN_Er befindet sich im Flur auf der rechten Seite des Schwarzfelsspitze-Instanzportals|r
+    >>|cRXP_WARN_Er befindet sich im Flur auf der rechten Seite des Blackrockspitze-Instanzportals|r
     .collect 18987,1,7761 --Blackhand's Command 1/1
     .accept 7761 >>Akzeptiert die Quest Blackhands Befehl
     .unitscan Scarshield Quartermaster
@@ -867,17 +867,17 @@ step
     .goto Eastern Kingdoms,49.01,64.12,10,0
     .goto Eastern Kingdoms,49.12,64.09
     .use 18987 >>Tötet |cRXP_ENEMY_Rüstmeister der Schmetterschilde|r. Plündert ihn für |T133473:0|t[|cRXP_LOOT_Blackhands Befehl|r]. Benutzt es, um die Quest anzunehmen.
-    >>|cRXP_WARN_Er befindet sich im Flur auf der rechten Seite des Schwarzfelsspitze-Instanzportals|r
+    >>|cRXP_WARN_Er befindet sich im Flur auf der rechten Seite des Blackrockspitze-Instanzportals|r
     .collect 18987,1,7761 --Blackhand's Command 1/1
     .accept 7761 >>Akzeptiert die Quest Blackhands Befehl
     .unitscan Scarshield Quartermaster
 step
     #completewith next
     .goto Eastern Kingdoms,48.95,63.89
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
-    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in der Gruppe von Euch muss das folgende haben|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_um die Obere Schwarzfelsspitze betreten zu können|r
+    .subzone 1583 >>Betretet die Blackrockspitze
+    >>|cRXP_WARN_Dies ist eine 10er-Instanz. Ihr oder jemand in eurer Gruppe muss das|r |T133343:0|t[|cRXP_LOOT_Siegel des Aufstiegs|r] |cRXP_WARN_haben, um die Obere Blackrockspitze betreten zu können|r
 step
-    >>Klickt |cRXP_PICK_Drakkisaths Brandzeichen|r im letzten Raum der Oberen Schwarzfelsspitze hinter |cRXP_ENEMY_Kriegsherr Drakkisath|r
+    >>Klickt |cRXP_PICK_Drakkisaths Brandzeichen|r im letzten Raum der Oberen Blackrockspitze hinter |cRXP_ENEMY_Kriegsherr Drakkisath|r
     .turnin 7761 >>Gebt die Quest Blackhands Befehl ab
 
 ]])
@@ -889,7 +889,7 @@ RXPGuides.RegisterGuide([[
 
 #group RestedXP Endgame Guides
 #subgroup Schlüssel
-#name Schlüssel der Obere Schwarzfelsspitze
+#name Schlüssel der Oberen Blackrockspitze
 #guideKind key
 #guideIcon rxp-icon-ring
 
@@ -899,10 +899,10 @@ step
 step
     #completewith next
     .goto Eastern Kingdoms,48.07,62.42
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
+    .subzone 1583 >>Betretet die Blackrockspitze
     >>|cRXP_WARN_Stellt sicher, dass ihr eine Gruppe parat habt|r
 step
-    >>Tötet alle Arten von Kreaturen in der Schwarzfelsspitze, bis ihr |T135725:0|t[|cRXP_LOOT_Unverziertes Siegel des Aufstiegs|r] plündert
+    >>Tötet alle Arten von Kreaturen in der Blackrockspitze, bis ihr |T135725:0|t[|cRXP_LOOT_Unverziertes Siegel des Aufstiegs|r] plündert
     .collect 12219,1,4742 --Unadorned Seal of Ascension
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Spitzel der Schmetterschilde|r
@@ -914,7 +914,7 @@ step
     >>Tötet |cRXP_ENEMY_Hochlord Omokk|r. Plündert ihn für |cRXP_LOOT_Edelstein der Felsspitzoger|r
     >>Tötet |cRXP_ENEMY_Kriegsmeister Voone|r. Plündert ihn für |cRXP_LOOT_Edelstein der Gluthauer|r
     >>Tötet |cRXP_ENEMY_Oberanführer Wyrmthalak|r. Plündert |cRXP_LOOT_Edelstein der Blutäxte|r
-    >>|cRXP_WARN_Die|r |cRXP_LOOT_Edelsteine|r |cRXP_WARN_haben eine ~30% Dropchance. Ihr müsst wahrscheinlich mehrere Läufe Untere Schwarzfelsspitze absolvieren|r
+    >>|cRXP_WARN_Die|r |cRXP_LOOT_Edelsteine|r |cRXP_WARN_haben eine ~30% Dropchance. Ihr müsst wahrscheinlich mehrere Läufe Untere Blackrockspitze absolvieren|r
     .complete 4742,1 --Gemstone of Spirestone 1/1
     .target +Highlord Omokk
     .complete 4742,2 --Gemstone of Smolderthorn 1/1
@@ -964,7 +964,7 @@ step
 step
     #completewith next
     .goto Eastern Kingdoms,48.07,62.42
-    .subzone 1583 >>Betretet die Schwarzfelsspitze
+    .subzone 1583 >>Betretet die Blackrockspitze
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Spitzel der Schmetterschilde|r
     >>|cRXP_WARN_Wenn ihr Hordemar am Anfang des Dungeons betretet, wird er sich auf einer Plattform auf der linken Seite von Euch befinden|r
@@ -1623,7 +1623,7 @@ step
     .isQuestAvailable 9122 --The Dread Citadel - Naxxramas
 step
     #completewith AttuneComplete
-    .zone Eastern Plaguelands >>Reist in die |cFFfa9602Die Östlichen Pestländer|r
+    .zone Eastern Plaguelands >>Reist in die |cFFfa9602Östlichen Pestländer|r
 step
     #optional
     .reputation 529,honored >>Erlangt einen Wohlwollenden Ruf bei der Argentumdämmerung

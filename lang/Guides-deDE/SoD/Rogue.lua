@@ -845,7 +845,7 @@ step
     >>|cRXP_WARN_Ihr müsst den nächsten Teil alleine machen! In einer Gruppe werden euch die Schlüssel verwehrt|r
 step << Horde
     #season 2
-    .gossipoption 96495,1 >>Schleicht an |cRXP_ENEMY_Rotkralle|r vorbei, sprecht mit |cRXP_FRIENDLY_Todespirscher Adamant|r und benutzt |T132331:0|t[Verschwinden] danach. Er wird die Tür für euch öffnen
+    .gossipoption 96495,1 >>Schleicht euch an |cRXP_ENEMY_Rethilgore|r vorbei, sprecht mit |cRXP_FRIENDLY_Todespirscher Adamant|r und nutzt |T132331:0|t[Verschwinden] danach. Er wird euch die Tür öffnen
     .target Deathstalker Adamant
     .train 400080,1
 step << Alliance
@@ -1440,7 +1440,7 @@ step
     .train 424984,1
 step
     #season 2
-    .train 424984 >>|cRXP_WARN_Benutzt|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Säbelschlitzers|r] |cRXP_WARN_zum Trainieren von|r |T132375:0|t[Säbelschlitzer]
+    .train 424984 >>|cRXP_WARN_Benutzt|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Säbelschlitzers|r] |cRXP_WARN_zum Trainieren von|r |T132375:0|t[Säbelhieb]
     .use 208772
     .itemcount 208772,1
 
@@ -1466,7 +1466,7 @@ step
     .train 424984,1
 step
     #season 2
-    .train 424984 >>|cRXP_WARN_Benutzt|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Säbelschlitzers|r] |cRXP_WARN_zum Trainieren von|r |T132375:0|t[Säbelschlitzer]
+    .train 424984 >>|cRXP_WARN_Benutzt|r |T134419:0|t[|cRXP_FRIENDLY_Rune des Säbelschlitzers|r] |cRXP_WARN_zum Trainieren von|r |T132375:0|t[Säbelhieb]
     .use 208772
     .itemcount 208772,1
 ]])
@@ -2127,7 +2127,7 @@ step
     .collect 227930,1
 step
     .goto Western Plaguelands,46.3,14.6
-    >>Geht zur mittleren Etage des zweiten Turms in Herdweiler auf der Nordseite der Stadt. Benutzt den |T134237:0|t[|cRXP_LOOT_Safe Kasten Schlüssel|r], um [|cRXP_PICK_Belavus' Sichere Schachtel|r] zu öffnen und plündert sie für die |T134419:0|t[|cRXP_FRIENDLY_Rune des blutroten Sturms|r]
+    >>Geht zur mittleren Etage des zweiten Turms in Hearthglen auf der Nordseite der Stadt. Benutzt den |T134237:0|t[|cRXP_LOOT_Tresorschlüssel|r], um [|cRXP_PICK_Belavus' Tresor|r] zu öffnen und plündert ihn für die |T134419:0|t[|cRXP_FRIENDLY_Rune des blutroten Sturms|r]
     .collect 227456,1 --Rune of the crimson tempest
 step
     .use 227456

@@ -875,7 +875,7 @@ step
 step
     .goto Dun Morogh,22.601,71.433
 >>Sprecht mit |cRXP_FRIENDLY_Talin Keeneye|r
-    .turnin 233 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 233 >> Gebt die Quest Postbeförderung im Coldridgetal ab
 .target Talin Keeneye
     .accept 183 >> Akzeptiert die Quest Der Eberjäger
     .accept 234 >> Akzeptiert die Quest Postbeförderung im Coldridgetal
@@ -907,7 +907,7 @@ step
     #label Rockjaw
     .goto Dun Morogh,25.076,75.713
 >>Sprecht mit |cRXP_FRIENDLY_Grelin Whitebeard|r
-    .turnin 234 >> Gebt die Quest Postbeförderung im Eisklammtal ab
+    .turnin 234 >> Gebt die Quest Postbeförderung im Coldridgetal ab
 .target Grelin Whitebeard
     .accept 182 >> Akzeptiert die Quest Die Trollhöhle
 step
