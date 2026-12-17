@@ -63,7 +63,7 @@ step << Hunter
 step << Hunter
 #xprate >1.99
     .goto Teldrassil,59.8,34.1
-    >>Mate os |cRXP_ENEMY_Mangy Nightsabers|r e os |cRXP_ENEMY_Thistle Boars|r
+    >>Mate |cRXP_ENEMY_Sabres-da-noite Sarnentos|r e |cRXP_ENEMY_Javalis-espinho|r
     .complete 457,1 --Kill Mangy Nightsaber (x7)
     .mob +Mangy Nightsaber
     .complete 457,2 --Kill Thistle Boar (x7)
@@ -132,7 +132,7 @@ step << Warrior
 step << !Hunter
     #season 0 << Druid
     .goto Teldrassil,59.8,34.1
-    >>Mate os |cRXP_ENEMY_Mangy Nightsabers|r e os |cRXP_ENEMY_Thistle Boars|r
+    >>Mate |cRXP_ENEMY_Sabres-da-noite Sarnentos|r e |cRXP_ENEMY_Javalis-espinho|r
     .complete 457,1 --Kill Mangy Nightsaber (x7)
     .mob +Mangy Nightsaber
     .complete 457,2 --Kill Thistle Boar (x7)
@@ -290,7 +290,7 @@ step << Priest
     #season 0,1,2
 	.goto Teldrassil,59.174,40.442
     .target Shanda
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shanda|r acima
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shanda|r no andar de cima
 	.turnin 3119 >> Entregue O Selo Sagrado << !sod
     .turnin 77574 >> Entregue Meditação de Elune << sod
 	.trainer >> Treine suas magias de classe
@@ -366,12 +366,12 @@ step
     #sticky
     #label vial1
     .goto Teldrassil,59.9,33.0
-	.use 5185 >> |cRXP_WARN_Use o|r |T134776:0|t[Frasco de Cristal] |cRXP_WARN_ao Moonwell|r
+	.use 5185 >> |cRXP_WARN_Use o|r |T134776:0|t[Frasco de Cristal] |cRXP_WARN_no Poço Lunar|r
     .complete 921,1 --Collect Filled Crystal Phial (x1)
 step << Hunter
 #xprate <1.99
     .goto Teldrassil,59.8,34.1
-    >>Mate os |cRXP_ENEMY_Mangy Nightsabers|r e os |cRXP_ENEMY_Thistle Boars|r
+    >>Mate |cRXP_ENEMY_Sabres-da-noite Sarnentos|r e |cRXP_ENEMY_Javalis-espinho|r
     .complete 457,1 --Kill Mangy Nightsaber (x7)
     .mob +Mangy Nightsaber
     .complete 457,2 --Kill Thistle Boar (x7)
@@ -514,7 +514,7 @@ step << Hunter
 step << Warrior
     .goto Teldrassil,56.308,59.488
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shalomon|r
-    >>|cRXP_BUY_Compre e equipe um|r |T135321:0|t[Gládio] |cRXP_BUY_se você pode pagar (5s 36c), se não, pule este passo|r
+    >>|cRXP_BUY_Compre e equipe um|r |T135321:0|t[Gládio] |cRXP_BUY_se tiver dinheiro suficiente (5 pratas e 36 cobres). Caso contrário, pule esta etapa|r
     .collect 2488,1 --Collect Gladius
     .target Shalomon
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.80
@@ -821,7 +821,7 @@ step << Rogue
 step << Warrior
     .goto Teldrassil,56.308,59.488
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shalomon|r
-    >>|cRXP_BUY_Compre e equipe um|r |T135321:0|t[Gládio] |cRXP_BUY_se você pode pagar (5s 36c), se não, pule este passo|r
+    >>|cRXP_BUY_Compre e equipe um|r |T135321:0|t[Gládio] |cRXP_BUY_se tiver dinheiro suficiente (5 pratas e 36 cobres). Caso contrário, pule esta etapa|r
     .collect 2488,1 --Collect Gladius
     .target Shalomon
     .money <0.0536
@@ -1879,7 +1879,7 @@ step
     >>|T134187:0|t[Earthroot] << Druid era
     >>|T133912:0|t[Garoupa da Costa Negra]
     >>|T133972:0|t[Carne de Moa]
-    *Pule este passo se você não desejar comprar nada
+    *Pule esta etapa se não quiser comprar nenhum dos itens
     .collect 5469,5,2178,1 -- Strider Meat (5)
     .collect 12238,6,1141,1 -- Darkshore Grouper (6)
     .collect 2449,5,6123,1 << Druid

@@ -901,6 +901,13 @@ step
     .target Innkeeper Renee
     .bindlocation 2119
 step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeira Geni|r
+    .turnin 8 >>Entregue Palavra de ladino
+    .target Innkeeper Renee
+    .isOnQuest 8
+step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
@@ -1223,7 +1230,8 @@ step
     #completewith BrillTurnin1
     .hs >> Use sua Pedra de Regresso para ir a Montalvo
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #hardcore
@@ -3160,6 +3168,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> Use sua Pedra de Regresso para ir a Montalvo
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
@@ -4314,7 +4323,7 @@ step
 step
     #label Nightlash
     .goto Silverpine Forest,45.44,21.01
-    >>Mate os |cRXP_ENEMY_Rot Esconder-se Gnolls|r ao redor de Os Campos Mortos até que |cRXP_ENEMY_Vergasta|r apareça. Mate e saqueie-a para obter sua |cRXP_LOOT_Essência|r
+    >>Mate |cRXP_ENEMY_Gnolls Putricouros|r ao redor do Campo Morto até |cRXP_ENEMY_Vergasta|r aparecer. Mate-a e pegue |cRXP_LOOT_Essência de Vergasta|r
     >>|cRXP_WARN_Eles são imunes a Medo!|r << Priest/Warlock
     .complete 437,1 --Enter the Dead Fields (1)
     .complete 437,2 --Essence of Nightlash (1)
@@ -6628,6 +6637,13 @@ step
     .target Innkeeper Renee
     .bindlocation 2119
 step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeira Geni|r
+    .turnin 8 >>Entregue Palavra de ladino
+    .target Innkeeper Renee
+    .isOnQuest 8
+step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r
@@ -6942,13 +6958,13 @@ step
     #completewith BrillTurnin1
     .hs >> Use sua Pedra de Regresso para ir a Montalvo
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step
     #hardcore
     #completewith BrillTurnin1
     .subzone 159 >> Volte para Montalvo
-    .subzoneskip 159
     .cooldown item,6948,<0
 step
     #softcore
@@ -8218,8 +8234,9 @@ step << skip
     #completewith FoodandWater2
     .hs >> Use sua Pedra de Regresso para ir a Montalvo
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step << skip
     #xprate <1.5
     #hardcore
@@ -8823,6 +8840,8 @@ step
     #completewith AgamandStart
     #xprate >2.09
     .hs >>Use sua Pedra de Regresso para ir a Montalvo
+    .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
 step
     #optional
@@ -9366,6 +9385,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> Use sua Pedra de Regresso para ir a Montalvo
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step

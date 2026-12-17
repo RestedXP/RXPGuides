@@ -209,7 +209,7 @@ step
 step
     #label Nightlash
     .goto Silverpine Forest,45.44,21.01
-    >>Mate os |cRXP_ENEMY_Rot Esconder-se Gnolls|r ao redor de Os Campos Mortos até que |cRXP_ENEMY_Vergasta|r apareça. Mate e saqueie-a para obter sua |cRXP_LOOT_Essência|r
+    >>Mate |cRXP_ENEMY_Gnolls Putricouros|r ao redor do Campo Morto até |cRXP_ENEMY_Vergasta|r aparecer. Mate-a e pegue |cRXP_LOOT_Essência de Vergasta|r
     >>|cRXP_WARN_Eles são imunes a Medo!|r << Priest/Warlock
     .complete 437,1 --Enter the Dead Fields (1)
     .complete 437,2 --Essence of Nightlash (1)
@@ -856,7 +856,7 @@ step
 step
     #label BerardsJournal
     .goto Silverpine Forest,42.98,73.22
-    >>Mate |cRXP_ENEMY_Boticário Berardo|r. Saque o |cRXP_LOOT_Livro|r localizado na estante de livros
+    >>Mate o |cRXP_ENEMY_Boticário Berardo|r. Pegue o |cRXP_LOOT_livro|r dele na estante
     .complete 450,1 --Berard's Journal (1)
     .mob Apothecary Berard
     .isOnQuest 450

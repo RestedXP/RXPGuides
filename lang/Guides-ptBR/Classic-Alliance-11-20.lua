@@ -2551,7 +2551,7 @@ step
     #optional
     #season 0 << !Warrior !Rogue
     #completewith CrabTurtle
-    >>Mate |cRXP_ENEMY_Filhote de Florestruz|r e |cRXP_ENEMY_Florestruz|r Saqueie-os para obter |cRXP_LOOT_Carne de Moa|r
+    >>Mate |cRXP_ENEMY_Filhote de Florestruz|r e |cRXP_ENEMY_Florestruz|r. Saqueie-os para obter |cRXP_LOOT_Carne de Moa|r
     >>Tenha cuidado |cRXP_ENEMY_Filhote de Florestruz|r [Fugir] com menos de 30% de vida
     .collect 5469,5,2178,1 -- Strider Meat (5)
     .mob Foreststrider Fledgling

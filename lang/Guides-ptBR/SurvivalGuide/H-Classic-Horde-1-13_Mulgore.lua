@@ -1903,7 +1903,7 @@ step
     >>Abra o |cRXP_PICK_Baú do Bento|r. Saqueie-o para pegar o |T133471:0|t[|cRXP_LOOT_Envelope Envelhecido|r]
     >>Use o |T133471:0|t[|cRXP_LOOT_Envelope Envelhecido|r] para iniciar a missão
     .collect 4881,1,830 --Collect Aged Envelope (1)
-    .accept 830 >>Aceite As Ordens do Almirante
+    .accept 830 >>Aceite As ordens do almirante
     .use 4881
 step
     #loop
@@ -2201,7 +2201,7 @@ step
     .turnin 784 >>Entregue Aniquile os invasores
     .turnin 837 >>Entregue Invasão
     .turnin 830 >>Entregue As ordens do almirante
-    .accept 831 >>Aceite As Ordens do Almirante
+    .accept 831 >>Aceite As ordens do almirante
     .target +Gar'Thok
     .goto Durotar,51.95,43.50
     .group
@@ -2216,7 +2216,7 @@ step
     .turnin 784 >>Entregue Aniquile os invasores
     .turnin 837 >>Entregue Invasão
     .turnin 830 >>Entregue As ordens do almirante
-    .accept 831 >>Aceite As Ordens do Almirante
+    .accept 831 >>Aceite As ordens do almirante
     .target +Gar'Thok
     .goto Durotar,51.95,43.50
 step << Hunter

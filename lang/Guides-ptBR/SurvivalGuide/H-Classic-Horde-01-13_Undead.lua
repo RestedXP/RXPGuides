@@ -913,6 +913,7 @@ step
     .hs >> Use sua Pedra de Regresso para ir a Montalvo
     .use 6948
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0
 step << Priest
@@ -1418,7 +1419,7 @@ step
     >>Abra o |cRXP_PICK_Baú do Bento|r. Saqueie-o para pegar o |T133471:0|t[|cRXP_LOOT_Envelope Envelhecido|r]
     >>Use o |T133471:0|t[|cRXP_LOOT_Envelope Envelhecido|r] para iniciar a missão
     .collect 4881,1,830 --Collect Aged Envelope (1)
-    .accept 830 >>Aceite As Ordens do Almirante
+    .accept 830 >>Aceite As ordens do almirante
     .use 4881
 step
     #loop
@@ -1501,7 +1502,7 @@ step
     .turnin 784 >>Entregue Aniquile os invasores
     .turnin 830 >>Entregue As ordens do almirante
     .accept 825 >>Aceite Dos destroços...
-    .accept 831 >>Aceite As Ordens do Almirante
+    .accept 831 >>Aceite As ordens do almirante
     .accept 837 >>Aceite Invasão
     .target +Gar'Thok
     .goto Durotar,51.95,43.50
@@ -1517,7 +1518,7 @@ step
     .turnin 784 >>Entregue Aniquile os invasores
     .turnin 830 >>Entregue As ordens do almirante
     .accept 825 >>Aceite Dos destroços...
-    .accept 831 >>Aceite As Ordens do Almirante
+    .accept 831 >>Aceite As ordens do almirante
     .accept 837 >>Aceite Invasão
     .target +Gar'Thok
     .goto Durotar,51.95,43.50

@@ -7580,7 +7580,7 @@ step << Horde !Hunter
     .goto 1420/0,-130.500,1907.800
     >>Mate |cRXP_ENEMY_Impositores Sombrios::275437|r e |cRXP_ENEMY_Neófitos Sombrios|r. Pegue deles |cRXP_LOOT_Fragmentos de Cristal Necrótico|r
     >>|cRXP_LOOT_Fragmento de Cristal Necrótico|r |cRXP_WARN_também pode ser pego no chão|r
-    >>|cRXP_WARN_Cuidado! Esses inimigos batem forte. |cRXP_ENEMY_Impositores Sombrios::275437|r também têm uma habilidade instantânea que causa 50–70 de dano|r
+    >>|cRXP_WARN_Be careful! These mobs hit hard. |cRXP_ENEMY_Dark Enforcers::275437|r also have an instant cast 35-40 damage ability|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer::275437
     .complete 96897,1 --|8/8 Dark Neophyte slain

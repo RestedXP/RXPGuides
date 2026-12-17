@@ -2470,7 +2470,7 @@ step
     .goto 2521,41.67,44.79
     >>Clique na macro no painel de Itens Ativos para se sentar.
     .complete 96101,1 --1/1 Use the /sit emote near the campfire
-    .macro Sit,134400 >>Sente-se (/sit)
+    .macro Sit,134400 >>Sente-se
     .timer 59,Tempo até a conclusão: 1
 step << Alliance
     .aura -1289723
@@ -2516,7 +2516,7 @@ step
     *|cRXP_WARN_NÃO se mova ou pule até que a missão seja concluída|r.
     .complete 96101,2 --Gain the Boosted Rest buff
     -- .timer 59,Time until completion 2
-    .macro Sit,134400 >>Sente-se (/sit)
+    .macro Sit,134400 >>Sente-se
 step << Alliance
     .train 3273,3 -- First Aid Trained
     .itemcount 2589,20 -- Linen Cloth
@@ -6769,10 +6769,10 @@ step << Alliance
     .target Denaaris Stargale::259084
     .accept 94947 >>Aceite Welcome to Azeroth
 step << Alliance Druid
-    .goto 1416/0,385.700,385.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Archmage Ansirem Runeweaver::2543|r.
+    .goto 1416/0,455.400,444.700
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alfina Nightgaze|r.
     .accept 94912 >>Aceite Child of Nature
-    .target Archmage Ansirem Runeweaver::2543
+    .target Alfina Nightgaze
 step << Alliance
     .goto 1416/0,445.93,450.00
     >>|TInterface/cursor/crosshair/interact.blp:20|tClique no |cRXP_PICK_Portal|r
@@ -7207,6 +7207,7 @@ step << Horde
 step << Horde
     .goto 1454/1,-4466.800,1954.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kor'geld::3348|r
+    >>|cRXP_WARN_Ele está localizado no caminho superior de The Arrastar|r
     .accept 97242 >>Aceite Yelmak's Medley
     .target Kor'geld::3348
 step << Horde
@@ -7424,7 +7425,7 @@ step << Horde !Hunter
     .goto 1420/0,-130.500,1907.800
     >>Mate os |cRXP_ENEMY_Dark Enforcers::275437|r e os |cRXP_ENEMY_Dark Neophytes|r. Saque-os para obter |cRXP_LOOT_Necrotic Fragmentos de Cristal|r
     >>|cRXP_LOOT_Necrotic Fragmentos de Cristal|r |cRXP_WARN_também podem ser saqueados no chão|r
-    >>|cRXP_WARN_Cuidado! Estes inimigos batem forte. Os |cRXP_ENEMY_Dark Enforcers::275437|r também têm uma habilidade instantânea que causa 50-70 de dano|r
+    >>|cRXP_WARN_Cuidado! Esses inimigos batem forte. |cRXP_ENEMY_Dark Enforcers::275437|r também têm uma habilidade de dano instantâneo de 35-40|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer::275437
     .complete 96897,1 --|8/8 Dark Neophyte slain
@@ -7435,8 +7436,8 @@ step << Horde !Hunter
     .isQuestComplete 96898 -- Remnants of War
     .goto 1420/0,54.500,1996.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Hadric Harlson::267009|r
-    .turnin 96897 >>Entregue O Culto dos Malditos
-    .turnin 96898 >>Entregue Restos da Guerra
+    .turnin 96897 >>Entregue O Culto da Maldição
+    .turnin 96898 >>Entregue Remnants of Guerra
     --.accept 96899 >>Accept Bandarion Keep
     .target Hadric Harlson::267009
 step << Horde !Hunter

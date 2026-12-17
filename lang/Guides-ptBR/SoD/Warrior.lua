@@ -1344,7 +1344,7 @@ step
     >>|cRXP_WARN_Use a|r |T237451:0|t[|cRXP_LOOT_Illegible Recipe|r] |cRXP_WARN_para começar a missão|r
     >>|cRXP_WARN_Você também pode matar |cRXP_ENEMY_Crushridge Ogres|r em Alterac Mountains|r
     .collect 213422,1,79624 --Illegible Recipe (1x)
-    .accept 79624 >>Aceite Qualquer um cozinha
+    .accept 79624 >>Aceite Qualquer Um Cozinha
     .mob Boulderfist Shaman
     .mob Boulderfist Mauler
     .mob Boulderfist Lord

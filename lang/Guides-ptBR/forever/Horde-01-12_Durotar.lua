@@ -2967,6 +2967,7 @@ step << Hunter/Shaman
 step << Hunter/Shaman
     .goto 1454/1,-4568.100,1855.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kamari|r
+    >>|cRXP_WARN_Ele está localizado no caminho superior de The Arrastar|r
     .turnin 96877 >>Entregue Casco de Halikor
     .target Kamari
     .isOnQuest 96877
@@ -3544,6 +3545,7 @@ step
 step
     .goto 1454/1,-4568.100,1855.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kamari|r
+    >>|cRXP_WARN_Ele está localizado no caminho superior de The Arrastar|r
     .turnin 96877 >>Entregue Casco de Halikor
     .target Kamari
     .isOnQuest 96877
@@ -3964,7 +3966,7 @@ step
     .goto 1420/0,-130.500,1907.800
     >>Mate |cRXP_ENEMY_Impositores Sombrios|r e |cRXP_ENEMY_Neófitos Sombrios|r. Saqueie-os para pegar |cRXP_LOOT_Fragmento de Cristal Necrótico|r
     >>|cRXP_LOOT_Fragmento de Cristal Necrótico|r |cRXP_WARN_também pode ser pego no chão|r
-    >>|cRXP_WARN_Tome cuidado! Esses inimigos causam muito dano. Os |cRXP_ENEMY_Impositores Sombrios|r também têm uma habilidade instantânea que causa 50-70 de dano|r
+    >>|cRXP_WARN_Cuidado! Estes inimigos batem forte. |cRXP_ENEMY_Dark Enforcers|r também têm uma habilidade de conjuração instantânea que causa 35-40 de dano|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain

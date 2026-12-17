@@ -5262,7 +5262,7 @@ step
     .dungeon WC
 step
     #optional
-    >>Abate os |cRXP_ENEMY_Deviate Ravagers|r, os |cRXP_ENEMY_Vipers|r, os |cRXP_ENEMY_Shamblers|r e os |cRXP_ENEMY_Dreadfangs|r. Saque-os pelos seus |cRXP_ENEMY_Hides|r
+    >>Mate os |cRXP_ENEMY_Assoladores Anormais|r, as |cRXP_ENEMY_Víboras Anormais|r, os |cRXP_ENEMY_Trôpegos Anormais|r e as |cRXP_ENEMY_Presáteras Anormais|r. Pegue deles os |cRXP_ENEMY_Pelegos Anormais|r
     .complete 1487,1 --Deviate Ravager (7)
     .mob +Deviate Ravager
     .complete 1487,2 --Deviate Viper (7)
@@ -12660,7 +12660,7 @@ step
     .dungeon WC
 step
     #optional
-    >>Abate os |cRXP_ENEMY_Deviate Ravagers|r, os |cRXP_ENEMY_Vipers|r, os |cRXP_ENEMY_Shamblers|r e os |cRXP_ENEMY_Dreadfangs|r. Saque-os pelos seus |cRXP_ENEMY_Hides|r
+    >>Mate os |cRXP_ENEMY_Assoladores Anormais|r, as |cRXP_ENEMY_Víboras Anormais|r, os |cRXP_ENEMY_Trôpegos Anormais|r e as |cRXP_ENEMY_Presáteras Anormais|r. Pegue deles os |cRXP_ENEMY_Pelegos Anormais|r
     .complete 1487,1 --Deviate Ravager (7)
     .mob +Deviate Ravager
     .complete 1487,2 --Deviate Viper (7)

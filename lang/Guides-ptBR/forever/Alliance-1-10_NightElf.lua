@@ -335,7 +335,7 @@ step
     .goto 1438/1,926.08,10773.42,25 >> Entre na Caverna Fionumbra
 step
     .goto 1438/1,912.33,10935.30
-    >>Mate |cRXP_ENEMY_Githyiss, a Torpe|r e saqueie a |T134298:0|t[|cRXP_LOOT_Dentada|r]
+    >>Mate |cRXP_ENEMY_Githyiss, a Torpe|r e pegue sua |T134298:0|t[|cRXP_LOOT_Presa|r]
     >>Pegue um |cRXP_LOOT_Ovo de Lenhateia|r no chão, no fundo da caverna
     .collect 277190,1 --Fang of Githyiss (x1)
     .complete 917,1 --Collect Webwood Egg (x1)
@@ -355,29 +355,29 @@ step
 	.goto 1438/1,871.24,10417.65
     >>Use a |T134298:0|t[|cRXP_LOOT_Presa de Gilthyiss|r] para aceitar a missão
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gilshalan Andavento|r
-    .accept 97236 >> Aceite Dentada de Githyiss
-    .turnin 97236 >> Entregue Dentada de Githyiss
-    .turnin 917 >> Entregue Webwood Ovo
+    .accept 97236 >> Aceite Presa de Gilthyiss
+    .turnin 97236 >> Entregue Presa de Gilthyiss
+    .turnin 917 >> Entregue Ovo de Lenhateia
     .target Gilshalan Windwalker
-    .accept 920 >> Aceite Tenaron's Summons
+    .accept 920 >> Aceite O chamado de Tenaron
     .use 277190
 step
     .goto 1438/1,871.6,10440.83,25,0
     .goto 1438/1,807.34,10492.48
     >>Suba na árvore de Aldrassil
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenaron Fortagarras|r
-    .turnin 920 >> Entregue Tenaron's Summons
+    .turnin 920 >> Entregue O chamado de Tenaron
     .target Tenaron Stormgrip
     .accept 921 >> Aceite Coroa da Terra
 step
     #sticky
     #label vial1
     .goto 1438/1,764.68,10711.31
-	.use 5185 >> |cRXP_WARN_Use o|r |T134776:0|t[Frasco de Cristal] |cRXP_WARN_ao Moonwell|r
+	.use 5185 >> |cRXP_WARN_Use o|r |T134776:0|t[Frasco de Cristal] |cRXP_WARN_no Poço Lunar|r
     .complete 921,1 --Collect Filled Crystal Phial (x1)
 step << Hunter/Druid/Warrior/Priest
     .goto 1438/1,769.77,10673.98
-    >>Mate os |cRXP_ENEMY_Mangy Nightsabers|r e os |cRXP_ENEMY_Thistle Boars|r
+    >>Mate |cRXP_ENEMY_Sabres-da-noite Sarnentos|r e |cRXP_ENEMY_Javalis-espinho|r
     .complete 457,1 --Kill Mangy Nightsaber (x7)
     .mob +Mangy Nightsaber
     .complete 457,2 --Kill Thistle Boar (x7)
@@ -404,18 +404,18 @@ step
     .accept 928 >> Aceite Coroa da Terra
 step
     .goto 1438/1,805.500,10491.800
-    >>Clique em [|cRXP_PICK_Livro|r] à esquerda de |cRXP_FRIENDLY_Tenaron|r
-    .accept 96630 >>Aceite O Aventureiro
+    >>Clique no [|cRXP_PICK_Livro|r] à esquerda de |cRXP_FRIENDLY_Tenaron|r
+    .accept 96630 >>Aceite O aventureiro
 step << Priest
     #completewith next
     .goto 1438/1,787.28,10438.120
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Janna Lunaclara|r acima
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Janna Lunaclara|r no andar de cima
 	.vendor >> |cRXP_WARN_Venda os itens de lixo|r
     .target Janna Brightmoon
 step << Priest
 	.goto 1438/1,801.64,10458.75
     .target Shanda
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shanda|r acima
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shanda|r no andar de cima
 	.turnin 3119 >> Entregue O Selo Sagrado
     .accept 97979 >> Aceite A Deusa Fornece
     .accept 5622 >> Aceite Em Simpatia de Elune
@@ -461,14 +461,14 @@ step
     .goto 1438/1,734.13,9920.57
     .target Zenn Foulhoof
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zenn Cascovil|r
-    .accept 488 >> Aceite O Comando de Zenn
+    .accept 488 >> Aceite O comando de Zenn
 step
     #sticky
     #completewith DenlansEarth
-    >>Mate os |cRXP_ENEMY_Nightsabers|r. Saqueie-os para obter as |cRXP_LOOT_Presas|r
-    >>Abate os |cRXP_ENEMY_Corujas Strigid|r. Saque-os em busca de |cRXP_LOOT_Peninha|r
-    >>Mate os |cRXP_ENEMY_Webwood Lurkers|r. Saqueie o |cRXP_LOOT_Silk|r
-    >>|cRXP_WARN_Tenha cuidado pois|r |cRXP_ENEMY_Nightsabers|r |cRXP_WARN_e|r |cRXP_ENEMY_Strigid Owls|r |cRXP_WARN_se movem muito rapidamente!|r |cRXP_ENEMY_Strigid Owls|r |cRXP_WARN_também podem atrair socialmente outros|r |cRXP_ENEMY_Owls|r |cRXP_WARN_se você passar perto deles durante o combate com um|r
+    >>Mate |cRXP_ENEMY_Sabres-da-noite|r. Saqueie-os para obter suas |cRXP_LOOT_Presas|r
+    >>Mate |cRXP_ENEMY_Corujas Estrígidas|r. Saqueie-as para obter suas |cRXP_LOOT_Penas|r
+    >>Mate |cRXP_ENEMY_Tocaieiras Lenhateia|r. Saqueie-as para obter sua |cRXP_LOOT_Seda|r
+    >>|cRXP_WARN_Tenha cuidado, pois os|r |cRXP_ENEMY_Sabres-da-noite|r |cRXP_WARN_e|r |cRXP_ENEMY_Corujas Estrígidas|r |cRXP_WARN_se movem muito rápido!|r |cRXP_ENEMY_Corujas Estrígidas|r |cRXP_WARN_também atrairão outras|r |cRXP_ENEMY_Corujas|r |cRXP_WARN_se você passar perto delas enquanto estiver em combate com uma|r
     .complete 488,1 --Collect Nightsaber Fang (x3)
     .mob +Nightsaber
     .complete 488,2 --Collect Strigid Owl Feather (x3)
@@ -478,8 +478,8 @@ step
 step
     #sticky
 	#completewith DenlansEarth
-    >>Mate os |cRXP_ENEMY_Webwood Lurkers|r e os |cRXP_ENEMY_Webwood Peçonhentos|r. Saqueie-os para obter as |cRXP_LOOT_Small Pernas de Aranha|r
-    >>|cRXP_WARN_você precisa disto para uma missão posterior|r
+    >>Mate |cRXP_ENEMY_Tocaieiras Lenhateia|r e |cRXP_ENEMY_Lenhateias Peçonhentas|r. Saqueie-as para obter suas |cRXP_LOOT_Pernas Pequenas de Aranha|r
+    >>|cRXP_WARN_Você precisará disso para uma missão posterior|r
     .collect 5465,7,4161,1 --Collect Small Spider Leg (x7)
     .mob Webwood Lurker
     .mob Webwood Venomfang
@@ -886,7 +886,7 @@ step << Rogue
 step << Warrior
     .goto 1438/1,947.57,9812.38
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shalomon|r
-    >>|cRXP_BUY_Compre e equipe um|r |T135321:0|t[Gládio] |cRXP_BUY_se você pode pagar (5s 36c), se não, pule este passo|r
+    >>|cRXP_BUY_Compre e equipe um|r |T135321:0|t[Gládio] |cRXP_BUY_se tiver dinheiro suficiente (5 pratas e 36 cobres). Caso contrário, pule esta etapa|r
     .collect 2488,1 --Collect Gladius
     .target Shalomon
     .money <0.0536
