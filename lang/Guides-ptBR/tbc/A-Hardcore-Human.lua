@@ -4,7 +4,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor Human
-#group RXP TBC Guia de Sobrevivência (A)
+#group RXP Guia de Sobrevivência TBC (A)
 #subgroup RXP Sobrevivência Guia 1-20
 #name 1-11 Floresta de Elwynn
 #next 11-12 Dun Morogh/Loch Modan
@@ -32,7 +32,7 @@ step << Warlock
     .goto Elwynn Forest,56.7,44.0
     >>|cRXP_WARN_Corra para dentro da Tenda no Acampamento Défias|r
     >>Abra os |cRXP_PICK_Livros Roubados|r. Saque-os para obter o |cRXP_LOOT_Poderes do Caos|r
-    >>|cRXP_WARN_Você pode saquear o |cRXP_LOOT_Powers of the Caos|r com segurança enquanto estiver dentro da tenda! Vigie o vídeo sobre como fazer isso|r
+    >>|cRXP_WARN_Você pode saquear o|cRXP_LOOT_ Poderes do Caos|r com segurança dentro da Tenda! Assista ao vídeo sobre como fazer isso|r
     .link https://youtu.be/3qQwsJhAZIk >> |cRXP_WARN_Clique aqui para referência de vídeo|r
     .complete 1598,1 --Collect Powers of the Void (x1)
 step << Warlock
@@ -62,7 +62,7 @@ step << Warrior
     .target +Brother Danil
     .goto Elwynn Forest,47.486,41.566
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Hipólito Valentim|r
-    .train 6673 >>Treine |T132333:0|t[Brado de Batalha]
+    .train 6673 >>Aprenda |T132333:0|t[Brado de Batalha]
     .target +Llane Beshere
     .goto Elwynn Forest,50.242,42.287
     .mob Young Wolf
@@ -474,7 +474,7 @@ step << Warrior
     .goto Elwynn Forest,41.087,65.768
     .trainer >> Treine suas magias de classe
 step << Paladin
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .target Brother Wilhelm
     .goto Elwynn Forest,41.096,66.041
     .trainer >> Treine suas magias de classe
@@ -720,7 +720,7 @@ step << Warrior
     .goto Elwynn Forest,41.087,65.768
     .trainer >> Treine suas magias de classe
 step << Paladin
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .target Brother Wilhelm
     .goto Elwynn Forest,41.096,66.041
     .trainer >> Treine suas magias de classe
@@ -979,7 +979,7 @@ step << !Warlock
     .goto Redridge Mountains,30.590,59.410
     >>|cRXP_WARN_SIGA A ESTRADA PRINCIPAL E EVITE QUALQUER INIMIGO PRÓXIMO|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ariena Penafúria|r
-    .fp Redridge Mountains >> Aprenda a rota de voo para Montanhas Cristarrubra
+    .fp Redridge Mountains >> Pegue o ponto de voo das Montanhas Cristarrubra
     .target Ariena Stormfeather
 step
     #completewith next
@@ -1024,7 +1024,7 @@ step << Warrior
     .trainer >> Treine suas magias de classe
     .xp <10,1
 step << Paladin
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .target Brother Wilhelm
     .goto Elwynn Forest,41.096,66.041
     .trainer >> Treine suas magias de classe
@@ -1063,7 +1063,7 @@ step << Rogue
     .trainer >> Treine suas magias de classe
     >>|cRXP_WARN_Treine|r |T132147:0|t[Empunhar Duas Armas] |cRXP_WARN_e|r |T132307:0|t[Disparada] |cRXP_WARN_no mínimo. Não treine habilidades em excesso. Economize seu dinheiro|r
     .train 674 >> Aprenda |T132147:0|t[Empunhar Duas Armas]
-    .train 2983 >> Treine |T132307:0|t[Disparada]
+    .train 2983 >> Aprenda |T132307:0|t[Disparada]
 step << Rogue
     #era
     >>|interface/worldmap/chatbubble_64grey.blp:20|t Fale com |cRXP_FRIENDLY_Corina Ácero|r
@@ -1413,7 +1413,7 @@ step << Warlock
 step << Warlock
     .goto Redridge Mountains,30.590,59.410
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ariena Penafúria|r
-    .fp Redridge Mountains >> Aprenda a rota de voo para Montanhas Cristarrubra
+    .fp Redridge Mountains >> Pegue o ponto de voo das Montanhas Cristarrubra
     .fly Stormwind >> Voe para Ventobravo
     .target Ariena Stormfeather
 step << Warlock
@@ -1458,7 +1458,7 @@ step << Warlock
     .use 6928
 step << Warlock
     .goto StormwindClassic,25.154,77.406
-    .use 6928 >> Mate o |cRXP_ENEMY_Emissário do Caos Invocado|r
+    .use 6928 >> Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1689,1 --Kill Summoned Voidwalker (x1)
     .mob Summoned Voidwalker
 step << Warlock
@@ -1545,8 +1545,8 @@ step
     #completewith next
     .goto StormwindClassic,61.149,11.568,25,0
     .goto StormwindClassic,64.0,8.10
-    .zone Ironforge >> Entre no Bondinho Deeprun. Pegue o Bondinho para Ironforge
-    >>|cRXP_WARN_Aumente|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_se necessário enquanto aguarda o bonde|r
+    .zone Ironforge >> Entre no Bonde Subterrâneo. Pegue o bonde até Altaforja
+    >>|cRXP_WARN_Aumente sua perícia em|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_se necessário enquanto espera o Metrô|r
 step
     >>|cRXP_WARN_Suba no Bondinho quando chegar. Desça no outro lado e procure |cRXP_FRIENDLY_Monty|r na plataforma do meio|r
     >>|cRXP_WARN_Lance|r |T136221:0|t[Evocar Emissário do Caos]|cRXP_WARN_ e|r |T135230:0|t[Criar Pedra de Vida]|cRXP_WARN_ enquanto espera|r << Warlock
@@ -1566,7 +1566,7 @@ step
 step
     .goto Ironforge,55.501,47.742
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
 step << Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Bixi Bateagita|r e |cRXP_FRIENDLY_Bulif Manopedra|r
@@ -1586,7 +1586,7 @@ step
     .goto Ironforge,25.800,75.500,-1
     .goto Ironforge,24.200,74.600,-1
     .goto Ironforge,23.800,71.800,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Ironforge|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Altaforja|r
     >>Compre os seguintes itens para uma entrega mais rápida em Loch Modan
     >>Isso vai economizar tempo, pois você não precisará ficar procurando inimigos para matar. Pule esta etapa se preferir não comprar nenhum
 -->>|cRXP_WARN_NOTE: You must be able to buy ALL otherwise don't buy any at all|r
@@ -1606,7 +1606,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor Human
-#group RXP TBC Guia de Sobrevivência (A)
+#group RXP Guia de Sobrevivência TBC (A)
 #subgroup RXP Sobrevivência Guia 1-20
 #name 11-12 Dun Morogh/Loch Modan
 #next 12-14 Costa Negra

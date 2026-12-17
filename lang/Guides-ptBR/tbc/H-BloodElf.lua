@@ -647,7 +647,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto Eversong Woods,47.26,46.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jaronis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r (NOT TRANSLATED IN :ptBR YET)
     .accept 8472 >> Aceite Defeito Grave
     .target Magister Jaronis
 step
@@ -783,7 +783,7 @@ step << Undead Warrior/Paladin/Rogue
 step << Rogue
     #optional
     #completewith Thaelis
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -823,7 +823,7 @@ step
     .complete 8472,1 --Collect Arcane Core (x6)
     .mob +Arcane Patroller
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r (NOT TRANSLATED IN :ptBR YET)
     .turnin 8472 >> Entregue Defeito Grave
     .accept 8895 >> Aceite Entrega para o Sacrário do Norte
     .target +Magister Jaronis
@@ -938,7 +938,7 @@ step << Undead Warrior/Paladin/Rogue
 step << Rogue
     #optional
     #completewith Caidanis
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1301,7 +1301,7 @@ step << Undead Warrior/Rogue
 step << Rogue
     #optional
     #completewith Situation
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1720,7 +1720,7 @@ step << Warrior/Undead Warlock/Orc Warlock
     .goto Eversong Woods,52.60,68.47,40,0
     .goto Eversong Woods,53.24,69.28,40,0
     .goto Eversong Woods,53.88,70.03,40,0
-    .xp 10 >> Suba até o nível 10
+    .xp 10 >> Mate inimigos até atingir o nível 10
 step << Warrior
     #completewith WarriorClassQ
     .hs >> Use sua Pedra de Regresso para ir a Montalvo
@@ -1852,7 +1852,7 @@ step << Undead Warlock
 step << Undead Warlock
     #completewith next
     .goto Tirisfal Glades,61.75,64.96
-    .zone Tirisfal Glades >> Saia da Cidade Baixa
+    .zone Tirisfal Glades >> Saia de Cidade Baixa
     .isOnQuest 1473
 step << Undead Warlock
     .goto Tirisfal Glades,51.44,67.69,15,0
@@ -1889,7 +1889,7 @@ step << Undead Warlock
     .use 6284
 step << Undead Warlock
     .goto Undercity,86.64,27.10
-    >>Mate o |cRXP_ENEMY_Emissário do Caos Invocado|r
+    >>Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1471,1 --Kill Summoned Voidwalker (1)
     .mob Summoned Voidwalker
     .use 6284
@@ -2001,7 +2001,7 @@ step
 step
     #optional
     .goto Eversong Woods,45.02,37.68
-    .xp 10 >> Suba até o nível 10
+    .xp 10 >> Mate inimigos até atingir o nível 10
 step << Paladin
     #optional
     .goto Eversong Woods,48.39,46.47
@@ -2258,14 +2258,14 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dawnrunner|r
     .turnin 9359 >>Entregue O Retiro dos Andarilhos << !Tauren !Hunter/BloodElf
     .accept 8476 >>Aceite Defendendo o Terreno
-    .accept 9484 >>Aceite Domando a Fera << BloodElf Hunter
+    .accept 9484 >>Aceite Domando a fera << BloodElf Hunter
     .target Lieutenant Dawnrunner
     .isOnQuest 9359
 step
     .goto Eversong Woods,60.32,62.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dawnrunner|r
     .accept 8476 >>Aceite Defendendo o Terreno
-    .accept 9484 >>Aceite Domando a Fera << BloodElf Hunter
+    .accept 9484 >>Aceite Domando a fera << BloodElf Hunter
     .target Lieutenant Dawnrunner
 step << Hunter !Troll
     .goto Eversong Woods,60.32,62.76
@@ -2321,7 +2321,7 @@ step << BloodElf Hunter
     .goto Eversong Woods,60.32,62.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dawnrunner|r
     .turnin 9484 >> Entregue Domando a fera
-    .accept 9486 >> Aceite Domando a Fera
+    .accept 9486 >> Aceite Domando a fera
     .target Lieutenant Dawnrunner
 step << BloodElf Hunter
     #loop
@@ -2342,7 +2342,7 @@ step << BloodElf Hunter
     .goto Eversong Woods,60.32,62.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dawnrunner|r
     .turnin 9486 >> Entregue Domando a fera
-    .accept 9485 >> Aceite Domando a Fera
+    .accept 9485 >> Aceite Domando a fera
     .target Lieutenant Dawnrunner
 step
     #optional
@@ -3062,7 +3062,7 @@ step << Hunter
     .goto Silvermoon City,84.71,28.05 << !BloodElf
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tana|r << BloodElf
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zandine|r << !BloodElf
-    >>|cRXP_WARN_Arrastar|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ação. Ensine habilidades ao seu mascote|r << BloodElf
+    >>|cRXP_WARN_Arraste|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ações. Ensine habilidades ao seu ajudante|r << BloodElf
     .train 14281 >> Treine suas magias de classe
     .target Tana << BloodElf
     .target Zandine << !BloodElf
@@ -3537,7 +3537,7 @@ step << BloodElf Warlock
     .use 23732
 step << BloodElf Warlock
     .goto Ghostlands,26.99,15.24
-    >>Mate o |cRXP_ENEMY_Emissário do Caos Invocado|r
+    >>Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 9619,1 --Summoned Voidwalker (1)
     .mob Summoned Voidwalker
     .use 23732
@@ -5428,7 +5428,7 @@ step
     .destroy 22580 >>|cRXP_WARN_Destruir|r |T134137:0|t[Essência de Mana Cristalizada] |cRXP_WARN_pois não é mais necessário para nada|r
 step << Druid
 	#completewith DruidTrain2
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 	.xp <16,1
 step << Druid
@@ -5798,7 +5798,7 @@ step
     #label SMTraining3
 step << Druid
 	#completewith DruidTrain1
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 	.xp <14,1
 step << Druid
@@ -6538,7 +6538,7 @@ step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     >>|cRXP_WARN_Isto é uma missão de pré-requisito para Cavernas Ígneas. Pule este passo se você não deseja fazê-lo|r
-    .accept 5726 >>Aceite Escondido Enemies
+    .accept 5726 >>Aceite Inimigos ocultos
     .target Thrall
     .dungeon RFC
 step
@@ -6556,7 +6556,7 @@ step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     .turnin 5726 >>Entregue Inimigos ocultos
-    .accept 5727 >>Aceite Escondido Enemies
+    .accept 5727 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestComplete 5726
     .dungeon RFC
@@ -6564,7 +6564,7 @@ step
     #optional
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
-    .accept 5727 >>Aceite Escondido Enemies
+    .accept 5727 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestTurnedIn 5726
     .dungeon RFC
@@ -6586,7 +6586,7 @@ step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     .turnin 5727 >>Entregue Inimigos ocultos
-    .accept 5728 >>Aceite Escondido Enemies
+    .accept 5728 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestComplete 5727
     .dungeon RFC
@@ -6595,7 +6595,7 @@ step
     #label OrgPickups
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
-    .accept 5728 >>Aceite Escondido Enemies
+    .accept 5728 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestTurnedIn 5727
     .dungeon RFC
@@ -6690,14 +6690,14 @@ step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     .turnin 5728 >>Entregue Inimigos ocultos
-    .accept 5729 >>Aceite Escondido Enemies
+    .accept 5729 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestComplete 5728
     .dungeon RFC
 step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
-    .accept 5729 >>Aceite Escondido Enemies
+    .accept 5729 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestTurnedIn 5728
     .dungeon RFC
@@ -6705,7 +6705,7 @@ step
     .goto Orgrimmar,49.6,50.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Neeru Cortafogo|r
     .turnin 5729 >>Entregue Inimigos ocultos
-    .accept 5730 >>Aceite Escondido Enemies
+    .accept 5730 >>Aceite Inimigos ocultos
     .target Neeru Fireblade
     .isQuestTurnedIn 5728
     .dungeon RFC
@@ -6718,7 +6718,7 @@ step
     .dungeon RFC
 step << Druid
 	#completewith DruidTrain3
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 	.xp <16,1
 step << Druid
@@ -7914,7 +7914,7 @@ step << Warlock TBC
     .xp <18,1
 step << Druid
 	#completewith DruidTrain5
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 	.xp <16,1
 step << Druid
@@ -9189,7 +9189,7 @@ step << Mage
     .goto Undercity,82.77,15.85,20 >> Vá em direção à |cRXP_FRIENDLY_Hannah|r
 step << Mage
     .goto Undercity,82.77,15.85
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Hannah|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Júlia Alvarenga|r
     >>|cRXP_BUY_Compre uma|r |T134419:0|t[Runa de Teleporte] |cRXP_BUY_dela|r
     .collect 17031,1,496,1 --Rune of Teleportation (1)
     .money <0.3000 << Troll
@@ -9323,7 +9323,7 @@ step
     #label ExitUC
     .goto Undercity,66.21,4.90,15,0
     .goto Tirisfal Glades,61.73,64.87
-    .zone Tirisfal Glades >>Saia da Cidade Baixa
+    .zone Tirisfal Glades >>Saia de Cidade Baixa
     .isQuestAvailable 496
 step << !Warlock Undead wotlk
     .goto Tirisfal Glades,60.08,52.54

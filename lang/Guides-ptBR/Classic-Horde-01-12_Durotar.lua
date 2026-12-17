@@ -9,7 +9,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 1-6 Durotar
 #version 11
-#group RestedXP Horda 1-22
+#group Horda 1-22
 #groupid RXP-SRGCE-H1
 #defaultfor Troll/Orc
 #next 6-10 Durotar
@@ -21,7 +21,7 @@ step << !Orc !Troll
 step << !Troll Mage
     #season 2
     #completewith next
-    +Na Temporada de Descoberta, você não deveria começar fora da zona de início de sua raça como um Mago, pois você será incapaz de obter sua primeira runa aqui (|T133816:0|t[Gravar Luvas - Lança de Gelo])
+    +Na Temporada da Descoberta, você NÃO deve começar fora da zona iniciante de sua raça como um Mago, pois você não conseguirá obter sua primeira runa aqui (|T133816:0|t[Gravar Luvas - Lança de Gelo])
 step
     .goto Durotar,43.29,68.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kaltunk|r
@@ -250,8 +250,8 @@ step << Warlock/Warrior/Shaman/Hunter
     .goto Durotar,42.02,62.15,40,0
     .goto Durotar,42.00,62.92,40,0
     .goto Durotar,41.99,64.03,40,0
-    .xp 3+325 >> Farme até 325+/1400xp << Warlock
-    .xp 3+925 >> Farme até 925+/1400xp << Warrior/Shaman/Hunter
+    .xp 3+325 >> Tritúre até 325+/1400xp << Warlock
+    .xp 3+925 >> Tritúre até 925+/1400xp << Warrior/Shaman/Hunter
     .mob Mottled Boar
 step << Warlock
     #xprate <1.5
@@ -290,9 +290,9 @@ step << Warlock
 step << Warlock/Warrior/Shaman/Hunter
     #xprate >1.49
     #completewith Ruzan2
-	>>|cRXP_WARN_Triturar os |cRXP_ENEMY_Mottled Boars|r. Saque-os até ter 2 prata em valor de itens de vendedor|r << Warrior
-	>>|cRXP_WARN_Triturar os |cRXP_ENEMY_Mottled Boars|r. Saque-os até ter 1 prata 75 cobre em valor de itens de vendedor|r << Warlock
-	>>|cRXP_WARN_Triturar os |cRXP_ENEMY_Mottled Boars|r. Saque-os até ter 1 prata 10 cobre em valor de itens de vendedor|r << Hunter
+	>>|cRXP_WARN_Farme |cRXP_ENEMY_Mottled Boars|r. Saqueie-os até conseguir itens de vendedor no valor de 2 prata|r << Warrior
+	>>|cRXP_WARN_Farme |cRXP_ENEMY_Mottled Boars|r. Saqueie-os até conseguir itens de vendedor no valor de 1 prata 75 cobre|r << Warlock
+	>>|cRXP_WARN_Farme |cRXP_ENEMY_Mottled Boars|r. Saqueie-os até conseguir itens de vendedor no valor de 1 prata 10 cobre|r << Hunter
 	>>|cRXP_WARN_Mate |cRXP_ENEMY_Mosquetuscos|r. Saqueie-os até ter itens que somem 1 moeda de prata ao vendê-los a um vendedor|r << Shaman
     .mob Mottled Boar
 	.money >0.02 << Warrior
@@ -427,7 +427,7 @@ step << !Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cFF00FF25Duokna|r
     >>|cFF0E8312Compre|r |T132794:0|t[Água Refrescante da Fonte] |cFF0E8312dela|r << !Rogue !Warrior !Hunter !Shaman
     >>|cFF0E8312Compre|r |T132382:0|t[Rough Flechas] |cFF0E8312dela|r << Hunter
-    >>|cRXP_WARN_Guarde 10 de cobre para treinar|r |T135932:0|t[Inteligência Arcana] << Mage
+    >>|cRXP_WARN_Economize 10 cobre para treinar|r |T135932:0|t[Inteligência Arcana] << Mage
     .collect 159,15,6394,1 << !Rogue !Warrior !Hunter !Shaman --Refreshing Spring Water (15)
     .collect 2512,1000,6394,1 << Hunter --Rough Arrow (1000)
     .vendor >> Venda os itens de lixo
@@ -654,8 +654,8 @@ step
 step << Priest
     #season 2
     .goto Durotar,55.41,72.84
-    >>Vá até a estátua de |cRXP_FRIENDLY_Loa Serpente|r em Sen'Jin Village e digite /kneel
-    .use 205951 >>Fale com |cRXP_FRIENDLY_Loa Serpente|r quando ele aparecer, depois use |T136222:0|t[|cRXP_FRIENDLY_Memória de um Acólito Conturbado|r]
+    >>Vá para a estátua da |cRXP_FRIENDLY_Loa Serpente|r em Sen'Jin Village e digite /kneel
+    .use 205951 >>Fale com |cRXP_FRIENDLY_Loa Serpente|r conforme ele aparece, depois use |T136222:0|t[|cRXP_FRIENDLY_Memória de um Acólito Conturbado|r]
     .complete 77642,1 --Learn Spell: Engrave Gloves - Penance
     .target Serpent Loa
     .skipgossip
@@ -740,7 +740,7 @@ step << Shaman
     .goto Durotar,45.81,59.30,40,0
     .goto Durotar,45.15,59.46,40,0
     .goto Durotar,43.91,59.33,40,0
-    >>Mate os |cRXP_ENEMY_Scorpid Workers|r. Saqueie-os para obter |T134918:0|t[|cRXP_FRIENDLY_Ícone Diádico|r]
+    >>Mate os |cRXP_ENEMY_Escorpídeos Operários|r. Saqueie-os para |T134918:0|t[|cRXP_FRIENDLY_Dyadic Ícone|r]
     .collect 206381,1,77587,1 << Troll Shaman --Dyadic Icon (1)
     .collect 206381,1,77585,1 << Orc Shaman --Dyadic Icon (1)
     .mob Scorpid Worker
@@ -803,7 +803,7 @@ step << Shaman
     .goto Durotar,45.81,59.30,40,0
     .goto Durotar,45.15,59.46,40,0
     .goto Durotar,43.91,59.33,40,0
-    .aura 408828 >>Continue matando os |cRXP_ENEMY_Operários Escorpídeos|r e obtenha 10 acúmulos de |T237556:0|t[Inspiração para Construir], pois eles causam dano de natureza a você
+    .aura 408828 >>Continue matando os |cRXP_ENEMY_Escorpídeos Operários|r e obtenha 10 camadas de |T237556:0|t[Inspiração para Construir] conforme eles causam dano de natureza para você
     .mob Scorpid Worker
     .train 410094,1
     --User must be level 3 to be able to use item!
@@ -1041,7 +1041,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jen'shan|r
     .train 1978 >> Aprenda |T132204:0|t[Picada de Serpente]
     .turnin 77590 >>Entregue Terreno Acidentado << Troll Hunter
-    .turnin 77584 >>Entregue Caçada da Runa << Orc Hunter
+    .turnin 77584 >>Entregue Caçadores da Runa Perdida << Orc Hunter
     .target Jen'shan
     .xp <4,1
     .money <0.01
@@ -1050,7 +1050,7 @@ step << Hunter
     .goto Durotar,42.84,69.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jen'shan|r
     .turnin 77590 >>Entregue Terreno Acidentado << Troll Hunter
-    .turnin 77584 >>Entregue Caçada da Runa << Orc Hunter
+    .turnin 77584 >>Entregue Caçadores da Runa Perdida << Orc Hunter
     .target Jen'shan
 step << Hunter
     #season 0
@@ -1540,7 +1540,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 6-10 Durotar
 #version 11
-#group RestedXP Horda 1-22
+#group Horda 1-22
 #groupid RXP-SRGCE-H1
 #defaultfor Troll/Orc
 #next 10-12 Durotar
@@ -1560,7 +1560,7 @@ step
     .goto Durotar,54.09,76.31,25,0
     .goto Durotar,54.52,74.83,25,0
     .goto Durotar,54.20,73.36,25,0
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lar|r. Ele patrulha um pouco.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lar|r. Ele patrulha um pouco
     .accept 786 >>Aceite Frustrando o ataque dos Kolkar
     .target Lar Prowltusk
 step
@@ -1620,7 +1620,7 @@ step << Shaman
 step << Rogue
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Trayexir
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -1634,7 +1634,7 @@ step << Rogue
 step << Orc Warrior
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Venda seu equipamento. Venda sua arma se der dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se ainda não tiver dinheiro suficiente
     .target Trayexir
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
@@ -1648,7 +1648,7 @@ step << Orc Warrior
 step << Troll Warrior
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para uma |T135421:0|t[Machadinha] (5s 40c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135421:0|t[Machadinha] (5s 40c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Trayexir
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
@@ -1809,7 +1809,7 @@ step << Warrior
     #xprate <1.5
     #season 2
     #completewith Bonfire
-    >>Abate os |cRXP_ENEMY_Kolkar Drudges|r e os |cRXP_ENEMY_Kolkar Outrunners|r. Saqueie-os por um |cRXP_LOOT_Severed Centaur Cabeça|r
+    >>Abate os |cRXP_ENEMY_Kolkar Drudges|r e os |cRXP_ENEMY_Kolkar Outrunners|r. Saque-os para uma |cRXP_LOOT_Severed Centaur Cabeça|r
     .collect 207062,1 --Severed Centaur Head (1)
     .mob Kolkar Drudge
     .mob Kolkar Outrunner
@@ -1837,7 +1837,7 @@ step << Warrior
     .goto Durotar,50.10,79.24,40,0
     .goto Durotar,47.74,80.35,40,0
     .goto Durotar,46.54,80.12,40,0
-    >>Abate os |cRXP_ENEMY_Kolkar Drudges|r e os |cRXP_ENEMY_Kolkar Outrunners|r. Saqueie-os por um |cRXP_LOOT_Severed Centaur Cabeça|r
+    >>Abate os |cRXP_ENEMY_Kolkar Drudges|r e os |cRXP_ENEMY_Kolkar Outrunners|r. Saque-os para uma |cRXP_LOOT_Severed Centaur Cabeça|r
     .collect 207062,1 --Severed Centaur Head (1)
     .mob Kolkar Drudge
     .mob Kolkar Outrunner
@@ -1863,7 +1863,7 @@ step
     .goto Durotar,54.09,76.31,25,0
     .goto Durotar,54.52,74.83,25,0
     .goto Durotar,54.20,73.36,25,0
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lar|r. Ele patrulha um pouco.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lar|r. Ele patrulha um pouco
     .turnin 786,1 >>Entregue Frustrando o ataque dos Kolkar << Shaman
     .turnin 786 >>Entregue Frustrando o ataque dos Kolkar << !Shaman
     .target Lar Prowltusk
@@ -1888,7 +1888,7 @@ step << Rogue
     #xprate <1.5
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Trayexir
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -1904,7 +1904,7 @@ step << Orc Warrior
     #xprate <1.5
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Venda seu equipamento. Venda sua arma se der dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se ainda não tiver dinheiro suficiente
     .target Trayexir
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
@@ -1920,7 +1920,7 @@ step << Troll Warrior
     #xprate <1.5
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para uma |T135421:0|t[Machadinha] (5s 40c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135421:0|t[Machadinha] (5s 40c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Trayexir
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
@@ -2043,7 +2043,7 @@ step
     .goto Durotar,54.09,76.31,25,0
     .goto Durotar,54.52,74.83,25,0
     .goto Durotar,54.20,73.36,25,0
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lar|r. Ele patrulha um pouco.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lar|r. Ele patrulha um pouco
     .turnin 786,1 >>Entregue Frustrando o ataque dos Kolkar << Shaman
     .turnin 786 >>Entregue Frustrando o ataque dos Kolkar << !Shaman
     .target Lar Prowltusk
@@ -2051,7 +2051,7 @@ step << Rogue
     #season 2
     .goto Durotar,51.82,58.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Ba'so|r para receber |T134419:0|t[|cRXP_FRIENDLY_Runa de Mutilação|r]
-    >>|cRXP_WARN_Ele está oculto!|r
+    >>|cRXP_WARN_Ele está invisibilizado!|r
     .collect 203990,1 --Rune of Mutilation (1)
     .target Ba'so
     .skipgossip
@@ -2059,7 +2059,7 @@ step << Rogue
     .train 400094,1
 step << Rogue
     #season 2
-    .train 400094 >>|cRXP_WARN_Use the|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Mutilação|r] |cRXP_WARN_to train|r |T132304:0|t[Mutilar]
+    .train 400094 >>|cRXP_WARN_Use o|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Mutilação|r] |cRXP_WARN_para treinar|r |T132304:0|t[Mutilar]
     .use 203990
     .itemcount 203990,1
 step
@@ -2162,7 +2162,7 @@ step
 step << Priest
     #season 2
     #completewith ScrapsFinished
-    >>Mate os |cRXP_ENEMY_Marinheiros|r e os |cRXP_ENEMY_Fuzileiros Navais|r. Saqueie-os para obter |T136222:0|t[|cRXP_FRIENDLY_Memória de um Propósito Sombrio|r]
+    >>Abate os |cRXP_ENEMY_Sailors|r e os |cRXP_ENEMY_Marines|r. Saque-os para a |T136222:0|t[|cRXP_FRIENDLY_Memória de um Propósito Sombrio|r]
     .collect 205940,1 --Memory of a Dark Purpose (1)
     .train 425216,1
 step
@@ -2258,7 +2258,7 @@ step << Priest
     .goto Durotar,56.54,54.52,30,0
     .goto Durotar,56.37,58.35,30,0
     .goto Durotar,58.99,58.30,30,0
-    >>Mate os |cRXP_ENEMY_Marinheiros|r e os |cRXP_ENEMY_Fuzileiros Navais|r. Saqueie-os para obter |T136222:0|t[|cRXP_FRIENDLY_Memória de um Propósito Sombrio|r]
+    >>Abate os |cRXP_ENEMY_Sailors|r e os |cRXP_ENEMY_Marines|r. Saque-os para a |T136222:0|t[|cRXP_FRIENDLY_Memória de um Propósito Sombrio|r]
     .collect 205940,1 --Memory of a Dark Purpose (1)
     .train 425216,1
     .mob Kul Tiras Sailor
@@ -2268,7 +2268,7 @@ step << Priest
     #completewith next
     .goto Durotar,55.32,72.66
     .emote KNEEL,208309
-    .aura 417316 >>Ajoelhe-se antes do |cRXP_PICK_Altar dos Loas|r e fale com |cRXP_FRIENDLY_Loa Serpente|r para obter a |T136077:0|t[Meditação dos Loas]
+    .aura 417316 >>Ajoelhe-se diante do |cRXP_PICK_Altar dos Loas|r e fale com a |cRXP_FRIENDLY_Loa Serpente|r para obter o |T136077:0|t[Meditação dos Loas] buff
     .skipgossip 208307,1
     .target Serpent Loa
     .train 425216,1
@@ -2276,7 +2276,7 @@ step << Priest
     #season 2
     .use 205940
     .itemcount 205940,1
-    .train 425216 >>|cRXP_WARN_Use|r |T136222:0|t[|cRXP_FRIENDLY_Lembrança de Propósito Sombrio|r] |cRXP_WARN_para treinar|r |T237514:0|t[Peste do Caos]
+    .train 425216 >>|cRXP_WARN_Use o|r |T136222:0|t[|cRXP_FRIENDLY_Lembrança de Propósito Sombrio|r] |cRXP_WARN_para treinar|r |T237514:0|t[Peste do Caos]
 step << !Priest !Mage
     #xprate <1.5
     #optional
@@ -2311,7 +2311,7 @@ step << !Priest !Mage
     .goto Durotar,57.96,42.46,50,0
     .goto Durotar,56.47,43.45,50,0
     .goto Durotar,55.50,48.97,50,0
-    .xp 7+1530 >> Farme até 1530+/4500xp
+    .xp 7+1530 >> Farme até 1530+/4500 XP
     .isNotOnQuest 823
 step << !Priest !Mage
     #xprate >1.49
@@ -2323,7 +2323,7 @@ step << !Priest !Mage
     .goto Durotar,57.96,42.46,50,0
     .goto Durotar,56.47,43.45,50,0
     .goto Durotar,55.50,48.97,50,0
-    .xp 7+1050 >> Farme até 1050+/4500xp
+    .xp 7+1050 >> Farme até 1050+/4500 XP
     .isOnQuest 823
 step << Priest
     #xprate <1.5
@@ -2347,7 +2347,7 @@ step << Priest
     .goto Durotar,57.96,42.46,50,0
     .goto Durotar,56.47,43.45,50,0
     .goto Durotar,55.50,48.97,50,0
-    .xp 7+1750 >> Farme até 1750+/4500 XP
+    .xp 7+1750 >> Farme até 1750+/4500xp
     .isOnQuest 823
 step << Priest
     #xprate >1.49
@@ -2359,7 +2359,7 @@ step << Priest
     .goto Durotar,57.96,42.46,50,0
     .goto Durotar,56.47,43.45,50,0
     .goto Durotar,55.50,48.97,50,0
-    .xp 7+855 >> Farme até 855+/4500xp
+    .xp 7+855 >> Farme até 855+/4500 XP
     .isNotOnQuest 823
 step << Priest
     #xprate >1.49
@@ -2371,7 +2371,7 @@ step << Priest
     .goto Durotar,57.96,42.46,50,0
     .goto Durotar,56.47,43.45,50,0
     .goto Durotar,55.50,48.97,50,0
-    .xp 7+375 >> Farme até 375+/4500xp
+    .xp 7+375 >> Farme até 375+/4500 XP
     .isOnQuest 823
 step
     #softcore
@@ -2466,7 +2466,7 @@ step << Shaman
 step << Rogue
     .goto Durotar,52.02,40.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uhgar|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Uhgar
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -2480,7 +2480,7 @@ step << Rogue
 step << Orc Warrior
     .goto Durotar,52.02,40.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uhgar|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Venda seu equipamento. Venda sua arma se der dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se ainda não tiver dinheiro suficiente
     .target Uhgar
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
@@ -2494,7 +2494,7 @@ step << Orc Warrior
 step << Troll Warrior
     .goto Durotar,52.02,40.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uhgar|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para uma |T135421:0|t[Machadinha] (5s 40c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135421:0|t[Machadinha] (5s 40c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Uhgar
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
@@ -2755,14 +2755,14 @@ step
 step << Priest
     #season 2
     #completewith Fur
-    >>Mate os |cRXP_ENEMY_Vodu Trolls|r. Saqueie-os para |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r]
+    >>Mate os |cRXP_ENEMY_Voodoo Trolls|r. Saqueie-os pela |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r]
     .collect 205947,1 --Prophecy of a Desecrated Citadel (1)
     .mob Voodoo Troll
     .train 402852,1
 step << Mage
     #season 2
     #completewith ZalazaneKill
-    >>Mate o |cRXP_ENEMY_Zalazane|r. Saqueie-o para |cRXP_LOOT_|T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: COLESDI DASGAI|r]|r
+    >>Abata |cRXP_ENEMY_Zalazane|r. Saque-o pelo |cRXP_LOOT_|T134939:0|t[|cRXP_FRIENDLY_Feitiço Anotações de Feitiços: COLESDI DASGAI|r]|r
     .collect 203753,1
     .mob Zalazane
     .train 401765,1
@@ -2789,14 +2789,14 @@ step
 step << Mage
     #season 2
     .goto Durotar,67.4,87.8
-    >>Mate o |cRXP_ENEMY_Zalazane|r. Saqueie-o para |cRXP_LOOT_|T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: COLESDI DASGAI|r]|r
+    >>Abata |cRXP_ENEMY_Zalazane|r. Saque-o pelo |cRXP_LOOT_|T134939:0|t[|cRXP_FRIENDLY_Feitiço Anotações de Feitiços: COLESDI DASGAI|r]|r
     .collect 203753,1
     .mob Zalazane
     .train 401765,1
 step << Mage
     #season 2
-    .collect 211779,1 >>Você precisa de um |T135933:0|t[Compreensão Da Sorte] de um |cRXP_FRIENDLY_Reagent Comerciante|r para usar o item
-    .train 401765 >>|cRXP_WARN_Use o|r |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: COLESDI DASGAI|r] |cRXP_WARN_para aprender|r |T236227:0|t[Dedos Glaciais]
+    .collect 211779,1 >>Você precisa de uma |T135933:0|t[Compreensão Da Sorte] de um |cRXP_FRIENDLY_Reagent Comerciante|r para usar o item
+    .train 401765 >>|cRXP_WARN_Use as|r |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: COLESDI DASGAI|r] |cRXP_WARN_para aprender|r |T236227:0|t[Dedos Glaciais]
     .use 203753
 step
     #completewith next
@@ -2836,7 +2836,7 @@ step << Priest
     .goto Durotar,68.50,84.32,40,0
     .goto Durotar,68.47,86.77,40,0
     .goto Durotar,67.23,88.00,40,0
-    >>Mate os |cRXP_ENEMY_Vodu Trolls|r. Saqueie-os para |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r]
+    >>Mate os |cRXP_ENEMY_Voodoo Trolls|r. Saqueie-os pela |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r]
     .collect 205947,1 --Prophecy of a Desecrated Citadel (1)
     .mob Voodoo Troll
     .train 402852,1
@@ -2930,14 +2930,14 @@ step << Priest
     .emote KNEEL,208309
     .goto Durotar,55.32,72.66
     .skipgossip 208307,1
-    .aura 417316 >>Ajoelhe-se antes do |cRXP_PICK_Altar dos Loas|r e fale com |cRXP_FRIENDLY_Loa Serpente|r para obter a |T136077:0|t[Meditação dos Loas]
+    .aura 417316 >>Ajoelhe-se diante do |cRXP_PICK_Altar dos Loas|r e fale com a |cRXP_FRIENDLY_Loa Serpente|r para obter o |T136077:0|t[Meditação dos Loas] buff
     .train 402852,1
 step << Priest
     #season 2
     #completewith QuilboarsScouts
-    .aura 418459 >>|cRXP_WARN_Agora você tem que encontrar um Sacerdote Morto-vivo com um aprimoramento Loa. Você tem que se ajoelhar antes dele e ele tem que /pray para você.|r
+    .aura 418459 >>|cRXP_WARN_Agora você tem que encontrar um Sacerdote Morto-vivo com um buff de Loa. Você tem que se ajoelhar diante dele e ele tem que /rezar por você.|r
     .use 205947
-    .train 402852 >>|cRXP_WARN_Use the|r |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r] |cRXP_WARN_to train|r |T237570:0|t[Homúnculos]
+    .train 402852 >>|cRXP_WARN_Use o|r |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r] |cRXP_WARN_para treinar|r |T237570:0|t[Homúnculos]
     .itemcount 205947,1
 step
     #completewith QuilboarsScouts
@@ -2956,7 +2956,7 @@ step << Warrior
     .goto Durotar,47.06,49.53,30,0
     .goto Durotar,46.90,48.11,30,0
     .goto Durotar,49.22,48.96,30,0
-    >>Abate os |cRXP_ENEMY_Razormane Quilboars|r e os |cRXP_ENEMY_Razormane Batedores|r. Saqueie-os para obter uma |cRXP_LOOT_Severed Quilboar Cabeça|r
+    >>Abate |cRXP_ENEMY_Razormane Quilboars|r e |cRXP_ENEMY_Razormane Batedores|r. Saque-os para obter |cRXP_LOOT_Severed Quilboar Cabeça|r
     .collect 206994,1 ---Severed Quilboar Head (1)
     .complete 837,1 --Razormane Quilboar (4)
     .mob +Razormane Quilboar
@@ -3011,7 +3011,7 @@ step << Hunter
 	.goto Durotar,42.47,48.50,50,0
 	.goto Durotar,44.21,49.68,50,0
 	.goto Durotar,47.17,49.44,50,0
-    .xp 9+4470 >> Farme até 4470+/6500 XP
+    .xp 9+4470 >> Farme até 4470+/6500xp
 step
     #optional
     #xprate >1.49
@@ -3024,7 +3024,7 @@ step
     #xprate >1.49 << !Hunter
     #softcore
     #completewith RazorTurnins015
-    .deathskip >> Morra e renasça no |cRXP_FRIENDLY_Anjo da Cura|r, ou corra para Razor Hill
+    .deathskip >> Morra e ressuscite no |cRXP_FRIENDLY_Anjo da Cura|r, ou corra para Razor Hill
 step
     #xprate >1.49 << !Hunter
     #hardcore
@@ -3294,7 +3294,7 @@ step << Warrior
     .goto Durotar,39.43,24.94,40,0
     .goto Durotar,41.39,24.28,40,0
     .goto Durotar,43.19,24.34,40,0
-    >>Entre na Crista do Trovão e mate os |cRXP_ENEMY_Lightning Hides|r. Saqueie-os para obter suas |cRXP_ENEMY_Escamas|r
+    >>Entre em Trovão Serra e mate |cRXP_ENEMY_Lightning Hides|r. Saque-os para obter seus |cRXP_ENEMY_Escamoso|r
     .complete 1498,1 --Singed Scale (5)
     .mob Lightning Hide
 step << Shaman
@@ -3360,7 +3360,7 @@ step
 step << Warrior
     #season 2
     #completewith next
-    >>Abate os |cRXP_ENEMY_Dustwind Harpies|r. Saqueie-os por uma |cRXP_LOOT_Severed Harpia Cabeça|r
+    >>Abate |cRXP_ENEMY_Dustwind Harpies|r. Saque-os para obter uma |cRXP_LOOT_Severed Harpia Cabeça|r
     .collect 206995,1 ---Severed Harpy Head (1)
     .mob Dustwind Savage
     .mob Dustwind Storm Witch
@@ -3381,7 +3381,7 @@ step
     .goto Durotar,47.35,33.40,40,0
     .goto Durotar,48.49,32.01,40,0
     .goto Durotar,47.19,30.87,40,0
-    >>Saqueie os |cRXP_PICK_Sacos de Suprimentos Roubados|r do chão
+    >>Saque os |cRXP_PICK_Stolen Supply Sacks|r do chão
     .complete 834,1 --Sack of Supplies (5)
 step << Warrior
     #season 2
@@ -3394,7 +3394,7 @@ step << Warrior
     .goto Durotar,52.13,20.77,40,0
     .goto Durotar,51.26,19.19,40,0
     .goto Durotar,53.98,23.70,40,0
-    >>Abate os |cRXP_ENEMY_Dustwind Harpies|r. Saqueie-os por uma |cRXP_LOOT_Severed Harpia Cabeça|r
+    >>Abate |cRXP_ENEMY_Dustwind Harpies|r. Saque-os para obter uma |cRXP_LOOT_Severed Harpia Cabeça|r
     .collect 206995,1 ---Severed Harpy Head (1)
     .mob Dustwind Savage
     .mob Dustwind Storm Witch
@@ -3422,7 +3422,7 @@ step << Shaman
     .goto Durotar,54.65,19.02,40,0
     .goto Durotar,55.86,28.31,40,0
     .subzone 371 >>Vá para a Caverna Sopravento
-    >>|cRXP_WARN_Viaje para o leste ao redor das colinas para alcançar a caverna. Siga a seta|r
+    >>|cRXP_WARN_Viagem a leste ao redor das colinas para alcançar a caverna. Siga a seta do waypoint|r
 step << Shaman
     #xprate >1.49
     #loop
@@ -3519,7 +3519,7 @@ step << Warrior/Shaman
     .goto Durotar,44.16,19.19,60,0
     .goto Durotar,44.13,17.02,60,0
     .goto Durotar,43.56,15.08,60,0
-    .xp 9+2930 >>Farme até 2930+/6500 até o nível 9
+    .xp 9+2930 >>Suba até 2930+/6500 no nível 9
 step << Warrior/Shaman
     #optional
     #xprate <1.5
@@ -3622,14 +3622,14 @@ step << Warrior
     #season 2
     .goto Orgrimmar,58.52,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zamja|r
-    >>Obtenha |T134419:0|t[|cRXP_FRIENDLY_Rune of Ataque Frenético|r] dela
+    >>Obtenha |T134419:0|t[|cRXP_FRIENDLY_Runa de Ataque Frenético|r] dela
     .collect 204716,1 --Rune of Frenzied Assault (1)
     .target Zamja
     .train 425447,1
     .skipgossip
 step << Warrior
     #season 2
-    .train 425447 >>Usar |T134419:0|t[|cRXP_FRIENDLY_Rune of Ataque Frenético|r]
+    .train 425447 >>Usar |T134419:0|t[|cRXP_FRIENDLY_Runa de Ataque Frenético|r]
     .use 204716
     .itemcount 204716,1
 step
@@ -3656,7 +3656,7 @@ step << Warrior
     #season 2
     .goto Durotar,53.14,43.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vahi|r
-    >>Entregue as |cRXP_LOOT_Cabeças|r que coletou em troca de |T134455:0|t[Runa Fragmentos]
+    >>Entregue as |cRXP_LOOT_Cabeças|r que você coletou em troca de |T134455:0|t[Runa Fragmentos]
     .collect 204688,1 --Monster Hunter's First Rune Fragment (1)
     .collect 204689,1 --Monster Hunter's Second Rune Fragment (1)
     .collect 204690,1 --Monster Hunter's Third Rune Fragment (1)
@@ -3664,12 +3664,12 @@ step << Warrior
     .train 403475,1
 step << Warrior
     #season 2
-    .use 204688 >>Usar |T134455:0|t[Runa Fragmentos] para criar |T134419:0|t[|cRXP_FRIENDLY_Rune of Devastar|r]
+    .use 204688 >>Usar os |T134455:0|t[Runa Fragmentos] para criar |T134419:0|t[|cRXP_FRIENDLY_Runa de Devastar|r]
     .collect 204703,1 --Rune of Devastate (1)
     .train 403475,1
 step << Warrior
     #season 2
-    .train 403475 >>Usar |T134419:0|t[|cRXP_FRIENDLY_Rune of Devastar|r]
+    .train 403475 >>Usar |T134419:0|t[|cRXP_FRIENDLY_Runa de Devastar|r]
     .use 204703
     .itemcount 204703,1
 step << Hunter
@@ -3767,7 +3767,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 10-12 Durotar
 #version 11
-#group RestedXP Horda 1-22
+#group Horda 1-22
 #groupid RXP-SRGCE-H1
 #defaultfor Troll/Orc
 #next 10-12 Tirisfal << Troll Rogue/Orc Rogue/Orc Warlock/Troll Mage/Troll Priest
@@ -3873,8 +3873,8 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     #completewith next
     >>Pegue |cRXP_LOOT_Cogumelos Carregados|r ao redor dos Charcos Esquecidos
-    >>|cRXP_WARN_Mantenha distância máxima de|cRXP_ENEMY_ Kolkar|r |cRXP_WARN_ao saquear os cogumelos. Eles são nível 12-14|r
-    >>|cRXP_WARN_A continuação desta missão tem o poderoso |cRXP_FRIENDLY_Mexedor de Caldeirão|r |cRXP_WARN_como recompensa. Você pode pular esta missão por enquanto se não pretender usá-la|r
+    >>|cRXP_WARN_Mantenha distância máxima de |cRXP_ENEMY_Kolkar|r |cRXP_WARN_enquanto coleta os cogumelos. Eles são nível 12-14|r
+    >>|cRXP_WARN_A continuação dessa missão tem o poderoso |cRXP_FRIENDLY_Mexedor de Caldeirão|r |cRXP_WARN_como recompensa. Você pode pular essa missão por enquanto se não pretender usá-lo|r
     .complete 848,1 --Collect Fungal Spores (x4)
 step << Warrior/Shaman
     .goto The Barrens,45.06,22.54
@@ -3888,8 +3888,8 @@ step << Warrior/Shaman
     .goto The Barrens,44.6,22.5,40,0
     .goto The Barrens,43.9,24.4,40,0
     >>Pegue |cRXP_LOOT_Cogumelos Carregados|r ao redor dos Charcos Esquecidos
-    >>|cRXP_WARN_Mantenha distância máxima de|cRXP_ENEMY_ Kolkar|r |cRXP_WARN_na área. Eles são nível 12-14|r
-    >>|cRXP_WARN_A continuação desta missão tem o poderoso |cRXP_FRIENDLY_Mexedor de Caldeirão|r |cRXP_WARN_como recompensa. Você pode pular esta missão por enquanto se não pretender usá-la|r
+    >>|cRXP_WARN_Mantenha distância máxima de |cRXP_ENEMY_Kolkar|r |cRXP_WARN_na área. Eles são nível 12-14|r
+    >>|cRXP_WARN_A continuação dessa missão tem o poderoso |cRXP_FRIENDLY_Mexedor de Caldeirão|r |cRXP_WARN_como recompensa. Você pode pular essa missão por enquanto se não pretender usá-lo|r
     .complete 848,1 --Collect Fungal Spores (x4)
 step << Warrior/Shaman
     #hardcore
@@ -3905,7 +3905,7 @@ step << Warrior/Shaman
     .goto The Barrens,51.44,30.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Boticário Hermógenes|r
     >>|cRXP_WARN_Espere a cena terminar|r
-    >>|cRXP_WARN_Isto inicia uma missão com limite de 45 minutos|r
+    >>|cRXP_WARN_Isso inicia uma missão cronometrada de 45 minutos|r
     .turnin 848 >> Entregue Esporos de Fungos
     .timer 7,Esporos de Fungos RP
     .accept 853 >> Aceite Boticária Zaqueia
@@ -3920,7 +3920,7 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     #sticky
     #completewith ZamahTurnin2
-    +|cRXP_WARN_Você está em uma missão com tempo limitado, não saia. Será entregue automaticamente em aproximadamente 30 minutos após pegá-la.|r
+    +|cRXP_WARN_Você está em uma missão com tempo marcado, não fique inativo. Ela será entregue cerca de 30 minutos depois da captura|r
     .isOnQuest 853
 step << Warrior/Shaman
     .goto The Barrens,52.26,31.93
@@ -3930,7 +3930,7 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     #completewith next
     .goto The Barrens,47.44,56.48,70,0
-    .subzone 378 >>Vá ao sul pela estrada em direção ao Camp Taurajo
+    .subzone 378 >>Viagem para o sul pela estrada em direção a Camp Taurajo
 step << Warrior/Shaman
     .goto The Barrens,44.45,59.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Omusa Chifre Troante|r
@@ -3981,7 +3981,7 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     #xprate <1.5
     #completewith EnterTB
-    >>Mate os |cRXP_ENEMY_Wolves|r, os |cRXP_ENEMY_Cougars|r, os |cRXP_ENEMY_Plainstriders|r e os |cRXP_ENEMY_Swoops|r enquanto você faz missões por toda a zona
+    >>Abate |cRXP_ENEMY_Wolves|r, |cRXP_ENEMY_Cougars|r, |cRXP_ENEMY_Plainstriders|r e |cRXP_ENEMY_Swoops|r conforme você progride pela zona
     .complete 766,1 --Prairie Wolf Heart (1)
     .complete 766,2 --Flatland Cougar Femur (1)
     .complete 766,3 --Plainstrider Scale (1)
@@ -3990,7 +3990,7 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     #xprate >1.49
     #completewith EnterTB
-    >>Mate os |cRXP_ENEMY_Wolves|r, os |cRXP_ENEMY_Cougars|r, os |cRXP_ENEMY_Plainstriders|r e os |cRXP_ENEMY_Swoops|r enquanto você faz missões por toda a zona
+    >>Abate |cRXP_ENEMY_Wolves|r, |cRXP_ENEMY_Cougars|r, |cRXP_ENEMY_Plainstriders|r e |cRXP_ENEMY_Swoops|r conforme você progride pela zona
     .complete 766,1 --Prairie Wolf Heart (1)
     .complete 766,2 --Flatland Cougar Femur (1)
     .complete 766,3 --Plainstrider Scale (1)
@@ -4010,7 +4010,7 @@ step << Warrior/Shaman
     .goto Mulgore,51.92,63.85,15,0
     .goto Mulgore,51.13,71.06,15,0
     .goto Mulgore,50.36,66.49,15,0
-    >>Colete os |cRXP_PICK_Ambercorns|r. Encontram-se sob as árvores no chão
+    >>Colete os |cRXP_PICK_Ambercorns|r. Eles podem ser encontrados sob as árvores no chão
     .complete 771,2 --Ambercorn (2)
 step << Warrior/Shaman
     #loop
@@ -4081,12 +4081,12 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     #completewith RiteofWisdomTurnin
     .goto Thunder Bluff,29.04,37.68,55,0
-    .goto Mulgore,33.48,36.68,40 >> Corra para sair da caverna, depois saia de Penhasco do Trovão pulando para baixo em algum lugar sob a ponte
+    .goto Mulgore,33.48,36.68,40 >> Corra para fora da caverna, depois saia de Trovão Blefe pulando para baixo em algum lugar sob a ponte
     .zoneskip Mulgore
 step << Warrior/Shaman
     #xprate <1.5
     #completewith SacredBurialTurnIn
-    >>Mate os |cRXP_ENEMY_Wolves|r, os |cRXP_ENEMY_Cougars|r, os |cRXP_ENEMY_Plainstriders|r e os |cRXP_ENEMY_Swoops|r enquanto você faz missões por toda a zona
+    >>Abate |cRXP_ENEMY_Wolves|r, |cRXP_ENEMY_Cougars|r, |cRXP_ENEMY_Plainstriders|r e |cRXP_ENEMY_Swoops|r conforme você progride pela zona
     .complete 766,1 --Prairie Wolf Heart (1)
     .complete 766,2 --Flatland Cougar Femur (1)
     .complete 766,3 --Plainstrider Scale (1)
@@ -4095,14 +4095,14 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     #xprate >1.49
     #completewith SacredBurialTurnIn
-    >>Mate os |cRXP_ENEMY_Wolves|r, os |cRXP_ENEMY_Cougars|r, os |cRXP_ENEMY_Plainstriders|r e os |cRXP_ENEMY_Swoops|r enquanto você faz missões por toda a zona
+    >>Abate |cRXP_ENEMY_Wolves|r, |cRXP_ENEMY_Cougars|r, |cRXP_ENEMY_Plainstriders|r e |cRXP_ENEMY_Swoops|r conforme você progride pela zona
     .complete 766,1 --Prairie Wolf Heart (1)
     .complete 766,2 --Flatland Cougar Femur (1)
     .complete 766,3 --Plainstrider Scale (1)
     .complete 766,4 --Swoop Gizzard (1)
 step << Warrior/Shaman
 	#completewith SacredBurialTurnIn
-    >>Fique de olho em |cRXP_ENEMY_Uivo Fantasma|r. Saque-o por seu |T134358:0|t[|cRXP_LOOT_Manto Marcado por Demônios|r]
+    >>Procure por |cRXP_ENEMY_Uivo Fantasma|r. Saqueie-o por seu |T134358:0|t[|cRXP_LOOT_Manto Marcado por Demônios|r]
     >>|cRXP_WARN_Não aceite a missão ainda|r
     .collect 4854,1,770 --Collect Demon Scarred Cloak
     .unitscan Ghost Howl
@@ -4110,13 +4110,13 @@ step << Warrior/Shaman
     #label RiteofWisdomTurnin
     .goto Mulgore,32.72,36.09
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vidente Trilha Astuta|r
-    >>|cRXP_WARN_Ele está localizado na caverna ao sul/oeste de Penhasco do Trovão|r
+    >>|cRXP_WARN_Ele está localizado na caverna a sudoeste de Trovão Blefe|r
     .turnin 772 >>Entregue Rito de visão
     .accept 773 >>Aceite Rito de sabedoria
     .target Seer Wiserunner
 step << Warrior/Shaman
     #completewith next
-    .destroy 4823 >>Destrua |T134712:0|t[Água dos Videntes], pois você não vai precisar disso
+    .destroy 4823 >>Destrua |T134712:0|t[Água dos Videntes] pois você não vai precisar disso
 step << Warrior/Shaman
     #loop
 	.goto Mulgore,34.08,43.71,50,0
@@ -4137,7 +4137,7 @@ step << Warrior/Shaman
 step << Shaman
     #season 2
     #completewith next
-    >>Abate |cRXP_ENEMY_Bael'dun Diggers|r e |cRXP_ENEMY_Bael'dun Appraisers|r. Saque-os para o |cRXP_LOOT_Artifact Storage Chave|r
+    >>Abata os |cRXP_ENEMY_Bael'dun Diggers|r e os |cRXP_ENEMY_Bael'dun Appraisers|r. Saque-os para a |cRXP_LOOT_Artefato Chave de Armazenamento|r
     .collect 206975,1 --Artifact Storage Key (1)
     .mob Bael'dun Digger
     .mob Bael'dun Appraiser
@@ -4162,7 +4162,7 @@ step << Shaman
     .goto Mulgore,30.98,48.24,40,0
     .goto Mulgore,31.59,48.19,40,0
     .goto Mulgore,33.10,47.69,40,0
-    >>Abate |cRXP_ENEMY_Bael'dun Diggers|r e |cRXP_ENEMY_Bael'dun Appraisers|r. Saque-os para o |cRXP_LOOT_Artifact Storage Chave|r
+    >>Abata os |cRXP_ENEMY_Bael'dun Diggers|r e os |cRXP_ENEMY_Bael'dun Appraisers|r. Saque-os para a |cRXP_LOOT_Artefato Chave de Armazenamento|r
     >>|cRXP_WARN_Cuidado, pois |cRXP_ENEMY_Avaliadores de Bael'Dun|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(à distância: restaura cerca de 75 de vida deles ou de um inimigo próximo com menos de 50% de vida)|r
     .collect 206975,1 --Artifact Storage Key (1)
     .mob Bael'dun Digger
@@ -4172,7 +4172,7 @@ step << Shaman
 step << Shaman
     #season 2
     .goto Mulgore,31.56,49.54
-    >>Abra o |cRXP_PICK_Artifact Storage|r baú. Saque-o para o |T134918:0|t|cRXP_LOOT_[Ícone Sulfúreo]|r
+    >>Abra o |cRXP_PICK_Artefato Armazenamento|r baú. Saque-o para o |T134918:0|t|cRXP_LOOT_[Ícone Sulfúreo]|r
     .collect 206388,1 --Sulfurous Icon (1)
     .train 425344,1
     .xp <3,1
@@ -4187,8 +4187,8 @@ step << Shaman
     #season 2
     #label MoltenBlast
     #completewith SacredBurialTurnIn
-    .aura 408828 >>|cRXP_WARN_Abate inimigos tendo causado dano com|r |T136026:0|t[Choque Terreno] |cRXP_WARN_neles pelo menos uma vez. Faça isto 10 vezes para obter|r |T136116:0|t[Inspirado] |cRXP_WARN_efeito|r
-    >>|cRXP_WARN_NOTA: Você deve fazer isto em inimigos que podem fornecer experiência para ganhar acúmulos|r
+    .aura 408828 >>|cRXP_WARN_Mate inimigos tendo causado dano usando|r |T136026:0|t[Choque Terreno] |cRXP_WARN_neles pelo menos uma vez. Faça isto 10 vezes para ganhar|r |T136116:0|t[Inspirado] |cRXP_WARN_Bônus|r
+    >>|cRXP_WARN_AVISO: Você deve fazer isto em inimigos que possam fornecer experiência para ganhar camadas|r
     .mob Bael'dun Digger
     .mob Bael'dun Appraiser
     .train 425344,1
@@ -4233,7 +4233,7 @@ step << Warrior/Shaman
 step << Shaman
     #season 2
     #requires MoltenBlast
-    .cast 402265 >>|cRXP_WARN_Use o|r |T134918:0|t|cRXP_LOOT_[Ícone Sulfúreo]|r |cRXP_WARN_para aprender|r |T133816:0|t[Engrave Gloves: Impacto Derretido]
+    .cast 402265 >>|cRXP_WARN_Use o|r |T134918:0|t|cRXP_LOOT_[Ícone Sulfúreo]|r |cRXP_WARN_para aprender|r |T133816:0|t[Entalhe de Luvas: Impacto Derretido]
     .use 206388
     .aura -408828
     .itemStat 18,QUALITY,2
@@ -4242,7 +4242,7 @@ step << Shaman
 step << Warrior/Shaman
     #xprate <1.5
     #completewith next
-    >>Mate os |cRXP_ENEMY_Wolves|r, os |cRXP_ENEMY_Cougars|r, os |cRXP_ENEMY_Plainstriders|r e os |cRXP_ENEMY_Swoops|r enquanto você faz missões por toda a zona
+    >>Abate os |cRXP_ENEMY_Wolves|r, |cRXP_ENEMY_Cougars|r, |cRXP_ENEMY_Plainstriders|r e |cRXP_ENEMY_Swoops|r enquanto você faz missões pela zona
     .complete 766,1 --Prairie Wolf Heart (1)
     .complete 766,2 --Flatland Cougar Femur (1)
     .complete 766,3 --Plainstrider Scale (1)
@@ -4251,7 +4251,7 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     #xprate >1.49
     #completewith next
-    >>Mate os |cRXP_ENEMY_Wolves|r, os |cRXP_ENEMY_Cougars|r, os |cRXP_ENEMY_Plainstriders|r e os |cRXP_ENEMY_Swoops|r enquanto você faz missões por toda a zona
+    >>Mate os |cRXP_ENEMY_Wolves|r, os |cRXP_ENEMY_Cougars|r, os |cRXP_ENEMY_Plainstriders|r e os |cRXP_ENEMY_Swoops|r enquanto faz missões por toda a zona
     .complete 766,1 --Prairie Wolf Heart (1)
     .complete 766,2 --Flatland Cougar Femur (1)
     .complete 766,3 --Plainstrider Scale (1)
@@ -4342,7 +4342,7 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     #label Fizsprocket
     .goto Mulgore,64.95,43.33
-    >>Corra para dentro da mina e fique perto do lado direito/leste. Mate |cRXP_ENEMY_Supervisor Geringonça|r. Saque dele seu |cRXP_LOOT_Prancheta|r
+    >>Corra para dentro da mina e fique no lado direito/leste. Mate o |cRXP_ENEMY_Supervisor Geringonça|r. Saque-o para obter a |cRXP_LOOT_Prancheta|r
     .complete 765,1 --Fizsprocket's Clipboard (1)
     .mob Supervisor Geringonça
 step << Warrior/Shaman
@@ -4451,7 +4451,7 @@ step << Shaman
 step << Shaman
     #season 2
     #completewith next
-    .zone Mulgore >>Pegue o elevador norte para descer a Mulgore
+    .zone Mulgore >>Pegue o elevador do norte para descer a Mulgore
     .train 410104,1
     .xp <4,1
 step << Shaman
@@ -4472,7 +4472,7 @@ step << Shaman
     .goto Mulgore,30.89,22.41,20,0
     .goto Mulgore,29.57,23.43,20,0
     .goto Mulgore,29.63,26.32,20,0
-    >>Pegue |cRXP_LOOT_Windfury Cones|r no chão
+    >>Saque |cRXP_LOOT_Pinhões de Fúria dos Ventos|r no chão
     .collect 206170,8,76160,1 --Windfury Cone (8)
     .train 410104,1
     .xp <4,1
@@ -4591,7 +4591,7 @@ step << Shaman
     .xp <4,1
 step << Shaman
     #season 2
-    >>Usar o |T132147:0|t[Conjunto de Faca] para criar |T134007:0|t[Pedaços de Peixe]
+    >>Usar |T132147:0|t[Conjunto de Facas] para criar |T134007:0|t[Pedaços de Peixe]
     .complete 76240,1 --Fish Chunks (1)
     .use 206344
     .train 410104,1
@@ -4663,7 +4663,7 @@ step << Warrior
     #xprate <1.5
     .goto Durotar,54.39,42.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jark|r
-    .vendor >>|cRXP_BUY_Compre|r |T133634:0|t[Bolsa Marrom Pequena] |cRXP_BUY_de|r |cRXP_BUY_dele|r
+    .vendor >>|cRXP_BUY_Compre|r |T133634:0|t[Bolsa Marrom Pequena] |cRXP_BUY_do|r |cRXP_BUY_vendedor|r
     .target Jark
 step << Hunter
     #completewith MargozTurnIn
@@ -4714,7 +4714,7 @@ step << Mage
     #xprate <1.5
     #season 2
     #completewith next
-    >>Abate |cRXP_ENEMY_Burning Blade Orcs|r dentro da Caverna Crânio Pedra. Saqueie-os pelo |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
+    >>Mate os |cRXP_ENEMY_Burning Blade Orcs|r na Caverna de Crânio Pedra. Saqueie-os para obter as |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
     .collect 203752,1 --Spell Notes: MILEGIN VALF (1)
     .train 401768,1
 step << !Warrior !Shaman !Hunter
@@ -4746,7 +4746,7 @@ step << Mage
     .goto Durotar,52.84,26.80,12,0
     .goto Durotar,52.07,26.85,12,0
     .goto Durotar,52.70,27.97,12,0
-    >>Abate |cRXP_ENEMY_Burning Blade Orcs|r dentro da Caverna Crânio Pedra. Saqueie-os pelo |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
+    >>Mate os |cRXP_ENEMY_Burning Blade Orcs|r na Caverna de Crânio Pedra. Saqueie-os para obter as |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
     .collect 203752,1 --Spell Notes: MILEGIN VALF (1)
     .mob Burning Blade Thug
     .mob Burning Blade Neophyte
@@ -4756,7 +4756,7 @@ step << Mage
     #xprate <1.5
     #season 2
     .collect 211779,1 >>Você precisa de um |T135933:0|t[Compreensão Da Sorte] de um |cRXP_FRIENDLY_Reagent Comerciante|r para usar o item.
-    .train 401768 >>|cRXP_WARN_Usar|r |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r] |cRXP_WARN_para aprender|r |T135820:0|t[Chama Viva]
+    .train 401768 >>|cRXP_WARN_Use|r|T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r] |cRXP_WARN_to learn|r |T135820:0|t[Chama Viva]
     .use 203752
     .itemcount 203752,1
 step << Warrior/Shaman/Hunter
@@ -4899,7 +4899,7 @@ step << !Rogue
     #xprate <1.5 << Shaman/Warrior
     .goto Orgrimmar,47.21,70.27,15,0
     .goto Orgrimmar,47.55,68.37
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Urtharo|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Urtharo|r
     .vendor >> Venda e Repare
     .target Urtharo
 step << Shaman/Warrior
@@ -5029,13 +5029,13 @@ step
 step << Rogue
     #season 2
     .goto Orgrimmar,55.87,44.89
-    >>Pegue o |cRXP_PICK_Dusty Baú|r por |T134419:0|t[|cRXP_FRIENDLY_Rune of Precisão|r]
+    >>Pegue o |cRXP_PICK_Dusty Baú|r para |T134419:0|t[|cRXP_FRIENDLY_Rune of Precisão|r]
     >>|cRXP_WARN_Está localizado em The Arrastar no andar superior|r
     .collect 204174,1 --Rune of Precision (1)
     .train 400081,1
 step << Rogue
     #season 2
-    .train 400081 >>|cRXP_WARN_Use|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Precisão|r] |cRXP_WARN_para treinar|r |T135610:0|t[No Meio da Testa]
+    .train 400081 >>|cRXP_WARN_Use a|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Precisão|r] |cRXP_WARN_para treinar|r |T135610:0|t[No Meio da Testa]
     .use 204174
     .itemcount 204174,1
 step << !Warrior !Shaman !Hunter
@@ -5083,7 +5083,7 @@ step << Warrior
     #xprate <1.5 << !Hunter
     .goto Durotar,42.01,24.33,90,0
     .goto Durotar,39.18,31.65
-    >>Pule para dentro de Trovão Cânion e mate os |cRXP_ENEMY_Lightning Hides|r. Saque-os pelos seus |cRXP_ENEMY_Escamoso|r
+    >>Desça para a Cordilheira do Trovão e mate os |cRXP_ENEMY_Lightning Hides|r. Saqueie-os por seus |cRXP_ENEMY_Escamoso|r
     .complete 1498,1 --Singed Scale (5)
     .mob Lightning Hide
 step << Warrior/Shaman/Hunter
@@ -5146,7 +5146,7 @@ step << Mage
     .goto Durotar,54.69,8.73,30,0
     .goto Durotar,53.78,9.14,30,0
     .goto Durotar,52.93,9.01,30,0
-    >>Abate |cRXP_ENEMY_Burning Blade Orcs|r dentro da Caverna Crânio Pedra. Saqueie-os pelo |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
+    >>Mate os |cRXP_ENEMY_Burning Blade Orcs|r na Caverna de Crânio Pedra. Saqueie-os para obter as |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
     .collect 203752,1 --Spell Notes: MILEGIN VALF (1)
     .mob Burning Blade Thug
     .mob Burning Blade Neophyte
@@ -5156,7 +5156,7 @@ step << Mage
     #xprate >1.49
     #season 2
     .collect 211779,1 >>Você precisa de um |T135933:0|t[Compreensão Da Sorte] de um |cRXP_FRIENDLY_Reagent Comerciante|r para usar o item.
-    .train 401768 >>|cRXP_WARN_Usar|r |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r] |cRXP_WARN_para aprender|r |T135820:0|t[Chama Viva]
+    .train 401768 >>|cRXP_WARN_Use|r|T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r] |cRXP_WARN_to learn|r |T135820:0|t[Chama Viva]
     .use 203752
     .itemcount 203752,1
 step << Rogue/Mage/Priest/Warlock
@@ -5178,7 +5178,7 @@ RXPGuides.RegisterGuide([[
 #xprate <1.99
 #name 10-12 Tirisfal
 #version 11
-#group RestedXP Horda 1-22
+#group Horda 1-22
 #groupid RXP-SRGCE-H1
 #defaultfor Troll Rogue/Orc Rogue/Orc Warlock/Troll Mage/Troll Priest
 #next 12-14 Floresta de Pinhaprata << Undead/Troll Rogue/Orc Rogue/Orc Warlock/Troll Mage/Troll Priest
@@ -5250,7 +5250,7 @@ step << Orc Rogue/Troll Rogue
     #ah
     .goto Undercity,64.20,49.60
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Leiloeira Rhyker|r
-    >>|cRXP_BUY_Compre seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_do Auction House|r
+    >>|cRXP_BUY_Compre Seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_da Casa de Leilões|r
     >>|cRXP_WARN_Pule isto se você quiser, é apenas uma pequena economia de tempo|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target Auctioneer Rhyker
@@ -5269,7 +5269,7 @@ step
     #completewith DeliverytoSPF
     .goto Tirisfal Glades,61.52,53.20,80 >> Vá para Montalvo
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Coleman|r e |cRXP_FRIENDLY_Gretchen|r na estalagem
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Coleman|r e |cRXP_FRIENDLY_Gretchen|r dentro da estalagem
     >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_está no segundo andar|r
     .accept 354 >>Aceite Mortes na família
     .accept 362 >>Aceite Os moinhos assombrados
@@ -5327,8 +5327,8 @@ step << !Mage
     .target Innkeeper Renee
 step
     .goto Tirisfal Glades,61.15,52.59
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com a |cRXP_FRIENDLY_Sra. Hibérnias|r
-    >>|cRXP_BUY_Compre um ou mais|r |T133634:0|t[Bolsa Marrom Pequena] |cRXP_BUY_dela|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sra. Hibérnias|r
+    >>|cRXP_BUY_Compre um ou mais|r |T133634:0|t[Bolsa Marrom Pequena] |cRXP_BUY_de|r |cRXP_FRIENDLY_dela|r
     .collect 4496,1,398,1 --Small Brown Pouch (1)
     .target Mrs. Winters
     .money <0.05
@@ -5376,7 +5376,7 @@ step
     .train 400095,1 << Rogue
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Sevren|r dentro do prédio
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sevren|r dentro do edifício
     .accept 358 >>Aceite Roubacovas
     .target Magistrate Sevren
     .maxlevel 10
@@ -5424,7 +5424,7 @@ step << Warrior
 step
     #optional
     #completewith Pumpkins
-    >>Abate qualquer |cRXP_ENEMY_Darkhound|r que você veja. Saque-os para obter |cRXP_LOOT_Sanguíneo|r
+    >>Mate qualquer |cRXP_ENEMY_Darkhound|r que vir. Saqueie-os para obter seus |cRXP_LOOT_Sanguíneo|r
     >>|cRXP_WARN_Você receberá|r |T133849:0|t[Lerdo Sand] |cRXP_WARN_da continuação desta missão|r
     .complete 367,1 --Darkhound Blood (5)
     .mob Decrepit Darkhound
@@ -5452,7 +5452,7 @@ step
 step
     #optional
     #completewith Pumpkins
-    >>Abate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os para obter |cRXP_LOOT_Pelts|r
+    >>Mate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os por seus |cRXP_LOOT_Pelts|r
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
@@ -5479,7 +5479,7 @@ step << Mage
     #completewith next
     .goto Tirisfal Glades,36.72,50.94,0
     .goto Tirisfal Glades,34.78,51.24,0
-    >>Use |T136071:0|t[Polimorfia] em |cRXP_ENEMY_Odd Melons|r
+    >>Lance |T136071:0|t[Polimorfia] em |cRXP_ENEMY_Odd Melons|r
     >>Saque o |T134332:0|t|cRXP_LOOT_[Apothecary Notes]|r no chão
     .collect 208183,6 --Apothecary Notes (6)
     .mob Odd Melon
@@ -5496,7 +5496,7 @@ step
     .goto Tirisfal Glades,35.30,50.91,50,0
     .goto Tirisfal Glades,34.57,51.58,50,0
     .goto Tirisfal Glades,36.63,50.09,50,0
-    >>Saque o |cRXP_LOOT_Pumpkins|r encontrado no campo.
+    >>Saque as |cRXP_LOOT_Pumpkins|r encontradas no campo
     .complete 365,1 --Tirisfal Pumpkin (10)
     .isOnQuest 365
 step
@@ -5514,14 +5514,14 @@ step
     .goto Tirisfal Glades,33.73,45.29,50,0
     .goto Tirisfal Glades,34.10,47.88,50,0
     .goto Tirisfal Glades,33.73,49.34,50,0
-    >>Abata os |cRXP_ENEMY_Scarlet Warriors|r.
+    >>Abate os |cRXP_ENEMY_Scarlet Warriors|r.
     .complete 427,1 --Scarlet Warrior (10)
     .mob Scarlet Warrior
     .isOnQuest 427
 step
     #optional
     #completewith next
-    >>Abate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os para obter |cRXP_LOOT_Pelts|r
+    >>Mate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os por seus |cRXP_LOOT_Pelts|r
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
@@ -5535,7 +5535,7 @@ step
     .goto Tirisfal Glades,45.11,48.06,50,0
     .goto Tirisfal Glades,47.07,45.37,50,0
     .goto Tirisfal Glades,50.36,49.51,50,0
-    >>Abate qualquer |cRXP_ENEMY_Darkhound|r que você veja. Saque-os para obter |cRXP_LOOT_Sanguíneo|r
+    >>Mate qualquer |cRXP_ENEMY_Darkhound|r que você vê. Saqueie-os por seu |cRXP_LOOT_Sanguíneo|r
     .complete 367,1 --Darkhound Blood (5)
     .mob Decrepit Darkhound
     .mob Cursed Darkhound`
@@ -5601,7 +5601,7 @@ step
     #optional
     .goto Tirisfal Glades,60.58,51.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Executor Zigano|r
-    .turnin 427 >>Entregue Em Guerra com a Cruzada Escarlate
+    .turnin 427 >>Entregue Em Guerra With The Scarlet Cruzada
     .accept 370 >>Aceite Guerra à Cruzada Escarlate
     .target Executor Zygand
     .isQuestComplete 427
@@ -5644,7 +5644,7 @@ step << Warlock/Mage
     #ah
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Leiloeira Rhyker|r
-    >>|cRXP_BUY_Compre seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_do Auction House|r
+    >>|cRXP_BUY_Compre Seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_da Casa de Leilões|r
     >>|cRXP_WARN_Pule isto se você quiser, é apenas uma pequena economia de tempo|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target Auctioneer Rhyker
@@ -5683,7 +5683,7 @@ step << Undead Priest
     #ah
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Leiloeira Rhyker|r
-    >>|cRXP_BUY_Compre seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_do Auction House|r
+    >>|cRXP_BUY_Compre Seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_da Casa de Leilões|r
     >>|cRXP_WARN_Pule isto se você quiser, é apenas uma pequena economia de tempo|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target Auctioneer Rhyker
@@ -5786,7 +5786,7 @@ step << Rogue
     #ah
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Leiloeira Rhyker|r
-    >>|cRXP_BUY_Compre seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_do Auction House|r
+    >>|cRXP_BUY_Compre Seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_da Casa de Leilões|r
     >>|cRXP_WARN_Pule isto se você quiser, é apenas uma pequena economia de tempo|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target Auctioneer Rhyker
@@ -5844,7 +5844,7 @@ step
 	.goto Tirisfal Glades,52.72,69.33,40,0
 	.goto Tirisfal Glades,51.96,69.57,40,0
 	.goto Tirisfal Glades,51.03,69.55,40,0
-    >>Mate o |cRXP_ENEMY_Capitão Perrine|r, os |cRXP_ENEMY_Zelotes|r e os |cRXP_ENEMY_Missionários|r.
+    >>Abate |cRXP_ENEMY_Capitão Perrine|r, os |cRXP_ENEMY_Zelotes|r e os |cRXP_ENEMY_Missionários|r.
     .complete 370,1 --Captain Perrine (1)
     .mob +Captain Perrine
     .complete 370,2 --Scarlet Zealot (3)
@@ -5907,14 +5907,14 @@ step << Warlock
 step
     #optional
     #completewith next
-    >>Abate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os para obter |cRXP_LOOT_Pelts|r
+    >>Mate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os por seus |cRXP_LOOT_Pelts|r
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
     .isOnQuest 375
 step
     #optional
-    .goto Tirisfal Glades,47.60,44.03,150 >> Vá para o noroeste em direção a Agamand Mills
+    .goto Tirisfal Glades,47.60,44.03,150 >> Viaje para noroeste em direção aos Moinhos Agamand
     .isOnQuest 362
 step
     #optional
@@ -5958,7 +5958,7 @@ step
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,45.08,31.15,60,0
-    >>Mate os |cRXP_ENEMY_Thurman|r e |cRXP_ENEMY_Gregor|r. Saque-os por seus |cRXP_LOOT_Remains|r. Eles podem patrulhar por aí
+    >>Mate |cRXP_ENEMY_Thurman|r e |cRXP_ENEMY_Gregor|r. Saqueie-os pelos seus |cRXP_LOOT_Remains|r. Eles podem patrulhar por aí
     .complete 354,3 --Thurman's Remains (1)
     .unitscan +Thurman Agamand
     .complete 354,1 --Gregor's Remains (1)
@@ -5989,14 +5989,14 @@ step
     .goto Tirisfal Glades,54.78,32.75,15,0
     .goto Tirisfal Glades,55.84,32.28,15,0
     .goto Tirisfal Glades,56.55,32.43,40,0
-    .goto Tirisfal Glades,57.77,31.69,50 >> Desça pelos morros.
-    >>|cRXP_WARN_Tenha cuidado. Não sofra muito dano de queda. Siga o ponto de referência para segurança|r
+    .goto Tirisfal Glades,57.77,31.69,50 >> Desça as colinas.
+    >>|cRXP_WARN_Tenha cuidado. Não receba muito dano de queda. Siga o marcador para segurança|r
     .isQuestComplete 354
 step
     #optional
     #requires MillsOverun
     #completewith next
-    >>Mate os |cRXP_ENEMY_Gnolls|r e os |cRXP_ENEMY_Mongrels|r. Saque-os por seus |cRXP_LOOT_Ichor|r
+    >>Mate |cRXP_ENEMY_Gnolls|r e |cRXP_ENEMY_Mongrels|r. Saqueie-os pelos seus |cRXP_LOOT_Ichor|r
     .complete 358,2 --Rot Hide Mongrel (5)
     .complete 358,3 --Embalming Ichor (8)
     .mob Rot Hide Gnoll
@@ -6023,7 +6023,7 @@ step
     .goto Tirisfal Glades,67.48,28.97,50,0
     .goto Tirisfal Glades,68.22,26.46,50,0
     .goto Tirisfal Glades,59.54,27.86,50,0
-    >>Mate os |cRXP_ENEMY_Murlocs|r. Saque-os por seu |cRXP_LOOT_Escamoso|r
+    >>Mate |cRXP_ENEMY_Murlocs|r. Saqueie-os pelos seus |cRXP_LOOT_Escamoso|r
     .complete 368,1 --Vile Fin Scale (5)
     .mob Vile Fin Puddlejumper
     .mob Vile Fin Minor Oracle
@@ -6032,7 +6032,7 @@ step
 step
     #optional
     #completewith RotHideGnolls
-    >>Abate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os para obter |cRXP_LOOT_Pelts|r
+    >>Mate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os por seus |cRXP_LOOT_Pelts|r
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
@@ -6044,7 +6044,7 @@ step << Mage
     .goto Tirisfal Glades,59.84,33.17,0
     .goto Tirisfal Glades,58.38,35.28,0
     .goto Tirisfal Glades,60.09,37.01,0
-    >>Use |T136071:0|t[Polimorfia] em |cRXP_ENEMY_Odd Melons|r
+    >>Lance |T136071:0|t[Polimorfia] em |cRXP_ENEMY_Odd Melons|r
     >>Saque o |T134332:0|t|cRXP_LOOT_[Apothecary Notes]|r no chão
     .collect 208183,6 --Apothecary Notes (6)
     .mob Odd Melon
@@ -6061,7 +6061,7 @@ step
     .goto Tirisfal Glades,55.24,42.54,40,0
     .goto Tirisfal Glades,56.43,43.92,40,0
     .goto Tirisfal Glades,55.24,42.54,40,0
-    >>Mate os |cRXP_ENEMY_Mongrels|r e os |cRXP_ENEMY_Roubacovas|r. Saque-os por seu |cRXP_LOOT_Ichor|r
+    >>Abata os |cRXP_ENEMY_Mongrels|r e os |cRXP_ENEMY_Roubacovas|r. Saque-os pelo |cRXP_LOOT_Ichor|r
     .complete 358,2 --Rot Hide Mongrel (5)
     .complete 358,1 --Rot Hide Graverobber (8)
     .complete 358,3 --Embalming Ichor (8)
@@ -6105,7 +6105,7 @@ step
     .goto Tirisfal Glades,60.58,51.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Executor Zigano|r
     .turnin 398 >>Entregue Procura-se: Olho de Verme
-    .turnin 370 >>Entregue Em Guerra com a Cruzada Escarlate
+    .turnin 370 >>Entregue Em Guerra With The Scarlet Cruzada
     .accept 371 >>Aceite Guerra à Cruzada Escarlate
     .target Executor Zygand
     .isQuestComplete 370
@@ -6125,7 +6125,7 @@ step << Rogue
     .train 400094,1
 step << Rogue
     #season 2
-    .train 400094 >>|cRXP_WARN_Use the|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Mutilação|r] |cRXP_WARN_to train|r |T132304:0|t[Mutilar]
+    .train 400094 >>|cRXP_WARN_Use o|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Mutilação|r] |cRXP_WARN_para treinar|r |T132304:0|t[Mutilar]
     .use 203990
     .itemcount 203990,1
 step
@@ -6162,7 +6162,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_de|r |cRXP_FRIENDLY_ela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_de|r |cRXP_FRIENDLY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5
@@ -6204,7 +6204,7 @@ step << Warrior
     .goto Tirisfal Glades,61.72,52.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Eurico|r
     .turnin 1820 >>Entregue Encontrando Eurico << Warrior
-    .accept 1821 >>Aceite Agamand Heranças << Warrior
+    .accept 1821 >>Aceite Agamand Heirlooms << Warrior
     .accept 355 >>Aceite Fale com Sevren
     .target Coleman Farthing
     .isQuestTurnedIn 1819
@@ -6242,7 +6242,7 @@ step << Rogue
 step << Warlock
     .goto Tirisfal Glades,61.59,52.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rupertino Boch|r
-    .train 755 >> Treine |T136168:0|t[Funil de Vida]
+    .train 755 >> Aprenda |T136168:0|t[Funil de Vida]
     .target Rupert Boch
     .xp <12,1
 step << !Mage
@@ -6279,7 +6279,7 @@ step
 step
     #optional
     #completewith HorrorsandSpirits
-    >>Abate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os para obter |cRXP_LOOT_Pelts|r
+    >>Mate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os por seus |cRXP_LOOT_Pelts|r
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
@@ -6296,7 +6296,7 @@ step << Mage
 step << Mage
     #season 2
     #completewith HorrorsandSpirits
-    >>Use |T136071:0|t[Polimorfia] em |cRXP_ENEMY_Odd Melons|r
+    >>Lance |T136071:0|t[Polimorfia] em |cRXP_ENEMY_Odd Melons|r
     >>Saque o |T134332:0|t|cRXP_LOOT_[Apothecary Notes]|r no chão
     .collect 208183,6 --Apothecary Notes (6)
     .mob Odd Melon
@@ -6333,7 +6333,7 @@ step << Mage
     .goto Tirisfal Glades,75.12,61.49,20,0
     .goto Tirisfal Glades,76.51,61.77,20,0
     .goto Tirisfal Glades,76.04,59.31,20,0
-    >>Use |T136071:0|t[Polimorfia] em |cRXP_ENEMY_Odd Melons|r
+    >>Lance |T136071:0|t[Polimorfia] em |cRXP_ENEMY_Odd Melons|r
     >>Saque o |T134332:0|t|cRXP_LOOT_[Apothecary Notes]|r no chão
     .collect 208183,6 --Apothecary Notes (6)
     .mob Odd Melon
@@ -6341,7 +6341,7 @@ step << Mage
     .train 118,3
 step << Mage
     #season 2
-    >>Usar |T134332:0|t|cRXP_LOOT_[Apothecary Notes]|r para criar |T134332:0|t|cRXP_LOOT_[Anotações de Feitiços: Esclarecimento]|r
+    >>Usar o |T134332:0|t|cRXP_LOOT_[Anotações do Boticário]|r para criar |T134332:0|t|cRXP_LOOT_[Anotações de Feitiços: Esclarecimento]|r
     .collect 203749,1 --Spell Notes: Enlightenment (1)
     .use 208183 --Apothecary Notes
     .train 415942,1
@@ -6354,14 +6354,14 @@ step << Mage
 step << Priest
     #optional
     #completewith Scarletrings
-    >>|cRXP_WARN_Colete 3 pilhas de|r |T132889:0|t[Linho] |cRXP_WARN_para sua Varinha Mágica Inferior. Esta é a última chance de conseguir o suficiente antes da Floresta de Pinhaprata|r
+    >>|cRXP_WARN_Coletar 3 pilhas de|r |T132889:0|t[Linho] |cRXP_WARN_para sua Varinha Mágica Inferior. Esta é a última chance de conseguir o suficiente antes de Floresta de Pinhaprata.|r
     .collect 2589,60,435,1 --Linen Cloth (60)
     .mob Scarlet Friar
     .mob Scarlet Zealot
 step
     #optional
     #completewith next
-    >>Colete |cRXP_LOOT_Scarlet Insignia Rings|r
+    >>Coletar |cRXP_LOOT_Insígnia Escarlate Anéis|r
     .complete 374,1 --Scarlet Insignia Ring (10)
     .isOnQuest 374
 step
@@ -6378,8 +6378,8 @@ step
     .goto Tirisfal Glades,76.12,57.22,40,0
     .goto Tirisfal Glades,77.16,56.75,40,0
     .goto Tirisfal Glades,79.82,56.40,40,0
-    >>Mate |cRXP_ENEMY_Capitão Vidálio|r e |cRXP_ENEMY_Frades Escarlates|r
-    >>|cRXP_WARN_Tenha cuidado!|r |cRXP_ENEMY_Frades Escarlates|r |cRXP_WARN_podem lançar|r |T135929:0|t[Cura Inferior]
+    >>Mate o |cRXP_ENEMY_Capitão Vidálio|r e os |cRXP_ENEMY_Frades Escarlates|r
+    >>|cRXP_WARN_Cuidado!|r Os |cRXP_ENEMY_Frades Escarlates|r |cRXP_WARN_podem conjurar|r |T135929:0|t[Cura Inferior]
     .complete 371,1 --Captain Vachon (1)
     .mob +Captain Vachon
     .complete 371,2 --Scarlet Friar (5)
@@ -6416,14 +6416,14 @@ step << Priest
     .goto Tirisfal Glades,76.12,57.22,40,0
     .goto Tirisfal Glades,77.16,56.75,40,0
     .goto Tirisfal Glades,79.82,56.40,40,0
-    >>|cRXP_WARN_Colete 3 pilhas de|r |T132889:0|t[Linho] |cRXP_WARN_para sua Varinha Mágica Inferior. Esta é a última chance de conseguir o suficiente antes da Floresta de Pinhaprata|r
+    >>|cRXP_WARN_Coletar 3 pilhas de|r |T132889:0|t[Linho] |cRXP_WARN_para sua Varinha Mágica Inferior. Esta é a última chance de conseguir o suficiente antes de Floresta de Pinhaprata.|r
     .collect 2589,60,435,1 --Linen Cloth (60)
     .mob Scarlet Friar
     .mob Scarlet Zealot
 step
     #optional
     #completewith next
-    >>Abate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os para obter |cRXP_LOOT_Pelts|r
+    >>Mate qualquer |cRXP_ENEMY_Quiropúsculo|r que você veja. Saque-os por seus |cRXP_LOOT_Pelts|r
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
@@ -6451,12 +6451,12 @@ step
 step
     #optional
     #completewith LinneaTurnin
-    .goto Tirisfal Glades,65.49,60.25,60 >> Viaje de volta para |cRXP_FRIENDLY_Linnea|r
+    .goto Tirisfal Glades,65.49,60.25,60 >> Voe de volta para |cRXP_FRIENDLY_Linnea|r
 step
     #optional
     #completewith next
-    >>Conclua de matar os |cRXP_ENEMY_Duskbats|r. Saqueie-os para obter as |cRXP_LOOT_Pelts|r
-    >>|cRXP_WARN_Você pode pular esta missão se seu rng foi ruim|r
+    >>Termine de matar os |cRXP_ENEMY_Morcegos do Crepúsculo|r. Saqueie-os por suas |cRXP_LOOT_Peles|r
+    >>|cRXP_WARN_Você pode pular essa missão se seu rng foi ruim|r
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
@@ -6473,7 +6473,7 @@ step
     #optional
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_de|r |cRXP_FRIENDLY_ela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_de|r |cRXP_FRIENDLY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5
@@ -6489,7 +6489,7 @@ step
     #optional
     .goto Tirisfal Glades,60.58,51.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Executor Zigano|r
-    .turnin 371 >>Entregue Em Guerra com a Cruzada Escarlate
+    .turnin 371 >>Entregue Em Guerra With The Scarlet Cruzada
     .target Executor Zygand
     .isQuestComplete 371
 step
@@ -6530,7 +6530,7 @@ step
 step
     #optional
     .goto Tirisfal Glades,61.89,52.73
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r acima
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r no andar de cima
     .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
@@ -6561,13 +6561,13 @@ step << Rogue
 step << Warlock
     .goto Tirisfal Glades,61.59,52.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rupertino Boch|r
-    .train 755,1 >> Treine |T136168:0|t[Funil de Vida]
+    .train 755,1 >> Aprenda |T136168:0|t[Funil de Vida]
     .target Rupert Boch
     .xp <12,1
 step << Warrior
     .goto Tirisfal Glades,47.39,43.64,150,0
     .goto Tirisfal Glades,52.23,26.91,20,0
-    .goto Tirisfal Glades,52.29,26.40,8 >> Vá para a cripta em Agamand Mills
+    .goto Tirisfal Glades,52.29,26.40,8 >> Voe para a cripta em Agamand Mills
     .isOnQuest 1821
 step << Warrior
     #completewith CaptainDargol
@@ -6579,8 +6579,8 @@ step << Warrior
     .isOnQuest 1821
 step << Warrior
     #completewith next
-    >>Mate os |cRXP_ENEMY_Ancestrais Ululantes|r e os |cRXP_ENEMY_Ancestrais Infectos|r
-    >>|cRXP_WARN_Tenha cuidado! Os inimigos nesta cripta reaparecem dinamicamente!|r
+    >>Abate os |cRXP_ENEMY_Wailing Ancestors|r e os |cRXP_ENEMY_Rotting Ancestors|r
+    >>|cRXP_WARN_Cuidado! Os inimigos nesta cripta reaparecem dinamicamente!|r
     .complete 408,1 --Wailing Ancestor (8)
     .mob +Wailing Ancestor
     .complete 408,2 --Rotting Ancestor (8)
@@ -6592,7 +6592,7 @@ step << Warrior
     .goto Tirisfal Glades,52.08,26.81,8,0
     .goto Tirisfal Glades,52.03,26.43,8,0
     .goto Tirisfal Glades,52.81,26.36
-    >>Mate o |cRXP_ENEMY_Capitão Dargol|r. Saqueie seu |cRXP_LOOT_Crânio|r. Ele está no fundo da cripta
+    >>Mate o |cRXP_ENEMY_Capitão Dargol|r. Saqueie-o por seu |cRXP_LOOT_Crânio|r. Ele está no fundo da cripta
     .complete 408,3 --Dargol's Skull (1)
     .mob Captain Dargol
     .isOnQuest 408
@@ -6611,8 +6611,8 @@ step << Warrior
 	.goto Tirisfal Glades,52.61,25.85,15,0
 	.goto Tirisfal Glades,52.60,26.88,15,0
 	.goto Tirisfal Glades,51.90,26.87,15,0
-    >>Mate os |cRXP_ENEMY_Ancestrais Ululantes|r e os |cRXP_ENEMY_Ancestrais Infectos|r
-    >>|cRXP_WARN_Tenha cuidado! Os inimigos nesta cripta reaparecem dinamicamente!|r
+    >>Abate os |cRXP_ENEMY_Wailing Ancestors|r e os |cRXP_ENEMY_Rotting Ancestors|r
+    >>|cRXP_WARN_Cuidado! Os inimigos nesta cripta reaparecem dinamicamente!|r
     .complete 408,1 --Wailing Ancestor (8)
     .mob +Wailing Ancestor
     .complete 408,2 --Rotting Ancestor (8)
@@ -6635,7 +6635,7 @@ step << Warrior
 step << skip --Warrior
     .goto Tirisfal Glades,51.68,25.67
     .goto Tirisfal Glades,56.24,49.42,30 >>|cRXP_WARN_Pule em um dos suportes de armas. Faça o atalho por reconexão saindo e entrando no jogo novamente|r
-    .link https://www.youtube.com/watch?v=bH_NYmWf8Lc&ab >> |cRXP_WARN_CLIQUE AQUI para ver um exemplo|r
+    .link https://www.youtube.com/watch?v=bH_NYmWf8Lc&ab >> |cRXP_WARN_CLIQUE AQUI para um exemplo|r
     .isQuestComplete 408
 step << Warrior
     #softcore
@@ -6648,32 +6648,32 @@ step << Warrior
 step << Warrior
     .goto Tirisfal Glades,61.26,50.84
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Magistrado Sevren|r
-    .turnin 408 >>Entregue A Cripta da Família
+    .turnin 408 >>Vá para A Cripta da Família
     .target Magistrate Sevren
     .isQuestComplete 408
 step << Warrior
     .goto Tirisfal Glades,61.72,52.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Coleman|r na estalagem
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Coleman|r na estalagem
     .turnin 1821 >>Entregue Agamand Heirlooms
     .target Coleman Farthing
     .isQuestComplete 1821
 step << Warrior
     .goto Tirisfal Glades,61.72,52.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Coleman|r na estalagem
-    .turnin 1822 >>Herança de Arma - Missão
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Coleman|r na estalagem
+    .turnin 1822 >>Herança Arma - Missão
     .target Coleman Farthing
     .isQuestTurnedIn 1821
 step
     #optional
     .goto Tirisfal Glades,61.97,51.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Zelote Escarlate Capturado|r no andar de baixo, nos fundos da estalagem
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Zelote Escarlate Capturado|r no andar de baixo nos fundos da estalagem
     .turnin 407 >>Entregue Campos de mágoa
     .target Captured Scarlet Zealot
     .isQuestTurnedIn 365
 step
     #optional
     .goto Tirisfal Glades,61.94,51.40
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Montanhista Capturado|r no andar de baixo, nos fundos da estalagem
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Montanhista Capturado|r no andar de baixo nos fundos da estalagem
     .turnin 492 >> Entregue Uma nova peste
     .target Captured Mountaineer
     .isOnQuest 492
@@ -6732,7 +6732,7 @@ step << Rogue
 step << Warlock
     .goto Tirisfal Glades,61.59,52.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rupertino Boch|r
-    .train 755,1 >> Treine |T136168:0|t[Funil de Vida]
+    .train 755,1 >> Aprenda |T136168:0|t[Funil de Vida]
     .target Rupert Boch
     .xp <12,1
     .xp >14,1
@@ -6795,7 +6795,7 @@ step << !Undead
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Miguel|r
     .fp Undercity >> Aprenda a rota de voo de Cidade Baixa
-    >>|cRXP_WARN_Pule este passo se você já pegou o voo!|r
+    >>|cRXP_WARN_Pule este passo se você já pegou o caminho do voo!|r
     .target Michael Garrett
 step << Orc Rogue/Troll Rogue
     #ssf
@@ -6887,7 +6887,7 @@ step
     #ah
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Leiloeira Rhyker|r
-    >>|cRXP_BUY_Compre seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_do Auction House|r
+    >>|cRXP_BUY_Compre Seis|r |T134339:0|t[Discolored Worg Corações] |cRXP_BUY_da Casa de Leilões|r
     >>|cRXP_WARN_Pule isto se você quiser, é apenas uma pequena economia de tempo|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target Auctioneer Rhyker
@@ -6976,7 +6976,7 @@ step << Warrior
 step
     #optional
     #xprate >1.49
-    .abandon 830 >> Abandone Ordens do Almirante
+    .abandon 830 >> Abandone As Ordens do Almirante
 step
     #label LeaveUndercity3
     .goto Undercity,47.25,39.12,50,0
@@ -7008,7 +7008,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 1-7 Durotar
 #version 1
-#group RestedXP Horda 1-22
+#group Horda 1-22
 #groupid RXP-SRGCE-H1
 #defaultfor Troll/Orc
 #next 7-13 Durotar
@@ -7024,7 +7024,7 @@ step
     .target Kaltunk
 step
     #season 2
-    .xp 2 >> Abata quatro |cRXP_ENEMY_Mottled Boars|r para chegar ao nível 2
+    .xp 2 >> Abate quatro |cRXP_ENEMY_Javalis Variegados|r para atingir nível 2
     >>Saque-os até ter 15 de cobre em itens de vendedor|cRXP_WARN_ << !Warlock !Priest
     >>Saque-os até ter 30 de cobre em itens de vendedor|cRXP_WARN_ << Warlock/Priest
     .goto Durotar,44.32,71.16
@@ -7032,13 +7032,13 @@ step
 step
     #season 2
     .goto Durotar,42.73,68.02
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Corretor de Runas|r
-    >>|cRXP_WARN_Não venda itens que possam ser equipados|r
-    >>|cRXP_BUY_Comerciante lixo e compre|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Ímpeto da Vitória|r] e |T134419:0|t[|cRXP_FRIENDLY_Runa de Ataque Frenético|r] << Orc Warrior
-    >>|cRXP_BUY_Venda o lixo e compre|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Ímpeto da Vitória|r] << Troll Warrior
-    >>|cRXP_BUY_Venda lixo e compre o|r |T134920:0|t[|cRXP_FRIENDLY_Ícone Jakárico|r] |cRXP_BUY_e|r |T134918:0|t[|cRXP_FRIENDLY_Ícone Diádico|r] << Shaman
-    >>|cRXP_BUY_Venda o lixo e compre todas as runas principais de AdE|r << Mage
-    >>|cRXP_BUY_Venda o lixo e compre todas as runas a seguir:|r << Hunter/Warlock/Rogue/Priest
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Runa Corretor de Runas|r
+    >>|cRXP_WARN_Não venda equipamento que pode ser equipado|r
+    >>|cRXP_BUY_Lixo de Comerciante e compre o|r |T134419:0|t[|cRXP_FRIENDLY_Runa do Ímpeto da Vitória|r] e |T134419:0|t[|cRXP_FRIENDLY_Runa do Ataque Frenético|r] << Orc Warrior
+    >>|cRXP_BUY_Lixo de Comerciante e compre o|r |T134419:0|t[|cRXP_FRIENDLY_Runa do Ímpeto da Vitória|r] << Troll Warrior
+    >>|cRXP_BUY_Lixo de Comerciante e compre o|r |T134920:0|t[|cRXP_FRIENDLY_Ícone Jakárico|r] |cRXP_BUY_e|r |T134918:0|t[|cRXP_FRIENDLY_Ícone Diádico|r] << Shaman
+    >>|cRXP_BUY_Venda o lixo do Comerciante e compre todas as Runas de AdE principais|r << Mage
+    >>|cRXP_BUY_Venda lixo do comerciante e compre todas as seguintes runas:|r << Hunter/Warlock/Rogue/Priest
     .collect 206387,1 << Shaman --Kajaric Icon
     .collect 206381,1 << Shaman --Dyadic Icon
     .collect 204806,1 << Warrior --Rune of Victory Rush
@@ -7070,42 +7070,42 @@ step
     .collect 205951,1 << Priest --Memory of a Troubled Acolyte
     .collect 205932,1 << Priest --Prophecy of a King's Demise
     .collect 205947,1 << Priest --Prophecy of a Desecrated Citadel
-    >> Lança de Gelo é apenas útil para que você possa entregar uma missão mais tarde << Mage
-    >>|cRXP_WARN_Você obterá as outras runas mais tarde|r
+    >> Lança de Gelo é útil apenas para que você possa entregar uma missão depois << Mage
+    >>|cRXP_WARN_Você obterá o resto de suas runas mais tarde|r
     .target Rune Broker
     .skipgossip
 step
     #season 2
-    .train 403470 >> Usar |T134419:0|t[|cRXP_FRIENDLY_Runa de Ímpeto da Vitória|r] para treinar |T132342:0|t[Ímpeto da Vitória]<< Warrior
-    .train 415936 >> Usar o |T134939:0|t[|cRXP_FRIENDLY_Spell Notes: Bomba Viva|r] para treinar |T236220:0|t[Bomba Viva] << Mage
-    .train 401759 >> Usar o |T134939:0|t[|cRXP_FRIENDLY_Spell Notes: Combustão|r] para treinar |T236207:0|t[Combustão] << Mage
-    .train 440858 >> Usar o |T134939:0|t[|cRXP_FRIENDLY_Feitiço Notas: Orbe Congelado|r] para treinar |T135851:0|t[Orbe Congelado] << Mage
-    .train 401760 >> Usar o |T134939:0|t[|cRXP_FRIENDLY_Feitiço Notas: Lança de Gelo|r] para treinar |T135844:0|t[Lança de Gelo] << Mage
-    .train 401768 >> Usar o |T134939:0|t[|cRXP_FRIENDLY_Notas de Feitiço: Chama Viva|r] para treinar |T135820:0|t[Chama Viva]  << Mage
+    .train 403470 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa de Ímpeto da Vitória|r] para treinar |T132342:0|t[Ímpeto da Vitória]<< Warrior
+    .train 415936 >> Usar a |T134939:0|t[|cRXP_FRIENDLY_Spell Notes: Bomba Viva|r] para treinar |T236220:0|t[Bomba Viva] << Mage
+    .train 401759 >> Usar a |T134939:0|t[|cRXP_FRIENDLY_Spell Notes: Combustão|r] para treinar |T236207:0|t[Combustão] << Mage
+    .train 440858 >> Usar a |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiço: Orbe Congelado|r] para treinar |T135851:0|t[Orbe Congelado] << Mage
+    .train 401760 >> Usar a |T134939:0|t[|cRXP_FRIENDLY_Spell Notes: Lança de Gelo|r] para treinar |T135844:0|t[Lança de Gelo] << Mage
+    .train 401768 >> Usar a |T134939:0|t[|cRXP_FRIENDLY_Spell Notes: Chama Viva|r] para treinar |T135820:0|t[Chama Viva]  << Mage
     .train 410121 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Runa da Quimera|r] para treinar |T236176:0|t[Tiro Quimérico] << Hunter
-    .train 410122 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa do Lobo Solitário|r] para treinar |T132266:0|t[Lobo solitário] << Hunter
-    .train 416086 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Rune of Fechar Combate|r] para treinar |T132394:0|t[Especialista em Corpo a Corpo] << Hunter
-    .train 440563 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa de Guerrilla|r] para treinar |T132171:0|t[Bater e Correr] << Hunter
-    .train 415423 >> Usar |T133739:0|t[|cRXP_FRIENDLY_Tratado do Aspecto da Víbora|r] para treinar |T132160:0|t[Aspecto da Víbora]|r] << Hunter
-    .train 416009 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa de Táticas|r] para treinar |T136150:0|t[Táticas Demoníacas] << Warlock
+    .train 410122 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Runa de Lobo Solitário|r] para treinar |T132266:0|t[Lobo Solitário] << Hunter
+    .train 416086 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Runa de Fechar Combate|r] para treinar |T132394:0|t[Especialista em Corpo a Corpo] << Hunter
+    .train 440563 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Runa de Guerrilla|r] para treinar |T132171:0|t[Bater e Correr] << Hunter
+    .train 415423 >> Usar o |T133739:0|t[|cRXP_FRIENDLY_Tratado do Aspecto da Víbora|r] para treinar |T132160:0|t[Aspecto da Víbora]|r] << Hunter
+    .train 416009 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Rune of Tactics|r] para treinar |T136150:0|t[Táticas Demoníacas] << Warlock
     .train 425476 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa do Pacto|r] para treinar |T237562:0|t[Pacto Demoníaco] << Warlock
     .train 416015 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa de Incinerar|r] para treinar |T135789:0|t[Incinerar] << Warlock
     .train 403919 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa da Assombração|r] para treinar |T236298:0|t[Assombrar] << Warlock
-    .train 403619 >> Usar |T133733:0|t[|cRXP_FRIENDLY_Grimório de Armadura Vil|r] para treinar |T136156:0|t[Armadura Vil] |cRXP_WARN_use-o como seu feitiço de armadura principal|r << Warlock
-    .train 402852 >> Usar o |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r] para treinar |T237570:0|t[Homúnculos] << Priest
-    .train 425447 >> Usar |T134419:0|t[|cRXP_FRIENDLY_Runa de Ataque Frenético|r] para treinar |T236317:0|t[Ataque Frenético] << Orc Warrior
+    .train 403619 >> Usar o |T133733:0|t[|cRXP_FRIENDLY_Grimório de Armadura Vil|r] para treinar |T136156:0|t[Armadura Vil] |cRXP_WARN_use-a como seu feitiço de armadura principal|r << Warlock
+    .train 402852 >> Usar a |T135975:0|t[|cRXP_FRIENDLY_Prophecy of a Profanado Cidadela|r] para treinar |T237570:0|t[Homúnculos] << Priest
+    .train 425447 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa de Ataque Frenético|r] para treinar |T236317:0|t[Ataque Frenético] << Orc Warrior
     .train 410111 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Rune of Comando para Matar|r] para treinar |T236174:0|t[Tiro Mortal] << Hunter
     .train 409580 >> Usar o |T133739:0|t[|cRXP_FRIENDLY_Tratado do Coração de Leão|r] para treinar |T132185:0|t[Coração de Leão] << Hunter
-    .train 400101 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Runa de Passo Furtivo|r] para treinar |T132303:0|t[Passo Furtivo] << Rogue
-    .train 432301 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Runa de Jogo Sujo|r] para treinar |T236285:0|t[Vantagem Desleal] << Rogue
-    .train 400105 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Runa de Golpe Sombrio|r] para treinar |T132323:0|t[Golpe Sombrio] << Rogue
-    .train 424984 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Runa de Talho de Sabre|r] para treinar |T132375:0|t[Talho de Sabre] << Rogue
-    .train 415922 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Runa do Espadachim|r] para treinar |T134538:0|t[Bacamarte] << Rogue
+    .train 400101 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa do Passo Furtivo|r] para treinar |T132303:0|t[Passo Furtivo] << Rogue
+    .train 432301 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa do Jogo Sujo|r] para treinar |T236285:0|t[Vantagem Desleal] << Rogue
+    .train 400105 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa de Golpe Sombrio|r] para treinar |T132323:0|t[Golpe Sombrio] << Rogue
+    .train 424984 >> Usar a |T134419:0|t[|cRXP_FRIENDLY_Runa de Talho de Sabre|r] para treinar |T132375:0|t[Talho de Sabre] << Rogue
+    .train 415922 >> Usar o |T134419:0|t[|cRXP_FRIENDLY_Rune of the Espadachim|r] para treinar |T134538:0|t[Bacamarte] << Rogue
     .equip 18 >> Equipe o |T134920:0|t[|cRXP_FRIENDLY_Ícone Jakárico|r], você pode usá-lo após 30 segundos para treinar |T237582:0|t[Estouro de lava] << Shaman
-    .train 431663 >> Usar o |T135791:0|t[|cRXP_FRIENDLY_Psychosophic Epifania|r] para treinar |T136181:0|t[Aparições Corrompidas] << Priest
-    .train 425216 >> Usar o |T136222:0|t[|cRXP_FRIENDLY_Lembrança de um Propósito Sombrio|r] para treinar |T237514:0|t[Peste do Caos] << Priest
-    .train 402862 >> Usar o |T136222:0|t[|cRXP_FRIENDLY_Lembrança de um Acólito Perturbado|r] para treinar |T237545:0|t[Penitência] << Priest
-    .train 402849 >> Usar o |T135975:0|t[|cRXP_FRIENDLY_Profecia da Morte de um Rei|r] para treinar |T136149:0|t[Palavra Sombria: Morte] << Priest
+    .train 431663 >> Usar a |T135791:0|t[|cRXP_FRIENDLY_Epifania Psicosófica|r] para treinar |T136181:0|t[Aparições Corrompidas] << Priest
+    .train 425216 >> Usar a |T136222:0|t[|cRXP_FRIENDLY_Memory of a Escuridão Purpouse|r] para treinar |T237514:0|t[Peste do Caos] << Priest
+    .train 402862 >> Usar a |T136222:0|t[|cRXP_FRIENDLY_Memória de um Acólito Conturbado|r] para treinar |T237545:0|t[Penitência] << Priest
+    .train 402849 >> Usar a |T135975:0|t[|cRXP_FRIENDLY_Prophecy of a King's Óbito|r] para treinar |T136149:0|t[Palavra Sombria: Morte] << Priest
     .use 206387 << Shaman --Kajaric Icon
     .use 205947 << Priest --Prophecy of a Desecrated Citadel
     .use 212552 << Priest --Psychosophic Epiphany
@@ -7141,7 +7141,7 @@ step
 step << Warlock
     #optional
     #sticky
-    .aura 403619 >> Lembre-se de ativar sua |T136156:0|t[Armadura Vil]
+    .aura 403619 >> Lembre-se de ativar seu |T136156:0|t[Armadura Vil]
 step << Warlock
     .goto Durotar,42.59,69.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ruzan|r
@@ -7152,14 +7152,14 @@ step << Shaman
     #optional
     #label LavaBurst
     #sticky
-    .train 410095 >> Usar o |T134920:0|t[|cRXP_FRIENDLY_Ícone Jakárico|r] do painel de personagem para treinar |T237582:0|t[Estouro de lava]
+    .train 410095 >> Usar o |T134920:0|t[|cRXP_FRIENDLY_Kajaric Ícone|r] do painel de personagem para treinar |T237582:0|t[Estouro de Lava - Feitiço - Feitiço]
 step << Shaman
     #season 2
     #optional
     #requires LavaBurst
     #label Overload
     #sticky
-    .equip 18,206381 >> Equipe o |T134918:0|t[|cRXP_FRIENDLY_Ícone Diádico|r]
+    .equip 18,206381 >> Equipe o |T134918:0|t[|cRXP_FRIENDLY_Dyadic Ícone|r]
     .train 410094 >> Usar-o após 30 segundos para treinar |T136050:0|t[Sobrecarga]
     .use 206381
 step
@@ -7173,9 +7173,9 @@ step
 step << Priest
     #season 2
     .goto Durotar,40.61,67.81
-    >>|cRXP_WARN_Corra mais profundo na toca|r
+    >>|cRXP_WARN_Corra mais fundo na toca|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Huklah|r
-    .vendor >>|cRXP_BUY_Comerciante Lixo. Compre a|r |T132513:0|t[Cinto de Tecido Esfarrapado] |cRXP_BUY_dele para gravar uma runa em|r
+    .vendor >>|cRXP_BUY_Lixo de Comerciante. Compre um |r |T132513:0|t[Cinto de Tecido Esfarrapado] |cRXP_BUY_dele para gravar uma runa nele|r
     .collect 3595,1 --Tattered Cloth Belt
     .target Huklah
 step << Priest
@@ -7187,12 +7187,12 @@ step << Priest
     .target Ken'jai
 step << Priest
     #season 2
-    .equip 10,711 >> |cRXP_WARN_Equipe o|r |T132961:0|t[Luvas de Tecido Esfarrapado]
-    .equip 6,3595 >> |cRXP_WARN_Equipe|r |T132513:0|t[Cinto de Tecido Esfarrapado]
+    .equip 10,711 >> |cRXP_WARN_Equipe as|r |T132961:0|t[Luvas de Tecido Esfarrapado]
+    .equip 6,3595 >> |cRXP_WARN_Equipe o|r |T132513:0|t[Cinto de Tecido Esfarrapado]
     .use 711
     .use 3595
-    .engrave 6 >> Grave as |T136181:0|t[Aparições Corrompidas] no seu cinto
-    .engrave 10 >> Grave |T136149:0|t[Palavra Sombria: Morte] nas luvas
+    .engrave 6 >> Grave |T136181:0|t[Aparições Corrompidas] no seu cinto
+    .engrave 10 >> Grave |T136149:0|t[Palavra Sombria: Morte] em suas luvas
     .engrave 7 >> Grave |T237570:0|t[Homúnculos] em suas calças
 step << Mage
     #season 2
@@ -7206,17 +7206,17 @@ step << Mage
 step << Mage
     #season 2
     #optional
-    .equip 10,711 >> |cRXP_WARN_Equipe o|r |T132961:0|t[Luvas de Tecido Esfarrapado]
+    .equip 10,711 >> |cRXP_WARN_Equipe as|r |T132961:0|t[Luvas de Tecido Esfarrapado]
     .use 711
-    .engrave 10 >>|cRXP_WARN_Grave sua|r luvas com|r |T236220:0|t[Bomba Viva]
+    .engrave 10 >>|cRXP_WARN_Grave suas|r luvas com|r |T236220:0|t[Bomba Viva]
     .engrave 7 >>|cRXP_WARN_Grave suas calças com|r |T135820:0|t[Chama Viva]
     .engrave 5 >>|cRXP_WARN_Grave seu peitoral com|r |T236207:0|t[Combustão]
 step << Mage
     #season 2
     #optional
     #sticky
-    .engrave 15 >> Fique atento a quedas de capa. Uma vez que conseguir uma, grave |T135851:0|t[Orbe Congelado] nela
-    >>|cRXP_WARN_Este feitiço é absurdamente poderoso|r
+    .engrave 15 >> Fique atento para quedas de manto. Quando conseguir um, grave |T135851:0|t[Orbe Congelado] nele
+    >>|cRXP_WARN_Este feitiço é extremamente desequilibrado|r
 step << Hunter
     #season 2
     #xprate >1.49
@@ -7225,7 +7225,7 @@ step << Hunter
     .accept 77590 >>Aceite Terreno Acidentado << Troll Hunter
     .accept 77584 >>Aceite Caçada pela Runa << Orc Hunter
     .turnin 77590 >>Entregue Terreno Acidentado << Troll Hunter
-    .turnin 77584 >>Entregue Caçada da Runa << Orc Hunter
+    .turnin 77584 >>Entregue Caçadores da Runa Perdida << Orc Hunter
     .target Jen'shan
 step << Rogue
     #season 2
@@ -7233,8 +7233,8 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rwag|r dentro
     .accept 77592 >>Aceite No Alto dos Penhascos << Troll Rogue
     .accept 77583 >>Aceite No Alto dos Penhascos << Orc Rogue
-    .turnin 77592 >>Entregue No alto dos penhascos << Troll Rogue
-    .turnin 77583 >>Entregue No alto dos penhascos << Orc Rogue
+    .turnin 77592 >>Entregue No Alto dos Penhascos << Troll Rogue
+    .turnin 77583 >>Entregue No Alto dos Penhascos << Orc Rogue
     .train 1784 >>Treine |T132320:0|t [Furtividade]
     .target Rwag
 step << Rogue
@@ -7272,8 +7272,8 @@ step << Warrior/Shaman
 step << Warrior
     #season 2
     .equip 10 >> Equipe as |T132938:0|t[Luvas Encadeadas Manchadas] << Warrior
-    .engrave 10 >> Grave |T132342:0|t[Ímpeto da Vitória] nas luvas << Warrior
-    .engrave 7 >> Grave |T236317:0|t[Ataque Frenético] nas calças << Orc Warrior
+    .engrave 10 >> Grave |T132342:0|t[Ímpeto da Vitória] em suas luvas << Warrior
+    .engrave 7 >> Grave |T236317:0|t[Ataque Frenético] em suas calças << Orc Warrior
     .use 2385 << Warrior -- Tarnished Chain Gloves
 step << Warlock
     #softcore
@@ -7325,13 +7325,13 @@ step << Warlock
     #season 2
     .goto Durotar,40.61,67.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Huklah|r
-    .vendor >>|cRXP_BUY_Comerciante Lixo. Compre um par de|r [Braçadeiras de Tecido Esfarrapado] |cRXP_BUY_dele para gravar uma runa em|r
+    .vendor >>|cRXP_BUY_Comerciante Lixo. Compre um par de |r [Braçadeiras de Tecido Esfarrapado] |cRXP_BUY_dele para gravar uma runa em|r
     .collect 3596,1 --Tattered Cloth Bracers
     .target Huklah
 step << Warlock
     #season 2
-    .equip 10,711 >> |cRXP_WARN_Equipe o|r |T132961:0|t[Luvas de Tecido Esfarrapado]
-    .equip 9,3596 >> |cRXP_ENEMY_Equipe|r |T132606:0|t[Braçadeiras de Tecido Esfarrapado]
+    .equip 10,711 >> |cRXP_WARN_Equipe as|r |T132961:0|t[Luvas de Tecido Esfarrapado]
+    .equip 9,3596 >> |cRXP_ENEMY_Equipe as|r |T132606:0|t[Braçadeiras de Tecido Esfarrapado]
     .use 711
     .use 3596
     .engrave 10 >>|cRXP_WARN_Grave suas|r luvas com|r |T133816:0|t[Assombrar] << Warlock
@@ -7398,26 +7398,26 @@ step << Hunter
     #optional
     #completewith sarkoth
     .equip 10 >> Equipe as |T132952:0|t[Luvas de Couro Rachado]
-    .engrave 7 >> Grave |T236174:0|t[Tiro Mortal] nas calças
-    .engrave 10 >> Grave |T236176:0|t[Tiro Quimérico] nas luvas
-    .aura 409583 >> Lembre de ativar o |T132185:0|t[Coração de Leão]
+    .engrave 7 >> Grave |T236174:0|t[Tiro Mortal] em suas calças
+    .engrave 10 >> Grave |T236176:0|t[Tiro Quimérico] em suas luvas
+    .aura 409583 >> Lembre-se de ativar seu |T132185:0|t[Coração de Leão]
     .use 2125 --Cracked Leather Gloves
 step << Hunter
     #season 2
     #sticky
     #optional
-    >>|cRXP_WARN_Fique atento a quaisquer|r Baú/Belt/Manto |cRXP_WARN_quedas|r|cRXP_WARN_. Equipe-os e grave as runas respectivas|r
-    .engrave 5 >> Grave |T132266:0|t[Lobo solitário] no |T132724:0|t[Baú]
-    .engrave 6 >> Grave |T132394:0|t[Especialista em Corpo a Corpo] no |T132513:0|t[Belt]
-    .engrave 15 >> Grave |T132171:0|t[Bater e Correr] no |T133771:0|t[Manto]
+    >>|cRXP_WARN_Procure por qualquer|r Baú/Cinto/Manto |cRXP_WARN_drops|r|cRXP_WARN_. Equipe-os e grave as runas respectivas|r
+    .engrave 5 >> Grave |T132266:0|t[Lobo Solitário] em seu |T132724:0|t[Baú]
+    .engrave 6 >> Grave |T132394:0|t[Especialista em Corpo a Corpo] no seu |T132513:0|t[Belt]
+    .engrave 15 >> Grave |T132171:0|t[Bater e Correr] em seu |T133771:0|t[Manto]
 step << Rogue
     #season 2
     #sticky
     #optional
-    >>|cRXP_WARN_Procure por qualquer|r Cinto/Manto/Braçadeira |cRXP_WARN_que caiam|r |cRXP_WARN_. Equipe-os e grave as runas respectivas|r
-    .engrave 6 >> Grave |T132303:0|t[Passo Furtivo] no |T132513:0|t[Cinto]
-    .engrave 15 >> Grave |T134538:0|t[Bacamarte] no |T133771:0|t[Manto]
-    .engrave 9 >> Grave |T236285:0|t[Vantagem Desleal] nas |T133830:0|t[Braçadeiras]
+    >>|cRXP_WARN_Fique de olho para qualquer|r Cinturão/Manto/Braçadeira |cRXP_WARN_quedas|r|cRXP_WARN_. Equipe-os e grave as respectivas runas|r
+    .engrave 6 >> Grave |T132303:0|t[Passo Furtivo] no seu |T132513:0|t[Cinturão]
+    .engrave 15 >> Grave |T134538:0|t[Bacamarte] no seu |T133771:0|t[Manto]
+    .engrave 9 >> Grave |T236285:0|t[Vantagem Desleal] nas suas |T133830:0|t[Braçadeiras]
 step
     #completewith Sarkoth
     .goto Durotar,43.57,67.28,35,0 << !Warlock
@@ -7479,9 +7479,9 @@ step << Warlock
 step << Warlock/Warrior/Shaman/Hunter
     #xprate >1.49
     #completewith Ruzan2
-	>>|cRXP_WARN_Triturar os |cRXP_ENEMY_Mottled Boars|r. Saque-os até ter 2 prata em valor de itens de vendedor|r << Warrior
-	>>|cRXP_WARN_Triturar os |cRXP_ENEMY_Mottled Boars|r. Saque-os até ter 1 prata 75 cobre em valor de itens de vendedor|r << Warlock
-	>>|cRXP_WARN_Triturar os |cRXP_ENEMY_Mottled Boars|r. Saque-os até ter 1 prata 10 cobre em valor de itens de vendedor|r << Hunter
+	>>|cRXP_WARN_Farme |cRXP_ENEMY_Mottled Boars|r. Saqueie-os até conseguir itens de vendedor no valor de 2 prata|r << Warrior
+	>>|cRXP_WARN_Farme |cRXP_ENEMY_Mottled Boars|r. Saqueie-os até conseguir itens de vendedor no valor de 1 prata 75 cobre|r << Warlock
+	>>|cRXP_WARN_Farme |cRXP_ENEMY_Mottled Boars|r. Saqueie-os até conseguir itens de vendedor no valor de 1 prata 10 cobre|r << Hunter
 	>>|cRXP_WARN_Mate |cRXP_ENEMY_Mosquetuscos|r. Saqueie-os até ter itens que somem 1 moeda de prata ao vendê-los a um vendedor|r << Shaman
     .mob Mottled Boar
 	.money >0.02 << Warrior
@@ -7615,9 +7615,9 @@ step << !Rogue
     #season 0 << Mage
     .goto Durotar,42.59,67.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cFF00FF25Duokna|r
-    >>|cFF0E8312Compre|r |T132794:0|t[Água Refrescante da Fonte] |cFF0E8312com ela|r << !Rogue !Warrior !Hunter !Shaman
-    >>|cFF0E8312Compre|r |T132382:0|t[Rough Flechas] |cFF0E8312com ela|r << Hunter
-    >>|cRXP_WARN_Guarde 10 de cobre para treinar|r |T135932:0|t[Inteligência Arcana] << Mage
+    >>|cFF0E8312Compre|r |T132794:0|t[Água Refrescante da Fonte] |cFF0E8312dela|r << !Rogue !Warrior !Hunter !Shaman
+    >>|cFF0E8312Compre|r |T132382:0|t[Rough Flechas] |cFF0E8312dela|r << Hunter
+    >>|cRXP_WARN_Economize 10 cobre para treinar|r |T135932:0|t[Inteligência Arcana] << Mage
     .collect 159,15,6394,1 << !Rogue !Warrior !Hunter !Shaman --Refreshing Spring Water (15)
     .collect 2512,1000,6394,1 << Hunter --Rough Arrow (1000)
     .vendor >> Venda os itens de lixo
@@ -8075,7 +8075,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jen'shan|r
     .train 1978 >> Aprenda |T132204:0|t[Picada de Serpente]
     .turnin 77590 >>Entregue Terreno Acidentado << Troll Hunter
-    .turnin 77584 >>Entregue Caçada da Runa << Orc Hunter
+    .turnin 77584 >>Entregue Caçadores da Runa Perdida << Orc Hunter
     .target Jen'shan
     .xp <4,1
 step << Hunter
@@ -8083,7 +8083,7 @@ step << Hunter
     .goto Durotar,42.84,69.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jen'shan|r
     .turnin 77590 >>Entregue Terreno Acidentado << Troll Hunter
-    .turnin 77584 >>Entregue Caçada da Runa << Orc Hunter
+    .turnin 77584 >>Entregue Caçadores da Runa Perdida << Orc Hunter
     .target Jen'shan
 step << Hunter
     #season 0
@@ -8287,9 +8287,9 @@ step
 step
     #season 2
     .goto Durotar,42.74,68.01
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Corretor de Runas|r
-    >>|cRXP_WARN_Não venda itens que possam ser equipados|r
-    .vendor >> |cRXP_BUY_Venda o refugo para ele e compre todas as |T134419:0|t|cRXP_WARN_[Runas]|r que você precisar|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Runa Corretor de Runas|r
+    >>|cRXP_WARN_Não venda equipamento que pode ser equipado|r
+    .vendor >> |cRXP_BUY_Compre lixo do Comerciante e compre todas as |T134419:0|t|cRXP_WARN_[Runas]|r que você precisa dele|r
     .target Rune Broker
     .skipgossip
 step
@@ -8478,7 +8478,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 7-13 Durotar
 #version 1
-#group RestedXP Horda 1-22
+#group Horda 1-22
 #groupid RXP-SRGCE-H1
 #defaultfor Troll/Orc
 #next 13-20 Savanas
@@ -8498,7 +8498,7 @@ step
     .goto Durotar,54.09,76.31,25,0
     .goto Durotar,54.52,74.83,25,0
     .goto Durotar,54.20,73.36,25,0
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lar|r. Ele patrulha um pouco.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lar|r. Ele patrulha um pouco
     .accept 786 >>Aceite Frustrando o ataque dos Kolkar
     .target Lar Prowltusk
 step
@@ -8559,7 +8559,7 @@ step << Shaman
 step << Rogue
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Trayexir
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -8573,7 +8573,7 @@ step << Rogue
 step << Orc Warrior
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Venda seu equipamento. Venda sua arma se der dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se ainda não tiver dinheiro suficiente
     .target Trayexir
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
@@ -8587,7 +8587,7 @@ step << Orc Warrior
 step << Troll Warrior
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para uma |T135421:0|t[Machadinha] (5s 40c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135421:0|t[Machadinha] (5s 40c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Trayexir
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
@@ -8680,14 +8680,14 @@ step << Warrior
     .goto Durotar,50.10,79.24,40,0
     .goto Durotar,47.74,80.35,40,0
     .goto Durotar,46.54,80.12,40,0
-    >>Abate os |cRXP_ENEMY_Kolkar Drudges|r e os |cRXP_ENEMY_Kolkar Outrunners|r. Saqueie-os por um |cRXP_LOOT_Severed Centaur Cabeça|r
+    >>Abate os |cRXP_ENEMY_Kolkar Drudges|r e os |cRXP_ENEMY_Kolkar Outrunners|r. Saque-os para uma |cRXP_LOOT_Severed Centaur Cabeça|r
     .collect 207062,1 --Severed Centaur Head (1)
     .mob Kolkar Drudge
     .mob Kolkar Outrunner
     .train 403475,1
 step
     #completewith MainIsle
-    >>Abate |cRXP_ENEMY_Crawlers|r e |cRXP_ENEMY_Makruras|r. Saque-os para obter |cRXP_LOOT_Mucus|r e |cRXP_LOOT_Olhos|r
+    >>Mate os |cRXP_ENEMY_Rastejadores|r e os |cRXP_ENEMY_Makruras|r. Saque-os pelo |cRXP_LOOT_Muco|r e pelos |cRXP_LOOT_Olhos|r
     .complete 818,2,4 --Crawler Mucus (8)
     .mob +Pygmy Surf Crawler
     .mob +Surf Crawler
@@ -8740,14 +8740,14 @@ step
 step << Mage
     #season 2
     .goto Durotar,67.4,87.8
-    >>Mate |cRXP_ENEMY_Zalazane|r. Saqueie-o para obter o |cRXP_LOOT_|T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: COLESDI DASGAI|r]|r
+    >>Abata |cRXP_ENEMY_Zalazane|r. Saque-o pelo |cRXP_LOOT_|T134939:0|t[|cRXP_FRIENDLY_Feitiço Anotações de Feitiços: COLESDI DASGAI|r]|r
     .collect 203753,1
     .mob Zalazane
     .train 401765,1
 step << Mage
     #season 2
-    .collect 211779,1 >>Você precisa de |T135933:0|t[Compreensão Da Sorte] de um |cRXP_FRIENDLY_Reagent Comerciante|r para usar o item
-    .train 401765 >>|cRXP_WARN_Use the|r |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: COLESDI DASGAI|r] |cRXP_WARN_para aprender|r |T236227:0|t[Dedos Glaciais]
+    .collect 211779,1 >>Você precisa de uma |T135933:0|t[Compreensão Da Sorte] de um |cRXP_FRIENDLY_Reagent Comerciante|r para usar o item
+    .train 401765 >>|cRXP_WARN_Use as|r |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: COLESDI DASGAI|r] |cRXP_WARN_para aprender|r |T236227:0|t[Dedos Glaciais]
     .use 203753
 step
     #completewith TrollsDone
@@ -8804,7 +8804,7 @@ step << Priest
     .goto Durotar,68.50,84.32,40,0
     .goto Durotar,68.47,86.77,40,0
     .goto Durotar,67.23,88.00,40,0
-    >>Mate os |cRXP_ENEMY_Voodoo Trolls|r. Saqueie-os para obter |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r]
+    >>Mate os |cRXP_ENEMY_Voodoo Trolls|r. Saqueie-os pela |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r]
     .collect 205947,1 --Prophecy of a Desecrated Citadel (1)
     .mob Voodoo Troll
     .train 402852,1
@@ -8916,14 +8916,14 @@ step << Priest
     .emote KNEEL,208309
     .goto Durotar,55.32,72.66
     .skipgossip 208307,1
-    .aura 417316 >>Ajoelhe-se antes do |cRXP_PICK_Altar dos Loas|r e fale com |cRXP_FRIENDLY_Loa Serpente|r para obter a |T136077:0|t[Meditação dos Loas]
+    .aura 417316 >>Ajoelhe-se diante do |cRXP_PICK_Altar dos Loas|r e fale com a |cRXP_FRIENDLY_Loa Serpente|r para obter o |T136077:0|t[Meditação dos Loas] buff
     .train 402852,1
 step << Priest
     #season 2
     #completewith TravelToTiragarde
-    .aura 418459 >>|cRXP_WARN_Agora você tem que encontrar um Sacerdote Morto-vivo com um aprimoramento Loa. Você tem que se ajoelhar antes dele e ele tem que /pray para você.|r
+    .aura 418459 >>|cRXP_WARN_Agora você tem que encontrar um Sacerdote Morto-vivo com um buff de Loa. Você tem que se ajoelhar diante dele e ele tem que /rezar por você.|r
     .use 205947
-    .train 402852 >>|cRXP_WARN_Use the|r |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r] |cRXP_WARN_to train|r |T237570:0|t[Homúnculos]
+    .train 402852 >>|cRXP_WARN_Use o|r |T135975:0|t[|cRXP_FRIENDLY_Profecia de uma Cidadela Profanada|r] |cRXP_WARN_para treinar|r |T237570:0|t[Homúnculos]
     .itemcount 205947,1
 step
     #completewith TravelToTiragarde
@@ -8932,7 +8932,7 @@ step << Rogue
     #season 2
     .goto Durotar,51.82,58.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Ba'so|r para receber |T134419:0|t[|cRXP_FRIENDLY_Runa de Mutilação|r]
-    >>|cRXP_WARN_Ele está oculto!|r
+    >>|cRXP_WARN_Ele está invisibilizado!|r
     .collect 203990,1 --Rune of Mutilation (1)
     .target Ba'so
     .skipgossip
@@ -8940,7 +8940,7 @@ step << Rogue
     .train 400094,1
 step << Rogue
     #season 2
-    .train 400094 >>|cRXP_WARN_Use the|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Mutilação|r] |cRXP_WARN_to train|r |T132304:0|t[Mutilar]
+    .train 400094 >>|cRXP_WARN_Use o|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Mutilação|r] |cRXP_WARN_para treinar|r |T132304:0|t[Mutilar]
     .use 203990
     .itemcount 203990,1
 step
@@ -9031,7 +9031,7 @@ step
 step << Priest
     #season 2
     #completewith ScrapsFinished
-    >>Mate os |cRXP_ENEMY_Sailors|r e os |cRXP_ENEMY_Marines|r. Saqueie-os para obter |T136222:0|t[|cRXP_FRIENDLY_Memória de um Propósito Sombrio|r]
+    >>Abate os |cRXP_ENEMY_Sailors|r e os |cRXP_ENEMY_Marines|r. Saque-os para a |T136222:0|t[|cRXP_FRIENDLY_Memória de um Propósito Sombrio|r]
     .collect 205940,1 --Memory of a Dark Purpose (1)
     .train 425216,1
 step
@@ -9129,7 +9129,7 @@ step << Priest
     .goto Durotar,56.54,54.52,30,0
     .goto Durotar,56.37,58.35,30,0
     .goto Durotar,58.99,58.30,30,0
-    >>Mate os |cRXP_ENEMY_Sailors|r e os |cRXP_ENEMY_Marines|r. Saqueie-os para obter |T136222:0|t[|cRXP_FRIENDLY_Memória de um Propósito Sombrio|r]
+    >>Abate os |cRXP_ENEMY_Sailors|r e os |cRXP_ENEMY_Marines|r. Saque-os para a |T136222:0|t[|cRXP_FRIENDLY_Memória de um Propósito Sombrio|r]
     .collect 205940,1 --Memory of a Dark Purpose (1)
     .train 425216,1
     .mob Kul Tiras Sailor
@@ -9140,7 +9140,7 @@ step << Priest
     #completewith next
     .goto Durotar,55.32,72.66
     .emote KNEEL,208309
-    .aura 417316 >>Ajoelhe-se antes do |cRXP_PICK_Altar dos Loas|r e fale com |cRXP_FRIENDLY_Loa Serpente|r para obter a |T136077:0|t[Meditação dos Loas]
+    .aura 417316 >>Ajoelhe-se diante do |cRXP_PICK_Altar dos Loas|r e fale com a |cRXP_FRIENDLY_Loa Serpente|r para obter o |T136077:0|t[Meditação dos Loas] buff
     .skipgossip 208307,1
     .target Serpent Loa
     .train 425216,1
@@ -9148,7 +9148,7 @@ step << Priest
     #season 2
     .use 205940
     .itemcount 205940,1
-    .train 425216 >>|cRXP_WARN_Use|r |T136222:0|t[|cRXP_FRIENDLY_Lembrança de Propósito Sombrio|r] |cRXP_WARN_para treinar|r |T237514:0|t[Peste do Caos]
+    .train 425216 >>|cRXP_WARN_Use o|r |T136222:0|t[|cRXP_FRIENDLY_Lembrança de Propósito Sombrio|r] |cRXP_WARN_para treinar|r |T237514:0|t[Peste do Caos]
 step
     #softcore
     #completewith RazorTurnins1
@@ -9174,7 +9174,7 @@ step
 step
     #xprate <2.1
     .goto Durotar,51.95,43.50
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r
     .turnin 784 >>Entregue Aniquile os invasores
     .turnin 830 >>Entregue As ordens do almirante
     .accept 831 >>Aceite As ordens do almirante << !Mage !Shaman
@@ -9185,7 +9185,7 @@ step
 step
     #xprate <2.1
     .goto Durotar,51.95,43.50
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r
     .accept 831 >>Aceite As ordens do almirante << !Mage !Shaman
     .accept 837 >>Aceite Invasão
     .target Gar'Thok
@@ -9193,7 +9193,7 @@ step
 step
     #xprate >2.09
     .goto Durotar,51.95,43.50
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r
     .turnin 784 >>Entregue Aniquile os invasores
     .turnin 830 >>Entregue As ordens do almirante
     .accept 831 >>Aceite As ordens do almirante
@@ -9203,7 +9203,7 @@ step
 step
     #xprate >2.09
     .goto Durotar,51.95,43.50
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r
     .accept 831 >>Aceite As ordens do almirante
     .target Gar'Thok
     .isQuestTurnedIn 830
@@ -9269,7 +9269,7 @@ step << Shaman
 step << Rogue
     .goto Durotar,52.02,40.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uhgar|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135641:0|t[Estilete] (4s 01c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Uhgar
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
@@ -9283,7 +9283,7 @@ step << Rogue
 step << Orc Warrior
     .goto Durotar,52.02,40.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uhgar|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Venda seu equipamento. Venda sua arma se der dinheiro suficiente para um |T132401:0|t[Machado Largo] (4s 84c). Você voltará depois se ainda não tiver dinheiro suficiente
     .target Uhgar
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.2
@@ -9297,7 +9297,7 @@ step << Orc Warrior
 step << Troll Warrior
     .goto Durotar,52.02,40.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uhgar|r
-    .vendor >> Comerciante. Venda sua arma se você receber dinheiro suficiente para uma |T135421:0|t[Machadinha] (5s 40c). Você voltará depois se não tiver o suficiente ainda.
+    .vendor >> Itens para venda. Venda sua arma se der dinheiro suficiente para um |T135421:0|t[Machadinha] (5s 40c). Você voltará mais tarde se não tiver o suficiente ainda.
     .target Uhgar
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
@@ -9443,7 +9443,7 @@ step << Warlock
     #xprate >1.49
     .goto Durotar,54.37,41.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dhugru Gostassangue|r
-    .accept 1506 >>Aceite Gan'rul's Summons - Missão
+    .accept 1506 >>Aceite Convocação de Gan'rul
     .trainer >> Treine suas magias de classe
     .target Dhugru Gorelust
 step << Warlock
@@ -9596,7 +9596,7 @@ step << Warrior
     .goto Durotar,47.06,49.53,30,0
     .goto Durotar,46.90,48.11,30,0
     .goto Durotar,49.22,48.96,30,0
-    >>Abate os |cRXP_ENEMY_Razormane Quilboars|r e os |cRXP_ENEMY_Razormane Batedores|r. Saqueie-os para obter uma |cRXP_LOOT_Severed Quilboar Cabeça|r
+    >>Abate |cRXP_ENEMY_Razormane Quilboars|r e |cRXP_ENEMY_Razormane Batedores|r. Saque-os para obter |cRXP_LOOT_Severed Quilboar Cabeça|r
     .collect 206994,1 ---Severed Quilboar Head (1)
     .complete 837,1 --Razormane Quilboar (4)
     .mob +Razormane Quilboar
@@ -9673,7 +9673,7 @@ step << Warrior
     .goto Durotar,39.43,24.94,40,0
     .goto Durotar,41.39,24.28,40,0
     .goto Durotar,43.19,24.34,40,0
-    >>Entre na Crista do Trovão e mate os |cRXP_ENEMY_Lightning Hides|r. Saqueie-os para obter suas |cRXP_ENEMY_Escamas|r
+    >>Entre em Trovão Serra e mate |cRXP_ENEMY_Lightning Hides|r. Saque-os para obter seus |cRXP_ENEMY_Escamoso|r
     .complete 1498,1 --Singed Scale (5)
     .mob Lightning Hide
 step << !Warrior
@@ -9744,7 +9744,7 @@ step << Warrior
     #xprate <2.1
     #season 2
     #completewith next
-    >>Abate os |cRXP_ENEMY_Dustwind Harpies|r. Saqueie-os por uma |cRXP_LOOT_Severed Harpia Cabeça|r
+    >>Abate |cRXP_ENEMY_Dustwind Harpies|r. Saque-os para obter uma |cRXP_LOOT_Severed Harpia Cabeça|r
     .collect 206995,1 ---Severed Harpy Head (1)
     .mob Dustwind Savage
     .mob Dustwind Storm Witch
@@ -9766,7 +9766,7 @@ step
     .goto Durotar,47.35,33.40,40,0
     .goto Durotar,48.49,32.01,40,0
     .goto Durotar,47.19,30.87,40,0
-    >>Saqueie os |cRXP_PICK_Sacos de Suprimentos Roubados|r do chão
+    >>Saque os |cRXP_PICK_Stolen Supply Sacks|r do chão
     .complete 834,1 --Sack of Supplies (5)
 step << Warrior
     #xprate <2.1
@@ -9780,7 +9780,7 @@ step << Warrior
     .goto Durotar,52.13,20.77,40,0
     .goto Durotar,51.26,19.19,40,0
     .goto Durotar,53.98,23.70,40,0
-    >>Abate os |cRXP_ENEMY_Dustwind Harpies|r. Saqueie-os por uma |cRXP_LOOT_Severed Harpia Cabeça|r
+    >>Abate |cRXP_ENEMY_Dustwind Harpies|r. Saque-os para obter uma |cRXP_LOOT_Severed Harpia Cabeça|r
     .collect 206995,1 ---Severed Harpy Head (1)
     .mob Dustwind Savage
     .mob Dustwind Storm Witch
@@ -9801,7 +9801,7 @@ step << Shaman
     .goto Durotar,54.65,19.02,40,0
     .goto Durotar,55.86,28.31,40,0
     .subzone 371 >>Vá para a Caverna Sopravento
-    >>|cRXP_WARN_Viaje para leste ao redor das colinas para alcançar a caverna. Siga a seta de marcação|r
+    >>|cRXP_WARN_Viaje para o leste ao redor das colinas para chegar à caverna. Siga a seta do caminho|r
 step << Shaman
     #xprate <2.1
     #loop
@@ -9825,7 +9825,7 @@ step << Mage
     .goto Durotar,54.69,8.73,30,0
     .goto Durotar,53.78,9.14,30,0
     .goto Durotar,52.93,9.01,30,0
-    >>Abate |cRXP_ENEMY_Burning Blade Orcs|r dentro da Caverna Crânio Pedra. Saqueie-os pelo |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
+    >>Abate |cRXP_ENEMY_Burning Blade Orcs|r dentro da Caverna de Crânio Pedra. Saque-os para obter o |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
     .collect 203752,1 --Spell Notes: MILEGIN VALF (1)
     .mob Burning Blade Thug
     .mob Burning Blade Neophyte
@@ -9958,7 +9958,7 @@ step << Rogue
     .target Therzok
 step << Rogue
     .goto Orgrimmar,45.64,55.95
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Kareth|r|cRXP_BUY_. Compre um ou dois|r |T135640:0|t[Jambiya] |cRXP_BUY_dele|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Kareth|r|cRXP_BUY_. Compre um ou dois|r |T135640:0|t[Jambiya] |cRXP_BUY_com ele|r
     .collect 2207,1 --Collect Jambiya (1)
     .money <0.2390
     .itemStat 16,QUALITY,<7
@@ -9975,13 +9975,13 @@ step << Rogue
 step << Rogue
     #season 2
     .goto Orgrimmar,55.87,44.89
-    >>Pegue o |cRXP_PICK_Dusty Baú|r por |T134419:0|t[|cRXP_FRIENDLY_Rune of Precisão|r]
+    >>Pegue o |cRXP_PICK_Dusty Baú|r para |T134419:0|t[|cRXP_FRIENDLY_Rune of Precisão|r]
     >>|cRXP_WARN_Está localizado em The Arrastar no andar superior|r
     .collect 204174,1 --Rune of Precision (1)
     .train 400081,1
 step << Rogue
     #season 2
-    .train 400081 >>|cRXP_WARN_Use|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Precisão|r] |cRXP_WARN_para treinar|r |T135610:0|t[No Meio da Testa]
+    .train 400081 >>|cRXP_WARN_Use a|r |T134419:0|t[|cRXP_FRIENDLY_Runa de Precisão|r] |cRXP_WARN_para treinar|r |T135610:0|t[No Meio da Testa]
     .use 204174
     .itemcount 204174,1
 step << Warlock/Hunter/Rogue/Priest/Warrior
@@ -10007,7 +10007,7 @@ step << Warlock
 step << Shaman/Hunter
     #season 2
     .goto Orgrimmar,38.923,38.398
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zor Solárbol|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Zor Solárbol|r
     .train 409580 >>|cRXP_WARN_Compre e use o|r |T133739:0|t|cRXP_LOOT_[Tratado do Coração de Leão]|r |cRXP_WARN_para aprender|r |T132185:0|t[Coração de Leão] << Hunter
     .train 425336 >>|cRXP_WARN_Compre e use o|r |T133747:0|t|cRXP_LOOT_[Revelação da Fúria Xamanística]|r |cRXP_WARN_para aprender|r |T136088:0|t[Fúria Xamanística] << Shaman
     .use 226401 << Hunter -- Treatise on the Heart of the Lion
@@ -10030,14 +10030,14 @@ step << Warrior
     #season 2
     .goto Orgrimmar,58.52,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zamja|r
-    >>Obtenha |T134419:0|t[|cRXP_FRIENDLY_Rune of Ataque Frenético|r] dela
+    >>Obtenha |T134419:0|t[|cRXP_FRIENDLY_Runa de Ataque Frenético|r] dela
     .collect 204716,1 --Rune of Frenzied Assault (1)
     .target Zamja
     .train 425447,1
     .skipgossip
 step << Warrior
     #season 2
-    .train 425447 >>Usar |T134419:0|t[|cRXP_FRIENDLY_Rune of Ataque Frenético|r]
+    .train 425447 >>Usar |T134419:0|t[|cRXP_FRIENDLY_Runa de Ataque Frenético|r]
     .use 204716
     .itemcount 204716,1
 step << Troll Warrior
@@ -10048,7 +10048,7 @@ step << Troll Warrior
     .money <0.100
 step << Troll Warrior
     .goto Orgrimmar,81.17,18.69
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Converse com|r |cRXP_FRIENDLY_Zendo'jian|r|cRXP_BUY_. Compre um|r |T135154:0|t[Cajado de Combate] |cRXP_BUY_dele|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Zendo'jian|r|cRXP_BUY_. Compre um|r |T135154:0|t[Cajado de Combate] |cRXP_BUY_dele|r
     .collect 854,1,1502,1 --Collect Quarter Staff (1)
     .money <0.3022
     .itemStat 16,QUALITY,<7
@@ -10116,7 +10116,7 @@ step << Hunter
 step << Warlock
     .goto Orgrimmar,48.246,45.281
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Gan'rul Olho de Sangue|r
-    .turnin 1506 >>Entregue Gan'rul's Summons - Missão - Missão
+    .turnin 1506 >>Entregue O Chamado de Gan'rul - Missão
     .accept 1501 >>Aceite Criatura do caos
     .target Gan'rul Bloodeye
 step << Warlock
@@ -10137,18 +10137,18 @@ step << Warlock
 step << Warlock
     #label SkullRockWarlock
     .goto Durotar,54.95,9.61
-    .subzone 817 >>Vá para Crânio Pedra
+    .subzone 817 >>Vá para a Rocha da Caveira
     .isOnQuest 1501
 step << Warlock
     #completewith VergaTablet
-    >>Abata |cRXP_ENEMY_Gazz'uz|r se ele estiver ativo. Saqueie o |T134085:0|t[|cRXP_LOOT_Eye of Em chamas Sombra|r] dele. Usar-o para iniciar a missão
+    >>Mate |cRXP_ENEMY_Gazz'uz|r se ele estiver ativo. Saqueie-o por |T134085:0|t[|cRXP_LOOT_Eye of Em chamas Sombra|r]. Usar-o para iniciar a missão
     .collect 4903,1,832 --Collect Eye of Burning Shadow
     .accept 832 >>Aceite Sombras incandescentes
     .unitscan Gazz'uz
 step << Warlock
     #completewith next
     >>Mate |cRXP_ENEMY_Orcs da Lâmina Ardente|r. Pegue uma |cRXP_LOOT_Insígnia do Tenente|r deles
-    >>|cRXP_WARN_Pular isto se você tiver azar com o drop|r
+    >>|cRXP_WARN_Pule isto se tiver azar com a queda|r
     .complete 5726,1 --Lieutenant's Insignia (1)
     .mob Burning Blade Fanatic
     .mob Burning Blade Apprentice
@@ -10156,7 +10156,7 @@ step << Warlock
     #label VergaTablet
     .goto Durotar,54.16,8.95,15,0
     .goto Durotar,51.62,9.76
-    >>Pegue o |cRXP_PICK_Burning Blade Stash|r no fundo da caverna para o |cRXP_LOOT_Tablet of Verga|r
+    >>Saqueie o |cRXP_PICK_Burning Blade Stash|r no fundo da caverna para obter o |cRXP_LOOT_Tablet of Verga|r
     .complete 1501,1 --Tablet of Verga (1)
 step << Warlock
     #softcore
@@ -10205,7 +10205,7 @@ step << Warlock
     .isQuestTurnedIn 5726
 step << Warlock
     #completewith next
-    .cast 9221 >>|cRXP_WARN_Use os|r |T134416:0|t[Glifos de Evocação] |cRXP_WARN_no Círculo de Evocação|r
+    .cast 9221 >>|cRXP_WARN_use o|r |T134416:0|t[Glifos de Evocação] |cRXP_WARN_no Círculo de Evocação|r
     .use 6284
 step << Warlock
     .goto Orgrimmar,49.45,50.02
@@ -10215,7 +10215,7 @@ step << Warlock
     .use 6284
 step << Warlock
     .goto Orgrimmar,48.246,45.281
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gan'rul Olho de Sangue|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Gan'rul Olho de Sangue|r
     .turnin 1504 >>Entregue A Vinculação
     .target Gan'rul Bloodeye
 step << Warlock
@@ -10240,7 +10240,7 @@ step << Hunter
     .goto Durotar,41.52,20.06,50,0
     .goto Durotar,38.43,17.65,50,0
     .cast 1515 >>Dome um |cRXP_ENEMY_Escorpídeo Caudaçonha|r
-    >>|cRXP_WARN_Isto permitirá que você treine|r |T132140:0|t[Garra Rank 2]
+    >>|cRXP_WARN_Isso permitirá que você treine|r |T132140:0|t[Garra Rank 2]
     .mob Venomtail Scorpid
     .train 16828,1 --Claw rank 2
 step << Shaman
@@ -10250,7 +10250,7 @@ step << Shaman
     .goto Durotar,54.65,19.02,40,0
     .goto Durotar,55.86,28.31,40,0
     .subzone 371 >>Vá para a Caverna Sopravento
-    >>|cRXP_WARN_Viaje para o leste ao redor das colinas para alcançar a caverna. Siga a seta|r
+    >>|cRXP_WARN_Viagem a leste ao redor das colinas para alcançar a caverna. Siga a seta do waypoint|r
 step << Shaman
     #xprate >2.09
     #loop
@@ -10273,7 +10273,7 @@ step << Mage
     .goto Durotar,54.69,8.73,30,0
     .goto Durotar,53.78,9.14,30,0
     .goto Durotar,52.93,9.01,30,0
-    >>Abate |cRXP_ENEMY_Burning Blade Orcs|r dentro da Caverna Crânio Pedra. Saqueie-os pelo |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
+    >>Mate os |cRXP_ENEMY_Burning Blade Orcs|r na Caverna de Crânio Pedra. Saqueie-os para obter as |T134939:0|t[|cRXP_FRIENDLY_Anotações de Feitiços: VACMA IHAV|r]
     .collect 203752,1 --Spell Notes: MILEGIN VALF (1)
     .mob Burning Blade Thug
     .mob Burning Blade Neophyte
@@ -10318,7 +10318,7 @@ step << Warrior
     #season 2
     .goto Durotar,53.14,43.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vahi|r
-    >>Entregue as |cRXP_LOOT_Cabeças|r que coletou em troca de |T134455:0|t[Runa Fragmentos]
+    >>Entregue as |cRXP_LOOT_Cabeças|r que você coletou em troca de |T134455:0|t[Runa Fragmentos]
     .collect 204688,1 --Monster Hunter's First Rune Fragment (1)
     .collect 204689,1 --Monster Hunter's Second Rune Fragment (1)
     .collect 204690,1 --Monster Hunter's Third Rune Fragment (1)
@@ -10327,13 +10327,13 @@ step << Warrior
 step << Warrior
     #xprate <2.1
     #season 2
-    .use 204688 >>Usar |T134455:0|t[Runa Fragmentos] para criar |T134419:0|t[|cRXP_FRIENDLY_Rune of Devastar|r]
+    .use 204688 >>Usar os |T134455:0|t[Runa Fragmentos] para criar |T134419:0|t[|cRXP_FRIENDLY_Runa de Devastar|r]
     .collect 204703,1 --Rune of Devastate (1)
     .train 403475,1
 step << Warrior
     #xprate <2.1
     #season 2
-    .train 403475 >>Usar |T134419:0|t[|cRXP_FRIENDLY_Rune of Devastar|r]
+    .train 403475 >>Usar |T134419:0|t[|cRXP_FRIENDLY_Runa de Devastar|r]
     .use 204703
     .itemcount 204703,1
 step
@@ -10367,7 +10367,7 @@ step << Hunter
     .goto Durotar,36.29,52.09,0
     .goto Durotar,36.29,47.38,40,0
     +Dome um |cRXP_ENEMY_Escorpídeo Caudaçonha|r
-    >>|cRXP_WARN_Isto permitirá que você treine|r |T132140:0|t[Garra Rank 2]
+    >>|cRXP_WARN_Isso permitirá que você treine|r |T132140:0|t[Garra Rank 2]
     .mob Venomtail Scorpid
     .train 16828,1 --Claw rank 2
 step

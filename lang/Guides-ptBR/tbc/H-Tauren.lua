@@ -40,7 +40,7 @@ step << Warrior/Shaman
 step << Warrior
     .goto Mulgore,44.02,76.14
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Harutt|r
-    .train 6673 >>Treine |T132333:0|t[Brado de Batalha]
+    .train 6673 >>Aprenda |T132333:0|t[Brado de Batalha]
     .target Harutt Thunderhorn
 step << Shaman
     .goto Mulgore,45.01,75.95
@@ -247,7 +247,7 @@ step << Druid
     .goto Mulgore,45.09,75.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gart|r
     .turnin 3094 >>Entregue Bilhete verdejante
-    .train 8921 >> Treine |T136096:0|t[Fogo Lunar]
+    .train 8921 >> Aprenda |T136096:0|t[Fogo Lunar]
     .target Gart Mistrunner
 step << Shaman
     .goto Mulgore,44.73,76.18
@@ -257,7 +257,7 @@ step << Shaman
 step << Shaman
     .goto Mulgore,45.01,75.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Meela|r
-    .turnin 3093 >>Entregue Bilhete Inscrito em Runas
+    .turnin 3093 >>Entregue Bilhete inscrito em runas
     .train 8042 >>Aprenda |T136026:0|t[Choque Terreno]
     .target Meela Dawnstrider
 step
@@ -460,7 +460,7 @@ step << Warrior
 step
     .goto Mulgore,38.51,81.54
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Antur|r
-    .accept 1656 >>Aceite A Tarefa Inacabada
+    .accept 1656 >>Aceite Serviço pela metade
     .target Antur Fallow
 
     ]])
@@ -489,7 +489,7 @@ step
     #softcore
     .goto Mulgore,48.2,53.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ahab|r
-    .accept 11129 >>Aceite Quico Sumiu!
+    .accept 11129 >>Aceite Kyle Sumiu!
     .target Ahab Wheathoof
 step
     #softcore
@@ -548,7 +548,7 @@ step << Shaman/Druid
 step << Warrior
     .goto Mulgore,45.66,58.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mahnott Ferida Aberta|r
-    .vendor >> Lixo. Venda sua arma se der a você dinheiro suficiente para uma |T133053:0|t[Marreta de Madeira] (7s 1c). Você voltará mais tarde se ainda não tiver o suficiente
+    .vendor >> Venda os lixos. Venda sua arma se ela lhe der dinheiro suficiente para uma |T133053:0|t[Marreta de Madeira] (7p 1c). Você voltará depois se ainda não tiver o suficiente
     .target Mahnott Roughwound
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.9
@@ -569,7 +569,7 @@ step << Hunter
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.0
 step << Hunter
     .goto Mulgore,45.50,58.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Kennah|r|cRXP_BUY_. Compre um|r |T135611:0|t[Bacamarte Ornado] |cRXP_BUY_dele|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Kennah|r|cRXP_BUY_. Compre um|r |T135611:0|t[Bacamarte Ornado] |cRXP_BUY_dele|r
     .collect 2509,1,761,1 --Collect Ornate Blunderbuss (1)
     .target Kennah Hawkseye
     .money <0.0414
@@ -621,7 +621,7 @@ step
     #hardcore
     .goto Mulgore,48.2,53.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ahab|r
-    .accept 11129 >>Aceite Quico Sumiu!
+    .accept 11129 >>Aceite Kyle Sumiu!
     .target Ahab Wheathoof
 step
     .goto Mulgore,48.71,59.32
@@ -650,8 +650,8 @@ step
     .complete 766,4 --Swoop Gizzard (1)
 step << Tauren
     #completewith Ambercorns
-    >>Mate os |cRXP_ENEMY_Prairie Wolves|r. Saque-os para obter |cRXP_LOOT_Paws|r
-    >>Mate os |cRXP_ENEMY_Adult Plainstriders|r. Saque-os para obter |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] e |cRXP_LOOT_Garras|r
+    >>Mate |cRXP_ENEMY_Lobos-da-pradaria|r. Pegue as |cRXP_LOOT_Patas|r deles
+    >>Mate |cRXP_ENEMY_Pinotes Adultos|r. Pegue |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] e |cRXP_LOOT_Garras de Pinote|r deles
     .complete 748,1 --Prairie Wolf Paw (6)
     .mob +Prairie Wolf
     .collect 33009,1,11129,1 --Collect Tender Strider Meat (1)
@@ -659,7 +659,7 @@ step << Tauren
     .mob +Adult Plainstrider
 step << !Tauren
     #completewith Ambercorns
-    >>Mate for their |T134028:0|t[|cRXP_LOOT_Tender Strider Meat|r]
+    >>Mate |cRXP_ENEMY_Pinotes Adultos|r. Pegue a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] deles
     .collect 33009,1,11129,1 --Collect Tender Strider Meat (1)
     .mob Adult Plainstrider
 step
@@ -695,7 +695,7 @@ step << Tauren
 	.goto Mulgore,48.60,69.43,60,0
 	.goto Mulgore,45.98,69.70,60,0
 	.goto Mulgore,48.58,67.37,60,0
-    >>Mate os |cRXP_ENEMY_Prairie Wolves|r. Saque-os para obter |cRXP_LOOT_Paws|r
+    >>Mate |cRXP_ENEMY_Lobos-da-pradaria|r. Pegue as |cRXP_LOOT_Patas|r deles
     >>Saque os |cRXP_ENEMY_Adult Plainstriders|r. Saque-os para obter |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] e |cRXP_LOOT_Garras|r
     .complete 748,1 --Prairie Wolf Paw (6)
     .mob +Prairie Wolf
@@ -718,13 +718,13 @@ step << !Tauren
 	.goto Mulgore,48.60,69.43,60,0
 	.goto Mulgore,45.98,69.70,60,0
 	.goto Mulgore,48.58,67.37,60,0
-    >>Mate for their |T134028:0|t[|cRXP_LOOT_Tender Strider Meat|r]
+    >>Mate |cRXP_ENEMY_Pinotes Adultos|r. Pegue a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] deles
     .collect 33009,1,11129,1 --Collect Tender Strider Meat (1)
     .mob Adult Plainstrider
 step << Tauren
     #completewith next
-    .use 33009>> Encontre |cRXP_FRIENDLY_Quico|r. Usar a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] para alimentá-lo
-    >>|cRXP_WARN_Ele corre no sentido horário em círculos ao redor de Bloodhoof Village|r
+    .use 33009>> Encontre |cRXP_FRIENDLY_Kyle|r. Use a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] para alimentá-lo
+    >>|cRXP_WARN_Ele corre em círculos no sentido horário ao redor da Aldeia Casco Sangrento|r
     .complete 11129,1 --1/1 Kyle fed
     .unitscan Kyle the Frenzied
 step << Tauren
@@ -779,8 +779,8 @@ step
     .mob +Palemane Poacher
 step
     #completewith KyleFed
-    .use 33009>> Encontre |cRXP_FRIENDLY_Quico|r. Usar a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] para alimentá-lo
-    >>|cRXP_WARN_Ele corre no sentido horário em círculos ao redor de Bloodhoof Village|r
+    .use 33009>> Encontre |cRXP_FRIENDLY_Kyle|r. Use a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] para alimentá-lo
+    >>|cRXP_WARN_Ele corre em círculos no sentido horário ao redor da Aldeia Casco Sangrento|r
     .complete 11129,1 --1/1 Kyle fed
     .unitscan Kyle the Frenzied
 step
@@ -841,7 +841,7 @@ step << Shaman/Druid
 step << Warrior
     .goto Mulgore,45.66,58.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mahnott Ferida Aberta|r
-    .vendor >> Lixo. Venda sua arma se der a você dinheiro suficiente para uma |T133053:0|t[Marreta de Madeira] (7s 1c). Você voltará mais tarde se ainda não tiver o suficiente
+    .vendor >> Venda os lixos. Venda sua arma se ela lhe der dinheiro suficiente para uma |T133053:0|t[Marreta de Madeira] (7p 1c). Você voltará depois se ainda não tiver o suficiente
     .target Mahnott Roughwound
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.9
@@ -862,7 +862,7 @@ step << Hunter
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.0
 step << Hunter
     .goto Mulgore,45.50,58.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Kennah|r|cRXP_BUY_. Compre um|r |T135611:0|t[Bacamarte Ornado] |cRXP_BUY_dele|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Kennah|r|cRXP_BUY_. Compre um|r |T135611:0|t[Bacamarte Ornado] |cRXP_BUY_dele|r
     .collect 2509,1,749,1 --Collect Ornate Blunderbuss (1)
     .money <0.0414
     .target Kennah Hawkseye
@@ -943,14 +943,14 @@ step
     .goto Mulgore,49.4,63.9,30,0
     .goto Mulgore,50.2,60.2,30,0
     .goto Mulgore,46.8,59.6,30,0
-    .use 33009>> Encontre |cRXP_FRIENDLY_Quico|r. Usar a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] para alimentá-lo
-    >>|cRXP_WARN_Ele corre no sentido horário em círculos ao redor de Bloodhoof Village|r
+    .use 33009>> Encontre |cRXP_FRIENDLY_Kyle|r. Use a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] para alimentá-lo
+    >>|cRXP_WARN_Ele corre em círculos no sentido horário ao redor da Aldeia Casco Sangrento|r
     .complete 11129,1 --1/1 Kyle fed
     .unitscan Kyle the Frenzied
 step
     .goto Mulgore,48.2,53.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ahab|r
-    .turnin 11129 >>Entregue Quico Sumiu!
+    .turnin 11129 >>Entregue Kyle Sumiu!
     .target Ahab Wheathoof
 step
     #loop
@@ -1119,7 +1119,7 @@ step << Warrior
     #xprate <1.5
     .goto Mulgore,45.66,58.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mahnott Ferida Aberta|r
-    .vendor >> Lixo. Venda sua arma se der a você dinheiro suficiente para uma |T133053:0|t[Marreta de Madeira] (7s 1c). Você voltará mais tarde se ainda não tiver o suficiente
+    .vendor >> Venda os lixos. Venda sua arma se ela lhe der dinheiro suficiente para uma |T133053:0|t[Marreta de Madeira] (7p 1c). Você voltará depois se ainda não tiver o suficiente
     .target Mahnott Roughwound
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.9
@@ -1143,7 +1143,7 @@ step << Hunter
 step << Hunter
     #xprate <1.5
     .goto Mulgore,45.50,58.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Kennah|r|cRXP_BUY_. Compre um|r |T135611:0|t[Bacamarte Ornado] |cRXP_BUY_dele|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Kennah|r|cRXP_BUY_. Compre um|r |T135611:0|t[Bacamarte Ornado] |cRXP_BUY_dele|r
     .collect 2509,1,743,1 --Collect Ornate Blunderbuss (1)
     .target Kennah Hawkseye
     .money <0.0414
@@ -1282,7 +1282,7 @@ step
     .goto Mulgore,31.27,49.87
     >>Mate os |cRXP_ENEMY_Bael'dun Diggers|r e os |cRXP_ENEMY_Bael'dun Appraisers|r. Saque-os para obter |T134707:0|t[|cRXP_LOOT_Picareta do Prospector|r]
     .use 4702 >> |cRXP_WARN_Arrebente a|r |T134707:0|t[|cRXP_LOOT_Picareta do Prospector|r] |cRXP_WARN_na|r |cRXP_PICK_Forja|r
-    >>|cRXP_WARN_Tenha cuidado pois |cRXP_ENEMY_Bael'dun Appraisers|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(Ranged Cast: Heals themselves or a nearby mob below 50% dos pontos de vida for about 75 health)|r
+    >>|cRXP_WARN_Cuidado, pois |cRXP_ENEMY_Avaliadores de Bael'Dun|r lançam|r |T135929:0|t[Cura Inferior] |cRXP_WARN_(à distância: restaura cerca de 75 de vida deles ou de um inimigo próximo com menos de 50% de vida)|r
     .collect 4702,5,746,7,3
     .complete 746,1 --Broken Tools (5)
     .mob Bael'dun Digger
@@ -1698,7 +1698,7 @@ step << Warrior
 step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
-    .accept 6061 >>Aceite Domando a Fera
+    .accept 6061 >>Aceite Domando a fera
     .trainer >>Treine suas magias de classe
     .target Yaw Sharpmane
 step << Druid
@@ -1720,14 +1720,14 @@ step << Hunter
     .goto Mulgore,42.87,54.88,50,0
     .goto Mulgore,40.73,55.60,50,0
     .goto Mulgore,39.38,57.43,50,0
-    .use 15914 >> |cRXP_WARN_Use o seu|r |T132164:0|t[Bastão de Adestramento] |cRXP_WARN_em um|r |cRXP_ENEMY_Pinote Adulto|r |cRXP_WARN_na distância máxima|r
+    .use 15914 >> |cRXP_WARN_Use seu|r |T132164:0|t[Bastão de Adestramento] |cRXP_WARN_em um|r |cRXP_ENEMY_Pinote Adulto|r |cRXP_WARN_na distância máxima|r
     .complete 6061,1 --Tame an Adult Plainstrider (1)
     .mob Adult Plainstrider
 step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6061 >>Entregue Domando a fera
-    .accept 6087 >>Aceite Domando a Fera
+    .accept 6087 >>Aceite Domando a fera
     .target Yaw Sharpmane
 step << Hunter
     #loop
@@ -1743,7 +1743,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6087 >>Entregue Domando a fera
-    .accept 6088 >>Aceite Domando a Fera
+    .accept 6088 >>Aceite Domando a fera
     .target Yaw Sharpmane
 step << Hunter
     #loop
@@ -1759,7 +1759,7 @@ step << Hunter
     .goto Mulgore,47.81,55.69
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Yaw Crina Cortante|r
     .turnin 6088 >>Entregue Domando a fera
-    .accept 6089 >>Aceite Treinando a Fera
+    .accept 6089 >>Aceite Treinando a fera
     .target Yaw Sharpmane
 step << !Hunter
     #xprate <1.5
@@ -1985,7 +1985,7 @@ step << Druid
 step << Druid
     .goto Moonglade,56.21,30.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dendrite Stellardor|r
-    .turnin 5922 >>Entregue Moonglade
+    .turnin 5922 >>Entregue Clareira da Lua
     .accept 5930 >>Aceite Espírito do Grande Urso
     .target Dendrite Starblaze
 step << Druid
@@ -2023,7 +2023,7 @@ step << Druid
     .goto Thunder Bluff,76.7,27.3
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Turak Runa Totem|r
     .turnin 5932 >>Entregue De volta ao Penhasco do Trovão
-    .accept 6002 >>Aceite Corpo e Coração
+    .accept 6002 >>Aceite Corpo e coração
     .target Turak Runetotem
 step << Druid
     #completewith next
@@ -2148,7 +2148,7 @@ step
 step
     .goto Thunder Bluff,45.6,55.9
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ahanu|r
-    .turnin 6362 >>Voe para o Penhasco do Trovão
+    .turnin 6362 >>Entregue Voo para o Penhasco do Trovão
     .accept 6363 >>Aceite Tal, o Mestre de Mantícoras
     .target Ahanu
 step << Shaman
@@ -2249,7 +2249,7 @@ step << !Shaman
     #label HidesTurnIn
     .goto The Barrens,51.21,29.05
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jahan Asa de Falcão|r
-    .turnin 6364 >>Entregue Retorno a Jahan
+    .turnin 6364 >>Entregue Fale novamente com Jahan
     .target Jahan Hawkwing
 step << !Shaman
     #completewith ZeptoUC1
@@ -2604,7 +2604,7 @@ step
 step
     #xprate <1.5
     #completewith next
-    .subzone 378 >> Viaje para Camp Taurajo
+    .subzone 378 >> Vá ao Acampamento Taurajo
 step
     #xprate <1.5
     .goto The Barrens,44.45,59.15
@@ -2634,7 +2634,7 @@ step
     #label HidesTurnIn
     .goto The Barrens,51.21,29.05
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jahan Asa de Falcão|r
-    .turnin 6364 >>Entregue Retorno a Jahan
+    .turnin 6364 >>Entregue Fale novamente com Jahan
     .target Jahan Hawkwing
 step
     .goto The Barrens,51.50,30.87
@@ -2675,7 +2675,7 @@ step << Shaman
 step << Shaman
     .goto The Barrens,55.86,19.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kranal|r
-    .turnin 2984 >>Entregue Call of Fogo - Missão - Missão
+    .turnin 2984 >>Entregue Clamor do Fogo
     .accept 1524 >>Aceite Clamor do Fogo
     .target Kranal Fiss
 step << Shaman
@@ -2690,13 +2690,13 @@ step << Shaman
     .goto Durotar,38.05,57.79,8,0
     .goto Durotar,38.93,57.54,8,0
     .goto Durotar,39.19,57.90,8,0
-    .goto Durotar,39.16,58.56,10 >> Siga o caminho para cima da montanha até |cRXP_FRIENDLY_Telf|r
+    .goto Durotar,39.16,58.56,10 >> Suba pela trilha da montanha até |cRXP_FRIENDLY_Telf Joolam|r
     >>|cRXP_WARN_Tome cuidado para não cair da montanha, pois o caminho é muito estreito. Você pode morrer se cair|r
 step << Shaman
     #label CallofFire2
     .goto Durotar,38.52,58.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Telf|r
-    .turnin 1524 >>Entregue Call of Fogo - Missão - Missão
+    .turnin 1524 >>Entregue Clamor do Fogo
     .accept 1525 >>Aceite Clamor do Fogo
     .target Telf Joolam
 step << Warrior
@@ -2720,7 +2720,7 @@ step << Warrior
 step << Warrior
     .goto The Barrens,61.4,21.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uzzek|r
-    .turnin 1498 >>Entregue Caminho da Defesa
+    .turnin 1498 >>Entregue Caminho da defesa
     .accept 1502 >>Aceite Thun'grim Olhafogo
     .target Uzzek
 

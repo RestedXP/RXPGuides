@@ -52,7 +52,7 @@ step << Warrior/Shaman
     .goto Durotar,42.39,69.00 << Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Frang|r << Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shikrik|r << Shaman
-    .train 6673 >>Treine |T132333:0|t[Brado de Batalha] << Warrior
+    .train 6673 >>Aprenda |T132333:0|t[Brado de Batalha] << Warrior
     .train 8017 >>Aprenda |T136086:0|t[Arma Trinca-pedra] << Shaman
     .target Frang << Warrior
     .target Shikrik << Shaman
@@ -278,7 +278,7 @@ step
     .accept 3084 >>Aceite Tabuleta Inscrita em Runas << Troll Shaman
     .accept 3085 >>Aceite Tabuleta consagrada << Troll Priest
     .accept 3086 >>Aceite Tabuleta glífica << Troll Mage
-    .accept 3087 >>Aceite Pergaminho Cinzelado << Orc Hunter
+    .accept 3087 >>Aceite Pergaminho cinzelado << Orc Hunter
     .accept 3088 >>Aceite Pergaminho cifrado << Orc Rogue
     .accept 3089 >>Aceite Pergaminho inscrito em runas << Orc Shaman
     .accept 3090 >>Aceite Pergaminho maculado << Orc Warlock
@@ -329,7 +329,7 @@ step << Warlock
     #label Nartok2
     .goto Durotar,40.65,68.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Nartok|r
-    .turnin 3090 >>Entregue Pergaminho Maculado
+    .turnin 3090 >>Entregue Pergaminho maculado
     .train 172 >> Treine |T136118:0|t [Corrupção]
     .target Nartok
 step
@@ -367,7 +367,7 @@ step << Hunter
     #requires Galgar
     .goto Durotar,42.84,69.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jen'shan|r
-    .turnin 3082 >>Entregue Tabuleta Cinzelada << Troll
+    .turnin 3082 >>Entregue Tabuleta cinzelada << Troll
     .turnin 3087 >>Entregue Pergaminho cinzelado << Orc
     .target Jen'shan
 step << Warrior
@@ -531,7 +531,7 @@ step
 	.goto Durotar,42.00,62.92,35,0
 	.goto Durotar,41.99,64.03,35,0
 	.goto Durotar,41.30,65.03,35,0
-    .xp 4 >> Triture até o nível 4
+    .xp 4 >> Mate inimigos até atingir o nível 4
     .mob Mottled Boar
     .mob Scorpid Worker
     .mob Vile Familiar
@@ -560,7 +560,7 @@ step
     .turnin 789 >>Entregue A ferroada do escorpídeo
     .target Gornek
 step << Shaman
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shikrik|r e |cRXP_FRIENDLY_Canaga|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shikrik|r e |cRXP_FRIENDLY_Ranago Arauto da Terra|r
     .train 8042 >> Aprenda |T136026:0|t[Choque Terreno]
     .target +Shikrik
     .goto Durotar,42.39,69.00
@@ -570,7 +570,7 @@ step << Shaman
 step << Mage
     .goto Durotar,42.51,69.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mai'ah|r
-    .train 116 >> Treine |T135846:0|t[Seta de Gelo]
+    .train 116 >> Aprenda |T135846:0|t[Seta de Gelo]
     .target Mai'ah
 step << Priest
     .goto Durotar,42.36,68.81
@@ -926,7 +926,7 @@ step << Mage
     .train 2136 >>Aprenda |T135807:0|t[Impacto de Fogo]
     .target Mai'ah
 step << Shaman
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shikrik|r e |cRXP_FRIENDLY_Canaga|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shikrik|r e |cRXP_FRIENDLY_Ranago Arauto da Terra|r
     .train 332 >>Aprenda |T136052:0|t[Onda Curativa]
     .goto Durotar,42.39,69.00
     .turnin 1516 >>Entregue Clamor da Terra
@@ -994,14 +994,14 @@ step << Warlock
 step << Warlock
     .goto Durotar,40.65,68.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Nartok|r
-    .train 695 >>Treine |T136197:0|t[Seta Sombria]
+    .train 695 >>Aprenda |T136197:0|t[Seta Sombria]
     .target Nartok
     .money <0.01
 step << Warlock
     #label Hraug3
     .goto Durotar,40.56,68.44
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Hraug|r
-    >>|cRXP_BUY_Compre o|r |T133738:0|t[Grimório of Pacto de Sangue] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre |r |T133738:0|t[Grimório de Pacto de Sangue] |cRXP_BUY_dele|r
     .collect 16321,1,817,1 --Grimoire of Blood Pact
     .vendor >>Venda os itens de lixo
     .target Hraug
@@ -1058,7 +1058,7 @@ step << !Shaman !Hunter !Warlock
     .target Ukor
 step << !Shaman !Hunter !Warlock
     #completewith next
-    .subzone 367 >>Vá para Sen'Jin Village
+    .subzone 367 >>Vá para Aldeia Sen'jin
 step << !Shaman !Hunter !Warlock
     .goto Durotar,55.94,74.72
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gadrin|r
@@ -1146,7 +1146,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith RazorHill1
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1186,7 +1186,7 @@ step << !Shaman !Hunter !Warlock
     .deathskip >>Vá até a seta do waypoint (ou mais ao norte dela), depois morra e renasça no |cRXP_FRIENDLY_Anjo da Cura|r
 step << !Shaman !Hunter !Warlock
     #xprate <1.5 << !Warrior
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Orgnil|r e |cRXP_FRIENDLY_Gar'Thok|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil Chaganalma|r e |cRXP_FRIENDLY_Gar'Thok|r
     .turnin 823 >>Entregue Apresente-se a Orgnil
     .target +Orgnil Soulscar
     .goto Durotar,52.24,43.15
@@ -1221,7 +1221,7 @@ step << !Shaman !Hunter !Warlock
     #xprate <1.5 << !Warrior
     .goto Durotar,49.89,40.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Férrano Escarnecenho|r
-    .accept 791 >>Aceite Carregue o Seu Peso
+    .accept 791 >>Aceite Carregue suas tralhas
     .target Furl Scornbrow
 step << Warrior/Rogue/Paladin
     .goto Durotar,51.81,40.89
@@ -1248,13 +1248,13 @@ step << !Shaman !Hunter !Warlock
     >>|cRXP_BUY_Compre|r |T133974:0|t[Pernil de Carne] |cRXP_BUY_dele|r << Rogue/Warrior
     .vendor >> Venda os itens de lixo
     --.home >> Set your Hearthstone to Razor Hill
-    .turnin 2161 >>Entregue O Fardo do Peão
+    .turnin 2161 >>Entregue O fardo de um peão
     .target Innkeeper Grosk
     --.bindlocation 362
 step << Priest
     .goto Durotar,54.26,42.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tai'jin|r
-    .turnin 5649 >> Entregue Simpatia de Espiritualidade
+    .turnin 5649 >> Entregue Em favor da espiritualidade
     .accept 5648 >> Aceite Vestes da espiritualidade
     .train 2052 >> Aprenda |T135929:0|t[Cura Inferior Grau 2]
     .target Tai'jin
@@ -1266,7 +1266,7 @@ step << Priest
 step << Priest
     .goto Durotar,54.26,42.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tai'jin|r
-    .turnin 5648 >>Entregue Garments of Spirituality
+    .turnin 5648 >>Entregue Vestes da espiritualidade
     .trainer >> Treine suas magias de classe
     .target Tai'jin
 step << Rogue/Warrior
@@ -1332,7 +1332,7 @@ step << !Shaman !Hunter !Warlock
     >>Abra o |cRXP_PICK_Baú do Bento|r. Saqueie-o para pegar o |T133471:0|t[|cRXP_LOOT_Envelope Envelhecido|r]
     >>Use o |T133471:0|t[|cRXP_LOOT_Envelope Envelhecido|r] para iniciar a missão
     .collect 4881,1,830 --Collect Aged Envelope (1)
-    .accept 830 >>Aceite As Ordens do Almirante
+    .accept 830 >>Aceite As ordens do almirante
     .use 4881
 step << !Shaman !Hunter !Warlock
     #xprate <1.5 << !Warrior
@@ -1404,7 +1404,7 @@ step << !Shaman !Hunter !Warlock
     .goto Durotar,51.95,43.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConversar com |cRXP_FRIENDLY_Gar'thok|r
     >>|cRXP_WARN_Você pode falar com ele pelo lado de fora ou de cima do bunker|r
-    .turnin 784 >>Entregue Aniquile os Traidores
+    .turnin 784 >>Entregue Aniquile os invasores
     .turnin 830 >>Entregue As ordens do almirante
     .target Gar'thok
 step << !Shaman !Hunter !Warlock
@@ -1512,7 +1512,7 @@ step << Rogue
     #xprate <1.5
     #optional
     #completewith WindsinDes
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1544,7 +1544,7 @@ step << !Shaman !Hunter !Warlock
     #xprate <1.5
     .goto Durotar,54.39,42.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jark|r
-    >>|cRXP_BUY_Compre uma|r |T133634:0|t[Pequeno Brown Pouch] |cRXP_BUY_de|r |cRXP_BUY_dele|r
+    >>|cRXP_BUY_Compre uma|r |T133634:0|t[Bolsa Marrom Pequena] |cRXP_BUY_de|r |cRXP_BUY_dela|r
     .collect 4496,1,825,1 --Small Brown Pouch (1)
     .target Jark
     .money <0.05
@@ -1699,7 +1699,7 @@ step << Warrior
 step << Warrior
     .goto Tirisfal Glades,61.03,52.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abigail|r
-    >>|cRXP_BUY_Compre um|r |T132891:0|t[Coarse Fio] |cRXP_BUY_dela|r
+    >>|cRXP_BUY_Compre um|r |T132891:0|t[Fio Grosso] |cRXP_BUY_dela|r
     .complete 375,2 --Coarse Thread (1)
     .target Abigail Shiel
     .itemcount 2876,5 --Duskbat Pelt (5)
@@ -1708,7 +1708,7 @@ step << Warrior
     #label FillerTurnins
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gretchen|r no segundo andar da estalagem
-    .turnin 375 >>Entregue O Frio da Morte
+    .turnin 375 >>Entregue O frio da morte
     .target Gretchen Dedmar
     .isQuestComplete 375
 step << Warrior
@@ -1794,7 +1794,7 @@ step
     .target Ukor
 step
     #completewith SenjinPickups
-    .subzone 367 >>Vá para Sen'Jin Village
+    .subzone 367 >>Vá para Aldeia Sen'jin
 step
     #xprate <1.5
     .goto Durotar,54.20,73.36,0
@@ -1811,7 +1811,7 @@ step
     .accept 817 >>Aceite Presa prática
     .goto Durotar,55.95,73.93
     .target +Vel'rin Fang
-    .accept 818 >>Aceite Um Espírito Solvente
+    .accept 818 >>Aceite Um espírito solvente
     .goto Durotar,55.94,74.40
     .target +Master Vornal
     .turnin 805 >>Entregue Apresente-se na Aldeia Sen'jin
@@ -1921,7 +1921,7 @@ step << Hunter
     #xprate <1.5
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante de lixo. Venda sua arma se isto lhe render dinheiro suficiente para um |T135499:0|t[Arco Recurvo de Pau-de-chifre] (2s 83c). Você voltará depois se ainda não tiver dinheiro suficiente
+    .vendor >> Venda os lixos. Venda sua arma se ela lhe der dinheiro suficiente para um |T135499:0|t[Arco Recurvo de Pau-de-chifre] (2p 83c). Você voltará mais tarde se não tiver o suficiente ainda
     .target Trayexir
     .itemStat 18,QUALITY,<7
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.3
@@ -1956,7 +1956,7 @@ step << Rogue
     #xprate <1.5
     #optional
     #completewith Bonfire
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -2117,7 +2117,7 @@ step << Troll Warrior
 step << Hunter
     .goto Durotar,56.47,73.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Comerciante de lixo. Venda sua arma se isto lhe render dinheiro suficiente para um |T135499:0|t[Arco Recurvo de Pau-de-chifre] (2s 83c). Você voltará depois se ainda não tiver dinheiro suficiente
+    .vendor >> Venda os lixos. Venda sua arma se ela lhe der dinheiro suficiente para um |T135499:0|t[Arco Recurvo de Pau-de-chifre] (2p 83c). Você voltará mais tarde se não tiver o suficiente ainda
     .target Trayexir
     .itemStat 18,QUALITY,<7
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.3
@@ -2148,7 +2148,7 @@ step << Shaman
 step << Rogue
     #optional
     #completewith RazorHill1
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -2231,7 +2231,7 @@ step
     .goto Durotar,54.53,58.69
     .deathskip >>Vá até a seta do waypoint (ou mais ao norte dela), depois morra e renasça no |cRXP_FRIENDLY_Anjo da Cura|r
 step << Shaman
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r e |cRXP_FRIENDLY_Torka|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil Chaganalma|r, |cRXP_FRIENDLY_Gar'Thok|r e |cRXP_FRIENDLY_Cozinheiro Torka|r
     .turnin 823 >>Entregue Apresente-se a Orgnil
     .accept 806 >>Aceite Tempestades sombrias
     .target +Orgnil Soulscar
@@ -2244,7 +2244,7 @@ step << Shaman
     .target +Cook Torka
     .goto Durotar,51.09,42.49
 step << !Shaman
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil|r, |cRXP_FRIENDLY_Gar'Thok|r e |cRXP_FRIENDLY_Torka|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com|r |cRXP_FRIENDLY_Orgnil Chaganalma|r, |cRXP_FRIENDLY_Gar'Thok|r e |cRXP_FRIENDLY_Cozinheiro Torka|r
     .turnin 823 >>Entregue Apresente-se a Orgnil
     --.accept 806 >>Accept Dark Storms
     .target +Orgnil Soulscar
@@ -2275,7 +2275,7 @@ step
 step
     .goto Durotar,49.89,40.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Férrano Escarnecenho|r
-    .accept 791 >>Aceite Carregue o Seu Peso
+    .accept 791 >>Aceite Carregue suas tralhas
     .target Furl Scornbrow
 step << Warrior/Rogue/Paladin
     .goto Durotar,51.81,40.89
@@ -2374,7 +2374,7 @@ step << Shaman
 step << Rogue
     #optional
     #completewith TiragardeArrive
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -2398,13 +2398,13 @@ step << Troll Warrior
 step << Hunter
     .goto Durotar,52.97,41.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ghrawt|r
-    .vendor >> Comerciante de lixo. Venda sua arma se isto lhe render dinheiro suficiente para um |T135499:0|t[Arco Recurvo de Pau-de-chifre] (2s 83c). Você voltará depois se ainda não tiver dinheiro suficiente
+    .vendor >> Venda os lixos. Venda sua arma se ela lhe der dinheiro suficiente para um |T135499:0|t[Arco Recurvo de Pau-de-chifre] (2p 83c). Você voltará mais tarde se não tiver o suficiente ainda
     .target Ghrawt
     .itemStat 18,QUALITY,<7
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.3
 step << Hunter
     .goto Durotar,52.97,41.04
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Ghrawt|r|cRXP_BUY_. Compre um|r |T135499:0|t[Arco Recurvo de Pau-de-chifre] |cRXP_BUY_dele|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Ghrawt|r|cRXP_BUY_. Compre um|r |T135499:0|t[Arco Recurvo de Pau-de-chifre] |cRXP_BUY_dele|r
     .collect 2506,1,818,1 --Collect Hornwood Recurve Bow (1)
     .target Ghrawt
     .money <0.0283
@@ -2430,11 +2430,11 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Estalajadeiro Grosk|r
     >>|cRXP_BUY_Compre|r |T132815:0|t[Leite Gelado] |cRXP_BUY_dele|r << Mage/Warlock/Priest/Shaman/Druid/Paladin
     >>|cRXP_BUY_Compre|r |T133974:0|t[Pernil de Carne] |cRXP_BUY_dele|r << Rogue/Warrior
-    >>|cRXP_WARN_Economize 4 moedas de prata para seus feitiços de classe!|r << Rogue/Warrior/Shaman/Warlock
+    >>|cRXP_WARN_Reserve 4 moedas de prata para os feitiços da sua classe!|r << Rogue/Warrior/Shaman/Warlock
     >>|cRXP_WARN_Guarde 2 de prata para os feitiços da sua classe!|r << Priest
     .vendor >> Venda os itens de lixo
     .home >> Defina sua Pedra de Regresso em Monte Navalha
-    .turnin 2161 >>Entregue O Fardo do Peão
+    .turnin 2161 >>Entregue O fardo de um peão
     .target Innkeeper Grosk
     .train 6760,1 << Rogue
     .train 139,1 << Priest
@@ -2450,7 +2450,7 @@ step
     >>|cRXP_BUY_Compre|r |T133974:0|t[Pernil de Carne] |cRXP_BUY_dele|r << Rogue/Warrior
     .vendor >> Venda os itens de lixo
     .home >> Defina sua Pedra de Regresso em Monte Navalha
-    .turnin 2161 >>Entregue O Fardo do Peão
+    .turnin 2161 >>Entregue O fardo de um peão
     .target Innkeeper Grosk
     .bindlocation 362
     .xp >8,1
@@ -2462,7 +2462,7 @@ step << !Mage !Hunter !Druid !Paladin
     >>|cRXP_BUY_Compre|r |T133974:0|t[Pernil de Carne] |cRXP_BUY_dele|r << Rogue/Warrior
     .vendor >> Venda os itens de lixo
     .home >> Defina sua Pedra de Regresso em Monte Navalha
-    .turnin 2161 >>Entregue O Fardo do Peão
+    .turnin 2161 >>Entregue O fardo de um peão
     .target Innkeeper Grosk
     .train 6760,3 << Rogue
     .train 139,3 << Priest
@@ -2512,7 +2512,7 @@ step << Rogue
 step << Priest
     .goto Durotar,54.26,42.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tai'jin|r
-    .turnin 5649 >> Entregue Simpatia de Espiritualidade
+    .turnin 5649 >> Entregue Em favor da espiritualidade
     .accept 5648 >> Aceite Vestes da espiritualidade
     .train 2052 >> Aprenda |T135929:0|t[Cura Inferior Grau 2]
     .target Tai'jin
@@ -2524,7 +2524,7 @@ step << Priest
 step << Priest
     .goto Durotar,54.26,42.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tai'jin|r
-    .turnin 5648 >>Entregue Garments of Spirituality
+    .turnin 5648 >>Entregue Vestes da espiritualidade
     .trainer >> Treine suas magias de classe
     .target Tai'jin
 step << Rogue/Warrior
@@ -2536,7 +2536,7 @@ step << Rogue/Warrior
 step
     .goto Durotar,54.39,42.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jark|r
-    >>|cRXP_BUY_Compre uma|r |T133634:0|t[Pequeno Brown Pouch] |cRXP_BUY_de|r |cRXP_BUY_dele|r
+    >>|cRXP_BUY_Compre uma|r |T133634:0|t[Bolsa Marrom Pequena] |cRXP_BUY_de|r |cRXP_BUY_dela|r
     .collect 4496,1,784,1 --Small Brown Pouch (1)
     .target Jark
     .money <0.05
@@ -2590,7 +2590,7 @@ step
     >>Abra o |cRXP_PICK_Baú do Bento|r. Saqueie-o para pegar o |T133471:0|t[|cRXP_LOOT_Envelope Envelhecido|r]
     >>Use o |T133471:0|t[|cRXP_LOOT_Envelope Envelhecido|r] para iniciar a missão
     .collect 4881,1,830 --Collect Aged Envelope (1)
-    .accept 830 >>Aceite As Ordens do Almirante
+    .accept 830 >>Aceite As ordens do almirante
     .use 4881
 step
     #loop
@@ -2676,10 +2676,10 @@ step
     .goto Durotar,51.95,43.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConversar com |cRXP_FRIENDLY_Gar'thok|r
     >>|cRXP_WARN_Você pode falar com ele pelo lado de fora ou de cima do bunker|r
-    .turnin 784 >>Entregue Aniquile os Traidores
+    .turnin 784 >>Entregue Aniquile os invasores
     .turnin 830 >>Entregue As ordens do almirante
     .accept 825 >>Aceite Dos destroços...
-    .accept 831 >>Aceite As Ordens do Almirante
+    .accept 831 >>Aceite As ordens do almirante
     .accept 837 >>Aceite Invasão
     .target Gar'thok
 step
@@ -2800,7 +2800,7 @@ step << Shaman
 step << Rogue
     #optional
     #completewith Tools
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -2824,13 +2824,13 @@ step << Troll Warrior
 step << Hunter
     .goto Durotar,52.97,41.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ghrawt|r
-    .vendor >> Comerciante de lixo. Venda sua arma se isto lhe render dinheiro suficiente para um |T135499:0|t[Arco Recurvo de Pau-de-chifre] (2s 83c). Você voltará depois se ainda não tiver dinheiro suficiente
+    .vendor >> Venda os lixos. Venda sua arma se ela lhe der dinheiro suficiente para um |T135499:0|t[Arco Recurvo de Pau-de-chifre] (2p 83c). Você voltará mais tarde se não tiver o suficiente ainda
     .target Ghrawt
     .itemStat 18,QUALITY,<7
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.3
 step << Hunter
     .goto Durotar,52.97,41.04
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Ghrawt|r|cRXP_BUY_. Compre um|r |T135499:0|t[Arco Recurvo de Pau-de-chifre] |cRXP_BUY_dele|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Ghrawt|r|cRXP_BUY_. Compre um|r |T135499:0|t[Arco Recurvo de Pau-de-chifre] |cRXP_BUY_dele|r
     .collect 2506,1,818,1 --Collect Hornwood Recurve Bow (1)
     .target Ghrawt
     .money <0.0283
@@ -2897,7 +2897,7 @@ step << Rogue/Warrior
 step
     .goto Durotar,54.39,42.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jark|r
-    >>|cRXP_BUY_Compre uma|r |T133634:0|t[Pequeno Brown Pouch] |cRXP_BUY_de|r |cRXP_BUY_dele|r
+    >>|cRXP_BUY_Compre uma|r |T133634:0|t[Bolsa Marrom Pequena] |cRXP_BUY_de|r |cRXP_BUY_dela|r
     .collect 4496,1,825,1 --Small Brown Pouch (1)
     .target Jark
     .money <0.05
@@ -2936,11 +2936,11 @@ step
     .goto Durotar,62.09,60.68,20,0
     .goto Durotar,62.51,60.56,20,0
     .goto Durotar,63.24,58.10,20,0
-    >>Pegue as |cRXP_PICK_Caixas de Ferramentas Gnômicas|r dentro e ao redor dos barcos
+    >>Saqueie as |cRXP_PICK_Caixas de Ferramentas Gnômicas|r dentro dos barcos e ao redor deles
     .complete 825,1 --Gnomish Tools (3)
 step
     #completewith TaillasherEggs
-    .goto Durotar,67.10,69.29,100 >> Nade para a Ilha
+    .goto Durotar,67.10,69.29,100 >> Nade até a ilha
 step
     #completewith MinshinasSkull
     >>Mate |cRXP_ENEMY_Tigre de Durotar|r. Saqueie-os para pegar sua |cRXP_LOOT_Pele de Tigre de Durotar|r
@@ -2984,7 +2984,7 @@ step
     .mob +Makrura Shellhide
     .mob +Makrura Clacker
 step
-    .goto Durotar,66.94,84.41,150 >>Nade para a ilha principal
+    .goto Durotar,66.94,84.41,150 >>Nade até a ilha principal
     .isOnQuest 826
 step
     #completewith ZalazaneKill
@@ -3094,7 +3094,7 @@ step
 step
     #hardcore
     #completewith Zalazaneturnin
-    .goto Durotar,56.06,74.72,150 >> Vá para Sen'Jin Village
+    .goto Durotar,56.06,74.72,150 >> Vá para Aldeia Sen'jin
 step
     .goto Durotar,56.48,73.11
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trayexir|r
@@ -3109,8 +3109,8 @@ step << Mage
     .target Un'Thuwa
 step
     #label Zalazaneturnin
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gadrin|r, |cRXP_FRIENDLY_Vornal|r e |cRXP_FRIENDLY_Vel'rin|r
-    .turnin 808 >>Entregue Crânio de Minshina
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tfale com |cRXP_FRIENDLY_Mestre Gadrin|r, |cRXP_FRIENDLY_Mestre Vornal|r e |cRXP_FRIENDLY_Vel'rin Presa|r
+    .turnin 808 >>Entregue O crânio de Minshina
     .turnin 826 >>Entregue Zalazane
     .goto Durotar,55.95,74.73
     .target +Master Gadrin
@@ -3151,7 +3151,7 @@ step
     .turnin 825 >>Entregue Dos destroços...
     .target +Gar'Thok
     .goto Durotar,51.95,43.50
-    .turnin 815 >>Entregue Quebre Alguns Ovos
+    .turnin 815 >>Entregue Quebrar alguns ovos
     .target +Cook Torka
     .goto Durotar,51.12,42.46
 step
@@ -3184,7 +3184,7 @@ step
 	.goto Durotar,41.64,38.27,30,0
 	.goto Durotar,41.94,40.46,30,0
 	.goto Durotar,43.30,40.40,30,0
-    >>Abate |cRXP_ENEMY_Corredores de Pó das Crinas Afiadas|r e |cRXP_ENEMY_Guardas de Batalha das Crinas Afiadas|r
+    >>Mate |cRXP_ENEMY_Levanta-poeira Crinavalha|r e |cRXP_ENEMY_Guardas de Batalha Crinavalha|r
     .complete 837,3 --Razormane Dustrunner (4)
     .mob +Razormane Dustrunner
     .complete 837,4 --Razormane Battleguard (4)
@@ -3268,7 +3268,7 @@ step << Hunter
     .goto Durotar,51.85,43.49
     >>Entre no bunker
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thotar|r dentro
-    .accept 6062 >>Aceite Domando a Fera
+    .accept 6062 >>Aceite Domando a fera
     .trainer >> Treine suas magias de classe
     .target Thotar
 step << Hunter
@@ -3301,13 +3301,13 @@ step << Hunter
     >>Entre no bunker
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thotar|r dentro
     .turnin 6062 >>Entregue Domando a fera
-    .accept 6083 >>Aceite Domando a Fera
+    .accept 6083 >>Aceite Domando a fera
     .target Thotar
 step << Hunter
     .goto Durotar,51.85,43.49
     >>Entre no bunker
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thotar|r dentro
-    .accept 6083 >>Aceite Domando a Fera
+    .accept 6083 >>Aceite Domando a fera
     .target Thotar
 step << Hunter
     #completewith next
@@ -3328,7 +3328,7 @@ step << Hunter
     >>Entre no bunker
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thotar|r dentro
     .turnin 6083 >>Entregue Domando a fera
-    .accept 6082 >>Aceite Domando a Fera
+    .accept 6082 >>Aceite Domando a fera
     .target Thotar
 step << Hunter
     #completewith next
@@ -3351,7 +3351,7 @@ step << Hunter
     >>Entre no bunker
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thotar|r dentro
     .turnin 6082 >>Entregue Domando a fera
-    .accept 6081 >>Aceite Treinando a Fera
+    .accept 6081 >>Aceite Treinando a fera
     .target Thotar
 step << Hunter
     #completewith ConscriptH
@@ -3388,7 +3388,7 @@ step << Hunter
 step << Hunter
     .goto Orgrimmar,66.05,18.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ormak|r
-    .turnin 6081 >>Entregue Treinamento da Fera - Missão
+    .turnin 6081 >>Entregue Treinando a fera
     .target Ormak Grimshot
 step << Hunter
     .goto Orgrimmar,66.34,14.83
@@ -3407,7 +3407,7 @@ step << Warlock/Hunter
 step << Warlock
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
-    .accept 5726 >>Aceite Escondido Enemies
+    .accept 5726 >>Aceite Inimigos ocultos
     .target Thrall
 step << Warlock
     .goto Orgrimmar,48.246,45.281
@@ -3444,7 +3444,7 @@ step << Warlock
     .unitscan Gazz'uz
 step << Warlock
     #completewith next
-    >>Mate os |cRXP_ENEMY_Burning Blade Orcs|r. Saqueie-os para obter um |cRXP_LOOT_Lieutenant's Insignia|r
+    >>Mate |cRXP_ENEMY_Orcs da Lâmina Ardente|r. Pegue uma |cRXP_LOOT_Insígnia do Tenente|r deles
     >>|cRXP_WARN_Pule isto se tiver azar com a queda|r
     .complete 5726,1 --Lieutenant's Insignia (1)
     .mob Burning Blade Fanatic
@@ -3469,14 +3469,14 @@ step << Warlock
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     .turnin 5726 >>Entregue Inimigos ocultos
-    .accept 5727 >>Aceite Escondido Enemies
+    .accept 5727 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestComplete 5726
 step << Warlock
     #optional
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
-    .accept 5727 >>Aceite Escondido Enemies
+    .accept 5727 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestTurnedIn 5726
 step << Warlock
@@ -3506,7 +3506,7 @@ step << Warlock
     .use 6284
 step << Warlock
     .goto Orgrimmar,49.45,50.02
-    >>Mate o |cRXP_ENEMY_Emissário do Caos Invocado|r
+    >>Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1504,1 --Summoned Voidwalker (1)
     .mob Summoned Voidwalker
     .use 6284
@@ -3654,7 +3654,7 @@ RXPGuides.RegisterGuide([[
 
 step << Warrior/Shaman
     #optional
-    .xp 10 >>Suba até o nível 10
+    .xp 10 >>Mate inimigos até atingir o nível 10
 step << Warrior
     .goto Durotar,54.18,42.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tarshaw Zigatriz|r
@@ -3698,7 +3698,7 @@ step
 	.goto Durotar,41.64,38.27,30,0
 	.goto Durotar,41.94,40.46,30,0
 	.goto Durotar,43.30,40.40,30,0
-    >>Abate |cRXP_ENEMY_Corredores de Pó das Crinas Afiadas|r e |cRXP_ENEMY_Guardas de Batalha das Crinas Afiadas|r
+    >>Mate |cRXP_ENEMY_Levanta-poeira Crinavalha|r e |cRXP_ENEMY_Guardas de Batalha Crinavalha|r
     .complete 837,3 --Razormane Dustrunner (4)
     .mob +Razormane Dustrunner
     .complete 837,4 --Razormane Battleguard (4)
@@ -3706,7 +3706,7 @@ step
     .isOnQuest 837
 step
     #completewith next
-    .goto The Barrens,62.26,19.38,40 >> Voe para Posto de Farol
+    .goto The Barrens,62.26,19.38,40 >> Vá para o Posto Remoto
     .zoneskip The Barrens
 step
     .goto The Barrens,62.27,19.38
@@ -3724,7 +3724,7 @@ step << Warrior
 step << Orc Shaman/Troll Shaman
     .goto The Barrens,55.86,19.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kranal|r
-    .turnin 2983 >>Entregue Call of Fogo - Missão - Missão
+    .turnin 2983 >>Entregue Clamor do Fogo
     .accept 1524 >>Aceite Clamor do Fogo
     .target Kranal Fiss
 step << !Tauren
@@ -3900,7 +3900,7 @@ step << !Tauren
     #xprate <1.5
     .goto Mulgore,48.2,53.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ahab|r
-    .accept 11129 >>Aceite Quico Sumiu!
+    .accept 11129 >>Aceite Kyle Sumiu!
     .target Ahab Wheathoof
 step << !Tauren
     #xprate <1.5
@@ -4008,8 +4008,8 @@ step << !Tauren
     .goto Mulgore,49.4,63.9,30,0
     .goto Mulgore,50.2,60.2,30,0
     .goto Mulgore,46.8,59.6,30,0
-    .use 33009>> Encontre |cRXP_FRIENDLY_Quico|r. Usar a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] para alimentá-lo
-    >>|cRXP_WARN_Ele corre no sentido horário em círculos ao redor de Bloodhoof Village|r
+    .use 33009>> Encontre |cRXP_FRIENDLY_Kyle|r. Use a |T134028:0|t[|cRXP_LOOT_Carne Tenra de Moa|r] para alimentá-lo
+    >>|cRXP_WARN_Ele corre em círculos no sentido horário ao redor da Aldeia Casco Sangrento|r
     .complete 11129,1 --1/1 Kyle fed
     .unitscan Kyle the Frenzied
     --TODO: Test beta, bugged on pserver
@@ -4017,7 +4017,7 @@ step << !Tauren
     #xprate <1.5
     .goto Mulgore,48.2,53.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ahab|r
-    .turnin 11129 >>Entregue Quico Sumiu!
+    .turnin 11129 >>Entregue Kyle Sumiu!
     .target Ahab Wheathoof
 step << !Tauren
     #xprate <1.5
@@ -4131,7 +4131,7 @@ step
     .target Rezlak
 step
     .goto Durotar,41.54,18.59
-    >>|cRXP_WARN_Isso iniciará um temporizador de 45 minutos para a missão. NÃO fique AFK ou faça logout nos próximos 5 minutos|r
+    >>|cRXP_WARN_Isso iniciará um limite de 45 minutos para a missão. NÃO fique ausente nem desconecte-se nos próximos 5 minutos|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rhinag|r
     .accept 812 >>Aceite Busca da cura
     .target Rhinag
@@ -4160,7 +4160,7 @@ step << Orc/Troll
 step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
-    .accept 5726 >>Aceite Escondido Enemies
+    .accept 5726 >>Aceite Inimigos ocultos
     .target Thrall
 step << Paladin
     .goto Orgrimmar,32.3,35.7
@@ -4197,14 +4197,14 @@ step
     #completewith next
     .goto Durotar,41.66,25.68,20 >>Pule para dentro do Desfiladeiro do Trovão
     .goto Durotar,41.66,25.68,20 >>|cRXP_WARN_Dismiss your|r |T136218:0|t[Imp] |cRXP_WARN_ou|r |T136221:0|t[Voidwalker] |cRXP_WARN_by right clicking its unit frame and clicking dismiss|r << Warlock
-    .cast 2641 >>|cRXP_WARN_Use|r |T136095:0|t[Dispensar Ajudante] |cRXP_WARN_e depois pule para Trovão Serra|r << Hunter
+    .cast 2641 >>|cRXP_WARN_Use|r |T136095:0|t[Dispensar Ajudante] |cRXP_WARN_e depois pule para dentro do Desfiladeiro do Trovão|r << Hunter
 step
     #label FizzleKill
     .goto Durotar,42.13,26.67
     >>Mate |cRXP_ENEMY_Bulho Tempesnigra|r e saqueie-o para pegar a |cRXP_LOOT_Garra|r dele
     >>|cRXP_WARN_Tenha cuidado. Mate o|r |cRXP_ENEMY_Fanático da Lâmina Ardente|r |cRXP_WARN_em patrulha antes de puxá-lo|r
     >>|cRXP_WARN_Mate o diabrete primeiro. Use|r |T132155:0|t[Esfaquear] |cRXP_WARN_quando ele lançar|r |T136169:0|t[Sifão da Alma] << Rogue
-    >>|cRXP_WARN_Abate o diabrete primeiro. Usar|r |T136026:0|t[Choque Terreno] |cRXP_WARN_quando ele conjura|r |T136169:0|t[Sifão da Alma] << Shaman
+    >>|cRXP_WARN_mate o diabrete primeiro. Use|r |T136026:0|t[Choque Terreno] |cRXP_WARN_quando ele lançar|r |T136169:0|t[Sifão da Alma] << Shaman
     >>|cRXP_WARN_Você pode lançar|r |T136071:0|t[Polimorfia] |cRXP_WARN_em|r |cRXP_ENEMY_Bulho Tempesnigra|r |cRXP_WARN_e matar o|r |cRXP_ENEMY_Diabrete|r |cRXP_WARN_primeiro|r << Mage
     >>|cRXP_WARN_Mate o diabrete primeiro|r << Warrior/Warlock/Priest
     >>|cRXP_WARN_Use uma|r |T134829:0|t[Poção Menor de Cura] |cRXP_WARN_se tiver uma e seu|r |T133728:0|t[Crânio Levemente Faiscante] |cRXP_WARN_se necessário|r << !Warlock
@@ -4273,7 +4273,7 @@ step << Troll Shaman/Orc Shaman
 step << Troll Shaman/Orc Shaman
     .goto Durotar,38.52,58.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Telf|r
-    .turnin 1524 >>Entregue Call of Fogo - Missão - Missão
+    .turnin 1524 >>Entregue Clamor do Fogo
     .accept 1525 >>Aceite Clamor do Fogo
     .target Telf Joolam
 step
@@ -4348,7 +4348,7 @@ step
     >>Mate o |cRXP_ENEMY_Gazz'uz|r. Saqueie-o para pegar |T134085:0|t[|cRXP_LOOT_Olho da Sombra Ardente|r]
     >>|cRXP_WARN_Use o |T134085:0|t[|cRXP_LOOT_Olho da Sombra Ardente|r] para iniciar a missão|r
     >>|cRXP_WARN_Você pode correr até as poças de água dentro da caverna para despistar o|r |cRXP_ENEMY_Emissário do Caos|r |cRXP_WARN_depois de matar|r |cRXP_ENEMY_Gazz'uz|r
-    >>|cRXP_WARN_Tenha cuidado, é difícil. Você pode pular esta missão se precisar|r
+    >>|cRXP_WARN_Tome cuidado, pois ele é difícil. Você pode pular esta missão se precisar|r
     .collect 4903,1,832,1 --Collect Eye of Burning Shadow
     .accept 832 >>Aceite Sombras incandescentes
     .use 4903
@@ -4481,7 +4481,7 @@ step
     .itemcount 4904,<1 --Venomtail Antidote
 step
     .goto Orgrimmar,49.49,50.56
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Neeru|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Neeru Cortafogo|r
     .turnin 829 >>Entregue Neeru Cortafogo
     .turnin 832 >>Entregue Sombras incandescentes
     .accept 809 >>Aceite Ak'Zeloth
@@ -4490,7 +4490,7 @@ step
 step
     #label NeeruFireblade
     .goto Orgrimmar,49.49,50.56
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Neeru|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Neeru Cortafogo|r
     .turnin 829 >>Entregue Neeru Cortafogo
     .accept 809 >>Aceite Ak'Zeloth
     .target Neeru Fireblade
@@ -4536,7 +4536,7 @@ step
 step
     #label FarWatchP
     .goto The Barrens,62.26,19.38
-    .subzone 379 >>Voe para Posto de Farol
+    .subzone 379 >>Vá para o Posto Remoto
     .zoneskip The Barrens
 step
     .goto The Barrens,62.34,20.07
@@ -4552,7 +4552,7 @@ step
 step << Warrior
     .goto The Barrens,61.4,21.1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Uzzek|r
-    .turnin 1498 >>Entregue Caminho da Defesa
+    .turnin 1498 >>Entregue Caminho da defesa
     .accept 1502 >>Aceite Thun'grim Olhafogo
     .target Uzzek
     .train 355,1

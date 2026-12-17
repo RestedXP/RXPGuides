@@ -2,7 +2,7 @@ if GetLocale() ~= "ptBR" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #name 1-6 Dun Morogh
 #subgroup RestedXP Aliança 1-20
@@ -49,7 +49,7 @@ step << Warrior/Warlock
 step << Warrior
     .goto 1426,28.831,67.238
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thran Khorman|r dentro
-    .train 6673 >>Treine |T132333:0|t[Brado de Batalha]
+    .train 6673 >>Aprenda |T132333:0|t[Brado de Batalha]
     .target Thran Khorman
 step << Warlock
     .goto Dun Morogh,28.650,66.145
@@ -308,7 +308,7 @@ step << Hunter
     .goto 1426,25.861,78.197,0
     .goto 1426,23.716,80.257,0
     .goto 1426,20.671,75.838,0
-    .xp 4 >> Triture até o nível 4
+    .xp 4 >> Mate inimigos até atingir o nível 4
 step << Paladin/Warlock/Hunter
     .goto Dun Morogh,24.980,75.963
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Nóri Fluiorgulho|r
@@ -493,7 +493,7 @@ step << Mage
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Marryk Nurribit|r dentro
     .turnin 3114 >> Entregue Memorando Glífico << Gnome
     .train 1459 >> Aprenda |T135932:0|t[Inteligência Arcana]
-    .train 116 >> Treine |T135846:0|t[Seta de Gelo]
+    .train 116 >> Aprenda |T135846:0|t[Seta de Gelo]
     .target Marryk Nurribit
 step << Rogue
     .goto Dun Morogh,28.369,67.513
@@ -569,7 +569,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance !Hunter
 #name 6-11 Dun Morogh << !Hunter
 #displayname 6-12 Dun Morogh << Mage
@@ -756,7 +756,7 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
@@ -930,7 +930,7 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
@@ -1195,7 +1195,7 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith Tundra
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
@@ -1532,7 +1532,7 @@ step << Warrior
 step << Mage
     .goto Dun Morogh,47.498,52.076
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Magis Fagulhamanto|r dentro, no andar de cima
-    .train 118 >> Treine |T136071:0|t[Polimorfia]
+    .train 118 >> Aprenda |T136071:0|t[Polimorfia]
     .target Magis Sparkmantle
 step << Priest
     .goto Dun Morogh,47.342,52.190
@@ -1577,7 +1577,7 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.3
 step << Rogue
     #completewith next
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.29
@@ -1989,7 +1989,7 @@ step
     .goto 1426,67.687,60.059,45,0
     .goto 1426,68.958,59.357,45,0
     .goto 1426,70.475,59.420,45,0
-    .xp 10 >> Suba até o nível 10
+    .xp 10 >> Mate inimigos até atingir o nível 10
     .mob Rockjaw Skullthumper
 step << Priest/Rogue
     #completewith next
@@ -2005,7 +2005,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Hogral Bakkan|r na sala dos fundos
     .accept 2218 >> Aceite O Caminho para a Salvação
     .train 674 >> Aprenda |T132147:0|t[Empunhar Duas Armas]
-    .train 2983 >> Treine |T132307:0|t[Disparada]
+    .train 2983 >> Aprenda |T132307:0|t[Disparada]
     .target Hogral Bakkan
 step
     #optional
@@ -2081,7 +2081,7 @@ step
     .goto 1432,21.106,65.007,20,0
     .goto 1432,21.388,66.357,20,0
     .goto 1432,21.498,67.840
-    .subzone 924 >> Vá para Loch Modan pelo Portal do Sul << !Rogue !Warrior
+    .subzone 924 >> Atravesse o Desfiladeiro do Portão Sul para entrar em Loch Modan << !Rogue !Warrior
     .zone Loch Modan >> Viaje através do Portal Sul para Loch Modan << Rogue/Warrior
 step << !Rogue !Warrior
     .goto Loch Modan,22.071,73.127
@@ -2204,8 +2204,8 @@ step << !Mage !Rogue !Warrior !Warlock
 step << Mage/Rogue/Warrior/Warlock
     #label Hearthstove
     .goto Loch Modan,35.534,48.404
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeiro Fornalenha|r dentro
-    .home >> Defina sua Pedra de Retorno em Thelsamar << Rogue/Warrior/Warlock
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeiro Fornalenha|r lá dentro
+    .home >> Defina sua Pedra de Regresso em Thelsamar << Rogue/Warrior/Warlock
     .vendor >>|cRXP_BUY_Compre até 40|r |T132815:0|t[Leite Gelado] |cRXP_BUY_dele|r << !Rogue !Warrior
     .collect 1179,35 << Mage/Warlock
     .target Innkeeper Hearthstove
@@ -2591,7 +2591,7 @@ step << Priest/Paladin
     .goto Ironforge,25.800,75.500,-1
     .goto Ironforge,24.200,74.600,-1
     .goto Ironforge,23.800,71.800,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Ironforge|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Altaforja|r
     >>|cRXP_BUY_Compre os itens a seguir para entregas mais rápidas em Costa Negra em breve|r
     >>Se você não quiser ou não puder fazer isso, pule esta etapa
     >>|T133912:0|t[Garoupa da Costa Negra]
@@ -2607,7 +2607,7 @@ step << Priest/Paladin
     .goto Ironforge,25.800,75.500,-1
     .goto Ironforge,24.200,74.600,-1
     .goto Ironforge,23.800,71.800,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Ironforge|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Altaforja|r
     >>|cRXP_BUY_Compre|r |T133970:0|t|cRXP_LOOT_[Nacos de Carne de Javali]|r |cRXP_BUY_e/ou|r |T133970:0|t|cRXP_LOOT_[Acém de Lobo]|r |cRXP_BUY_para aumentar sua habilidade de|r |T133971:0|t[Culinária] |cRXP_BUY_mais tarde|r
     >>|cRXP_WARN_Você precisará de 50 em|r |T133971:0|t[Culinária] |cRXP_WARN_para uma missão em Vila Sombria mais tarde|r
     >>|cRXP_BUY_Compre os itens a seguir para entregas mais rápidas em Costa Negra em breve:|r
@@ -2868,7 +2868,7 @@ step << Rogue/Warrior
     .skill cooking,<1,1 --XX Shows if cooking skill is 1 or above
 step << Rogue/Warrior
     #completewith FlyMene
-    .hs >> Vá para Thelsamar
+    .hs >> Use a Pedra de Regresso para voltar a Thelsamar
     .bindlocation 2101,1
     .subzoneskip 2101
     .subzoneskip 144
@@ -2911,7 +2911,7 @@ step << Rogue/Warrior
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance Warlock
 #name 11-14 Elwynn Forest/Loch Modan
 #next 14-20 Névoa Rubra
@@ -3424,7 +3424,7 @@ step
 step
     .goto Redridge Mountains,30.590,59.410
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ariena Penafúria|r
-    .fp Redridge Mountains >> Aprenda a rota de voo para Montanhas Cristarrubra
+    .fp Redridge Mountains >> Pegue o ponto de voo das Montanhas Cristarrubra
     .fly Stormwind >> Voe para Ventobravo
     .target Ariena Stormfeather
 step
@@ -3551,7 +3551,7 @@ step << Warlock
     .use 6928
 step << Warlock
     .goto StormwindClassic,25.154,77.406
-    .use 6928 >> Mate o |cRXP_ENEMY_Emissário do Caos Invocado|r
+    .use 6928 >> Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1689,1 --Kill Summoned Voidwalker (x1)
     .mob Summoned Voidwalker
 step << Warlock
@@ -3612,7 +3612,7 @@ step
     .abandon 59 >> Abandon Cloth e Leather Armor.You won't complete this quest
 step
     #completewith FlyIF
-    .hs >> Use sua Pedra de Retorno em Loch Modan
+    .hs >> Use a Pedra de Regresso para voltar a Loch Modan
     .bindlocation 2101,1
     .subzoneskip 2101
     .subzoneskip 144
@@ -3875,7 +3875,7 @@ step
 step << Warlock
 #ah
     #optional
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Ironforge|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Altaforja|r
     >>|cRXP_BUY_Compre uma|r |T135144:0|t[Varinha Mágica Maior] |cRXP_BUY_se custar menos de 33s 40c|r
     .goto Ironforge,25.800,75.500,-1
     .goto Ironforge,24.200,74.600,-1
@@ -3904,7 +3904,7 @@ step << Warlock
     .money <0.7900
 step << Warlock
     #optional
-    +|cRXP_WARN_Equipe o|r |T135468:0|t[Varinha Fumegante]
+    +|cRXP_WARN_Equipe a|r |T135468:0|t[Varinha Fumegante]
     .use 5208
     .itemcount 5208,1
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<13.4
@@ -4187,7 +4187,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance Hunter
 #name 6-10 Dun Morogh (Caçador)
 #next 12-14 Costa Negra
@@ -4960,7 +4960,7 @@ step << Hunter
     .target Grif Wildheart
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .trainer >> Treine suas magias de classe
-    .accept 6064 >>Aceite Domando a Fera
+    .accept 6064 >>Aceite Domando a fera
 step << Hunter
     .goto Dun Morogh,48.3,56.9
     .use 15911 >>|cRXP_WARN_Use o|r |T132164:0|t[Bastão de Adestramento] |cRXP_WARN_em um|r |cRXP_ENEMY_Grande Rochetusco|r
@@ -4971,7 +4971,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6064 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6084 >>Aceite Domando a Fera
+    .accept 6084 >>Aceite Domando a fera
 step << Hunter
     .goto Dun Morogh,49.4,59.4
     .use 15913 >>|cRXP_WARN_Use o|r |T132164:0|t[Bastão de Adestramento] |cRXP_WARN_em um|r |cRXP_ENEMY_Leopardo da Neve|r
@@ -4982,7 +4982,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6084 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6085 >>Aceite Domando a Fera
+    .accept 6085 >>Aceite Domando a fera
 step << Hunter
     .goto Dun Morogh,50.4,59.7
     .use 15908 >>|cRXP_WARN_Use o|r |T132164:0|t[Bastão de Adestramento] |cRXP_WARN_em um|r |cRXP_ENEMY_Urso Garra de Gelo|r
@@ -4993,7 +4993,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Selvacuore|r
     .turnin 6085 >>Entregue Domando a fera
     .target Grif Wildheart
-    .accept 6086 >>Aceite Treinando a Fera
+    .accept 6086 >>Aceite Treinando a fera
 step << Hunter
     #completewith next
     .goto Dun Morogh,49.0,44.6,30,0
@@ -5012,7 +5012,7 @@ step << Hunter
 step << Hunter
     .goto Ironforge,61.442,88.232,15,0
 	.goto Ironforge,61.549,89.432
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thalgus Thunderfist|r no andar de baixo
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thalgus Punhostrondo|r no andar de baixo
     >>|cRXP_BUY_Compre|r |T135613:0|t[Cano de Atirar do Caçador] |cRXP_BUY_se conseguir pagar|r
     .collect 2511,1
     .money <0.1324
@@ -5028,7 +5028,7 @@ step << Hunter
     .goto Ironforge,70.86,85.83
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Bélia Granitrondo|r
     .trainer >> Treine as magias do seu mascote
-    .turnin 6086 >> Entregue Treinamento da Fera - Missão
+    .turnin 6086 >> Entregue Treinando a fera
     .target Belia Thundergranite
 step
     #completewith next
@@ -5055,7 +5055,7 @@ step
     .goto Ironforge,25.800,75.500,-1
     .goto Ironforge,24.200,74.600,-1
     .goto Ironforge,23.800,71.800,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Ironforge|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Altaforja|r
     >>|cRXP_BUY_Compre os itens a seguir para entregas mais rápidas em Costa Negra em breve|r
     >>Se você não quiser ou não puder fazer isso, pule esta etapa
     >>|T133912:0|t[Garoupa da Costa Negra]
@@ -5071,7 +5071,7 @@ step
     .goto Ironforge,25.800,75.500,-1
     .goto Ironforge,24.200,74.600,-1
     .goto Ironforge,23.800,71.800,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Ironforge|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Altaforja|r
     >>|cRXP_BUY_Compre|r |T133970:0|t|cRXP_LOOT_[Nacos de Carne de Javali]|r |cRXP_BUY_e/ou|r |T133970:0|t|cRXP_LOOT_[Acém de Lobo]|r |cRXP_BUY_para aumentar sua habilidade de|r |T133971:0|t[Culinária] |cRXP_BUY_mais tarde|r
     >>|cRXP_WARN_Você precisará de 50 em|r |T133971:0|t[Culinária] |cRXP_WARN_para uma missão em Vila Sombria mais tarde|r
     >>|cRXP_BUY_Compre os itens a seguir para entregas mais rápidas em Costa Negra em breve:|r

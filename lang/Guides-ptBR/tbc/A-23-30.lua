@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #xprate <1.5
 #name 23-24 Pantanal
@@ -391,7 +391,7 @@ step << Dwarf Paladin
 step << Dwarf Paladin
     .goto Wetlands,9.861,57.486
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Capitão Punhoforte|r
-    .turnin 464 >> Entregue Estandartes de Guerra
+    .turnin 464 >> Entregue Estandartes de guerra
     .target Captain Stoutfist
     .subzoneskip 150,1
 step << Dwarf Paladin
@@ -412,7 +412,7 @@ step << Dwarf Paladin
     .isQuestComplete 470
     .goto Wetlands,11.796,57.991
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Cida|r
-    .turnin 470 >> Entregue Cavando no Lodo
+    .turnin 470 >> Entregue Escavando a Gosma
     .target Sida
     .subzoneskip 150,1
 step << Dwarf Paladin
@@ -502,7 +502,7 @@ step
     .isQuestComplete 470
     .goto Wetlands,11.796,57.991
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Cida|r
-    .turnin 470 >> Entregue Cavando no Lodo
+    .turnin 470 >> Entregue Escavando a Gosma
     .target Sida
     .zoneskip Wetlands,1
 step
@@ -514,7 +514,7 @@ step
 step
     .goto Wetlands,9.861,57.486
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Capitão Punhoforte|r
-    .turnin 464 >> Entregue Estandartes de Guerra
+    .turnin 464 >> Entregue Estandartes de guerra
     .target Captain Stoutfist
     .zoneskip Wetlands,1
 step
@@ -621,18 +621,18 @@ step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
     .turnin 2999 >>Entregue Tomo of Divindade
-    .accept 1645 >>Aceite Tomo de Divindade
-    .turnin 1645 >>Entregue Tomo de Divindade
+    .accept 1645 >>Aceite Tomo da Divindade
+    .turnin 1645 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     .use 6916>>|cRXP_WARN_Use [|cRXP_LOOT_O Tomo da Divindade|r]| para iniciar a missão|r
-    .accept 1646 >>Aceite Tomo de Divindade
+    .accept 1646 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
-    .turnin 1646 >>Entregue Tomo de Divindade
-    .accept 1647 >>Aceite Tomo de Divindade
+    .turnin 1646 >>Entregue Tomo da Divindade
+    .accept 1647 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,21.643,36.199,20,0
     .goto Ironforge,23.401,62.898,20,0
@@ -641,10 +641,10 @@ step << Dwarf Paladin
     .goto Ironforge,26.719,69.884
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_João Turner|r
     >>|cRXP_FRIENDLY_John Turner|r patrulha o anel externo de Altaforja perto da Casa de Leilões
-    .turnin 1647 >>Entregue Tomo de Divindade
-    .accept 1648 >>Aceite Tomo de Divindade
-    .turnin 1648 >>Entregue Tomo de Divindade
-    .accept 1778 >>Aceite Tomo de Divindade
+    .turnin 1647 >>Entregue Tomo da Divindade
+    .accept 1648 >>Aceite Tomo da Divindade
+    .turnin 1648 >>Entregue Tomo da Divindade
+    .accept 1778 >>Aceite Tomo da Divindade
     .unitscan John Turner
 step << Dwarf Paladin
     .goto Ironforge,25.27,1.53,9,0
@@ -652,19 +652,19 @@ step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r para cima
     .target Tiza Battleforge
-    .turnin 1778 >>Entregue Tomo de Divindade
-    .accept 1779 >>Aceite Tomo de Divindade
+    .turnin 1778 >>Entregue Tomo da Divindade
+    .accept 1779 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r
     .target Muiredon Battleforge
-    .turnin 1779 >>Entregue Tomo de Divindade
-    .accept 1783 >>Aceite Tomo de Divindade
+    .turnin 1779 >>Entregue Tomo da Divindade
+    .accept 1783 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,18.10,51.60
     .isQuestAvailable 1785
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Estalajadeiro Aguardente|r
-    .home Ironforge >> Defina sua Pedra de Regresso em Ironforge
+    .home Ironforge >> Defina sua Pedra de Regresso a Altaforja
     .target Innkeeper Firebrew
     .bindlocation 1537
 step << Dwarf Paladin
@@ -683,8 +683,8 @@ step << Dwarf Paladin
     .goto Dun Morogh,78.321,58.088
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Narm Faulk|r
     .use 6866
-    .turnin 1783 >>Entregue Tomo de Divindade
-    .accept 1784 >>Aceite Tomo de Divindade
+    .turnin 1783 >>Entregue Tomo da Divindade
+    .accept 1784 >>Aceite Tomo da Divindade
     .target Narm Faulk
 step << Dwarf Paladin
     .goto Dun Morogh,77.3,60.5,20,0
@@ -694,7 +694,7 @@ step << Dwarf Paladin
     .mob Dark Iron Spy
 step << Dwarf Paladin
 	#completewith TurnInScript
-    .hs >> Voe para Ironforge
+    .hs >> Use a Pedra de Regresso para Altaforja
     .zoneskip Ironforge
     .bindlocation 1537,1
 step << Dwarf Paladin
@@ -705,18 +705,18 @@ step << Dwarf Paladin
     #label TurnInScript
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r
-    .turnin 1784 >>Entregue Tomo de Divindade
-    .accept 1785 >>Aceite Tomo de Divindade
+    .turnin 1784 >>Entregue Tomo da Divindade
+    .accept 1785 >>Aceite Tomo da Divindade
     .target Muiredon Battleforge
 step << Dwarf Paladin
     .goto Ironforge,27.63,12.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
-    .turnin 1785 >>Entregue Tomo de Divindade
+    .turnin 1785 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step << NightElf/Draenei
     .goto Ironforge,55.491,47.751
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
     .zoneskip Wetlands
     .zoneskip Elwynn Forest
@@ -764,7 +764,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #name 24-27 Montanhas Cristarrubra/Bosque do Crepúsculo
 #subgroup RestedXP Aliança 20-32
@@ -812,7 +812,7 @@ step << Rogue
     .isQuestAvailable 2359 -- only setting HS if need to complete poison quest still
     .goto StormwindClassic,52.623,65.701
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeira Cristine|r
-    .home >> Defina sua Pedra de Retorno em Ventobravo
+    .home >> Defina sua Pedra de Regresso para a Cidade de Ventobravo
     .target Innkeeper Allison
     .bindlocation 1519
 step << Paladin
@@ -825,40 +825,40 @@ step << Paladin
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .accept 1641 >> Aceite Tomo de Divindade
-    .turnin 1641 >> Entregue Tomo de Divindade
+    .accept 1641 >> Aceite Tomo da Divindade
+    .turnin 1641 >> Entregue Tomo da Divindade
     .target Duthorian Rall
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|cRXP_WARN_Use [|cRXP_LOOT_O Tomo da Divindade|r]| para iniciar a missão|r
-    .accept 1642 >>Aceite Tomo de Divindade
+    .accept 1642 >>Aceite Tomo da Divindade
     .use 6775
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .turnin 1642 >>Entregue Tomo de Divindade
-    .accept 1643 >>Aceite Tomo de Divindade
+    .turnin 1642 >>Entregue Tomo da Divindade
+    .accept 1643 >>Aceite Tomo da Divindade
     .target Duthorian Rall
 step << Human Paladin
     .goto StormwindClassic,57.08,61.74
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Stephanie Turner|r
-    .turnin 1643 >> Entregue Tomo de Divindade
-    .accept 1644 >> Aceite Tomo de Divindade
-    .turnin 1644 >> Entregue Tomo de Divindade
-    .accept 1780 >> Aceite Tomo de Divindade
+    .turnin 1643 >> Entregue Tomo da Divindade
+    .accept 1644 >> Aceite Tomo da Divindade
+    .turnin 1644 >> Entregue Tomo da Divindade
+    .accept 1780 >> Aceite Tomo da Divindade
     .target Stephanie Turner
 step << Human Paladin
     .goto StormwindClassic,40.1,29.9
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .turnin 1780 >>Entregue Tomo de Divindade
+    .turnin 1780 >>Entregue Tomo da Divindade
     .target Duthorian Rall
-    .accept 1781 >>Aceite Tomo de Divindade
+    .accept 1781 >>Aceite Tomo da Divindade
 step << Human Paladin
     .goto StormwindClassic,38.7,26.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gazin Tenorm|r
-    .turnin 1781 >>Entregue Tomo de Divindade
+    .turnin 1781 >>Entregue Tomo da Divindade
     .target Gazin Tenorm
-    .accept 1786 >>Aceite Tomo de Divindade
+    .accept 1786 >>Aceite Tomo da Divindade
 step << Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Duthorian Rall|r. Ele lhe dará o [|cRXP_LOOT_Tomo do Valor|r]
@@ -1010,7 +1010,7 @@ step
 step << Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mumu Ardelado|r
     .goto Stormwind City,57.00,72.88
-    .bankdeposit 23750 >> Deposite os itens a seguir no banco: << Shaman
+    .bankdeposit 23750 >> Deposite os seguintes itens no seu banco: << Shaman
     >>|T132824:0|t[Cheio Bota Bolsa] << Shaman -- 23750
     .target Newton Burnside
 step << !Human !Warlock
@@ -1056,7 +1056,7 @@ step
 step
     .goto Redridge Mountains,30.590,59.410
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ariena Penafúria|r
-    .fp Redridge Mountains >> Aprenda a rota de voo para Montanhas Cristarrubra
+    .fp Redridge Mountains >> Pegue o ponto de voo das Montanhas Cristarrubra
     .target Ariena Stormfeather
     .zoneskip Redridge Mountains,1
 step
@@ -1225,7 +1225,7 @@ step
     .goto Duskwood,77.992,48.328
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Herb Bibelocai|r
     .vendor >> |cRXP_BUY_Compre um|r [Tubo de Bronze]
-    >>|cRXP_WARN_Este é um item de suprimento limitado. Pule este passo se |cRXP_FRIENDLY_Herb Bibelocai|r não tem um|r
+    >>|cRXP_WARN_Este item tem estoque limitado. Pule esta etapa se |cRXP_FRIENDLY_Herb Bibelocai|r não tem nenhum|r
     .bronzetube--skips the step if you have a bronze tube
     .target Herble Baubbletump
 step
@@ -1252,7 +1252,7 @@ step
 	#completewith HistoryBook1
     >>|cRXP_WARN_Se você pega |T133741:0|t[|cRXP_LOOT_Livro de História Antiga|r] comece a missão. Este é um drop de toda a zona em Floresta do Crepúsculo|r
 	.collect 2794,1,337 --An Old History Book (1)
-	.accept 337 >> Aceite An Old History Livro
+	.accept 337 >> Aceite Um Velho Livro de História
     .use 2794 --An Old History Book
 step
 	#completewith next
@@ -1299,12 +1299,12 @@ step
 step
     .goto Duskwood,18.203,56.215
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Medrisco|r
-    .turnin 163 >> Entregue Colina do Corvo
+    .turnin 163 >> Entregue Monte Corvo
     .accept 5 >> Aceite Barriga Roncante do Medrisco
     .target Jitters
 step
 	.goto Duskwood,7.78,34.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sven Yorgen|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Noel Figueira|r
     .turnin 164 >> Entregue Entrega para Noel
     .accept 95 >> Aceite A vingança de Noel
     .target Sven Yorgen
@@ -1411,7 +1411,7 @@ step
     .mob Green Recluse
     .mob Black Widow Hatchling
 step
-    >>Clique em |cRXP_PICK_A Sepultura Desgastada|r
+    >>Clique na |cRXP_PICK_Velha Lápide|r
     .goto Duskwood,17.72,29.07
     .accept 225 >> Aceite A Velha Lápide
 step
@@ -1425,10 +1425,10 @@ step --xx
 step << Rogue
     #optional
     #completewith TowerKey
-    +|cRXP_WARN_==PRESTE ATENÇÃO NA SEÇÃO A SEGUIR==|r
+    +|cRXP_WARN_==PRESTE ATENÇÃO À PRÓXIMA SEÇÃO==|r
     >>Pressione Escape, depois vá em -> Opções -> Controles
     >>Marque "Ativar Tecla de Interação" e vincule a opção "Interagir com o Alvo" a uma tecla
-    >>|cRXP_WARN_Além disso, é recomendado que você ative Placas de Nome de Inimigos (Tecla Padrão: V) pois permite que você veja inimigos atrás de alguns cantos dentro da torre|r
+    >>|cRXP_WARN_Além disso, é recomendável ativar as placas de nome dos inimigos (tecla padrão: V), pois isso permite ver os inimigos atrás de alguns cantos dentro da torre.|r
 step << Rogue
     .goto Westfall,68.50,70.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Agente Marta Hari|r
@@ -1515,7 +1515,7 @@ step << Druid
 step << Druid
     .goto Moonglade,56.209,30.636
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Dendrite Stellardor|r
-    .turnin 272 >> Entregue Julgamento do Leão-marinho
+    .turnin 272 >> Entregue a Provação do Leão-marinho
     .accept 5061 >> Aceite Forma aquática
     .target Dendrite Starblaze
 step << Druid
@@ -1615,7 +1615,7 @@ step << Rogue
     #requires AntiVenomEnd2
     .goto StormwindClassic,75.78,59.84
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre Mathias Shaw|r
-    >>|cRXP_WARN_Lembre-se de equipar novamente sua arma principal se você trocou para uma|r |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
+    >>|cRXP_WARN_Lembre-se de reequipar sua arma principal caso você tenha trocado para uma|r |T135641:0|t[Adaga] |cRXP_WARN_anteriormente|r << Rogue
     .turnin 2359 >> Entregue A Torre de Klaven
     .target Master Mathias Shaw
 step << Rogue
@@ -1629,7 +1629,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeira Brunê|r
     >>Se você acabou de concluir sua missão de Veneno, defina sua Pedra de Regresso para Vila Sombria
     >>Se a sua Pedra de Regresso já estiver definida para Vila Sombria, pule esta etapa
-    .home >> Defina sua Pedra de Retorno em Darkshire
+    .home >> Defina sua Pedra de Regresso para Vila Sombria
     .target Innkeeper Trelayne
     --xx nosubzone. check on ptr
 
@@ -1715,18 +1715,18 @@ step
     .target Commander Althea Ebonlocke
 step
     #sticky
-    .destroy 2154 >> Pegue o |T133741:0|t[A História de Morgan Ladimore]
+    .destroy 2154 >> Exclua a |T133741:0|t[A História de Morgan Ladimore]
 step
     .goto Duskwood,75.81,45.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Madame Eva|r
-    .turnin 148 >> Entregue Suprimentos de Vila Sombria
+    .turnin 148 >> Entregue Suprimentos da Vila Sombria
     .target Madame Eva
     .accept 149 >> Aceite Linha de Cabelo de Fantasma
 step
     .goto Duskwood,77.992,48.328
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Herb Bibelocai|r
     .vendor >> |cRXP_BUY_Compre um|r [Tubo de Bronze]
-    >>|cRXP_WARN_Este é um item de suprimento limitado. Pule este passo se |cRXP_FRIENDLY_Herb Bibelocai|r não tem um|r
+    >>|cRXP_WARN_Este item tem estoque limitado. Pule esta etapa se |cRXP_FRIENDLY_Herb Bibelocai|r não tem nenhum|r
     .bronzetube--skips the step if you have a bronze tube
     .target Herble Baubbletump
 step
@@ -1753,13 +1753,13 @@ step
     .goto Duskwood,81.98,59.08
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com a |cRXP_FRIENDLY_Maria Cega|r
     .turnin 149 >> Entregue Linha de Cabelo de Fantasma
-    .accept 154 >> Aceite Devolva o Pente
+    .accept 154 >> Aceite Devolva o pente
     .target Blind Mary
 step
 	#completewith next
     >>|cRXP_WARN_Se você pega |T133741:0|t[|cRXP_LOOT_Livro de História Antiga|r] comece a missão. Este é um drop de toda a zona em Floresta do Crepúsculo|r
 	.collect 2794,1,337 --An Old History Book (1)
-	.accept 337 >> Aceite An Old History Livro
+	.accept 337 >> Aceite Um Velho Livro de História
     .use 2794 --An Old History Book
 step
     .goto Duskwood,79.73,70.64,30,0
@@ -1808,7 +1808,7 @@ step << Hunter/Warrior/Paladin
     .unitscan Mor'Ladim
 step
     .goto Duskwood,7.78,34.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sven Yorgen|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Noel Figueira|r
     .turnin 230 >> Entregue Acampamento do Noel
     .target Sven Yorgen
     .accept 262 >> Aceite O Vulto Sombrio
@@ -1859,7 +1859,7 @@ step << Warrior/Paladin
     .goto Duskwood,73.77,44.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Taberneiro Oseias|r
     .turnin 158 >> Entregue Suco de Zumbi
-    .accept 156 >> Aceite Flores do Mal
+    .accept 156 >> Aceite Coleta de flores do mal
     .turnin 266 >> Entregue Pergunte na Estalagem
     .accept 453 >> Aceite À procura do Vulto Sombrio
     .target Tavernkeep Smitts
@@ -1884,8 +1884,8 @@ step << Warrior/Paladin
     #optional
     .isOnQuest 231
     .goto Duskwood,17.72,29.07
-    >>Clique em |cRXP_PICK_A Sepultura Desgastada|r
-    .turnin 231 >> Entregue Amor de Filha
+    >>Clique na |cRXP_PICK_Velha Lápide|r
+    .turnin 231 >> Entregue Amor de filha
 step
     #completewith BlackrockChampion
     .goto Westfall,56.55,52.64
@@ -1906,7 +1906,7 @@ step
     .target Marshal Marris
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Oficial Marris|r
     .accept 19 >> Aceite Tharil'zun
-    .accept 115 >> Aceite Magia das Sombras
+    .accept 115 >> Aceite Magia Sombria
 	.isQuestTurnedIn 20
     .maxlevel 27
 step
@@ -1929,7 +1929,7 @@ step
 step
     #label fangore
     .goto Redridge Mountains,80.17,37.05
-    >>Mate for his |cRXP_LOOT_Paw|r
+    >>Mate |cRXP_ENEMY_Tenente Mordente|r. Saqueie-o para obter sua |cRXP_LOOT_Pata|r
     >>|cRXP_ENEMY_Tenente Mordente|r |cRXP_WARN_entrará em combate com 2 adicional|r |cRXP_ENEMY_Gnolls|r
     >>|cRXP_ENEMY_Tenente Mordente|r |cRXP_WARN_é imune a dano de Sombra. Certifique-se de que há membros do grupo que possam ajudar; caso contrário, você pode pular esta etapa|r << Warlock/Priest
     .complete 180,1 -- Fangore's Paw (1)
@@ -1982,7 +1982,7 @@ step
     #label Gath
     .group 2
     .goto Redridge Mountains,69.599,55.797
-    >>Entre na casa de Stonewatch Keep
+    >>Entre na Fortaleza Vigia de Pedra
     >>Mate |cRXP_ENEMY_Gath'Ilzogg|r. Saqueie-o para obter seu |cRXP_LOOT_Cabeça|r
     .complete 169,1 -- Head of Gath'Ilzogg
     .mob Gath'Ilzogg
@@ -1995,7 +1995,7 @@ step
     .isOnQuest 115
 step
     .goto Redridge Mountains,63.246,49.840
-    >>Clique em |cRXP_PICK_An Vazio Jar|r no barril no topo da Torre Pedra-Vigia
+    >>Clique |cRXP_PICK_Um Frasco Vazio|r no barril no topo da Torre Vigia de Pedra
     >>|cRXP_WARN_Não aceite o acompanhamento.|r
     .turnin 248 >> Entregue Vendo além
     .isOnQuest 248
@@ -2009,7 +2009,7 @@ step
     .goto Redridge Mountains,28.388,12.562
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Cabo Keeshan|r nos fundos da Pedra do Rendedor
     >>|cRXP_WARN_Pule este passo se ele não estiver lá|r
-    .accept 219 >> Aceite Missing In Action
+    .accept 219 >> Aceite Desaparecidos em ação
     .target Corporal Keeshan
     .zoneskip Redridge Mountains,1
 step
@@ -2046,7 +2046,7 @@ step
 step
     .goto Redridge Mountains,29.71,44.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Meirinho Conacher|r
-    .turnin 91 >> Entregue Solomon's Law
+    .turnin 91 >> Entregue A lei de Salomão
     .isQuestComplete 91
     .target Bailiff Conacher
 step
@@ -2113,7 +2113,7 @@ step
     .goto Duskwood,73.77,44.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Taberneiro Oseias|r
     .turnin 158 >> Entregue Suco de Zumbi
-    .accept 156 >> Aceite Flores do Mal
+    .accept 156 >> Aceite Coleta de flores do mal
     .turnin 266 >> Entregue Pergunte na Estalagem
     .accept 453 >> Aceite À procura do Vulto Sombrio
     .target Tavernkeep Smitts
@@ -2140,13 +2140,13 @@ step
     .goto Duskwood,61.2,46.0,60,0
     .goto Duskwood,67.6,46.6,60,0
     .goto Duskwood,63.6,41.2,60,0
-	>>Mate |cRXP_ENEMY_Nightbane Shadow Weavers|r
+	>>Mate |cRXP_ENEMY_Teces-sombras Nocturno|r
     .complete 173,1 --6/6 Nightbane Shadow Weaver slain
 	.mob Nightbane Shadow Weaver
 step
     .goto Duskwood,75.302,48.046
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Petrônio|r
-    .turnin 173 >> Entregue Worgen na Floresta
+    .turnin 173 >> Entregue Worgens na floresta
     .accept 221 >> Aceite Worgen na Floresta
     .target Calor
 step
@@ -2159,14 +2159,14 @@ step
 	#completewith HistoryB3
     >>|cRXP_WARN_Se você pega |T133741:0|t[|cRXP_LOOT_Livro de História Antiga|r] comece a missão. Este é um drop de toda a zona em Floresta do Crepúsculo|r
 	.collect 2794,1,337 --An Old History Book (1)
-	.accept 337 >> Aceite An Old History Livro
+	.accept 337 >> Aceite Um Velho Livro de História
     .use 2794 --An Old History Book
 step
     .goto Duskwood,18.37,56.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Medrisco|r
-    .turnin 453 >> Entregue Procurando o Vulto Sombrio
+    .turnin 453 >> Entregue À procura do Vulto Sombrio
     .accept 268 >> Aceite Respostas a Noel
-    .turnin 240 >> Entregue Devolver para Medrisco
+    .turnin 240 >> Entregue Fale novamente com Medrisco
     .target Jitters
 step
     #loop
@@ -2196,19 +2196,19 @@ step
     .mob +Skeletal Horror
 step
     .goto Duskwood,7.78,34.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sven Yorgen|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Noel Figueira|r
     .turnin 268 >> Entregue Respostas a Noel
     .accept 323 >> Aceite Prova de valor
     .target Sven Yorgen
 step
     .isOnQuest 231
     .goto Duskwood,17.72,29.07
-    >>Clique em |cRXP_PICK_A Sepultura Desgastada|r
-    .turnin 231 >> Entregue Amor de Filha
+    >>Clique na |cRXP_PICK_Velha Lápide|r
+    .turnin 231 >> Entregue Amor de filha
 step
     .goto Duskwood,16.01,38.79
     >>Mate |cRXP_ENEMY_Saqueadores Descarnado|r, |cRXP_ENEMY_Curandeiros Descarnado|r e |cRXP_ENEMY_Guardadores Descarnado|r
-    >>|cRXP_WARN_Entre nas Catacumbas de Madeira do Amanhecer para os|r |cRXP_ENEMY_Descarnados Guardiões|r
+    >>|cRXP_WARN_Entre nas Catacumbas do Bosque da Aurora para encontrar os|r |cRXP_ENEMY_Guardadores Descarnados|r
     .complete 323,1 -- Skeletal Raider slain (15)
     .mob +Skeletal Raider
     .complete 323,2 -- Skeletal Healer slain (3)
@@ -2227,8 +2227,8 @@ step
 step
     #label HistoryB3
     .goto Duskwood,7.78,34.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sven Yorgen|r
-    .turnin 323 >> Entregue Provando Seu Valor
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Noel Figueira|r
+    .turnin 323 >> Entregue Prova de valor
     .accept 269 >> Aceite Em busca da sabedoria
     .target Sven Yorgen
 step << Warrior/Paladin
@@ -2280,8 +2280,8 @@ step << Warrior/Paladin
     #optional
     .isOnQuest 231
     .goto Duskwood,17.72,29.07
-    >>Clique em |cRXP_PICK_A Sepultura Desgastada|r
-    .turnin 231 >> Entregue Amor de Filha
+    >>Clique na |cRXP_PICK_Velha Lápide|r
+    .turnin 231 >> Entregue Amor de filha
 step
 #completewith RunStocks
 .dungeon Stockades
@@ -2301,7 +2301,7 @@ step << Warrior
     .target Lyria Du Lac
 step << Paladin
     .goto Elwynn Forest,41.096,66.041
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Irmão Guilhermino|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Irmão Guilhermino|r
     .trainer >> Treine suas magias de classe
     .target Brother Wilhelm
 step
@@ -2397,7 +2397,7 @@ step
     .goto Stormwind City,39.108,27.861
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Bispo Palhares|r
     .turnin 269 >> Entregue Em busca da sabedoria
-    .accept 270 >> Aceite A Esquadra Naufragada
+    .accept 270 >> Aceite A esquadra naufragada
     .target Bishop Farthing
 step
 .dungeon Stockades
@@ -2574,9 +2574,9 @@ step
 step
     .goto Stormwind City,74.182,7.465
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Milton Resma|r
-    >>|cRXP_WARN_Se você encontrou |T133741:0|t[|cRXP_LOOT_An Old History Livro|r] você pode entregá-lo|r
-    .accept 337 >> Aceite An Old History Livro
-    .turnin 337 >> Entregue An Old History Livro
+    >>|cRXP_WARN_Se você encontrou |T133741:0|t[|cRXP_LOOT_Um Velho Livro de História|r] você pode entregá-lo|r
+    .accept 337 >> Aceite Um Velho Livro de História
+    .turnin 337 >> Entregue Um velho livro de história
     .use 2794 -- An Old History Book
     .itemcount 2794,1 -- An Old History Book (1)
     .target Milton Sheaf
@@ -2748,7 +2748,7 @@ step << !Mage
     #completewith next
     .goto StormwindClassic,61.149,11.568,25,0
     .goto StormwindClassic,64.0,8.10
-    .zone Ironforge >> Entre no Bondinho Deeprun. Pegue o Bondinho para Ironforge
+    .zone Ironforge >> Entre no Bonde Subterrâneo. Pegue o bonde até Altaforja
 step
 #xprate <1.5
 .dungeon !Gnomer
@@ -2978,7 +2978,7 @@ step
 -- Turn ins:
 step
 .dungeon Gnomer
-    .hs >> Voe para Ironforge
+    .hs >> Use a Pedra de Regresso para Altaforja
     .zoneskip Dun Morogh
     .zoneskip Ironforge
     .bindlocation 1537,1
@@ -3082,7 +3082,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #xprate <1.5
 #name 27-30 Pantanal/Contraforte de Eira dos Montes
@@ -3094,13 +3094,13 @@ step
     .goto Wetlands,8.359,58.526
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Carlos Borba|r
     .turnin 279 >> Entregue Garras das Profundezas
-    .accept 281 >> Aceite O Que É Nosso de Direito
+    .accept 281 >> Aceite O que é nosso de direito
     .target Karl Boran
 step
     .isQuestTurnedIn 279
     .goto Wetlands,8.359,58.526
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Carlos Borba|r
-    .accept 281 >> Aceite O Que É Nosso de Direito
+    .accept 281 >> Aceite O que é nosso de direito
     .target Karl Boran
 step
     .goto Wetlands,8.6,55.8
@@ -3118,7 +3118,7 @@ step
     .goto Wetlands,8.6,55.8
     .target James Halloran
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Iago Halberque|r
-    .accept 471 >> Aceite Deveres do Aprendiz
+    .accept 471 >> Aceite Deveres de aprendiz
     .isQuestTurnedIn 484
 step
     #optional
@@ -3165,7 +3165,7 @@ step
     .goto Wetlands,10.84,55.89
     .target Harlo Barnaby
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lépore Barnabé|r
-    .accept 472 >> Aceite Queda of Dun Modr
+    .accept 472 >> Aceite Queda de Dun Modr
 step
     .isQuestTurnedIn 464
     .goto Wetlands,9.861,57.486
@@ -3181,19 +3181,19 @@ step
     .isQuestTurnedIn 279
     .goto Wetlands,13.513,41.384
     >>Clique no |cRXP_PICK_Caixote Danificado|r no chão
-    .turnin 281 >> Entregue O Que É Nosso de Direito
-    .accept 284 >> Aceite A Busca Continua
+    .turnin 281 >> Entregue O que é nosso de direito
+    .accept 284 >> Aceite A busca continua
 step
     .isQuestTurnedIn 281
     .goto Wetlands,13.608,38.214
-    >>Clique em |cRXP_PICK_Barril Selado|r no chão
+    >>Clique no |cRXP_PICK_Barril Lacrado|r no chão
     .turnin 284 >> Entregue A busca continua
     .accept 285 >> Aceite Vasculhe mais cabanas
 step
     .isQuestTurnedIn 284
     .goto Wetlands,13.945,34.809
     >>Clique no |cRXP_PICK_Barril meio enterrado|r no chão
-    .turnin 285 >> Entregue Vasculhe Mais Cabanas
+    .turnin 285 >> Entregue Vasculhe mais cabanas
     .accept 286 >> Aceite Devolva a estatueta
 step
     .goto Wetlands,14.00,29.80
@@ -3263,7 +3263,7 @@ step
     .target Ormer Ironbraid
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Prospector Whelgar|r
-    .accept 299 >> Aceite Uncovering the Past
+    .accept 299 >> Aceite Desvendando o passado
     .goto Wetlands,38.809,52.386
     .target Prospector Whelgar
 step
@@ -3385,7 +3385,7 @@ step
     .accept 275 >> Aceite Pústulas na terra
 step
     .goto Wetlands,64.78,75.31
-    >>Saqueie |cRXP_LOOT_Musquash Root|r no chão
+    >>Saqueie o |cRXP_LOOT_Raiz Almiscarada|r no chão
     .complete 335,2 -- Musquash Root
 step << Druid
 	#completewith next
@@ -3426,7 +3426,7 @@ step
     .isQuestComplete 470
     .goto Wetlands,11.796,57.991
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Cida|r
-    .turnin 470 >> Entregue Cavando no Lodo
+    .turnin 470 >> Entregue Escavando a Gosma
     .target Sida
 step
     .isOnQuest 286
@@ -3438,7 +3438,7 @@ step
     #label MenethilTurnins
     .goto Wetlands,8.54,55.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Iago Halberque|r
-    .turnin 471 >>Entregue Deveres do Aprendiz
+    .turnin 471 >>Entregue Deveres de aprendiz
     .target James Halloran
     .isQuestComplete 471
 step
@@ -3476,13 +3476,13 @@ step
 step
     .isQuestTurnedIn 464
     .goto Wetlands,47.45,47.01
-    >>Clique na |cRXP_PICK_Catapulta Presa do Dragão|r
+    >>Clique em |cRXP_PICK_Catapulta Presa do Dragão|r
     .turnin 465 >>Entregue A artimanha de Nek'rosh
     .accept 474 >>Aceite Derrotar Nek'rosh
 step
     .isQuestTurnedIn 474
     .goto Wetlands,47.45,47.01
-    >>Clique na |cRXP_PICK_Catapulta Presa do Dragão|r
+    >>Clique em |cRXP_PICK_Catapulta Presa do Dragão|r
     .accept 474 >>Aceite Derrotar Nek'rosh
 step
     .isOnQuest 474
@@ -3559,7 +3559,7 @@ step
 step
     .goto Wetlands,49.803,18.257
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trançalonga, o Austero|r
-    .turnin 304 >> Entregue Uma Tarefa Sombria
+    .turnin 304 >> Entregue Uma tarefa cruel
     .target Longbraid the Grim
     .isQuestComplete 304
 step
@@ -3573,13 +3573,13 @@ step
     .goto Wetlands,51.115,8.156,15,0
     .goto Wetlands,51.287,7.953
     >>Desça pelas escadas em espiral na ponte
-    >>Clique em |cRXP_PICK_Cadáver de Ebenezer Rustlocke|r
-    .turnin 631 >>Entregue A Ponte de Thandol
+    >>Clique no |cRXP_PICK_Cadáver de Ebenezer Ferratranca|r
+    .turnin 631 >>Entregue A Ponte Thandol
     .accept 632 >>Aceite a Ponte de Thandol
 step
     .goto Wetlands,49.908,18.233
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rhag Garmason|r
-    .turnin 632 >>Entregue A Ponte de Thandol
+    .turnin 632 >>Entregue A Ponte Thandol
     .accept 633 >>Aceite a Ponte de Thandol
     .target Rhag Garmason
 step
@@ -3608,7 +3608,7 @@ step
     #label PleaTurnin
     .goto Wetlands,49.908,18.233
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rhag Garmason|r
-    .turnin 633 >>Entregue A Ponte de Thandol
+    .turnin 633 >>Entregue A Ponte Thandol
     .accept 634 >>Aceite Súplica à Aliança
     .target Rhag Garmason
 step
@@ -3628,21 +3628,21 @@ step
 step
     .goto Hillsbrad Foothills,50.71,58.76,15,0
     .goto Hillsbrad Foothills,52.09,58.70
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Mestre-cervejeiro Podrágua|r no porão
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre-cervejeiro Podrágua|r no porão
     >>|cRXP_WARN_Se você falhar nesta missão com limite de tempo, abandone-a e pule esta etapa|r
     .turnin 647 >>Entregue Pinga de Mackreel
     .target Brewmeister Bilger
     .isOnQuest 647
 step << Hunter
     .goto Hillsbrad Foothills,51.465,58.386
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .accept 536 >> Aceite Descendo a Costa
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
+    .accept 536 >> Aceite Desceu pro mar
     .target Lieutenant Farren Orinelle
 step
     .isOnQuest 538
     .goto Hillsbrad Foothills,50.570,57.093
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Historiador Dibbs|r
-    .turnin 538 >> Entregue em Costa Sul
+    .turnin 538 >> Entregue Costa Sul
     .target Loremaster Dibbs
 step
     #completewith SSFP
@@ -3667,16 +3667,16 @@ step << Hunter
     .goto Hillsbrad Foothills,40.51,69.30,50,0
     .goto Hillsbrad Foothills,36.09,69.50,50,0
     .goto Hillsbrad Foothills,44.69,67.24,50,0
-    >>Mate os |cRXP_ENEMY_Torn Fin Tidehunters|r e os |cRXP_ENEMY_Torn Fin Oracles|r
+    >>Mate |cRXP_ENEMY_Caçadores da Maré da Barbatana Rasgada|r e |cRXP_ENEMY_Oráculos Rancapina|r
     .complete 536,1 --10/10 Torn Fin Tidehunter slain
     .mob +Torn Fin Tidehunter
     .complete 536,2 --10/10 Torn Fin Oracle slain
     .mob +Torn Fin Oracle
 step << Hunter
     .goto Hillsbrad Foothills,51.465,58.386
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .turnin 536 >> Entregue Descendo a Costa
-    .accept 559 >> Aceite As Provas de Farren
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
+    .turnin 536 >> Entregue Desceu pro mar
+    .accept 559 >> Aceite A Prova de Farren
     .target Lieutenant Farren Orinelle
 step << Hunter
     #loop
@@ -3691,7 +3691,7 @@ step << Hunter
     .goto Hillsbrad Foothills,28.81,73.18,50,0
     .goto Hillsbrad Foothills,24.84,70.21,50,0
     .goto Hillsbrad Foothills,33.19,69.10,50,0
-    >>Mate os |cRXP_ENEMY_Torn Fin Tidehunters|r, os |cRXP_ENEMY_Torn Fin Oracles|r, os |cRXP_ENEMY_Torn Fin Coastrunners|r e os |cRXP_ENEMY_Torn Fin Muckdwellers|r. Saqueie-os para obter |cRXP_LOOT_Cabeças|r
+    >>Mate |cRXP_ENEMY_Caçamarés Rancapina|r, |cRXP_ENEMY_Oráculos Rancapina|r, |cRXP_ENEMY_Correcostas Rancapina|r e |cRXP_ENEMY_Moralodos Rancapina|r. Pegue as |cRXP_LOOT_Cabeças|r deles
     .complete 559,1 --10/10 Murloc Head
     .mob Torn Fin Muckdweller
     .mob Torn Fin Coastrunner
@@ -3699,21 +3699,21 @@ step << Hunter
     .mob Torn Fin Oracle
 step << Hunter
     .goto Hillsbrad Foothills,51.465,58.386
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .turnin 559 >> Entregue Farren's Proof
-    .accept 560 >> Aceite As Provas de Farren
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
+    .turnin 559 >> Entregue A prova de Fárrio
+    .accept 560 >> Aceite A Prova de Farren
     .target Lieutenant Farren Orinelle
 step << Hunter
     .goto Hillsbrad Foothills,49.473,58.732
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Delegado Trilharrubra|r
-    .turnin 560 >> Entregue Farren's Proof
-    .accept 561 >> Aceite As Provas de Farren
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Delegado Trilharrubra|r
+    .turnin 560 >> Entregue A prova de Fárrio
+    .accept 561 >> Aceite A Prova de Farren
     .target Marshal Redpath
 step << Hunter
     .goto Hillsbrad Foothills,51.465,58.386
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .turnin 561 >> Entregue Farren's Proof
-    .accept 562 >> Aceite Rumo a Ventobravo!
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
+    .turnin 561 >> Entregue A prova de Fárrio
+    .accept 562 >> Aceite Ventobravo, avante!
     .target Lieutenant Farren Orinelle
 step << Hunter
     #loop
@@ -3728,16 +3728,16 @@ step << Hunter
     .goto Hillsbrad Foothills,59.55,73.43,60,0
     .goto Hillsbrad Foothills,56.97,67.01,60,0
     >>Mate os |cRXP_ENEMY_Daggerspine Shorehunters|r e os |cRXP_ENEMY_Daggerspine Sirens|r
-    >>|cRXP_WARN_Você pode precisar nadar para a água para obtê-los|r
+    >>|cRXP_WARN_Talvez seja necessário nadar água adentro para encontrá-los|r
     .complete 562,1 --10/10 Daggerspine Shorehunter
     .mob +Daggerspine Shorehunter
     .complete 562,2 --10/10 Daggerspine Siren
     .mob +Daggerspine Siren
 step << Hunter
     .goto Hillsbrad Foothills,51.465,58.386
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .turnin 562 >> Entregue Rumo a Ventobravo!
-    .accept 563 >> Aceite Reassignment
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
+    .turnin 562 >> Entregue Ventobravo, avante!
+    .accept 563 >> Aceite Transferência
     .target Lieutenant Farren Orinelle
 step
     #label SSFP
@@ -3760,7 +3760,7 @@ step
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Bibilfaz Penapita|r
     .goto Western Plaguelands,42.924,85.061
-    .fp Chillwind>> Aprenda a rota de voo para as Terras Pestilentas Ocidentais
+    .fp Chillwind>> Pegue a Rota de Voo das Terras Pestilentas Ocidentais
     .target Bibilfaz Featherwhistle
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Bibilfaz Penapita|r
@@ -3810,8 +3810,8 @@ step
 step
     .goto Wetlands,10.58,60.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Glorin Testaço|r
-    .turnin 324 >>Entregue Os Lingotes Perdidos
-    .accept 322 >>Aceite Braço Abençoado
+    .turnin 324 >>Entregue Os lingotes perdidos
+    .accept 322 >>Aceite Braço abençoado
     .target Glorin Steelbrow
     .isQuestTurnedIn 270
 step << !Mage
@@ -3827,20 +3827,20 @@ step << Mage
 step
     .goto Ironforge,63.50,67.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sara Caxias|r
-    .turnin 637 >> Entregue Carta de Sully Balloo
+    .turnin 637 >> Entregue Carta de Sully Balof
     .timer 17,Carta de Sully Balof RP
     .accept 683 >> Aceite Apelo de Sara Caxias
     .target Sara Balloo
 step
     .goto Ironforge,72.74,94.03
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Piloto Barbalonga|r
-    .accept 1179 >>Aceite The Brassbolts Brothers
+    .accept 1179 >>Aceite Os Irmãos Brassbolts
     .target Pilot Longbeard
 step << Hunter
     .goto Ironforge,61.442,88.232,15,0
 	.goto Ironforge,61.549,89.432
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thalgus Thunderfist|r no andar de baixo
-    >>|cRXP_BUY_Compre uma|r |T134402:0|t[|cRXP_FRIENDLY_Aljava Pesada|r]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thalgus Punhostrondo|r no andar de baixo
+    >>|cRXP_BUY_Compre um|r |T134402:0|t[|cRXP_FRIENDLY_Aljava Pesada|r]
 	.collect 7371,1
     .target Thalgus Punhostrondo
 step
@@ -3862,7 +3862,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #xprate <1.5
 #name 30-32 Floresta do Crepúsculo/STV
@@ -3984,7 +3984,7 @@ step
     #label CleansingtheEye
     .goto Stormwind City,39.60,27.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Arcebispo Benedictus|r
-    .turnin 293 >> Entregue Purificação do Olho
+    .turnin 293 >> Entregue A purificação do olho
     .target Archbishop Benedictus
     .isOnQuest 293
 step
@@ -4025,9 +4025,9 @@ step
     #optional
     .goto Stormwind City,74.182,7.465
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Milton Resma|r
-    >>|cRXP_WARN_Se você encontrou |T133741:0|t[|cRXP_LOOT_An Old History Livro|r] você pode entregá-lo|r
-    .accept 337 >> Aceite An Old History Livro
-    .turnin 337 >> Entregue An Old History Livro
+    >>|cRXP_WARN_Se você encontrou |T133741:0|t[|cRXP_LOOT_Um Velho Livro de História|r] você pode entregá-lo|r
+    .accept 337 >> Aceite Um Velho Livro de História
+    .turnin 337 >> Entregue Um velho livro de história
     .use 2794 -- An Old History Book
     .itemcount 2794,1 -- An Old History Book (1)
     .target Milton Sheaf
@@ -4046,8 +4046,8 @@ step
 step << Hunter
     .isOnQuest 563
     .goto Stormwind City,72.571,15.888
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Major Samuelson|r
-    .turnin 563 >> Entregue Reassignment
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Maior Samuelson|r
+    .turnin 563 >> Entregue Transferência
     .target Major Samuelson
 step << Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Wu|r or |cRXP_FRIENDLY_Ilsa|r
@@ -4076,7 +4076,7 @@ step
 step << Shaman
 	.goto Stormwind City,61.822,83.991
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áugure Umbrua|r
-    .accept 10491 >> Aceite Call of Ar - Missão - Missão
+    .accept 10491 >> Aceite Clamor do ar
 	.trainer >> Treine suas magias de classe
     .target Farseer Umbrua
 step
@@ -4088,7 +4088,7 @@ step
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mumu Ardelado|r
     .goto Stormwind City,57.00,72.88
-    .bankdeposit 2784,5849 >> Deposite os itens a seguir no banco:
+    .bankdeposit 2784,5849 >> Deposite os seguintes itens no seu banco:
     >>|T134187:0|t[Raiz Almiscarada] -- 2784
     >>|T132765:0|t[Caixote de Capacetes de Proteção] -- 5849
     .target Newton Burnside
@@ -4117,7 +4117,7 @@ step
 step
     .goto Duskwood,79.80,48.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vitório Prismado|r
-    >>|cRXP_WARN_Pule este passo se você ainda não encontrou um tubo de bronze|r
+    >>|cRXP_WARN_Ignore esta etapa se você não tiver encontrado um tubo de bronze|r
     .accept 174 >> Aceite Ora (direis) ouvir Estrelas!
     .turnin 174 >> Entregue Ora (direis) ouvir Estrelas!
     .target Viktori Prism'Antras
@@ -4160,7 +4160,7 @@ step
     .goto Duskwood,73.77,44.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Taberneiro Oseias|r
     .turnin 156 >> Entregue Coleta de flores do mal
-    .accept 159 >> Aceite Entrega de Suco
+    .accept 159 >> Aceite Alguém pediu um suco?
     .target Tavernkeep Smitts
 step
     .goto Duskwood,73.872,44.406
@@ -4207,7 +4207,7 @@ step
     .target Watcher Backus
 step
     #completewith next
-    .goto Elwynn Forest,84.60,69.37,100 >> Vá para o Acampamento Registro de Eastvale
+    .goto Elwynn Forest,84.60,69.37,100 >> Viaje para o Acampamento de Lenhadores do Vale do Leste
 step
     .goto Elwynn Forest,84.60,69.37
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Delegado Fadigas|r
@@ -4217,7 +4217,7 @@ step
 step
     .goto Elwynn Forest,85.70,69.53
     >>Suba as escadas na Casa
-    >>Abra o |cRXP_PICK_Baú do Delegado Fadigas|r. Saqueie-o para obter a |cRXP_LOOT_Página do Diário Desvanecido|r
+    >>Abra |cRXP_PICK_Baú do Marechal Haggard|r. Saqueie-a para |cRXP_LOOT_Página de Diário Esmaecida|r
     .complete 75,1 --1/1 A Faded Journal Page
 step
     .goto Elwynn Forest,84.60,69.37
@@ -4273,13 +4273,13 @@ step << Shaman
 	#sticky
 	#label FlowerX
     .goto Duskwood,78.348,35.952
-    >>Saqueie a |cRXP_LOOT_Lágrima de Tilloa|r do chão
+    >>Pegue o saque |cRXP_LOOT_Lágrima de Tirsa|r no chão
     .complete 335,1 --1/1 Tear of Tilloa
     .isOnQuest 335
 step << Shaman
     .goto Duskwood,77.30,36.20
     >> Mate |cRXP_ENEMY_Galvão Brumanto|r. Saqueie-o para obter o item dele |cRXP_LOOT_Anel de Família|r
-	>>|cRXP_ENEMY_Galvão Brumanto|r |cRXP_WARN_pode acertar bem forte. Leve-o de volta para a cidade e peça ajuda dos |cRXP_FRIENDLY_Watchers|r se necessário|r
+	>>|cRXP_ENEMY_Galvão Brumanto|r |cRXP_WARN_pode bater bem forte. Mantenha distância dele enquanto o leva de volta à cidade e peça ajuda aos |cRXP_FRIENDLY_Observadores|r se necessário|r
     .complete 98,1 --1/1 Mistmantle Family Ring
     .mob Stalvan Mistmantle
 step << Shaman
@@ -4302,20 +4302,20 @@ step << Human Paladin
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Henze Faulk|r
-    .turnin 1786 >>Entregue Tomo de Divindade
-    .accept 1787 >>Aceite Tomo de Divindade
+    .turnin 1786 >>Entregue Tomo da Divindade
+    .accept 1787 >>Aceite Tomo da Divindade
     .target Henze Faulk
 step << Human Paladin
     #loop
     .goto Elwynn Forest,74.2,46.8,60,0
     .goto Elwynn Forest,76.6,53.6,60,0
     .goto Elwynn Forest,73.0,54.2,60,0
-    >>Abata os |cRXP_ENEMY_Defias Ladino Wizards|r. Saque-os para o |cRXP_LOOT_Defias Script|r
+    >>Mate |cRXP_ENEMY_Teurgos Proscritos Défias|r. Pegue deles a |cRXP_LOOT_Carta de Défias|r
     .complete 1787,1 --Defias Script (1)
     .mob Defias Rogue Wizard
 step << !Shaman
     #completewith next
-    .goto Duskwood,28.10,31.46,100 >> Vá para |cRXP_FRIENDLY_Abercrombie|r em Floresta do Crepúsculo
+    .goto Duskwood,28.10,31.46,100 >> Viaje em direção a |cRXP_FRIENDLY_Abercrombie|r em Floresta do Crepúsculo
 step << !Shaman
     #completewith next
     >>Mate os |cRXP_ENEMY_Filhotes da Viúva Preta|r no caminho para |cRXP_FRIENDLY_Abercrombie|r. Saqueie-os para obter os |cRXP_LOOT_Frascos de Peçonha de Aranha|r
@@ -4324,12 +4324,12 @@ step << !Shaman
 step
     .goto Duskwood,28.108,31.469
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abercrombie|r
-    .turnin 159 >> Entregue Alguém Pediu um Suco?
+    .turnin 159 >> Entregue Alguém pediu um suco?
     .accept 133 >> Aceite Boneco de Carniçal
     .target Abercrombie
 step
     .goto Duskwood,24.26,32.90
-    >>Mate os |cRXP_ENEMY_Disseminadores de Peste|r. Saqueie-os para obter as |cRXP_LOOT_Costelas|r e as |cRXP_LOOT_Presas|r
+    >>Mate |cRXP_ENEMY_Vetores da Peste|r. Saqueie-os para obter seus |cRXP_LOOT_Costelas|r e |cRXP_LOOT_Presas|r
     >>|cRXP_WARN_Outro |cRXP_ENEMY_Carniçais|r também pode deixar cair |cRXP_LOOT_Costelas|r e |cRXP_LOOT_Presas|r mas concentre-se em|r |cRXP_ENEMY_Vetores da Peste|r
     .complete 58,1 --20/20 Plague Spreader slain
     .mob +Plague Spreader
@@ -4347,7 +4347,7 @@ step
     .goto Duskwood,28.108,31.469
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abercrombie|r
     .turnin 133 >> Entregue Boneco de Carniçal
-    .accept 134 >> Aceite Ogro Ladrão
+    .accept 134 >> Aceite Ogros ladrões
     .target Abercrombie
 step
     #completewith next
@@ -4356,7 +4356,7 @@ step
     .mob Black Widow Hatchling
 step
     .goto Duskwood,23.926,72.075
-    >>Abra o |cRXP_PICK_Cofre Defias|r. Saqueie-o para obter o |cRXP_LOOT_Comprovante Defias|r
+    >>Abra o |cRXP_PICK_Cofre-forte Défias|r. Saqueie-o para obter o item |cRXP_LOOT_Súmula Défias|r
     .complete 1244,1 --1/1 Defias Docket
 step
     .goto Duskwood,33.419,76.356
@@ -4370,7 +4370,7 @@ step
     .goto Duskwood,37.98,79.90,30,0
     .goto Duskwood,36.81,83.78
     >>Mate |cRXP_ENEMY_Zzarc' Vul|r. Saqueie-o para obter seus |cRXP_LOOT_Monóculo|r
-    >>|cRXP_ENEMY_Zzarc' Vul|r |cRXP_WARN_tem 2 pontos de reaparecimento dentro da caverna|r
+    >>|cRXP_ENEMY_Zzarc' Vul|r |cRXP_WARN_tem 2 pontos de surgimento dentro da caverna|r
     .complete 181,1 --1/1 Ogre's Monocle
     .mob Zzarc' Vul
     .isQuestTurnedIn 174
@@ -4391,39 +4391,39 @@ step
 step
     .goto Duskwood,28.108,31.469
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abercrombie|r
-    .turnin 134 >> Entregue Ogro Ladrão
+    .turnin 134 >> Entregue Ogros ladrões
     .accept 160 >> Aceite Carta ao prefeito
     .target Abercrombie
 step
     #optional
     .isOnQuest 231
     .goto Duskwood,17.72,29.07
-    >>Clique em |cRXP_PICK_A Sepultura Desgastada|r
-    .turnin 231 >> Entregue Amor de Filha
+    >>Clique na |cRXP_PICK_Velha Lápide|r
+    .turnin 231 >> Entregue Amor de filha
 step
     .goto Duskwood,7.78,34.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sven Yorgen|r
-    .turnin 325 >> Turn in Armed e Ready
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Noel Figueira|r
+    .turnin 325 >> Entregue Com bala na agulha
     .accept 55 >> Aceite Morbídio Vil
     .target Sven Yorgen
     .isQuestTurnedIn 322
 step
     #completewith next
-    >>Limpe seu caminho até o 2º andar da casa
-    .cast 8913 >>|cRXP_WARN_Equipar|r |T135142:0|t[Morbent's Bane] |cRXP_WARN_in your off-hand|r
-    >>|cRXP_WARN_Usar|r |T135142:0|t[Morbent's Bane] |cRXP_WARN_on|r |cRXP_ENEMY_Morbent Fel|r |cRXP_WARN_to weaken him|r
-    >>|cRXP_WARN_Lembrar de equipar sua arma/slot de mão esquerda após enfraquecê-lo|r
+    >>Abra caminho até o 2º andar da casa
+    .cast 8913 >>|cRXP_WARN_Equipe|r |T135142:0|t[Desgraça de Morbídio] |cRXP_WARN_na sua mão secundária|r
+    >>|cRXP_WARN_Use|r |T135142:0|t[Desgraça de Morbídio] |cRXP_WARN_ligado|r |cRXP_ENEMY_Morbídio Vil|r |cRXP_WARN_para enfraquecê-lo|r
+    >>|cRXP_WARN_Lembre-se de equipar sua arma ou item de mão secundária após enfraquecê-lo|r
     .use 7297
 step
     .goto Duskwood,16.90,33.40
-    >>Mate |cRXP_ENEMY_Morbent Fel|r
+    >>Mate os inimigos |cRXP_ENEMY_Morbídio Vil|r
     .complete 55,1 --1/1 Morbent Fel slain
     .use 7297
     .mob Morbent Fel
     .isOnQuest 55
 step
     .goto Duskwood,7.78,34.06
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sven Yorgen|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Noel Figueira|r
     .turnin 55 >> Entregue Morbídio Vil
     .isQuestComplete 55
     .target Sven Yorgen
@@ -4473,31 +4473,31 @@ step << !Shaman
 step
     .goto Duskwood,71.93,46.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Lorde Malaquias Ebanez|r
-    .turnin 160 >> Entregue Carta ao Alcaide
-    .accept 251 >> Aceite [DEPRECATED]Traduzir a Nota de Abercrombie
+    .turnin 160 >> Entregue Carta ao prefeito
+    .accept 251 >> Aceite Tradução da carta de Abercrombie
     .target Lord Ello Ebonlocke
 step
     .goto Duskwood,72.64,47.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sirra Von'Indi|r
-    .turnin 251 >> Entregue [DEPRECATED]Traduzir a Nota de Abercrombie
+    .turnin 251 >> Entregue Tradução da carta de Abercrombie
     .target Sirra Von'Indi
-    .accept 401 >> Aceite Esperar que Sirra Conclua
-    .turnin 401 >> Entregue Esperar que Sirra Conclua
-    .accept 252 >> Aceite Tradução para Ello
+    .accept 401 >> Aceite Espere Sirra terminar
+    .turnin 401 >> Entregue Espere Sirra terminar
+    .accept 252 >> Aceite Tradução para Malaquias
 step
     .goto Duskwood,71.93,46.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Lorde Malaquias Ebanez|r
-    .turnin 252 >> Entregue Tradução para Ello
+    .turnin 252 >> Entregue Tradução para Malaquias
     .target Lord Ello Ebonlocke
 step
     .goto Duskwood,71.93,46.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Lorde Malaquias Ebanez|r
-    .accept 253 >> Aceite Noiva do Embalsamador
+    .accept 253 >> Aceite A noiva do Embalsamador
     .target Lord Ello Ebonlocke
 step
     #optional
     #sticky
-    .destroy 3248 >>Jogue fora o |T134939:0|t[Carta do Embalsamador Traduzida] - você não precisa mais dela
+    .destroy 3248 >>Jogue fora a |T134939:0|t[Carta do Embalsamador Traduzida] você não precisa mais disso
 step << !Shaman
     .goto Duskwood,73.59,46.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com a |cRXP_FRIENDLY_Comandante Aldora Ebanez|r
@@ -4525,13 +4525,13 @@ step << !Shaman
 	#sticky
 	#label FlowerX
     .goto Duskwood,78.348,35.952
-    >>Saqueie a |cRXP_LOOT_Lágrima de Tilloa|r do chão
+    >>Pegue o saque |cRXP_LOOT_Lágrima de Tirsa|r no chão
     .complete 335,1 --1/1 Tear of Tilloa
     .isOnQuest 335
 step << !Shaman
     .goto Duskwood,77.30,36.20
     >> Mate |cRXP_ENEMY_Galvão Brumanto|r. Saqueie-o para obter o item dele |cRXP_LOOT_Anel de Família|r
-	>>|cRXP_ENEMY_Galvão Brumanto|r |cRXP_WARN_pode acertar bem forte. Leve-o de volta para a cidade e peça ajuda dos |cRXP_FRIENDLY_Watchers|r se necessário|r
+	>>|cRXP_ENEMY_Galvão Brumanto|r |cRXP_WARN_pode bater bem forte. Mantenha distância dele enquanto o leva de volta à cidade e peça ajuda aos |cRXP_FRIENDLY_Observadores|r se necessário|r
     .complete 98,1 --1/1 Mistmantle Family Ring
     .mob Stalvan Mistmantle
 step << !Shaman
@@ -4551,18 +4551,18 @@ step
     .goto Duskwood,65.2,51.6,60,0
     .goto Duskwood,61.4,41.2,60,0
 	>>Mate |cRXP_ENEMY_Corretrevas Nocturno|r
-    >>|cRXP_ENEMY_Nightbane Escuridão Runners|r |cRXP_WARN_se movem muito rápido e têm um raio de agressão maior que o Normal|r
+    >>|cRXP_ENEMY_Corretrevas Nocturno|r |cRXP_WARN_movem-se muito rápido e têm um raio de ameaça maior do que o normal|r
     .complete 221,1 --12/12 Nightbane Dark Runner slain
     .mob Nightbane Dark Runner
 step
     .goto Duskwood,75.302,48.046
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Petrônio|r
-    .turnin 221 >> Entregue Worgen na Floresta
+    .turnin 221 >> Entregue Worgens na floresta
     .accept 222 >> Aceite Worgen na Floresta
     .target Calor
 step
     .goto Duskwood,62.33,81.77
-    >> Mate os |cRXP_ENEMY_Nightbane Torpe Presas|r e os |cRXP_ENEMY_Nightbane Maculado Ones|r
+    >> Mate |cRXP_ENEMY_Presas Torpe Nocturno|r e |cRXP_ENEMY_Maculados Nocturno|r
 	>>|cRXP_WARN_Tenha cuidado pois todos os inimigos na área reaparecem de uma vez após alguns minutos|r
     .complete 222,1 --8/8 Nightbane Vile Fang slain
     .mob +Nightbane Vile Fang
@@ -4581,9 +4581,9 @@ step
     #completewith stvEnd2
     .goto Stranglethorn Vale,40.339,8.434,0
     >>|cRXP_WARN_Fique de olho no especial |cRXP_FRIENDLY_Recruta Turgo|r evento. Ele patrulhará pela estrada, saindo do acampamento rebelde, a cada 30 minutos|r
-    >>|cRXP_FRIENDLY_Recruta Turgo|r |cRXP_WARN_será atacado por 2 dos |cRXP_ENEMY_Kurzen's Agents|r. Se você não vir este evento, ignore este passo|r
-    >>Mate both of |cRXP_ENEMY_Kurzen's Agents|re then accept |cRXP_FRIENDLY_Private Thorsen's|rquest which becomes available after saving him
-    .accept 215 >> Aceite Jungle Secrets
+    >>|cRXP_FRIENDLY_Recruta Turgo|r |cRXP_WARN_será atacado por 2 de |cRXP_ENEMY_Agentes de Kurzen|r. Se você não vir este evento, ignore esta etapa|r
+    >>Mate os dois de |cRXP_ENEMY_Agentes de Kurzen|r e então aceite |cRXP_FRIENDLY_do Soldado Thorsen|r missão que fica disponível depois de salvá-lo
+    .accept 215 >> Aceite Segredos da selva
     .unitscan Private Thorsen
     .mob Kurzen's Agent
 step
@@ -4596,7 +4596,7 @@ step
     .goto Stranglethorn Vale,35.658,10.808
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Merília Ceireles|r e |cRXP_FRIENDLY_Raciliano Gramos|r
-    .accept 185 >> Aceite Maestria em Tigres
+    .accept 185 >> Aceite Maestria em tigres
     .target +Ajeck Rouack
     .goto Stranglethorn Vale,35.616,10.619
     .accept 190 >> Aceite Maestria em panteras
@@ -4650,9 +4650,9 @@ step
 step
     .isOnQuest 215
     .goto Stranglethorn Vale,38.042,3.012
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lieutenant Doren|r
-    >>|cRXP_WARN_Não aceite a sequência ainda|r
-    .turnin 215 >> Entregue Jungle Secrets
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Doren|r
+    >>|cRXP_WARN_Não aceite a próxima missão ainda|r
+    .turnin 215 >> Entregue Segredos da selva
     .target Lieutenant Doren
 step
     #completewith next
@@ -4661,9 +4661,9 @@ step
     .zone Duskwood >> Corra de volta para Floresta do Crepúsculo
 step
     .goto Duskwood,28.864,30.765
-    >>Clique em |cRXP_PICK_Terra da Sepultura de Elisa|r para invocar |cRXP_ENEMY_Elisa|r
-    >>Mate for the |cRXP_LOOT_Embalmer's Heart|r
-    >>|cRXP_ENEMY_Elisa|r |cRXP_WARN_irá lançar|r |T135846:0|t[Seta de Gelo] |cRXP_WARN_e|r |T135848:0|t[Novane Congelante] |cRXP_WARN_e invocará múltiplos|r |cRXP_ENEMY_Guardas|r
+    >>Clique |cRXP_PICK_Terra da Sepultura de Elisa|r para invocar |cRXP_ENEMY_Elisa|r
+    >>Mate |cRXP_ENEMY_Elisa|r. Saqueie-a para obter o |cRXP_LOOT_Coração do Embalsamador|r
+    >>|cRXP_ENEMY_Elisa|r |cRXP_WARN_lançará|r |T135846:0|t[Seta de Gelo] |cRXP_WARN_e|r |T135848:0|t[Nova Congelante] |cRXP_WARN_além de invocar vários|r |cRXP_ENEMY_Guardas|r
     .complete 253,1 --1/1 The Embalmer's Heart
     .mob Eliza
 step << Druid
@@ -4702,14 +4702,14 @@ step
 step
     .goto Duskwood,75.302,48.046
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Petrônio|r
-    .turnin 222 >> Entregue Worgen na Floresta
+    .turnin 222 >> Entregue Worgens na floresta
     .accept 223 >> Aceite Worgen na Floresta
     .target Calor
 step
     #label WITW
     .goto Duskwood,75.32,49.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_João Carevino|r
-    .turnin 223 >> Entregue Worgen na Floresta
+    .turnin 223 >> Entregue Worgens na floresta
     .target Jonathan Carevin
 step << !Mage
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Felícia Maline|r
@@ -4729,7 +4729,7 @@ step << Mage
 	.target Jennea Cannon
 step << Mage
     .goto Stormwind City,39.843,81.446
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arquimago Malin|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Arquimago Malin|r
     .accept 690 >> Aceite o Pedido de Malin
     .target Archmage Malin
 step << Mage
@@ -4784,7 +4784,7 @@ step
 step
     .goto Stormwind City,70.549,44.887
     >>Derrote |cRXP_ENEMY_Dashel Punhopétreo|r
-    >>|cRXP_ENEMY_Dashel Punhopétreo|r |cRXP_WARN_também atacará com 2 |cRXP_ENEMY_Capangas da Cidade Velha|r. Ignorar-os e concentre-se em|r |cRXP_ENEMY_Dashel Punhopétreo|r
+    >>|cRXP_ENEMY_Dashel Punhopétreo|r |cRXP_WARN_também atacará com 2 |cRXP_ENEMY_Capangas da Cidade Velha|r. Ignore-os e concentre-se em|r |cRXP_ENEMY_Dashel Punhopétreo|r
     .complete 1447,1 --1/1 Defeat Dashel Stonefist
     .mob Dashel Stonefist
 step
@@ -4818,7 +4818,7 @@ step << !Mage
     .target Newton Burnside
 step << !Mage
     .goto Stormwind City,39.843,81.446
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arquimago Malin|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Arquimago Malin|r
     .accept 690 >> Aceite o Pedido de Malin
     .target Archmage Malin
 step << !Mage
@@ -4844,12 +4844,12 @@ step << Warlock
 step << Warlock
     .goto Stormwind City,25.255,78.591
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gakin, o Neromante|r
-    .accept 1798 >> Aceite Seeking Strahad
+    .accept 1798 >> Aceite Procurando Strahad
     .target Gakin the Darkbinder
 step << Warlock
     .goto Stormwind City,25.283,78.223
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Joyce Lopes|r
-    >>|cRXP_WARN_Pule este passo se você pegou a mesma missão de Ironforge anteriormente|r
+    >>|cRXP_WARN_Ignore esta etapa se você já aceitou a mesma missão em Altaforja.|r
     .accept 4738 >> Aceite Em Busca de Menara Nihila
     .target Demisette Cloyce
 step << Priest/Paladin
@@ -4858,13 +4858,13 @@ step << Priest/Paladin
 step << Human Paladin
     .goto StormwindClassic,38.7,26.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gazin Tenorm|r
-    .turnin 1787 >>Entregue Tomo de Divindade
+    .turnin 1787 >>Entregue Tomo da Divindade
     .target Gazin Tenorm
-    .accept 1788 >>Aceite Tomo de Divindade
+    .accept 1788 >>Aceite Tomo da Divindade
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .turnin 1788 >>Entregue Tomo de Divindade << Human
+    .turnin 1788 >>Entregue Tomo da Divindade << Human
     .target Duthorian Rall
 step << Paladin
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Artur, o Fiel|r
@@ -4879,15 +4879,15 @@ step << Priest
     .target Brother Joshua
 step
     .goto Stormwind City,75.226,31.670
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lord Baurles K. Wishock|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Lorde Baurles K. Wishock|r
     .turnin 336 >> Entregue Uma Bebida para Poucos
     .target Lord Baurles K. Wishock
 step
     .goto Stormwind City,74.182,7.465
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Milton Resma|r
-    >>|cRXP_WARN_Se você encontrou |T133741:0|t[|cRXP_LOOT_An Old History Livro|r] você pode entregá-lo|r
-    .accept 337 >> Aceite An Old History Livro
-    .turnin 337 >> Entregue An Old History Livro
+    >>|cRXP_WARN_Se você encontrou |T133741:0|t[|cRXP_LOOT_Um Velho Livro de História|r] você pode entregá-lo|r
+    .accept 337 >> Aceite Um Velho Livro de História
+    .turnin 337 >> Entregue Um velho livro de história
     .use 2794 -- An Old History Book
     .itemcount 2794,1 -- An Old History Book (1)
     .target Milton Sheaf
@@ -4956,8 +4956,8 @@ step << !Mage
     #completewith FlyWetlands
     .goto StormwindClassic,61.149,11.568,25,0
     .goto StormwindClassic,64.0,8.10
-    .zone Ironforge >> Entre no Bondinho Deeprun. Pegue o Bondinho para Ironforge
-    >>|cRXP_WARN_Level your|r Evolua sua[First Aid]|cRXP_WARN_if needed while waiting for the Tram|r
+    .zone Ironforge >> Entre no Bonde Subterrâneo. Pegue o bonde até Altaforja
+    >>|cRXP_WARN_Aumente o nível do seu|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_se necessário enquanto espera pelo trem|r
     .zoneskip Wetlands
 step << Mage
     #completewith FlyWetlands
@@ -5018,16 +5018,16 @@ step
     #completewith next
     .goto Wetlands,10.599,60.769
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mikhail|r
-	>>|cRXP_WARN_Aceitar esta missão fará |cRXP_ENEMY_Tapoke Jahn, o Fino|r, junto à entrada da Estalagem|r |T132320:0|t[Furtividade], |cRXP_WARN_fugir para fora|r
+	>>|cRXP_WARN_Aceitar esta missão fará com que |cRXP_ENEMY_Tapoke Jahn, o Fino|r, perto da entrada da estalagem, use|r |T132320:0|t[Furtividade] |cRXP_WARN_e fuja para fora|r
     .turnin 1248 >> Entregue O Diplomata Desaparecido
     .accept 1249,1 >> Aceite O Diplomata Desaparecido
     .target Mikhail
     .mob Tapoke "Slim" Jahn
 step
     .goto Wetlands,10.795,59.616
-    >>|cRXP_WARN_Corra para fora rapidamente!|r
-    >>|cRXP_WARN_Derrote |cRXP_ENEMY_Tapoke Jahn, o Fino|r. |cRXP_ENEMY_Amigo do Fino|r fugirá assim que |cRXP_ENEMY_Tapoke Jahn, o Fino|r se render|r
-    >>|cRXP_WARN_Use qualquer Controle de Multidão (CC) contra |cRXP_ENEMY_Amigo do Fino|r se necessário|r
+    >>|cRXP_WARN_Corra rapidamente para fora!|r
+    >>|cRXP_WARN_Derrote |cRXP_ENEMY_Tapoke Jahn, o Fino|r. O |cRXP_ENEMY_Amigo do Fino|r fugirá uma vez que |cRXP_ENEMY_Tapoke Jahn, o Fino|r se renda|r
+    >>|cRXP_WARN_Use qualquer Controle de Grupo (CG) em |cRXP_ENEMY_Amigo do Fino|r se necessário|r
     .complete 1249,1 --1/1 Defeat Tapoke Jahn
     .mob Tapoke "Slim" Jahn
 step
@@ -5136,7 +5136,7 @@ step << Shaman
     >>|cRXP_FRIENDLY_Clarividente Nobambo|r |cRXP_WARN_patrulha levemente|r
     .target Farseer Nobundo
     .turnin 10491 >> Entregue Clamor do ar
-    .accept 9552 >> Aceite Call of Ar - Missão - Missão
+    .accept 9552 >> Aceite Clamor do ar
 step << Shaman
     .goto The Exodar,54.09,32.52,30,0
     .goto The Exodar,64.86,35.03,20,0
@@ -5217,13 +5217,13 @@ step << Shaman
     .goto Azuremyst Isle,24.899,35.925
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Velaada|r
     .turnin 9552 >> Entregue Clamor do ar
-    .accept 9553 >> Aceite Call of Ar - Missão - Missão
+    .accept 9553 >> Aceite Clamor do ar
     .target Velaada
 step << Shaman
     .goto Azuremyst Isle,22.325,32.556
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Susurrus|r
     .turnin 9553 >> Entregue Clamor do ar
-    .accept 9554 >> Aceite Call of Ar - Missão - Missão
+    .accept 9554 >> Aceite Clamor do ar
     .target Susurrus
 step << Shaman
     .gossip 17435,0 >> Converse com |cRXP_FRIENDLY_Susurrus|r novamente para voltar a The Exodar
@@ -5273,8 +5273,8 @@ step
 step
     #label TheramoreBoat
     .goto Wetlands,5.075,63.408
-    .zone Dustwallow Marsh >> Pegue o barco para Costa Negra
-    >>|cRXP_WARN_Level your|r Evolua sua[First Aid]|cRXP_WARN_while waiting|r
+    .zone Dustwallow Marsh >> Pegue o barco para Theramore
+    >>|cRXP_WARN_Aumente sua habilidade em|r |T135966:0|t[Primeiros Socorros] |cRXP_WARN_enquanto espera|r
     .zoneskip Thousand Needles
     .zoneskip The Barrens
 ]])
@@ -5286,7 +5286,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 #name 28-30 Floresta do Crepúsculo
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 #subgroup RestedXP Aliança 20-32
 #next 30-32 Hillsbrad
 #xprate >1.49
@@ -5334,7 +5334,7 @@ step
 step
     .goto Duskwood,79.80,48.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vitório Prismado|r
-    >>|cRXP_WARN_Pule este passo se você ainda não encontrou um tubo de bronze|r
+    >>|cRXP_WARN_Ignore esta etapa se você não tiver encontrado um tubo de bronze|r
     .accept 174 >> Aceite Ora (direis) ouvir Estrelas!
     .turnin 174 >> Entregue Ora (direis) ouvir Estrelas!
     .target Viktori Prism'Antras
@@ -5376,7 +5376,7 @@ step
     .goto Duskwood,73.77,44.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Taberneiro Oseias|r
     .turnin 156 >> Entregue Coleta de flores do mal
-    .accept 159 >> Aceite Entrega de Suco
+    .accept 159 >> Aceite Alguém pediu um suco?
     .target Tavernkeep Smitts
 step
     .goto Duskwood,73.872,44.406
@@ -5423,7 +5423,7 @@ step
     .target Watcher Backus
 step
     #completewith next
-    .goto Elwynn Forest,84.60,69.37,100 >> Vá para o Acampamento Registro de Eastvale
+    .goto Elwynn Forest,84.60,69.37,100 >> Viaje para o Acampamento de Lenhadores do Vale do Leste
 step
     .goto Elwynn Forest,84.60,69.37
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Delegado Fadigas|r
@@ -5433,7 +5433,7 @@ step
 step
     .goto Elwynn Forest,85.70,69.53
     >>Suba as escadas na Casa
-    >>Abra o |cRXP_PICK_Baú do Delegado Fadigas|r. Saqueie-o para obter a |cRXP_LOOT_Página do Diário Desvanecido|r
+    >>Abra |cRXP_PICK_Baú do Marechal Haggard|r. Saqueie-a para |cRXP_LOOT_Página de Diário Esmaecida|r
     .complete 75,1 --1/1 A Faded Journal Page
 step
     .goto Elwynn Forest,84.60,69.37
@@ -5489,13 +5489,13 @@ step << Shaman
 	#sticky
 	#label FlowerX
     .goto Duskwood,78.348,35.952
-    >>Saqueie a |cRXP_LOOT_Lágrima de Tilloa|r do chão
+    >>Pegue o saque |cRXP_LOOT_Lágrima de Tirsa|r no chão
     .complete 335,1 --1/1 Tear of Tilloa
     .isOnQuest 335
 step << Shaman
     .goto Duskwood,77.30,36.20
     >> Mate |cRXP_ENEMY_Galvão Brumanto|r. Saqueie-o para obter o item dele |cRXP_LOOT_Anel de Família|r
-	>>|cRXP_ENEMY_Galvão Brumanto|r |cRXP_WARN_pode acertar bem forte. Leve-o de volta para a cidade e peça ajuda dos |cRXP_FRIENDLY_Watchers|r se necessário|r
+	>>|cRXP_ENEMY_Galvão Brumanto|r |cRXP_WARN_pode bater bem forte. Mantenha distância dele enquanto o leva de volta à cidade e peça ajuda aos |cRXP_FRIENDLY_Observadores|r se necessário|r
     .complete 98,1 --1/1 Mistmantle Family Ring
     .mob Stalvan Mistmantle
 step << Shaman
@@ -5518,20 +5518,20 @@ step << Human Paladin
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Henze Faulk|r
-    .turnin 1786 >>Entregue Tomo de Divindade
-    .accept 1787 >>Aceite Tomo de Divindade
+    .turnin 1786 >>Entregue Tomo da Divindade
+    .accept 1787 >>Aceite Tomo da Divindade
     .target Henze Faulk
 step << Human Paladin
     #loop
     .goto Elwynn Forest,74.2,46.8,60,0
     .goto Elwynn Forest,76.6,53.6,60,0
     .goto Elwynn Forest,73.0,54.2,60,0
-    >>Mate os |cRXP_ENEMY_Magos Ladinos Defias|r. Saqueie-os para obter o |cRXP_LOOT_Script Defias|r
+    >>Mate |cRXP_ENEMY_Teurgos Proscritos Défias|r. Pegue deles a |cRXP_LOOT_Carta de Défias|r
     .complete 1787,1 --Defias Script (1)
     .mob Defias Rogue Wizard
 step << !Shaman
     #completewith next
-    .goto Duskwood,28.10,31.46,100 >> Vá para |cRXP_FRIENDLY_Abercrombie|r em Floresta do Crepúsculo
+    .goto Duskwood,28.10,31.46,100 >> Viaje em direção a |cRXP_FRIENDLY_Abercrombie|r em Floresta do Crepúsculo
 step << !Shaman
     #completewith next
     >>Mate os |cRXP_ENEMY_Filhotes da Viúva Preta|r no caminho para |cRXP_FRIENDLY_Abercrombie|r. Saqueie-os para obter os |cRXP_LOOT_Frascos de Peçonha de Aranha|r
@@ -5540,12 +5540,12 @@ step << !Shaman
 step
     .goto Duskwood,28.108,31.469
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abercrombie|r
-    .turnin 159 >> Entregue Alguém Pediu um Suco?
+    .turnin 159 >> Entregue Alguém pediu um suco?
     .accept 133 >> Aceite Boneco de Carniçal
     .target Abercrombie
 step
     .goto Duskwood,24.26,32.90
-    >>Mate os |cRXP_ENEMY_Disseminadores de Peste|r. Saqueie-os para obter as |cRXP_LOOT_Costelas|r e as |cRXP_LOOT_Presas|r
+    >>Mate |cRXP_ENEMY_Vetores da Peste|r. Saqueie-os para obter seus |cRXP_LOOT_Costelas|r e |cRXP_LOOT_Presas|r
     >>|cRXP_WARN_Outro |cRXP_ENEMY_Carniçais|r também pode deixar cair |cRXP_LOOT_Costelas|r e |cRXP_LOOT_Presas|r mas concentre-se em|r |cRXP_ENEMY_Vetores da Peste|r
     .complete 58,1 --20/20 Plague Spreader slain
     .mob +Plague Spreader
@@ -5563,7 +5563,7 @@ step
     .goto Duskwood,28.108,31.469
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abercrombie|r
     .turnin 133 >> Entregue Boneco de Carniçal
-    .accept 134 >> Aceite Ogro Ladrão
+    .accept 134 >> Aceite Ogros ladrões
     .target Abercrombie
 step
     #completewith next
@@ -5572,7 +5572,7 @@ step
     .mob Black Widow Hatchling
 step
     .goto Duskwood,23.926,72.075
-    >>Abra o |cRXP_PICK_Cofre Defias|r. Saqueie-o para obter o |cRXP_LOOT_Comprovante Defias|r
+    >>Abra o |cRXP_PICK_Cofre-forte Défias|r. Saqueie-o para obter o item |cRXP_LOOT_Súmula Défias|r
     .complete 1244,1 --1/1 Defias Docket
 step
     .goto Duskwood,33.419,76.356
@@ -5586,7 +5586,7 @@ step
     .goto Duskwood,37.98,79.90,30,0
     .goto Duskwood,36.81,83.78
     >>Mate |cRXP_ENEMY_Zzarc' Vul|r. Saqueie-o para obter seus |cRXP_LOOT_Monóculo|r
-    >>|cRXP_ENEMY_Zzarc' Vul|r |cRXP_WARN_tem 2 pontos de reaparecimento dentro da caverna|r
+    >>|cRXP_ENEMY_Zzarc' Vul|r |cRXP_WARN_tem 2 pontos de surgimento dentro da caverna|r
     .complete 181,1 --1/1 Ogre's Monocle
     .mob Zzarc' Vul
     .isQuestTurnedIn 174
@@ -5607,15 +5607,15 @@ step
 step
     .goto Duskwood,28.108,31.469
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Abercrombie|r
-    .turnin 134 >> Entregue Ogro Ladrão
+    .turnin 134 >> Entregue Ogros ladrões
     .accept 160 >> Aceite Carta ao prefeito
     .target Abercrombie
 step
     #optional
     .isOnQuest 231
     .goto Duskwood,17.72,29.07
-    >>Clique em |cRXP_PICK_A Sepultura Desgastada|r
-    .turnin 231 >> Entregue Amor de Filha
+    >>Clique na |cRXP_PICK_Velha Lápide|r
+    .turnin 231 >> Entregue Amor de filha
 step
     .isOnQuest 181,101,78,58,160
     .hs >> Usar a Pedra de Regresso para Vila Sombria
@@ -5662,31 +5662,31 @@ step << !Shaman
 step
     .goto Duskwood,71.93,46.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Lorde Malaquias Ebanez|r
-    .turnin 160 >> Entregue Carta ao Alcaide
-    .accept 251 >> Aceite [DEPRECATED]Traduzir a Nota de Abercrombie
+    .turnin 160 >> Entregue Carta ao prefeito
+    .accept 251 >> Aceite Tradução da carta de Abercrombie
     .target Lord Ello Ebonlocke
 step
     .goto Duskwood,72.64,47.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sirra Von'Indi|r
-    .turnin 251 >> Entregue [DEPRECATED]Traduzir a Nota de Abercrombie
+    .turnin 251 >> Entregue Tradução da carta de Abercrombie
     .target Sirra Von'Indi
-    .accept 401 >> Aceite Esperar que Sirra Conclua
-    .turnin 401 >> Entregue Esperar que Sirra Conclua
-    .accept 252 >> Aceite Tradução para Ello
+    .accept 401 >> Aceite Espere Sirra terminar
+    .turnin 401 >> Entregue Espere Sirra terminar
+    .accept 252 >> Aceite Tradução para Malaquias
 step
     .goto Duskwood,71.93,46.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Lorde Malaquias Ebanez|r
-    .turnin 252 >> Entregue Tradução para Ello
+    .turnin 252 >> Entregue Tradução para Malaquias
     .target Lord Ello Ebonlocke
 step
     .goto Duskwood,71.93,46.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Lorde Malaquias Ebanez|r
-    .accept 253 >> Aceite Noiva do Embalsamador
+    .accept 253 >> Aceite A noiva do Embalsamador
     .target Lord Ello Ebonlocke
 step
     #optional
     #sticky
-    .destroy 3248 >>Jogue fora o |T134939:0|t[Carta do Embalsamador Traduzida] - você não precisa mais dela
+    .destroy 3248 >>Jogue fora a |T134939:0|t[Carta do Embalsamador Traduzida] você não precisa mais disso
 step << !Shaman
     .goto Duskwood,73.59,46.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com a |cRXP_FRIENDLY_Comandante Aldora Ebanez|r
@@ -5713,7 +5713,7 @@ step
 step << !Shaman
     .goto Duskwood,77.30,36.20
     >> Mate |cRXP_ENEMY_Galvão Brumanto|r. Saqueie-o para obter o item dele |cRXP_LOOT_Anel de Família|r
-	>>|cRXP_ENEMY_Galvão Brumanto|r |cRXP_WARN_pode acertar bem forte. Leve-o de volta para a cidade e peça ajuda dos |cRXP_FRIENDLY_Watchers|r se necessário|r
+	>>|cRXP_ENEMY_Galvão Brumanto|r |cRXP_WARN_pode bater bem forte. Mantenha distância dele enquanto o leva de volta à cidade e peça ajuda aos |cRXP_FRIENDLY_Observadores|r se necessário|r
     .complete 98,1 --1/1 Mistmantle Family Ring
     .mob Stalvan Mistmantle
 step << !Shaman
@@ -5733,18 +5733,18 @@ step
     .goto Duskwood,65.2,51.6,60,0
     .goto Duskwood,61.4,41.2,60,0
 	>>Mate |cRXP_ENEMY_Corretrevas Nocturno|r
-    >>|cRXP_ENEMY_Nightbane Escuridão Runners|r |cRXP_WARN_se movem muito rápido e têm um raio de agressão maior que o Normal|r
+    >>|cRXP_ENEMY_Corretrevas Nocturno|r |cRXP_WARN_movem-se muito rápido e têm um raio de ameaça maior do que o normal|r
     .complete 221,1 --12/12 Nightbane Dark Runner slain
     .mob Nightbane Dark Runner
 step
     .goto Duskwood,75.302,48.046
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Petrônio|r
-    .turnin 221 >> Entregue Worgen na Floresta
+    .turnin 221 >> Entregue Worgens na floresta
     .accept 222 >> Aceite Worgen na Floresta
     .target Calor
 step
     .goto Duskwood,62.33,81.77
-    >> Mate os |cRXP_ENEMY_Nightbane Torpe Presas|r e os |cRXP_ENEMY_Nightbane Maculado Ones|r
+    >> Mate |cRXP_ENEMY_Presas Torpe Nocturno|r e |cRXP_ENEMY_Maculados Nocturno|r
 	>>|cRXP_WARN_Tenha cuidado pois todos os inimigos na área reaparecem de uma vez após alguns minutos|r
     .complete 222,1 --8/8 Nightbane Vile Fang slain
     .mob +Nightbane Vile Fang
@@ -5758,13 +5758,13 @@ step
 step
     .goto Duskwood,75.302,48.046
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Petrônio|r
-    .turnin 222 >> Entregue Worgen na Floresta
+    .turnin 222 >> Entregue Worgens na floresta
     .accept 223 >> Aceite Worgen na Floresta
     .target Calor
 step
     .goto Duskwood,75.32,49.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_João Carevino|r
-    .turnin 223 >> Entregue Worgen na Floresta
+    .turnin 223 >> Entregue Worgens na floresta
     .target Jonathan Carevin
 step
     #optional
@@ -5803,7 +5803,7 @@ step
 step << Shaman
 	.goto Stormwind City,61.822,83.991
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Áugure Umbrua|r
-    .accept 10491 >> Aceite Call of Ar - Missão - Missão
+    .accept 10491 >> Aceite Clamor do ar
 	.trainer >> Treine suas magias de classe
     .target Farseer Umbrua
 step << Mage
@@ -5820,7 +5820,7 @@ step << !Mage
     .target Elling Trias
 step
     .goto Stormwind City,39.843,81.446
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arquimago Malin|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Arquimago Malin|r
     .accept 690 >> Aceite o Pedido de Malin
     .target Archmage Malin
 step
@@ -5846,12 +5846,12 @@ step << Warlock
 step << Warlock
     .goto Stormwind City,25.255,78.591
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gakin, o Neromante|r
-    .accept 1798 >> Aceite Seeking Strahad
+    .accept 1798 >> Aceite Procurando Strahad
     .target Gakin the Darkbinder
 step << Warlock
     .goto Stormwind City,25.283,78.223
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Joyce Lopes|r
-    >>|cRXP_WARN_Pule este passo se você pegou a mesma missão de Ironforge anteriormente|r
+    >>|cRXP_WARN_Ignore esta etapa se você já aceitou a mesma missão em Altaforja.|r
     .accept 4738 >> Aceite Em Busca de Menara Nihila
     .target Demisette Cloyce
     .xp <31,1
@@ -5884,7 +5884,7 @@ step
 step
     .goto Stormwind City,70.549,44.887
     >>Derrote |cRXP_ENEMY_Dashel Punhopétreo|r
-    >>|cRXP_ENEMY_Dashel Punhopétreo|r |cRXP_WARN_também atacará com 2 |cRXP_ENEMY_Capangas da Cidade Velha|r. Ignorar-os e concentre-se em|r |cRXP_ENEMY_Dashel Punhopétreo|r
+    >>|cRXP_ENEMY_Dashel Punhopétreo|r |cRXP_WARN_também atacará com 2 |cRXP_ENEMY_Capangas da Cidade Velha|r. Ignore-os e concentre-se em|r |cRXP_ENEMY_Dashel Punhopétreo|r
     .complete 1447,1 --1/1 Defeat Dashel Stonefist
     .mob Dashel Stonefist
 step
@@ -5905,13 +5905,13 @@ step << Priest/Paladin
 step << Human Paladin
     .goto StormwindClassic,38.7,26.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Gazin Tenorm|r
-    .turnin 1787 >>Entregue Tomo de Divindade
+    .turnin 1787 >>Entregue Tomo da Divindade
     .target Gazin Tenorm
-    .accept 1788 >>Aceite Tomo de Divindade
+    .accept 1788 >>Aceite Tomo da Divindade
 step << Human Paladin
     .goto StormwindClassic,39.80,29.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Benedito Brião|r
-    .turnin 1788 >>Entregue Tomo de Divindade << Human
+    .turnin 1788 >>Entregue Tomo da Divindade << Human
     .target Duthorian Rall
 step << Paladin
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Artur, o Fiel|r
@@ -5927,9 +5927,9 @@ step << Priest
 step
     .goto Stormwind City,74.182,7.465
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Milton Resma|r
-    >>|cRXP_WARN_Se você encontrou |T133741:0|t[|cRXP_LOOT_An Old History Livro|r] você pode entregá-lo|r
-    .accept 337 >> Aceite An Old History Livro
-    .turnin 337 >> Entregue An Old History Livro
+    >>|cRXP_WARN_Se você encontrou |T133741:0|t[|cRXP_LOOT_Um Velho Livro de História|r] você pode entregá-lo|r
+    .accept 337 >> Aceite Um Velho Livro de História
+    .turnin 337 >> Entregue Um velho livro de história
     .use 2794 -- An Old History Book
     .itemcount 2794,1 -- An Old History Book (1)
     .target Milton Sheaf
@@ -5983,18 +5983,18 @@ step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
     .turnin 2999 >>Entregue Tomo of Divindade
-    .accept 1645 >>Aceite Tomo de Divindade
-    .turnin 1645 >>Entregue Tomo de Divindade
+    .accept 1645 >>Aceite Tomo da Divindade
+    .turnin 1645 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     .use 6916>>|cRXP_WARN_Use [|cRXP_LOOT_O Tomo da Divindade|r]| para iniciar a missão|r
-    .accept 1646 >>Aceite Tomo de Divindade
+    .accept 1646 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
-    .turnin 1646 >>Entregue Tomo de Divindade
-    .accept 1647 >>Aceite Tomo de Divindade
+    .turnin 1646 >>Entregue Tomo da Divindade
+    .accept 1647 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,21.643,36.199,20,0
     .goto Ironforge,23.401,62.898,20,0
@@ -6003,10 +6003,10 @@ step << Dwarf Paladin
     .goto Ironforge,26.719,69.884
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_João Turner|r
     >>|cRXP_FRIENDLY_John Turner|r patrulha o anel externo de Altaforja perto da Casa de Leilões
-    .turnin 1647 >>Entregue Tomo de Divindade
-    .accept 1648 >>Aceite Tomo de Divindade
-    .turnin 1648 >>Entregue Tomo de Divindade
-    .accept 1778 >>Aceite Tomo de Divindade
+    .turnin 1647 >>Entregue Tomo da Divindade
+    .accept 1648 >>Aceite Tomo da Divindade
+    .turnin 1648 >>Entregue Tomo da Divindade
+    .accept 1778 >>Aceite Tomo da Divindade
     .unitscan John Turner
 step << Dwarf Paladin
     .goto Ironforge,25.27,1.53,9,0
@@ -6014,19 +6014,19 @@ step << Dwarf Paladin
     .goto Ironforge,27.628,12.183
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r para cima
     .target Tiza Battleforge
-    .turnin 1778 >>Entregue Tomo de Divindade
-    .accept 1779 >>Aceite Tomo de Divindade
+    .turnin 1778 >>Entregue Tomo da Divindade
+    .accept 1779 >>Aceite Tomo da Divindade
 step << Dwarf Paladin
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r
     .target Muiredon Battleforge
-    .turnin 1779 >>Entregue Tomo de Divindade
-    .accept 1783 >>Aceite Tomo de Divindade
+    .turnin 1779 >>Entregue Tomo da Divindade
+    .accept 1783 >>Aceite Tomo da Divindade
 step << !NightElf !Draenei !Mage
     .goto Ironforge,18.10,51.60
     .isQuestAvailable 1785
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Estalajadeiro Aguardente|r
-    .home Ironforge >> Defina sua Pedra de Regresso em Ironforge
+    .home Ironforge >> Defina sua Pedra de Regresso a Altaforja
     .target Innkeeper Firebrew
     .bindlocation 1537
     .itemcount 8563,<1 << Gnome !Warlock--Red Mechanostrider
@@ -6052,8 +6052,8 @@ step << Dwarf Paladin
     .goto Dun Morogh,78.321,58.088
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Narm Faulk|r
     .use 6866
-    .turnin 1783 >>Entregue Tomo de Divindade
-    .accept 1784 >>Aceite Tomo de Divindade
+    .turnin 1783 >>Entregue Tomo da Divindade
+    .accept 1784 >>Aceite Tomo da Divindade
     .target Narm Faulk
 step << Dwarf Paladin
     .goto Dun Morogh,77.3,60.5,20,0
@@ -6094,7 +6094,7 @@ step << Dwarf !Paladin -- checking if dwarfs can get mount
     .zoneskip Dun Morogh,1
 step << Dwarf/Gnome !Warlock
 	#completewith TurnInScript
-    .hs >> Voe para Ironforge
+    .hs >> Use a Pedra de Regresso para Altaforja
     .zoneskip Ironforge
     .bindlocation 1537,1
 step << Dwarf Paladin
@@ -6105,13 +6105,13 @@ step << Dwarf Paladin
     #label TurnInScript
     .goto Ironforge,23.539,8.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Muiredon Beloforja|r
-    .turnin 1784 >>Entregue Tomo de Divindade
-    .accept 1785 >>Aceite Tomo de Divindade
+    .turnin 1784 >>Entregue Tomo da Divindade
+    .accept 1785 >>Aceite Tomo da Divindade
     .target Muiredon Battleforge
 step << Dwarf Paladin
     .goto Ironforge,27.63,12.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tiza Beloforja|r
-    .turnin 1785 >>Entregue Tomo de Divindade
+    .turnin 1785 >>Entregue Tomo da Divindade
     .target Tiza Battleforge
 step
     .goto Ironforge,55.51,47.75
@@ -6126,7 +6126,7 @@ RXPGuides.RegisterGuide([[
 #wotlk
 << Alliance
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 #subgroup RestedXP Aliança 20-32
 #name 30-32 Hillsbrad
 #next 32-33 Cintilante Flats
@@ -6161,16 +6161,16 @@ step
     #completewith next
     .goto Wetlands,10.599,60.769
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mikhail|r
-	>>|cRXP_WARN_Aceitar esta missão fará |cRXP_ENEMY_Tapoke Jahn, o Fino|r, junto à entrada da Estalagem|r |T132320:0|t[Furtividade], |cRXP_WARN_fugir para fora|r
+	>>|cRXP_WARN_Aceitar esta missão fará com que |cRXP_ENEMY_Tapoke Jahn, o Fino|r, perto da entrada da estalagem, use|r |T132320:0|t[Furtividade] |cRXP_WARN_e fuja para fora|r
     .turnin 1248 >> Entregue O Diplomata Desaparecido
     .accept 1249,1 >> Aceite O Diplomata Desaparecido
     .target Mikhail
     .mob Tapoke "Slim" Jahn
 step
     .goto Wetlands,10.795,59.616
-    >>|cRXP_WARN_Corra para fora rapidamente!|r
-    >>|cRXP_WARN_Derrote |cRXP_ENEMY_Tapoke Jahn, o Fino|r. |cRXP_ENEMY_Amigo do Fino|r fugirá assim que |cRXP_ENEMY_Tapoke Jahn, o Fino|r se render|r
-    >>|cRXP_WARN_Use qualquer Controle de Multidão (CC) contra |cRXP_ENEMY_Amigo do Fino|r se necessário|r
+    >>|cRXP_WARN_Corra rapidamente para fora!|r
+    >>|cRXP_WARN_Derrote |cRXP_ENEMY_Tapoke Jahn, o Fino|r. O |cRXP_ENEMY_Amigo do Fino|r fugirá uma vez que |cRXP_ENEMY_Tapoke Jahn, o Fino|r se renda|r
+    >>|cRXP_WARN_Use qualquer Controle de Grupo (CG) em |cRXP_ENEMY_Amigo do Fino|r se necessário|r
     .complete 1249,1 --1/1 Defeat Tapoke Jahn
     .mob Tapoke "Slim" Jahn
 step
@@ -6216,7 +6216,7 @@ step
     .goto Wetlands,10.84,55.89
     .target Harlo Barnaby
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Lépore Barnabé|r
-    .accept 472 >> Aceite Queda of Dun Modr
+    .accept 472 >> Aceite Queda de Dun Modr
 step
     .goto Wetlands,9.861,57.486
     .target Captain Stoutfist
@@ -6311,7 +6311,7 @@ step << Shaman
     >>|cRXP_FRIENDLY_Clarividente Nobambo|r |cRXP_WARN_patrulha levemente|r
     .target Farseer Nobundo
     .turnin 10491 >> Entregue Clamor do ar
-    .accept 9552 >> Aceite Call of Ar - Missão - Missão
+    .accept 9552 >> Aceite Clamor do ar
 step << Shaman
     .goto The Exodar,54.09,32.52,30,0
     .goto The Exodar,64.86,35.03,20,0
@@ -6392,13 +6392,13 @@ step << Shaman
     .goto Azuremyst Isle,24.899,35.925
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Velaada|r
     .turnin 9552 >> Entregue Clamor do ar
-    .accept 9553 >> Aceite Call of Ar - Missão - Missão
+    .accept 9553 >> Aceite Clamor do ar
     .target Velaada
 step << Shaman
     .goto Azuremyst Isle,22.325,32.556
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Susurrus|r
     .turnin 9553 >> Entregue Clamor do ar
-    .accept 9554 >> Aceite Call of Ar - Missão - Missão
+    .accept 9554 >> Aceite Clamor do ar
     .target Susurrus
 step << Shaman
     .gossip 17435,0 >> Converse com |cRXP_FRIENDLY_Susurrus|r novamente para voltar a The Exodar
@@ -6460,27 +6460,27 @@ step
 step
     .goto Wetlands,10.58,60.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Glorin Testaço|r
-    .turnin 324 >>Entregue Os Lingotes Perdidos
-    .accept 322 >>Aceite Braço Abençoado
+    .turnin 324 >>Entregue Os lingotes perdidos
+    .accept 322 >>Aceite Braço abençoado
     .target Glorin Steelbrow
     .isQuestTurnedIn 270
 step
     .isQuestTurnedIn 279
     .goto Wetlands,13.513,41.384
     >>Clique no |cRXP_PICK_Caixote Danificado|r no chão
-    .turnin 281 >> Entregue O Que É Nosso de Direito
-    .accept 284 >> Aceite A Busca Continua
+    .turnin 281 >> Entregue O que é nosso de direito
+    .accept 284 >> Aceite A busca continua
 step
     .isQuestTurnedIn 281
     .goto Wetlands,13.608,38.214
-    >>Clique em |cRXP_PICK_Barril Selado|r no chão
+    >>Clique no |cRXP_PICK_Barril Lacrado|r no chão
     .turnin 284 >> Entregue A busca continua
     .accept 285 >> Aceite Vasculhe mais cabanas
 step
     .isQuestTurnedIn 284
     .goto Wetlands,13.945,34.809
     >>Clique no |cRXP_PICK_Barril meio enterrado|r no chão
-    .turnin 285 >> Entregue Vasculhe Mais Cabanas
+    .turnin 285 >> Entregue Vasculhe mais cabanas
     .accept 286 >> Aceite Devolva a estatueta
 step
     .goto Wetlands,14.00,29.80
@@ -6570,7 +6570,7 @@ step
 step
     .goto Wetlands,49.803,18.257
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Trançalonga, o Austero|r
-    .turnin 304 >> Entregue Uma Tarefa Sombria
+    .turnin 304 >> Entregue Uma tarefa cruel
     .target Longbraid the Grim
     .isQuestComplete 304
 step
@@ -6584,13 +6584,13 @@ step
     .goto Wetlands,51.115,8.156,15,0
     .goto Wetlands,51.287,7.953
     >>Desça pelas escadas em espiral na ponte
-    >>Clique em |cRXP_PICK_Cadáver de Ebenezer Rustlocke|r
-    .turnin 631 >>Entregue A Ponte de Thandol
+    >>Clique no |cRXP_PICK_Cadáver de Ebenezer Ferratranca|r
+    .turnin 631 >>Entregue A Ponte Thandol
     .accept 632 >>Aceite a Ponte de Thandol
 step
     .goto Wetlands,49.908,18.233
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rhag Garmason|r
-    .turnin 632 >>Entregue A Ponte de Thandol
+    .turnin 632 >>Entregue A Ponte Thandol
     .accept 633 >>Aceite a Ponte de Thandol
     .target Rhag Garmason
 step
@@ -6619,7 +6619,7 @@ step
     #label PleaTurnin
     .goto Wetlands,49.908,18.233
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rhag Garmason|r
-    .turnin 633 >>Entregue A Ponte de Thandol
+    .turnin 633 >>Entregue A Ponte Thandol
     .accept 634 >>Aceite Súplica à Aliança
     .target Rhag Garmason
 step
@@ -6634,7 +6634,7 @@ step
     .isOnQuest 690
     .goto Arathi Highlands,46.652,47.010
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rodapeh|r
-    .turnin 690 >> Entregue Malin's Request
+    .turnin 690 >> Entregue o pedido de Malin
     .target Skuerto
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Cedrik Prosa|r
@@ -6645,7 +6645,7 @@ step
 step
     .goto Hillsbrad Foothills,50.71,58.76,15,0
     .goto Hillsbrad Foothills,52.09,58.70
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Mestre-cervejeiro Podrágua|r no porão
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre-cervejeiro Podrágua|r no porão
     >>|cRXP_WARN_Se você falhar nesta missão com limite de tempo, abandone-a e pule esta etapa|r
     .turnin 647 >>Entregue Pinga de Mackreel
     .target Brewmeister Bilger
@@ -6653,13 +6653,13 @@ step
 step
     .goto Hillsbrad Foothills,51.465,58.386
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .accept 536 >> Aceite Descendo a Costa
+    .accept 536 >> Aceite Desceu pro mar
     .target Lieutenant Farren Orinelle
 step
     .isOnQuest 538
     .goto Hillsbrad Foothills,50.570,57.093
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Historiador Dibbs|r
-    .turnin 538 >> Entregue em Costa Sul
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Historiador Dibbs|r
+    .turnin 538 >> Entregue Costa Sul
     .target Loremaster Dibbs
 step
     #completewith SSFP
@@ -6684,16 +6684,16 @@ step
     .goto Hillsbrad Foothills,40.51,69.30,50,0
     .goto Hillsbrad Foothills,36.09,69.50,50,0
     .goto Hillsbrad Foothills,44.69,67.24,50,0
-    >>Mate os |cRXP_ENEMY_Torn Fin Tidehunters|r e os |cRXP_ENEMY_Torn Fin Oracles|r
+    >>Mate |cRXP_ENEMY_Caçadores da Maré da Barbatana Rasgada|r e |cRXP_ENEMY_Oráculos Rancapina|r
     .complete 536,1 --10/10 Torn Fin Tidehunter slain
     .mob +Torn Fin Tidehunter
     .complete 536,2 --10/10 Torn Fin Oracle slain
     .mob +Torn Fin Oracle
 step
     .goto Hillsbrad Foothills,51.465,58.386
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .turnin 536 >> Entregue Descendo a Costa
-    .accept 559 >> Aceite As Provas de Farren
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
+    .turnin 536 >> Entregue Desceu pro mar
+    .accept 559 >> Aceite A Prova de Farren
     .target Lieutenant Farren Orinelle
 step
     #loop
@@ -6708,7 +6708,7 @@ step
     .goto Hillsbrad Foothills,28.81,73.18,50,0
     .goto Hillsbrad Foothills,24.84,70.21,50,0
     .goto Hillsbrad Foothills,33.19,69.10,50,0
-    >>Mate os |cRXP_ENEMY_Torn Fin Tidehunters|r, os |cRXP_ENEMY_Torn Fin Oracles|r, os |cRXP_ENEMY_Torn Fin Coastrunners|r e os |cRXP_ENEMY_Torn Fin Muckdwellers|r. Saqueie-os para obter |cRXP_LOOT_Cabeças|r
+    >>Mate |cRXP_ENEMY_Caçamarés Rancapina|r, |cRXP_ENEMY_Oráculos Rancapina|r, |cRXP_ENEMY_Correcostas Rancapina|r e |cRXP_ENEMY_Moralodos Rancapina|r. Pegue as |cRXP_LOOT_Cabeças|r deles
     .complete 559,1 --10/10 Murloc Head
     .mob Torn Fin Muckdweller
     .mob Torn Fin Coastrunner
@@ -6716,21 +6716,21 @@ step
     .mob Torn Fin Oracle
 step
     .goto Hillsbrad Foothills,51.465,58.386
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .turnin 559 >> Entregue Farren's Proof
-    .accept 560 >> Aceite As Provas de Farren
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
+    .turnin 559 >> Entregue A prova de Fárrio
+    .accept 560 >> Aceite A Prova de Farren
     .target Lieutenant Farren Orinelle
 step
     .goto Hillsbrad Foothills,49.473,58.732
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Delegado Trilharrubra|r
-    .turnin 560 >> Entregue Farren's Proof
-    .accept 561 >> Aceite As Provas de Farren
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Delegado Trilharrubra|r
+    .turnin 560 >> Entregue A prova de Fárrio
+    .accept 561 >> Aceite A Prova de Farren
     .target Marshal Redpath
 step
     .goto Hillsbrad Foothills,51.465,58.386
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .turnin 561 >> Entregue Farren's Proof
-    .accept 562 >> Aceite Rumo a Ventobravo!
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
+    .turnin 561 >> Entregue A prova de Fárrio
+    .accept 562 >> Aceite Ventobravo, avante!
     .target Lieutenant Farren Orinelle
 step
     #loop
@@ -6745,16 +6745,16 @@ step
     .goto Hillsbrad Foothills,59.55,73.43,60,0
     .goto Hillsbrad Foothills,56.97,67.01,60,0
     >>Mate os |cRXP_ENEMY_Daggerspine Shorehunters|r e os |cRXP_ENEMY_Daggerspine Sirens|r
-    >>|cRXP_WARN_Você pode precisar nadar para a água para obtê-los|r
+    >>|cRXP_WARN_Talvez seja necessário nadar água adentro para encontrá-los|r
     .complete 562,1 --10/10 Daggerspine Shorehunter
     .mob +Daggerspine Shorehunter
     .complete 562,2 --10/10 Daggerspine Siren
     .mob +Daggerspine Siren
 step
     .goto Hillsbrad Foothills,51.465,58.386
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
-    .turnin 562 >> Entregue Rumo a Ventobravo!
-    .accept 563 >> Aceite Reassignment
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tenente Fárrio Orinelle|r
+    .turnin 562 >> Entregue Ventobravo, avante!
+    .accept 563 >> Aceite Transferência
     .target Lieutenant Farren Orinelle
 step
     .goto Hillsbrad Foothills,50.986,58.696
@@ -6773,25 +6773,25 @@ step
     .complete 9435,1 --Collect Shipment of Rare Crystals (x1)
 step
     .goto Alterac Mountains,58.317,67.951
-    >>Clique nos |cRXP_PICK_Documentos do Sindicato|r na mesa
-    .accept 510 >> Aceite Foreboding Plans
+    >>Clique em |cRXP_PICK_Documentos do Sindicato|r sobre a mesa
+    .accept 510 >> Aceite Planos agourentos
     .accept 511 >> Aceite Carta Criptografada
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Bibilfaz Penapita|r
     .goto Western Plaguelands,42.924,85.061
-    .fp Chillwind>> Aprenda a rota de voo para as Terras Pestilentas Ocidentais
-    .fly Southshore>> Voe para Costa Sul
+    .fp Chillwind>> Pegue a Rota de Voo das Terras Pestilentas Ocidentais
+    .fly Southshore>> Voe até Costa Sul
     .target Bibilfaz Featherwhistle
 step
     .goto Hillsbrad Foothills,50.570,57.093
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Historiador Dibbs|r
     .turnin 511 >> Entregue Carta Criptografada
-    .accept 514 >> Aceite Carta para Stormpike
+    .accept 514 >> Aceite Uma carta para Lançatroz
     .target Loremaster Dibbs
 step
     .goto Hillsbrad Foothills,48.145,59.121
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Magistrado Henrique Maleb|r
-    .turnin 510 >> Entregue Foreboding Plans
+    .turnin 510 >> Entregue Planos agourentos
     .target Magistrate Henry Maleb
 step
     .goto Hillsbrad Foothills,50.986,58.696
@@ -6810,7 +6810,7 @@ step << Shaman
     .target Farseer Javad
 step << !Draenei !NightElf !Mage
     #completewith next
-    .hs >> Voe para Ironforge
+    .hs >> Use a Pedra de Regresso para Altaforja
 step << Mage
     #optional
     #completewith next
@@ -6825,7 +6825,7 @@ step << Mage
 step
     .goto Ironforge,63.50,67.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sara Caxias|r
-    .turnin 637 >> Entregue Carta de Sully Balloo
+    .turnin 637 >> Entregue Carta de Sully Balof
     .timer 17,Carta de Sully Balof RP
     .accept 683 >> Aceite Apelo de Sara Caxias
     .target Sara Balloo
@@ -6848,7 +6848,7 @@ step
     .isOnQuest 514
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Prospector Lançatroz|r
     .goto Ironforge,74.645,11.742
-    .turnin 514 >>Entregue Carta para Stormpike
+    .turnin 514 >>Entregue Uma carta para Lançatroz
     .target Prospector Stormpike
 step
     .goto Ironforge,39.09,56.19

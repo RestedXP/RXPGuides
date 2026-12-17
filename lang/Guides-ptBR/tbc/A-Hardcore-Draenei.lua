@@ -4,7 +4,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor Draenei
-#group RXP TBC Guia de Sobrevivência (A)
+#group RXP Guia de Sobrevivência TBC (A)
 #subgroup RXP Sobrevivência Guia 1-20
 #name 1-12 Azuremyst Isle
 #next 12-14 Costa Negra
@@ -30,7 +30,7 @@ step << Shaman
 step << Warrior
     .goto Azuremyst Isle,79.587,49.446
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kore|r
-    .train 6673 >>Treine |T132333:0|t[Brado de Batalha]
+    .train 6673 >>Aprenda |T132333:0|t[Brado de Batalha]
     .target Kore
 step << Priest/Mage
     #completewith next
@@ -190,7 +190,7 @@ step << Mage
 	.accept 9290 >> Aceite Treinamento de Mago
 	.turnin 9290 >> Entregue Treinamento de Mago
     .train 1459 >> Aprenda |T135932:0|t[Inteligência Arcana]
-    .train 116 >> Treine |T135846:0|t[Seta de Gelo]
+    .train 116 >> Aprenda |T135846:0|t[Seta de Gelo]
     .target Valaatu
 step << Paladin
     #loop
@@ -1157,7 +1157,7 @@ step << Hunter
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Caçadora Kella Arconyx|r
     .turnin 9757 >> Entregue Procurar Caçadora Kella Arconyx
-    .accept 9591 >> Aceite Domando a Fera
+    .accept 9591 >> Aceite Domando a fera
     .target Huntress Kella Nightbow
 step << Hunter
     .goto Azuremyst Isle,20.7,65.1
@@ -1199,7 +1199,7 @@ step << Hunter
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Caçadora Kella Arconyx|r
     .turnin 9591 >> Entregue Domando a fera
-    .accept 9592 >> Aceite Domando a Fera
+    .accept 9592 >> Aceite Domando a fera
     .target Huntress Kella Nightbow
 step
     .goto The Exodar,81.488,51.449
@@ -1218,7 +1218,7 @@ step << Hunter
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Caçadora Kella Arconyx|r
     .turnin 9592 >> Entregue Domando a fera
-    .accept 9593 >> Aceite Domando a Fera
+    .accept 9593 >> Aceite Domando a fera
     .target Huntress Kella Nightbow
 step << Hunter
     .goto Azuremyst Isle,35.0,33.9,50,0
@@ -1296,7 +1296,7 @@ step << Shaman
 step << Shaman
     .goto Azuremyst Isle,59.534,17.951
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Temper|r
-    .turnin 9464 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9464 >> Entregue Clamor do Fogo
     .accept 9465 >> Aceite Clamor do Fogo
     .target Temper
 step
@@ -1454,7 +1454,7 @@ step
 step << Shaman
     .goto Azuremyst Isle,59.534,17.951
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Temper|r
-    .turnin 9465 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9465 >> Entregue Clamor do Fogo
     .accept 9467 >> Aceite Clamor do Fogo
     .target Temper
 step << Shaman
@@ -1486,7 +1486,7 @@ step << Shaman
 step << Shaman
     .goto Azuremyst Isle,59.534,17.951
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Temper|r
-    .turnin 9467 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9467 >> Entregue Clamor do Fogo
     .accept 9468 >> Aceite Clamor do Fogo
     .target Temper
 step
@@ -1820,7 +1820,7 @@ step << Paladin
 step << Shaman
     .goto Azuremyst Isle,48.053,50.419
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tuluun|r
-    .turnin 9468 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9468 >> Entregue Clamor do Fogo
     .accept 9461 >> Aceite Clamor do Fogo
     .target Tuluun
     .subzoneskip 3576,1
@@ -2003,7 +2003,7 @@ step << Shaman
     .goto The Exodar,32.844,54.484
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Profeta Velen|r
     .target Prophet Velen
-    .turnin 9461 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9461 >> Entregue Clamor do Fogo
     .accept 9555 >> Aceite Clamor do Fogo
 step << Shaman
     #completewith next
@@ -2014,7 +2014,7 @@ step << Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Clarividente Nobambo|r
     >>|cRXP_FRIENDLY_Clarividente Nobambo|r |cRXP_WARN_patrulha levemente|r
     .target Farseer Nobundo
-    .turnin 9555 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9555 >> Entregue Clamor do Fogo
 step
     #completewith DarkshoreBoat
     .goto 1947/1,6179.200,6216.100,20 >> Saia de Exodar

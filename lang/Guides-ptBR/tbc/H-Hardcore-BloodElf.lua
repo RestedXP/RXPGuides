@@ -2,7 +2,7 @@ if GetLocale() ~= "ptBR" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 1-6 Bosque do Canto Eterno
 #version 7
@@ -600,7 +600,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 6-10 Bosque do Canto Eterno
 #defaultfor BloodElf/Undead
@@ -610,7 +610,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto Eversong Woods,47.26,46.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jaronis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r (NOT TRANSLATED IN :ptBR YET)
     .accept 8472 >> Aceite Defeito Grave
     .target Magister Jaronis
 step
@@ -744,7 +744,7 @@ step << Warrior/Paladin/Rogue
 step << Rogue
     #optional
     #completewith Thaelis
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -784,7 +784,7 @@ step
     .complete 8472,1 --Collect Arcane Core (x6)
     .mob +Arcane Patroller
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r (NOT TRANSLATED IN :ptBR YET)
     .turnin 8472 >> Entregue Defeito Grave
     .accept 8895 >> Aceite Entrega para o Sacrário do Norte
     .target +Magister Jaronis
@@ -898,7 +898,7 @@ step << Warrior/Paladin/Rogue
 step << Rogue
     #optional
     #completewith Caidanis
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1207,7 +1207,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith Caidanis
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -1680,7 +1680,7 @@ step << Undead Warlock
 step << Undead Warlock
     #completewith next
     .goto Tirisfal Glades,61.75,64.96
-    .zone Tirisfal Glades >> Saia da Cidade Baixa
+    .zone Tirisfal Glades >> Saia de Cidade Baixa
     .isOnQuest 1473
 step << Undead Warlock
     .goto Tirisfal Glades,51.44,67.69,15,0
@@ -1717,7 +1717,7 @@ step << Undead Warlock
     .use 6284
 step << Undead Warlock
     .goto Undercity,86.64,27.10
-    >>Mate o |cRXP_ENEMY_Emissário do Caos Invocado|r
+    >>Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 1471,1 --Kill Summoned Voidwalker (1)
     .mob Summoned Voidwalker
     .use 6284
@@ -1831,7 +1831,7 @@ step
 step
     #optional
     .goto Eversong Woods,45.02,37.68
-    .xp 10 >> Suba até o nível 10
+    .xp 10 >> Mate inimigos até atingir o nível 10
 step << Warrior/Rogue
     #optional
     +|cRXP_WARN_Equipe|r |T135274:0|t[Lâmina de Patrulheiro Pouco Usada]
@@ -1897,7 +1897,7 @@ step << Warrior/Paladin/Rogue
 step << Rogue
     #optional
     #completewith Antheol2
-    +|cRXP_WARN_Equipe o|r |T135641:0|t[Estilete]
+    +|cRXP_WARN_Equipe o|r |T135641:0|t [Estilete]
     .use 2494
     .itemcount 2494,1
     .itemStat 16,QUALITY,<7
@@ -2073,7 +2073,7 @@ step << Mage
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 10-12 Canto Eterno (Canto Eterno Woods)
 #defaultfor !Tauren
@@ -2140,7 +2140,7 @@ step << !Troll
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dawnrunner|r
     .turnin 9359 >>Entregue O Retiro dos Andarilhos << !Tauren !Troll !Orc
     .accept 8476 >> Aceite Defendendo o Terreno << !Troll
-    .accept 9484 >> Aceite Domando a Fera << BloodElf Hunter
+    .accept 9484 >> Aceite Domando a fera << BloodElf Hunter
     .target Lieutenant Dawnrunner
     --TODO: Beta check if 8476 can be accepted without having 9359 for non blood elves
 step << Hunter !Troll
@@ -2197,7 +2197,7 @@ step << BloodElf Hunter
     .goto Eversong Woods,60.32,62.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dawnrunner|r
     .turnin 9484 >> Entregue Domando a fera
-    .accept 9486 >> Aceite Domando a Fera
+    .accept 9486 >> Aceite Domando a fera
     .target Lieutenant Dawnrunner
 step << BloodElf Hunter
     #loop
@@ -2218,7 +2218,7 @@ step << BloodElf Hunter
     .goto Eversong Woods,60.32,62.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dawnrunner|r
     .turnin 9486 >> Entregue Domando a fera
-    .accept 9485 >> Aceite Domando a Fera
+    .accept 9485 >> Aceite Domando a fera
     .target Lieutenant Dawnrunner
 step << Undead/BloodElf
     #completewith Otembe
@@ -2681,7 +2681,7 @@ step << BloodElf Hunter
     .goto Silvermoon City,84.71,28.05 << !BloodElf
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tana|r << BloodElf
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zandine|r << !BloodElf
-    >>|cRXP_WARN_Arrastar|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ação. Ensine habilidades ao seu mascote|r << BloodElf
+    >>|cRXP_WARN_Arraste|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ações. Ensine habilidades ao seu ajudante|r << BloodElf
     .train 14281 >> Treine suas magias de classe
     .target Tana << BloodElf
     .target Zandine << !BloodElf
@@ -2997,7 +2997,7 @@ step << BloodElf Warlock
     .use 23732
 step << BloodElf Warlock
     .goto Ghostlands,26.99,15.24
-    >>Mate o |cRXP_ENEMY_Emissário do Caos Invocado|r
+    >>Mate o |cRXP_ENEMY_Emissário do Caos Evocado|r
     .complete 9619,1 --Summoned Voidwalker (1)
     .mob Summoned Voidwalker
     .use 23732
@@ -3333,7 +3333,7 @@ step << Hunter
     .goto Silvermoon City,84.71,28.05 << !BloodElf
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tana|r << BloodElf
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Zandine|r << !BloodElf
-    >>|cRXP_WARN_Arrastar|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ação. Ensine habilidades ao seu mascote|r << BloodElf
+    >>|cRXP_WARN_Arraste|r |T132162:0|t[Treinamento de Feras] |cRXP_WARN_para suas barras de ações. Ensine habilidades ao seu ajudante|r << BloodElf
     .train 14281 >> Treine suas magias de classe
     .target Tana << BloodElf
     .target Zandine << !BloodElf
@@ -3545,7 +3545,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 12-14 Terra Fantasma
 #version 7
@@ -4569,7 +4569,7 @@ step << !Orc !Troll !Tauren
     .dungeon RFC
 step << !Orc !Troll !Tauren
     #completewith Durotar
-    .zone Tirisfal Glades >>Saia da Cidade Baixa
+    .zone Tirisfal Glades >>Saia de Cidade Baixa
     .dungeon !RFC
 step << !Orc !Troll !Tauren
     #label Durotar
@@ -4605,7 +4605,7 @@ step << Orc/Troll/Tauren
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 16-18 Terra Fantasma
 #version 7
@@ -5296,7 +5296,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 18-21 Terra Fantasma
 #version 7
@@ -6355,7 +6355,7 @@ step << Warlock TBC
     .xp <18,1
 step << Druid
 	#completewith DruidTrain5
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 	.xp <16,1
 step << Druid
@@ -7606,7 +7606,7 @@ step << Mage
     .goto Undercity,82.77,15.85,20 >> Vá em direção à |cRXP_FRIENDLY_Hannah|r
 step << Mage
     .goto Undercity,82.77,15.85
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Hannah|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Júlia Alvarenga|r
     >>|cRXP_BUY_Compre uma|r |T134419:0|t[Runa de Teleporte] |cRXP_BUY_dela|r
     .collect 17031,1,496,1 --Rune of Teleportation (1)
     .money <0.3000 << Troll
@@ -7779,7 +7779,7 @@ step
     #label ExitUC
     .goto Undercity,66.21,4.90,15,0
     .goto Tirisfal Glades,61.73,64.87
-    .zone Tirisfal Glades >>Saia da Cidade Baixa
+    .zone Tirisfal Glades >>Saia de Cidade Baixa
     .isQuestAvailable 496
 step << !Warlock Undead wotlk
     .goto Tirisfal Glades,60.08,52.54

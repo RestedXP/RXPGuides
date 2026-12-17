@@ -5,9 +5,9 @@ RXPGuides.RegisterGuide([[
 #forever
 
 << Alliance
-#group Guias de Fim de Jogo
+#group RestedXP Guias de Fim de Jogo
 #subgroup Sintonizações
-#name Onyxia Attunement (A)
+#name Sintonização de Onyxia (A)
 #guideKind attunement
 #guideIcon rxp-icon-ony
 
@@ -31,7 +31,7 @@ step
     .goto Burning Steppes,81.8,27.8,70,0
     .goto Burning Steppes,90.6,43.6,70,0
     >>Mate |cRXP_ENEMY_Filhotes Negros|r, |cRXP_ENEMY_Dragomorfos Negros|r, |cRXP_ENEMY_Draconoides Negros|r e um |cRXP_ENEMY_Draco Negro|r
-    >>|cRXP_ENEMY_Black Dragonspawns|r|cRXP_WARN_,|r |cRXP_ENEMY_Black Wyrmkins|r |cRXP_WARN_e|r |cRXP_ENEMY_Black Drakes|r |cRXP_WARN_são elite. Forme um grupo se necessário|r
+    >>|cRXP_ENEMY_Black Dragonspawns|r|cRXP_WARN_,|r |cRXP_ENEMY_Black Wyrmkins|r |cRXP_WARN_e|r |cRXP_ENEMY_Black Drakes|r |cRXP_WARN_são élite. Forme um grupo se necessário|r
     .complete 4182,1 -- Black Broodling slain (15)
     .mob +Black Broodling
     .complete 4182,2 -- Black Dragonspawn slain (10)
@@ -151,17 +151,17 @@ step
     #completewith next
     .goto Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>Entre no Abismo Rocha Negra
-    >>|cRXP_WARN_Certifique-se de que você tem um grupo pronto|r
+    >>|cRXP_WARN_Tenha certeza de que tem um grupo pronto|r
 step
     .isQuestTurnedIn 4182
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Marechal Vilasboas|r
-    >>|cRXP_WARN_Se seu grupo não tiver um Ladino, você pode precisar matar|r |cRXP_ENEMY_High Interrogator Gerstahn|r |cRXP_WARN_pela|r |cRXP_LOOT_Prison Cell Chave|r |cRXP_WARN_para abrir as portas|r
+    >>|cRXP_WARN_Se seu grupo não tem um Ladino você pode precisar matar|r |cRXP_ENEMY_Alto Interrogador Gerstahn|r |cRXP_WARN_para a|r |cRXP_LOOT_Chave da Cela da Prisão|r |cRXP_WARN_para abrir as portas|r
     .turnin 4241 >> Entregue Marechal Vilasboas
     .accept 4242 >> Aceite Esperança Abandonada
 step
     .isQuestTurnedIn 4182
     #completewith next
-    .subzone 2418 >>Vá para A Vigia de Morgan em |cFFfa9602Estepes Ardentes|r
+    .subzone 2418 >>Vá para A Vigia de Morgan, nas |cFFfa9602Estepes Ardentes|r
 step
     .isQuestTurnedIn 4182
     .goto Burning Steppes,84.744,69.015
@@ -212,7 +212,7 @@ step
     .complete 4322,1 -- Jail Break! (1)
 step
     #completewith Rendezvoes
-    .subzone 2418 >>Vá para A Vigia de Morgan em |cFFfa9602Estepes Ardentes|r
+    .subzone 2418 >>Vá para A Vigia de Morgan nas |cFFfa9602Estepes Ardentes|r
 step
     .isQuestComplete 4322
     .goto Burning Steppes,84.744,69.015
@@ -263,7 +263,7 @@ step
     .target Highlord Bolvar Fordragon
 step
     #completewith next
-    .zone Winterspring >>Vá para |cFFfa9602Hibérnia|r
+    .zone Winterspring >>Voe para |cFFfa9602Hibérnia|r
 step
     .isQuestTurnedIn 6403
     #completewith next
@@ -276,15 +276,15 @@ step
     .goto 1452/1,-4160.61,6032.24,10,0--c:Winterspring,54.14,52.84
     .goto 1452/1,-4131.50,6070.11,10,0--c:Winterspring,53.73,52.04
     .goto 1452/1,-4189.01,6109.39,30 >>Realize o pulo da montanha para alcançar |cRXP_FRIENDLY_Haleh|r--c:Winterspring,54.54,51.21
-    >>A localização inicial está marcada no seu mapa. Siga a seta de ponto de referência cuidadosamente
-    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs]|cRXP_WARN_, você pode usá-los para obter|r |T135992:0|t[Queda Lenta] |cRXP_WARN_para tornar o salto mais fácil|r << !Priest !Mage
-    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs] |cRXP_WARN_ou|r |T132917:0|t[Penas Leves]|cRXP_WARN_, você pode usá-los para obter|r |T135992:0|t[Queda Lenta] |cRXP_WARN_para tornar o salto mais fácil|r << Mage
-    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs] |cRXP_WARN_ou|r |T132917:0|t[Penas Leves]|cRXP_WARN_, você pode usá-los para obter|r |T135992:0|t[Queda Lenta] |cRXP_WARN_ou|r |T135928:0|t[Levitar] |cRXP_WARN_para tornar o salto mais fácil|r << Priest
+    >>O local inicial está marcado no mapa. Siga a seta com cuidado
+    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs]|cRXP_WARN_, você pode usá-los para ganhar|r |T135992:0|t[Queda Lenta] |cRXP_WARN_para tornar o pulo mais fácil|r << !Priest !Mage
+    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs] |cRXP_WARN_ou|r |T132917:0|t[Luz Peninha]|cRXP_WARN_, você pode usá-los para ganhar|r |T135992:0|t[Queda Lenta] |cRXP_WARN_para tornar o pulo mais fácil|r << Mage
+    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs] |cRXP_WARN_ou|r |T132917:0|t[Luz Peninha]|cRXP_WARN_, você pode usá-los para ganhar|r |T135992:0|t[Queda Lenta] |cRXP_WARN_ou|r |T135928:0|t[Levitar] |cRXP_WARN_para tornar o pulo mais fácil|r << Priest
     .link https://www.youtube.com/watch?v=qjmkIzbfBbQ&ab_channel=RestedXP >> |cRXP_WARN_Clique aqui para referência de vídeo|r
 step
     .isQuestTurnedIn 6403
     .goto 1452/1,-4189.01,6109.39--c:Winterspring,54.54,51.21
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Haleh|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Haleh|r
     .turnin 6501 >>Entregue O Olho do Dragão
     .accept 6502 >>Aceite Amuleto de Chama Dracônica
     .target Haleh
@@ -298,12 +298,12 @@ step
     >>|cRXP_WARN_Esta é uma masmorra para 10 jogadores. Você ou alguém do seu grupo deve ter o|r |T133343:0|t[|cRXP_LOOT_Selo da Ascensão|r] |cRXP_WARN_para conseguir entrar no Pico Rocha Negra Superior|r
 step
     .isQuestTurnedIn 6403
-    >>Mate |cRXP_ENEMY_General Drakkisath|r. Saqueie-o para obter |cRXP_LOOT_Blood of the Dragão Negro Campeão|r
+    >>Mate |cRXP_ENEMY_General Drakkisath|r. Saqueie-o para |cRXP_LOOT_Sangue do Campeão do Dragão Negro|r
     .complete 6502,1 --Blood of the Black Dragon Champion 1/1
     .mob General Drakkisath
 step
     #completewith next
-    .zone Winterspring >>Vá para |cFFfa9602Hibérnia|r
+    .zone Winterspring >>Voe para |cFFfa9602Hibérnia|r
 step
     #completewith next
     .goto 1452/1,-4335.27,6035.08,0--c:Winterspring,56.60,52.78
@@ -314,27 +314,27 @@ step
     .goto 1452/1,-4186.88,6003.84,20,0--c:Winterspring,54.51,53.44
     .goto 1452/1,-4160.61,6032.24,10,0--c:Winterspring,54.14,52.84
     .goto 1452/1,-4131.50,6070.11,10,0--c:Winterspring,53.73,52.04
-    .goto 1452/1,-4189.01,6109.39,30 >>Realize o pulo da montanha para alcançar |cRXP_FRIENDLY_Haleh|r--c:Winterspring,54.54,51.21
-    >>A localização inicial está marcada no seu mapa. Siga a seta de ponto de referência cuidadosamente
-    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs]|cRXP_WARN_, você pode usá-los para obter|r |T135992:0|t[Queda Lenta] |cRXP_WARN_para tornar o salto mais fácil|r << !Priest !Mage
-    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs] |cRXP_WARN_ou|r |T132917:0|t[Penas Leves]|cRXP_WARN_, você pode usá-los para obter|r |T135992:0|t[Queda Lenta] |cRXP_WARN_para tornar o salto mais fácil|r << Mage
-    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs] |cRXP_WARN_ou|r |T132917:0|t[Penas Leves]|cRXP_WARN_, você pode usá-los para obter|r |T135992:0|t[Queda Lenta] |cRXP_WARN_ou|r |T135928:0|t[Levitar] |cRXP_WARN_para tornar o salto mais fácil|r << Priest
+    .goto 1452/1,-4189.01,6109.39,30 >>Faça o pulo da montanha para alcançar |cRXP_FRIENDLY_Haleh|r--c:Winterspring,54.54,51.21
+    >>O local de início está marcado no seu mapa. Siga a seta do waypoint com cuidado
+    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs]|cRXP_WARN_, você pode usá-los para ganhar|r |T135992:0|t[Queda Lenta] |cRXP_WARN_para facilitar o pulo|r << !Priest !Mage
+    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs] |cRXP_WARN_ou|r |T132917:0|t[Luz Peninha]|cRXP_WARN_, você pode usá-los para ganhar|r |T135992:0|t[Queda Lenta] |cRXP_WARN_para facilitar o pulo|r << Mage
+    >>|cRXP_WARN_Se você tem|r |T134863:0|t[Noggenfogger Elixirs] |cRXP_WARN_ou|r |T132917:0|t[Luz Peninha]|cRXP_WARN_, você pode usá-los para ganhar|r |T135992:0|t[Queda Lenta] |cRXP_WARN_ou|r |T135928:0|t[Levitar] |cRXP_WARN_para facilitar o pulo|r << Priest
     .link https://www.youtube.com/watch?v=qjmkIzbfBbQ&ab_channel=RestedXP >> |cRXP_WARN_Clique aqui para referência de vídeo|r
 step
     #softcore
     .isQuestTurnedIn 6403
     .goto 1452/1,-4189.01,6109.39--c:Winterspring,54.54,51.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Haleh|r
-    >>|cRXP_WARN_Cuidado com o círculo azul na frente de |cRXP_FRIENDLY_Haleh|r. Pisar nele vai teleportá-lo para a caverna|r
-    .turnin 6502 >>Entregue Amuleto de Chama Dracônica
+    >>|cRXP_WARN_Cuidado com o círculo azul na frente de |cRXP_FRIENDLY_Haleh|r. Pisar nele o teleportará para dentro da caverna|r
+    .turnin 6502 >>Entregue Amuleto Chama Dracônica
     .target Haleh
 step
     #hardcore
     .isQuestTurnedIn 6403
     .goto 1452/1,-4189.01,6109.39--c:Winterspring,54.54,51.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Haleh|r
-    >>|cRXP_WARN_Cuidado! NÃO pise no círculo azul na frente de |cRXP_FRIENDLY_Haleh|r. Isso vai teleportá-lo para a caverna com um dragão élite e você pode MORRER|r
-    .turnin 6502 >>Entregue Amuleto de Chama Dracônica
+    >>|cRXP_WARN_Cuidado! NÃO pise no círculo azul na frente de |cRXP_FRIENDLY_Haleh|r. Isso o teleportará para dentro da caverna com um dragão élite e você pode MORRER|r
+    .turnin 6502 >>Entregue Amuleto Dracônico Flamejante
     .target Haleh
 
 ]])
@@ -344,7 +344,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 
 << Horde
-#group Guias de Fim de Jogo
+#group RestedXP Guias de Fim de Jogo
 #subgroup Sintonizações
 #forever
 #name Onyxia Attunement (H)
@@ -432,7 +432,7 @@ step
     .target Thrall
 step
     .goto 1454/1,-4125.79,1920.10--c:Orgrimmar,31.74,37.82
-    >>Ouça a história de |cRXP_FRIENDLY_Thrall's|r
+    >>Ouça a história de |cRXP_FRIENDLY_Thrall|r
     .complete 6566,1 --Thrall's Tale
     .target Thrall
     .skipgossip
@@ -491,8 +491,8 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rexxar|r
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrulha de Norte a Sul através de |cFFfa9602Desolação|r. Seu caminho de patrulha está marcado no mapa. Siga a seta de ponto de referência para garantir que você cubra todo o caminho de patrulha|r
-    >>|cRXP_WARN_Ele desaparece uma vez que atinge The Twin Colossals em |cFFfa9602Feralas|r. Depois de um cronômetro de 5 minutos, ele reaparece na |cFFfa9602Fronteira Stonetalon/Desolação|r
+    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrulha do Norte ao Sul através de |cFFfa9602Desolação|r. Seu caminho de patrulha está marcado no mapa. Siga a seta do waypoint para garantir que você cubra todo o seu caminho de patrulha|r
+    >>|cRXP_WARN_Ele desaparece quando atinge Os Duplos Colossais em |cFFfa9602Feralas|r. Após um temporizador de 5 minutos ele reaparece na |cFFfa9602Beira de Stonetalon/Desolação|r
     .turnin 6567 >>Entregue O Campeão da Horda
     .accept 6568 >>Aceite O Testamento de Rexxar
     .unitscan Rexxar
@@ -503,7 +503,7 @@ step
     .goto Western Plaguelands,50.79,77.85
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Myranda, a Bruxa Velha|r
     .turnin 6568 >>Entregue O Testamento de Rexxar
-    .accept 6569 >>Aceite Oculus Illusions
+    .accept 6569 >>Aceite Ilusões de Oculus
     .target Myranda the Hag
 step
     #completewith next
@@ -514,8 +514,8 @@ step
     .subzone 1583 >>Entre no Pico da Rocha Negra
     >>|cRXP_WARN_Esta é uma masmorra para 10 jogadores. Você ou alguém do seu grupo deve ter o|r |T133343:0|t[|cRXP_LOOT_Selo da Ascensão|r] |cRXP_WARN_para conseguir entrar no Pico Rocha Negra Superior|r
 step
-    >>Mate qualquer tipo de |cRXP_ENEMY_Draconiano|r. Saqueie-os para obter seus |cRXP_LOOT_Black Dragonspawn Olhos|r
-    >>|cRXP_WARN_Apenas os |cRXP_ENEMY_Draconiano|r em Pico da Rocha Negra Superior podem soltar os |cRXP_LOOT_Olhos|r
+    >>Mate qualquer tipo de |cRXP_ENEMY_Dragonkin|r. Saqueie-os por seus |cRXP_LOOT_Black Dragonspawn Olhos|r
+    >>|cRXP_WARN_Apenas os |cRXP_ENEMY_Dragonkin|r em Pico da Rocha Negra Superior podem derrubar os |cRXP_LOOT_Olhos|r
     .complete 6569,1 --Black Dragonspawn Eye 20/20
 step
     #completewith next
@@ -523,7 +523,7 @@ step
 step
     .goto Western Plaguelands,50.79,77.85
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Myranda, a Bruxa Velha|r
-    .turnin 6569 >>Entregue Oculus Illusions
+    .turnin 6569 >>Entregue Ilusões de Oculus
     .accept 6570 >>Aceite Ardeluta
     .target Myranda the Hag
 step
@@ -532,17 +532,17 @@ step
 step
     #completewith Emberstrife1
     .goto Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>Entre no Covil de Ardeluta
+    .subzone 2158 >>Entre na Cova do Brandifúmeo
 step
     #hardcore
     #completewith next
-    .cast 19937 >>|cRXP_WARN_Cuidado! Certifique-se de usar o|r |T133608:0|t[Amuleto de Subversão Dracônica] |cRXP_WARN_ANTES de se aproximar de|cRXP_ENEMY_ Ardeluta|r ou ele pode matá-lo|r
+    .cast 19937 >>|cRXP_WARN_Cuidado! Certifique-se de usar o|r |T133608:0|t[Amulet of Draconic Subversão] |cRXP_WARN_ANTES DE se aproximar de |cRXP_ENEMY_Ardeluta|r ou ele pode te MATAR|r
     .use 16787
 step
     #label Emberstrife1
     .goto Dustwallow Marsh,56.67,87.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ardeluta|r
-    .use 16787 >>|cRXP_WARN_Use o|r |T133608:0|t[Amuleto de Subversão Dracônica] |cRXP_WARN_para se disfarçar|r
+    .use 16787 >>|cRXP_WARN_Use o|r |T133608:0|t[Amulet of Draconic Subversão] |cRXP_WARN_para se disfarçar|r
     .turnin 6570 >>Entregue Ardeluta
     .accept 6582 >>Aceite O Teste dos Crânios, Áugure
     .accept 6583 >>Aceite O Teste dos Crânios, Somnus
@@ -551,11 +551,11 @@ step
 step
     #sticky
     #label SkullofDragons
-    >>Abate |cRXP_ENEMY_Áugure|r em |cFFfa9602Hibérnia|r
-    >>Abate |cRXP_ENEMY_Somnus|r em |cFFfa9602Pântano das Mágoas|r
-    >>Abate |cRXP_ENEMY_Chronalis|r em |cFFfa9602Tanaris|r
-    >>Saque-os de suas |cRXP_LOOT_Caveiras|r
-    >>|cRXP_WARN_Os locais deles estão marcados no mapa. É recomendado fazer isso com pelo menos 5 jogadores|r
+    >>Mate |cRXP_ENEMY_Áugure|r em |cFFfa9602Hibérnia|r
+    >>Mate |cRXP_ENEMY_Somnus|r em |cFFfa9602Pântano das Mágoas|r
+    >>Mate |cRXP_ENEMY_Chronalis|r em |cFFfa9602Tanaris|r
+    >>Saqueie-os por seus |cRXP_LOOT_Skulls|r
+    >>|cRXP_WARN_Suas localizações são marcadas no mapa. É recomendado fazer isso com pelo menos 5 jogadores|r
     .complete 6582,1 --The Skull of Scryer 1/1
     .goto 1452/1,-4073.28,5893.55,0--c:Winterspring,52.91,55.77
     .complete 6583,1 --The Skull of Somnus 1/1
@@ -568,15 +568,15 @@ step
     .unitscan Chronalis
 step
     #completewith next
-    .zone Winterspring >>Vá para |cFFfa9602Hibérnia|r
+    .zone Winterspring >>Voe para |cFFfa9602Hibérnia|r
 step
     #completewith next
     .goto 1452/1,-4368.64,6168.09--c:Winterspring,57.07,49.97
-    .subzone 2245 >>Entre na Caverna de Mazthoril
+    .subzone 2245 >>Entre na caverna Mazthoril
 step
     .goto 1452/1,-4073.28,5893.55--c:Winterspring,52.91,55.77
-    >>Abate |cRXP_ENEMY_Áugure|r no fundo da caverna. Saque-o de seu |cRXP_LOOT_Caveira|r
-    >>|cRXP_WARN_Cuidado com seu|r |T135848:0|t[Sopro Gélido] |cRXP_WARN_habilidade (pulverização AOE na frente dele)|r
+    >>Mate |cRXP_ENEMY_Áugure|r nos fundos da caverna. Saqueie-o por seu |cRXP_LOOT_Crânio|r
+    >>|cRXP_WARN_Cuidado com seu|r |T135848:0|t[Sopro Gélido] |cRXP_WARN_habilidade (spray AoE em sua frente)|r
     .complete 6582,1 --The Skull of Scryer 1/1
     .unitscan Scryer
 step
@@ -597,9 +597,9 @@ step
     .goto Swamp of Sorrows,82.55,72.08,50,0
     .goto Swamp of Sorrows,85.42,63.68,50,0
     .goto Swamp of Sorrows,86.68,55.89,50,0
-    >>Abate |cRXP_ENEMY_Somnus|r. Saque-o de seu |cRXP_LOOT_Caveira|r
-    >>|cRXP_WARN_Cuidado com seu|r |T136007:0|t[Sopro Ácido Corrosivo] |cRXP_WARN_habilidade (pulverização AOE na frente dele)|r
-    >>|cRXP_WARN_Ele patrulha em um pequeno círculo sudeste do lago|r
+    >>Mate |cRXP_ENEMY_Somnus|r. Saqueie-o por seu |cRXP_LOOT_Crânio|r
+    >>|cRXP_WARN_Cuidado com seu|r |T136007:0|t[Sopro Ácido Corrosivo] |cRXP_WARN_habilidade (spray AoE em sua frente)|r
+    >>|cRXP_WARN_Ele patrulha em um pequeno círculo ao sul/leste do lago|r
     .complete 6583,1 --The Skull of Somnus 1/1
     .unitscan Somnus
 step
@@ -611,8 +611,8 @@ step
     .subzone 1941 >>Vá para as Cavernas do Tempo
 step
     .goto 1446/1,-4693.40,-8198.92--c:Tanaris,64.85,50.52
-    >>Abate |cRXP_ENEMY_Chronalis|r. Saque-o de seu |cRXP_LOOT_Caveira|r
-    >>|cRXP_WARN_Cuidado com seu|r |T135831:0|t[Sopro de Areia] |cRXP_WARN_habilidade (pulverização AOE na frente dele)|r
+    >>Mate |cRXP_ENEMY_Chronalis|r. Saqueie-o por seu |cRXP_LOOT_Crânio|r
+    >>|cRXP_WARN_Cuidado com seu|r |T135831:0|t[Sopro de Areia] |cRXP_WARN_habilidade (spray AoE em sua frente)|r
     .complete 6584,1 --The Skull of Chronalis 1/1
     .unitscan Chronalis
 step
@@ -623,19 +623,19 @@ step
     #requires SkullofDragons
     #completewith Emberstrife2
     .goto Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>Entre no Covil de Ardeluta
+    .subzone 2158 >>Entre na Cova do Brandifúmeo
 step
     #requires SkullofDragons
     #hardcore
     #completewith next
-    .cast 19937 >>|cRXP_WARN_Cuidado! Certifique-se de usar o|r |T133608:0|t[Amuleto de Subversão Dracônica] |cRXP_WARN_ANTES de se aproximar de|cRXP_ENEMY_ Ardeluta|r ou ele pode matá-lo|r
+    .cast 19937 >>|cRXP_WARN_Cuidado! Certifique-se de usar o|r |T133608:0|t[Amulet of Draconic Subversão] |cRXP_WARN_ANTES DE se aproximar de |cRXP_ENEMY_Ardeluta|r ou ele pode te MATAR|r
     .use 16787
 step
     #label Emberstrife2
     #requires SkullofDragons
     .goto Dustwallow Marsh,56.67,87.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ardeluta|r
-    .use 16787 >>|cRXP_WARN_Use o|r |T133608:0|t[Amuleto de Subversão Dracônica] |cRXP_WARN_para se disfarçar|r
+    .use 16787 >>|cRXP_WARN_Use o|r |T133608:0|t[Amulet of Draconic Subversão] |cRXP_WARN_para se disfarçar|r
     .turnin 6582 >>Entregue O Teste dos Crânios, Áugure
     .turnin 6583 >>Entregue O Teste dos Crânios, Somnus
     .turnin 6584 >>Entregue O Teste dos Crânios, Chronalis
@@ -643,11 +643,11 @@ step
     .target Emberstrife
 step
     #completewith next
-    .zone Wetlands >>Vá para |cFFfa9602Pantanal|r
+    .zone Wetlands >>Voe para |cFFfa9602Pantanal|r
 step
     #completewith next
     .goto 1437/0,-3509.34,-3436.74--c:Wetlands,75.44,46.76
-    .subzone 1038 >>Vá para as Portas da Presa do Arrastarão
+    .subzone 1038 >>Voe para os Portões de Presa do Arrastarão
 step
     #loop
     .goto 1437/0,-3841.42,-3492.42,0--c:Wetlands,83.47,48.78
@@ -655,8 +655,8 @@ step
     .goto 1437/0,-3756.23,-3482.22,30,0--c:Wetlands,81.41,48.41
     .goto 1437/0,-3841.42,-3492.42,30,0--c:Wetlands,83.47,48.78
     .goto 1437/0,-3929.91,-3550.57,30,0--c:Wetlands,85.61,50.89
-    >>Abate |cRXP_ENEMY_Axtroz|r. Saque-o de seu |cRXP_LOOT_Caveira|r
-    >>|cRXP_WARN_Cuidado com seu|r |T135831:0|t[Sopro Flamejante] |cRXP_WARN_habilidade (pulverização AOE na frente dele)|r
+    >>Mate |cRXP_ENEMY_Axtroz|r. Saqueie-o por seu |cRXP_LOOT_Crânio|r
+    >>|cRXP_WARN_Cuidado com seu|r |T135831:0|t[Sopro Flamejante] |cRXP_WARN_habilidade (spray AoE em sua frente)|r
     .complete 6585,1 --The Skull of Axtroz 1/1
     .unitscan Axtroz
 step
@@ -665,18 +665,18 @@ step
 step
     #completewith Emberstrife3
     .goto Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>Entre no Covil de Ardeluta
+    .subzone 2158 >>Entre na Cova do Brandifúmeo
 step
     #hardcore
     #completewith next
-    .cast 19937 >>|cRXP_WARN_Cuidado! Certifique-se de usar o|r |T133608:0|t[Amuleto de Subversão Dracônica] |cRXP_WARN_ANTES de se aproximar de|cRXP_ENEMY_ Ardeluta|r ou ele pode matá-lo|r
+    .cast 19937 >>|cRXP_WARN_Cuidado! Certifique-se de usar o|r |T133608:0|t[Amuleto de Subversão Dracônica] |cRXP_WARN_Antes de se aproximar de |cRXP_ENEMY_Ardeluta|r ou ele pode MATÁ-LO|r
     .use 16787
 step
     #label Emberstrife3
     .goto Dustwallow Marsh,56.67,87.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ardeluta|r
     .use 16787 >>|cRXP_WARN_Use o|r |T133608:0|t[Amuleto de Subversão Dracônica] |cRXP_WARN_para se disfarçar|r
-    .turnin 6585 >>Entregue O Teste dos Crânios, Axtroz
+    .turnin 6585 >>Entregue O Teste das Caveiras, Axtroz
     .accept 6601 >>Aceite Ascensão...
     .target Emberstrife
 step
@@ -722,10 +722,10 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rexxar|r
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrulha de Norte a Sul através de |cFFfa9602Desolação|r. Seu caminho de patrulha está marcado no mapa. Siga a seta de ponto de referência para garantir que você cubra todo o caminho de patrulha|r
-    >>|cRXP_WARN_Ele desaparece uma vez que atinge The Twin Colossals em |cFFfa9602Feralas|r. Depois de um cronômetro de 5 minutos, ele reaparece na |cFFfa9602Fronteira Stonetalon/Desolação|r
+    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrulha de Norte a Sul por |cFFfa9602Desolação|r. Seu caminho de patrulha está marcado no mapa. Siga a seta para garantir que você cubra todo seu caminho de patrulha|r
+    >>|cRXP_WARN_Ele desaparece uma vez que atinge The Twin Colossals em |cFFfa9602Feralas|r. Após 5 minutos, ele reaparece em |cFFfa9602Stonetalon/Desolação|r
     .turnin 6601 >>Entregue Ascensão...
-    .accept 6602 >>Aceite Sanguíneo do Arrastarão Negro Campeão
+    .accept 6602 >>Aceite Sangue do Campeão Dragão Negro
     .unitscan Rexxar
 step
     #completewith next
@@ -737,7 +737,7 @@ step
     >>|cRXP_WARN_Esta é uma masmorra para 10 jogadores. Você ou alguém do seu grupo deve ter o|r |T133343:0|t[|cRXP_LOOT_Selo da Ascensão|r] |cRXP_WARN_para conseguir entrar no Pico Rocha Negra Superior|r
 step
     .isQuestTurnedIn 6601
-    >>Mate |cRXP_ENEMY_General Drakkisath|r. Saqueie-o para obter |cRXP_LOOT_Blood of the Dragão Negro Campeão|r
+    >>Abate |cRXP_ENEMY_General Drakkisath|r. Saque-o em busca do |cRXP_LOOT_Blood of the Dragão Negro Campeão|r
     .complete 6602,1 --Blood of the Black Dragon Champion 1/1
     .mob General Drakkisath
 step
@@ -784,9 +784,9 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rexxar|r
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrulha de Norte a Sul através de |cFFfa9602Desolação|r. Seu caminho de patrulha está marcado no mapa. Siga a seta de ponto de referência para garantir que você cubra todo o caminho de patrulha|r
-    >>|cRXP_WARN_Ele desaparece uma vez que atinge The Twin Colossals em |cFFfa9602Feralas|r. Depois de um cronômetro de 5 minutos, ele reaparece na |cFFfa9602Fronteira Stonetalon/Desolação|r
-    .turnin 6602 >>Entregue Sanguíneo do Arrastarão Negro Campeão
+    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrulha de Norte a Sul por |cFFfa9602Desolação|r. Seu caminho de patrulha está marcado no mapa. Siga a seta para garantir que você cubra todo seu caminho de patrulha|r
+    >>|cRXP_WARN_Ele desaparece uma vez que atinge The Twin Colossals em |cFFfa9602Feralas|r. Após 5 minutos, ele reaparece em |cFFfa9602Stonetalon/Desolação|r
+    .turnin 6602 >>Entregue Sangue do Campeão Dragão Negro
     .unitscan Rexxar
 
 ]])
@@ -796,8 +796,8 @@ RXPGuides.RegisterGuide([[
 #tbc
 
 #subgroup Sintonizações
-#group Guias de Fim de Jogo
-#name Sintonização do Núcleo Derretido
+#group RestedXP Guias de Fim de Jogo
+#name Harmonização do Núcleo Derretido
 #guideKind attunement
 #guideIcon rxp-icon-mc
 
@@ -813,17 +813,17 @@ step
     #completewith next
     .goto Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>Entre no Abismo Rocha Negra
-    >>|cRXP_WARN_Certifique-se de que você tem um grupo pronto|r
+    >>|cRXP_WARN_Tenha certeza de que tem um grupo pronto|r
 step
     #softcore
-    >>Vire à direita antes de entrar em The Lyceum e pegue o |cRXP_LOOT_Fragmento de Núcleo|r no chão fora do portal da instância |cFFfa9602Núcleo Derretido|r
-    >>|cRXP_WARN_The fastest way to get here is by doing the 'Lava - Feitiço skip'. This starts from the platform of|r |cRXP_ENEMY_Lorde Incendius|r
+    >>Vire à direita antes de entrar em The Lyceum e pegue o |cRXP_LOOT_Fragmento de Núcleo|r no chão, do lado de fora do portal |cFFfa9602Núcleo Derretido|r
+    >>|cRXP_WARN_A forma mais rápida de chegar aqui é fazendo o pulo 'Lava - Feitiço - Feitiço - Feitiço'. Isso começa da plataforma de|r |cRXP_ENEMY_Lorde Incendius|r
     --.link >> |cRXP_WARN_Click here for video reference|r
     .complete 7848,1 --Core Fragment 1/1
     --VV TODO: Lava skip video
 step
     #hardcore
-    >>Vire à direita antes de entrar em The Lyceum e pegue o |cRXP_LOOT_Fragmento de Núcleo|r no chão fora do portal da instância |cFFfa9602Núcleo Derretido|r
+    >>Vire à direita antes de entrar em The Lyceum e pegue o |cRXP_LOOT_Fragmento de Núcleo|r no chão, do lado de fora do portal |cFFfa9602Núcleo Derretido|r
     .complete 7848,1 --Core Fragment 1/1
 step
     #completewith next
@@ -841,9 +841,9 @@ RXPGuides.RegisterGuide([[
 #classic
 #tbc
 
-#group Guias de Fim de Jogo
+#group RestedXP Guias de Fim de Jogo
 #subgroup Sintonizações
-#name Blackwing Lair Attunement
+#name Harmonização de Blackwing Lair
 #guideKind attunement
 #guideIcon rxp-icon-bwl
 
@@ -887,7 +887,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #forever
 
-#group Guias de Fim de Jogo
+#group RestedXP Guias de Fim de Jogo
 #subgroup Chaves
 #name Chave do Pico da Rocha Negra Superior
 #guideKind key
@@ -900,21 +900,21 @@ step
     #completewith next
     .goto Eastern Kingdoms,48.07,62.42
     .subzone 1583 >>Entre no Pico da Rocha Negra
-    >>|cRXP_WARN_Certifique-se de que você tem um grupo pronto|r
+    >>|cRXP_WARN_Tenha certeza de que tem um grupo pronto|r
 step
-    >>Mate todos os tipos de inimigos em Blackrock Spire até obter um |T135725:0|t[|cRXP_LOOT_Unadorned Selo da Ascensão|r]
+    >>Mate todos os tipos de inimigos em Blackrock Spire até saquear um |T135725:0|t[|cRXP_LOOT_Selo da Ascensão Sem Adornos|r]
     .collect 12219,1,4742 --Unadorned Seal of Ascension
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Acrídeo <Legião do Escudo Marcado>|r
     >>|cRXP_WARN_Ao entrar em Hordemar City no início da masmorra, ele estará localizado em uma plataforma à sua esquerda|r
-    .accept 4742 >>Aceite o Selo da Ascensão
+    .accept 4742 >>Aceite Selo da Ascensão
     .target Scarshield Infiltrator
     .target Vaelan
 step
-    >>Mate |cRXP_ENEMY_Grão-lorde Omokk|r. Saque |cRXP_LOOT_Gemstone of Spirestone|r dele
-    >>Mate |cRXP_ENEMY_Senhor da Guerra Voone|r. Saque |cRXP_LOOT_Gemstone of Smolderthorn|r dele
-    >>Mate |cRXP_ENEMY_Lorde Supremo Wyrmthalak|r. Saque |cRXP_LOOT_Gemstone of Bloodaxe|r dele
-    >>|cRXP_WARN_Os|r |cRXP_LOOT_Gemstones|r |cRXP_WARN_têm ~30% de chance de queda. Você provavelmente terá que completar múltiplas execuções de LBRS|r
+    >>Mate |cRXP_ENEMY_Grão-lorde Omokk|r. Saqueie-o para obter |cRXP_LOOT_Gemstone of Spirestone|r
+    >>Mate |cRXP_ENEMY_Senhor da Guerra Voone|r. Saqueie-o para obter |cRXP_LOOT_Gemstone of Smolderthorn|r
+    >>Mate |cRXP_ENEMY_Lorde Supremo Wyrmthalak|r. Saqueie-o para obter |cRXP_LOOT_Gemstone of Bloodaxe|r
+    >>|cRXP_WARN_As|r |cRXP_LOOT_Gemas|r |cRXP_WARN_têm ~30% de chance de queda. Você muito provavelmente terá que completar múltiplas execuções de LBRS|r
     .complete 4742,1 --Gemstone of Spirestone 1/1
     .target +Highlord Omokk
     .complete 4742,2 --Gemstone of Smolderthorn 1/1
@@ -923,14 +923,14 @@ step
     .target +Overlord Wyrmthalak
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Acrídeo <Legião do Escudo Marcado>|r
-    >>|cRXP_WARN_Ao entrar em Hordemar City no início da masmorra, ele estará localizado em uma plataforma à sua esquerda|r
-    .turnin 4742 >>Entregue o Selo da Ascensão
-    .accept 4743 >>Aceite o Selo da Ascensão
+    >>|cRXP_WARN_Quando você entra em Hordemar City no início da masmorra, ele estará localizado em uma plataforma à sua esquerda|r
+    .turnin 4742 >>Entregue Selo da Ascensão
+    .accept 4743 >>Aceite Selo da Ascensão
     .target Scarshield Infiltrator
     .target Vaelan
 step
     #completewith ForgedSeal
-    .use 12339 >>|cRXP_WARN_Abra|r |T132595:0|t[Vaelan's Gift] |cRXP_WARN_para obter|r |T133276:0|t[|cRXP_LOOT_Selo da Ascensão de Metal Bruto|r] |cRXP_WARN_e|r |T134334:0|t[|cRXP_LOOT_Orbe de Energia Dracônica|r]
+    .use 12339 >>|cRXP_WARN_Abra|r |T132595:0|t[Vaelan's Gift] |cRXP_WARN_para saquear|r |T133276:0|t[|cRXP_LOOT_Selo da Ascensão de Metal Bruto|r] |cRXP_WARN_e|r |T134334:0|t[|cRXP_LOOT_Orbe de Energia Dracônica|r]
     .collect 12323,1,4743,1 --Unforged Seal of Ascension
     .collect 12300,1,4743,1 --Orb of Draconic Energy
 step
@@ -939,23 +939,23 @@ step
 step
     #softcore
     .goto Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>Entre no Covil de Ardeluta
-    >>|cRXP_WARN_Você precisará de um grupo de pelo menos 3 jogadores para completar esta próxima seção|r
+    .subzone 2158 >>Entre na Cova do Brandifúmeo
+    >>|cRXP_WARN_Você precisará de um grupo de no mínimo 3 jogadores para completar esta próxima seção|r
 step
     #hardcore
     .goto Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>Entre no Covil de Ardeluta
-    >>|cRXP_WARN_Você precisará de um grupo de pelo menos 3 jogadores para completar esta próxima seção, incluindo um tanque e um curador para segurança!|r
+    .subzone 2158 >>Entre na Cova do Brandifúmeo
+    >>|cRXP_WARN_Você precisará de um grupo de no mínimo 3 jogadores para completar esta próxima seção, incluindo um tanque e um curador para segurança!|r
 step
     #completewith next
-    .cast 16057 >>|cRXP_WARN_Coloque o|r |T133276:0|t[|cRXP_LOOT_Selo da Ascensão de Metal Bruto|r] |cRXP_WARN_no chão antes de puxar|r |cRXP_ENEMY_Ardeluta|r
+    .cast 16057 >>|cRXP_WARN_Coloque|r |T133276:0|t[|cRXP_LOOT_Selo da Ascensão Não Forjado|r] |cRXP_WARN_no chão antes de puxar|r |cRXP_ENEMY_Ardeluta|r
     .use 12323
 step
     #label ForgedSeal
     .goto Dustwallow Marsh,56.67,87.64
-    .use 12300 >>|cRXP_WARN_Ataque|r |cRXP_ENEMY_Ardeluta|r. |cRXP_WARN_Quando ele estiver abaixo de 10% dos pontos de vida, use o|r |T134334:0|t[|cRXP_LOOT_Orbe de Energia Dracônica|r] |cRXP_WARN_para ganhar controle de|r |cRXP_ENEMY_Ardeluta|r
-    >>|cRXP_WARN_Lance|r |T135824:0|t[Chamas da Revoada Negra] |cRXP_WARN_para forjar o|r |T133276:0|t[|cRXP_LOOT_Selo da Ascensão de Metal Bruto|r] |cRXP_WARN_que você colocou no chão|r
-    >>Uma vez concluído, pegue o |cRXP_PICK_Selo da Ascensão Forjado|r no chão
+    .use 12300 >>|cRXP_WARN_Ataque|r |cRXP_ENEMY_Ardeluta|r. |cRXP_WARN_Quando ele estiver abaixo de 10% dos pontos de vida, use|r |T134334:0|t[|cRXP_LOOT_Esfera de Energia Dracônica|r] |cRXP_WARN_para ganhar controle de|r |cRXP_ENEMY_Ardeluta|r
+    >>|cRXP_WARN_Lance|r |T135824:0|t[Chamas da Revoada Negra] |cRXP_WARN_para forjar o|r |T133276:0|t[|cRXP_LOOT_Selo da Ascensão Não Forjado|r] |cRXP_WARN_que você colocou no chão|r
+    >>Quando completo, pegue o |cRXP_PICK_Selo da Ascensão Forjado|r no chão
     .complete 4743,1 --Forged Seal of Ascension
     .mob Emberstrife
 step
@@ -968,7 +968,7 @@ step
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Acrídeo <Legião do Escudo Marcado>|r
     >>|cRXP_WARN_Ao entrar em Hordemar City no início da masmorra, ele estará localizado em uma plataforma à sua esquerda|r
-    .turnin 4743 >>Entregue o Selo da Ascensão
+    .turnin 4743 >>Entregue Selo da Ascensão
     .target Scarshield Infiltrator
     .target Vaelan
 
@@ -980,7 +980,7 @@ RXPGuides.RegisterGuide([[
 #forever
 
 << Alliance
-#group Guias de Fim de Jogo
+#group RestedXP Guias de Fim de Jogo
 #subgroup Chaves
 #name Chave de Scolomântia (A)
 #guideKind key
@@ -989,7 +989,7 @@ RXPGuides.RegisterGuide([[
 step
     #sticky
     #label ThoriumBars
-    >>|cRXP_WARN_Vá para a Casa de Leilões em qualquer Cidade Principal e compre 2|r |T133221:0|t[Thorium Bars]
+    >>|cRXP_WARN_Vá para a Casa de Leilões em qualquer cidade principal e compre 2|r |T133221:0|t[Thorium Bars]
     .collect 12359,2,5801,1 --Thorium Bar x2
 step
     #completewith next
@@ -1019,7 +1019,7 @@ step
 step
     #requires ThoriumBars
     #completewith ClearTheWayPU
-    .subzone 3197 >>Vá para Chillwind Camp em |cFFfa9602Terras Pestilentas Ocidentais|r
+    .subzone 3197 >>Voe para Chillwind Camp, nas |cFFfa9602Terras Pestilentas Ocidentais|r
 step
     #requires ThoriumBars
     #optional
@@ -1150,16 +1150,16 @@ step
     .target Alchemist Arbington
 step
     #completewith next
-    .subzone 976 >>Voe para Gadgetzan em |cFFfa9602Tanaris|r
+    .subzone 976 >>Viaje para Gadgetzan em |cFFfa9602Tanaris|r
 step
     .goto 1446/1,-3769.49,-7200.26--c:Tanaris,51.46,28.81
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rugov A. Massoaço|r
-    >>|cRXP_WARN_Entregar esta missão exige que você pague 15 Ouro|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Rugov A. Massoaço|r
+    >>|cRXP_WARN_Rodando esta missão requer que você pague 15 Ouro|r
     .turnin 5538 >>Entregue Mold Rhymes With...
     .accept 5801 >>Aceite Fogo Plume Forged
     .target Krinkle Goodsteel
 step
-    >>|cRXP_WARN_Se você não os comprou antes, vá para a Casa de Leilões em qualquer grande cidade e compre 2|r |T133221:0|t[Thorium Bars]
+    >>|cRXP_WARN_Se você não comprou antes, vá para a Casa de Leilões em uma cidade maior e compre 2|r |T133221:0|t[Thorium Bars]
     .collect 12359,2,5801,1 --Thorium Bar x2
 step
     #completewith next
@@ -1170,10 +1170,10 @@ step
     .zoneskip Un'Goro Crater
 step
     #completewith next
-    .goto Un'Goro Crater,49.62,47.56,100 >>Voe para o topo da montanha em Fogo Plume Serra
+    .goto Un'Goro Crater,49.62,47.56,100 >>Vá para o topo da montanha em Fogo Plume Serra
 step
     .goto Un'Goro Crater,49.28,47.04
-    .use 14644 >>|cRXP_WARN_Use o|r |T134457:0|t[Molde de Chave-mestra] |cRXP_WARN_na piscina de lava para criar a|r |cRXP_LOOT_Chave-mestra Inacabada|r
+    .use 14644 >>|cRXP_WARN_Use a|r |T134457:0|t[Molde de Chave-mestra] |cRXP_WARN_no poço de lava para criar a|r |cRXP_LOOT_Inacabada Chave-mestra|r
     .complete 5801,1 --Unfinished Skeleton Key (1)
 step
     #completewith next
@@ -1186,13 +1186,13 @@ step
     .target Alchemist Arbington
 step
     #completewith ArajTheSummoner
-    .goto Western Plaguelands,45.60,69.28,100 >>Voe para o centro das Ruínas de Andorhal
+    .goto Western Plaguelands,45.60,69.28,100 >>Vá para o centro das Ruínas de Andorhal
 step
     #softcore
     .goto Western Plaguelands,45.60,69.28
-    >>Mate |cRXP_ENEMY_Araj, o Evocador|r. Saque |cRXP_PICK_Filactério de Araj|r do chão para |cRXP_LOOT_Scarab de Araj|r
-    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma élite poderosa. É recomendado matá-lo em um grupo de pelo menos 3 jogadores|r
-    .use 12650 >>|cRXP_WARN_Use um|r |T134961:0|t[Amortecedor Sintonizado] |cRXP_WARN_nele se você tiver um|r
+    >>Abate |cRXP_ENEMY_Araj, o Evocador|r. Pegue o |cRXP_PICK_Filactério de Araj|r no chão para obter |cRXP_LOOT_Araj's Scarab|r
+    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma Élite forte. Recomenda-se matá-lo em um grupo de pelo menos 3 jogadores|r
+    .use 12650 >>|cRXP_WARN_Use um|r |T134961:0|t[Amortecedor Sintonizado] |cRXP_WARN_nele se você tem um|r
     .complete 5803,1 --Araj's Scarab (1x)
     .mob Araj the Summoner
     .itemcount 12650,1 --Attuned Dampener
@@ -1200,15 +1200,15 @@ step
     #softcore
     #label ArajTheSummoner
     .goto Western Plaguelands,45.60,69.28
-    >>Mate |cRXP_ENEMY_Araj, o Evocador|r. Saque |cRXP_PICK_Filactério de Araj|r do chão para |cRXP_LOOT_Scarab de Araj|r
-    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma élite poderosa. É recomendado matá-lo em um grupo de pelo menos 3 jogadores|r
+    >>Abate |cRXP_ENEMY_Araj, o Evocador|r. Pegue o |cRXP_PICK_Filactério de Araj|r no chão para obter |cRXP_LOOT_Araj's Scarab|r
+    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é um Élite poderoso. É recomendado matá-lo em um grupo de pelo menos 3 jogadores|r
     .complete 5803,1 --Araj's Scarab (1x)
     .mob Araj the Summoner
 step
     #hardcore
     .goto Western Plaguelands,45.60,69.28
-    >>Mate |cRXP_ENEMY_Araj, o Evocador|r. Saque |cRXP_PICK_Filactério de Araj|r do chão para |cRXP_LOOT_Scarab de Araj|r
-    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma élite poderosa e está cercado por muitos inimigos, derrote-os cuidadosamente. É recomendado matá-lo em um grupo de pelo menos 4 jogadores|r
+    >>Abate |cRXP_ENEMY_Araj, o Evocador|r. Pegue o |cRXP_PICK_Filactério de Araj|r no chão para obter |cRXP_LOOT_Araj's Scarab|r
+    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma Élite forte e está cercado por muitos inimigos, elimine-os com cuidado. Recomenda-se matá-lo em um grupo de pelo menos 4 jogadores|r
     .use 12650 >>|cRXP_WARN_Use um|r |T134961:0|t[Amortecedor Sintonizado] |cRXP_WARN_nele se você tiver um|r
     .complete 5803,1 --Araj's Scarab (1x)
     .mob Araj the Summoner
@@ -1217,8 +1217,8 @@ step
     #hardcore
     #label ArajTheSummoner
     .goto Western Plaguelands,45.60,69.28
-    >>Mate |cRXP_ENEMY_Araj, o Evocador|r. Saque |cRXP_PICK_Filactério de Araj|r do chão para |cRXP_LOOT_Scarab de Araj|r
-    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma élite poderosa e está cercado por muitos inimigos, derrote-os cuidadosamente. É recomendado matá-lo em um grupo de pelo menos 4 jogadores|r
+    >>Abate |cRXP_ENEMY_Araj, o Evocador|r. Pegue o |cRXP_PICK_Filactério de Araj|r no chão para obter |cRXP_LOOT_Araj's Scarab|r
+    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é um Élite poderoso e está cercado por muitos inimigos, elimine-os com cuidado. É recomendado matá-lo em um grupo de pelo menos 4 jogadores|r
     .complete 5803,1 --Araj's Scarab (1x)
     .mob Araj the Summoner
 step
@@ -1229,7 +1229,7 @@ step
 step
     .goto Western Plaguelands,42.665,83.774
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Alquimista Arvignon|r
-    .turnin 5505 >>Entregue A Chave para Scolomântia
+    .turnin 5505 >>Entregue A Chave a Scolomântia
     .target Alchemist Arbington
 
 ]])
@@ -1240,16 +1240,16 @@ RXPGuides.RegisterGuide([[
 #forever
 
 << Horde
-#group Guias de Fim de Jogo
+#group RestedXP Guias de Fim de Jogo
 #subgroup Chaves
-#name Chave de Scolomântia (H)
+#name Chave de Scholomância (H)
 #guideKind key
 #guideIcon rxp-icon-key-2
 
 step
     #sticky
     #label ThoriumBars
-    >>|cRXP_WARN_Vá para a Casa de Leilões em qualquer Cidade Principal e compre 2|r |T133221:0|t[Thorium Bars]
+    >>|cRXP_WARN_Vá para a Auction House em qualquer grande cidade e compre 2|r |T133221:0|t[Thorium Bars]
     .collect 12359,2,5801,1 --Thorium Bar x2
 step
     #completewith next
@@ -1267,9 +1267,9 @@ step
     .goto 1458/0,288.17,1547.08,50,0--c:Undercity,60.98,51.69
     .goto 1458/0,239.33,1528.19,50,0--c:Undercity,66.07,54.64
     .goto 1458/0,193.86,1548.36,50,0--c:Undercity,70.81,51.49
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com o |cRXP_FRIENDLY_Emissário Baltazar|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Emissário Baltazar|r
     .acceptmultiple 5093,5094,5095 >>Aceite Um chamado às armas: as Terras Pestilentas!
-    >>|cRXP_WARN_Esta missão também pode ser aceita em|r |cFFfa9602Orgrimmar|r |cRXP_WARN_ou|r |cFFfa9602Thunder Blefe|r
+    >>|cRXP_WARN_Esta missão também pode ser aceita em|r |cFFfa9602Orgrimmar|r |cRXP_WARN_ou|r |cFFfa9602Trovão Blefe|r
     .unitscan Warcaller Gorlach --ORG
     .unitscan Harbinger Balthazadd --UC
     .unitscan Bluff Runner Windstrider --TB
@@ -1278,7 +1278,7 @@ step
 step
     #requires ThoriumBars
 	#completewith ScarletDiversionsPU
-	.subzone 152 >> Voe para o Baluarte em |cFFfa9602Tirisfal Glades|r
+	.subzone 152 >> Vá para O Baluarte em |cFFfa9602Tirisfal Glades|r
 step
     #optional
     #requires ThoriumBars
@@ -1405,20 +1405,20 @@ step
     .goto Tirisfal Glades,83.28,69.23
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Boticário Trépido|r
     .turnin 964 >>Entregue Fragmentos de Ossos
-    .accept 5514 >>Aceite Mold Rhymes With...
+    .accept 5514 >>Aceite Bolor Rima com...
 	.target Apothecary Dithers
 step
     #completewith next
-    .subzone 976 >>Voe para Gadgetzan em |cFFfa9602Tanaris|r
+    .subzone 976 >>Vá para Gadgetzan em |cFFfa9602Tanaris|r
 step
     .goto 1446/1,-3769.49,-7200.26--c:Tanaris,51.46,28.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Rugov A. Massoaço|r
-    >>|cRXP_WARN_Entregar esta missão exige que você pague 15 Ouro|r
+    >>|cRXP_WARN_Rodando nesta missão exige que você pague 15 Ouro|r
     .turnin 5514 >>Entregue Mold Rhymes With...
     .accept 5802 >>Aceite Fogo Plume Forged
     .target Krinkle Goodsteel
 step
-    >>|cRXP_WARN_Se você não os comprou antes, vá para a Casa de Leilões em qualquer grande cidade e compre 2|r |T133221:0|t[Thorium Bars]
+    >>|cRXP_WARN_Se você não as comprou anteriormente, vá à Auction House em qualquer cidade importante e compre 2|r |T133221:0|t[Thorium Bars]
     .collect 12359,2,5802,1 --Thorium Bar x2
 step
     #completewith next
@@ -1429,14 +1429,14 @@ step
 	.zoneskip Un'Goro Crater
 step
     #completewith next
-    .goto Un'Goro Crater,49.62,47.56,100 >>Voe para o topo da montanha em Fogo Plume Serra
+    .goto Un'Goro Crater,49.62,47.56,100 >>Vá para o topo da montanha em Fogo Plume Serra
 step
     .goto Un'Goro Crater,49.28,47.04
-    .use 14644 >>|cRXP_WARN_Use o|r |T134457:0|t[Molde de Chave-mestra] |cRXP_WARN_na piscina de lava para criar a|r |cRXP_LOOT_Chave-mestra Inacabada|r
+    .use 14644 >>|cRXP_WARN_Use o|r |T134457:0|t[Molde de Chave-mestra] |cRXP_WARN_no poço de lava para criar o|r |cRXP_LOOT_Chave-mestra Inacabada|r
     .complete 5802,1 --Unfinished Skeleton Key (1)
 step
     #completewith next
-	.subzone 152 >> Voe para o Baluarte em |cFFfa9602Tirisfal Glades|r
+	.subzone 152 >> Viaje para o Baluarte em |cFFfa9602Tirisfal Glades|r
 step
     .goto Tirisfal Glades,83.28,69.23
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Boticário Trépido|r
@@ -1445,12 +1445,12 @@ step
 	.target Apothecary Dithers
 step
     #completewith ArajTheSummoner
-    .goto Western Plaguelands,45.60,69.28,100 >>Voe para o centro das Ruínas de Andorhal
+    .goto Western Plaguelands,45.60,69.28,100 >>Vá para o centro das Ruínas de Andorhal
 step
     #softcore
     .goto Western Plaguelands,45.60,69.28
-    >>Mate |cRXP_ENEMY_Araj, o Evocador|r. Saque |cRXP_PICK_Filactério de Araj|r do chão para |cRXP_LOOT_Scarab de Araj|r
-    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma élite poderosa. É recomendado matá-lo em um grupo de pelo menos 3 jogadores|r
+    >>Abate |cRXP_ENEMY_Araj, o Evocador|r. Pegue o |cRXP_PICK_Filactério de Araj|r no chão para obter |cRXP_LOOT_Araj's Scarab|r
+    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_É uma élite forte. É recomendável matá-lo em um grupo de pelo menos 3 jogadores|r
     .use 12650 >>|cRXP_WARN_Use um|r |T134961:0|t[Amortecedor Sintonizado] |cRXP_WARN_nele se você tiver um|r
     .complete 5804,1 --Araj's Scarab (1x)
     .mob Araj the Summoner
@@ -1459,15 +1459,15 @@ step
     #softcore
     #label ArajTheSummoner
     .goto Western Plaguelands,45.60,69.28
-    >>Mate |cRXP_ENEMY_Araj, o Evocador|r. Saque |cRXP_PICK_Filactério de Araj|r do chão para |cRXP_LOOT_Scarab de Araj|r
-    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma élite poderosa. É recomendado matá-lo em um grupo de pelo menos 3 jogadores|r
+    >>Abate |cRXP_ENEMY_Araj, o Evocador|r. Pegue o |cRXP_PICK_Filactério de Araj|r no chão para obter |cRXP_LOOT_Araj's Scarab|r
+    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_É uma élite forte. É recomendável matá-lo em um grupo de pelo menos 3 jogadores|r
     .complete 5804,1 --Araj's Scarab (1x)
     .mob Araj the Summoner
 step
     #hardcore
     .goto Western Plaguelands,45.60,69.28
-    >>Mate |cRXP_ENEMY_Araj, o Evocador|r. Saque |cRXP_PICK_Filactério de Araj|r do chão para |cRXP_LOOT_Scarab de Araj|r
-    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma élite poderosa e está cercado por muitos inimigos, derrote-os cuidadosamente. É recomendado matá-lo em um grupo de pelo menos 4 jogadores|r
+    >>Abate |cRXP_ENEMY_Araj, o Evocador|r. Pegue o |cRXP_PICK_Filactério de Araj|r no chão para obter |cRXP_LOOT_Araj's Scarab|r
+    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_É uma élite forte e está cercada por muitos inimigos, limpe-os cuidadosamente. É recomendável matá-lo em um grupo de pelo menos 4 jogadores|r
     .use 12650 >>|cRXP_WARN_Use um|r |T134961:0|t[Amortecedor Sintonizado] |cRXP_WARN_nele se você tiver um|r
     .complete 5804,1 --Araj's Scarab (1x)
     .mob Araj the Summoner
@@ -1476,8 +1476,8 @@ step
     #hardcore
     #label ArajTheSummoner
     .goto Western Plaguelands,45.60,69.28
-    >>Mate |cRXP_ENEMY_Araj, o Evocador|r. Saque |cRXP_PICK_Filactério de Araj|r do chão para |cRXP_LOOT_Scarab de Araj|r
-    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_é uma élite poderosa e está cercado por muitos inimigos, derrote-os cuidadosamente. É recomendado matá-lo em um grupo de pelo menos 4 jogadores|r
+    >>Abate |cRXP_ENEMY_Araj, o Evocador|r. Pegue o |cRXP_PICK_Filactério de Araj|r no chão para obter |cRXP_LOOT_Araj's Scarab|r
+    >>|cRXP_ENEMY_Araj|r |cRXP_WARN_É uma élite forte e está cercada por muitos inimigos, limpe-os cuidadosamente. É recomendável matá-lo em um grupo de pelo menos 4 jogadores|r
     .complete 5804,1 --Araj's Scarab (1x)
     .mob Araj the Summoner
 step
@@ -1498,9 +1498,9 @@ RXPGuides.RegisterGuide([[
 #tbc
 #forever
 
-#group Guias de Fim de Jogo
+#group RestedXP Guias de Fim de Jogo
 #subgroup Chaves
-#name Chave do Abismo Rocha Negra
+#name Abismo Rocha Negra Chave
 #guideKind key
 #guideIcon rxp-icon-key-3
 
@@ -1512,8 +1512,8 @@ step
     #softcore
     .goto 1415/0,-1115.60,-7595.67--c:1415,48.624,64.186
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Franclorn Forjífice|r
-    >>|cRXP_WARN_Você deve ser um|r |T132331:0|t[Fantasma] |cRXP_WARN_para poder falar com|r |cRXP_FRIENDLY_Franclorn Forjífice|r
-    >>|cRXP_WARN_Morra de propósito na lava em Blackrock Mountain, idealmente perto da entrada de Núcleo Derretido|r
+    >>|cRXP_WARN_Você deve ser|r |T132331:0|t[Fantasma] |cRXP_WARN_para conseguir conversar com|r |cRXP_FRIENDLY_Franclorn Forjífice|r
+    >>|cRXP_WARN_Morra de propósito na lava em Blackrock Mountain, de preferência perto da entrada do Núcleo Derretido|r
     .accept 3801 >> Aceite Legado dos Ferros Negros
     .turnin 3801 >> Entregue Legado dos Ferros Negros
     .accept 3802 >> Aceite Legado dos Ferros Negros
@@ -1522,7 +1522,7 @@ step
     #hardcoreserver
     #completewith next
     .goto 1415/0,-1126.86,-7583.47--c:1415,48.656,64.134
-    .cast 417803 >>|cRXP_WARN_Clique|r |cRXP_PICK_Braseiro de Embersight|r |cRXP_WARN_para ganhar|r |T136215:0|t[Visão de Brilhâmbar] |cRXP_WARN_enfraquecimento|r
+    .cast 417803 >>|cRXP_WARN_Clique no|r |cRXP_PICK_Braseiro de Embersight|r |cRXP_WARN_para obter a|r |T136215:0|t[Visão de Brilhâmbar] |cRXP_WARN_efeito negativo|r
 step
     #hardcoreserver
     .goto 1415/0,-1115.60,-7595.67--c:1415,48.624,64.186
@@ -1536,14 +1536,14 @@ step
     #softcore
     #completewith next
     .goto Eastern Kingdoms,48.07,62.42
-    .subzone 1584,2 >>Ressurreição no seu cadáver e entre em Abismo Rocha Negra
-    >>|cRXP_WARN_Certifique-se de que você tem um grupo pronto|r
+    .subzone 1584,2 >>Ressuscite no seu cadáver e entre em Abismo Rocha Negra
+    >>|cRXP_WARN_Tenha certeza de que tem um grupo pronto|r
 step
     #hardcoreserver
     #completewith next
     .goto Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>Entre no Abismo Rocha Negra
-    >>|cRXP_WARN_Certifique-se de que você tem um grupo pronto|r
+    >>|cRXP_WARN_Tenha certeza de que tem um grupo pronto|r
 step
     >>Mate |cRXP_ENEMY_Fineous Forjanegra|r. Saqueie-o para obter o |cRXP_LOOT_Ferrovil|r
     >>|cRXP_WARN_Ele patrulha a pedreira fora da câmara de Lorde Incendius|r
@@ -1563,9 +1563,9 @@ RXPGuides.RegisterGuide([[
 #tbc
 #forever
 
-#group Guias de Fim de Jogo
+#group RestedXP Guias de Fim de Jogo
 #subgroup Chaves
-#name Chave de Martelo do Gládio Cruel
+#name Martelo do Gládio Cruel Chave
 #guideKind key
 
 step
@@ -1575,15 +1575,15 @@ step
 step
     #completewith next
     .goto 1464/1,299.34,-3937.59,20 >>Entre na entrada oriental de Martelo do Gládio Cruel--c:Kalimdor,43.84,67.41
-    >>|cRXP_WARN_Certifique-se de que você tem um grupo pronto|r
+    >>|cRXP_WARN_Tenha certeza de que tem um grupo pronto|r
 step
     #completewith next
     +|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Pusillin|r
-    >>|cRXP_WARN_Este é um |cRXP_FRIENDLY_Diabrete|r verde no início da instância. Ele fugirá depois de falar com ele. Você terá que persegui-lo e falar com ele várias vezes até ficar hostil na câmara The Escondido Reach|r
+    >>|cRXP_WARN_Este é um |cRXP_FRIENDLY_Diabrete|r verde no início da instância. Ele correrá após você falar com ele. Você terá que persegui-lo e falar com ele várias vezes até que se torne hostil na câmara The Escondido Reach|r
     .skipgossip
     .unitscan Pusillin
 step
-    >>Abata |cRXP_ENEMY_Pusillin|r quando ele fica hostil. Saque-o para obter |T134244:0|t[|cRXP_LOOT_Crescent Chave|r]
+    >>Mate |cRXP_ENEMY_Pusillin|r assim que ele se torna hostil. Saqueie-o para o |T134244:0|t[|cRXP_LOOT_Crescent Chave|r]
     .collect 18249,1 --Crescent Key
     .unitscan Pusillin
 
@@ -1593,29 +1593,29 @@ RXPGuides.RegisterGuide([[
 #classic
 #tbc
 
-#group Guias de Fim de Jogo
+#group RestedXP Guias de Fim de Jogo
 #name Naxxramas Attunement
 #guideKind attunement
 #subgroup Sintonizações
 
 step
-    >>|cRXP_BUY_Coletar os seguintes itens|r:
+    >>|cRXP_BUY_Coletar os itens seguintes|r:
     >>Cinco |T134135:0|t[|cRXP_FRIENDLY_Arcane Cristais|r]
-    >>Dois |T132880:0|t[|cRXP_PICK_Cristais do Nexus|r]
+    >>Dois |T132880:0|t[|cRXP_PICK_Nexus Cristais|r]
     >>Um |T134122:0|t[|cRXP_FRIENDLY_Righteous Orbe|r]
     >>|cRXP_WARN_Compre-os da casa de leilões se possível|r
-    >>|cRXP_WARN_Você precisará deles para entregar a missão que o sintoniza a Naxxramas. Atingir limiares de reputação mais altos com a Aurora Argêntea reduz o custo de materiais e ouro!|r
+    >>|cRXP_WARN_Você precisará deles para entregar a missão que sincroniza você com Naxxramas. Alcançar limiares de reputação mais altos com a Aurora Argêntea faz custar menos materiais e ouro!|r
     .collect 12363,5 --Arcane Crystal (x5)
     .collect 20725,2 --Nexus Crystal (x2)
     .collect 12811,1 --Righteous Orb (x1)
     .reputation 529,revered,>0,1 --Below Revered AD
     .isQuestAvailable 9121 --The Dread Citadel - Naxxramas
 step
-    >>|cRXP_BUY_Coletar os seguintes itens|r:
+    >>|cRXP_BUY_Coletar os itens seguintes|r:
     >>Dois |T134135:0|t[|cRXP_FRIENDLY_Arcane Cristais|r]
-    >>Um |T132880:0|t[|cRXP_PICK_Cristal do Nexus|r]
+    >>Um |T132880:0|t[|cRXP_PICK_Nexus Cristal|r]
     >>|cRXP_WARN_Compre-os da casa de leilões se possível|r
-    >>|cRXP_WARN_Você precisará deles para entregar a missão que o sintoniza a Naxxramas. Atingir limiares de reputação mais altos com a Aurora Argêntea reduz o custo de materiais e ouro!|r
+    >>|cRXP_WARN_Você precisará deles para entregar a missão que sincroniza você com Naxxramas. Alcançar limiares de reputação mais altos com a Aurora Argêntea faz custar menos materiais e ouro!|r
     .collect 12363,2 --Arcane Crystal (x2)
     .collect 20725,1 --Nexus Crystal (x1)
     .reputation 529,exalted,>0,1 --Below Exalted AD
@@ -1626,12 +1626,12 @@ step
     .zone Eastern Plaguelands >>Vá às |cFFfa9602Terras Pestilentas Orientais|r
 step
     #optional
-    .reputation 529,honored >>Alcance a reputação Honrada com a Aurora Argêntea
-    >>|cRXP_WARN_Triturar |cRXP_ENEMY_Morto-vivo|r inimigos em EPL/WPL ou faça masmorras com sua|r |T133440:0|t[Ordem da Aurora Argêntea] |cRXP_WARN_equipada para coletar e entregar|r |T133447:0|t[Pedra do Flagelo]
+    .reputation 529,honored >>Obtenha reputação de Honrado com a Aurora Argêntea
+    >>|cRXP_WARN_Triturar |cRXP_ENEMY_Morto-vivo|r inimigos em EPL/WPL ou faça masmorras com seu |T133440:0|t[Ordem da Aurora Argêntea] |cRXP_WARN_equipado para coletar e entregar|r |T133447:0|t[Pedra do Flagelo]
 step
     .goto Eastern Plaguelands,81.523,58.269
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arquimaga Ângela Santoro|r
-    >>|cRXP_WARN_Sua reputação deve ser Honrado para aceitar esta missão|r
+    >>|cRXP_WARN_Sua reputação deve estar Honrada para aceitar esta missão|r
     >>|cRXP_WARN_Você também precisará pagar|r |cRXP_WARN_60 ouro|r |cRXP_WARN_para entregar a missão|r
     .accept 9121 >>Aceite A Cidadela Medonha: Naxxramas
     .turnin 9121 >>Entregue A Cidadela Medonha: Naxxramas
@@ -1641,7 +1641,7 @@ step
 step
     .goto Eastern Plaguelands,81.523,58.269
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arquimaga Ângela Santoro|r
-    >>|cRXP_WARN_Sua reputação deve ser Venerado para aceitar esta missão|r
+    >>|cRXP_WARN_Sua reputação deve estar Venerada para aceitar esta missão|r
     >>|cRXP_WARN_Você também precisará pagar|r |cRXP_WARN_30 ouro|r |cRXP_WARN_para entregar a missão|r
     .accept 9122 >>Aceite A Cidadela Medonha: Naxxramas
     .turnin 9122 >>Entregue A Cidadela Medonha: Naxxramas
@@ -1653,7 +1653,7 @@ step
     #label AttuneComplete
     .goto Eastern Plaguelands,81.523,58.269
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Arquimaga Ângela Santoro|r
-    >>|cRXP_WARN_Sua reputação deve ser Exaltado para aceitar esta missão|r
+    >>|cRXP_WARN_Sua reputação deve estar Exaltada para aceitar esta missão|r
     .accept 9123 >>Aceite A Cidadela Medonha: Naxxramas
     .turnin 9123 >>Entregue A Cidadela Medonha: Naxxramas
     .target Archmage Angela Dosantos
@@ -1666,15 +1666,15 @@ RXPGuides.RegisterGuide([[
 #classic
 #tbc
 
-#group Guias de Fim de Jogo
-#name Ativação do Cânion da Queda Demônioíaca
+#group RestedXP Guias de Fim de Jogo
+#name Sintonização do Cânion do Demônio Caído
 #guideKind attunement
 #subgroup Sintonizações
 <<sod
 
 step
     #completewith next
-    .subzone 2479 >>Viagem para Emerald Santuário em |cFFfa9602Selva Maleva|r
+    .subzone 2479 >>Vá para Emerald Santuário em |cFFfa9602Selva Maleva|r
     .itemcount 228172,<1 --Only shows if you don't have the trinket
 step
     .goto 1448/1,-1313.83,3990.00--c:Felwood,51.4,82.0
@@ -1684,7 +1684,7 @@ step
     .itemcount 228172,<1 --Only shows if you don't have the trinket
 step
     #completewith next
-    .zone Winterspring >> Vá para |cFFfa9602Hibérnia|r
+    .zone Winterspring >> Voe para |cFFfa9602Hibérnia|r
     .itemcount 228172,<1 --Only shows if you don't have the trinket
 step
 	.line Winterspring,64.0,22.6,65.6,23.2,67.6,22.6,65.6,19.6,63.6,16.2,65.6,19.6,64.0,20.8,64.0,22.6
@@ -1696,13 +1696,13 @@ step
 	.goto 1452/1,-4974.27,7605.60,25,0--c:Winterspring,65.60,19.60
 	.goto 1452/1,-4860.67,7548.80,25,0--c:Winterspring,64.00,20.80
 	.goto 1452/1,-4860.67,7463.60,25,0--c:Winterspring,64.00,22.60
-    >>Mate os |cRXP_ENEMY_Berserk Owlbeasts|r. Saqueie-os para obter seus |T237413:0|t[|cRXP_LOOT_Owlbeast Pineal Glands|r]
+    >>Mate os |cRXP_ENEMY_Berserk Owlbeasts|r. Saqueie-os por suas |T237413:0|t[|cRXP_LOOT_Owlbeast Pineal Glands|r]
     .complete 84384,1
     .mob Berserk Owlbeast
     .itemcount 228172,<1 --Only shows if you don't have the trinket
 step
     #completewith next
-    .subzone 2479 >>Viagem para Emerald Santuário em |cFFfa9602Selva Maleva|r
+    .subzone 2479 >>Vá para Emerald Santuário em |cFFfa9602Selva Maleva|r
     .itemcount 228172,<1 --Only shows if you don't have the trinket
 step
     .goto 1448/1,-1313.83,3990.00--c:Felwood,51.4,82.0

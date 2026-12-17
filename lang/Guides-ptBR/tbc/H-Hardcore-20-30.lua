@@ -2,7 +2,7 @@ if GetLocale() ~= "ptBR" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 21-24 Stonetalon/The Barrens
 #version 7
@@ -411,7 +411,7 @@ step
 step
     #label CampTArrive
     #completewith next
-    .goto The Barrens,45.23,58.41,120 >> Viaje para Camp Taurajo
+    .goto The Barrens,45.23,58.41,120 >> Vá ao Acampamento Taurajo
     .subzoneskip 378
 step
     #requires CampTArrive
@@ -617,7 +617,7 @@ step
     .mob Deepmoss Venomspitter
 step
     #completewith next
-    >>Saque os |cRXP_PICK_Ovos de Aranha|r perto das árvores
+    >>Pegue os |cRXP_PICK_Ovos de Aranha|r perto das árvores
     >>|cRXP_WARN_Cuidado! Os|r |cRXP_ENEMY_Filhotes de Aranha de Fundolimo|r |cRXP_WARN_podem invocar uma|r |cRXP_ENEMY_Matriarca de Fundolimo|r de nível 22
     .complete 1069,1 --Collect Deepmoss Egg (x15)
 step
@@ -647,7 +647,7 @@ step
     .target Ziz Fizziks
 step
     #completewith BluePrints
-    >>Saque os |cRXP_PICK_Ovos de Aranha|r perto das árvores
+    >>Pegue os |cRXP_PICK_Ovos de Aranha|r perto das árvores
     >>|cRXP_WARN_Cuidado! Os|r |cRXP_ENEMY_Filhotes de Aranha de Fundolimo|r |cRXP_WARN_podem invocar uma|r |cRXP_ENEMY_Matriarca de Fundolimo|r de nível 22
     .complete 1069,1 --Collect Deepmoss Egg (x15)
 step
@@ -762,7 +762,7 @@ step
     .goto Stonetalon Mountains,60.71,66.12,30,0
     .goto Stonetalon Mountains,60.96,63.99,30,0
     .goto Stonetalon Mountains,60.25,63.21,30,0
-    >>Saque os |cRXP_PICK_Ovos de Aranha|r perto das árvores
+    >>Pegue os |cRXP_PICK_Ovos de Aranha|r perto das árvores
     >>|cRXP_WARN_Cuidado! Os|r |cRXP_ENEMY_Filhotes de Aranha de Fundolimo|r |cRXP_WARN_podem invocar uma|r |cRXP_ENEMY_Matriarca de Fundolimo|r de nível 22
     .complete 1069,1 --Collect Deepmoss Egg (x15)
 step
@@ -963,7 +963,7 @@ step << Tauren
 step
     #completewith TBvisit1
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mensageiro do Penhasco Andaventos|r
-	>>|cRXP_WARN_Ele patrulha os terraços, então você pode ter que procurar por ele|r
+	>>|cRXP_WARN_Ele patrulha os terraços, então talvez precise procurá-lo|r
     .accept 742 >>Aceite A Caçada do Vale Gris
 	.unitscan Bluff Runner Windstrider
     .isNotOnQuest 6382
@@ -1172,7 +1172,7 @@ step
     .goto Thunder Bluff,55.63,50.08,70,0
     .goto Thunder Bluff,41.54,57.87,0
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mensageiro do Penhasco Andaventos|r
-	>>|cRXP_WARN_Ele patrulha os terraços, então você pode ter que procurar por ele|r
+	>>|cRXP_WARN_Ele patrulha os terraços, então talvez precise procurá-lo|r
     .accept 742 >>Aceite A Caçada do Vale Gris
 	.unitscan Bluff Runner Windstrider
     .isNotOnQuest 6382
@@ -1362,7 +1362,7 @@ step
     >>Mate |cRXP_ENEMY_Owatanka|r. Pegue a |T133723:0|t[|cRXP_LOOT_Ponta da Cauda de Owatanka|r]
     >>|cRXP_WARN_Use a |T133723:0|t[|cRXP_LOOT_Ponta da Cauda de Owatanka|r] para iniciar a missão|r
     >>|cRXP_WARN_Ele tem 4 pontos de aparecimento (marcados no mapa)|r
-    >>|cRXP_WARN_Pule este passo por enquanto se você não conseguir encontrá-lo|r
+    >>|cRXP_WARN_Pule esta etapa por enquanto se não conseguir encontrá-lo|r
     .collect 5102,1,884,1 --Collect Owatanka's Tailspike
     .accept 884 >>Aceite Owatanka
     .use 5102
@@ -2091,7 +2091,7 @@ step
     .group 0
 step
     .goto Ashenvale,9.63,27.63
-    >>Clique no get there
+    >>Clique no |cRXP_PICK_Braseiro|r quando chegar lá
     >>|cRXP_WARN_Aparecerão ondas de|r |cRXP_ENEMY_Nagas|r |cRXP_WARN_. Cuidado quando|r |cRXP_ENEMY_Vorsha|r |cRXP_WARN_aparecer, ela causa muito dano|r
     .complete 6641,1 --Defeat Vorsha the Lasher
     .group 2
@@ -2861,7 +2861,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 24-25 Colinas de Eira dos Montes
 #version 7
@@ -3048,7 +3048,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Serguei Hinoto|r
     .turnin 2479 >>Entregue A ajuda de Hinoto
     .accept 2480 >>Aceite A ajuda de Hinoto
-    .timer 30,Assistência de Hinott - Missão RP
+    .timer 30,Cena de A ajuda de Hinoto
     .target Serge Hinott
 step << Rogue
     .goto Hillsbrad Foothills,61.55,19.19
@@ -3466,7 +3466,7 @@ step
     .goto Hillsbrad Foothills,36.7,39.4,30,0
     .goto Hillsbrad Foothills,35.2,37.6,30,0
     .goto Hillsbrad Foothills,35.1,41.0,30,0
-    >>Mate |cRXP_ENEMY_Farmer Getz|r
+    >>Mate |cRXP_ENEMY_Fazendeiro Pegaz|r
     >>|cRXP_WARN_Ele pode aparecer em três locais diferentes: na casa, no celeiro ou no campo|r
     .complete 527,4 --Farmer Getz (1)
     .unitscan Farmer Getz
@@ -3592,7 +3592,7 @@ step
 step
     #completewith Kalaba
     >>Mate |cRXP_ENEMY_Humanos de Eira dos Montes|r. Pegue deles |cRXP_LOOT_Crânios|r.
-    >>|cRXP_WARN_Esta missão não precisa ser completada agora|r
+    >>|cRXP_WARN_Não é necessário concluir esta missão agora|r
     .complete 546,1,17 --Hillsbrad Human Skull (30)
 step
     #completewith next
@@ -3865,7 +3865,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 25-27 South Barrens
 #version 7
@@ -4196,7 +4196,7 @@ step
     .isOnQuest 879
 step
     #completewith next
-    >>Abata os |cRXP_ENEMY_Razormane Stalkers|r e os |cRXP_ENEMY_Razormane Desbravadores|r. Saque-os para obter um |T135640:0|t[|cRXP_LOOT_Punhal Crinavalha|r]
+    >>Mate |cRXP_ENEMY_Espreitadores Crinavalha|r e |cRXP_ENEMY_Desbravadores Crinavalha|r. Pegue um |T135640:0|t[|cRXP_LOOT_Punhal Crinavalha|r] deles
     >>|cRXP_WARN_Os|cRXP_ENEMY_ Espreitadores Crinavalha|r estão furtivos|r
     .collect 5093,1,893,1 --Collect Razormane Backstabber (x1)
     .mob Razormane Stalker
@@ -4222,7 +4222,7 @@ step
     .mob +Razormane Warfrenzy
 step
     .goto The Barrens,43.87,83.43
-    >>Mate |cRXP_ENEMY_Nak|r. Saqueie-o para obter |cRXP_LOOT_Nak's Skull|r
+    >>Mate |cRXP_ENEMY_Nak|r. Pegue o |cRXP_LOOT_Crânio de Nak|r
     .complete 879,2 --Nak's Skull (1)
     .mob Nak
     .isOnQuest 879
@@ -4254,7 +4254,7 @@ step
     .goto The Barrens,44.66,81.18,40,0
     .goto The Barrens,45.08,80.34,40,0
     .goto The Barrens,45.48,79.89,40,0
-    >>Abata os |cRXP_ENEMY_Razormane Stalkers|r e os |cRXP_ENEMY_Razormane Desbravadores|r. Saque-os para obter um |T135640:0|t[|cRXP_LOOT_Punhal Crinavalha|r]
+    >>Mate |cRXP_ENEMY_Espreitadores Crinavalha|r e |cRXP_ENEMY_Desbravadores Crinavalha|r. Pegue um |T135640:0|t[|cRXP_LOOT_Punhal Crinavalha|r] deles
     >>|cRXP_WARN_Os|cRXP_ENEMY_ Espreitadores Crinavalha|r estão furtivos|r
     .collect 5093,1,893,1 --Collect Razormane Backstabber (x1)
     .mob Razormane Stalker
@@ -4695,11 +4695,12 @@ step << Warlock
 step << Priest/Warlock
     .goto Orgrimmar,44.16,48.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Compre uma|r |T135466:0|t[Varinha Pestilenta] |cRXP_BUY_dela|r
-    .collect 5347,1,6544,1 --Collect Pestilent Wand (1)
+    .collect 5347,1 --Collect Pestilent Wand (1)
     .money <1.5713
     .itemStat 18,QUALITY,<7
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<26.9
     .target Katis
+    .zoneskip Orgrimmar,1
 step << Hunter
     .goto Orgrimmar,66.05,18.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ormak|r
@@ -4754,7 +4755,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 27-29 Vale Cinzento
 #version 7
@@ -4766,20 +4767,25 @@ step
     #ah
     .goto Orgrimmar,55.59,62.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Leiloeiro Bendotado|r
-    >>|cRXP_BUY_Compre as|r |T134332:0|t[Retalhador Operating Manual Pages] |cRXP_BUY_na Casa de Leilões se estiverem disponíveis|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_BUY_Compre as|r |T134332:0|t[Páginas do Manual de Operação do Retalhador] |cRXP_BUY_restantes na Casa de Leilões, se disponíveis|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_WARN_Combine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r] (NOT TRANSLATED IN :ptBR YET)
+    >>|cRXP_WARN_Skip this step if you cannot obtain them all|r (NOT TRANSLATED IN :ptBR YET)
 	.target Auctioneer Thathung
-	.collect 16645,1,6504,1 -- Page 1
-    .collect 16646,1,6504,1 -- Page 2
-    .collect 16647,1,6504,1 -- Page 3
-    .collect 16648,1,6504,1 -- Page 4
-    .collect 16649,1,6504,1 -- Page 5
-    .collect 16650,1,6504,1 -- Page 6
-    .collect 16651,1,6504,1 -- Page 7
-    .collect 16652,1,6504,1 -- Page 8
-    .collect 16653,1,6504,1 -- Page 9
-    .collect 16654,1,6504,1 -- Page 10
-    .collect 16655,1,6504,1 -- Page 11
-    .collect 16656,1,6504,1 -- Page 12
+    .collect 16642,1,6504,1 --Shredder Operating Manual - Chapter 1
+    .collect 16643,1,6504,1 --Shredder Operating Manual - Chapter 2
+    .collect 16644,1,6504,1 --Shredder Operating Manual - Chapter 3
+	--.collect 16645,1,6504,1 -- Page 1
+    --.collect 16646,1,6504,1 -- Page 2
+    --.collect 16647,1,6504,1 -- Page 3
+    --.collect 16648,1,6504,1 -- Page 4
+    --.collect 16649,1,6504,1 -- Page 5
+    --.collect 16650,1,6504,1 -- Page 6
+    --.collect 16651,1,6504,1 -- Page 7
+    --.collect 16652,1,6504,1 -- Page 8
+    --.collect 16653,1,6504,1 -- Page 9
+    --.collect 16654,1,6504,1 -- Page 10
+    --.collect 16655,1,6504,1 -- Page 11
+    --.collect 16656,1,6504,1 -- Page 12
 step
     #completewith next
     .goto Orgrimmar,26.22,61.58,80,0
@@ -4959,7 +4965,7 @@ step
     .goto Ashenvale,68.34,75.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Torek|r para iniciar a escolta
     >>|cRXP_FRIENDLY_Torek|r |cRXP_WARN_reaparece em 5 minutos|r
-    .accept 6544 >> Aceite Junte-se aos bons
+    .accept 6544,1 >> Aceite Junte-se aos bons
     .target Torek
 step
     .goto Ashenvale,66.08,74.50,60,0
@@ -4973,6 +4979,7 @@ step
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step
     .goto Ashenvale,59.73,62.81,80,0
     .goto Ashenvale,62.99,44.16,50 >> Vá em direção à entrada oeste da Trilha da Noite
@@ -5149,7 +5156,7 @@ step
     .mob +Thistlefur Avenger
 step << Shaman
     .goto Ashenvale,33.55,67.47
-    >>|cRXP_WARN_Use o|r |T132821:0|t[Vazio de cor Azul Odre] |cRXP_WARN_sob o Gazebo|r
+    >>|cRXP_WARN_Use o|r |T132821:0|t[Odre Azul Vazio] |cRXP_WARN_debaixo do coreto|r
     .complete 1534,1 --Filled Blue Waterskin (1)
     .use 7767
 step
@@ -5293,6 +5300,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ertog Raivatusco|r
     .turnin 6544 >> Entregue Junte-se aos bons
     .target Ertog Ragetusk
+    .isQuestComplete 6544
 step
     .goto Ashenvale,73.78,61.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Senani Coração Trovejante|r
@@ -5384,7 +5392,7 @@ step
 step
     .goto Ashenvale,11.90,34.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Karang Amakkar|r
-    .turnin 216 >> Turn in Between a Rock e a Thistlefur
+    .turnin 216 >> Entregue No meio do caminho tinha uma pedra... e um pelocardo...
     .target Karang Amakkar
 step
     .goto Ashenvale,11.65,34.85
@@ -5619,7 +5627,7 @@ step << Rogue
 step << Rogue
     .goto Orgrimmar,42.10,49.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Rekkul|r
-	.vendor >>|cRXP_BUY_Estoqueie|r |T134387:0|t[Pó de Clarão] |cRXP_BUY_e|r |T132273:0|t[Venenos]
+	.vendor >>|cRXP_BUY_Abasteça-se de|r |T134387:0|t[Pó de Clarão] |cRXP_BUY_e|r |T132273:0|t[Venenos]
     .target Rekkul
     .zoneskip Orgrimmar,1
 step << Warlock
@@ -5694,12 +5702,12 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 29-31 Mil Agulhas
 #version 7
 #subgroup Guia de Sobrevivência RXP TBC 1-30
-#next RXP TBC Guia de Sobrevivência (H)\31-33 Hillsbrad/Arathi Parte 1
+#next RXP Guia de Sobrevivência TBC (H)\31-33 Hillsbrad/Arathi Parte 1
 
 step << Shaman/Warrior
     #ah
@@ -5727,7 +5735,7 @@ step << Shaman/Warrior
 step << Rogue
     #ah
     .goto Thunder Bluff,53.00,56.63
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Kard|r|cRXP_BUY_. Compre um|r |T135651:0|t[Adaga de Bloqueio] |cRXP_BUY_dela para sua mão secundária|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Kard Totem da Fúria|r|cRXP_BUY_. Compre uma|r |T135651:0|t[Adaga de Bloqueio] |cRXP_BUY_dele para sua mão secundária|r
     >>|cRXP_WARN_Você também pode procurar algo melhor na Casa de Leilões|r
     .collect 2526,1,5881,1 --Collect Main Gauche (1)
     .money <2.0353
@@ -5739,7 +5747,7 @@ step << Rogue
 step << Rogue
     #ssf
     .goto Thunder Bluff,53.00,56.63
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Kard|r|cRXP_BUY_. Compre um|r |T135651:0|t[Adaga de Bloqueio] |cRXP_BUY_dela para sua mão secundária|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Kard Totem da Fúria|r|cRXP_BUY_. Compre uma|r |T135651:0|t[Adaga de Bloqueio] |cRXP_BUY_dele para sua mão secundária|r
     .collect 2526,1,5881,1 --Collect Main Gauche (1)
     .money <2.0353
     .target Kard Ragetotem
@@ -6014,7 +6022,7 @@ step
 step
     .goto The Barrens,44.55,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Denterroto|r
-    .aura 16618 >>|cRXP_WARN_Se você tiver 10|r |T134128:0|t[|cRXP_LOOT_Estilhaços de Sangue|r] |cRXP_WARN_restantes, use-os para obter|r |T136022:0|t[Espírito of the Vento - Missão - Missão] |cRXP_WARN_de|r |cRXP_FRIENDLY_Denterroto|r
+    .aura 16618 >>|cRXP_WARN_Se você tem 10|r |T134128:0|t[|cRXP_LOOT_Estilhaços de Sangue|r] |cRXP_WARN_sobrando, use-os para obter|r |T136022:0|t[Espírito do vento] |cRXP_WARN_de|r |cRXP_FRIENDLY_Denterroto|r
     .itemcount 5075,10
     .target Mangletooth
     .train 783,1 << Druid --Travel form
@@ -6024,7 +6032,7 @@ step << Druid/Shaman/Hunter
     #optional
     .goto The Barrens,44.55,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Denterroto|r
-    +|cRXP_WARN_If you have|r |T134128:0|t[|cRXP_LOOT_Blood Shards|r] |cRXP_WARN_left, use them to obtain buffs of your choice from|r |cRXP_FRIENDLY_Mangletooth|r (NOT TRANSLATED IN :ptBR YET)
+    +|cRXP_WARN_Se você tiver|r |T134128:0|t[|cRXP_LOOT_Estilhaços de Sangue|r] |cRXP_WARN_sobrando, use-os para obter os bônus de sua escolha com|r |cRXP_FRIENDLY_Denterroto|r
     .itemcount 5075,4
     .target Mangletooth
     .train 783,3 << Druid --Travel form
@@ -6180,14 +6188,14 @@ step << Hunter
 step << Mage
     .goto Thousand Needles,45.15,50.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Montarr|r
-    >>|cRXP_BUY_Compre um ou mais|r |T134419:0|t[Runa de Teleporte] |cRXP_BUY_dele|r
+    >>|cRXP_BUY_Compre uma ou mais|r |T134419:0|t[Runa de Teleporte] |cRXP_BUY_dele|r
     .collect 17031,1,4767,1 --Rune of Teleportation (1)
     .target Montarr
 step << Mage
     #optional
     .goto Thousand Needles,46.07,51.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeiro Abeqwa|r
-    .home >> Defina sua Pedra de Retorno em Freewind Post
+    .home >> Vincule sua Pedra de Regresso à Aldeia Vento Livre
     .target Innkeeper Abeqwa
     .bindlocation 484
     .isQuestAvailable 4767
@@ -6206,7 +6214,7 @@ step
 step
     .goto Thousand Needles,45.14,49.11
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Nyse|r
-    .fp Freewind Post >> Aprenda a rota de voo para Freewind Post
+    .fp Freewind Post >> Aprenda a rota de voo da Aldeia Vento Livre
     .target Nyse
     .isQuestAvailable 4821,4841,1149
     .subzoneskip 484,1
@@ -6305,7 +6313,7 @@ step
 step
     .goto Thousand Needles,26.63,34.23
     >>|cRXP_WARN_Espere a sequência de RP terminar|r
-    >>|cRXP_WARN_Faça um Salto para fora do final da plataforma de madeira. Você será teleportado em vez de morrer por dano de queda|r
+    >>|cRXP_WARN_Salte da ponta da plataforma de madeira. Você será teleportado em vez de morrer por dano de queda|r
     .complete 1149,1 --Explore Zone (1)
 step
     .goto Thousand Needles,53.95,41.49
@@ -6386,7 +6394,7 @@ step
 step
     .goto Thousand Needles,44.70,50.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Hagar Casco de Raio|r
-    .turnin 4821 >> Entregue Alien Ovo
+    .turnin 4821 >> Entregue Ovo alienígena
     .accept 4865 >> Aceite Selva da serpente
     .target Hagar Lightninghoof
 step << Hunter
@@ -6464,7 +6472,7 @@ step
     .goto Thousand Needles,14.01,40.27,15,0
     .goto Thousand Needles,14.92,39.63,15,0
     .goto Thousand Needles,16.46,41.09,25,0
-    .goto Thousand Needles,17.89,40.57,20 >>Run up the path.Vá em direção à 
+    .goto Thousand Needles,17.89,40.57,20 >>Suba pelo caminho. Vá até |cRXP_FRIENDLY_Pae'ka Monte Veloz|r
     .isOnQuest 4767
 step
     #requires HighPerchArrive
@@ -6558,7 +6566,7 @@ step
     .goto Thousand Needles,21.43,32.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vizlo Limpajunta|r
     .turnin 9431 >> Entregue Uma Metodologia Diferente
-    .accept 9433 >> Um Mergulho no Poço da Lua
+    .accept 9433 >> Um Mergulho no Poço Lunar
     .accept 5151 >> Aceite Dispositivo hipercapacitador
     .target Wizlo Bearingshiner
     .group
@@ -6566,7 +6574,7 @@ step
     .goto Thousand Needles,21.43,32.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vizlo Limpajunta|r
     .turnin 9431 >> Entregue Uma Metodologia Diferente
-    .accept 9433 >> Um Mergulho no Poço Lunar
+    .accept 9433 >> Um Mergulho no Poço da Lua
     .target Wizlo Bearingshiner
 step
     .goto Thousand Needles,22.78,24.53
@@ -7060,7 +7068,7 @@ step << Rogue
 step << Rogue
     #ah
     .goto Thunder Bluff,53.00,56.63
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Kard|r|cRXP_BUY_. Compre um|r |T135651:0|t[Adaga de Bloqueio] |cRXP_BUY_dela para sua mão secundária|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Kard Totem da Fúria|r|cRXP_BUY_. Compre uma|r |T135651:0|t[Adaga de Bloqueio] |cRXP_BUY_dele para sua mão secundária|r
     >>|cRXP_WARN_Você também pode procurar algo melhor na Casa de Leilões|r
     .collect 2526,1,1153,1 --Collect Main Gauche (1)
     .money <2.0353
@@ -7072,7 +7080,7 @@ step << Rogue
 step << Rogue
     #ssf
     .goto Thunder Bluff,53.00,56.63
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Conversar com|r |cRXP_FRIENDLY_Kard|r|cRXP_BUY_. Compre um|r |T135651:0|t[Adaga de Bloqueio] |cRXP_BUY_dela para sua mão secundária|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Kard Totem da Fúria|r|cRXP_BUY_. Compre uma|r |T135651:0|t[Adaga de Bloqueio] |cRXP_BUY_dele para sua mão secundária|r
     .collect 2526,1,1153,1 --Collect Main Gauche (1)
     .money <2.0353
     .target Kard Ragetotem
@@ -7144,14 +7152,14 @@ step
     #optional
 	.goto Dustwallow Marsh,29.83,48.24
     >>Clique no plank of wood on the ground
-    .accept 1269 >> Aceite Lieutenant Paval Reethe
+    .accept 1269 >> Aceite Tenente Paval Reethe
     .zoneskip Dustwallow Marsh,1
     .xp <30,1
 step
     #optional
     .goto Dustwallow Marsh,29.63,48.60
     >>Clique no |cRXP_PICK_Escudo Negro|r acima da lareira
-    .accept 1251 >> Aceite The Preto Escudo
+    .accept 1251 >> Aceite O escudo negro
     .zoneskip Dustwallow Marsh,1
     .xp <30,1
 step
@@ -7170,14 +7178,14 @@ step
     #optional
     .goto Dustwallow Marsh,36.41,31.88
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Krog|r
-    .turnin 1268 >> Entregue Suspeito Hoofprints
+    .turnin 1268 >> Entregue Pegadas em forma de casco
     .target Krog
     .isOnQuest 1268
 step
     #optional
     .goto Dustwallow Marsh,36.41,31.88
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Krog|r
-    .turnin 1269 >> Entregue Lieutenant Paval Reethe
+    .turnin 1269 >> Entregue Tenente Paval Reethe
     .target Krog
     .isOnQuest 1269
 step
@@ -7185,14 +7193,14 @@ step
     .goto Dustwallow Marsh,36.41,31.88
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Krog|r
     .turnin 1251 >> Entregue O escudo negro
-    .accept 1321 >> Aceite The Preto Escudo
+    .accept 1321 >> Aceite O escudo negro
     .target Krog
     .isOnQuest 1251
 step
     #optional
     .goto Dustwallow Marsh,36.41,31.88
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Krog|r
-    .accept 1321 >> Aceite The Preto Escudo
+    .accept 1321 >> Aceite O escudo negro
     .target Krog
     .isQuestTurnedIn 1251
 step
@@ -7262,7 +7270,7 @@ step
     #label FreewindHome
     .goto Thousand Needles,46.07,51.50
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Estalajadeiro Abeqwa|r
-    .home >> Defina sua Pedra de Retorno em Freewind Post
+    .home >> Vincule sua Pedra de Regresso à Aldeia Vento Livre
     .target Innkeeper Abeqwa
     .bindlocation 484
     .subzoneskip 484,1
@@ -7274,7 +7282,7 @@ step
 step
     .goto Thousand Needles,53.95,41.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Dorn Espreitaprados|r
-    .turnin 1150 >> Entregue Teste de Resistência
+    .turnin 1150 >> Entregue Teste de resistência
     .target Dorn Plainstalker
     .isQuestComplete 1150
     .group
@@ -7304,14 +7312,14 @@ step
     .goto Thousand Needles,9.98,21.71,60,0
     .goto Thousand Needles,24.34,44.72,60,0
     >>Encontre e mate |cRXP_ENEMY_Petra'lim, o Batedor|r. Pegue dele os |cRXP_LOOT_Fragmentos|r
-    >>|cRXP_WARN_Ele patrulha uma grande parte da área norte/oeste|r
-    >>|cRXP_WARN_Pule este passo por enquanto se você não conseguir encontrá-lo|r
+    >>|cRXP_WARN_Ele patrulha boa parte do norte e oeste da zona|r
+    >>|cRXP_WARN_Pule esta etapa por enquanto se não conseguir encontrá-lo|r
     .complete 1151,1 -- Fragments of Rok'Alim (1)
     .unitscan Rok'Alim the Pounder
 	.isOnQuest 1151
     .group 2
 step
-    .goto Thousand Needles,31.47,36.71,30 >> Dirija-se para Darkcloud Pinnacle
+    .goto Thousand Needles,31.47,36.71,30 >> Vá ao Pináculo da Nuvem Negra
     .isQuestTurnedIn 4841
     .maxlevel 31
 step
@@ -7323,7 +7331,7 @@ step
     .goto Thousand Needles,32.60,27.51,20,0
     .goto Thousand Needles,34.87,31.76,20,0
     .goto Thousand Needles,34.15,35.77,20,0
-    .goto Thousand Needles,33.32,36.24,20 >> Suba Darkcloud Pinnacle
+    .goto Thousand Needles,33.32,36.24,20 >> Suba o Pináculo da Nuvem Negra
     .isQuestTurnedIn 4841
     .maxlevel 31
 step
@@ -7340,7 +7348,7 @@ step
     .maxlevel 31
 step
     .goto Thousand Needles,39.20,41.60
-    >>Open the |cRXP_PICK_Document Chest|r inside the tent on the eastern plateau. Loot it for |cRXP_LOOT_Secret Note #3|r (NOT TRANSLATED IN :ptBR YET)
+    >>Abra o |cRXP_PICK_Baú de Documentos|r dentro da tenda no platô a leste. Pegue nele o |cRXP_LOOT_Bilhete Secreto Nº 3|r
     .complete 5064,3 --Secret Note #3 (1)
     .isQuestTurnedIn 4841
     .maxlevel 31
@@ -7392,7 +7400,7 @@ step
     .goto Thousand Needles,33.05,35.42,20,0
     .goto Thousand Needles,31.06,36.89
 	>>Escolte |cRXP_FRIENDLY_Lakota|r até um local seguro
-    >>|cRXP_WARN_Dois|r |cRXP_ENEMY_Grimtotems|r |cRXP_WARN_aparecerão toda vez que ela chegar em uma nova plataforma. Tente ficar à frente dela para limpar as plataformas se tiver respawns atrás|r
+    >>|cRXP_WARN_Dois|r |cRXP_ENEMY_Temível Totem|r |cRXP_WARN_aparecerão sempre que ela chegar a uma nova plataforma. Tente ir à frente dela para limpar as plataformas se os inimigos reaparecerem atrás de vocês|r
 	>>|cRXP_WARN_Cuidado, esta missão é DIFÍCIL. Não hesite em recuar para fugir, mesmo que a escolta falhe|r
     .complete 4904,1 --Escort Lakota Windsong from the Darkcloud Pinnacle. (1)
     .target Lakota Windsong
@@ -7442,7 +7450,7 @@ step
     .goto Thousand Needles,9.98,21.71,60,0
     .goto Thousand Needles,24.34,44.72,60,0
     >>Encontre e mate |cRXP_ENEMY_Petra'lim, o Batedor|r. Pegue dele os |cRXP_LOOT_Fragmentos|r
-    >>|cRXP_WARN_Ele patrulha uma grande parte da área norte/oeste|r
+    >>|cRXP_WARN_Ele patrulha boa parte do norte e oeste da zona|r
     .complete 1151,1 -- Fragments of Rok'Alim (1)
     .unitscan Rok'Alim the Pounder
 	.isOnQuest 1151
@@ -7511,7 +7519,7 @@ step
 step
     #completewith FWHS
     .goto Thousand Needles,75.44,97.37,40,0
-    .goto Tanaris,51.60,25.44,100 >> Vá para Gadgetzan
+    .goto Tanaris,51.60,25.44,100 >> Vá a Geringontzan
     .zoneskip Tanaris
 step
     .goto Tanaris,51.60,25.40
@@ -7638,7 +7646,7 @@ step << Tauren
 step << Tauren
     #optional
     #completewith FlyCR
-    .subzone 378 >>Viaje para Camp Taurajo
+    .subzone 378 >>Vá ao Acampamento Taurajo
     .skill riding,<75,1
 step
     #completewith SwarmGrows
@@ -7715,7 +7723,7 @@ step
     .goto The Barrens,63.35,38.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre Portuário Caruncho|r
     .turnin 1111 >> Entregue Mestre Portuário Caruncho
-    .accept 1112 >> Aceite Parts for Kravel
+    .accept 1112 >> Aceite Peças para Kravel
     .target Wharfmaster Dizzywig
 step << Shaman
     .goto The Barrens,65.83,43.78
@@ -7726,7 +7734,7 @@ step << Shaman
 step << Shaman
     .goto The Barrens,65.83,43.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Islen Vidente da Água|r
-    >>|cRXP_WARN_Certifique-se de que você obtenha o|r |T134754:0|t[|cRXP_LOOT_Água Sapta - Missão|r]
+    >>|cRXP_WARN_Certifique-se de pegar|r |T134754:0|t[|cRXP_LOOT_Sapta da Água|r
     .turnin 972 >>Entregue Sapta da Água
 	.collect 6637,1 --Water Sapta (1)
     .target Islen Waterseer
@@ -7734,7 +7742,7 @@ step << Shaman
 step << Warrior
     #completewith next
     .goto The Barrens,65.09,47.81,90,0
-    .goto The Barrens,68.61,49.16,100 >> Viaje até Fray Island
+    .goto The Barrens,68.61,49.16,100 >> Vá à Ilha da Peleja
 step << Warrior
     .goto The Barrens,68.62,49.16
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Klannoc Macleod|r
@@ -7742,7 +7750,7 @@ step << Warrior
     .accept 1719 >>Aceite A contenda
     .target Klannoc Macleod
 step << Warrior
-	>>Pise na grelha atrás de você. Rapidamente mate os |cRXP_ENEMY_Desafiadores de Combate|r que vêm um por um.
+	>>Pise na grade atrás de você. Mate rapidamente os |cRXP_ENEMY_Desafiantes da Contenda|r que vêm um por vez
     >>Mate |cRXP_ENEMY_Grande Gui|r assim que aparecer
     .goto The Barrens,68.59,48.76
     .complete 1719,1 --Step on the grate to begin the Affray (1)
@@ -7858,13 +7866,13 @@ step << Rogue
 step << Rogue
     .goto Orgrimmar,42.10,49.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Fale com|r |cRXP_FRIENDLY_Rekkul|r
-	.vendor >>|cRXP_BUY_Estoqueie|r |T134387:0|t[Pó de Clarão] |cRXP_BUY_e|r |T132273:0|t[Venenos]
+	.vendor >>|cRXP_BUY_Abasteça-se de|r |T134387:0|t[Pó de Clarão] |cRXP_BUY_e|r |T132273:0|t[Venenos]
     .target Rekkul
     .zoneskip Orgrimmar,1
 step << Shaman
     .goto 1454/1,-4212.89,1920.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Searn Guardafogo|r
-    .accept 1531 >> Aceite Call of Ar - Missão - Missão
+    .accept 1531 >> Aceite Clamor do ar
     .target Searn Firewarder
 step << Shaman
     .goto 1454/1,-4225.09,1933.29
@@ -7977,7 +7985,7 @@ step
 step << Orc !Warlock
     #optional
     .goto Orgrimmar,69.40,13.14
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kildar|r e |cRXP_FRIENDLY_Ogunaro|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kildar|r e |cRXP_FRIENDLY_Ogunaro Correlobos|r
     .train 825 >>Aprenda |T136103:0|t[Cavalgar Lobo]
     .vendor >>|cRXP_BUY_Compre um|r |T132224:0|t[|cFF0070FFLobo|r]
     .xp <30,1
@@ -8033,7 +8041,7 @@ step
 step << Troll
     #optional
     #completewith next
-    .subzone 367 >> Vá para Sen'Jin Village
+    .subzone 367 >> Vá para Aldeia Sen'jin
     .xp <30,1
     .money <38
     .skill riding,75,1

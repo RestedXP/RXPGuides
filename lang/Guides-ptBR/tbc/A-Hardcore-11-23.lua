@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Guia de Sobrevivência (A)
+#group RXP Guia de Sobrevivência TBC (A)
 #subgroup RXP Sobrevivência Guia 1-20
 #name 12-14 Costa Negra
 #displayname 11-14 Costa Negra << NightElf
@@ -65,7 +65,7 @@ step << !NightElf !Draenei
     .goto Ironforge,25.800,75.500,-1
     .goto Ironforge,24.200,74.600,-1
     .goto Ironforge,23.800,71.800,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Ironforge|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Altaforja|r
     >>|cRXP_BUY_Compre os itens a seguir para entregas mais rápidas em Costa Negra em breve:|r
     >>Se você não quiser ou não puder fazer isso, pule esta etapa
     >>|T133912:0|t[Garoupa da Costa Negra]
@@ -83,7 +83,7 @@ step << !NightElf !Draenei
     .goto Ironforge,25.800,75.500,-1
     .goto Ironforge,24.200,74.600,-1
     .goto Ironforge,23.800,71.800,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Ironforge|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com um |cRXP_FRIENDLY_Leiloeiro de Altaforja|r
     >>|cRXP_BUY_Compre|r |T133970:0|t|cRXP_LOOT_[Nacos de Carne de Javali]|r |cRXP_BUY_e/ou|r |T133970:0|t|cRXP_LOOT_[Acém de Lobo]|r |cRXP_BUY_para aumentar sua habilidade de|r |T133971:0|t[Culinária] |cRXP_BUY_mais tarde|r
     >>|cRXP_WARN_Você precisará de 50 em|r |T133971:0|t[Culinária] |cRXP_WARN_para uma missão em Vila Sombria mais tarde|r
     >>Se você não quiser ou não puder fazer isso, pule esta etapa
@@ -663,7 +663,7 @@ step << Druid
     .goto Moonglade,44.1444,45.227
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Silva Fil'naveth|r
     .skipgossip
-    .fly Teldrassil >> Voe para a Vila de Rut'theran
+    .fly Teldrassil >> Voe para Vila de Rut’theran
     .target Silva Fil'naveth
     .zoneskip Darnassus
 step << Druid
@@ -1119,7 +1119,7 @@ step << Draenei/Warlock
     .complete 4762,1 --Cliffspring River Sample (1)
 step << Draenei/Warlock
     .hs >> Hearth to Exodar << Draenei
-    .hs >> Voe para Ironforge << Warlock
+    .hs >> Use a Pedra de Regresso para Altaforja << Warlock
     .zoneskip The Exodar << Draenei
     .zoneskip Ironforge << Warlock
     .bindlocation 3557,1 << Draenei
@@ -1175,7 +1175,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Guia de Sobrevivência (A)
+#group RXP Guia de Sobrevivência TBC (A)
 #subgroup RXP Sobrevivência Guia 1-20
 #name 14-20 Névoa Rubra
 #next 20-21 Costa Negra
@@ -2548,7 +2548,7 @@ step << Druid
     .goto Moonglade,44.1444,45.227
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Silva Fil'naveth|r
     .skipgossip
-    .fly Teldrassil >> Voe para a Vila de Rut'theran
+    .fly Teldrassil >> Voe para Vila de Rut’theran
     .target Silva Fil'naveth
     .zoneskip Darnassus
 step << Druid
@@ -3294,7 +3294,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Guia de Sobrevivência (A)
+#group RXP Guia de Sobrevivência TBC (A)
 #subgroup RXP Guia de Sobrevivência 20-32
 #name 20-21 Costa Negra
 #next 21-23 Vale Gris
@@ -3542,7 +3542,7 @@ step << NightElf/Draenei
     #optional
     .goto Ironforge,55.491,47.751
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
     .zoneskip Wetlands
     .zoneskip Elwynn Forest
@@ -3606,7 +3606,7 @@ step << Rogue
 .dungeon DM
     .goto StormwindClassic,74.65,52.83
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Osborne, o Homem da Madrugada|r
-    >>Certifique-se de treinar [Abrir Fechadura], pois você vai precisar disso mais tarde
+    >>Certifique-se de treinar [Abrir Fechadura] pois você precisará disso mais tarde
     .train 1804 >> Treine [Abrir Fechadura]
     .trainer >> Treine suas magias de classe
     .target Osborne the Night Man
@@ -3888,7 +3888,7 @@ step << NightElf/Draenei
     #label RRFP
     .goto Redridge Mountains,30.590,59.410
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Ariena Penafúria|r
-    .fp Redridge Mountains >> Aprenda a rota de voo para Montanhas Cristarrubra
+    .fp Redridge Mountains >> Pegue o ponto de voo das Montanhas Cristarrubra
     .target Ariena Stormfeather
 step << Rogue
 .dungeon DM
@@ -4842,7 +4842,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Guia de Sobrevivência (A)
+#group RXP Guia de Sobrevivência TBC (A)
 #subgroup RXP Guia de Sobrevivência 20-32
 #name 21-23 Vale Gris
 #next 23-24 Pantanal
@@ -4922,18 +4922,18 @@ step
     #label TZS
     .goto Ashenvale,34.67,48.83
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shindrell Fogofugaz|r
-    .accept 1008 >> Aceite The Zoram Strand
+    .accept 1008 >> Aceite A Praia de Zoram
     .target Shindrell Swiftfire
 step
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com a Sentinela Tenysil|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Tenysil|r
 	.target Sentinel Thenysil
     .goto Ashenvale,34.89,49.79
     .accept 1070 >> Aceite a missão “Em Guarda” na Cordilheira das Torres de Pedra
 step
-	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com Faldreas Goeth'Shael|r
+	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Faldreas Goeth'Shael|r
 	.target Faldreas Goeth'Shael
     .goto Ashenvale,35.76,49.10
-    .accept 1056 >> Aceite Jornada ao Pico das Montanhas Cristarrubra
+    .accept 1056 >> Aceite A jornada para o Morro das Torres de Pedra
 step << Warrior/Paladin
 	.goto Ashenvale,35.785,52.048
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Xai'ander|r
@@ -4969,13 +4969,13 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_a Raene Correlobos|r
     .turnin -10752 >> Entregue em Rumo a Vale Gris
     .accept 991 >> Aceite a Purificação de Raene
-    .accept 1054 >> Aceite Expurgo a Ameaça
+    .accept 1054 >> Aceite Contendo a ameaça
     .target Raene Wolfrunner
 step
     .goto Ashenvale,37.36,51.79
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Pelturas Lunalva|r
 	.target Pelturas Whitemoon
-    .turnin 1020 >> Entregue A Cura de Orendil
+    .turnin 1020 >> Entregue Cura de Orendil
     .timer 24,RP da Cura de Orendil
     .accept 1033 >> Aceite A Lágrima de Eluna
 step
@@ -5048,7 +5048,7 @@ step
     .goto 1414/1,-2003.0622,-656.5599
     >>Mate |cRXP_ENEMY_Maluc Insano|r. Saqueie-o para obter o |cRXP_LOOT_Xerez de 99 Anos|r
     >>|cRXP_ENEMY_Maluc Insano|r pode surgir em alguns locais
-    >>Esta missão é concluída FORA da Caverna Ululante
+    >>Esta missão é concluída FORA das Cavernas do Lamento
     .complete 959,1 -- 99-Year-Old Port (1)
     .isOnQuest 959
     .mob Mad Magglish
@@ -5056,7 +5056,7 @@ step
 .dungeon WC
     #label EnterWC
     .goto 1414/1,-2205.4612,-742.4261
-    +Entre nas Cavernas do Lamento
+    +Entre na Caverna Ululante
     .zoneskip 1414,1 -- similar to stockades, no subzone for WC
 step
 .dungeon WC
@@ -5280,7 +5280,7 @@ step
 step
 .dungeon BFD
     #completewith RuuzelTurnin
-    +Comece a procurar um grupo para Profundezas Negras enquanto conclui os próximos passos. Muito em breve você estará fazendo Profundezas Negras
+    +Comece a procurar um grupo para Profundezas Negras enquanto conclui os próximos passos. Muito em breve você estará fazendo Profundezas de Blackfathom
 step
     .goto Ashenvale,7.00,15.20,0
     .goto Ashenvale,14.46,17.15,0
@@ -5507,7 +5507,7 @@ step << Rogue
     .target Syurna
 step << Druid
     .goto Darnassus,34.768,7.374
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tConverse com |cRXP_FRIENDLY_Denatharion|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Denatharion|r
     .trainer >> Treine suas magias de classe
     .target Denatharion
 step << Druid
@@ -5716,7 +5716,7 @@ step << Warlock
     .zoneskip Stonetalon Mountains,1
 step << Warlock
     #completewith next
-    .goto The Barrens,40.358,24.780,150 >> |cRXP_WARN_SIGA A SETA PARA EVITAR |cRXP_ENEMY_GUARDAS DO BARRENS|r!|r
+    .goto The Barrens,40.358,24.780,150 >> |cRXP_WARN_SIGA A SETA PARA EVITAR |cRXP_ENEMY_Guardas dos Sertões|r!|r
     .zoneskip The Barrens,1
 step << Warlock
     .goto The Barrens,49.307,57.095
@@ -5773,7 +5773,7 @@ step
     #completewith next
     .goto 1440,34.786,44.885,20,0
     .goto 1440,34.869,43.443,30,0
-    .goto 1440,38.023,38.727,60 >> Pegue o atalho da montanha em direção à entrada leste de Thistlefur Village
+    .goto 1440,38.023,38.727,60 >> Pegue o atalho pela montanha em direção à entrada leste da Vila Pelocardo
 step
     #optional
     .goto Ashenvale,36.06,36.59,0
@@ -5787,18 +5787,18 @@ step
     .goto Ashenvale,35.88,31.90,60,0
     .goto Ashenvale,39.595,36.309
     >>Mate |cRXP_ENEMY_Dal Sangarra|r. Saqueie-o para obter seu |cRXP_LOOT_crânio|r
-    >>|cRXP_WARN_Ele patrulha ao redor da seção norte de Thistlefur Village|r
+    >>|cRXP_WARN_Ele patrulha as áreas ao norte da Vila Pelocardo|r
     .complete 1054,1 --Dal Bloodclaw's Skull (1)
     .unitscan Dal Bloodclaw
 step << Warlock
     .isOnQuest 1738
     #completewith next
     .goto Ashenvale,26.73,44.95,100,0
-    .goto Ashenvale,31.50,31.50,40 >> Viaje até as Ruínas de Loreth'Aran
+    .goto Ashenvale,31.50,31.50,40 >> Viaje até as Ruínas de Ordil'Aran
 step << Warlock
     .isOnQuest 1738
     .goto Ashenvale,31.50,31.50
-    >>Saqueie 
+    >>Saqueie o |cRXP_LOOT_Palocórdio|r árvore gigante
     .complete 1738,1
 step << Warlock
     .isOnQuest 65602
@@ -5864,7 +5864,7 @@ step
     .goto Ashenvale,48.90,70.05,60,0
     .goto Ashenvale,51.28,70.51,60,0
     .goto Ashenvale,48.90,70.05
-    >>Mate |cRXP_ENEMY_Befouled Water Elementals|r. Saqueie-os para obter |cRXP_LOOT_Bracers|r
+    >>Mate |cRXP_ENEMY_Elementais da Água Contaminados|r. Pegue suas |cRXP_LOOT_Braçadeiras|r
     .collect 12220,5,1016,1
     .mob Befouled Water Elemental
 step
@@ -5874,7 +5874,7 @@ step
     .goto Ashenvale,49.79,67.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Velene Golpestela|r
     .turnin 1016 >> Entregue Braceletes Elementais
-    .accept 1017 >> Aceite Mago Invocador
+    .accept 1017 >> Aceite O mago evocador
     .target Sentinel Velene Starstrike
 step
     #loop

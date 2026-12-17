@@ -2,7 +2,7 @@ if GetLocale() ~= "ptBR" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Guia de Sobrevivência (H)
+#group RXP Guia de Sobrevivência TBC (H)
 << Horde
 #name 14-16 Barrens
 #version 7
@@ -35,7 +35,7 @@ step << BloodElf/Undead
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Mestre Vornal|r
     >>|cRXP_WARN_Isto é uma missão de baixo nível que recompensa 10x|r |T134712:0|t[Cola Grudenta à Beça] |cRXP_WARN_(raiz instantânea de 10 segundos no inimigo). Isto é extremamente valioso em situações perigosas, poderia salvar sua vida!|r
     >>|cRXP_WARN_Pule este passo se você não deseja obtê-lo|r
-    .accept 818 >>Aceite Um Espírito Solvente
+    .accept 818 >>Aceite Um espírito solvente
     .target Master Vornal
 step << BloodElf/Undead
     #loop
@@ -63,7 +63,7 @@ step << BloodElf/Undead
     .isQuestComplete 818
 step << BloodElf/Undead
     #completewith next
-    .goto The Barrens,62.26,19.38,40 >> Voe para Posto de Farol
+    .goto The Barrens,62.26,19.38,40 >> Vá para o Posto Remoto
     .zoneskip The Barrens
 step << BloodElf/Undead
     .goto The Barrens,62.27,19.38
@@ -314,7 +314,7 @@ step << Shaman
     #requires ShamanDurotar
     .goto Durotar,38.52,58.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Telf|r
-    .turnin 1525 >>Entregue Call of Fogo - Missão - Missão
+    .turnin 1525 >>Entregue Clamor do Fogo
     .accept 1526 >>Aceite Clamor do Fogo
     .target Telf Joolam
 step << Shaman
@@ -330,7 +330,7 @@ step << Shaman
 step << Shaman
     .goto Durotar,38.96,58.22
     >>Clique no |cRXP_PICK_Braseiro|r no chão
-    .turnin 1526 >>Entregue Call of Fogo - Missão - Missão
+    .turnin 1526 >>Entregue Clamor do Fogo
     .accept 1527 >>Aceite Clamor do Fogo
 step << Shaman
     #optional
@@ -350,7 +350,7 @@ step << Shaman
     #label FireEnd
     .goto The Barrens,55.86,19.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kranal|r
-    .turnin 1527 >>Entregue Call of Fogo - Missão - Missão
+    .turnin 1527 >>Entregue Clamor do Fogo
     .target Kranal Fiss
 step << Shaman
     .goto The Barrens,55.78,20.00
@@ -979,7 +979,7 @@ step
     .dungeon RFC
 step << Druid
 	#completewith DruidTrainB1
-	.cast 18960 >> Use Teleporte: Clareira da Lua
+	.cast 18960 >> Lance Teleporte: Clareira da Lua
 	.zoneskip Moonglade
 	.xp <16,1
 step << Druid
@@ -1273,7 +1273,7 @@ step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     >>|cRXP_WARN_Isto é uma missão de pré-requisito para Cavernas Ígneas. Pule este passo se você não deseja fazê-lo|r
-    .accept 5726 >>Aceite Escondido Enemies
+    .accept 5726 >>Aceite Inimigos ocultos
     .target Thrall
     .dungeon RFC
 step
@@ -1291,7 +1291,7 @@ step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     .turnin 5726 >>Entregue Inimigos ocultos
-    .accept 5727 >>Aceite Escondido Enemies
+    .accept 5727 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestComplete 5726
     .dungeon RFC
@@ -1299,7 +1299,7 @@ step
     #optional
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
-    .accept 5727 >>Aceite Escondido Enemies
+    .accept 5727 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestTurnedIn 5726
     .dungeon RFC
@@ -1321,7 +1321,7 @@ step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     .turnin 5727 >>Entregue Inimigos ocultos
-    .accept 5728 >>Aceite Escondido Enemies
+    .accept 5728 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestComplete 5727
     .dungeon RFC
@@ -1330,7 +1330,7 @@ step
     #label OrgPickups
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
-    .accept 5728 >>Aceite Escondido Enemies
+    .accept 5728 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestTurnedIn 5727
     .dungeon RFC
@@ -1425,14 +1425,14 @@ step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
     .turnin 5728 >>Entregue Inimigos ocultos
-    .accept 5729 >>Aceite Escondido Enemies
+    .accept 5729 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestComplete 5728
     .dungeon RFC
 step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Thrall|r
-    .accept 5729 >>Aceite Escondido Enemies
+    .accept 5729 >>Aceite Inimigos ocultos
     .target Thrall
     .isQuestTurnedIn 5728
     .dungeon RFC
@@ -1440,7 +1440,7 @@ step
     .goto Orgrimmar,49.6,50.4
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Neeru Cortafogo|r
     .turnin 5729 >>Entregue Inimigos ocultos
-    .accept 5730 >>Aceite Escondido Enemies
+    .accept 5730 >>Aceite Inimigos ocultos
     .target Neeru Fireblade
     .isQuestTurnedIn 5728
     .dungeon RFC

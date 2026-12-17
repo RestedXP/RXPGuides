@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #name 1-12 Azuremyst Isle
 #subgroup RestedXP Aliança 1-20
@@ -31,7 +31,7 @@ step << Shaman
 step << Warrior
     .goto Azuremyst Isle,79.587,49.446
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Kore|r
-    .train 6673 >>Treine |T132333:0|t[Brado de Batalha]
+    .train 6673 >>Aprenda |T132333:0|t[Brado de Batalha]
     .target Kore
 step << Priest/Mage
     #completewith next
@@ -191,7 +191,7 @@ step << Mage
 	.accept 9290 >> Aceite Treinamento de Mago
 	.turnin 9290 >> Entregue Treinamento de Mago
     .train 1459 >> Aprenda |T135932:0|t[Inteligência Arcana]
-    .train 116 >> Treine |T135846:0|t[Seta de Gelo]
+    .train 116 >> Aprenda |T135846:0|t[Seta de Gelo]
     .target Valaatu
 step << Paladin
     #loop
@@ -1126,7 +1126,7 @@ step << Hunter
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Caçadora Kella Arconyx|r
     .turnin 9757 >> Entregue Procurar Caçadora Kella Arconyx
-    .accept 9591 >> Aceite Domando a Fera
+    .accept 9591 >> Aceite Domando a fera
     .target Huntress Kella Nightbow
 step << Hunter
     .goto Azuremyst Isle,20.7,65.1
@@ -1153,7 +1153,7 @@ step << Hunter
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Caçadora Kella Arconyx|r
     .turnin 9591 >> Entregue Domando a fera
-    .accept 9592 >> Aceite Domando a Fera
+    .accept 9592 >> Aceite Domando a fera
     .target Huntress Kella Nightbow
 step
     .goto The Exodar,81.488,51.449
@@ -1172,7 +1172,7 @@ step << Hunter
     .goto Azuremyst Isle,24.183,54.341
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Caçadora Kella Arconyx|r
     .turnin 9592 >> Entregue Domando a fera
-    .accept 9593 >> Aceite Domando a Fera
+    .accept 9593 >> Aceite Domando a fera
     .target Huntress Kella Nightbow
 step << Hunter
     .goto Azuremyst Isle,35.0,33.9,50,0
@@ -1250,7 +1250,7 @@ step << Shaman
 step << Shaman
     .goto Azuremyst Isle,59.534,17.951
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Temper|r
-    .turnin 9464 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9464 >> Entregue Clamor do Fogo
     .accept 9465 >> Aceite Clamor do Fogo
     .target Temper
 step
@@ -1408,7 +1408,7 @@ step
 step << Shaman
     .goto Azuremyst Isle,59.534,17.951
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Temper|r
-    .turnin 9465 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9465 >> Entregue Clamor do Fogo
     .accept 9467 >> Aceite Clamor do Fogo
     .target Temper
 step << Shaman
@@ -1443,7 +1443,7 @@ step << Shaman
 step << Shaman
     .goto Azuremyst Isle,59.534,17.951
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Temper|r
-    .turnin 9467 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9467 >> Entregue Clamor do Fogo
     .accept 9468 >> Aceite Clamor do Fogo
     .target Temper
 step
@@ -1493,7 +1493,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #name 12-20 Bloodmyst (Draenei)
 #subgroup RestedXP Aliança 1-20
@@ -1780,7 +1780,7 @@ step << Priest
 step << Shaman
     .goto Azuremyst Isle,48.053,50.419
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Tuluun|r
-    .turnin 9468 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9468 >> Entregue Clamor do Fogo
     .accept 9461 >> Aceite Clamor do Fogo
     .trainer >> Treine suas magias de classe
     .target Tuluun
@@ -2429,7 +2429,7 @@ step << Warlock/Priest/Mage
     .money <0.3173
 step << Warlock/Priest/Mage
     #optional
-    +|cRXP_WARN_Equipe o|r |T135468:0|t[Varinha Fumegante]
+    +|cRXP_WARN_Equipe a|r |T135468:0|t[Varinha Fumegante]
     .use 5208
     .itemcount 5208,1
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<13.4
@@ -2502,7 +2502,7 @@ step
     .goto The Exodar,32.844,54.484
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Profeta Velen|r
     .target Prophet Velen
-    .turnin 9461 >> Entregue Call of Fogo - Missão - Missão << Shaman
+    .turnin 9461 >> Entregue Clamor do Fogo << Shaman
     .accept 9555 >> Aceite Clamor do Fogo << Shaman
     .turnin 9698 >> Entregue Audiência com o profeta
     .accept 9699 >> Aceite Verdade ou ficção
@@ -2515,7 +2515,7 @@ step << Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Clarividente Nobambo|r
     >>|cRXP_FRIENDLY_Clarividente Nobambo|r |cRXP_WARN_patrulha levemente|r
     .target Farseer Nobundo
-    .turnin 9555 >> Entregue Call of Fogo - Missão - Missão
+    .turnin 9555 >> Entregue Clamor do Fogo
 	.trainer >> Treine suas magias de classe
 step
     #completewith next
@@ -2565,7 +2565,7 @@ step
     .goto Bloodmyst Isle,55.429,55.266
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vindicante Boros|r
     +Lembre-se de entregar seus [Estilhaços de Cristal Irradiado] para o buff consumível [Cristal da Percepção] (Aumenta o Intelecto em 5. Dura 30 min.) << !Warrior !Paladin !Shaman !Rogue
-    +Lembre-se de entregar seus [Estilhaços de Cristal Irradiado] para obter o buff consumível [Cristal da Ferocidade] (Aumenta o poder de ataque em 10. Dura 30 min.) << Warrior/Paladin/Shaman/Rogue
+    +Lembre-se de entregar seus [Estilhaços de Cristal Irradiado] para o buff consumível [Cristal da Ferocidade] (Aumenta o poder de ataque em 10. Dura 30 min.) << Warrior/Paladin/Shaman/Rogue
     .target Vindicator Boros
     .itemcount 23984,>9
 step
@@ -2799,7 +2799,7 @@ step
     .goto Bloodmyst Isle,55.429,55.266
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Vindicante Boros|r
     +Lembre-se de entregar seus [Estilhaços de Cristal Irradiado] para o buff consumível [Cristal da Percepção] (Aumenta o Intelecto em 5. Dura 30 min.) << !Warrior !Paladin !Shaman !Rogue
-    +Lembre-se de entregar seus [Estilhaços de Cristal Irradiado] para obter o buff consumível [Cristal da Ferocidade] (Aumenta o poder de ataque em 10. Dura 30 min.) << Warrior/Paladin/Shaman/Rogue
+    +Lembre-se de entregar seus [Estilhaços de Cristal Irradiado] para o buff consumível [Cristal da Ferocidade] (Aumenta o poder de ataque em 10. Dura 30 min.) << Warrior/Paladin/Shaman/Rogue
     .target Vindicator Boros
     .itemcount 23984,>9
 step
@@ -3321,7 +3321,7 @@ step
     #optional
 	.abandon 9689 >> Abandon RP do Razormaw you did not complete it
 step << Hunter/Shaman/Mage
-    .xp 20 >> Suba até o nível 20
+    .xp 20 >> Mate inimigos até o nível 20
 step
 	#completewith FlyExo
     .deathskip >> Morra e reviva no |cRXP_FRIENDLY_Anjo da Cura|r
@@ -3657,7 +3657,7 @@ step
     #optional
     .goto Ironforge,55.491,47.751
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
     .zoneskip Wetlands
     .zoneskip Elwynn Forest
@@ -4019,7 +4019,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #xprate <1.5
 #name 20-21 Costa Negra (Draenei)
@@ -4420,7 +4420,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #name 21-23 Vale Gris (Draenei)
 #subgroup RestedXP Aliança 20-32
@@ -4515,7 +4515,7 @@ step
 step
     .goto Ashenvale,34.67,48.83
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shindrell Fogofugaz|r
-    .accept 1008 >> Aceite The Zoram Strand
+    .accept 1008 >> Aceite A Praia de Zoram
     .target Shindrell Swiftfire
 step
     #optional
@@ -4542,7 +4542,7 @@ step
     .goto Ashenvale,36.61,49.58
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_a Raene Correlobos|r
     .turnin 10752 >> Entregue em Rumo a Vale Gris
-    .accept 1054 >> Aceite Expurgo a Ameaça
+    .accept 1054 >> Aceite Contendo a ameaça
     .accept 991 >> Aceite a Purificação de Raene
     .target Raene Wolfrunner
 step
@@ -4554,7 +4554,7 @@ step
 step
     .goto Ashenvale,37.36,51.79
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Pelturas Lunalva|r
-    .turnin 1020 >> Entregue A Cura de Orendil
+    .turnin 1020 >> Entregue Cura de Orendil
     .timer 24,RP da Cura de Orendil
     .accept 1033 >> Aceite A Lágrima de Eluna
     .target Pelturas Whitemoon
@@ -4645,7 +4645,7 @@ step
     .goto 1414/1,-2003.0622,-656.5599
     >>Mate |cRXP_ENEMY_Maluc Insano|r. Saqueie-o para obter o |cRXP_LOOT_Xerez de 99 Anos|r
     >>|cRXP_ENEMY_Maluc Insano|r pode surgir em alguns locais
-    >>Esta missão é concluída FORA da Caverna Ululante
+    >>Esta missão é concluída FORA das Cavernas do Lamento
     .complete 959,1 -- 99-Year-Old Port (1)
     .isOnQuest 959
     .mob Mad Magglish
@@ -4653,7 +4653,7 @@ step
 .dungeon WC
     #label EnterWC
     .goto 1414/1,-2205.4612,-742.4261
-    +Entre nas Cavernas do Lamento
+    +Entre na Caverna Ululante
     .zoneskip 1414,1 -- similar to stockades, no subzone for WC
 step
 .dungeon WC
@@ -5355,7 +5355,7 @@ step << Draenei
 #xprate >1.49
     .goto Ironforge,55.491,47.751
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
 step << Draenei
 #xprate >1.49

@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #xprate >1.49 << Human Warlock
 #name 12-14 Costa Negra
@@ -892,7 +892,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance
 #name 14-20 Névoa Rubra
 #subgroup RestedXP Aliança 1-20
@@ -3460,7 +3460,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance !Warlock
 #xprate <1.5
 #name 20-21 Costa Negra
@@ -4056,7 +4056,7 @@ step
     .goto 1439,42.004,81.688
     >>Escolte |cRXP_FRIENDLY_Volcor|r
     >>Após cruzar a 3ª tocha ao sair da caverna, um|cRXP_ENEMY_ Furbolg Bosquenero|r surgirá de ambos os lados e atacará|cRXP_FRIENDLY_ Volcor|r
-    >>No meio do caminho para a estrada, os |cRXP_ENEMY_Furlbogs|r aparecerão dos dois lados e atacarão |cRXP_FRIENDLY_Volcor|r
+    >>Halfway to the road, a |cRXP_ENEMY_Furbolgs|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
     .complete 994,1 --Help Volcor to the road (1)
     .target Volcor
 step
@@ -4069,7 +4069,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance !Warlock
 #name 21-23 Vale Gris
 #subgroup RestedXP Aliança 20-32
@@ -4162,14 +4162,14 @@ step
     #label TZS
     .goto Ashenvale,34.67,48.83
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shindrell Fogofugaz|r
-    .accept 1008 >> Aceite The Zoram Strand
+    .accept 1008 >> Aceite A Praia de Zoram
     .target Shindrell Swiftfire
 step
     .goto Ashenvale,36.61,49.58
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_a Raene Correlobos|r
     .turnin -10752 >> Entregue em Rumo a Vale Gris
     .accept 991 >> Aceite a Purificação de Raene
-    .accept 1054 >> Aceite Expurgo a Ameaça
+    .accept 1054 >> Aceite Contendo a ameaça
     .target Raene Wolfrunner
 step
     .goto Ashenvale,36.99,49.22
@@ -4181,7 +4181,7 @@ step
     .goto Ashenvale,37.36,51.79
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Pelturas Lunalva|r
 	.target Pelturas Whitemoon
-    .turnin 1020 >> Entregue A Cura de Orendil
+    .turnin 1020 >> Entregue Cura de Orendil
     .timer 24,RP da Cura de Orendil
     .accept 1033 >> Aceite A Lágrima de Eluna
 step
@@ -4988,7 +4988,7 @@ step << NightElf/Draenei
 #xprate >1.49
     .goto Ironforge,55.491,47.751
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Grif Trovino|r
-    .fp Ironforge >> Aprenda a rota de voo para Ironforge
+    .fp Ironforge >> Pegue o ponto de voo de Altaforja
     .target Gryth Thurden
 step << NightElf/Draenei
 #xprate >1.49
@@ -5001,7 +5001,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP Guia TBC (A)
+#group Guia RestedXP TBC (A)
 << Alliance Warlock
 #name 20-23 Costa Negra/Vale Gris
 #subgroup RestedXP Aliança 20-32
@@ -5192,14 +5192,14 @@ step
     #label TZS
     .goto Ashenvale,34.67,48.83
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Shindrell Fogofugaz|r
-    .accept 1008 >> Aceite The Zoram Strand
+    .accept 1008 >> Aceite A Praia de Zoram
     .target Shindrell Swiftfire
 step
     .goto Ashenvale,36.61,49.58
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_a Raene Correlobos|r
     .turnin -10752 >> Entregue em Rumo a Vale Gris
     .accept 991 >> Aceite a Purificação de Raene
-    .accept 1054 >> Aceite Expurgo a Ameaça
+    .accept 1054 >> Aceite Contendo a ameaça
     .target Raene Wolfrunner
 step
     .goto Ashenvale,36.99,49.22
@@ -5211,7 +5211,7 @@ step
     .goto Ashenvale,37.36,51.79
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Pelturas Lunalva|r
 	.target Pelturas Whitemoon
-    .turnin 1020 >> Entregue A Cura de Orendil
+    .turnin 1020 >> Entregue Cura de Orendil
     .timer 24,RP da Cura de Orendil
     .accept 1033 >> Aceite A Lágrima de Eluna
 step
@@ -5489,7 +5489,7 @@ step
     .goto Ashenvale,44.78,70.07,60,0
     .goto Ashenvale,48.90,70.05,60,0
     .goto Ashenvale,51.28,70.51,60,0
-    >>Mate |cRXP_ENEMY_Befouled Water Elementals|r. Saqueie-os para obter |cRXP_LOOT_Bracers|r
+    >>Mate |cRXP_ENEMY_Elementais da Água Contaminados|r. Pegue suas |cRXP_LOOT_Braçadeiras|r
     .collect 12220,5,1016,1
     .mob Befouled Water Elemental
 step
@@ -5501,14 +5501,14 @@ step
     .goto Ashenvale,49.79,67.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tFale com |cRXP_FRIENDLY_Sentinela Velene Golpestela|r
     .turnin 1016 >> Entregue Braceletes Elementais
-    .accept 1017 >> Aceite Mago Invocador
+    .accept 1017 >> Aceite O mago evocador
     .target Sentinel Velene Starstrike
 step
     .isOnQuest 1017,1716,1025,4740,731
     .goto Ashenvale,69.73,86.62,0
     .goto Ashenvale,69.71,86.87,50,0
     .goto The Barrens,48.98,5.42,35,0
-    .zone The Barrens >> Viaje até The Barrens.Follow the Arrow to avoid |cRXP_ENEMY_Barrens Guards|r
+    .zone The Barrens >> Viaje até Os Sertões. Siga a seta para evitar os |cRXP_ENEMY_Guardas dos Sertões|r
 step
 #xprate <1.5
     #completewith next
@@ -5519,7 +5519,7 @@ step
 step
 #xprate <1.5
     .goto The Barrens,48.22,19.15
-    >>Mate for his |cRXP_LOOT_Cabeça|r
+    >>Mate |cRXP_ENEMY_Sarilus Malnato|r. Saqueie-o para obter sua |cRXP_LOOT_Cabeça|r
     >>|cRXP_WARN_Os|cRXP_ENEMY_ Lâmina Ardente|r ao redor são apenas nível 10-12|r
     .complete 1017,1 -- Sarilus Foulborne's Head (1)
     .mob Sarilus Foulborne
@@ -5746,10 +5746,10 @@ step
     .unitscan Dal Bloodclaw
 step << Warlock
     #completewith next
-    .goto Ashenvale,31.50,31.50,40 >> Viaje até as Ruínas de Loreth'Aran
+    .goto Ashenvale,31.50,31.50,40 >> Viaje até as Ruínas de Ordil'Aran
 step << Warlock
     .goto Ashenvale,31.50,31.50
-    >>Saqueie 
+    >>Saqueie o |cRXP_LOOT_Palocórdio|r árvore gigante
     .complete 1738,1
 step
     #completewith next
