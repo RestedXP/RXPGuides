@@ -141,7 +141,7 @@ step << Warlock
     .mob 断骨骷髅
 step << Warlock
     #completewith next
-    +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r。拾取它们的掉落物，直到你获得价值 25 铜币的可出售物品(包括你的护甲)|r
+    +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r，拾取它们的掉落物，直到你获得价值 25 铜币的可出售物品(包括你的护甲)|r
     .mob 无脑的僵尸
     .mob Wretched Zombie
     .money >0.0025
@@ -593,13 +593,13 @@ step
     #xprate <1.5
     #softcore
     #completewith Scavenging
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step
     #xprate >1.49
     #softcore
     #completewith NightWebH
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step << Warlock
     #softcore
@@ -689,7 +689,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step
     .goto Tirisfal Glades,31.17,65.08
@@ -901,6 +901,13 @@ step
     .target 旅店老板瑞尼
     .bindlocation 2119
 step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_旅店老板瑞尼|r 对话
+    .turnin 8 >>交任务 潜行者的交易
+    .target 旅店老板瑞尼
+    .isOnQuest 8
+step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莉丝|r 对话
@@ -933,14 +940,14 @@ step << Rogue
     #season 0
     .goto Tirisfal Glades,61.75,52.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在二楼与 |cRXP_FRIENDLY_玛瑞恩|r 对话
-    .train 1757 >> 背刺 |T136189:0|t[影袭]
+    .train 1757 >> 学习 |T136189:0|t[邪恶攻击]
     .target 马里恩·考尔
     .money <0.01
 step << Rogue
     #season 2
     .goto Tirisfal Glades,61.75,52.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在二楼与 |cRXP_FRIENDLY_玛瑞恩|r 对话
-    .train 1757 >> 背刺 |T136189:0|t[影袭]
+    .train 1757 >> 学习 |T136189:0|t[邪恶攻击]
     .train 921 >> 学习 |T133644:0|t[偷窃技能]
     .target 马里恩·考尔
     .money <0.02
@@ -1223,7 +1230,8 @@ step
     #completewith BrillTurnin1
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #hardcore
@@ -1519,7 +1527,7 @@ step
     #xprate <1.5
     #softcore
     #completewith NewPlague1
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #label NewPlague1
     .goto Tirisfal Glades,59.45,52.40
@@ -1892,7 +1900,7 @@ step
     #softcore
     #completewith Brill3
     .goto Tirisfal Glades,64.50,29.41
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     >>|cRXP_WARN_确保你在箭头位置（或箭头西侧）死亡|r
 step
     #label DoomedWeed
@@ -2372,7 +2380,7 @@ step
 step
     #softcore
     #completewith FoodandWater2
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     .goto Tirisfal Glades,58.20,51.44
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Dillinger|r
@@ -2653,7 +2661,7 @@ step << Warlock
 step << Warlock
     .goto Undercity,85.04,25.97
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯伦丁|r 对话
-    .turnin 1471 >>交任务誓缚
+    .turnin 1471 >>交任务 誓缚
     .target 凯伦丁·哈加尔
 step << Warrior
     #ssf
@@ -3160,6 +3168,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
@@ -4168,7 +4177,7 @@ step
 step
     #softcore
     #completewith ProveyourWorth
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #hardcore
     #completewith next
@@ -4379,7 +4388,7 @@ step
 step
     #softcore
     #completewith ArugalTurnin
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #hardcore
     #completewith next
@@ -4538,7 +4547,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #xprate <1.5
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥利斯特|r 和 |cRXP_FRIENDLY_达拉尔|r 对话
@@ -4986,7 +4995,7 @@ step << Undead Priest
     #sticky
     #label TouchOW
     .goto Undercity,48.98,18.33
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_艾萨莱斯特|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_艾萨莱斯特|r对话
     .turnin 5658 >> 交任务 虚弱之触
     .target Aelthalyste
     .train 2652,1 --Touch of Weakness not trained
@@ -4996,7 +5005,7 @@ step << !Undead Priest
     #sticky
     #label TouchOW
     .goto Undercity,48.98,18.33
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_艾萨莱斯特|r对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_艾萨莱斯特|r 对话
     .turnin 5660 >> 交任务 虚弱之触
     .target Aelthalyste
     .train 2652,1 --Touch of Weakness not trained
@@ -6337,13 +6346,13 @@ step
     #xprate <1.5
     #softcore
     #completewith Scavenging
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step
     #xprate >1.49
     #softcore
     #completewith NightWebH
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step << Warlock
     #softcore
@@ -6421,7 +6430,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step
     .goto Tirisfal Glades,31.17,65.08
@@ -6628,6 +6637,13 @@ step
     .target 旅店老板瑞尼
     .bindlocation 2119
 step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_旅店老板瑞尼|r 对话
+    .turnin 8 >>交任务 潜行者的交易
+    .target 旅店老板瑞尼
+    .isOnQuest 8
+step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莉丝|r 对话
@@ -6660,14 +6676,14 @@ step << Rogue
     #season 0
     .goto Tirisfal Glades,61.75,52.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在二楼与 |cRXP_FRIENDLY_玛瑞恩|r 对话
-    .train 1757 >> 背刺 |T136189:0|t[影袭]
+    .train 1757 >> 学习 |T136189:0|t[邪恶攻击]
     .target 马里恩·考尔
     .money <0.01
 step << Rogue
     #season 2
     .goto Tirisfal Glades,61.75,52.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在二楼与 |cRXP_FRIENDLY_玛瑞恩|r 对话
-    .train 1757 >> 背刺 |T136189:0|t[影袭]
+    .train 1757 >> 学习 |T136189:0|t[邪恶攻击]
     .train 921 >> 学习 |T133644:0|t[偷窃技能]
     .target 马里恩·考尔
     .money <0.02
@@ -6942,13 +6958,13 @@ step
     #completewith BrillTurnin1
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step
     #hardcore
     #completewith BrillTurnin1
     .subzone 159 >> 返回布瑞尔
-    .subzoneskip 159
     .cooldown item,6948,<0
 step
     #softcore
@@ -7252,7 +7268,7 @@ step
     #xprate <1.5
     #softcore
     #completewith NewPlague1
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #label NewPlague1
     #optional
@@ -7660,7 +7676,7 @@ step
     #softcore
     #completewith DoomedWeed
     .goto Tirisfal Glades,64.50,29.41
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     >>|cRXP_WARN_确保你在（或位于）前往箭头的西侧死亡|r
 step << skip
     #label DoomedWeed
@@ -8218,8 +8234,9 @@ step << skip
     #completewith FoodandWater2
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step << skip
     #xprate <1.5
     #hardcore
@@ -8237,7 +8254,7 @@ step
     #xprate <2.1
     #softcore
     #completewith FoodandWater2
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #xprate <2.1
     .goto Tirisfal Glades,58.20,51.44
@@ -8623,7 +8640,7 @@ step << Warlock
 step << Warlock
     .goto Undercity,85.04,25.97
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯伦丁|r 对话
-    .turnin 1471 >>交任务誓缚
+    .turnin 1471 >>交任务 誓缚
     .target 凯伦丁·哈加尔
 step << Warrior
     #ssf
@@ -8818,11 +8835,13 @@ step << Mage
     #label AtWarS
     #softcore
     #completewith AtWarS
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #completewith AgamandStart
     #xprate >2.09
     .hs >>炉石返回布瑞尔，提瑞斯法林地
+    .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
 step
     #optional
@@ -8976,7 +8995,7 @@ step
     #xprate >2.09
     #softcore
     #completewith FoodandWater2
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #xprate >2.09
     .goto Tirisfal Glades,58.20,51.44
@@ -9366,6 +9385,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step

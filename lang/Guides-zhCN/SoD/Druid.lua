@@ -452,7 +452,7 @@ RXPGuides.RegisterGuide([[
 << Horde Druid SoD
 #group RestedXP符文与书籍指南
 #subgroup 手套
-#name 割伤 - 15级（荒芜之地）
+#name 割伤 - 15级 (贫瘠之地)
 #title 割伤
 
     --Rune of Lacerate

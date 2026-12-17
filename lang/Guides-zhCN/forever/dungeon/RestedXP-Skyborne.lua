@@ -6,7 +6,7 @@ RXPGuides.RegisterGuide([[
 #name 1-9级 泽风岛
 #displayname 1-9级 天裔 << Alliance
 #displayname 1-9级 天裔 << Horde
-#group RestedXP 无限 地下城指南 (联盟) << Alliance
+#group RestedXP无限服地下城指南（联盟） << Alliance
 #group RestedXP 无限 地下城指南 (部落) << Horde
 #subgroup 地下城指南 1-20级 << Alliance
 #subgroup 地下城指南 1-22级 << Horde
@@ -26,7 +26,7 @@ RXPGuides.RegisterGuide([[
 #name 9-13级 泽风岛
 #displayname 9-13级 天裔 << Alliance
 #displayname 9-12级 天裔 << Horde
-#group RestedXP 无限 地下城指南 (联盟) << Alliance
+#group RestedXP无限服地下城指南（联盟） << Alliance
 #group RestedXP 无限 地下城指南 (部落) << Horde
 #subgroup 地下城指南 1-20级 << Alliance
 #subgroup 地下城指南 1-22级 << Horde

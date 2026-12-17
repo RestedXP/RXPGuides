@@ -29,7 +29,7 @@ step
     >>获得 |T132601:0|t[|cRXP_LOOT_元素腕轮|r]。这是一件在 |cFFfa9602斯坦索姆|r 掉落的装备后绑定（BOE）物品 << Shaman
     >>获得 |T132612:0|t[|cRXP_LOOT_鬼雾护腕|r]。这是一件在 |cFFfa9602黑石塔|r 掉落的装备后绑定（BOE）物品 << Warlock
     >>获得 |T132617:0|t[|cRXP_LOOT_勇气护腕|r]。这是一件在 |cFFfa9602黑石塔|r 掉落的装备后绑定（BOE）物品 << Warrior
-    >>|cRXP_WARN_或者从拍卖行购买它们 << !sod
+    >>|cRXP_WARN_或者从拍卖行购买它们|r << !sod
     >>|cRXP_WARN_且可从拍卖行购买，或在藏宝海湾从|cRXP_FRIENDLY_ 皮克希·希基克斯|r 处兑换|r |T133799:0|t[|cRXP_FRIENDLY_褪色的安德麦雷亚尔|r] << sod
     .collect 16714,1,84147,1 << Alliance Druid --Wildheart Bracers (x1)
     .collect 16681,1,84148,1 << Alliance Hunter --Beaststalker's Bindings (x1)
@@ -281,7 +281,7 @@ step
     >>获得 |T132505:0|t[|cRXP_LOOT_元素束腰|r]。这是一件在 |cFFfa9602黑石塔|r 掉落的装备后绑定（BOE）物品 << Shaman
     >>获得 |T132501:0|t[|cRXP_LOOT_鬼雾腰带|r]。这是一件在 |cFFfa9602斯坦索姆|r 掉落的装备后绑定（BOE）物品 << Warlock
     >>获得 |T132523:0|t[|cRXP_LOOT_勇气腰带|r]。这是一件在 |cFFfa9602黑石塔|r 和 |cFFfa9602斯坦索姆|r 掉落的装备后绑定（BOE）物品 << Warrior
-    >>|cRXP_WARN_或者从拍卖行购买它们 << !sod
+    >>|cRXP_WARN_或者从拍卖行购买它们|r << !sod
     >>|cRXP_WARN_且可从拍卖行购买，或在藏宝海湾从|cRXP_FRIENDLY_ 皮克希·希基克斯|r 处兑换|r |T133799:0|t[|cRXP_FRIENDLY_褪色的安德麦雷亚尔|r] << sod
     .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16680,1,84164,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -320,7 +320,7 @@ step
     >>获得 |T132945:0|t[|cRXP_LOOT_元素护手|r]。这是 |cFFfa9602黑石塔上层|r 掉落的装备后绑定（BOE）物品 << Shaman
     >>获得 |T132966:0|t[|cRXP_LOOT_鬼雾手套|r]。这是 |cFFfa9602通灵学院|r 掉落的装备后绑定（BOE）物品 << Warlock
     >>获得 |T132960:0|t[|cRXP_LOOT_勇气护手|r]。这是 |cFFfa9602斯坦索姆|r 掉落的装备后绑定（BOE）物品 << Warrior
-    >>|cRXP_WARN_或者从拍卖行购买它们 << !sod
+    >>|cRXP_WARN_或者从拍卖行购买它们|r << !sod
     >>|cRXP_WARN_且可从拍卖行购买，或在藏宝海湾从|cRXP_FRIENDLY_ 皮克希·希基克斯|r 处兑换|r |T133799:0|t[|cRXP_FRIENDLY_褪色的安德麦雷亚尔|r] << sod
     .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16676,1,84164,1 << Alliance Hunter --Beaststalker's Gloves (x1)
@@ -391,24 +391,24 @@ step
     .zone Burning Steppes >>前往 |cFFfa9602燃烧平原|r
 step
     #loop
-    .goto Burning Steppes,71.87,29.57,0
-    .goto Burning Steppes,64.74,33.56,0
-    .goto Burning Steppes,50.35,35.24,0
-    .goto Burning Steppes,52.08,42.58,0
-    .goto Burning Steppes,40.66,43.78,0
-    .goto Burning Steppes,34.95,47.61,0
-    .goto Burning Steppes,23.40,46.28,0
-    .goto Burning Steppes,34.32,58.78,0
-    .goto Burning Steppes,55.26,47.90,0
-    .goto Burning Steppes,71.87,29.57,60,0
-    .goto Burning Steppes,64.74,33.56,60,0
-    .goto Burning Steppes,50.35,35.24,60,0
-    .goto Burning Steppes,52.08,42.58,60,0
-    .goto Burning Steppes,40.66,43.78,60,0
-    .goto Burning Steppes,34.95,47.61,60,0
-    .goto Burning Steppes,23.40,46.28,60,0
-    .goto Burning Steppes,34.32,58.78,60,0
-    .goto Burning Steppes,55.26,47.90,60,0
+    .goto 1428/0,-2371.86,-7608.48,0--c:Burning Steppes,71.87,29.57
+    .goto 1428/0,-2163.01,-7686.37,0--c:Burning Steppes,64.74,33.56
+    .goto 1428/0,-1741.50,-7719.16,0--c:Burning Steppes,50.35,35.24
+    .goto 1428/0,-1792.18,-7862.45,0--c:Burning Steppes,52.08,42.58
+    .goto 1428/0,-1457.67,-7885.87,0--c:Burning Steppes,40.66,43.78
+    .goto 1428/0,-1290.41,-7960.64,0--c:Burning Steppes,34.95,47.61
+    .goto 1428/0,-952.09,-7934.67,0--c:Burning Steppes,23.40,46.28
+    .goto 1428/0,-1271.96,-8178.68,0--c:Burning Steppes,34.32,58.78
+    .goto 1428/0,-1885.32,-7966.30,0--c:Burning Steppes,55.26,47.90
+    .goto 1428/0,-2371.86,-7608.48,60,0--c:Burning Steppes,71.87,29.57
+    .goto 1428/0,-2163.01,-7686.37,60,0--c:Burning Steppes,64.74,33.56
+    .goto 1428/0,-1741.50,-7719.16,60,0--c:Burning Steppes,50.35,35.24
+    .goto 1428/0,-1792.18,-7862.45,60,0--c:Burning Steppes,52.08,42.58
+    .goto 1428/0,-1457.67,-7885.87,60,0--c:Burning Steppes,40.66,43.78
+    .goto 1428/0,-1290.41,-7960.64,60,0--c:Burning Steppes,34.95,47.61
+    .goto 1428/0,-952.09,-7934.67,60,0--c:Burning Steppes,23.40,46.28
+    .goto 1428/0,-1271.96,-8178.68,60,0--c:Burning Steppes,34.32,58.78
+    .goto 1428/0,-1885.32,-7966.30,60,0--c:Burning Steppes,55.26,47.90
     >>拾取地上的 |cRXP_LOOT_火山灰|r
     >>|cRXP_WARN_它们看起来像成堆的灰色泥土，主要分布在北方燃烧平原的熔岩湖和河流中|r
     .collect 22338,25,8921,1 --Volcanic Ash (x25)
@@ -509,9 +509,9 @@ step
     .use 21946 >>|cRXP_WARN_每次使用|r |T132621:0|t[灵质提纯器]|cRXP_WARN_都需要一个|r |T133882:0|t[地精火箭燃油]
 step
     #loop
-    .goto Eastern Plaguelands,60.67,67.35,0
-    .goto Eastern Plaguelands,60.67,67.35,50,0
-    .goto Eastern Plaguelands,58.55,70.50,50,0
+    .goto 1423/0,-4533.85,2061.53,0--c:Eastern Plaguelands,60.67,67.35
+    .goto 1423/0,-4533.85,2061.53,50,0--c:Eastern Plaguelands,60.67,67.35
+    .goto 1423/0,-4451.79,1980.22,50,0--c:Eastern Plaguelands,58.55,70.50
     >>击杀 |cRXP_ENEMY_无影仆从|r 和 |cRXP_ENEMY_憎恨吟唱者|r，拾取它们的 |cRXP_LOOT_稳定的灵质|r
     >>|cRXP_WARN_在击杀它们时|r|cRXP_WARN_将它们拉向|r |T133882:0|t[灵质提纯器]
     .complete 8924,3 --Stable Ectoplasm (x12)
@@ -530,7 +530,7 @@ step
     #completewith next
     .zone Burning Steppes >>前往 |cFFfa9602燃烧平原|r
 step
-    .goto Burning Steppes,35.38,57.73
+    .goto 1428/0,-1303.01,-8158.19--c:Burning Steppes,35.38,57.73
     >>击杀 |cRXP_ENEMY_熔岩领主博奥克|r，拾取他的 |cRXP_LOOT_Magma 岩核|r
     .complete 8925,1 --Magma Core (x1)
     .mob Magma Lord Bokk
@@ -600,7 +600,7 @@ step << Alliance
     >>你需要 |T132499:0|t[|cRXP_LOOT_虔诚腰带|r] 和 |T132948:0|t[|cRXP_LOOT_虔诚护手|r] 来完成任务 << Priest
     >>你需要 |T132492:0|t[|cRXP_LOOT_迅影腰带|r] 和 |T132958:0|t[|cRXP_LOOT_迅影手套|r] 来完成任务 << Rogue
     >>你需要 |T132501:0|t[|cRXP_LOOT_鬼雾腰带|r] 和 |T132966:0|t[|cRXP_LOOT_鬼雾手套|r] 来完成任务 << Warlock
-    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r] 来完成任务 << Warrior
+    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r] 才能交任务 << Warrior
     >>你需要 |T132505:0|t[|cRXP_LOOT_元素束腰|r] 和 |T132945:0|t[|cRXP_LOOT_元素护手|r] 来完成任务 << Shaman
     .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
@@ -658,7 +658,7 @@ step << Horde
     >>你需要 |T132492:0|t[|cRXP_LOOT_迅影腰带|r] 和 |T132958:0|t[|cRXP_LOOT_迅影手套|r] 来完成任务 << Rogue
     >>你需要 |T132505:0|t[|cRXP_LOOT_元素束腰|r] 和 |T132945:0|t[|cRXP_LOOT_元素护手|r] 来完成任务 << Shaman
     >>你需要 |T132501:0|t[|cRXP_LOOT_鬼雾腰带|r] 和 |T132966:0|t[|cRXP_LOOT_鬼雾手套|r] 来完成任务 << Warlock
-    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r] 来完成任务 << Warrior
+    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r] 才能交任务 << Warrior
     >>你需要 |T132500:0|t[|cRXP_LOOT_光铸腰带|r] 和 |T132953:0|t[|cRXP_LOOT_光铸护手|r] 来完成任务 << Paladin
     .collect 16716,1,84171,1 << Horde Druid --Wildheart Belt (x1)
     .collect 16717,1,84171,1 << Horde Druid --Wildheart Gloves (x1)
@@ -739,7 +739,7 @@ step
     >>获得 |T132536:0|t[|cRXP_LOOT_博学者长靴|r]。由 |cRXP_ENEMY_弗雷斯特恩|r (稀有精英) 在 |cFFfa9602斯坦索姆|r 掉落 << Mage
     >>|cRXP_WARN_注释 在 AQ 补丁之前，这个物品应该由|r |cRXP_ENEMY_邮差马龙|r 掉落<<Mage
     >>获得 |T132584:0|t[|cRXP_LOOT_光铸战靴|r]。由 |cRXP_ENEMY_大十字军战士达索汉|r 和 |cRXP_ENEMY_巴纳扎尔|r 在 |cFFfa9602斯坦索姆|r 掉落 << Paladin
-    >>获得 |T132539:0|t[虔诚软鞋|cRXP_LOOT_]。由 |r苍白的玛勒基|cRXP_ENEMY_ 在 |r斯坦索姆|cFFfa9602 掉落 << Priest
+    >>获得 |T132539:0|t[|cRXP_LOOT_虔诚软鞋|r]。由 |cRXP_ENEMY_苍白的玛勒基|r 在 |cFFfa9602斯坦索姆|r 掉落 << Priest
     >>获得 |T132542:0|t[|cRXP_LOOT_迅影长靴|r]。由 |cRXP_ENEMY_血骨傀儡|r 在 |cFFfa9602通灵学院|r 掉落 << Rogue
     >>获得 |T132592:0|t[|cRXP_LOOT_元素长靴|r]。由 |cRXP_ENEMY_欧莫克大王|r 在 |cFFfa9602下层黑石塔|r 掉落 << Shaman
     >>获得 |T132539:0|t[|cRXP_LOOT_鬼雾便鞋|r]。由 |cRXP_ENEMY_安娜丝塔丽男爵夫人|r 在 |cFFfa9602斯坦索姆|r 掉落 << Warlock
@@ -886,7 +886,7 @@ step
     .zone Eastern Plaguelands >>前往 |cFFfa9602东瘟疫之地|r
 step
     #label FindingAnthion
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_安泰恩·哈尔蒙|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_安泰恩·哈尔蒙|r
     .turnin 8929 >>交任务 寻找安泰恩 << Alliance
@@ -909,7 +909,7 @@ step
     .accept 8946 >>接受任务 生命的证据
     .target Ysida Harmon
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在斯坦索姆外与 |cRXP_FRIENDLY_安泰恩·哈尔蒙|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_安泰恩·哈尔蒙|r
     .turnin 8946 >>交任务 生命的证据
@@ -930,7 +930,7 @@ step
     .collect 15407,4,8947,1 --Cured Rugged Hide (x4)
     .collect 20520,4,8950,1 --Dark Rune (x4)
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在斯坦索姆外与 |cRXP_FRIENDLY_安泰恩·哈尔蒙|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_安泰恩·哈尔蒙|r
     .turnin 8947 >>交任务 安泰恩的奇怪请求
@@ -1051,7 +1051,7 @@ step
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
     #completewith next
-    .goto Eastern Kingdoms,48.07,62.42
+    .goto 1463/0,-560.82,-7788.69--c:Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>进入黑石深渊
     >>|cRXP_WARN_确保你已组好队伍|r
 step
@@ -1065,7 +1065,7 @@ step
     #completewith next
     .zone Eastern Plaguelands >>前往东瘟疫之地
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_安泰恩·哈尔蒙|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_安泰恩·哈尔蒙|r
     .turnin 9015 >>交任务 挑战
@@ -1343,7 +1343,7 @@ step << Alliance
     #completewith next
     .subzone 3197 >>前往|cFFfa9602西瘟疫之地|r的冰风岗
 step << Alliance
-    .goto Western Plaguelands,42.84,83.71
+    .goto 1422/0,-1425.45,966.98--c:Western Plaguelands,42.84,83.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_银色黎明军需官莱斯巴克|r 对话
     >>|cRXP_BUY_从他那里|r|cRXP_BUY_购买一个|r |T133879:0|t[空火盆]
     >>|cRXP_WARN_这将花费120金币|r
@@ -1353,7 +1353,7 @@ step << Horde
     #completewith next
     .subzone 2268 >>前往|cFFfa9602东瘟疫之地|r的圣光之愿礼拜堂
 step << Horde
-    .goto Eastern Plaguelands,81.63,60.00
+    .goto 1423/0,-5345.18,2251.25--c:Eastern Plaguelands,81.63,60.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_军需官米兰达·布利洛克|r 对话
     >>|cRXP_BUY_从她那里|r|cRXP_BUY_购买一个|r |T133879:0|t[空火盆]
     >>|cRXP_WARN_这将花费120金币|r
@@ -1363,7 +1363,7 @@ step
     #completewith next
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8960 >>交任务 伯德雷的不幸
@@ -1371,7 +1371,7 @@ step
     .target Bodley
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>进入黑石塔上层
     >>|cRXP_WARN_这是一个10人副本。你或者你的队伍中的某人必须拥有|r |T133343:0|t[|cRXP_LOOT_晋升印章|r] |cRXP_WARN_才能进入黑石塔上层|r
 step
@@ -1381,7 +1381,7 @@ step
     .mob Pyroguard Emberseer
 step
     #completewith next
-    .goto Eastern Kingdoms,48.07,62.42
+    .goto 1463/0,-560.82,-7788.69--c:Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>进入黑石深渊
     >>|cRXP_WARN_确保你已组好队伍|r
 step
@@ -1482,7 +1482,7 @@ step
     #completewith next
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8961 >>交任务 烈焰之王
@@ -1544,14 +1544,14 @@ step
     .isOnQuest 8964
 step
     #loop
-    .goto Eastern Plaguelands,84.17,83.38,0
-    .goto Eastern Plaguelands,84.17,83.38,60,0
-    .goto Eastern Plaguelands,86.39,84.86,20,0
-    .goto Eastern Plaguelands,87.36,85.57,15,0
-    .goto Eastern Plaguelands,85.23,86.80,30,0
-    .goto Eastern Plaguelands,87.16,87.39,30,0
-    .goto Eastern Plaguelands,86.36,82.80,30,0
-    .goto Eastern Plaguelands,87.69,81.23,40,0
+    .goto 1423/0,-5443.50,1647.75,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5443.50,1647.75,60,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5529.43,1609.55,20,0--c:Eastern Plaguelands,86.39,84.86
+    .goto 1423/0,-5566.98,1591.22,15,0--c:Eastern Plaguelands,87.36,85.57
+    .goto 1423/0,-5484.53,1559.47,30,0--c:Eastern Plaguelands,85.23,86.80
+    .goto 1423/0,-5559.23,1544.25,30,0--c:Eastern Plaguelands,87.16,87.39
+    .goto 1423/0,-5528.27,1662.72,30,0--c:Eastern Plaguelands,86.36,82.80
+    .goto 1423/0,-5579.75,1703.25,40,0--c:Eastern Plaguelands,87.69,81.23
     >>击杀 |cRXP_ENEMY_血色禁卫队|r (精英)。拾取|cRXP_ENEMY_狂热光芒之剑|r
     >>|cRXP_WARN_这个掉落物的掉率很低，可能会耗费不少时间。建议组一个5人小队来刷|r
     .complete 8964,1 --Brilliant Sword of Zealotry (x1)
@@ -1559,19 +1559,19 @@ step
     .isOnQuest 8964
 step
     #completewith next
-    .goto Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,437.23,-1240.96--c:Hillsbrad Foothills,19.67,76.92
     .subzone 896 >>前往 |cFFfa9602希尔斯布莱德丘陵|r 的赎罪岛
     .isOnQuest 8965
 step
     #loop
-    .goto Hillsbrad Foothills,15.72,81.41,0
-    .goto Hillsbrad Foothills,19.67,76.92,30,0
-    .goto Hillsbrad Foothills,15.50,77.64,30,0
-    .goto Hillsbrad Foothills,13.16,81.53,30,0
-    .goto Hillsbrad Foothills,14.53,84.33,30,0
-    .goto Hillsbrad Foothills,16.14,84.13,30,0
-    .goto Hillsbrad Foothills,16.84,81.48,30,0
-    .goto Hillsbrad Foothills,15.72,81.41,40,0
+    .goto 1424/0,563.63,-1336.75,0--c:Hillsbrad Foothills,15.72,81.41
+    .goto 1424/0,437.23,-1240.96,30,0--c:Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,570.67,-1256.32,30,0--c:Hillsbrad Foothills,15.50,77.64
+    .goto 1424/0,645.55,-1339.31,30,0--c:Hillsbrad Foothills,13.16,81.53
+    .goto 1424/0,601.71,-1399.04,30,0--c:Hillsbrad Foothills,14.53,84.33
+    .goto 1424/0,550.19,-1394.77,30,0--c:Hillsbrad Foothills,16.14,84.13
+    .goto 1424/0,527.79,-1338.24,30,0--c:Hillsbrad Foothills,16.84,81.48
+    .goto 1424/0,563.63,-1336.75,40,0--c:Hillsbrad Foothills,15.72,81.41
     >>击杀岛上的|cRXP_ENEMY_亡灵|r（精英），拾取|cRXP_LOOT_放逐者的灵魂灰烬|r
     >>|cRXP_WARN_这个掉落物的掉率很低，可能会耗费不少时间。建议组一个5人小队来刷|r
     .complete 8965,1 --Soul Ashes of the Banished (x1)
@@ -1586,7 +1586,7 @@ step
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8962 >>交任务 重要的材料
@@ -1594,7 +1594,7 @@ step
     .isQuestComplete 8962
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8963 >>交任务 重要的材料
@@ -1602,14 +1602,14 @@ step
     .isQuestComplete 8963
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8964 >>交任务 重要的材料
     .target Bodley
     .isQuestComplete 8964
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8965 >>交任务 重要的材料
@@ -1617,7 +1617,7 @@ step
     .isQuestComplete 8965
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .acceptmultiple 8966,8967,8968,8969 >>接受任务 瓦塔拉克饰品的左瓣
@@ -1625,7 +1625,7 @@ step
     .isQuestTurnedIn 8962
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .acceptmultiple 8966,8967,8968,8969 >>接受任务 瓦塔拉克饰品的左瓣
@@ -1633,7 +1633,7 @@ step
     .isQuestTurnedIn 8963
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .acceptmultiple 8966,8967,8968,8969 >>接受任务 瓦塔拉克饰品的左瓣
@@ -1641,7 +1641,7 @@ step
     .isQuestTurnedIn 8964
 step
     #label LeftPiecePU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .acceptmultiple 8966,8967,8968,8969 >>接受任务 瓦塔拉克饰品的左瓣
@@ -1649,7 +1649,7 @@ step
     .isQuestTurnedIn 8965
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>进入黑石塔
     >>|cRXP_WARN_确保你已组好队伍|r
     .isOnQuest 8966
@@ -1686,7 +1686,7 @@ step
     .isOnQuest 8968
 step
     #completewith next
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     .subzone 2017 >>进入斯坦索姆
     >>|cRXP_WARN_确保你已组好队伍|r
     .isOnQuest 8968
@@ -1707,7 +1707,7 @@ step
     .isOnQuest 8969
 step
     #completewith next
-    .goto Eastern Kingdoms,52.75,26.41
+    .goto 1463/0,-1580.92,60.41--c:Eastern Kingdoms,52.75,26.41
     .subzone 2057 >>进入通灵学院
     >>|cRXP_WARN_确保你已组好队伍|r
     .isOnQuest 8969
@@ -1724,7 +1724,7 @@ step
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8966 >>交任务 塔拉克饰品的左瓣
@@ -1733,7 +1733,7 @@ step
     .isQuestComplete 8966
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8967 >>交任务 塔拉克饰品的左瓣
@@ -1742,7 +1742,7 @@ step
     .isQuestComplete 8967
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8968 >>交任务 塔拉克饰品的左瓣
@@ -1750,7 +1750,7 @@ step
     .target Bodley
     .isQuestComplete 8968
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8969 >>交任务 塔拉克饰品的左瓣
@@ -1759,7 +1759,7 @@ step
     .isQuestComplete 8969
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .accept 8970 >>接受任务 奥卡兹岛在你前方……
@@ -1767,7 +1767,7 @@ step
     .isQuestTurnedIn 8966
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .accept 8970 >>接受任务 奥卡兹岛在你前方……
@@ -1775,7 +1775,7 @@ step
     .isQuestTurnedIn 8967
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .accept 8970 >>接受任务 奥卡兹岛在你前方……
@@ -1783,7 +1783,7 @@ step
     .isQuestTurnedIn 8968
 step
     #label AlcazIslandPU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .accept 8970 >>接受任务 奥卡兹岛在你前方……
@@ -1791,17 +1791,17 @@ step
     .isQuestTurnedIn 8969
 step
     #completewith next
-    .goto Dustwallow Marsh,72.26,18.28
+    .goto 1445/1,-4768.65,-2673.13--c:Dustwallow Marsh,72.26,18.28
     .subzone 2079 >>前往 |cFFfa9602尘泥沼泽|r的奥卡兹岛
 step
     #loop
-    .goto Dustwallow Marsh,76.91,18.24,0
-    .goto Dustwallow Marsh,74.38,17.99,50,0
-    .goto Dustwallow Marsh,74.89,14.68,50,0
-    .goto Dustwallow Marsh,74.38,17.99,50,0
-    .goto Dustwallow Marsh,76.91,18.24,50,0
-    .goto Dustwallow Marsh,76.56,22.15,50,0
-    .goto Dustwallow Marsh,75.49,21.75,50,0
+    .goto 1445/1,-5012.77,-2671.73,0--c:Dustwallow Marsh,76.91,18.24
+    .goto 1445/1,-4879.95,-2662.98,50,0--c:Dustwallow Marsh,74.38,17.99
+    .goto 1445/1,-4906.72,-2547.13,50,0--c:Dustwallow Marsh,74.89,14.68
+    .goto 1445/1,-4879.95,-2662.98,50,0--c:Dustwallow Marsh,74.38,17.99
+    .goto 1445/1,-5012.77,-2671.73,50,0--c:Dustwallow Marsh,76.91,18.24
+    .goto 1445/1,-4994.40,-2808.58,50,0--c:Dustwallow Marsh,76.56,22.15
+    .goto 1445/1,-4938.22,-2794.58,50,0--c:Dustwallow Marsh,75.49,21.75
     >>击杀 |cRXP_ENEMY_斯塔莎兹海妖|r (精英)。收集他们的 |cRXP_LOOT_血藻|r
     >>|cRXP_WARN_这个掉落物的掉率很低，可能会耗费不少时间。建议组一个5人小队来刷|r
     .complete 8970,1 --Bloodkelp (x20)
@@ -1814,13 +1814,13 @@ step
     #completewith next
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8970 >>交任务 奥卡兹岛在你前方……
     .target Bodley
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .acceptmultiple 8985,8986,8987,8988 >>接受任务 更多重要的材料
@@ -1882,14 +1882,14 @@ step
     .isOnQuest 8987
 step
     #loop
-    .goto Eastern Plaguelands,84.17,83.38,0
-    .goto Eastern Plaguelands,84.17,83.38,60,0
-    .goto Eastern Plaguelands,86.39,84.86,20,0
-    .goto Eastern Plaguelands,87.36,85.57,15,0
-    .goto Eastern Plaguelands,85.23,86.80,30,0
-    .goto Eastern Plaguelands,87.16,87.39,30,0
-    .goto Eastern Plaguelands,86.36,82.80,30,0
-    .goto Eastern Plaguelands,87.69,81.23,40,0
+    .goto 1423/0,-5443.50,1647.75,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5443.50,1647.75,60,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5529.43,1609.55,20,0--c:Eastern Plaguelands,86.39,84.86
+    .goto 1423/0,-5566.98,1591.22,15,0--c:Eastern Plaguelands,87.36,85.57
+    .goto 1423/0,-5484.53,1559.47,30,0--c:Eastern Plaguelands,85.23,86.80
+    .goto 1423/0,-5559.23,1544.25,30,0--c:Eastern Plaguelands,87.16,87.39
+    .goto 1423/0,-5528.27,1662.72,30,0--c:Eastern Plaguelands,86.36,82.80
+    .goto 1423/0,-5579.75,1703.25,40,0--c:Eastern Plaguelands,87.69,81.23
     >>击杀 |cRXP_ENEMY_血色禁卫队|r (精英)。拾取|cRXP_ENEMY_狂热光芒之剑|r
     >>|cRXP_WARN_这个掉落物的掉率很低，可能会耗费不少时间。建议组一个5人小队来刷|r
     .complete 8987,1 --Brilliant Sword of Zealotry (x1)
@@ -1897,19 +1897,19 @@ step
     .isOnQuest 8987
 step
     #completewith next
-    .goto Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,437.23,-1240.96--c:Hillsbrad Foothills,19.67,76.92
     .subzone 896 >>前往 |cFFfa9602希尔斯布莱德丘陵|r 的赎罪岛
     .isOnQuest 8988
 step
     #loop
-    .goto Hillsbrad Foothills,15.72,81.41,0
-    .goto Hillsbrad Foothills,19.67,76.92,30,0
-    .goto Hillsbrad Foothills,15.50,77.64,30,0
-    .goto Hillsbrad Foothills,13.16,81.53,30,0
-    .goto Hillsbrad Foothills,14.53,84.33,30,0
-    .goto Hillsbrad Foothills,16.14,84.13,30,0
-    .goto Hillsbrad Foothills,16.84,81.48,30,0
-    .goto Hillsbrad Foothills,15.72,81.41,40,0
+    .goto 1424/0,563.63,-1336.75,0--c:Hillsbrad Foothills,15.72,81.41
+    .goto 1424/0,437.23,-1240.96,30,0--c:Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,570.67,-1256.32,30,0--c:Hillsbrad Foothills,15.50,77.64
+    .goto 1424/0,645.55,-1339.31,30,0--c:Hillsbrad Foothills,13.16,81.53
+    .goto 1424/0,601.71,-1399.04,30,0--c:Hillsbrad Foothills,14.53,84.33
+    .goto 1424/0,550.19,-1394.77,30,0--c:Hillsbrad Foothills,16.14,84.13
+    .goto 1424/0,527.79,-1338.24,30,0--c:Hillsbrad Foothills,16.84,81.48
+    .goto 1424/0,563.63,-1336.75,40,0--c:Hillsbrad Foothills,15.72,81.41
     >>击杀岛上的|cRXP_ENEMY_亡灵|r（精英），拾取|cRXP_LOOT_放逐者的灵魂灰烬|r
     >>|cRXP_WARN_这个掉落物的掉率很低，可能会耗费不少时间。建议组一个5人小队来刷|r
     .complete 8988,1 --Soul Ashes of the Banished (x1)
@@ -1924,7 +1924,7 @@ step
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8985 >>交任务 更多重要的材料
@@ -1932,7 +1932,7 @@ step
     .isQuestComplete 8985
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8986 >>交任务 更多重要的材料
@@ -1940,14 +1940,14 @@ step
     .isQuestComplete 8986
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8987 >>交任务 更多重要的材料
     .target Bodley
     .isQuestComplete 8987
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8988 >>交任务 更多重要的材料
@@ -1955,7 +1955,7 @@ step
     .isQuestComplete 8988
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .acceptmultiple 8989,8990,8991,8992 >>接受任务 瓦塔拉克饰品的右瓣
@@ -1963,7 +1963,7 @@ step
     .isQuestTurnedIn 8985
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .acceptmultiple 8989,8990,8991,8992 >>接受任务 瓦塔拉克饰品的右瓣
@@ -1971,7 +1971,7 @@ step
     .isQuestTurnedIn 8986
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .acceptmultiple 8989,8990,8991,8992 >>接受任务 瓦塔拉克饰品的右瓣
@@ -1979,7 +1979,7 @@ step
     .isQuestTurnedIn 8987
 step
     #label RightPiecePU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .acceptmultiple 8989,8990,8991,8992 >>接受任务 瓦塔拉克饰品的右瓣
@@ -1987,7 +1987,7 @@ step
     .isQuestTurnedIn 8988
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>进入黑石塔
     >>|cRXP_WARN_确保你已组好队伍|r
     .isOnQuest 8989
@@ -2056,7 +2056,7 @@ step
     .isOnQuest 8991
 step
     #completewith next
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     .subzone 2017 >>进入斯坦索姆
     >>|cRXP_WARN_确保你已组好队伍|r
     .isOnQuest 8991
@@ -2093,7 +2093,7 @@ step
     .isOnQuest 8992
 step
     #completewith next
-    .goto Eastern Kingdoms,52.75,26.41
+    .goto 1463/0,-1580.92,60.41--c:Eastern Kingdoms,52.75,26.41
     .subzone 2057 >>进入通灵学院
     >>|cRXP_WARN_确保你已组好队伍|r
     .isOnQuest 8992
@@ -2126,7 +2126,7 @@ step
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8989 >>交任务 瓦塔拉克饰品的右瓣
@@ -2135,7 +2135,7 @@ step
     .isQuestComplete 8989
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8990 >>交任务 瓦塔拉克饰品的右瓣
@@ -2144,7 +2144,7 @@ step
     .isQuestComplete 8990
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8991 >>交任务 瓦塔拉克饰品的右瓣
@@ -2152,7 +2152,7 @@ step
     .target Bodley
     .isQuestComplete 8991
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8992 >>交任务 瓦塔拉克饰品的右瓣
@@ -2161,7 +2161,7 @@ step
     .isQuestComplete 8992
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .accept 8994 >>接受任务 最后的准备
@@ -2169,7 +2169,7 @@ step
     .isQuestTurnedIn 8989
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .accept 8994 >>接受任务 最后的准备
@@ -2177,7 +2177,7 @@ step
     .isQuestTurnedIn 8990
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .accept 8994 >>接受任务 最后的准备
@@ -2185,7 +2185,7 @@ step
     .isQuestTurnedIn 8991
 step
     #label FinalPrepPU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .accept 8994 >>接受任务 最后的准备
@@ -2193,7 +2193,7 @@ step
     .isQuestTurnedIn 8992
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>进入黑石塔
     >>|cRXP_WARN_确保你已组好队伍|r
 step
@@ -2208,7 +2208,7 @@ step
     #completewith next
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8994 >>交任务 最后的准备
@@ -2216,7 +2216,7 @@ step
     .target Bodley
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>进入黑石塔上层
     >>|cRXP_WARN_这是一个10人副本。你或者你的队伍中的某人必须拥有|r |T133343:0|t[|cRXP_LOOT_晋升印章|r] |cRXP_WARN_才能进入黑石塔上层|r
 step
@@ -2235,7 +2235,7 @@ step
     #completewith next
     .subzone 254 >>前往 |cFFfa9602黑石山|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_伯德雷|r 对话
     .use 22115 >>|cRXP_WARN_使用|r |T133878:0|t[超维度幽灵显形器] |cRXP_WARN_来显露|r |cRXP_FRIENDLY_伯德雷|r
     .turnin 8996 >>交任务 向伯德雷回复

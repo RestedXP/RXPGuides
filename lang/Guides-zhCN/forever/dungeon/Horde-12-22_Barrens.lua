@@ -72,7 +72,7 @@ step << !Tauren
     #softcore
     #completewith ThievesPickup
     .goto 1413/1,-2516.71,-590.71
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .xp >15,1
 step << !Tauren
     #softcore
@@ -1136,7 +1136,7 @@ step
     .goto 1413/1,-2669.72,-481.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瑟格拉|r 对话
     .turnin 845 >>交任务  斑马的威胁
-    .accept 903 >>接受任务 猎杀雌狮
+    .accept 903 >>接受任务 草原上的徘徊者
     .target 瑟格拉·黑棘
 step << Tauren
     #label HidesTurnIn
@@ -1482,7 +1482,7 @@ step
     #label EcheyakeePickup
     .goto 1413/1,-2670.74,-482.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瑟格拉|r 对话
-    .turnin 903 >>交任务  猎杀雌狮
+    .turnin 903 >>交任务 草原上的徘徊者
     .accept 881 >>接受任务 埃其亚基
     .target 瑟格拉·黑棘
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
@@ -2196,7 +2196,7 @@ RXPGuides.RegisterGuide([[
 #group RestedXP 无限 地下城指南 (部落)
 #subgroup 地下城指南 1-22级
 --#groupid RXP-SRGCE-H1
-#next 18-21级 The Barrens
+#next 18-21级 贫瘠之地
 
 step
     #optional
@@ -2319,8 +2319,6 @@ step
     .isQuestTurnedIn 447
 step
     #optional
-    .goto 1458/0,344.000,1423.800,50,0
-    .goto 1458/0,373.200,1362.100,50,0
     .goto 1458/0,428.400,1417.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨多雷·格雷夫::11835|r 对话
     .accept 95216 >>接受任务 新的药剂
@@ -2388,13 +2386,13 @@ step << !Tauren !Hunter !Shaman/Skyborne
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_迈克尔·加勒特::4551|r 对话
     .fly Sepulcher >>飞往瑟伯切尔
     .target Michael Garrett::4551
-step
+step 
     .goto 1421/0,1579.600,461.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塔比莎·织心::250686|r 对话
     .accept 92401 >>接受任务 惊恐的求援
     .target Tabitha Heartweaver::250686
 step
-    .goto Silverpine Forest,42.98,73.22
+    .goto 1421/0,1644.84,-383.49--c:Silverpine Forest,42.98,73.22
     >>击杀 |cRXP_ENEMY_药剂师伯纳德|r。在拾取书架上的|cRXP_LOOT_书籍|r
     >>|cRXP_WARN_这个任务应该在小队中完成|r
     .complete 450,1 --Berard's Journal (1)
@@ -2436,7 +2434,7 @@ step
     .goto 1421/0,499.300,645.000,0
     .goto 1421/0,499.300,645.000,35,0
     .goto 1421/0,300.300,724.800,35,0
-    >>击杀|cRXP_ENEMY_潜伏者湖怪|r。拾取它们掉落的|T134186:0|t[|cRXP_LOOT_潜伏者湖苔|r]
+    >>击杀 |cRXP_ENEMY_???????????????|r。拾取 |T134186:0|t[|cRXP_LOOT_Lake Skulker Moss|r]
     .complete 451,1 --|6/6 Lake Skulker Moss
     .mob Lake Skulker
     .mob Elder Lake Skulker
@@ -2615,8 +2613,6 @@ step
     .target Ezekiel Graves::4585
 step
     .isQuestComplete 95216
-    .goto 1458/0,344.000,1423.800,15,0
-    .goto 1458/0,373.200,1362.100,15,0
     .goto 1458/0,428.400,1417.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨多雷·格雷夫::11835|r 对话
     .turnin 95216 >>交任务 新的药剂
@@ -2710,6 +2706,9 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莫宾·圣光之灾::266484|r 对话
     .turnin 92421 >>交任务 圣光的正义
     .target Morbin Lightbane::266484
+step
+    #optional
+    .destroy 268580 >>销毁任何剩余的 |T458717:0|t[|cRXP_LOOT_Intact Limbs|r]
 step << Rogue
     #completewith RuinsRogueTurnin
     #optional
@@ -2736,7 +2735,7 @@ step << Rogue
 RXPGuides.RegisterGuide([[
 #forever
 << Horde
-#name 18-21级 The Barrens
+#name 18-21级 贫瘠之地
 #version 11
 #group RestedXP 无限 地下城指南 (部落)
 #subgroup 地下城指南 1-22级
@@ -2764,7 +2763,7 @@ step << Orc/Troll
     .target 扎尔夫
     .isOnQuest 6386
 step << !Tauren !Hunter !Shaman/Skyborne
-    #completewith Ignition
+    #completewith NorthBarrensSkip
     >>击杀你看到的所有 |cRXP_ENEMY_迅猛龙|r，拾取它们掉落的 |cRXP_LOOT_头颅|r
     .complete 869,1 --Raptor Head (12)
     .mob 赤鳞鞭尾龙
@@ -2795,6 +2794,20 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .complete 881,1 --Echeyakee's Hide (1)
     .mob 埃其亚基
     .use 10327
+step
+    #loop
+    .goto 1413/1,-2783.900,568.700,0
+    .goto 1413/1,-2783.900,568.700,50,0
+    .goto 1413/1,-2859.800,565.900,50,0
+    .goto 1413/1,-3023.000,530.700,50,0
+    .goto 1413/1,-2897.500,642.200,50,0
+    >>击杀 |cRXP_ENEMY_草原徘徊者|r。拾取他们的 |cRXP_LOOT_爪子|r 和 |cRXP_LOOT_獠牙|r
+    .complete 821,1 --Savannah Lion Tusk (5)
+    .mob 草原徘徊者
+    .isQuestTurnedIn 819
+step << !Tauren !Hunter !Shaman/Skyborne
+    #optional
+    .maxlevel 18,NorthBarrensSkip
 step << !Tauren !Hunter !Shaman/Skyborne
 	#label Samophlange
     .goto 1413/1,-2686.95,825.40
@@ -2883,6 +2896,9 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .mob 风险投资公司苦工
     .mob 监工格里比
     .isOnQuest 863
+step
+    #optional
+    #label NorthBarrensSkip
 step << !Tauren !Hunter !Shaman/Skyborne
     #loop
     .goto 1413/1,-2879.48,781.48,0
@@ -2891,6 +2907,7 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .goto 1413/1,-2666.500,719.600,90,0
     .goto 1413/1,-2965.400,1009.100,90,0
     >>击杀 |cRXP_ENEMY_迅猛龙|r，拾取它们掉落的 |cRXP_LOOT_头颅|r
+    >>|cRXP_WARN_如果你还没有做得差不多就跳过这一步|r
     .complete 869,1 --Raptor Head (12)
     .mob 赤鳞鞭尾龙
     .mob 赤鳞尖啸龙
@@ -2913,6 +2930,14 @@ step
     .turnin 869 >>交任务  追踪窃贼
     .accept 3281 >>接受任务 被偷走的银币
     .target 加兹罗格
+    .isQuestComplete 869
+step
+    #optional
+    .goto 1413/1,-2639.32,-436.00
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_加兹罗格|r 对话
+    .accept 3281 >>接受任务 被偷走的银币
+    .target 加兹罗格
+    .isQuestTurnedIn 869
 step
     .goto 1413/1,-2670.74,-482.61
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瑟格拉|r 对话
@@ -2949,11 +2974,19 @@ step << Rogue
     .collect 7970,1,888,1 --E.C.A.C. (1)
     .collect 5060,1,888,1 --Thieves' Tools (1)
 step
+    .goto 1413/1,-3759.06,-902.18
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斯布特瓦夫|r 对话
     .turnin 902 >>交任务  什么什么平衡器
     .turnin 863 >> 交任务 梅贝尔的隐形水
     .target 斯布特瓦夫
+    .isQuestComplete 902
+    .isQuestComplete 863
+step
+    #optional
     .goto 1413/1,-3759.06,-902.18
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斯布特瓦夫|r 对话
+    .turnin 863 >> 交任务 梅贝尔的隐形水
+    .target 斯布特瓦夫
     .isQuestComplete 863
 step
     #optional
@@ -2961,6 +2994,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斯布特瓦夫|r 对话
     .turnin 902 >>交任务  什么什么平衡器
     .target 斯布特瓦夫
+    .isQuestComplete 902
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3796.55,-985.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_迪兹维格|r 对话
@@ -3025,6 +3059,7 @@ step
     .goto 1413/1,-3258.47,-2027.09
     >>拾取地上的|cRXP_PICK_[DEPRECATED] 被偷走的银币|r
     .complete 3281,1 --Stolen Silver (1)
+    .isOnQuest 3281
 step
     #optional
     #completewith TestSeeds
@@ -3193,7 +3228,6 @@ step
     .target 药剂师赫布瑞姆
     .isQuestComplete 848
 step
-    #label Xroadsturnins2
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_曼科里克|r, |cRXP_FRIENDLY_图加|r, |cRXP_FRIENDLY_瑟格拉|r 和 |cRXP_FRIENDLY_加兹罗格|r 对话
     .turnin 4921 >>交任务在战斗中失踪
     .accept 95774 >>接受任务 她的名字叫奥格拉
@@ -3210,6 +3244,23 @@ step
     .turnin 3281 >>交任务  被偷走的银币
     .target 加兹罗格
     .goto 1413/1,-2639.32,-436.00
+    .isQuestComplete 3281
+step
+    #optional
+    #label Xroadsturnins2
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_曼科里克|r、|cRXP_FRIENDLY_Tonga|r 和 |cRXP_FRIENDLY_Sergra|r 对话
+    .turnin 4921 >>交任务在战斗中失踪
+    .accept 95774 >>接受任务 Her 名称 Is Olgra
+    .target 曼科里克
+    .goto 1413/1,-2641.35,-521.12
+    .turnin 877 >>交任务  死水绿洲
+    .accept 880 >>接受任务 变异的生物
+    .target 图加·符文图腾
+    .goto 1413/1,-2672.76,-544.77
+    .turnin 905 >>交任务  在迅猛龙的巢穴里
+    .accept 3261 >>接受任务 [DEPRECATED in 4.x] 乔恩·星眼
+    .target 瑟格拉·黑棘
+    .goto 1413/1,-2670.74,-482.61
 step
     #optional
     #completewith Hezrul
@@ -3256,7 +3307,7 @@ step
     .subzoneskip 378
     .target 迪弗拉克
     .cooldown item,6948,<0
-step
+step << skip
     .goto 1413/1,-1995.86,-2375.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_比鲁拉|r 对话
 	.vendor >>|cRXP_BUY_出售你的垃圾物品，如有需要补充食物和水|r << !Rogue !Warrior
@@ -4293,7 +4344,7 @@ step
     .goto 1456/1,-272.93,-1069.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳拉|r 对话
     .turnin 1490 >> 交任务  纳拉·蛮鬃
-    .accept 914 >> 接受任务 尖牙德鲁伊
+    .accept 914 >> 接受任务尖牙德鲁伊
     .target 纳拉·蛮鬃
 step
     #label NaraWild
@@ -4549,7 +4600,7 @@ RXPGuides.RegisterGuide([[
 step
     #sticky
     #completewith EnterWC
-    .goto 1414/1,-2216.5,-742.43,30 >>现在你应该开始寻找哀嚎洞穴的小队
+    .subzone 718 >>现在你应该开始寻找哀嚎洞穴的小队
 step << Warlock
     #completewith EnterWC
     .zone The Barrens >>返回贫瘠之地
@@ -4615,7 +4666,7 @@ step
     .accept 1486 >> 接受任务 变异皮革
     .target 纳尔帕克
     .goto 1414/1,-2036.18,-796.40
-    .accept 1487 >> 接受任务清除变异者
+    .accept 1487 >> 接受任务 清除变异者
     .target 厄布鲁
     .goto 1414/1,-2039.86,-801.31
 step
@@ -4877,8 +4928,8 @@ step
     .goto 1413/1,-3692.48,-929.200
     .isOnQuest 1221
 step
-    .goto The Barrens,62.639,37.421,-1
-    .goto The Barrens,62.680,37.395,-1
+    .goto 1413/1,-3724.50,-915.76,-1--c:The Barrens,62.639,37.421
+    .goto 1413/1,-3728.66,-914.00,-1--c:The Barrens,62.680,37.395
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_法兹拉克|r或者|cRXP_FRIENDLY_兹科尔|r对话
     .bankdeposit 6684,5897,5880 >> 将以下物品存入你的银行：
     >>|T135474:0|t[地鼠指挥棒]
@@ -5061,13 +5112,13 @@ step
     .goto 1413/1,-2259.32,-602.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_菲拉|r 对话
     .turnin 6981 >> 交任务 发光的碎片
-    .accept 3369 >> 接受任务在噩梦中
+    .accept 3369 >> 接受任务 在噩梦中
     .target 菲拉·古风
     .isOnQuest 6981
 step
     .goto 1413/1,-2259.32,-602.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_菲拉|r 对话
-    .accept 3369 >> 接受任务在噩梦中
+    .accept 3369 >> 接受任务 在噩梦中
     .target 菲拉·古风
     .isQuestTurnedIn 6981
 step
@@ -5231,7 +5282,7 @@ step << Warlock
 step << Warlock
     .goto 1454/1,-4357.36,1850.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_甘鲁尔|r 对话
-    .turnin 1513 >>交任务誓缚
+    .turnin 1513 >>交任务 誓缚
     .target 甘鲁尔·血眼
 step << Warlock
     .goto 1454/1,-4362.55,1834.70
@@ -5404,7 +5455,7 @@ step << skip --Rogue/Druid
 step << Rogue/Druid
     #softcore
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step << Rogue/Druid
     #softcore
     .goto 1413/1,-2595.75,-437.35

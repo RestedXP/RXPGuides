@@ -1091,7 +1091,7 @@ step
     .goto Ironforge,55.49,47.74,10 >>前去找 |cRXP_FRIENDLY_格莱斯|r
 step
     .goto Ironforge,55.50,47.74
-    >>与|cRXP_FRIENDLY_格莱斯|r 对话
+    >>与 |cRXP_FRIENDLY_格莱斯|r 对话
     .fp Ironforge >> 获取铁炉堡的飞行路径
     .target 格莱斯·瑟登
 step
@@ -1472,7 +1472,7 @@ step
     .goto 1426,27.562,74.331,60,0
     .goto 1426,27.793,73.123,60,0
     .goto 1426,28.557,72.487,60,0
-    >>击杀|cRXP_ENEMY_瘦骨嶙峋的幼狼|r，从它们身上拾取|cRXP_LOOT_硬狼肉|r
+    >>击杀 |cRXP_ENEMY_蓬毛幼狼|r。拾取 |cRXP_LOOT_硬狼肉|r
     .complete 179,1 --Collect Tough Wolf Meat (x8)
     .mob 蓬毛幼狼
 step
@@ -1705,7 +1705,7 @@ step
     .isOnQuest 218
 step
     .goto Dun Morogh,30.48,80.16
-    >>|cRXP_WARN_击杀你面前的|cRXP_ENEMY_小霜鬃巨魔|r|r
+    >>|cRXP_WARN_击杀你面前的|cRXP_ENEMY_霜鬃巨魔幼崽|r|r
     >>击杀 |cRXP_ENEMY_冷酷的格瑞克尼尔|r，拾取他的 |cRXP_LOOT_格瑞林·白须的日记|r
     >>|cRXP_WARN_注意他施放|r |T135849:0|t|T135849:0|t[冰霜震击] |cRXP_WARN_（徘徊 瞬发：造成10点冰霜伤害，并使移动速度降低50%，持续8秒）|r
     .complete 218,1 --Collect Grelin Whitebeard's Journal (x1)
@@ -3648,7 +3648,7 @@ step
     .goto Wetlands,7.89,56.22
     >>隔墙与 |cRXP_FRIENDLY_德温|r 对话
     >>|cRXP_WARN_如果船只刚刚抵达，跳过此步骤|r
-    .vendor 1453 >> |cRXP_BUY_从他那里购买|r |T134831:0|t[治疗药水] |cRXP_BUY_(如果有)|r
+    .vendor 1453 >> |cRXP_BUY_购买|r |T134831:0|t[治疗药水] |cRXP_BUY_从他那里(如果有)|r
     .target 德温·晨光
     .money <0.03
 step
@@ -7013,7 +7013,7 @@ step
 step
     #completewith Teldrassil
     #requires BoatT
-    .cast 818 >> 对船只（如果船只还没出现，则对码头）施放 |T135805:0|t|T135805:0|t[基础营火]
+    .cast 818 >> 在船上施放|T135805:0|t[基础营火]（如果船还没出现，就在码头上施放）
     >>|cRXP_WARN_该操作有 5 秒施法时间|r
     .skill cooking,50,1
 step

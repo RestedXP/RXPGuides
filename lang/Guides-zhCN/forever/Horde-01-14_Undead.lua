@@ -137,7 +137,7 @@ step << Warlock
     .mob 断骨骷髅
 step << Warlock
     #completewith next
-    +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r。拾取它们的掉落物，直到你获得价值 25 铜币的可出售物品(包括你的护甲)|r
+    +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r，拾取它们的掉落物，直到你获得价值 25 铜币的可出售物品(包括你的护甲)|r
     .mob 无脑的僵尸
     .mob Wretched Zombie
     .money >0.0025
@@ -540,7 +540,7 @@ step
 step
     #softcore
     #completewith Scavenging
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step << Warlock
     #softcore
@@ -623,7 +623,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
     .target 灵魂医者
 step
     .goto 1420/0,1624.84,1876.96
@@ -815,7 +815,7 @@ step
     --too many .mobs, will cause clutter
 step << Rogue
     .goto 1420/0,270.12,2253.23
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_温特斯夫人|r |cRXP_BUY_对话并|r|cRXP_BUY_从她那里购买一把|r |T135421:0|t[增重飞斧]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_温特斯夫人|r |cRXP_BUY_对话，并|r|cRXP_BUY_从她那里购买一把|r |T135421:0|t[增重飞斧]
     .collect 3131,200,786,1 --Weighted Throwing Axe (200)
     .target 温特斯夫人
     .itemStat 18,QUALITY,<7
@@ -959,7 +959,7 @@ step << Warrior
 step << Rogue
     .goto 1420/0,243.01,2271.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t在二楼与 |cRXP_FRIENDLY_玛瑞恩|r 对话
-    .train 1757 >> 背刺 |T136189:0|t[影袭]
+    .train 1757 >> 学习 |T136189:0|t[邪恶攻击]
     .target 马里恩·考尔
     .money <0.01
 step << Warlock
@@ -1049,17 +1049,17 @@ step
 step
     #label Gordo2
     #loop
-    .goto 1420/0,496.96,2256.54,40,0
-    .goto 1420/0,571.07,2251.42,40,0
-    .goto 1420/0,660.09,2196.29,40,0
-    .goto 1420/0,740.97,2112.24,40,0
-    .goto 1420/0,824.57,2092.36,40,0
-    .goto 1420/0,945.22,2127.00,40,0
-    .goto 1420/0,1063.61,2201.710,40,0
-    .goto 1420/0,1133.65,2177.31,40,0
-    .goto 1420/0,1191.04,2198.10,40,0
-    .goto 1420/0,1191.04,2198.10,0
     .goto 1420/0,496.96,2256.54,0
+    .goto 1420/0,1191.04,2198.10,0
+    .goto 1420/0,1191.04,2198.10,40,0
+    .goto 1420/0,1133.65,2177.31,40,0
+    .goto 1420/0,1063.61,2201.710,40,0
+    .goto 1420/0,945.22,2127.00,40,0
+    .goto 1420/0,824.57,2092.36,40,0
+    .goto 1420/0,740.97,2112.24,40,0
+    .goto 1420/0,660.09,2196.29,40,0
+    .goto 1420/0,571.07,2251.42,40,0
+    .goto 1420/0,496.96,2256.54,40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_葛尔多|r 对话
     >>|cRXP_WARN_他是一个在通往布瑞尔的道路上巡逻的憎恶|r
     >>|cRXP_WARN_选择“我需要一份给执行官塞加德的报告”|r
@@ -1155,7 +1155,8 @@ step
     #completewith BrillTurnin1
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #hardcore
@@ -1209,6 +1210,7 @@ step
     .xp <7,1
 step << Mage
     #label MetaBook
+    .goto 1420/0,349.900,2262.000
     >>在书架上拾取 |cRXP_PICK_书籍|r
     .collect 208185,1 --The Apothecary's Metaphysical Primer (x1
 step
@@ -1640,7 +1642,8 @@ step
     #completewith Brill3
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #completewith Brill3
@@ -1650,7 +1653,7 @@ step
 step << skip
     #softcore
     #completewith Brill3
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     .goto 1420/0,244.36,2262.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_库勒曼|r 对话
@@ -1940,13 +1943,7 @@ step
 step
     #softcore
     #completewith FoodandWater2
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
-    .xp <10,1
-step
-    #softcore
-    #completewith FoodandWater2
-    .subzone 159 >> 返回布瑞尔
-    .xp >10,1
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     .goto 1420/0,403.42,2287.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Dillinger|r
@@ -2126,7 +2123,7 @@ step << Warlock
     >>拾取地上的 |cRXP_PICK_派瑞恩的箱子|r 中的 |T133733:0|t[埃加林的魔典]
     .complete 1473,1 --Egalin's Grimoire (1)
 step << !Priest
-    #completewith UCHome
+    #completewith LogoutSkip1
     .goto 1458/0,714.8,1604.24,35,0
     .goto 1458/0,652.73,1623.44,35,0
     .goto 1458/0,634.02,1669.66,35,0
@@ -2180,7 +2177,7 @@ step << Warlock
 step << Warlock
     .goto 1458/0,57.34,1711.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯伦丁|r 对话
-    .turnin 1471 >>交任务誓缚
+    .turnin 1471 >>交任务 誓缚
     .target 凯伦丁·哈加尔
 step << Warrior
     #ssf
@@ -2372,19 +2369,12 @@ step
     .goto 1420/0,-130.500,1907.800
     >>击杀 |cRXP_ENEMY_黑暗执行者|r 和 |cRXP_ENEMY_黑暗新教徒|r。拾取它们的 |cRXP_LOOT_死灵水晶碎片|r
     >>|cRXP_LOOT_死灵水晶碎片|r |cRXP_WARN_也可以从地上拾取|r
-    >>|cRXP_WARN_小心！这些小怪伤害很高。|cRXP_ENEMY_黑暗执行者|r 还拥有即时施放的 50-70 伤害能力|r
+    >>|cRXP_WARN_小心！这些小怪伤害很高。|cRXP_ENEMY_Dark Enforcers|r 也有一个即时施放35-40伤害的能力|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain
     .mob +Dark Neophyte
     .complete 96898,1 --|12/12 Necrotic Crystal Fragment
-step
-    .goto 1420/0,54.500,1996.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈德里克·哈尔森|r 对话
-    .turnin 96897 >>交任务 诅咒神教
-    .turnin 96898 >>交任务 战争的残迹
-    .accept 96899 >>接受任务 班达里安堡
-    .target Hadric Harlson
 step
     #label ArriveBalnir
     .goto 1420/0,-423.96,1976.68
@@ -2427,6 +2417,22 @@ step
     .goto 1420/0,-354.800,2049.000
     >>在地上拾取 |cRXP_PICK_墓穴杂草|r
     .complete 99142,1 --|5/5 Tomb Weed
+step
+    .goto 1420/0,73.800,2022.300
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亡灵卫兵林奈::1495|r对话
+    >>|cRXP_WARN_这是地下城任务的前置条件|r
+    .turnin 356 >>交任务 巡查后方
+    .target Deathguard Linnea::1495
+    .accept 99156 >>接受任务 巡查后方
+    .dungeon ROL
+step
+    .goto 1420/0,54.500,1996.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈德里克·哈尔森|r 对话
+    .turnin 96897 >>交任务 诅咒神教
+    .turnin 96898 >>交任务 战争的残迹
+    .accept 96899 >>接受任务 班达里安堡
+    .target Hadric Harlson
+    .dungeon ROL
 step << Paladin
     #completewith ViciousVenom
     >>|cRXP_WARN_保留10块|r |T132889:0|t[亚麻布] |cRXP_WARN_以备后续任务使用。切记一定不要卖掉|r
@@ -2481,6 +2487,20 @@ step
     .complete 371,1 --Captain Vachon (1)
     .mob Captain Vachon
 step
+    #optional
+    #completewith next
+    >>杀死 |cRXP_ENEMY_邪恶的夜行蜘蛛|r。拾取它们的 |cRXP_LOOT_毒液|r
+    .complete 369,1 --Vicious Night Web Spider Venom (4)
+    .mob Vicious Night Web Spider
+    .dungeon ROL
+step
+    .goto 1420/0,-765.200,2518.700
+    >>击杀|cRXP_ENEMY_撕裂者|r |cRXP_WARN_（13级精英）|r。拾取|T134339:0|t[|cRXP_LOOT_撕裂者的心脏|r]
+    >>|cRXP_WARN_这是地下城任务的前置条件|r
+    .complete 99156,1 --|1/1 Riptear's Heart
+    .mob Riptear
+    .dungeon ROL
+step
     #label ViciousVenom
     #requires Friars2
     #loop
@@ -2500,6 +2520,27 @@ step
     >>杀死 |cRXP_ENEMY_邪恶的夜行蜘蛛|r。拾取它们的 |cRXP_LOOT_毒液|r
     .complete 369,1 --Vicious Night Web Spider Venom (4)
     .mob Vicious Night Web Spider
+step
+    .goto 1420/0,54.500,1996.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Hadric Harlson|r 对话
+    .turnin 96897 >>交任务 The Cult of the Damned
+    .turnin 96898 >>交任务 Remnants of War
+    .accept 96899 >>接受任务 Bandarion Keep
+    .target Hadric Harlson
+    .dungeon !ROL
+step
+    .goto 1420/0,73.800,2022.300
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亡灵卫兵林奈::1495|r对话
+    .turnin 356 >>交任务 巡查后方
+    .target Deathguard Linnea::1495
+    .dungeon !ROL
+step
+    .goto 1420/0,74.200,2022.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亡灵卫兵林奈::1495|r对话
+    >>|cRXP_WARN_这是地下城任务的前置条件|r
+    .turnin 99156 >>交任务 巡查后方
+    .target Deathguard Linnea::1495
+    .dungeon ROL
 step << skip
     .goto 1420/0,-38.06,2569.54
     >>拾取|cRXP_PICK_冈瑟尔的书籍|r，获得|cRXP_LOOT_巫妖的法术书|r，该物品位于澈水湖的岛上
@@ -2715,14 +2756,12 @@ step
     .goto 1420/0,2449.500,1857.600,10 >>进入影谷墓穴
     .isOnQuest 99152,95314,99153
 step
-    #requires ShadowValeCrypt
     #completewith GlowingFragment
     >>击杀 |cRXP_ENEMY_影谷潜伏者|r 和 |cRXP_ENEMY_影谷秘法师|r。拾取他们的|cRXP_LOOT_散发微光的骸骨|r
     .complete 99152,1 --|6/6 Faintly Glowing Bone
     .mob Shadowvale Lurcher
     .mob Shadowvale Mystic
 step
-    #requires ShadowValeCrypt
     #completewith GlowingBones
     >>拾取地上的|cRXP_PICK_木材堆|r << Paladin
     >>拾取地上和墙上的 |cRXP_PICK_低语饮剂瓶|r
@@ -2736,13 +2775,11 @@ step
     .accept 95328 >>接受任务 低语恐魔残渣
     .mob Whispering Horror
 step
-    #requires ShadowValeCrypt
     #label GlowingFragment
     .goto 1420/0,2592.400,1748.400
     >>拾取地上的 |cRXP_PICK_闪光的水晶碎片|r
     .complete 99153,1 --|1/1 Glowing Crystal Fragment
 step
-    #requires ShadowValeCrypt
     #label GlowingBones
     .goto 1420/0,2556.100,1868.800
     >>击杀 |cRXP_ENEMY_影谷潜伏者|r 和 |cRXP_ENEMY_影谷秘法师|r。拾取他们的|cRXP_LOOT_散发微光的骸骨|r
@@ -2750,7 +2787,6 @@ step
     .mob Shadowvale Lurcher
     .mob Shadowvale Mystic
 step
-    #requires ShadowValeCrypt
     .goto 1420/0,2647.800,1815.500
     >>拾取地上的|cRXP_PICK_木材堆|r << Paladin
     >>拾取地上和墙上的 |cRXP_PICK_低语饮剂瓶|r
@@ -2759,7 +2795,7 @@ step
 step << skip
     #softcore
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     .goto 1420/0,2037.100,2416.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_破坏者希尔达|r 对话
@@ -2783,13 +2819,14 @@ step << Paladin
     .accept 94427 >>接受任务 神性一课
     .target Danitha Morr
 step << !Paladin
-    #completewith BrillTurnin2
+    #completewith BandarionKeepSkip
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
+    .subzoneskip 2119
     .subzoneskip 159
-    .bindlocation 1497,1
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step << !Paladin
-    #completewith BrillTurnin2
+    #completewith BandarionKeepSkip
     .subzone 159 >> 返回布瑞尔
     .subzoneskip 159
     .cooldown item,6948,<0
@@ -2872,34 +2909,6 @@ step << Rogue
     .complete 1886,1 --Astor's Letter of Introduction (1)
     .unitscan Astor Hadren
     .isOnQuest 1886
-step << !Paladin
-    #label BrillTurnin2
-    .goto 1420/0,74.00,2022.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_林奈|r 对话
-    .turnin 356 >>交任务 巡查后方
-    .target Deathguard Linnea
-step << !Paladin
-    .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亡灵卫兵林奈::1495|r对话
-    >>|cRXP_WARN_这是"愤怒的拉斯玛尔"的前置任务|r
-    .turnin 356 >>交任务 巡查后方
-    .target Deathguard Linnea::1495
-    .accept 99156 >>接受任务 巡查后方
-    .dungeon ROL
-step << !Paladin
-    .goto 1420/0,-765.200,2518.700
-    >>击杀|cRXP_ENEMY_撕裂者|r |cRXP_WARN_（13级精英）|r。拾取|T134339:0|t[|cRXP_LOOT_撕裂者的心脏|r]
-    >>|cRXP_WARN_这是"愤怒的拉斯玛尔"的前置任务|r
-    .complete 99156,1 --|1/1 Riptear's Heart
-    .mob Riptear
-    .dungeon ROL
-step << !Paladin
-    .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亡灵卫兵林奈::1495|r对话
-    >>|cRXP_WARN_这是"愤怒的拉斯玛尔"的前置任务|r
-    .turnin 99156 >>交任务 巡查后方
-    .target Deathguard Linnea::1495
-    .dungeon ROL
 step << !Paladin
     #label EnterUC2
     #completewith Glix
@@ -3174,37 +3183,10 @@ step << Paladin
     --Paladin Ressurrect chain route
 
 step << Paladin
-    #completewith
+    #completewith PalaBrill
     .goto 1420/0,235.32,1883.89
     .zone Tirisfal Glades >> 离开幽暗城
     .zoneskip Tirisfal Glades
-step << Paladin
-    .goto 1420/0,74.00,2022.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_林奈|r 对话
-    .turnin 356 >>交任务 巡查后方
-    .target Deathguard Linnea
-step << Paladin
-    .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亡灵卫兵林奈::1495|r对话
-    >>|cRXP_WARN_这是"愤怒的拉斯玛尔"的前置任务|r
-    .turnin 356 >>交任务 巡查后方
-    .target Deathguard Linnea::1495
-    .accept 99156 >>接受任务 巡查后方
-    .dungeon ROL
-step << Paladin
-    .goto 1420/0,-765.200,2518.700
-    >>击杀|cRXP_ENEMY_撕裂者|r |cRXP_WARN_（13级精英）|r。拾取|T134339:0|t[|cRXP_LOOT_撕裂者的心脏|r]
-    >>|cRXP_WARN_这是"愤怒的拉斯玛尔"的前置任务|r
-    .complete 99156,1 --|1/1 Riptear's Heart
-    .mob Riptear
-    .dungeon ROL
-step << Paladin
-    .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亡灵卫兵林奈::1495|r对话
-    >>|cRXP_WARN_这是"愤怒的拉斯玛尔"的前置任务|r
-    .turnin 99156 >>交任务 巡查后方
-    .target Deathguard Linnea::1495
-    .dungeon ROL
 step << Paladin
     .goto 1420/0,311.600,2251.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莎莉·斯迪威尔|r 对话
@@ -3212,6 +3194,7 @@ step << Paladin
     .target Shari Stilwell
     .xp <12,1
 step << Paladin
+    #label PalaBrill
     .goto 1420/0,347.600,2265.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_卡罗莱·安尼斯|r 对话
     .turnin 95314 >>交任务 影谷的绿色饮剂
@@ -3428,7 +3411,7 @@ step
 step
     #softcore
     #completewith ProveyourWorth
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     #hardcore
     #completewith next
@@ -3660,7 +3643,7 @@ step
 step
     #softcore
     #completewith ArugalTurnin
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     --#hardcore
     #completewith next
@@ -3683,7 +3666,7 @@ step
     .goto 1421/0,1625.94,522.31,2 >> 进入地穴
 step
     .goto 1421/0,1625.94,522.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r交谈
     .turnin 437 >> 交任务 亡者农场
     .accept 438 >> 接受任务 破旧渡口
     .target 高级执行官哈德瑞克
@@ -3747,24 +3730,6 @@ step
 step
     #label Shackles
     #completewith Yorick3
-    .goto 1421/0,1609.1399,798.6667,50,0,0
-    .goto 1421/0,1609.1399,798.6667,50,0
-    .goto 1421/0,1592.7599,783.2667,50,0
-    .goto 1421/0,1622.5799,760.0267,50,0
-    .goto 1421/0,1660.3799,795.3067,50,0
-    .goto 1421/0,1716.2399,819.6667,50,0
-    .goto 1421/0,1782.5999,819.9467,50,0
-    .goto 1421/0,1813.6799,850.4667,50,0
-    .goto 1421/0,1842.2399,907.8667,50,0
-    .goto 1421/0,1870.7999,990.1867,50,0
-    .goto 1421/0,1851.0599,1019.0267,50,0
-    .goto 1421/0,1830.4799,1052.6267,50,0
-    .goto 1421/0,1781.3399,1015.3867,50,0
-    .goto 1421/0,1707.4199,1008.3867,50,0
-    .goto 1421/0,1722.1199,952.6667,50,0
-    .goto 1421/0,1720.8599,875.3867,50,0
-    .goto 1421/0,1685.5799,847.1067,50,0
-    .goto 1421/0,1609.1399,798.6667,50,0
     >>击杀|cRXP_ENEMY_月怒暴食者|r和|cRXP_ENEMY_月怒暗魂|r，从它们身上拾取|cRXP_LOOT_镣铐|r
     >>|cRXP_WARN_小心！|r |cRXP_ENEMY_月怒暗魂|r |cRXP_WARN_在生命值低于25%时会狂暴。当它们血量较低时，请迅速击杀|r
     .complete 423,1 --Glutton Shackle (6)
@@ -3838,7 +3803,7 @@ step
     .goto 1421/0,1625.94,522.31,2 >> 进入地穴
 step
     .goto 1421/0,1625.94,522.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r交谈
     .turnin 439 >>交任务 烂皮线索
     .accept 440 >>接受任务 黛丽娅的戒指
     .target 高级执行官哈德瑞克
@@ -3876,7 +3841,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> 死亡并在 |cRXP_FRIENDLY_灵魂医者|r 处重生
+    .deathskip >> 死掉并在|cRXP_FRIENDLY_灵魂医者|r 处复生
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_奥利斯特|r 和 |cRXP_FRIENDLY_达拉尔|r 对话
     .turnin 478 >>交任务 地图与符记
@@ -4067,7 +4032,16 @@ step
     .goto 1458/0,391.97,1442.87
     .dungeon ROL
 step
-    .goto 1458/0,334.02,1262.17--c:Undercity,56.2,96.2
+    #completewith next
+    .goto 1458/0,374.41,1464.82,10,0
+    .goto 1458/0,429.48,1409.26,10,0
+    .goto 1458/0,438.40,1376.62,10,0
+    .goto 1458/0,429.39,1340.83,10,0
+    .goto 1458/0,402.81,1315.17,10,0
+    .goto 1458/0,365.30,1304.410,10 >>进入皇室区
+    .dungeon RFC
+step
+    .goto 1458/0,333.200,1287.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瓦里玛萨斯|r 对话
     .accept 5725 >>接受任务《物归己用》 毁灭之力
     .target 瓦里玛萨斯

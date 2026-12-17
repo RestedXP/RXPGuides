@@ -8,7 +8,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 #name 1-6级 幽影谷
 #version 1
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #defaultfor NightElf
@@ -23,7 +23,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 #name 6-11级 泰达希尔
 #version 1
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #defaultfor NightElf

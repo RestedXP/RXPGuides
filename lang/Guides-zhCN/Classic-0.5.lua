@@ -29,7 +29,7 @@ step
     >>获得 |T132601:0|t[|cRXP_LOOT_元素腕轮|r]。这是一件在 |cFFfa9602斯坦索姆|r 掉落的装备后绑定（BOE）物品 << Shaman
     >>获得 |T132612:0|t[|cRXP_LOOT_鬼雾护腕|r]。这是一件在 |cFFfa9602黑石塔|r 掉落的装备后绑定（BOE）物品 << Warlock
     >>获得 |T132617:0|t[|cRXP_LOOT_勇气护腕|r]。这是一件在 |cFFfa9602黑石塔|r 掉落的装备后绑定（BOE）物品 << Warrior
-    >>|cRXP_WARN_或者从拍卖行购买它们 << !sod
+    >>|cRXP_WARN_或者从拍卖行购买它们|r << !sod
     >>|cRXP_WARN_且可从拍卖行购买，或在藏宝海湾从|cRXP_FRIENDLY_ 皮克希·希基克斯|r 处兑换|r |T133799:0|t[|cRXP_FRIENDLY_褪色的安德麦雷亚尔|r] << sod
     .collect 16714,1,8905,1 << Alliance Druid --Wildheart Bracers (x1)
     .collect 16681,1,8906,1 << Alliance Hunter --Beaststalker's Bindings (x1)
@@ -267,7 +267,7 @@ step
     >>获得 |T132505:0|t[|cRXP_LOOT_元素束腰|r]。这是一件在 |cFFfa9602黑石塔|r 掉落的装备后绑定（BOE）物品 << Shaman
     >>获得 |T132501:0|t[|cRXP_LOOT_鬼雾腰带|r]。这是一件在 |cFFfa9602斯坦索姆|r 掉落的装备后绑定（BOE）物品 << Warlock
     >>获得 |T132523:0|t[|cRXP_LOOT_勇气腰带|r]。这是一件在 |cFFfa9602黑石塔|r 和 |cFFfa9602斯坦索姆|r 掉落的装备后绑定（BOE）物品 << Warrior
-    >>|cRXP_WARN_或者从拍卖行购买它们 << !sod
+    >>|cRXP_WARN_或者从拍卖行购买它们|r << !sod
     >>|cRXP_WARN_且可从拍卖行购买，或在藏宝海湾从|cRXP_FRIENDLY_ 皮克希·希基克斯|r 处兑换|r |T133799:0|t[|cRXP_FRIENDLY_褪色的安德麦雷亚尔|r] << sod
     .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16680,1,8931,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -304,7 +304,7 @@ step
     >>获得 |T132945:0|t[|cRXP_LOOT_元素护手|r]。这是 |cFFfa9602黑石塔上层|r 掉落的装备后绑定（BOE）物品 << Shaman
     >>获得 |T132966:0|t[|cRXP_LOOT_鬼雾手套|r]。这是 |cFFfa9602通灵学院|r 掉落的装备后绑定（BOE）物品 << Warlock
     >>获得 |T132960:0|t[|cRXP_LOOT_勇气护手|r]。这是 |cFFfa9602斯坦索姆|r 掉落的装备后绑定（BOE）物品 << Warrior
-    >>|cRXP_WARN_或者从拍卖行购买它们 << !sod
+    >>|cRXP_WARN_或者从拍卖行购买它们|r << !sod
     >>|cRXP_WARN_且可从拍卖行购买，或在藏宝海湾从|cRXP_FRIENDLY_ 皮克希·希基克斯|r 处兑换|r |T133799:0|t[|cRXP_FRIENDLY_褪色的安德麦雷亚尔|r] << sod
     .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16676,1,8931,1 << Alliance Hunter --Beaststalker's Gloves (x1)
@@ -581,7 +581,7 @@ step << Alliance
     >>你需要 |T132499:0|t[|cRXP_LOOT_虔诚腰带|r] 和 |T132948:0|t[|cRXP_LOOT_虔诚护手|r] 来完成任务 << Priest
     >>你需要 |T132492:0|t[|cRXP_LOOT_迅影腰带|r] 和 |T132958:0|t[|cRXP_LOOT_迅影手套|r] 来完成任务 << Rogue
     >>你需要 |T132501:0|t[|cRXP_LOOT_鬼雾腰带|r] 和 |T132966:0|t[|cRXP_LOOT_鬼雾手套|r] 来完成任务 << Warlock
-    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r]r 来完成任务 << Warrior
+    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r] 才能交任务 << Warrior
     .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16680,1,8931,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -634,7 +634,7 @@ step << Horde
     >>你需要 |T132492:0|t[|cRXP_LOOT_迅影腰带|r] 和 |T132958:0|t[|cRXP_LOOT_迅影手套|r] 来完成任务 << Rogue
     >>你需要 |T132505:0|t[|cRXP_LOOT_元素束腰|r] 和 |T132945:0|t[|cRXP_LOOT_元素护手|r] 来完成任务 << Shaman
     >>你需要 |T132501:0|t[|cRXP_LOOT_鬼雾腰带|r] 和 |T132966:0|t[|cRXP_LOOT_鬼雾手套|r] 来完成任务 << Warlock
-    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r] 来完成任务 << Warrior
+    >>你需要 |T132523:0|t[|cRXP_LOOT_勇气腰带|r] 和 |T132960:0|t[|cRXP_LOOT_勇气护手|r] 才能交任务 << Warrior
     .collect 16716,1,8927,1 << Horde Druid --Wildheart Belt (x1)
     .collect 16717,1,8927,1 << Horde Druid --Wildheart Gloves (x1)
     .collect 16680,1,8938,1 << Horde Hunter --Beaststalker's Belt (x1)
@@ -709,7 +709,7 @@ step
     >>获得 |T132536:0|t[|cRXP_LOOT_博学者长靴|r]。由 |cRXP_ENEMY_弗雷斯特恩|r (稀有精英) 在 |cFFfa9602斯坦索姆|r 掉落 << Mage
     >>|cRXP_WARN_注释 在 AQ 补丁之前，这个物品应该由|r |cRXP_ENEMY_邮差马龙|r 掉落<<Mage
     >>获得 |T132584:0|t[|cRXP_LOOT_光铸战靴|r]。由 |cRXP_ENEMY_大十字军战士达索汉|r 和 |cRXP_ENEMY_巴纳扎尔|r 在 |cFFfa9602斯坦索姆|r 掉落 << Paladin
-    >>获得 |T132539:0|t[虔诚软鞋|cRXP_LOOT_]。由 |r苍白的玛勒基|cRXP_ENEMY_ 在 |r斯坦索姆|cFFfa9602 掉落 << Priest
+    >>获得 |T132539:0|t[|cRXP_LOOT_虔诚软鞋|r]。由 |cRXP_ENEMY_苍白的玛勒基|r 在 |cFFfa9602斯坦索姆|r 掉落 << Priest
     >>获得 |T132542:0|t[|cRXP_LOOT_迅影长靴|r]。由 |cRXP_ENEMY_血骨傀儡|r 在 |cFFfa9602通灵学院|r 掉落 << Rogue
     >>获得 |T132592:0|t[|cRXP_LOOT_元素长靴|r]。由 |cRXP_ENEMY_欧莫克大王|r 在 |cFFfa9602下层黑石塔|r 掉落 << Shaman
     >>获得 |T132539:0|t[|cRXP_LOOT_鬼雾便鞋|r]。由 |cRXP_ENEMY_安娜丝塔丽男爵夫人|r 在 |cFFfa9602斯坦索姆|r 掉落 << Warlock

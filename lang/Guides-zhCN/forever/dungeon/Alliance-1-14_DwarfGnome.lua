@@ -6,7 +6,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #version 1
 << Alliance
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 1-5级 寒脊山谷
@@ -21,7 +21,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #version 1
 << Alliance
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 5-11级 丹莫罗
@@ -35,7 +35,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance !Hunter
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 11-12级 艾尔文森林 (矮人/侏儒)
@@ -51,7 +51,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #version 1
 << Alliance !Hunter
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 12-14级 洛克莫丹 (矮人/侏儒)
@@ -66,7 +66,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #version 1
 << Alliance Hunter
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 11-13级 洛克莫丹 (猎人)

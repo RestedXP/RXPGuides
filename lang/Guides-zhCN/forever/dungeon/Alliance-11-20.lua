@@ -6,7 +6,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 << Alliance NightElf
 #name 11-16级 黑海岸/洛克莫丹
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #next 17-18级 领主大厅
@@ -103,8 +103,30 @@ step
     .turnin 96390 >> 交任务 防患于未然
     .target Earthseer Farsen
 step
+    .maxlevel 14,LochSkip --Skips questing in Loch if level 15 without skipping getting the flight path
+step
     #include RestedXP无限服指南（联盟）\14-16级 洛克莫丹@LochEnter-LochEnd
-step << NightElf Druid
+step
+    #label LochSkip
+step
+    #optional
+    .goto 1432/0,-2448.71,-5562.26,20,0--c:1432,16.494,58.424
+    .goto 1432/0,-2534.22,-5641.56,20,0--c:1432,19.594,62.735
+    .goto 1432/0,-2566.08,-5670.83,20,0--c:1432,20.749,64.326
+    .goto 1432/0,-2575.92,-5683.36,20,0--c:1432,21.106,65.007
+    .goto 1432/0,-2583.70,-5708.19,20,0--c:1432,21.388,66.357
+    .goto 1432/0,-2586.74,-5735.47--c:1432,21.498,67.840
+    .subzone 924 >> 穿过南门小径，进入洛克莫丹
+    .zoneskip Loch Modan
+    .zoneeskip Ironforge
+step
+    #optional
+    .goto 1432/0,-2929.87,-5424.84
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
+    .fp Thelsamar >> 获得塞尔萨玛飞行路径（如果还没有）
+    .target 索格拉姆·伯雷森
+    .zoneskip Loch Modan,1
+step << Druid
     #completewith next
 	.cast 18960 >> 施放传送：月光林地
 	.zoneskip Moonglade
@@ -157,10 +179,13 @@ step << Druid
     .turnin 29 >> 交任务湖中试炼
     .accept 272 >> 接受任务 海狮试炼
     .target 塔加里
-step << NightElf
+step
     .hs >>炉石回铁炉堡
     .zoneskip Ironforge
-step << NightElf Priest/NightElf Druid
+step
+    #optional
+    .abandon 2039 >>放弃任务"寻找宾格斯"
+step << Priest/Druid
     #ah
     #label OilWandFood
     #completewith AHCheck
@@ -176,31 +201,32 @@ step << NightElf Priest/NightElf Druid
     .target 拍卖师林姆克
     .target 拍卖师雷姆斯
     .target 拍卖师巴克尔
-step << NightElf Hunter
+step << Hunter
     .goto 1455/0,-1266.100,-5006.700
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_贝莉亚·雷岩|r 对话
     .trainer >> 训练你的职业技能
     .target 雷格努斯·雷石
-step << NightElf Priest
+step << Priest
     .goto 1455/0,-897.200,-4607.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_高阶牧师洛汉|r 对话
     .trainer >> 训练你的职业技能
     .target High Priest Rohan
-step << NightElf Rogue
+step << Rogue
     .goto 1455/0,-1120.72,-4650.120
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_芬斯维克|r 对话
     .trainer >> 训练你的职业技能
     .target 芬斯维克
-step << NightElf Warrior
+step << Warrior
     .goto 1455/0,-1234.65,-5035.67
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_比尔班·飞钳|r 对话
     .trainer >> 训练你的职业技能
     .target 比尔班·飞钳
-step << NightElf
+step
     .goto 1455/0,-1303.75,-4631.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_勘察员塔伯斯·雷矛|r 对话
     .turnin 301 >> 交任务 向铁炉堡报告
     .target 勘察员塔伯斯·雷矛
+    .isOnQuest 301
 
 
 
@@ -663,7 +689,7 @@ RXPGuides.RegisterGuide([[
 << Alliance !NightElf
 #name 13-15级 西部荒野
 #displayname 14-15级 西部荒野 << Gnome/Dwarf !Hunter
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #next 15-17级 黑海岸
@@ -1211,7 +1237,7 @@ step
 step << Human Rogue
     #ah
     .goto 1453/0,609.63,-8787.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛尔达·维勒|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛尔达·维勒|r对话
     .vendor 1287 >>|cRXP_BUY_从她那里购买一把|r |T135343:0|t[战士阔剑] |cRXP_BUY_或者从拍卖行购买更好的装备，然后装备到你的副手|r
     .money <0.3815
     .itemStat 17,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.7
@@ -1219,7 +1245,7 @@ step << Human Rogue
 step << Human Rogue
     #ssf
     .goto 1453/0,609.63,-8787.71
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛尔达·维勒|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛尔达·维勒|r对话
     .vendor 1287 >>|cRXP_BUY_从她那里购买一把|r |T135343:0|t[战士阔剑] |cRXP_BUY_|r
     .money <0.3815
     .itemStat 17,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.7
@@ -1362,7 +1388,7 @@ step
     .target Gilbert Gray::267118
     .accept 95065 >>接受任务 钓鱼时间
     .turnin 95065 >>交任务 钓鱼时间
-step
+step << skip
     #optional
     #requires DockTravel
     #label DarkshoreCook1
@@ -1376,7 +1402,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook1
     #label DarkshoreCook2
@@ -1390,7 +1416,7 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook2
     #label DarkshoreCook3
@@ -1404,12 +1430,12 @@ step
     .itemcount 4470,1 --Simple Wood (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1 --XX Shows if cooking skill is <50
-step
+step << skip
     #optional
     #requires DarkshoreCook3
     #label DarkshoreCook4
     #completewith DarkshoreBoat
-    >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
+    >>|cRXP_WARN_你需要50点|r |T133971:0|t[烹饪] |cRXP_WARN_来完成后续暮色森林的一个任务|r
     >>|T133971:0|t[烹饪] 以下物品：
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[大块野猪肉]|r|cRXP_WARN_制作为|r |T133974:0|t[烤野猪肉]
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
@@ -1419,12 +1445,12 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1+)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook4
     #label DarkshoreCook5
     #completewith DarkshoreBoat
-    >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
+    >>|cRXP_WARN_你需要50点|r |T133971:0|t[烹饪] |cRXP_WARN_来完成后续暮色森林的一个任务|r
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
     .usespell 2550
     .zoneskip Darkshore
@@ -1432,12 +1458,12 @@ step
     .itemcount 2672,1 --Stringy Wolf Meat (1)
     .itemcount 4471,1 --Flint and Tinder (1)
     .skill cooking,50,1
-step
+step << skip
     #optional
     #requires DarkshoreCook5
     #label DarkshoreCook6
     #completewith DarkshoreBoat
-    >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
+    >>|cRXP_WARN_你需要50点|r |T133971:0|t[烹饪] |cRXP_WARN_来完成后续暮色森林的一个任务|r
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[大块野猪肉]|r|cRXP_WARN_制作为|r |T133974:0|t[烤野猪肉]
     .usespell 2550
     .zoneskip Darkshore
@@ -1462,7 +1488,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 << Alliance !NightElf
 #name 15-17级 黑海岸
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #next 17-18级 领主大厅
@@ -2507,7 +2533,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #version 1
 << Alliance
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 17-18级 领主大厅
@@ -2516,7 +2542,7 @@ RXPGuides.RegisterGuide([[
 
 step << Skyborne
     .goto 1455/0,-1152.40,-4821.13
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .fp Ironforge >> 获取铁炉堡的飞行路径
     .target 格莱斯·瑟登
 step << !NightElf
@@ -2756,7 +2782,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #version 1
 << Alliance
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 18-19级 洛丹伦废墟
@@ -2769,7 +2795,7 @@ step
     >>|cRXP_WARN_所有任务都在地下城内接取|r
 step
     .goto 1455/0,-1152.400,-4821.100
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     >>|cRXP_WARN_如果你还没有开启湿地的飞行点，跳过此步骤|r
     .fly Wetlands >> 飞往湿地
     .target 格莱斯·瑟登
@@ -3135,7 +3161,7 @@ RXPGuides.RegisterGuide([[
 #forever
 #version 1
 << Alliance
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 19-20级 死亡矿井
@@ -3239,7 +3265,7 @@ step << Rogue
     .goto 1433/0,-2696.32,-9228.24--c:1433,51.846,45.116
     >>|cRXP_WARN_你必须完成这一步，才能进行之后的|r |T132290:0|t[毒药] |cRXP_WARN_任务|r
     >>|cRXP_WARN_站在路径点位置。调整你的镜头和鼠标位置，使你无需移动即可一次性点击 3 个|cRXP_PICK_ |r练习用保险箱|r
-    .skill lockpicking,80 >>|cRXP_WARN_在奥瑟尔磨坊打开地上的 |cRXP_PICK_练习用保险箱|r，直到你的|r |T136058:0|t[开锁] 技能达到 80|r
+    .skill lockpicking,80 >>|cRXP_WARN_在奥瑟尔伐木场的地上打开 |cRXP_PICK_Practice Lockboxes|r，直到你的|r |T136058:0|t[开锁] |cRXP_WARN_技能达到 80|r
 step << Rogue
 	.goto 1433/0,-2700.75,-9222.07
     >>打开 |cRXP_PICK_卢修斯的保险箱|r。从中拾取 |cRXP_LOOT_盗贼徽记|r
@@ -3383,7 +3409,7 @@ step
     .subzone 1581 >> 与小队一起进入迪菲亚斯藏身处
 step
     #completewith EnterDM
-    >>击杀 |cRXP_ENEMY_迪菲亚|r。拾取他们身上的 |cRXP_LOOT_红色丝质头巾|r
+    >>击杀 |cRXP_ENEMY_迪菲亚|r。拾取 |cRXP_LOOT_红色丝质面罩|r
     >>|cRXP_WARN_你也可以在死亡矿井副本内完成这个|r
     .complete 214,1 -- Red Silk Bandana (10)
     .isOnQuest 214
@@ -3469,7 +3495,7 @@ step
     .isQuestComplete 104
 step << Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>点击地面上的|cRXP_PICK_焦焚残骸|r
+    >>点击地面上的|cRXP_PICK_烧焦的残骸|r
     .accept 79008 >> 接受任务 ……以及你找到的那张字条
 step << Druid
     #completewith next
@@ -3482,7 +3508,7 @@ step << Druid
     .hs >> 炉石到哨兵岭
 step << !Druid
     .goto 1436/0,1707.2116,-10583.0227
-    >>点击地面上的|cRXP_PICK_烧焦的残骸|r
+    >>点击地面上的|cRXP_PICK_焦焚残骸|r
     .accept 79008 >> 接受任务 ……以及你找到的那张字条
 step
     #completewith RSB
@@ -3655,8 +3681,8 @@ step << !Dwarf Rogue
     .goto 1431/0,404.03,-11014.47,60,0
     .goto 1431/0,432.11,-10878.75,50,0
     .goto 1431/0,551.72,-10688.13
-    >>击杀|cRXP_ENEMY_小型结网毒蜘蛛|r和|cRXP_ENEMY_结网毒蜘蛛|r，拾取|cRXP_LOOT_小毒囊|r和|cRXP_LOOT_粘糊的蜘蛛腿|r
-    >>|cRXP_WARN_你需要一个|cRXP_LOOT_小毒囊|r来做成|r |T134437:0|t|T136230:0|t[抗毒药剂] |cRXP_WARN_，后面用来解除|r |T136230:0|t|T136230:0|t[赞吉尔之触] |cRXP_WARN_的debuff|r
+    >>击杀|cRXP_ENEMY_小型结网毒蜘蛛|r 和 |cRXP_ENEMY_结网毒蜘蛛|r。拾取|cRXP_LOOT_小毒囊|r 和 |cRXP_LOOT_粘糊的蜘蛛腿|r
+    >>|cRXP_WARN_你需要一个|cRXP_LOOT_小毒囊|r来做成|r |T134437:0|t[抗毒药剂] |cRXP_WARN_，后面用来解除|r |T136230:0|t[赞吉尔之触] |cRXP_WARN_的debuff|r
     >>|cRXP_WARN_把|cRXP_LOOT_粘糊的蜘蛛腿|r留着后面用|r
     >>|cRXP_WARN_如果你有一个|r |T626003:0|t|cFFF48CBA圣骑士|r|cRXP_WARN_、|r |T625999:0|t|cFFFF7C0A德鲁伊|r |cRXP_WARN_或者|r |T626006:0|t|cFF0070DD萨满|r |cRXP_WARN_朋友，你可以跳过这一步并请他们为你移除它|r
     .collect 1475,1,2359,1 -- Small Venom Sac (1)
@@ -3671,7 +3697,7 @@ step << Rogue
     +|cRXP_WARN_==注意接下来的内容==|r
     >>|cRXP_WARN_按下 Esc，然后进入 → 选项 → 控制|r
     >>|cRXP_WARN_勾选 "启用交互键" 并将 "与目标互动" 绑定到一个按键|r
-    >>|cRXP_WARN_另外，建议启用敌方姓名板（默认按键：V）这样可以在塔内的一些拐角处看到躲在后面的敌人|r
+    >>|cRXP_WARN_另外，建议启用敌方姓名板 (默认按键：V) 这样可以在塔内的一些拐角处看到躲在后面的敌人|r
 step << Rogue
     .goto 1436/0,619.17,-11035.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_密探吉尔妮|r 对话
@@ -3690,7 +3716,7 @@ step << Rogue
     .goto 1436/0,581.37,-11104.97,30,0
     >>|T133644:0|t[搜索] |cRXP_ENEMY_丑陋的迪菲亚懒汉|r。拾取地上的物品以获得 |cRXP_LOOT_迪菲亚塔楼钥匙|r
     >>|cRXP_WARN_你必须处于|r |T132320:0|t[潜行] |cRXP_WARN_状态下才能使用|r |T133644:0|t[偷窃]
-    >>|cRXP_WARN_|cRXP_ENEMY_丑陋的迪菲亚懒汉|r 出现在塔楼入口处，随后会在塔楼外侧巡逻|r
+    >>|cRXP_WARN_丑陋的迪菲亚懒汉|cRXP_ENEMY_ |r出现在塔楼入口处，随后会在塔楼外侧巡逻|r
     >>|cRXP_WARN_小心，他伤害很高。如果你的|r |T132320:0|t[潜行] |cRXP_WARN_被打破，立刻使用|r |T132307:0|t[疾跑] |cRXP_WARN_并逃离|r
     .complete 2359,2 --Collect Defias Tower Key (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> 点击此处查看视频指南
@@ -3698,7 +3724,7 @@ step << Rogue
 step << Rogue
     #optional
     #completewith Mortwake
-    +|cRXP_WARN_如果你还没有装备|r|T135641:0|t[匕首]|cRXP_WARN_，请为这个任务装备上|r|T135641:0|t[曲木匕首]|cRXP_WARN_ |r
+    +|cRXP_WARN_如果你还没有装备|r |T135641:0|t[弯曲木匕首] |cRXP_WARN_，并且当前没有装备|r |T135641:0|t[匕首] |cRXP_WARN_，请在此任务中装备它|r
     .use 15396
     .itemcount 15396,1
 step << Rogue
@@ -3810,7 +3836,7 @@ step << Rogue
     #requires AntiVenomEnd2 << Rogue
     .goto 1453/0,362.28,-8815.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_马迪亚斯·肖尔大师|r 对话
-    >>|cRXP_WARN_如果你之前切换成了|r |T135641:0|t[匕首] |cRXP_WARN_，记得重新装备上你的主武器|r << Rogue
+    >>|cRXP_WARN_如果你之前切换成了|r |T135641:0|t[匕首] |cRXP_WARN_，记得重新装备你的主武器|r << Rogue
     .turnin 2359 >> 交任务克拉文之塔
     .target 马迪亚斯·肖尔大师
 step << Warrior
@@ -3943,11 +3969,11 @@ RXPGuides.RegisterGuide([[
 #forever
 #version 1
 << Alliance
-#group RestedXP 无限 地下城指南 (联盟)
+#group RestedXP无限服地下城指南（联盟）
 #subgroup 地下城指南 1-20级
 --#groupid RXP-SRGCE-A1
 #name 20-21级 黑海岸/灰谷
-#next RestedXP 无限 地下城指南 (联盟)\21-23级 灰谷/石爪山脉
+#next RestedXP无限服地下城指南（联盟）\21-23级 灰谷/石爪山脉
 
 step << Druid
     #completewith catspirit1
@@ -4601,14 +4627,14 @@ step
 step
     .isQuestTurnedIn 4681
     .goto 1439/1,865.97,4678.43--c:1439,31.690,83.700
-    >>|cRXP_WARN_注意 |cRXP_ENEMY_灰雾智者|r 的|r |T136048:0|t[闪电箭] |cRXP_WARN_伤害，他们还会使用|r |T136052:0|t[治疗波]|r
+    >>|cRXP_WARN_注意 |cRXP_ENEMY_灰雾智者|r 的|r |T136048:0|t[闪电箭] |cRXP_WARN_伤害，他们还会使用|r |T136052:0|t[治疗波] 进行治疗|r
     >>点击地上的 |cRXP_PICK_搁浅的海龟|r
     .accept 4731 >> 接受任务 搁浅的海龟
     .maxlevel 21
 step
     .isQuestTurnedIn 4681
     .goto 1439/1,896.17,4597.04--c:1439,31.229,85.564
-    >>|cRXP_WARN_注意 |cRXP_ENEMY_灰雾智者|r 的|r |T136048:0|t[闪电箭] |cRXP_WARN_伤害，他们还会使用|r |T136052:0|t[治疗波]|r
+    >>|cRXP_WARN_注意 |cRXP_ENEMY_灰雾智者|r 的|r |T136048:0|t[闪电箭] |cRXP_WARN_伤害，他们还会使用|r |T136052:0|t[治疗波] 进行治疗|r
     >>点击地上的 |cRXP_PICK_搁浅的海龟|r
     .accept 4732 >> 接受任务 搁浅的海龟
     .maxlevel 21
@@ -4617,7 +4643,7 @@ step
     .goto 1439/1,894.73,4516.04--c:1439,31.251,87.419
     >>点击 |cRXP_PICK_搁浅的海洋生物|r
     .accept 4733 >> 接受任务 搁浅的海洋生物
-    >>|cRXP_WARN_注意 |cRXP_ENEMY_灰雾智者|r 的|r |T136048:0|t[闪电箭] |cRXP_WARN_伤害，他们还会使用|r |T136052:0|t[治疗波]|r
+    >>|cRXP_WARN_注意 |cRXP_ENEMY_灰雾智者|r 的|r |T136048:0|t[闪电箭] |cRXP_WARN_伤害，他们还会使用|r |T136052:0|t[治疗波] 进行治疗|r
     .maxlevel 21
 step
     #optional
@@ -4629,7 +4655,7 @@ step
     .target 安努
 step
     #optional
-    >>|cRXP_WARN_使用 |T133743:0|t[|cRXP_LOOT_书籍：下层的力量|r] 来开启任务|r
+    >>|cRXP_WARN_使用 |T133743:0|t[|cRXP_LOOT_书籍：下层的力量|r] 来开始任务|r
     .accept 968 >> 接受任务 深渊之神
     .use 5352
     .itemcount 5352,1

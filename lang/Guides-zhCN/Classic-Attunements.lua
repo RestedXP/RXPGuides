@@ -279,7 +279,7 @@ step
     >>开始位置已在你的地图上标记。请仔细跟随路点箭头
     >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_效果，使跳跃变得更容易|r << !Priest !Mage
     >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_或者|r |T132917:0|t[轻羽毛]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_效果，使跳跃变得更容易|r << Mage
-    >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_或者|r |T132917:0|t[轻羽毛]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_或者|r |T135928:0|t[漂浮]|cRXP_WARN_效果，使跳跃变得更容易|r << Priest
+    >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_或者|r |T132917:0|t[轻羽毛]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_或者|r |T135928:0|t[漂浮术]|cRXP_WARN_效果，使跳跃变得更容易|r << Priest
     .link https://www.youtube.com/watch?v=qjmkIzbfBbQ&ab_channel=RestedXP >> |cRXP_WARN_点击此处查看视频参考|r
 step
     .isQuestTurnedIn 6403
@@ -318,7 +318,7 @@ step
     >>开始位置已在你的地图上标记。请仔细跟随路点箭头
     >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_效果，使跳跃变得更容易|r << !Priest !Mage
     >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_或者|r |T132917:0|t[轻羽毛]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_效果，使跳跃变得更容易|r << Mage
-    >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_或者|r |T132917:0|t[轻羽毛]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_或者|r |T135928:0|t[漂浮]|cRXP_WARN_效果，使跳跃变得更容易|r << Priest
+    >>|cRXP_WARN_如果你有|r |T134863:0|t[诺格弗格药剂]|cRXP_WARN_或者|r |T132917:0|t[轻羽毛]|cRXP_WARN_，你可以使用它们来获得|r |T135992:0|t[缓落术] |cRXP_WARN_或者|r |T135928:0|t[漂浮术]|cRXP_WARN_效果，使跳跃变得更容易|r << Priest
     .link https://www.youtube.com/watch?v=qjmkIzbfBbQ&ab_channel=RestedXP >> |cRXP_WARN_点击此处查看视频参考|r
 step
     #softcore

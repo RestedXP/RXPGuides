@@ -255,7 +255,7 @@ step
 >>与 |cRXP_FRIENDLY_瑟格拉·黑棘|r 对话
     .turnin 845 >>交任务  斑马的威胁
 .target 瑟格拉·黑棘
-    .accept 903 >>接受任务 猎杀雌狮
+    .accept 903 >>接受任务 草原上的徘徊者
 step
     #sticky
     #completewith next
@@ -453,7 +453,7 @@ step
 step
     .goto 1413/1,-2676.82,-481.94
 >>与 |cRXP_FRIENDLY_瑟格拉·黑棘|r 对话
-    .turnin 903 >>交任务  猎杀雌狮
+    .turnin 903 >>交任务 草原上的徘徊者
 .target 瑟格拉·黑棘
     .accept 881 >>接受任务 埃其亚基
 step

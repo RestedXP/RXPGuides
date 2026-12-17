@@ -21,7 +21,7 @@ step
     .target Ailee Farheart::251362
 step
     .goto 2521,42.07,23.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .turnin 92460 >>交任务 成年
     .target Rorian the Dayseeker::251361
     .accept 92461 >>接受任务 平衡中的和谐
@@ -125,7 +125,7 @@ step << Skyborne
     #optional
     #completewith next
     #label Harmony in Balance
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .turnin 92461,1 >>交任务 平衡中的和谐
     .target Rorian the Dayseeker::251361
 step << Skyborne
@@ -141,7 +141,7 @@ step << Skyborne
 step << Skyborne
     #requires Harmony in Balance
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .turnin 92461,1 >>交任务 平衡中的和谐
     .target Rorian the Dayseeker::251361
     .accept 92464 >>接受任务 元素动荡
@@ -155,12 +155,12 @@ step << Skyborne
 step << Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .target Rorian the Dayseeker::251361
     .turnin 92474 >>交任务 优雅坠落
 step << !Skyborne
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .turnin 92461,1 >>交任务 平衡中的和谐
     .target Rorian the Dayseeker::251361
     .accept 92464 >>接受任务 元素动荡
@@ -609,7 +609,7 @@ step << Horde Hunter
 step << Horde
     #label Turn in Return to Rorian
     .goto 2521,42.07,23.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .turnin 92469,1 >>交任务 向罗里安复命
     .target Rorian the Dayseeker::251361
 step << Horde
@@ -625,13 +625,13 @@ step << Horde
 step << Horde
     .xp <4,1
     .goto 2521,42.07,23.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .accept 92471 >>接受任务 烈风之埃瑟恩 -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Horde Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .target Rorian the Dayseeker::251361
     .turnin 92474 >>交任务 优雅坠落
 step << Horde Druid
@@ -679,7 +679,7 @@ step << Alliance Hunter
 step << Alliance
     #label Turn in Return to Rorian
     .goto 2521,42.07,23.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .turnin 92469,1 >>交任务 向罗里安复命
     .target Rorian the Dayseeker::251361
 step << Alliance
@@ -695,13 +695,13 @@ step << Alliance
 step << Alliance
     .xp <4,1
     .goto 2521,42.07,23.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .accept 92471 >>接受任务 烈风之埃瑟恩 -- Unlocks at 4
     .target Rorian the Dayseeker::251361
 step << Alliance Skyborne
     .isQuestComplete 92474 --Falling With Style
     .goto 2521,42.06,23.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_逐日者罗里安::251361|r 对话。
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_寻天者罗里安::251361|r 对话。
     .target Rorian the Dayseeker::251361
     .turnin 92474 >>交任务 优雅坠落
 step << Alliance Druid
@@ -933,7 +933,7 @@ step
 step
     #optional
     #completewith next
-    >>击杀 |cRXP_ENEMY_奥拉凯斯蛮兵::251145|r 和 |cRXP_ENEMY_奥拉凯斯新教徒::251448|r。
+    >>击杀 |cRXP_ENEMY_奥拉凯斯蛮兵::251145|r 和 |cRXP_ENEMY_奥拉凯斯皈依者::251448|r。
     .complete 92544,1 --|6/6 Al'Aketh Brute slain
     .mob +Al'Aketh Brute::251145
     .complete 92544,2 --|4/4 Al'Aketh Neophyte slain
@@ -987,7 +987,7 @@ step
     .goto 2521,37.3,32.89,40,0
     .goto 2521,37.16,34.72,40,0
     .goto 2521,38.08,35.01,40,0
-    >>击杀 |cRXP_ENEMY_奥拉凯斯蛮兵::251145|r 和 |cRXP_ENEMY_奥拉凯斯新教徒::251448|r。
+    >>击杀 |cRXP_ENEMY_奥拉凯斯蛮兵::251145|r 和 |cRXP_ENEMY_奥拉凯斯皈依者::251448|r。
     *|cRXP_WARN_在魔网附近|r |cRXP_WARN_刷新|r |T236219:0|t[阅读魔网] << Alliance
     .usespell 1259705
     .complete 92544,1 --|6/6 Al'Aketh Brute slain
@@ -1161,7 +1161,7 @@ step << Alliance Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
+    .train 1757 >>学习 |T136189:0|t[邪恶攻击 (等级 2)]
     .train 1776 >>学习 |T132155:0|t[凿击]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1170,7 +1170,7 @@ step << Alliance Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >> 学习 |T136189:0|t[影袭（等级 2）]
+    .train 1757 >> 学习 |T136189:0|t[邪恶攻击 (等级 2)]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 -- step << Mage
@@ -1275,7 +1275,7 @@ step << Horde Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
+    .train 1757 >>学习 |T136189:0|t[邪恶攻击 (等级 2)]
     .train 1776 >>学习 |T132155:0|t[凿击]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1284,7 +1284,7 @@ step << Horde Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >> 学习 |T136189:0|t[影袭（等级 2）]
+    .train 1757 >> 学习 |T136189:0|t[邪恶攻击 (等级 2)]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 
@@ -1533,7 +1533,7 @@ step << Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
+    .train 1757 >>学习 |T136189:0|t[邪恶攻击 (等级 2)]
     .train 1776 >>学习 |T132155:0|t[凿击]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -1544,7 +1544,7 @@ step << Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
+    .train 1757 >>学习 |T136189:0|t[邪恶攻击 (等级 2)]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
 step
@@ -1807,7 +1807,7 @@ step << Rogue
     .xp <6,1
     .goto 2521,43.16,43.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_米莉安·雾刃::254087|r 对话
-    .train 1757 >>学习 |T136189:0|t[影袭（等级 2）]
+    .train 1757 >>学习 |T136189:0|t[邪恶攻击 (等级 2)]
     .train 1776 >>学习 |T132155:0|t[凿击]
     .skipgossipid 136810
     .target Miriaan Mistblade::254087
@@ -4910,7 +4910,7 @@ step << Horde
     .goto 2521,55.93,60.3,35,0
     .goto 2521,56.04,59.08,35,0
     >>击杀 |cRXP_ENEMY_奥拉凯斯刺客::254626|r。
-    *|cRXP_WARN_小心：|cRXP_ENEMY_奥拉凯斯刺客|r 使用|r |T132357:0|t[猛击] |cRXP_WARN_来击倒你，并|r |T136189:0|t[影袭] |cRXP_WARN_配合他们的近战攻击|r。
+    *|cRXP_WARN_小心：|cRXP_ENEMY_奥拉凯斯刺客|r 使用|r |T132357:0|t[猛击] |cRXP_WARN_来击倒你，并|r |T136189:0|t[邪恶攻击] |cRXP_WARN_配合他们的近战攻击|r。
     .complete 98512,1 --10/10 Al'Aketh Assassin slain
     .mob Al'Aketh Assassin::254626
 step << Horde
@@ -5509,7 +5509,7 @@ step << Alliance
     #optional
     #completewith Fendaal Windstone
     >>击杀 |cRXP_ENEMY_奥拉凯斯刺客::254626|r。
-    *|cRXP_WARN_小心：|cRXP_ENEMY_奥拉凯斯刺客|r 使用|r |T132357:0|t[猛击] |cRXP_WARN_来击倒你，并|r |T136189:0|t[影袭] |cRXP_WARN_配合他们的近战攻击|r。
+    *|cRXP_WARN_小心：|cRXP_ENEMY_奥拉凯斯刺客|r 使用|r |T132357:0|t[猛击] |cRXP_WARN_来击倒你，并|r |T136189:0|t[邪恶攻击] |cRXP_WARN_配合他们的近战攻击|r。
     .complete 98512,1 --10/10 Al'Aketh Assassin slain
     .mob Al'Aketh Assassin::254626s
 step << Alliance
@@ -5537,7 +5537,7 @@ step << Alliance
     .goto 2521,55.93,60.3,35,0
     .goto 2521,56.04,59.08,35,0
     >>击杀 |cRXP_ENEMY_奥拉凯斯刺客::254626|r。
-    *|cRXP_WARN_小心：|cRXP_ENEMY_奥拉凯斯刺客|r 使用|r |T132357:0|t[猛击] |cRXP_WARN_来击倒你，并|r |T136189:0|t[影袭] |cRXP_WARN_配合他们的近战攻击|r。
+    *|cRXP_WARN_小心：|cRXP_ENEMY_奥拉凯斯刺客|r 使用|r |T132357:0|t[猛击] |cRXP_WARN_来击倒你，并|r |T136189:0|t[邪恶攻击] |cRXP_WARN_配合他们的近战攻击|r。
     .complete 98512,1 --10/10 Al'Aketh Assassin slain
     .mob Al'Aketh Assassin::254626
 step << Alliance
@@ -6769,10 +6769,10 @@ step << Alliance
     .target Denaaris Stargale::259084
     .accept 94947 >>接受任务 欢迎来到艾泽拉斯
 step << Alliance Druid
-    .goto 1416/0,385.700,385.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大法师安斯雷姆·鲁因维沃尔::2543|r 对话。
+    .goto 1416/0,455.400,444.700
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Alfina Nightgaze|r 对话。
     .accept 94912 >>接受任务 自然之子
-    .target Archmage Ansirem Runeweaver::2543
+    .target Alfina Nightgaze
 step << Alliance
     .goto 1416/0,445.93,450.00
     >>|TInterface/cursor/crosshair/interact.blp:20|t点击|cRXP_PICK_传送门|r
@@ -6797,7 +6797,7 @@ step << Alliance Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瑟尔曼·穆尔比::1285|r 对话
     >>|cRXP_BUY_从他那里|r|cRXP_BUY_购买一捆|r |T135435:0|t[普通木柴] |cRXP_BUY_和一块|r |T135237:0|t[燧石和火绒]
     >>|cRXP_WARN_这个是用来|r在船上制作 |cRXP_WARN_|T135805:0|t[基础营火]，以便在不浪费时间的情况下提升你的 |r|T133971:0|t[烹饪] |cRXP_WARN_技能|r
-    >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
+    >>|cRXP_WARN_你需要50点|r |T133971:0|t[烹饪] |cRXP_WARN_来完成后续暮色森林的一个任务|r
     .collect 4470,1 --Simple Wood (1)
     .collect 4471,1 --Flint and Tinder (1)
     .target Thurman Mullby::1285
@@ -6935,7 +6935,7 @@ step << Alliance Hunter
     #requires DarkshoreCook3
     #label DarkshoreCook4
     #completewith DarkshoreBoat
-    >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
+    >>|cRXP_WARN_你需要50点|r |T133971:0|t[烹饪] |cRXP_WARN_来完成后续暮色森林的一个任务|r
     >>|T133971:0|t[烹饪] 以下物品：
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[大块野猪肉]|r|cRXP_WARN_制作为|r |T133974:0|t[烤野猪肉]
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
@@ -6950,7 +6950,7 @@ step << Alliance Hunter
     #requires DarkshoreCook4
     #label DarkshoreCook5
     #completewith DarkshoreBoat
-    >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
+    >>|cRXP_WARN_你需要50点|r |T133971:0|t[烹饪] |cRXP_WARN_来完成后续暮色森林的一个任务|r
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[多汁狼肉]|r|cRXP_WARN_制造为|r |T133974:0|t[烧烤狼肉]
     .usespell 2550
     .zoneskip Darkshore
@@ -6963,7 +6963,7 @@ step << Alliance Hunter
     #requires DarkshoreCook5
     #label DarkshoreCook6
     #completewith DarkshoreBoat
-    >>|cRXP_WARN_你需要 50 点|r |T133971:0|t[烹饪] |cRXP_WARN_，以便之后在暮色森林完成一个任务|r
+    >>|cRXP_WARN_你需要50点|r |T133971:0|t[烹饪] |cRXP_WARN_来完成后续暮色森林的一个任务|r
     >>|T133971:0|t[烹饪]|cRXP_WARN_|r |T133970:0|t|cRXP_LOOT_[大块野猪肉]|r|cRXP_WARN_制作为|r |T133974:0|t[烤野猪肉]
     .usespell 2550
     .zoneskip Darkshore
@@ -7207,6 +7207,7 @@ step << Horde
 step << Horde
     .goto 1454/1,-4466.800,1954.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_考吉尔德::3348|r 对话
+    >>|cRXP_WARN_他在暗巷区的上层路径上|r
     .accept 97242 >>接受任务 耶尔玛克的混合配方
     .target Kor'geld::3348
 step << Horde
@@ -7424,7 +7425,7 @@ step << Horde !Hunter
     .goto 1420/0,-130.500,1907.800
     >>击杀 |cRXP_ENEMY_黑暗执行者::275437|r 和 |cRXP_ENEMY_黑暗新教徒|r。拾取它们的 |cRXP_LOOT_死灵水晶碎片|r
     >>|cRXP_LOOT_死灵水晶碎片|r |cRXP_WARN_也可以从地上拾取|r
-    >>|cRXP_WARN_小心！这些小怪伤害很高。|cRXP_ENEMY_黑暗执行者::275437|r 还拥有可以造成 50-70 伤害的顺发技能|r
+    >>|cRXP_WARN_小心！这些小怪伤害很高。|cRXP_ENEMY_Dark Enforcers::275437|r 还拥有即时施放的35-40伤害技能|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer::275437
     .complete 96897,1 --|8/8 Dark Neophyte slain

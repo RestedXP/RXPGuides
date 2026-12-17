@@ -3110,7 +3110,7 @@ step
 step
     .goto Felwood,62.4,9.0
     .train 440634,1
-    >>击杀|cRXP_ENEMY_死木萨满祭司|r，|cRXP_ENEMY_死木复仇者|r 和 |cRXP_ENEMY_死木守卫|r。拾取它们的|T134918:0|t|cRXP_LOOT_被污染的灵魂碎片|r
+    >>击杀|cRXP_ENEMY_死木萨满祭司|r，|cRXP_ENEMY_死木复仇者|r 和 |cRXP_ENEMY_死木守卫|r。拾取它们的|T134918:0|t[|cRXP_LOOT_流电圣像|r]
     .goto Feralas,76.6,48.0
     .collect 225838,1
     .mob Deadwood Shaman

@@ -277,7 +277,7 @@ step
 step
     .goto Teldrassil,54.593,32.992
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_埃沃隆|r 对话
-    .turnin 4495 >> 交任务 好朋友
+    .turnin 4495 >> 交任务  好朋友
     .target 埃沃隆
     .accept 3519 >> 接受任务 需要帮助的朋友
 step
@@ -1940,7 +1940,7 @@ step
 	.goto Teldrassil,60.900,68.489
     .target 德纳兰
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_德纳兰|r 对话
-    .turnin 931 >> 交任务 发光的树叶
+    .turnin 931 >> 交任务  发光的树叶
     .turnin 930 >> 交任务 发光的水果
 step
 	#xprate <1.5
