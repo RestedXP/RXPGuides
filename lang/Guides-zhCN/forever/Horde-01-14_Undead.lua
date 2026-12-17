@@ -3666,7 +3666,7 @@ step
     .goto 1421/0,1625.94,522.31,2 >> 进入地穴
 step
     .goto 1421/0,1625.94,522.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r交谈
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r 对话
     .turnin 437 >> 交任务 亡者农场
     .accept 438 >> 接受任务 破旧渡口
     .target 高级执行官哈德瑞克
@@ -3803,7 +3803,7 @@ step
     .goto 1421/0,1625.94,522.31,2 >> 进入地穴
 step
     .goto 1421/0,1625.94,522.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r交谈
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r 对话
     .turnin 439 >>交任务 烂皮线索
     .accept 440 >>接受任务 黛丽娅的戒指
     .target 高级执行官哈德瑞克

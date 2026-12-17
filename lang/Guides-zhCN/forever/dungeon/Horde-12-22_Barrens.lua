@@ -2434,7 +2434,7 @@ step
     .goto 1421/0,499.300,645.000,0
     .goto 1421/0,499.300,645.000,35,0
     .goto 1421/0,300.300,724.800,35,0
-    >>击杀 |cRXP_ENEMY_???????????????|r。拾取 |T134186:0|t[|cRXP_LOOT_Lake Skulker Moss|r]
+    >>击杀 |cRXP_ENEMY_Lake Skulker|r 并拾取它们的 |T134186:0|t[|cRXP_LOOT_Lake Skulker Moss|r]
     .complete 451,1 --|6/6 Lake Skulker Moss
     .mob Lake Skulker
     .mob Elder Lake Skulker
@@ -4919,7 +4919,7 @@ step
     .target 麦伯克·米希瑞克斯
 step
     #label RatchetPickups
-    >>在 |cRXP_LOOT_麦伯克|r 旁边拾取 |cRXP_LOOT_地鼠指挥棒|r，|cRXP_LOOT_地鼠训练手册|r 和 |cRXP_FRIENDLY_带孔的箱子|r
+    >>在 |cRXP_LOOT_麦伯克|r 旁边拾取 |cRXP_LOOT_地鼠指挥棒|r、|cRXP_LOOT_地鼠训练手册|r 和 |cRXP_FRIENDLY_带孔的箱子|r
     .collect 6684,1,1221,1 -- Snufflenose Command Stick
     .goto 1413/1,-3694.20,-928.32--c:The Barrens,62.340,37.607
     .collect 5897,1,1221,1 -- Snufflenose Owner's Manual

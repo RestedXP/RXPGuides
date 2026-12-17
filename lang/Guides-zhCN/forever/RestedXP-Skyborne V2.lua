@@ -7207,7 +7207,7 @@ step << Horde
 step << Horde
     .goto 1454/1,-4466.800,1954.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_考吉尔德::3348|r 对话
-    >>|cRXP_WARN_他在暗巷区的上层路径上|r
+    >>|cRXP_WARN_他位于暗巷区的上层路径|r
     .accept 97242 >>接受任务 耶尔玛克的混合配方
     .target Kor'geld::3348
 step << Horde

@@ -166,7 +166,7 @@ step
     .isQuestTurnedIn 4182
     .goto 1428/0,-2748.96,-8378.48--c:Burning Steppes,84.744,69.015
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_麦克斯韦尔元帅|r 对话
-    >>|cRXP_WARN_直到你在黑石深渊里找到|r |T134331:0|t[弄皱的便笺] |cRXP_WARN_该任务链将在此中断|r
+    >>|cRXP_WARN_直到你在黑石深渊里找到|r |T134331:0|t|T134331:0|t[弄皱的便笺] |cRXP_WARN_该任务链将在此中断|r
     .turnin 4242 >> 交任务 被遗弃的希望
     .target 麦克斯韦尔元帅
 step
@@ -531,7 +531,7 @@ step
 step
     #completewith Emberstrife1
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫的洞穴
+    .subzone 2158 >>进入埃博斯塔夫
 step
     #hardcore
     #completewith next
@@ -622,7 +622,7 @@ step
     #requires SkullofDragons
     #completewith Emberstrife2
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫的洞穴
+    .subzone 2158 >>进入埃博斯塔夫
 step
     #requires SkullofDragons
     #hardcore
@@ -664,7 +664,7 @@ step
 step
     #completewith Emberstrife3
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫的洞穴
+    .subzone 2158 >>进入埃博斯塔夫
 step
     #hardcore
     #completewith next
@@ -936,12 +936,12 @@ step
 step
     #softcore
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫的洞穴
+    .subzone 2158 >>进入埃博斯塔夫
     >>|cRXP_WARN_你需要一个至少有3名玩家的队伍才能完成接下来的部分|r
 step
     #hardcore
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫的洞穴
+    .subzone 2158 >>进入埃博斯塔夫
     >>|cRXP_WARN_你需要至少3个玩家的队伍来完成下一阶段，包括一个坦克和一个治疗者以确保安全！|r
 step
     #completewith next
