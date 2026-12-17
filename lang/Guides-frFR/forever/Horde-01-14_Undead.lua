@@ -540,7 +540,7 @@ step
 step
     #softcore
     #completewith Scavenging
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step << Warlock
     #softcore
@@ -623,7 +623,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step
     .goto 1420/0,1624.84,1876.96
@@ -1049,17 +1049,17 @@ step
 step
     #label Gordo2
     #loop
-    .goto 1420/0,496.96,2256.54,40,0
-    .goto 1420/0,571.07,2251.42,40,0
-    .goto 1420/0,660.09,2196.29,40,0
-    .goto 1420/0,740.97,2112.24,40,0
-    .goto 1420/0,824.57,2092.36,40,0
-    .goto 1420/0,945.22,2127.00,40,0
-    .goto 1420/0,1063.61,2201.710,40,0
-    .goto 1420/0,1133.65,2177.31,40,0
-    .goto 1420/0,1191.04,2198.10,40,0
-    .goto 1420/0,1191.04,2198.10,0
     .goto 1420/0,496.96,2256.54,0
+    .goto 1420/0,1191.04,2198.10,0
+    .goto 1420/0,1191.04,2198.10,40,0
+    .goto 1420/0,1133.65,2177.31,40,0
+    .goto 1420/0,1063.61,2201.710,40,0
+    .goto 1420/0,945.22,2127.00,40,0
+    .goto 1420/0,824.57,2092.36,40,0
+    .goto 1420/0,740.97,2112.24,40,0
+    .goto 1420/0,660.09,2196.29,40,0
+    .goto 1420/0,571.07,2251.42,40,0
+    .goto 1420/0,496.96,2256.54,40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Gordo|r.
     >>|cRXP_WARN_C'est une abomination qui patrouille le long de la route pour Brill|r
     >>|cRXP_WARN_Sélectionnez "J'ai besoin d'un rapport pour l'exécuteur Zygand"|r
@@ -1155,7 +1155,8 @@ step
     #completewith BrillTurnin1
     .hs >> Utilisez votre Pierre de foyer pour revenir à Brill
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #hardcore
@@ -1209,6 +1210,7 @@ step
     .xp <7,1
 step << Mage
     #label MetaBook
+    .goto 1420/0,349.900,2262.000
     >>Ramassez le |cRXP_PICK_Livre|r dans l'étagère
     .collect 208185,1 --The Apothecary's Metaphysical Primer (x1
 step
@@ -1640,7 +1642,8 @@ step
     #completewith Brill3
     .hs >> Utilisez votre Pierre de foyer pour revenir à Brill
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #completewith Brill3
@@ -1650,7 +1653,7 @@ step
 step << skip
     #softcore
     #completewith Brill3
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     .goto 1420/0,244.36,2262.26
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Coleman Farthing|r
@@ -1940,13 +1943,7 @@ step
 step
     #softcore
     #completewith FoodandWater2
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
-    .xp <10,1
-step
-    #softcore
-    #completewith FoodandWater2
-    .subzone 159 >> Retournez à Brill
-    .xp >10,1
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     .goto 1420/0,403.42,2287.87
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dillinger|r
@@ -2126,7 +2123,7 @@ step << Warlock
     >>Ramassez le |cRXP_PICK_Perrine's Chest|r sur le sol pour le [Grimoire d'Egalin]
     .complete 1473,1 --Egalin's Grimoire (1)
 step << !Priest
-    #completewith UCHome
+    #completewith LogoutSkip1
     .goto 1458/0,714.8,1604.24,35,0
     .goto 1458/0,652.73,1623.44,35,0
     .goto 1458/0,634.02,1669.66,35,0
@@ -2372,19 +2369,12 @@ step
     .goto 1420/0,-130.500,1907.800
     >>Tuez les |cRXP_ENEMY_Massacreurs sombres|r et les |cRXP_ENEMY_Néophytes sombres|r. Dépouillez-les pour leur |cRXP_LOOT_Fragment de cristal nécrotique|r
     >>Les |cRXP_LOOT_Fragments de cristal nécrotiques|r |cRXP_WARN_peuvent aussi se ramasser au sol|r
-    >>|cRXP_WARN_Soyez prudent ! Ces mobs frappent fort. Les |cRXP_ENEMY_Massacreurs sombres|r ont aussi une capacité instantanée infligeant 50-70 dégâts|r
+    >>|cRXP_WARN_Attention ! Ces créatures frappent fort. Les |cRXP_ENEMY_Dark Enforcers|r possèdent également une capacité à lancement instantané infligeant 35-40 dégâts|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain
     .mob +Dark Neophyte
     .complete 96898,1 --|12/12 Necrotic Crystal Fragment
-step
-    .goto 1420/0,54.500,1996.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Hadric Harlson|r
-    .turnin 96897 >>Rendez la quête Le Culte des damnés
-    .turnin 96898 >>Rendez la quête Les vestiges de la guerre
-    .accept 96899 >>Acceptez la quête La forteresse de Bandarion
-    .target Hadric Harlson
 step
     #label ArriveBalnir
     .goto 1420/0,-423.96,1976.68
@@ -2427,6 +2417,22 @@ step
     .goto 1420/0,-354.800,2049.000
     >>Ramassez l' |cRXP_PICK_Herbe sépulcrale|r au sol
     .complete 99142,1 --|5/5 Tomb Weed
+step
+    .goto 1420/0,73.800,2022.300
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Garde noir Linnea::1495|r
+    >>|cRXP_WARN_Ceci est un prérequis pour une quête de donjon|r
+    .turnin 356 >>Rendez la quête Patrouille d'arrière-garde
+    .target Deathguard Linnea::1495
+    .accept 99156 >>Acceptez la quête Patrouille d'arrière-garde
+    .dungeon ROL
+step
+    .goto 1420/0,54.500,1996.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Hadric Harlson|r
+    .turnin 96897 >>Rendez la quête Le Culte des damnés
+    .turnin 96898 >>Rendez la quête Les vestiges de la guerre
+    .accept 96899 >>Acceptez la quête La forteresse de Bandarion
+    .target Hadric Harlson
+    .dungeon ROL
 step << Paladin
     #completewith ViciousVenom
     >>|cRXP_WARN_Gardez 10|r |T132889:0|t[Etoffes de lin] |cRXP_WARN_pour une quête à venir. Ne les vendez pas|r
@@ -2481,6 +2487,20 @@ step
     .complete 371,1 --Captain Vachon (1)
     .mob Captain Vachon
 step
+    #optional
+    #completewith next
+    >>Tuez les |cRXP_ENEMY_Tisse-nuits vicieuses|r. Dépouillez-les pour leur |cRXP_LOOT_Toxines|r
+    .complete 369,1 --Vicious Night Web Spider Venom (4)
+    .mob Vicious Night Web Spider
+    .dungeon ROL
+step
+    .goto 1420/0,-765.200,2518.700
+    >>Tuez |cRXP_ENEMY_Fendécorche|r |cRXP_WARN_(élite de niveau 13)|r. Dépouillez-le pour le |T134339:0|t[|cRXP_LOOT_Cœur de Fendécorche|r]
+    >>|cRXP_WARN_Ceci est un prérequis pour une quête de donjon|r
+    .complete 99156,1 --|1/1 Riptear's Heart
+    .mob Riptear
+    .dungeon ROL
+step
     #label ViciousVenom
     #requires Friars2
     #loop
@@ -2500,6 +2520,27 @@ step
     >>Tuez les |cRXP_ENEMY_Tisse-nuits vicieuses|r. Dépouillez-les pour leur |cRXP_LOOT_Toxines|r
     .complete 369,1 --Vicious Night Web Spider Venom (4)
     .mob Vicious Night Web Spider
+step
+    .goto 1420/0,54.500,1996.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Hadric Harlson|r
+    .turnin 96897 >>Rendez la quête The Cult of the Damné
+    .turnin 96898 >>Rendre la quête Remnants of Guerre
+    .accept 96899 >>Acceptez la quête Bandarion Keep
+    .target Hadric Harlson
+    .dungeon !ROL
+step
+    .goto 1420/0,73.800,2022.300
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Garde noir Linnea::1495|r
+    .turnin 356 >>Rendez la quête Patrouille d'arrière-garde
+    .target Deathguard Linnea::1495
+    .dungeon !ROL
+step
+    .goto 1420/0,74.200,2022.400
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Garde noir Linnea::1495|r
+    >>|cRXP_WARN_Ceci est un prérequis pour une quête de donjon|r
+    .turnin 99156 >>Rendez la quête Patrouille d'arrière-garde
+    .target Deathguard Linnea::1495
+    .dungeon ROL
 step << skip
     .goto 1420/0,-38.06,2569.54
     >>Ramassez les |cRXP_PICK_Livres de Gunther|r pour |cRXP_LOOT_Le grimoire de la liche|r sur l'île dans le Lac Étincelant
@@ -2715,14 +2756,12 @@ step
     .goto 1420/0,2449.500,1857.600,10 >>Entrez dans la crypte d'Ombreval
     .isOnQuest 99152,95314,99153
 step
-    #requires ShadowValeCrypt
     #completewith GlowingFragment
     >>Tuez les |cRXP_ENEMY_Titubeurs d'Ombreval|r et les |cRXP_ENEMY_Mystiques d'Ombreval|r. Dépouillez-les pour leur |cRXP_LOOT_Os faiblement luminescents|r
     .complete 99152,1 --|6/6 Faintly Glowing Bone
     .mob Shadowvale Lurcher
     .mob Shadowvale Mystic
 step
-    #requires ShadowValeCrypt
     #completewith GlowingBones
     >>Récupérez les |cRXP_PICK_Tas de bois|r par terre << Paladin
     >>Récupérez les |cRXP_PICK_Bouteilles d’élixir des murmures|r au sol et sur les murs
@@ -2736,13 +2775,11 @@ step
     .accept 95328 >>Acceptez la quête Résidu d’horreur murmurante
     .mob Whispering Horror
 step
-    #requires ShadowValeCrypt
     #label GlowingFragment
     .goto 1420/0,2592.400,1748.400
     >>Récupérez le |cRXP_PICK_Fragment de cristal luminescent|r par terre
     .complete 99153,1 --|1/1 Glowing Crystal Fragment
 step
-    #requires ShadowValeCrypt
     #label GlowingBones
     .goto 1420/0,2556.100,1868.800
     >>Tuez les |cRXP_ENEMY_Titubeurs d'Ombreval|r et les |cRXP_ENEMY_Mystiques d'Ombreval|r. Dépouillez-les pour leur |cRXP_LOOT_Os faiblement luminescents|r
@@ -2750,7 +2787,6 @@ step
     .mob Shadowvale Lurcher
     .mob Shadowvale Mystic
 step
-    #requires ShadowValeCrypt
     .goto 1420/0,2647.800,1815.500
     >>Récupérez les |cRXP_PICK_Tas de bois|r par terre << Paladin
     >>Récupérez les |cRXP_PICK_Bouteilles d’élixir des murmures|r au sol et sur les murs
@@ -2759,7 +2795,7 @@ step
 step << skip
     #softcore
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     .goto 1420/0,2037.100,2416.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Hilda la Briseuse|r
@@ -2783,13 +2819,14 @@ step << Paladin
     .accept 94427 >>Acceptez la quête Une leçon de divinité
     .target Danitha Morr
 step << !Paladin
-    #completewith BrillTurnin2
+    #completewith BandarionKeepSkip
     .hs >> Utilisez votre Pierre de foyer pour revenir à Brill
+    .subzoneskip 2119
     .subzoneskip 159
-    .bindlocation 1497,1
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step << !Paladin
-    #completewith BrillTurnin2
+    #completewith BandarionKeepSkip
     .subzone 159 >> Retournez à Brill
     .subzoneskip 159
     .cooldown item,6948,<0
@@ -2872,34 +2909,6 @@ step << Rogue
     .complete 1886,1 --Astor's Letter of Introduction (1)
     .unitscan Astor Hadren
     .isOnQuest 1886
-step << !Paladin
-    #label BrillTurnin2
-    .goto 1420/0,74.00,2022.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Nécrogarde Linnea|r
-    .turnin 356 >>Rendez la quête Patrouille d'arrière-garde
-    .target Deathguard Linnea
-step << !Paladin
-    .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Garde noir Linnea::1495|r
-    >>|cRXP_WARN_Il s'agit d'une pré-quête pour "La colère de Rath’mael"|r
-    .turnin 356 >>Rendez la quête Patrouille d'arrière-garde
-    .target Deathguard Linnea::1495
-    .accept 99156 >>Acceptez la quête Patrouille d'arrière-garde
-    .dungeon ROL
-step << !Paladin
-    .goto 1420/0,-765.200,2518.700
-    >>Tuez |cRXP_ENEMY_Fendécorche|r |cRXP_WARN_(élite de niveau 13)|r. Dépouillez-le pour le |T134339:0|t[|cRXP_LOOT_Cœur de Fendécorche|r]
-    >>|cRXP_WARN_Il s'agit d'une pré-quête pour "La colère de Rath’mael"|r
-    .complete 99156,1 --|1/1 Riptear's Heart
-    .mob Riptear
-    .dungeon ROL
-step << !Paladin
-    .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Garde noir Linnea::1495|r
-    >>|cRXP_WARN_Il s'agit d'une pré-quête pour "La colère de Rath’mael"|r
-    .turnin 99156 >>Rendez la quête Patrouille d'arrière-garde
-    .target Deathguard Linnea::1495
-    .dungeon ROL
 step << !Paladin
     #label EnterUC2
     #completewith Glix
@@ -3174,37 +3183,10 @@ step << Paladin
     --Paladin Ressurrect chain route
 
 step << Paladin
-    #completewith
+    #completewith PalaBrill
     .goto 1420/0,235.32,1883.89
     .zone Tirisfal Glades >> Quittez Undercity
     .zoneskip Tirisfal Glades
-step << Paladin
-    .goto 1420/0,74.00,2022.47
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Nécrogarde Linnea|r
-    .turnin 356 >>Rendez la quête Patrouille d'arrière-garde
-    .target Deathguard Linnea
-step << Paladin
-    .goto 1420/0,73.800,2022.300
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Garde noir Linnea::1495|r
-    >>|cRXP_WARN_Il s'agit d'une pré-quête pour "La colère de Rath’mael"|r
-    .turnin 356 >>Rendez la quête Patrouille d'arrière-garde
-    .target Deathguard Linnea::1495
-    .accept 99156 >>Acceptez la quête Patrouille d'arrière-garde
-    .dungeon ROL
-step << Paladin
-    .goto 1420/0,-765.200,2518.700
-    >>Tuez |cRXP_ENEMY_Fendécorche|r |cRXP_WARN_(élite de niveau 13)|r. Dépouillez-le pour le |T134339:0|t[|cRXP_LOOT_Cœur de Fendécorche|r]
-    >>|cRXP_WARN_Il s'agit d'une pré-quête pour "La colère de Rath’mael"|r
-    .complete 99156,1 --|1/1 Riptear's Heart
-    .mob Riptear
-    .dungeon ROL
-step << Paladin
-    .goto 1420/0,74.200,2022.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Garde noir Linnea::1495|r
-    >>|cRXP_WARN_Il s'agit d'une pré-quête pour "La colère de Rath’mael"|r
-    .turnin 99156 >>Rendez la quête Patrouille d'arrière-garde
-    .target Deathguard Linnea::1495
-    .dungeon ROL
 step << Paladin
     .goto 1420/0,311.600,2251.000
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Shari Morpuits|r
@@ -3212,6 +3194,7 @@ step << Paladin
     .target Shari Stilwell
     .xp <12,1
 step << Paladin
+    #label PalaBrill
     .goto 1420/0,347.600,2265.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Carolai Anise|r
     .turnin 95314 >>Rendez la quête Cet élixir vert d’Ombreval
@@ -3428,7 +3411,7 @@ step
 step
     #softcore
     #completewith ProveyourWorth
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #hardcore
     #completewith next
@@ -3660,7 +3643,7 @@ step
 step
     #softcore
     #completewith ArugalTurnin
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     --#hardcore
     #completewith next
@@ -3747,24 +3730,6 @@ step
 step
     #label Shackles
     #completewith Yorick3
-    .goto 1421/0,1609.1399,798.6667,50,0,0
-    .goto 1421/0,1609.1399,798.6667,50,0
-    .goto 1421/0,1592.7599,783.2667,50,0
-    .goto 1421/0,1622.5799,760.0267,50,0
-    .goto 1421/0,1660.3799,795.3067,50,0
-    .goto 1421/0,1716.2399,819.6667,50,0
-    .goto 1421/0,1782.5999,819.9467,50,0
-    .goto 1421/0,1813.6799,850.4667,50,0
-    .goto 1421/0,1842.2399,907.8667,50,0
-    .goto 1421/0,1870.7999,990.1867,50,0
-    .goto 1421/0,1851.0599,1019.0267,50,0
-    .goto 1421/0,1830.4799,1052.6267,50,0
-    .goto 1421/0,1781.3399,1015.3867,50,0
-    .goto 1421/0,1707.4199,1008.3867,50,0
-    .goto 1421/0,1722.1199,952.6667,50,0
-    .goto 1421/0,1720.8599,875.3867,50,0
-    .goto 1421/0,1685.5799,847.1067,50,0
-    .goto 1421/0,1609.1399,798.6667,50,0
     >>Tuez les |cRXP_ENEMY_Gloutons Ragelunes|r et les |cRXP_ENEMY_Ténébreux Ragelunes|r. Dépouillez-les pour leurs |cRXP_LOOT_Bracelets|r
     >>|cRXP_WARN_Attention !|r Les |cRXP_ENEMY_Ténébreux Ragelunes|r |cRXP_WARN_s'enragent quand ils sont en dessous de 25% de points de vie. Tuez-les rapidement quand ils sont affaiblis.|r
     .complete 423,1 --Glutton Shackle (6)
@@ -3876,7 +3841,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Prêtre des ombres Allister|r et à |cRXP_FRIENDLY_Dalar|r
     .turnin 478 >>Rendez la quête Des cartes et des runes
@@ -4067,7 +4032,16 @@ step
     .goto 1458/0,391.97,1442.87
     .dungeon ROL
 step
-    .goto 1458/0,334.02,1262.17--c:Undercity,56.2,96.2
+    #completewith next
+    .goto 1458/0,374.41,1464.82,10,0
+    .goto 1458/0,429.48,1409.26,10,0
+    .goto 1458/0,438.40,1376.62,10,0
+    .goto 1458/0,429.39,1340.83,10,0
+    .goto 1458/0,402.81,1315.17,10,0
+    .goto 1458/0,365.30,1304.410,10 >>Entrez dans le Quartier Royal
+    .dungeon RFC
+step
+    .goto 1458/0,333.200,1287.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Varimathras|r
     .accept 5725 >>Acceptez la quête Le pouvoir de détruire...
     .target Varimathras

@@ -615,7 +615,7 @@ step << Druid
     #season 0
     .goto Teldrassil,57.721,60.641
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Malorne Bladeleaf|r
-    >>|T136065:0|tL'[Herboristerie] est nécessaire pour récolter 5 [Terrestrine] pour une quête de classe importante plus tard. Vous pourrez oublier ce métier plus tard
+    >>|T136065:0|tL'[Herboristerie] est nécessaire pour récolter 5 [Terrestrine] pour une quête de classe importante bientôt. Vous pourrez ensuite oublier le métier
     >>Si vous préférez acheter 5 [Terrestrine] à l'Hôtel des Ventes plus tard, passez cette étape
     .train 2366 >> Apprenez [Herboristerie]
     .target Malorne Bladeleaf
@@ -625,7 +625,7 @@ step << Druid
     #season 0
     .goto Teldrassil,57.721,60.641
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Malorne Bladeleaf|r
-    >>|T136065:0|tL'[Herboristerie] est nécessaire pour récolter 5 [Terrestrine] pour une quête de classe importante plus tard. Vous pourrez oublier ce métier plus tard
+    >>|T136065:0|tL'[Herboristerie] est nécessaire pour récolter 5 [Terrestrine] pour une quête de classe importante bientôt. Vous pourrez ensuite oublier le métier
     .train 2366 >> Apprenez [Herboristerie]
     .target Malorne Bladeleaf
     .itemcount 2449,<5 --Earthroot (<5)
@@ -1868,7 +1868,7 @@ step << Druid
     .goto Darnassus,47.95,68.03
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Firodren Mandelune|r
     .train 2366 >> Apprenez [Herboristerie]
-    >>|T136065:0|tL'[Herboristerie] est nécessaire pour récolter 5 [Terrestrine] pour une quête de classe importante plus tard. Vous pourrez oublier ce métier plus tard
+    >>|T136065:0|tL'[Herboristerie] est nécessaire pour récolter 5 [Terrestrine] pour une quête de classe importante bientôt. Vous pourrez ensuite oublier le métier
     .target Firodren Mooncaller
 step
     #ah

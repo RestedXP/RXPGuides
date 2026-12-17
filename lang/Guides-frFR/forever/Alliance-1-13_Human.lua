@@ -633,7 +633,7 @@ step
     #optional
     #softcore
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 -- .subzoneskip 59,1
 step << Priest/Mage
@@ -731,7 +731,7 @@ step
     .target Shinyfinder Narf
 step
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step
     #optional
@@ -799,7 +799,7 @@ step << skip -- removing for now for camp fire buff/questline
     #season 0,1 << Rogue
     #softcore
     #completewith Goldshire
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
     .subzoneskip 87
 
@@ -1260,7 +1260,7 @@ step
     #completewith Lovers
     .goto 1429/0,65.28,-10008.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Joshua Maclure|r
-    .vendor >>|cRXP_BUY_Achetez autant de|r [Lait glacé] que vous le pouvez << Priest/Warlock/Mage
+    .vendor >>|cRXP_BUY_Achetez autant de|r [Lait frais] que vous le pouvez << Priest/Warlock/Mage
     .vendor >>Vendez tout ce dont nous n'avez pas besoin << !Priest !Warlock !Mage
     .target Joshua Maclure
     .subzoneskip 64,1 --The Maclure Vineyards
@@ -1524,7 +1524,7 @@ step
 step
     #softcore
     #completewith Exchange
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step
     #label Exchange
@@ -2418,7 +2418,7 @@ step << !Warlock
     #softcore
     #label EVDeathskip
     #completewith RedridgeS
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
     .zoneskip Redridge Mountains
     .xp >10,1 -- shows to 9 and under
@@ -2483,7 +2483,7 @@ step << !Warlock
 step << !Warlock
     #softcore
     #completewith RRFP
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
     .xp >10,1 -- shows to 9 and under
 step << !Warlock
@@ -3397,7 +3397,7 @@ step << Warlock
     .goto 1453/0,1027.43,-8991.45,18,0
     .goto 1453/0,1042.83,-8972.68
     >>Descendez tout en bas de l'Agneau assassiné
-    .cast 7728 >> Utilisez l'[Echarpe de pierre de sang] pour invoquer un |cRXP_ENEMY_Summoned Voidwalker|r
+    .cast 7728 >> Utilisez l'[Echarte de pierre de sang] pour invoquer un |cRXP_ENEMY_Summoned Voidwalker|r
     .use 6928
 step << Warlock
     .goto 1453/0,1042.83,-8972.68
@@ -3950,7 +3950,7 @@ step
 step << Warrior/Paladin/Rogue
     .goto 1426/0,-1612.12,-5697.89
     #requires RogueWep << Rogue
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dank Coupebruine|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dank Drizzlecut|r
     .train 2575 >>Apprenez [Minage]
     >>Il sera utilisé avec votre [Forge] pour fabriquer les [Pierre à aiguiser brute] et les [Caillou brut] pour augmenter votre dégâts des armes
     >>Si vous ne voulez pas le faire, vous pouvez passer cette étape
@@ -4810,7 +4810,7 @@ step << Hunter
     .target Karrina Mekenda
 step << Rogue
     .goto 1453/0,377.47,-8752.39
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne l'homme de la nuit|r
     .trainer >> Apprenez vos sorts de classe
     .target Osborne the Night Man
 step << Warrior

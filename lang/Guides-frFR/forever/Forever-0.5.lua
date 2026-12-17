@@ -29,7 +29,7 @@ step
     >>Obtenez les |T132601:0|t[|cRXP_LOOT_Manchettes des éléments|r]. Ils peuvent se trouver à |cFFfa9602Stratholme|r et sont liés quand équipés << Shaman
     >>Obtenez les |T132612:0|t[|cRXP_LOOT_Brassards de Brume-funeste|r]. Ils peuvent tomber au |cFFfa9602Pic Rochenoire|r et sont liés quand équipés << Warlock
     >>Obtenez les |T132617:0|t[|cRXP_LOOT_Brassards de vaillance|r]. Ils peuvent tomber au |cFFfa9602Pic Rochenoire|r et sont liés quand équipés << Warrior
-    >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes << !sod
+    >>|cRXP_WARN_Sinon, achetez-les à l'Hôtel des ventes|r << !sod
     >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes ou à |cRXP_FRIENDLY_Pix Xizzix|r à Baie-du-Butin en échange de|r |T133799:0|t[|cRXP_FRIENDLY_Réal de Terremine terni|r] << sod
     .collect 16714,1,84147,1 << Alliance Druid --Wildheart Bracers (x1)
     .collect 16681,1,84148,1 << Alliance Hunter --Beaststalker's Bindings (x1)
@@ -281,7 +281,7 @@ step
     >>Obtenez la |T132505:0|t[|cRXP_LOOT_Corde des éléments|r]. Elle peut tomber au |cFFfa9602Pic Rochenoire|r et est liée quand équipée << Shaman
     >>Obtenez la |T132501:0|t[|cRXP_LOOT_Ceinture de Brume-funeste|r]. Elle peut tomber à |cFFfa9602Stratholme|r et est liée quand équipée << Warlock
     >>Obtenez la |T132523:0|t[|cRXP_LOOT_Ceinture de Vaillance|r]. Elle peut tomber au |cFFfa9602Pic Rochenoire|r et à |cFFfa9602Stratholme|r et est liée quand équipée << Warrior
-    >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes << !sod
+    >>|cRXP_WARN_Sinon, achetez-les à l'Hôtel des ventes|r << !sod
     >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes ou à |cRXP_FRIENDLY_Pix Xizzix|r à Baie-du-Butin en échange de|r |T133799:0|t[|cRXP_FRIENDLY_Réal de Terremine terni|r] << sod
     .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16680,1,84164,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -320,7 +320,7 @@ step
     >>Obtenez les |T132945:0|t[|cRXP_LOOT_Gantelets des éléments|r]. Ils peuvent tomber au |cFFfa9602Sommet du pic Rochenoire|r et sont liés quand équipés << Shaman
     >>Obtenez les |T132966:0|t[|cRXP_LOOT_Protège-mains de Brume-funeste|r]. Ils peuvent tomber à |cFFfa9602Scholomance|r et sont liés quand équipés << Warlock
     >>Obtenez les |T132960:0|t[|cRXP_LOOT_Gauntlets of Vaillance|r]. Ils peuvent tomber à |cFFfa9602Stratholme|r et sont liés quand équipés << Warrior
-    >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes << !sod
+    >>|cRXP_WARN_Sinon, achetez-les à l'Hôtel des ventes|r << !sod
     >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes ou à |cRXP_FRIENDLY_Pix Xizzix|r à Baie-du-Butin en échange de|r |T133799:0|t[|cRXP_FRIENDLY_Réal de Terremine terni|r] << sod
     .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16676,1,84164,1 << Alliance Hunter --Beaststalker's Gloves (x1)
@@ -391,24 +391,24 @@ step
     .zone Burning Steppes >>Voyagez aux |cFFfa9602Steppes Ardentes|r
 step
     #loop
-    .goto Burning Steppes,71.87,29.57,0
-    .goto Burning Steppes,64.74,33.56,0
-    .goto Burning Steppes,50.35,35.24,0
-    .goto Burning Steppes,52.08,42.58,0
-    .goto Burning Steppes,40.66,43.78,0
-    .goto Burning Steppes,34.95,47.61,0
-    .goto Burning Steppes,23.40,46.28,0
-    .goto Burning Steppes,34.32,58.78,0
-    .goto Burning Steppes,55.26,47.90,0
-    .goto Burning Steppes,71.87,29.57,60,0
-    .goto Burning Steppes,64.74,33.56,60,0
-    .goto Burning Steppes,50.35,35.24,60,0
-    .goto Burning Steppes,52.08,42.58,60,0
-    .goto Burning Steppes,40.66,43.78,60,0
-    .goto Burning Steppes,34.95,47.61,60,0
-    .goto Burning Steppes,23.40,46.28,60,0
-    .goto Burning Steppes,34.32,58.78,60,0
-    .goto Burning Steppes,55.26,47.90,60,0
+    .goto 1428/0,-2371.86,-7608.48,0--c:Burning Steppes,71.87,29.57
+    .goto 1428/0,-2163.01,-7686.37,0--c:Burning Steppes,64.74,33.56
+    .goto 1428/0,-1741.50,-7719.16,0--c:Burning Steppes,50.35,35.24
+    .goto 1428/0,-1792.18,-7862.45,0--c:Burning Steppes,52.08,42.58
+    .goto 1428/0,-1457.67,-7885.87,0--c:Burning Steppes,40.66,43.78
+    .goto 1428/0,-1290.41,-7960.64,0--c:Burning Steppes,34.95,47.61
+    .goto 1428/0,-952.09,-7934.67,0--c:Burning Steppes,23.40,46.28
+    .goto 1428/0,-1271.96,-8178.68,0--c:Burning Steppes,34.32,58.78
+    .goto 1428/0,-1885.32,-7966.30,0--c:Burning Steppes,55.26,47.90
+    .goto 1428/0,-2371.86,-7608.48,60,0--c:Burning Steppes,71.87,29.57
+    .goto 1428/0,-2163.01,-7686.37,60,0--c:Burning Steppes,64.74,33.56
+    .goto 1428/0,-1741.50,-7719.16,60,0--c:Burning Steppes,50.35,35.24
+    .goto 1428/0,-1792.18,-7862.45,60,0--c:Burning Steppes,52.08,42.58
+    .goto 1428/0,-1457.67,-7885.87,60,0--c:Burning Steppes,40.66,43.78
+    .goto 1428/0,-1290.41,-7960.64,60,0--c:Burning Steppes,34.95,47.61
+    .goto 1428/0,-952.09,-7934.67,60,0--c:Burning Steppes,23.40,46.28
+    .goto 1428/0,-1271.96,-8178.68,60,0--c:Burning Steppes,34.32,58.78
+    .goto 1428/0,-1885.32,-7966.30,60,0--c:Burning Steppes,55.26,47.90
     >>Ramassez la |cRXP_LOOT_Cendre volcanique|r par terre
     >>|cRXP_WARN_Cela ressemble à de grands tas de terre grise et peuvent être trouvées principalement dans le nord des Steppes Ardentes parmi les bassins de lave et les rivières|r
     .collect 22338,25,8921,1 --Volcanic Ash (x25)
@@ -509,9 +509,9 @@ step
     .use 21946 >>|cRXP_WARN_Un|r |T132621:0|t[Carburant de fusée gobelin] |cRXP_WARN_est nécessaire chaque fois que vous utilisez l'|r |T133882:0|t[Alambic ectoplasmique]
 step
     #loop
-    .goto Eastern Plaguelands,60.67,67.35,0
-    .goto Eastern Plaguelands,60.67,67.35,50,0
-    .goto Eastern Plaguelands,58.55,70.50,50,0
+    .goto 1423/0,-4533.85,2061.53,0--c:Eastern Plaguelands,60.67,67.35
+    .goto 1423/0,-4533.85,2061.53,50,0--c:Eastern Plaguelands,60.67,67.35
+    .goto 1423/0,-4451.79,1980.22,50,0--c:Eastern Plaguelands,58.55,70.50
     >>Tuez les |cRXP_ENEMY_Serviteurs invisibles|r et les |cRXP_ENEMY_Hurleuse haineuse|r. Dépouillez-les pour leur |cRXP_LOOT_Ectoplasmes stables|r
     >>|cRXP_WARN_Attirez-les vers l'|r |T133882:0|t[Alambic ectoplasmique] |cRXP_WARN_en les tuant|r
     .complete 8924,3 --Stable Ectoplasm (x12)
@@ -530,7 +530,7 @@ step
     #completewith next
     .zone Burning Steppes >>Voyagez aux |cFFfa9602Steppes Ardentes|r
 step
-    .goto Burning Steppes,35.38,57.73
+    .goto 1428/0,-1303.01,-8158.19--c:Burning Steppes,35.38,57.73
     >>Tuez le |cRXP_ENEMY_Seigneur-magma Bokk|r. Dépouillez-le pour son |cRXP_LOOT_Coeur de magma|r
     .complete 8925,1 --Magma Core (x1)
     .mob Magma Lord Bokk
@@ -600,7 +600,7 @@ step << Alliance
     >>Vous aurez besoin de la |T132499:0|t[|cRXP_LOOT_Ceinture de dévot|r] et des |T132948:0|t[|cRXP_LOOT_Gants de dévot|r] pour rendre cette quête << Priest
     >>Vous aurez besoin de la |T132492:0|t[|cRXP_LOOT_Ceinture Sombreruse|r] et des |T132958:0|t[|cRXP_LOOT_Gants Sombreruse|r] pour rendre cette quête << Rogue
     >>Vous aurez besoin de la |T132501:0|t[|cRXP_LOOT_Ceinture de Brume-funeste|r] et des |T132966:0|t[|cRXP_LOOT_Protège-mains de Brume-funeste|r] pour rendre cette quête << Warlock
-    >>Vous aurez besoin de la |T132523:0|t[|cRXP_LOOT_Ceinture de vaillance|r] et des |T132960:0|t[|cRXP_LOOT_Gantelets de vaillance|r]r pour rendre cette quête << Warrior
+    >>Vous aurez besoin de |T132523:0|t[|cRXP_LOOT_Ceinture de vaillance|r] et de |T132960:0|t[|cRXP_LOOT_Gantelets de vaillance|r] pour rendre cette quête << Warrior
     >>Vous aurez besoin de la |T132505:0|t[|cRXP_LOOT_Corde des éléments|r] et des |T132945:0|t[|cRXP_LOOT_Gantelets des éléments|r] pour rendre cette quête << Shaman
     .collect 16716,1,84163,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16717,1,84163,1 << Alliance Druid --Wildheart Gloves (x1)
@@ -658,7 +658,7 @@ step << Horde
     >>Vous aurez besoin de la |T132492:0|t[|cRXP_LOOT_Ceinture Sombreruse|r] et des |T132958:0|t[|cRXP_LOOT_Gants Sombreruse|r] pour rendre cette quête << Rogue
     >>Vous aurez besoin de la |T132505:0|t[|cRXP_LOOT_Corde des éléments|r] et des |T132945:0|t[|cRXP_LOOT_Gantelets des éléments|r] pour rendre cette quête << Shaman
     >>Vous aurez besoin de la |T132501:0|t[|cRXP_LOOT_Ceinture de Brume-funeste|r] et des |T132966:0|t[|cRXP_LOOT_Protège-mains de Brume-funeste|r] pour rendre cette quête << Warlock
-    >>Vous aurez besoin de la |T132523:0|t[|cRXP_LOOT_Ceinture de vaillance|r] et des |T132960:0|t[|cRXP_LOOT_Gantelets de vaillance|r]r pour rendre cette quête << Warrior
+    >>Vous aurez besoin de |T132523:0|t[|cRXP_LOOT_Ceinture de vaillance|r] et de |T132960:0|t[|cRXP_LOOT_Gantelets de vaillance|r] pour rendre cette quête << Warrior
     >>Vous aurez besoin de la |T132500:0|t[|cRXP_LOOT_Ceinture de Sancteforge|r] et des |T132953:0|t[|cRXP_LOOT_Gantelets de Sancteforge|r] pour rendre cette quête << Paladin
     .collect 16716,1,84171,1 << Horde Druid --Wildheart Belt (x1)
     .collect 16717,1,84171,1 << Horde Druid --Wildheart Gloves (x1)
@@ -739,7 +739,7 @@ step
     >>Obtenez les |T132536:0|t[|cRXP_LOOT_Bottes de magistère|r]. Elles tombent sur le |cRXP_ENEMY_Chanteloge Forrestin|r (rare) dans |cFFfa9602Stratholme|r << Mage
     >>|cRXP_WARN_Notez qu'avant le patch AQ, cet objet est censé tomber sur le|r |cRXP_ENEMY_Postier Malown|r<<Mage
     >>Obtenez les |T132584:0|t[|cRXP_LOOT_Bottes de Sancteforge|r]. Elles tombent sur le |cRXP_ENEMY_Grand croisé Dathrohan|r et |cRXP_ENEMY_Balnazzar|r dans |cFFfa9602Stratholme|r << Paladin
-    >>Obtenez les |T132539:0|t[Sandales de dévot|cRXP_LOOT_]. Elles tombent sur |rMaleki le Blafard|cRXP_ENEMY_ dans |rStratholme|cFFfa9602 << Priest
+    >>Obtenez les |T132539:0|t[|cRXP_LOOT_Sandales de dévot|r]. Elles sont lâchées par |cRXP_ENEMY_Maleki le Blafard|r à |cFFfa9602Stratholme|r << Priest
     >>Obtenez les |T132542:0|t[|cRXP_LOOT_Bottes Sombreruse|r]. Elles tombent sur |cRXP_ENEMY_Cliquettripes|r dans |cFFfa9602Scholomance|r << Rogue
     >>Obtenez les |T132592:0|t[|cRXP_LOOT_Bottes des éléments|r]. Elles tombent sur le |cRXP_ENEMY_Généralissime Omokk|r dans |cFFfa9602le Bas du Pic Rochenoire|r << Shaman
     >>Obtenez les |T132539:0|t[|cRXP_LOOT_Sandales de Brume-funeste|r]. Elles tombent sur la |cRXP_ENEMY_Baronne Anastari|r dans |cFFfa9602Stratholme|r << Warlock
@@ -886,7 +886,7 @@ step
     .zone Eastern Plaguelands >>Voyagez aux |cFFfa9602Maleterres de l'Est|r
 step
     #label FindingAnthion
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anthion|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Anthion|r
     .turnin 8929 >>Rendez la quête À la recherche d'Anthion << Alliance
@@ -909,7 +909,7 @@ step
     .accept 8946 >>Acceptez la quête Une preuve de vie
     .target Ysida Harmon
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anthion|r à l'extérieur de Stratholme
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Anthion|r
     .turnin 8946 >>Rendez la quête Une preuve de vie
@@ -930,7 +930,7 @@ step
     .collect 15407,4,8947,1 --Cured Rugged Hide (x4)
     .collect 20520,4,8950,1 --Dark Rune (x4)
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anthion|r à l'extérieur de Stratholme
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Anthion|r
     .turnin 8947 >>Rendez la quête L'étonnante requête d'Anthion
@@ -1051,7 +1051,7 @@ step
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
     #completewith next
-    .goto Eastern Kingdoms,48.07,62.42
+    .goto 1463/0,-560.82,-7788.69--c:Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>Entrez dans les profondeurs de Rochenoire
     >>|cRXP_WARN_Assurez-vous d'avoir un groupe prêt|r
 step
@@ -1065,7 +1065,7 @@ step
     #completewith next
     .zone Eastern Plaguelands >>Voyagez aux Maleterres de l'Est
 step
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Anthion|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Anthion|r
     .turnin 9015 >>Rendez la quête Le défi
@@ -1343,7 +1343,7 @@ step << Alliance
     #completewith next
     .subzone 3197 >>Voyagez au Camp du Noroît aux |cFFfa9602Maleterres de l'Ouest|r
 step << Alliance
-    .goto Western Plaguelands,42.84,83.71
+    .goto 1422/0,-1425.45,966.98--c:Western Plaguelands,42.84,83.71
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Intendant de l'Aube d'argent Feuzopoudre|r
     >>|cRXP_BUY_Achetez-lui un|r |T133879:0|t[Brasero béni] |cRXP_BUY_|r
     >>|cRXP_WARN_Il coûte 120 pièces d'or|r
@@ -1353,7 +1353,7 @@ step << Horde
     #completewith next
     .subzone 2268 >>Voyagez vers la Chapelle de l'Espoir de Lumière dans les |cFFfa9602Maleterres de l'Est|r
 step << Horde
-    .goto Eastern Plaguelands,81.63,60.00
+    .goto 1423/0,-5345.18,2251.25--c:Eastern Plaguelands,81.63,60.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Intendante Miranda Breechlock|r
     >>|cRXP_BUY_Achetez-lui un|r |T133879:0|t[Brasero béni] |cRXP_BUY_|r
     >>|cRXP_WARN_Il coûte 120 pièces d'or|r
@@ -1363,7 +1363,7 @@ step
     #completewith next
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8960 >>Rendez la quête Le triste destin de Bodley
@@ -1371,7 +1371,7 @@ step
     .target Bodley
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Entrez dans le Sommet du pic Rochenoire
     >>|cRXP_WARN_Il s'agit un donjon de 10 joueurs. Vous ou quelqu'un dans votre groupe devez avoir le|r |T133343:0|t[|cRXP_LOOT_Sceau d'ascension|r] |cRXP_WARN_pour pouvoir entrer dans le Sommet du pic Rochenoire|r
 step
@@ -1381,7 +1381,7 @@ step
     .mob Pyroguard Emberseer
 step
     #completewith next
-    .goto Eastern Kingdoms,48.07,62.42
+    .goto 1463/0,-560.82,-7788.69--c:Eastern Kingdoms,48.07,62.42
     .subzone 1584,2 >>Entrez dans les profondeurs de Rochenoire
     >>|cRXP_WARN_Assurez-vous d'avoir un groupe prêt|r
 step
@@ -1482,7 +1482,7 @@ step
     #completewith next
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8961 >>Rendez la quête Les trois rois des flammes
@@ -1544,14 +1544,14 @@ step
     .isOnQuest 8964
 step
     #loop
-    .goto Eastern Plaguelands,84.17,83.38,0
-    .goto Eastern Plaguelands,84.17,83.38,60,0
-    .goto Eastern Plaguelands,86.39,84.86,20,0
-    .goto Eastern Plaguelands,87.36,85.57,15,0
-    .goto Eastern Plaguelands,85.23,86.80,30,0
-    .goto Eastern Plaguelands,87.16,87.39,30,0
-    .goto Eastern Plaguelands,86.36,82.80,30,0
-    .goto Eastern Plaguelands,87.69,81.23,40,0
+    .goto 1423/0,-5443.50,1647.75,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5443.50,1647.75,60,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5529.43,1609.55,20,0--c:Eastern Plaguelands,86.39,84.86
+    .goto 1423/0,-5566.98,1591.22,15,0--c:Eastern Plaguelands,87.36,85.57
+    .goto 1423/0,-5484.53,1559.47,30,0--c:Eastern Plaguelands,85.23,86.80
+    .goto 1423/0,-5559.23,1544.25,30,0--c:Eastern Plaguelands,87.16,87.39
+    .goto 1423/0,-5528.27,1662.72,30,0--c:Eastern Plaguelands,86.36,82.80
+    .goto 1423/0,-5579.75,1703.25,40,0--c:Eastern Plaguelands,87.69,81.23
     >>Tuez les |cRXP_ENEMY_Prétoriens écarlates|r (élite). Dépouillez-les pour l' |cRXP_ENEMY_Épée brillante du fanatisme|r
     >>|cRXP_WARN_Ils ont un très faible taux de drop et cela peut prendre un certain temps. Il est recommandé de les farmer en groupe de 5|r
     .complete 8964,1 --Brilliant Sword of Zealotry (x1)
@@ -1559,19 +1559,19 @@ step
     .isOnQuest 8964
 step
     #completewith next
-    .goto Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,437.23,-1240.96--c:Hillsbrad Foothills,19.67,76.92
     .subzone 896 >>Voyage vers Île de la Purification dans les |cFFfa9602Contreforts de Hautebrande|r
     .isOnQuest 8965
 step
     #loop
-    .goto Hillsbrad Foothills,15.72,81.41,0
-    .goto Hillsbrad Foothills,19.67,76.92,30,0
-    .goto Hillsbrad Foothills,15.50,77.64,30,0
-    .goto Hillsbrad Foothills,13.16,81.53,30,0
-    .goto Hillsbrad Foothills,14.53,84.33,30,0
-    .goto Hillsbrad Foothills,16.14,84.13,30,0
-    .goto Hillsbrad Foothills,16.84,81.48,30,0
-    .goto Hillsbrad Foothills,15.72,81.41,40,0
+    .goto 1424/0,563.63,-1336.75,0--c:Hillsbrad Foothills,15.72,81.41
+    .goto 1424/0,437.23,-1240.96,30,0--c:Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,570.67,-1256.32,30,0--c:Hillsbrad Foothills,15.50,77.64
+    .goto 1424/0,645.55,-1339.31,30,0--c:Hillsbrad Foothills,13.16,81.53
+    .goto 1424/0,601.71,-1399.04,30,0--c:Hillsbrad Foothills,14.53,84.33
+    .goto 1424/0,550.19,-1394.77,30,0--c:Hillsbrad Foothills,16.14,84.13
+    .goto 1424/0,527.79,-1338.24,30,0--c:Hillsbrad Foothills,16.84,81.48
+    .goto 1424/0,563.63,-1336.75,40,0--c:Hillsbrad Foothills,15.72,81.41
     >>Tuez les |cRXP_ENEMY_Fantômes morts-vivants|r (élite) sur l'île. Dépouillez-les pour les |cRXP_LOOT_Cendres d'âme de banni|r
     >>|cRXP_WARN_Ils ont un très faible taux de drop et cela peut prendre un certain temps. Il est recommandé de les farmer en groupe de 5|r
     .complete 8965,1 --Soul Ashes of the Banished (x1)
@@ -1586,7 +1586,7 @@ step
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8962 >>Rendez la quête Des composants importants
@@ -1594,7 +1594,7 @@ step
     .isQuestComplete 8962
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8963 >>Rendez la quête Des composants importants
@@ -1602,14 +1602,14 @@ step
     .isQuestComplete 8963
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8964 >>Rendez la quête Des composants importants
     .target Bodley
     .isQuestComplete 8964
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8965 >>Rendez la quête Des composants importants
@@ -1617,7 +1617,7 @@ step
     .isQuestComplete 8965
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .acceptmultiple 8966,8967,8968,8969 >>Acceptez la quête Le morceau gauche de l'amulette du seigneur Valthalak
@@ -1625,7 +1625,7 @@ step
     .isQuestTurnedIn 8962
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .acceptmultiple 8966,8967,8968,8969 >>Acceptez la quête Le morceau gauche de l'amulette du seigneur Valthalak
@@ -1633,7 +1633,7 @@ step
     .isQuestTurnedIn 8963
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .acceptmultiple 8966,8967,8968,8969 >>Acceptez la quête Le morceau gauche de l'amulette du seigneur Valthalak
@@ -1641,7 +1641,7 @@ step
     .isQuestTurnedIn 8964
 step
     #label LeftPiecePU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .acceptmultiple 8966,8967,8968,8969 >>Acceptez la quête Le morceau gauche de l'amulette du seigneur Valthalak
@@ -1649,7 +1649,7 @@ step
     .isQuestTurnedIn 8965
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Entrez dans le Pic Rochenoire
     >>|cRXP_WARN_Assurez-vous d'avoir un groupe prêt|r
     .isOnQuest 8966
@@ -1686,7 +1686,7 @@ step
     .isOnQuest 8968
 step
     #completewith next
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     .subzone 2017 >>Entrez dans Stratholme
     >>|cRXP_WARN_Assurez-vous d'avoir un groupe prêt|r
     .isOnQuest 8968
@@ -1707,7 +1707,7 @@ step
     .isOnQuest 8969
 step
     #completewith next
-    .goto Eastern Kingdoms,52.75,26.41
+    .goto 1463/0,-1580.92,60.41--c:Eastern Kingdoms,52.75,26.41
     .subzone 2057 >>Entrez dans Scholomance
     >>|cRXP_WARN_Assurez-vous d'avoir un groupe prêt|r
     .isOnQuest 8969
@@ -1724,7 +1724,7 @@ step
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8966 >>Rendez la quête Le morceau gauche de l'amulette du seigneur Valthalak
@@ -1733,7 +1733,7 @@ step
     .isQuestComplete 8966
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8967 >>Rendez la quête Le morceau gauche de l'amulette du seigneur Valthalak
@@ -1742,7 +1742,7 @@ step
     .isQuestComplete 8967
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8968 >>Rendez la quête Le morceau gauche de l'amulette du seigneur Valthalak
@@ -1750,7 +1750,7 @@ step
     .target Bodley
     .isQuestComplete 8968
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8969 >>Rendez la quête Le morceau gauche de l'amulette du seigneur Valthalak
@@ -1759,7 +1759,7 @@ step
     .isQuestComplete 8969
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .accept 8970 >>Acceptez la quête Votre avenir passe par l'île d'Alcaz
@@ -1767,7 +1767,7 @@ step
     .isQuestTurnedIn 8966
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .accept 8970 >>Acceptez la quête Votre avenir passe par l'île d'Alcaz
@@ -1775,7 +1775,7 @@ step
     .isQuestTurnedIn 8967
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .accept 8970 >>Acceptez la quête Votre avenir passe par l'île d'Alcaz
@@ -1783,7 +1783,7 @@ step
     .isQuestTurnedIn 8968
 step
     #label AlcazIslandPU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .accept 8970 >>Acceptez la quête Votre avenir passe par l'île d'Alcaz
@@ -1791,17 +1791,17 @@ step
     .isQuestTurnedIn 8969
 step
     #completewith next
-    .goto Dustwallow Marsh,72.26,18.28
+    .goto 1445/1,-4768.65,-2673.13--c:Dustwallow Marsh,72.26,18.28
     .subzone 2079 >>Voyagez à l'Île d'Alcaz aux |cFFfa9602Marécage d'Âprefange|r
 step
     #loop
-    .goto Dustwallow Marsh,76.91,18.24,0
-    .goto Dustwallow Marsh,74.38,17.99,50,0
-    .goto Dustwallow Marsh,74.89,14.68,50,0
-    .goto Dustwallow Marsh,74.38,17.99,50,0
-    .goto Dustwallow Marsh,76.91,18.24,50,0
-    .goto Dustwallow Marsh,76.56,22.15,50,0
-    .goto Dustwallow Marsh,75.49,21.75,50,0
+    .goto 1445/1,-5012.77,-2671.73,0--c:Dustwallow Marsh,76.91,18.24
+    .goto 1445/1,-4879.95,-2662.98,50,0--c:Dustwallow Marsh,74.38,17.99
+    .goto 1445/1,-4906.72,-2547.13,50,0--c:Dustwallow Marsh,74.89,14.68
+    .goto 1445/1,-4879.95,-2662.98,50,0--c:Dustwallow Marsh,74.38,17.99
+    .goto 1445/1,-5012.77,-2671.73,50,0--c:Dustwallow Marsh,76.91,18.24
+    .goto 1445/1,-4994.40,-2808.58,50,0--c:Dustwallow Marsh,76.56,22.15
+    .goto 1445/1,-4938.22,-2794.58,50,0--c:Dustwallow Marsh,75.49,21.75
     >>Tuez les |cRXP_ENEMY_Naga Strashaz|r (élite). Dépouillez-les pour leur |cRXP_LOOT_Varech de sang|r
     >>|cRXP_WARN_Ils ont un très faible taux de drop et cela peut prendre un certain temps. Il est recommandé de les farmer en groupe de 5|r
     .complete 8970,1 --Bloodkelp (x20)
@@ -1814,13 +1814,13 @@ step
     #completewith next
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8970 >>Rendez la quête Votre avenir passe par l'île d'Alcaz
     .target Bodley
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .acceptmultiple 8985,8986,8987,8988 >>Acceptez la quête D'autres composants importants
@@ -1882,14 +1882,14 @@ step
     .isOnQuest 8987
 step
     #loop
-    .goto Eastern Plaguelands,84.17,83.38,0
-    .goto Eastern Plaguelands,84.17,83.38,60,0
-    .goto Eastern Plaguelands,86.39,84.86,20,0
-    .goto Eastern Plaguelands,87.36,85.57,15,0
-    .goto Eastern Plaguelands,85.23,86.80,30,0
-    .goto Eastern Plaguelands,87.16,87.39,30,0
-    .goto Eastern Plaguelands,86.36,82.80,30,0
-    .goto Eastern Plaguelands,87.69,81.23,40,0
+    .goto 1423/0,-5443.50,1647.75,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5443.50,1647.75,60,0--c:Eastern Plaguelands,84.17,83.38
+    .goto 1423/0,-5529.43,1609.55,20,0--c:Eastern Plaguelands,86.39,84.86
+    .goto 1423/0,-5566.98,1591.22,15,0--c:Eastern Plaguelands,87.36,85.57
+    .goto 1423/0,-5484.53,1559.47,30,0--c:Eastern Plaguelands,85.23,86.80
+    .goto 1423/0,-5559.23,1544.25,30,0--c:Eastern Plaguelands,87.16,87.39
+    .goto 1423/0,-5528.27,1662.72,30,0--c:Eastern Plaguelands,86.36,82.80
+    .goto 1423/0,-5579.75,1703.25,40,0--c:Eastern Plaguelands,87.69,81.23
     >>Tuez les |cRXP_ENEMY_Prétoriens écarlates|r (élite). Dépouillez-les pour l' |cRXP_ENEMY_Épée brillante du fanatisme|r
     >>|cRXP_WARN_Ils ont un très faible taux de drop et cela peut prendre un certain temps. Il est recommandé de les farmer en groupe de 5|r
     .complete 8987,1 --Brilliant Sword of Zealotry (x1)
@@ -1897,19 +1897,19 @@ step
     .isOnQuest 8987
 step
     #completewith next
-    .goto Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,437.23,-1240.96--c:Hillsbrad Foothills,19.67,76.92
     .subzone 896 >>Voyage vers Île de la Purification dans les |cFFfa9602Contreforts de Hautebrande|r
     .isOnQuest 8988
 step
     #loop
-    .goto Hillsbrad Foothills,15.72,81.41,0
-    .goto Hillsbrad Foothills,19.67,76.92,30,0
-    .goto Hillsbrad Foothills,15.50,77.64,30,0
-    .goto Hillsbrad Foothills,13.16,81.53,30,0
-    .goto Hillsbrad Foothills,14.53,84.33,30,0
-    .goto Hillsbrad Foothills,16.14,84.13,30,0
-    .goto Hillsbrad Foothills,16.84,81.48,30,0
-    .goto Hillsbrad Foothills,15.72,81.41,40,0
+    .goto 1424/0,563.63,-1336.75,0--c:Hillsbrad Foothills,15.72,81.41
+    .goto 1424/0,437.23,-1240.96,30,0--c:Hillsbrad Foothills,19.67,76.92
+    .goto 1424/0,570.67,-1256.32,30,0--c:Hillsbrad Foothills,15.50,77.64
+    .goto 1424/0,645.55,-1339.31,30,0--c:Hillsbrad Foothills,13.16,81.53
+    .goto 1424/0,601.71,-1399.04,30,0--c:Hillsbrad Foothills,14.53,84.33
+    .goto 1424/0,550.19,-1394.77,30,0--c:Hillsbrad Foothills,16.14,84.13
+    .goto 1424/0,527.79,-1338.24,30,0--c:Hillsbrad Foothills,16.84,81.48
+    .goto 1424/0,563.63,-1336.75,40,0--c:Hillsbrad Foothills,15.72,81.41
     >>Tuez les |cRXP_ENEMY_Fantômes morts-vivants|r (élite) sur l'île. Dépouillez-les pour les |cRXP_LOOT_Cendres d'âme de banni|r
     >>|cRXP_WARN_Ils ont un très faible taux de drop et cela peut prendre un certain temps. Il est recommandé de les farmer en groupe de 5|r
     .complete 8988,1 --Soul Ashes of the Banished (x1)
@@ -1924,7 +1924,7 @@ step
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8985 >>Rendez la quête D'autres composants importants
@@ -1932,7 +1932,7 @@ step
     .isQuestComplete 8985
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8986 >>Rendez la quête D'autres composants importants
@@ -1940,14 +1940,14 @@ step
     .isQuestComplete 8986
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8987 >>Rendez la quête D'autres composants importants
     .target Bodley
     .isQuestComplete 8987
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8988 >>Rendez la quête D'autres composants importants
@@ -1955,7 +1955,7 @@ step
     .isQuestComplete 8988
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .acceptmultiple 8989,8990,8991,8992 >>Acceptez la quête Le morceau droit de l'amulette du seigneur Valthalak
@@ -1963,7 +1963,7 @@ step
     .isQuestTurnedIn 8985
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .acceptmultiple 8989,8990,8991,8992 >>Acceptez la quête Le morceau droit de l'amulette du seigneur Valthalak
@@ -1971,7 +1971,7 @@ step
     .isQuestTurnedIn 8986
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .acceptmultiple 8989,8990,8991,8992 >>Acceptez la quête Le morceau droit de l'amulette du seigneur Valthalak
@@ -1979,7 +1979,7 @@ step
     .isQuestTurnedIn 8987
 step
     #label RightPiecePU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .acceptmultiple 8989,8990,8991,8992 >>Acceptez la quête Le morceau droit de l'amulette du seigneur Valthalak
@@ -1987,7 +1987,7 @@ step
     .isQuestTurnedIn 8988
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Entrez dans le Pic Rochenoire
     >>|cRXP_WARN_Assurez-vous d'avoir un groupe prêt|r
     .isOnQuest 8989
@@ -2056,7 +2056,7 @@ step
     .isOnQuest 8991
 step
     #completewith next
-    .goto Eastern Kingdoms,55.06,17.51
+    .goto 1463/0,-2084.43,2000.35--c:Eastern Kingdoms,55.06,17.51
     .subzone 2017 >>Entrez dans Stratholme
     >>|cRXP_WARN_Assurez-vous d'avoir un groupe prêt|r
     .isOnQuest 8991
@@ -2093,7 +2093,7 @@ step
     .isOnQuest 8992
 step
     #completewith next
-    .goto Eastern Kingdoms,52.75,26.41
+    .goto 1463/0,-1580.92,60.41--c:Eastern Kingdoms,52.75,26.41
     .subzone 2057 >>Entrez dans Scholomance
     >>|cRXP_WARN_Assurez-vous d'avoir un groupe prêt|r
     .isOnQuest 8992
@@ -2126,7 +2126,7 @@ step
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8989 >>Rendez la quête Le morceau droit de l'amulette du seigneur Valthalak
@@ -2135,7 +2135,7 @@ step
     .isQuestComplete 8989
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8990 >>Rendez la quête Le morceau droit de l'amulette du seigneur Valthalak
@@ -2144,7 +2144,7 @@ step
     .isQuestComplete 8990
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8991 >>Rendez la quête Le morceau droit de l'amulette du seigneur Valthalak
@@ -2152,7 +2152,7 @@ step
     .target Bodley
     .isQuestComplete 8991
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8992 >>Rendez la quête Le morceau droit de l'amulette du seigneur Valthalak
@@ -2161,7 +2161,7 @@ step
     .isQuestComplete 8992
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .accept 8994 >>Acceptez la quête Derniers préparatifs
@@ -2169,7 +2169,7 @@ step
     .isQuestTurnedIn 8989
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .accept 8994 >>Acceptez la quête Derniers préparatifs
@@ -2177,7 +2177,7 @@ step
     .isQuestTurnedIn 8990
 step
     #optional
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .accept 8994 >>Acceptez la quête Derniers préparatifs
@@ -2185,7 +2185,7 @@ step
     .isQuestTurnedIn 8991
 step
     #label FinalPrepPU
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .accept 8994 >>Acceptez la quête Derniers préparatifs
@@ -2193,7 +2193,7 @@ step
     .isQuestTurnedIn 8992
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Entrez dans le Pic Rochenoire
     >>|cRXP_WARN_Assurez-vous d'avoir un groupe prêt|r
 step
@@ -2208,7 +2208,7 @@ step
     #completewith next
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8994 >>Rendez la quête Derniers préparatifs
@@ -2216,7 +2216,7 @@ step
     .target Bodley
 step
     #completewith next
-    .goto Eastern Kingdoms,48.95,63.89
+    .goto 1463/0,-752.63,-8109.10--c:Eastern Kingdoms,48.95,63.89
     .subzone 1583 >>Entrez dans le Sommet du pic Rochenoire
     >>|cRXP_WARN_Il s'agit un donjon de 10 joueurs. Vous ou quelqu'un dans votre groupe devez avoir le|r |T133343:0|t[|cRXP_LOOT_Sceau d'ascension|r] |cRXP_WARN_pour pouvoir entrer dans le Sommet du pic Rochenoire|r
 step
@@ -2235,7 +2235,7 @@ step
     #completewith next
     .subzone 254 >>Voyagez vers le |cFFfa9602Mont Rochenoire|r
 step
-    .goto Eastern Kingdoms,48.90,63.93
+    .goto 1463/0,-741.73,-8117.82--c:Eastern Kingdoms,48.90,63.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Bodley|r
     .use 22115 >>|cRXP_WARN_Utilisez le|r |T133878:0|t[Révélateur de fantômes extradimensionnel] |cRXP_WARN_pour révéler|r |cRXP_FRIENDLY_Bodley|r.
     .turnin 8996 >>Rendez la quête Retourner voir Bodley

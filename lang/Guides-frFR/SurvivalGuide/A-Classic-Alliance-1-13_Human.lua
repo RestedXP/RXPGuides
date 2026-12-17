@@ -531,7 +531,7 @@ step
 step
     #completewith next
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
+    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -553,12 +553,12 @@ step
     .goto Elwynn Forest,42.357,89.373
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Joshua Maclure|r
     .target Joshua Maclure
-    .vendor >>|cRXP_BUY_Achetez autant de|r [Lait glacé] que vous le pouvez << Priest/Warlock/Mage
+    .vendor >>|cRXP_BUY_Achetez autant de|r [Lait frais] que vous le pouvez << Priest/Warlock/Mage
     .vendor >>Vendez tout ce dont nous n'avez pas besoin << !Priest !Warlock !Mage
 step
     #completewith next
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
+    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -591,7 +591,7 @@ step
 step
     #completewith next
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
+    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -606,7 +606,7 @@ step
 step
     #completewith KillGoldtooth
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
+    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -627,7 +627,7 @@ step
 step
     #completewith next
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
+    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -644,7 +644,7 @@ step
     .goto Elwynn Forest,37.71,83.76,25,0
     .goto Elwynn Forest,40.5,82.3
     >>Tuez les |cRXP_ENEMY_Kobold Tunnelers|r et les |cRXP_ENEMY_Kobold Miners|r. Dépouillez-les pour leur |cRXP_LOOT_Candles|r and |cRXP_LOOT_Dust|r
-    >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Pierre à aiguiser brute] << Warrior/Rogue
+    >>Si vous ramassez des |cRXP_LOOT_[Rough Stones]|r transformez-les en [Rough Sharpening Stones] << Warrior/Rogue
     >>Si vous récupérez les moindres |cRXP_LOOT_[Rough Stones]|r transformez-les en [Caillou brute] << Paladin
     .complete 60,1 --Kobold Candle (8)
     .complete 47,1 --Gold Dust (10)
@@ -1289,7 +1289,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step
     .goto Westfall,56.327,47.520
@@ -1499,7 +1499,7 @@ step << Warlock
     .goto StormwindClassic,26.3,79.5,18,0
     .goto StormwindClassic,25.154,77.406
     >>Descendez tout en bas de l'Agneau assassiné
-    .cast 7728 >> Utilisez l'[Echarpe de pierre de sang] pour invoquer un |cRXP_ENEMY_Summoned Voidwalker|r
+    .cast 7728 >> Utilisez l'[Echarte de pierre de sang] pour invoquer un |cRXP_ENEMY_Summoned Voidwalker|r
     .use 6928
 step << Warlock
     .goto StormwindClassic,25.154,77.406
@@ -1781,7 +1781,7 @@ step
     .goto Dun Morogh,69.084,56.330
     .target +Foreman Stonebrow
 step << Warrior/Paladin/Rogue
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dank Coupebruine|r.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dank Drizzlecut|r
     .goto Dun Morogh,69.324,55.456
     .train 2575 >>Apprenez [Minage]
 step << Warrior/Paladin/Rogue
@@ -1790,7 +1790,7 @@ step
     .goto Dun Morogh,70.7,56.4,40,0
     .goto Dun Morogh,70.62,52.39,25,0
     .goto Dun Morogh,70.7,56.4
-    >>Tuez les |cRXP_ENEMY_Rockjaw Skullthumpers|r et les |cRXP_ENEMY_Rockjaw Bonesnappers|r
+    >>Tuez les |cRXP_ENEMY_Brise-crânes Mâcherocs|r et les |cRXP_ENEMY_Briseurs d'os Mâcherocs|r
     .complete 432,1 --Kill Rockjaw Skullthumper (x6)
     .mob +Rockjaw Skullthumper
     .complete 433,1 --Kill Rockjaw Bonesnapper (x10)
@@ -2250,7 +2250,7 @@ step
     .turnin 1338 >> Rendez la quête La mission de Foudrepique
 step << Rogue
     .goto StormwindClassic,74.65,52.83
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne l'homme de la nuit|r
     .trainer >> Apprenez vos sorts de classe
     .target Osborne the Night Man
 step << Warrior

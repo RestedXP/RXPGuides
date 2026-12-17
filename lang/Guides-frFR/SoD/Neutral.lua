@@ -687,7 +687,7 @@ RXPGuides.RegisterGuide([[
 step
     #season 2
     #completewith next
-    .zone Hillsbrad Foothills >>Voyagez aux Contreforts d'Hillsbrad (par exemple, depuis Undercity en passant par la Forêt des Pins-Aagentés) << Horde
+    .zone Hillsbrad Foothills >>Voyagez aux Contreforts d'Hillsbrad (par exemple, depuis Undercity en passant par la Forêt des Pins-Argentés) << Horde
     .zone Hillsbrad Foothills >>Voyagez aux Contreforts d'Hillsbrad (par exemple, allez au nord depuis les Paluns) << Alliance
 step
     #season 2

@@ -526,7 +526,7 @@ step << NightElf Warrior
     .target Ilsa Corbin
 step << NightElf Rogue
     .goto StormwindClassic,74.64,52.82
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Osborne l'homme de la nuit|r
     .trainer >> Apprenez vos sorts de classe
     .target Osborne the Night Man
 step << NightElf Hunter
@@ -964,7 +964,7 @@ step
     .goto Darkshore,42.92,62.50,50,0
     .goto Darkshore,43.30,58.70
     >>Tuez |cRXP_ENEMY_Anaya Dawnrunner|r. Dépouillez-la pour son |cRXP_LOOT_Pendentif|r
-    >>|cRXP_ENEMY_Anaya Dawnrunner|r patrouille dans Ameth'Aran. Elle a un temps de respawn très long et si vous ne la trouvez pas, vous pouvez passer cette étape
+    >>|cRXP_ENEMY_Anaya Coursaurore|r |cRXP_WARN_patrouille dans Ameth'Aran. Elle a un temps de respawn très long et si vous ne la trouvez pas, vous pouvez passer cette étape|r
     .complete 963,1
     .unitscan Anaya Dawnrunner
 step

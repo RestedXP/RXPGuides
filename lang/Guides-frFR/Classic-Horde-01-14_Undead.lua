@@ -593,13 +593,13 @@ step
     #xprate <1.5
     #softcore
     #completewith Scavenging
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step
     #xprate >1.49
     #softcore
     #completewith NightWebH
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step << Warlock
     #softcore
@@ -689,7 +689,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step
     .goto Tirisfal Glades,31.17,65.08
@@ -900,6 +900,13 @@ step
     .home >> Liez votre Pierre de Foyer à Brill
     .target Innkeeper Renee
     .bindlocation 2119
+step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Innkeeper Renee|r
+    .turnin 8 >>Rendez la quête Un marché de voleur
+    .target Innkeeper Renee
+    .isOnQuest 8
 step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
@@ -1223,7 +1230,8 @@ step
     #completewith BrillTurnin1
     .hs >> Utilisez votre Pierre de foyer pour revenir à Brill
     .subzoneskip 159
-    .bindlocation 1497,1
+    .subzoneskip 2119
+    .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
     #hardcore
@@ -1519,7 +1527,7 @@ step
     #xprate <1.5
     #softcore
     #completewith NewPlague1
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #label NewPlague1
     .goto Tirisfal Glades,59.45,52.40
@@ -1892,7 +1900,7 @@ step
     #softcore
     #completewith Brill3
     .goto Tirisfal Glades,64.50,29.41
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     >>|cRXP_WARN_Assurez-vous de mourir sur la flèche (ou à l'ouest de celle-ci)|r
 step
     #label DoomedWeed
@@ -2372,7 +2380,7 @@ step
 step
     #softcore
     #completewith FoodandWater2
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     .goto Tirisfal Glades,58.20,51.44
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Dillinger|r
@@ -3160,6 +3168,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> Utilisez votre Pierre de foyer pour revenir à Brill
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step
@@ -4168,7 +4177,7 @@ step
 step
     #softcore
     #completewith ProveyourWorth
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #hardcore
     #completewith next
@@ -4379,7 +4388,7 @@ step
 step
     #softcore
     #completewith ArugalTurnin
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #hardcore
     #completewith next
@@ -4538,7 +4547,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #xprate <1.5
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez au |cRXP_FRIENDLY_Prêtre des ombres Allister|r et à |cRXP_FRIENDLY_Dalar|r
@@ -6337,13 +6346,13 @@ step
     #xprate <1.5
     #softcore
     #completewith Scavenging
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step
     #xprate >1.49
     #softcore
     #completewith NightWebH
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step << Warlock
     #softcore
@@ -6421,7 +6430,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .target Gardien des âmes
 step
     .goto Tirisfal Glades,31.17,65.08
@@ -6627,6 +6636,13 @@ step
     .home >> Liez votre Pierre de Foyer à Brill
     .target Innkeeper Renee
     .bindlocation 2119
+step
+    #optional
+    .goto Tirisfal Glades,61.71,52.06
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Innkeeper Renee|r
+    .turnin 8 >>Rendez la quête Un marché de voleur
+    .target Innkeeper Renee
+    .isOnQuest 8
 step
     #xprate >1.49
     .goto Tirisfal Glades,61.89,52.73
@@ -6942,13 +6958,13 @@ step
     #completewith BrillTurnin1
     .hs >> Utilisez votre Pierre de foyer pour revenir à Brill
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step
     #hardcore
     #completewith BrillTurnin1
     .subzone 159 >> Retournez à Brill
-    .subzoneskip 159
     .cooldown item,6948,<0
 step
     #softcore
@@ -7252,7 +7268,7 @@ step
     #xprate <1.5
     #softcore
     #completewith NewPlague1
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #label NewPlague1
     #optional
@@ -7660,7 +7676,7 @@ step
     #softcore
     #completewith DoomedWeed
     .goto Tirisfal Glades,64.50,29.41
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     >>|cRXP_WARN_Assurez-vous de mourir sur la flèche (ou à l'ouest de celle-ci)|r
 step << skip
     #label DoomedWeed
@@ -8218,8 +8234,9 @@ step << skip
     #completewith FoodandWater2
     .hs >> Utilisez votre Pierre de foyer pour revenir à Brill
     .subzoneskip 159
-    .cooldown item,6948,>0,1
+    .subzoneskip 2119
     .bindlocation 2119,1
+    .cooldown item,6948,>0,1
 step << skip
     #xprate <1.5
     #hardcore
@@ -8237,7 +8254,7 @@ step
     #xprate <2.1
     #softcore
     #completewith FoodandWater2
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #xprate <2.1
     .goto Tirisfal Glades,58.20,51.44
@@ -8818,11 +8835,13 @@ step << Mage
     #label AtWarS
     #softcore
     #completewith AtWarS
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #completewith AgamandStart
     #xprate >2.09
     .hs >>Utilisez votre Pierre de foyer pour revenir à Brill
+    .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
 step
     #optional
@@ -8976,7 +8995,7 @@ step
     #xprate >2.09
     #softcore
     #completewith FoodandWater2
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #xprate >2.09
     .goto Tirisfal Glades,58.20,51.44
@@ -9366,6 +9385,7 @@ step
     #completewith ANewPlagueFinal
     .hs >> Utilisez votre Pierre de foyer pour revenir à Brill
     .subzoneskip 159
+    .subzoneskip 2119
     .bindlocation 2119,1
     .cooldown item,6948,>0,1
 step

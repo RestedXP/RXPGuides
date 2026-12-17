@@ -6515,7 +6515,7 @@ step << Alliance
 step << Alliance
     .subzoneskip 16679,1
     .goto 2521,65.55,50.35
-    .subzone 16630 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r
+    .subzone 16630 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
 step << Alliance
     .subzoneskip 16630,1
     .goto 2521,69.11,51.19,10,0
@@ -6546,7 +6546,7 @@ step << Alliance
 step << Alliance
     .goto 2521,75.09,53.25
     .subzoneskip 16630,1
-    .subzone 16638 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r
+    .subzone 16638 >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
 step << Alliance
     .goto 2521,66.63,79.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Elaadrin Trombecalme|r.
@@ -6769,13 +6769,13 @@ step << Alliance
     .target Denaaris Stargale::259084
     .accept 94947 >>Acceptez la quête Bienvenue sur Azeroth
 step << Alliance Druid
-    .goto 1416/0,385.700,385.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à l' |cRXP_FRIENDLY_Archimage Ansirem Runeweaver::2543|r.
+    .goto 1416/0,455.400,444.700
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Alfina Nightgaze|r.
     .accept 94912 >>Acceptez la quête Enfant de la nature
-    .target Archmage Ansirem Runeweaver::2543
+    .target Alfina Nightgaze
 step << Alliance
     .goto 1416/0,445.93,450.00
-    >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r
+    >>|TInterface/cursor/crosshair/interact.blp:20|tCliquez sur le |cRXP_PICK_Portail|r.
     .complete 94947,1 --Take the Skyborne Portal to Stormwind
 step << Alliance Druid
     .goto 1453/0,1100.200,-8776.400
@@ -7207,6 +7207,7 @@ step << Horde
 step << Horde
     .goto 1454/1,-4466.800,1954.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kor'geld::3348|r
+    >>|cRXP_WARN_Il se trouve sur le chemin supérieur de La Herse|r
     .accept 97242 >>Acceptez la quête Le mélange de Yelmak
     .target Kor'geld::3348
 step << Horde
@@ -7424,7 +7425,7 @@ step << Horde !Hunter
     .goto 1420/0,-130.500,1907.800
     >>Tuez les |cRXP_ENEMY_Massacreurs sombres::275437|r et les |cRXP_ENEMY_Néophytes sombres|r. Dépouillez-les pour leur |cRXP_LOOT_Fragment de cristal nécrotique|r
     >>Les |cRXP_LOOT_Fragments de cristal nécrotiques|r |cRXP_WARN_peuvent aussi se ramasser au sol|r
-    >>|cRXP_WARN_Soyez prudent ! Ces mobs frappent fort. Les |cRXP_ENEMY_Massacreurs sombres::275437|r ont aussi une capacité instantanée infligeant 50-70 dégâts|r
+    >>|cRXP_WARN_Faites attention ! Ces mobs frappent fort. |cRXP_ENEMY_Dark Enforcers::275437|r ont également une capacité à incantation instantanée infligeant 35-40 de dégâts|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer::275437
     .complete 96897,1 --|8/8 Dark Neophyte slain

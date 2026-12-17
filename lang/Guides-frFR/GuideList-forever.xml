@@ -25,6 +25,7 @@
 	<Script file="forever\dungeon\Horde-1-12_Mulgore.lua"/>
 	<Script file="forever\dungeon\Horde-12-22_Barrens.lua"/>
 	<Script file="forever\Forever-0.5.lua"/>
+	<Script file="forever\Forever-Attunements.lua"/>
 	<Script file="SurvivalGuide\A-Classic-Alliance-1-10_NightElf.lua"/>
 	<Script file="SurvivalGuide\A-Classic-Alliance-1-13_Human.lua"/>
 	<Script file="SurvivalGuide\A-Classic-Alliance-1-14_DwarfGnome.lua"/>

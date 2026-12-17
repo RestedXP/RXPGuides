@@ -853,7 +853,7 @@ step
     #softcore
     #completewith RazorHill1
     .goto 1411/1,-4326.01,-41.23
-    .deathskip >>Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >>Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     >>|cRXP_WARN_Assurez-vous d'être à l'emplacement qu'indique la flèche lorsque vous mourez !|r
     .target Gardien des âmes
 step
@@ -2570,7 +2570,7 @@ step
     .target Xar'Ti
 step
     #completewith QuilboarsScouts
-    +|cRXP_WARN_Mettez dans vos barres votre|r |T133728:0|t[Crâne au faible rougeoiement] |cRXP_WARN_et la|r |T134712:0|t[Colle très collante]. |cRXP_WARN_Gardez-les pour les situations d'urgence|r
+    +Mettez dans vos barres votre [Crâne au faible rougeoiement] et la [Colle très collante]. Gardez-les pour les situations d'urgence
 step
     .goto 1411/1,-4715.100,-599.500
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ukor|r
@@ -2911,7 +2911,7 @@ step
 step << Hunter/Shaman
     #softcore
     .goto 1411/1,-4449.74,1188.64
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
     .isQuestComplete 806
     .xp >10,1
 step << Hunter/Shaman
@@ -2967,6 +2967,7 @@ step << Hunter/Shaman
 step << Hunter/Shaman
     .goto 1454/1,-4568.100,1855.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kamari|r
+    >>|cRXP_WARN_Il se trouve sur le chemin supérieur de La Herse|r
     .turnin 96877 >>Rendez la quête Le sabot d’Halikor
     .target Kamari
     .isOnQuest 96877
@@ -3248,7 +3249,7 @@ step << Shaman
     .target Telf Joolam
 step << Shaman
     #completewith MargozTurnIn
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step << Hunter
     #completewith MargozTurnIn
     +Domptez un |cRXP_ENEMY_Venomtail Scorpid|r
@@ -3330,7 +3331,7 @@ step
 step
     #softcore
     #completewith SecuringLinesTurnIn
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     #hardcore
     #completewith next
@@ -3384,7 +3385,7 @@ step
 step
     #softcore
     #completewith next
-    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r
+    .deathskip >> Mourez et ressuscitez au |cRXP_FRIENDLY_Gardien des âmes|r.
 step
     .goto 1411/1,-4414.500,999.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rezlak|r
@@ -3544,6 +3545,7 @@ step
 step
     .goto 1454/1,-4568.100,1855.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Kamari|r
+    >>|cRXP_WARN_Il se trouve sur le chemin supérieur de La Herse|r
     .turnin 96877 >>Rendez la quête Le sabot d’Halikor
     .target Kamari
     .isOnQuest 96877
@@ -3964,7 +3966,7 @@ step
     .goto 1420/0,-130.500,1907.800
     >>Tuez les |cRXP_ENEMY_Massacreurs sombres|r et les |cRXP_ENEMY_Néophytes sombres|r. Dépouillez-les pour leur |cRXP_LOOT_Fragment de cristal nécrotique|r
     >>Les |cRXP_LOOT_Fragments de cristal nécrotiques|r |cRXP_WARN_peuvent aussi se ramasser au sol|r
-    >>|cRXP_WARN_Soyez prudent ! Ces mobs frappent fort. Les |cRXP_ENEMY_Massacreurs sombres|r ont aussi une capacité instantanée infligeant 50-70 dégâts|r
+    >>|cRXP_WARN_Attention ! Ces créatures frappent fort. Les |cRXP_ENEMY_Dark Enforcers|r possèdent également une capacité à lancement instantané infligeant 35-40 dégâts|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain
