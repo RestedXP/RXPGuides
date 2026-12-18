@@ -119,9 +119,9 @@ step << !Priest !Rogue
 --	.accept 3118 >> Accept Encrypted Sigil << Rogue
 	.accept 3119 >> Accept Hallowed Sigil << Priest
 	.accept 3120 >> Accept Verdant Sigil << Druid
-step << !Hunter !Druid !Warrior
+step << !Hunter !Druid !Warrior !Priest !Rogue
     #completewith next
-    >>Kill |cRXP_ENEMY_Thistle Boars|r on the way to Iverron. You don't have to complete this now
+    >>Kill |cRXP_ENEMY_Thistle Boars|r on the way to |cRXP_FRIENDLY_Iverron|r. You don't have to complete this now
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob +Thistle Boar
 step << !Hunter !Druid !Warrior
@@ -163,7 +163,7 @@ step << Druid
     .mob Grellkin
 step << Druid
     #completewith next
-    >>Kill |cRXP_ENEMY_Thistle Boars|r on the way to Iverron. You don't have to complete this now
+    >>Kill |cRXP_ENEMY_Thistle Boars|r on the way to |cRXP_FRIENDLY_Iverron|r. You don't have to complete this now
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob +Thistle Boar
 step << Druid
@@ -285,7 +285,7 @@ step
     .turnin 97977 >>Turn in Nature's Call
 step
     #completewith next
-    >>Kill |cRXP_ENEMY_Thistle Boars|r on the way to Iverron. You don't have to complete this now
+    >>Kill |cRXP_ENEMY_Thistle Boars|r on the way to |cRXP_FRIENDLY_Iverron|r. You don't have to complete this now
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob +Thistle Boar
 step
@@ -321,7 +321,7 @@ step << Hunter/Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.05
 step
     #completewith next
-    >>Kill |cRXP_ENEMY_Thistle Boars|r on the way to Iverron. You don't have to complete this now
+    >>Kill |cRXP_ENEMY_Thistle Boars|r on the way to |cRXP_FRIENDLY_Iverron|r. You don't have to complete this now
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob +Thistle Boar
 step
@@ -375,7 +375,7 @@ step
     .goto 1438/1,764.68,10711.31
 	.use 5185 >> |cRXP_WARN_Use the|r |T134776:0|t[Crystal Phial] |cRXP_WARN_at the Moonwell|r
     .complete 921,1 --Collect Filled Crystal Phial (x1)
-step << Hunter/Druid/Warrior/Priest
+step
     .goto 1438/1,769.77,10673.98
     >>Kill |cRXP_ENEMY_Mangy Nightsabers|r and |cRXP_ENEMY_Thistle Boars|r
     .complete 457,1 --Kill Mangy Nightsaber (x7)
