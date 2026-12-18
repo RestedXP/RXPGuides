@@ -233,6 +233,17 @@ function addon.ForEachInventoryItem(func, includeKeyring)
     end
 end
 
+function addon.CatalogInventory()
+    local itemList = {}
+    addon.ForEachInventoryItem(function(id, invSlot, bag, slot)
+        local itemData = addon.GetItemData(id)
+        table.insert(itemList, {name = itemData and itemData.name, texture = itemData and itemData.itemIcon,
+                                invSlot = invSlot, bag = bag, slot = slot, id = id})
+    end)
+
+    return itemList
+end
+
 function addon.PickupContainerItem(bag, slot)
     return PickupContainerItem(bag, slot)
 end
@@ -1009,19 +1020,6 @@ function addon.inventoryManager:UpdateBagButton(button, bag, slot)
     else
         self:HideJunkIcon(button)
     end
-end
-
-function addon.inventoryManager:CatalogInventory()
-    local itemList = {}
-    if not self:IsFeatureEnabled() then return itemList end
-
-    addon.ForEachInventoryItem(function(id, invSlot, bag, slot)
-        local itemData = addon.GetItemData(id)
-        table.insert(itemList, {name = itemData and itemData.name, texture = itemData and itemData.itemIcon,
-                                invSlot = invSlot, bag = bag, slot = slot, id = id})
-    end)
-
-    return itemList
 end
 
 function addon.inventoryManager:GetBagItemFrame(bag, slot)
