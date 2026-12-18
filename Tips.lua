@@ -10,7 +10,6 @@ local IsSpellKnown = C_Spell and C_Spell.IsSpellKnown or _G.IsSpellKnown
 local IsPlayerSpell = C_Spell and C_Spell.IsPlayerSpell or _G.IsPlayerSpell
 local GetTime, GetMirrorTimerProgress = _G.GetTime, _G.GetMirrorTimerProgress
 local UnitHealth, UnitHealthMax, UnitIsDead = _G.UnitHealth, _G.UnitHealthMax, _G.UnitIsDead
-local CreateCurve = issecretvalue and UnitHealthPercent and C_CurveUtil and C_CurveUtil.CreateCurve
 local HasAction, GetActionInfo, GetMacroSpell = HasAction, GetActionInfo, GetMacroSpell
 local IsOnBarOrSpecialBar = C_ActionBar.IsOnBarOrSpecialBar
 local tinsert, fmt = tinsert, string.format
@@ -60,7 +59,7 @@ end
 
 -- EmergencyActions requires UnitHealth and UnitMaxHealth to not be secret
 function addon.tips:CanEmergencyActions()
-    return not CreateCurve
+    return addon.settings.profile.enableTips and addon.emergencyItems ~= nil and addon.emergencySpells ~= nil
 end
 
 function addon.tips:PLAYER_STARTED_MOVING()
