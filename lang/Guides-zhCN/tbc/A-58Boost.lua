@@ -33,7 +33,7 @@ step
     .target 杜加尔·朗德瑞克
 step
     .goto Burning Steppes,85.820,68.948
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫林迪斯·河角|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_赫林迪斯·河角|r 对话
     .accept 4182 >> 接任务 黑龙的威胁
     .target 赫林迪斯·河角
 step
@@ -48,17 +48,17 @@ step
     .goto Burning Steppes,90.6,43.6,70,0
     >>击杀 |cRXP_ENEMY_黑色小龙|r, |cRXP_ENEMY_黑色龙兽|r, |cRXP_ENEMY_黑色龙裔|r 和一条 |cRXP_ENEMY_黑色幼龙|r
     .complete 4182,1 -- Black Broodling slain (15)
-    .mob +Black Broodling
+    .mob +黑色小龙
     .complete 4182,2 -- Black Dragonspawn slain (10)
-    .mob +Black Dragonspawn
+    .mob +黑色龙人
     .complete 4182,4 -- Black Wyrmkin slain (4)
-    .mob +Black Wyrmkin
+    .mob +黑色龙人
     .complete 4182,3 -- Black Drake slain
-    .mob +Black Drake
+    .mob +黑色幼龙
     .isOnQuest 4182
 step
     .goto Burning Steppes,85.820,68.948
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫林迪斯·河角|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_赫林迪斯·河角|r 对话
     .turnin 4182 >> 交任务 黑龙的威胁
     .accept 4183 >> 接任务 真正的主人
     .target 赫林迪斯·河角
@@ -176,7 +176,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_银色黎明军官普尔哈特|r 对话
     .accept 5401 >> 接任务 银色黎明委任徽章
     .turnin 5401 >> 交任务 银色黎明委任徽章
-    .target Argent Officer Pureheart
+    .target 银色黎明军官普尔哈特
 step
     #completewith ADC
     .cast 17670 >> |cRXP_WARN_装备|r |T133440:0|t[银色黎明委任徽章] |cRXP_WARN_开始收集|r |T133447:0|t[天灾石]
@@ -258,9 +258,9 @@ step
     .goto Western Plaguelands,50.01,76.90
     >>击杀 |cRXP_ENEMY_骷髅剥皮者|r 和 |cRXP_ENEMY_被奴役的食尸鬼|r
     .complete 5092,1 -- Skeletal Flayer slain (10)
-    .mob +Skeletal Flayer
+    .mob +骷髅剥皮者
     .complete 5092,2 -- Slavering Ghoul slain (10)
-    .mob +Slavering Ghoul
+    .mob +被奴役的食尸鬼
 step
     .goto Western Plaguelands,49.2,78.6
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛莱恩·雷德帕斯|r 对话
@@ -271,7 +271,7 @@ step
     .goto Western Plaguelands,42.702,84.031
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_指挥官阿什拉姆·瓦罗菲斯特|r 对话
     .turnin 5092 >> 交任务 扫清道路
-    .accept 5215 >> 接受任务 瘟疫之锅
+    .accept 5215 >> 接任务 瘟疫之锅
     .accept 5097 >> 接受任务 标记哨塔
     .target 指挥官阿什拉姆·瓦罗菲斯特
 step
@@ -392,10 +392,10 @@ step
     .goto Western Plaguelands,48.115,49.814
     >>击杀 |cRXP_ENEMY_农夫达尔松|r。·拾取他身上的 |cRXP_LOOT_达尔松橱柜钥匙|r
     .collect 12739,1,5060,1 --Collect Dalson Cabinet Key (x1)
-    .mob Farmer Dalson
+    .mob 农夫达尔松
 step
     .goto Western Plaguelands,47.353,49.626
-    >>在房子的楼上点击 |cRXP_PICK_锁住的柜橱|r
+    >>点击 |cRXP_PICK_锁住的柜橱|r 在房子的楼上
     .turnin 5060 >> 交任务 被锁起来的农夫
 step
     .goto Western Plaguelands,46.156,52.427
@@ -431,11 +431,11 @@ step
     .complete 6004,1 --Scarlet Medic (2)
     .mob 血色医者
     .complete 6004,2 --Scarlet Hunter (2)
-    .mob +Scarlet Hunter
+    .mob +血色猎人
     .complete 6004,3 --Scarlet Mage (2)
-    .mob +Scarlet Mage
+    .mob +血色法师
     .complete 6004,4 --Scarlet Knight (2)
-    .mob +Scarlet Knight
+    .mob +血色骑士
 step
     .goto Western Plaguelands,51.923,28.062
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_科尔斯塔·迪普沙东|r 对话
@@ -482,7 +482,7 @@ step
     >>|cRXP_WARN_你要么选择直接冲到塔顶然后跳下去要么一路清怪清上去|r
     >>|cRXP_WARN_躲避 |cRXP_ENEMY_保卫者洛瑞克|r 他是一个在壁炉谷巡逻的强大精英怪|r
     .complete 6025,1 -- Overlook Hearthglen from a high vantage point
-    .unitscan High Protector Lorik
+    .unitscan 保卫者洛瑞克
 step
     .goto Western Plaguelands,51.923,28.062
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_科尔斯塔·迪普沙东|r 对话
@@ -513,8 +513,8 @@ step
     #completewith CountingTime
     >>击杀 |cRXP_ENEMY_骷髅刽子手|r 和 |cRXP_ENEMY_骷髅侍僧|r。拾取他们的 |cRXP_LOOT_骸骨碎片|r
     .complete 5537,1 -- Collect Skeletal Fragments (x15)
-    .mob Skeletal Executioner
-    .mob Skeletal Acolyte
+    .mob 骷髅刽子手
+    .mob 骷髅侍僧
 step
     .goto Western Plaguelands,39.456,66.760
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_克罗米|r 在楼上对话
@@ -531,7 +531,7 @@ step
     >>|cRXP_WARN_多只 |cRXP_ENEMY_时光寄生虫|r 会同时刷新，而且一旦一只死掉，另外一只就会瞬间刷新。他们会不断对你释放|r |T136091:0|t[减速术] |cRXP_WARN_大幅降低你的移动和攻击速度|r
     >>|cRXP_WARN_这些 |cRXP_ENEMY_寄生虫|r 不会游泳！如果数量太多让你难以招架，你可以尝试跑进|r |T135861:0|t[|cRXP_LOOT_水里|r] |cRXP_WARN_让它们脱战|r
     .complete 4971,1 -- Temporal Parasite slain (15)
-    .mob Temporal Parasite
+    .mob 时光寄生虫
 step
     #label CountingTime
     .isQuestTurnedIn 4971
@@ -555,8 +555,8 @@ step
     .goto Western Plaguelands,39.8,67.4,70,0
     >>击杀 |cRXP_ENEMY_骷髅刽子手|r 和 |cRXP_ENEMY_骷髅侍僧|r。拾取他们的 |cRXP_LOOT_骸骨碎片|r
     .complete 5537,1 -- Collect Skeletal Fragments (x15)
-    .mob Skeletal Executioner
-    .mob Skeletal Acolyte
+    .mob 骷髅刽子手
+    .mob 骷髅侍僧
 step
     .goto Western Plaguelands,53.020,65.718
     >>点击 |cRXP_PICK_瘟疫之锅|r
@@ -585,7 +585,7 @@ step
     .goto Western Plaguelands,66.0,55.6,70,0
     .goto Western Plaguelands,60.8,50.8,70,0
     >>击杀 |cRXP_ENEMY_生病的灰熊|r
-    >>|cRXP_ENEMY_生病的灰熊|r |cRXP_WARN_和|cRXP_ENEMY_天灾潜伏者|r 共享刷新。你可能需要击杀它们来强制 |cRXP_ENEMY_生病的灰熊|r 刷新|r
+    >>|cRXP_ENEMY_生病的灰熊|r |cRXP_WARN_和共享刷新 |cRXP_ENEMY_天灾潜伏者|r. 你需要击杀它们来强制 |cRXP_ENEMY_生病的灰熊|r 刷新|r
     .complete 4985,1 -- Diseased Grizzly slain (8)
     .unitscan 生病的灰熊
 step

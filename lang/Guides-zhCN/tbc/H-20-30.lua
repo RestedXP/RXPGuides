@@ -272,7 +272,7 @@ step
     .goto The Barrens,62.37,37.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_麦伯克|r 对话
     .accept 865 >>接受任务 一定是因为角
-    .accept 1069 >>接受任务 深苔蜘蛛的卵
+    .accept 1069 >>接受任务深苔蜘蛛的卵
     .target 麦伯克·米希瑞克斯
 step << !Tauren
     #xprate >1.49
@@ -861,7 +861,7 @@ step
     .goto The Barrens,52.26,31.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_图加|r 对话
     .turnin 877 >>交任务死水绿洲
-    .accept 880 >>接受任务变异的生物
+    .accept 880 >>接受任务 变异的生物
     .target 图加·符文图腾
     .dungeon WC
 step
@@ -889,7 +889,7 @@ step
     .goto The Barrens,52.26,31.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_图加|r 对话
     .turnin 880 >>交任务变异的生物
-    .accept 1489 >>接受任务哈缪尔·符文图腾
+    .accept 1489 >>接受任务 哈缪尔·符文图腾
     .accept 3301 >>接受任务茉拉·符文图腾
     .target 图加·符文图腾
     .dungeon WC
@@ -1062,7 +1062,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_雷霆崖信使斯塔德尔|r对话
 	>>|cRXP_WARN_他在台地附近巡逻，所以你可能需要四处寻找他|r
     .accept 742 >>接受任务灰谷狩猎
-	.unitscan Bluff Runner Windstrider
+	.unitscan 雷霆崖信使斯塔德尔
     .isNotOnQuest 6382
     .isNotOnQuest 235
 step << !Tauren
@@ -1129,7 +1129,7 @@ step
     .goto Thunder Bluff,75.65,31.57
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_纳拉|r 对话
     .turnin 1490 >> 交任务纳拉·蛮鬃
-    .accept 914 >> 接受任务 尖牙德鲁伊
+    .accept 914 >> 接受任务尖牙德鲁伊
     .target 纳拉·蛮鬃
     .dungeon WC
 step << Druid
@@ -1393,7 +1393,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_雷霆崖信使斯塔德尔|r对话
 	>>|cRXP_WARN_他在台地附近巡逻，所以你可能需要四处寻找他|r
     .accept 742 >>接受任务灰谷狩猎
-	.unitscan Bluff Runner Windstrider
+	.unitscan 雷霆崖信使斯塔德尔
     .isNotOnQuest 6382
     .isNotOnQuest 235
 step
@@ -2373,7 +2373,7 @@ step
     #completewith EnterBFD
     .goto Ashenvale,11.56,34.29,0
     >>|cRXP_WARN_可选择返回佐拉姆加前哨站与|r |cRXP_FRIENDLY_耶努萨克雷|r |cRXP_WARN_对话，接取另一个黑暗深渊的后续任务|r
-    .turnin 6564 >>交任务上古之神的仆从
+    .turnin 6564 >>交任务  上古之神的仆从
     .accept 6565 >>接受任务上古之神的仆从
     .target 耶努萨克雷
     .dungeon BFD
@@ -2518,7 +2518,7 @@ step
     #completewith EnterBFD
     .goto Ashenvale,11.56,34.29,0
     >>|cRXP_WARN_可选择返回佐拉姆加前哨站与|r |cRXP_FRIENDLY_耶努萨克雷|r |cRXP_WARN_对话，接取另一个黑暗深渊的后续任务|r
-    .turnin 6564 >>交任务上古之神的仆从
+    .turnin 6564 >>交任务  上古之神的仆从
     .accept 6565 >>接受任务上古之神的仆从
     .target 耶努萨克雷
     .dungeon BFD
@@ -2609,7 +2609,7 @@ step
     .goto Ashenvale,11.56,34.29
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_耶努萨克雷|r 对话
     .turnin 6563 >>交任务阿库麦尔的精华
-    .turnin 6564 >>交任务上古之神的仆从
+    .turnin 6564 >>交任务  上古之神的仆从
     .target 耶努萨克雷
 step
     .goto Ashenvale,11.56,34.29
@@ -4541,7 +4541,7 @@ step
     .goto Orgrimmar,55.59,62.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨苏恩|r 对话
     >>|cRXP_BUY_如果拍卖行有货|r |cRXP_BUY_，直接购买剩下的|r |T134332:0|t[伐木机操作手册的书页] --Shredder Operating Manual Page 1-12
-    >>|cRXP_WARN_把它们组合成|r |T133677:0|t[|cRXP_LOOT_伐木机操作手册|r]
+    >>|cRXP_WARN_Combine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r] (NOT TRANSLATED IN :zhCN YET)
     >>|cRXP_WARN_如果你无法获得全部，请跳过次步骤|r
 	.target 拍卖师萨苏恩
     .collect 16642,1,6504,1 --Shredder Operating Manual - Chapter 1
@@ -6940,7 +6940,7 @@ step
     .isQuestAvailable 4904,1151,5088,5147
 step
     .goto Thunder Bluff,61.53,80.92
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_梅洛|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_梅洛|r 对话
     .turnin 1131 >> 交任务钢齿土狼
     .accept 1136 >> 接受任务 霜喉雪人
     .target 梅洛·石蹄
@@ -7985,7 +7985,7 @@ step
     .dungeon GNOMER
 step
     .goto Stranglethorn Vale,27.60,77.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斯库提 |r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斯库提|r 对话
     .turnin 2842 >>交任务主工程师斯库提
     .accept 2843 >>接受任务出发！诺莫瑞根！
     .target 斯库提
@@ -7993,7 +7993,7 @@ step
     .dungeon GNOMER
 step
     .goto Stranglethorn Vale,27.60,77.48
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斯库提 |r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斯库提|r 对话
     .turnin 2843 >>交任务出发！诺莫瑞根！
     .target 斯库提
     .dungeon GNOMER

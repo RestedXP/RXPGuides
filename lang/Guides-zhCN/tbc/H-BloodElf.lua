@@ -243,7 +243,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亚斯米|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:血契]|cRXP_BUY_从她那里|r
     .collect 16321,1,8327,1 --Grimoire of Blood Pact (1)
-    .target Yasmine Teli'Larien
+    .target +赫米特·奈辛瓦里
     .train 6307,1 --Blood Pact (Rank 1)
 step
     #label Collars
@@ -647,7 +647,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto Eversong Woods,47.26,46.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_魔导师亚隆尼斯|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r (NOT TRANSLATED IN :zhCN YET)
     .accept 8472 >> 接受任务 失效的傀儡
     .target 魔导师亚隆尼斯
 step
@@ -823,7 +823,7 @@ step
     .complete 8472,1 --Collect Arcane Core (x6)
     .mob 奥术巡逻者
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_魔导师亚隆尼斯|r, |cRXP_FRIENDLY_坎雷中士|r, 和 |cRXP_FRIENDLY_艾尔杜·炙痕|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r (NOT TRANSLATED IN :zhCN YET)
     .turnin 8472 >> 交任务 失效的傀儡
     .accept 8895 >> 接受任务 送往北部圣殿的信
     .target 魔导师亚隆尼斯
@@ -881,7 +881,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_戴丝特拉|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:火焰箭 (等级2)]|cRXP_BUY_从她那里|r
     .collect 16302,1,8491,1 --Grimoire of Firebolt Rank 2
-    .target Daestra
+    .target 元素师鲁艾普
 	.xp <8,1
     .train 7799,1
 step << Rogue/Warrior
@@ -1254,7 +1254,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_戴丝特拉|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:火焰箭 (等级2)]|cRXP_BUY_从她那里|r
     .collect 16302,1,8491,1 --Grimoire of Firebolt Rank 2
-    .target Daestra
+    .target 小萨鲁法尔
     .train 7799,1
 step << Undead Warrior/Rogue
     .goto Eversong Woods,48.49,45.91
@@ -6402,7 +6402,7 @@ step << Warlock TBC
     >>|cRXP_BUY_从他那里购买|r |T133738:0|t[牺牲魔典]|cRXP_BUY_和|r |T133738:0|t[吞噬暗影魔典]|cRXP_BUY_|r
     .collect 16351,1,9220,1 --Collect Grimoire of Sacrifice (x1)
     .collect 16357,1,9220,1 --Collect Grimoire of Consume Shadows (x1)
-    .target Torian
+    .target 欧玛利·萨普纳波
     .train 20381,1
 step << Warlock TBC
     #optional
@@ -6410,7 +6410,7 @@ step << Warlock TBC
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_托利安|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[牺牲魔典]|cRXP_BUY_从他那里|r
     .collect 16351,1,9220,1 --Collect Grimoire of Sacrifice (x1)
-    .target Torian
+    .target 灼烧小鬼
     .train 20381,1
 step << Warlock TBC
     #optional
@@ -8994,7 +8994,7 @@ step << Warlock TBC
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_托利安|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[折磨魔典 (等级2)]|cRXP_BUY_从他那里|r
     .collect 16346,1,496,1 --Grimoire of Torment Rank 2
-    .target Torian
+    .target 杀死 灵岩巨人
     .train 20317,1
 step << Warlock TBC
     #optional

@@ -7,7 +7,7 @@ RXPGuides.RegisterGuide([[
 #group RXP 燃烧的远征 生存指南 (联盟)
 #subgroup RXP 生存指南 1-20级
 #name 1-10级 丹莫罗
-#next 10-12 Elwynn Forest
+#next 10-12 艾尔文森林
 
 step << !Gnome !Dwarf
     #sticky
@@ -28,11 +28,11 @@ step << Warrior
     >>|cRXP_WARN_你会学习|r |T132333:0|t[战斗怒吼] |cRXP_WARN_从而加快前期升级速度|r
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格伦德尔·哈金|r 对话
     .vendor >> 出售垃圾物品
-    .target +Grundel Harkin
+    .target 施放 |T135764:0|t[传送: Theramore]
     .goto Dun Morogh,28.793,67.838
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_斯兰·库尔曼|r 对话
     .train 6673 >>学习 |T132333:0|t[战斗怒吼]
-    .target +Thran Khorman
+    .target |Tinterface/worldmap/chatbubble_64grey.blp:20|t在塔顶与 Lady 吉安娜·普罗德摩尔 对话
     .goto Dun Morogh,28.832,67.242
     .mob 蓬毛幼狼
     .mob 蓬毛森林狼
@@ -91,7 +91,7 @@ step << Warlock
     .goto Dun Morogh,29.0,81.2,60,0
     .goto Dun Morogh,30.1,82.4
     .complete 1599,1 --Collect Feather Charm (x3)
-    .mob Frostmane Novice
+    .mob 进入矿道地铁。乘坐地铁前往铁炉堡。
 step << Warlock
     --#hardcore
     #completewith next
@@ -389,13 +389,13 @@ step << !Paladin !Mage !Warlock
     .turnin 3365 >> 交任务 归还酒杯
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_巡山人萨鲁斯|r 对话
-    .target Mountaineer Thalos
+    .target 装备 |T135139:0|t[漆木魔杖]
     .goto Dun Morogh,33.484,71.841
     .turnin 282 >> 交任务 森内尔的观察站
     .accept 420 >> 接受任务 森内尔的观察站
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_汉兹·跳链|r对话
-    .target Hands Springsprocket
+    .target |Tinterface/worldmap/chatbubble_64grey.blp:20|t到楼下与 海格纳·快斧 对话
     .goto Dun Morogh,33.847,72.236
     .accept 2160 >> 接受任务 塔诺克的补给品
 step
@@ -568,7 +568,7 @@ step
     .accept 313 >> 接受任务 灰色洞穴
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_贝尔丁·钢架|r 对话
-    .target Beldin Steelgrill
+    .target |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 拜雷·石衣 对话
     .goto Dun Morogh,50.443,49.092
     .turnin 400 >> 交任务 贝尔丁的工具
 step
@@ -1129,7 +1129,7 @@ step
     .mob 麻风侏儒
 step
     #era
-    .xp 9 >> 刷怪到9级
+    .xp 9 >> 刷怪升到9级
 step
     #completewith next
     .goto Dun Morogh,24.509,50.831,20 >> 进入霜鬃巨魔要塞
@@ -1401,14 +1401,14 @@ step
     .accept 1338 >> 接受任务 卡尔·雷矛的订单
     .target 巡山人雷矛
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
     .target 索格拉姆·伯雷森
     .goto Loch Modan,33.938,50.954
     .turnin 6387 >> 交任务 荣誉学员
     .accept 6391 >> 接受任务 飞往铁炉堡
 step
     .goto Loch Modan,33.938,50.954
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_索格拉姆·伯雷森|r 对话
     .fly Ironforge >> 飞往铁炉堡
     .target 索格拉姆·伯雷森
     .zoneskip Loch Modan,1
@@ -1425,7 +1425,7 @@ step << Rogue
     .turnin -2218 >> 交任务 救赎之路
     .target 霍夫丹·黑须
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_格莱斯·瑟登|r 对话
     .target 格莱斯·瑟登
     .goto Ironforge,55.501,47.742
     .turnin 6388 >> 交任务 格莱斯·瑟登
@@ -1461,7 +1461,7 @@ RXPGuides.RegisterGuide([[
 #defaultfor Gnome/Dwarf
 #group RXP 燃烧的远征 生存指南 (联盟)
 #subgroup RXP 生存指南 1-20级
-#name 10-12 Elwynn Forest
+#name 10-12 艾尔文森林
 #next 12-14级 黑海岸
 
 step
@@ -1607,7 +1607,7 @@ step << Rogue
     .itemcount 851,1
 step
     .goto StormwindClassic,66.277,62.137
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_杜加尔·朗德瑞克|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_杜加尔·朗德瑞克|r 对话
     .fp Stormwind >> 获取暴风城的飞行路径
     .target 杜加尔·朗德瑞克
 step
@@ -1675,7 +1675,7 @@ step
 step
     .goto Elwynn Forest,34.486,84.252
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_波尼斯·斯通菲尔德姑妈|r 对话
-    >>|cRXP_WARN_Skip the turn in for now if you don't have enough [|cRXP_LOOT_Chunks of Boar Meat|r]|r
+    >>|cRXP_WARN_如果你还没有足够的 [|cRXP_LOOT_Chunks of 野猪 肉|r]，暂时跳过交任务|r
     .turnin 86 >> 交任务 比利的馅饼
     .isQuestComplete 86
     .target 波尼斯·斯通菲尔德姑妈
@@ -1695,7 +1695,7 @@ step
     .mob 狗头人矿工
 step
     .goto Elwynn Forest,40.5,82.3
-    >>|cRXP_WARN_进入并探察法戈第矿洞|r
+    >>|cRXP_WARN_进入并且探察法戈第矿洞|r
     .complete 62,1 --Scout Through the Fargodeep Mine
 step
     .goto Elwynn Forest,40.5,82.3,25,0
@@ -1960,7 +1960,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_黑暗缚灵者加科因|r 对话
     .target 黑暗缚灵者加科因
     .goto StormwindClassic,25.25,78.59
-    .turnin 1689 >> 交任务誓缚
+    .turnin 1689 >> 交任务 誓缚
 step
     #completewith next
     .goto Elwynn Forest,42.20,66.00,100 >> 前往金雾村
@@ -2046,8 +2046,8 @@ step << Dwarf Paladin
     .goto Elwynn Forest,25.2,92.7,70,0
     .goto Elwynn Forest,27.0,93.9,70,0
     .goto Elwynn Forest,25.9,93.9
-    >>Kill |cRXP_ENEMY_Riverpaw Runts|r and |cRXP_ENEMY_Riverpaw Outrunners|r. Loot them for their |T132889:0|t[Linen Cloth]
-    >>|cRXP_WARN_You need 10 for an upcoming Paladin class quest|r
+    >>杀死 |cRXP_ENEMY_Riverpaw 小鬼|r 和 |cRXP_ENEMY_Riverpaw Outrunners|r。拾取他们的 |T132889:0|t[亚麻布]
+    >>|cRXP_WARN_你需要10个，用于即将到来的 迪菲亚兄弟会 职业任务|r
     .collect 2589,10,1648,1,1 << Dwarf Paladin -- Linen Cloth (10)
     .mob 矮小的河爪豺狼人
     .mob 河爪豺狼人前锋
@@ -2057,20 +2057,20 @@ step
     .zone Westfall >> 前往西部荒野
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_农夫法布隆|r 对话
-    .target Farmer Furlbrow
+    .target 接受任务 安斯雷姆的钥匙
     .goto Westfall,59.95,19.35
     .turnin 184 >> 交任务 法布隆的地契
     .isOnQuest 184
 step
     #label WestEntry
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_弗娜·法布隆|r 对话
-    >>|cRXP_WARN_Don't accept the other quests|r
+    >>|cRXP_WARN_不要接受其他任务|r
     .accept 36 >> 接受任务 杂味炖肉
     .goto Westfall,59.92,19.42
-	.target Verna Furlbrow
+	.target 大法师安斯雷姆·鲁因
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_萨尔玛·萨丁|r 对话
-    >>|cRXP_WARN_Don't accept the other quests|r
+    >>|cRXP_WARN_不要接受其他任务|r
     .target 萨尔玛·萨丁
     .goto Westfall,56.40,30.50
     .turnin 36 >> 交任务 杂味炖肉

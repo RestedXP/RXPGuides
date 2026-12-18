@@ -7,7 +7,7 @@ RXPGuides.RegisterGuide([[
 #name 14-16级 贫瘠之地
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
-#next 16-18 Ghostlands
+#next 16-18 幽魂之地
 
 step << BloodElf/Undead
     #completewith next
@@ -33,8 +33,8 @@ step << BloodElf/Undead
 step << BloodElf/Undead
     .goto Durotar,55.94,74.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_沃纳尔|r 对话
-    >>|cRXP_WARN_This is a low level quest that rewards 10x|r |T134712:0|t[Really Sticky Glue] |cRXP_WARN_(10 second instant root on enemy). This is extremely valuable when in dangerous situations, it could save your life!|r
-    >>|cRXP_WARN_Skip this step if you do not wish to get it|r
+    >>|cRXP_WARN_这是一个低等级任务，奖励10个|r |T134712:0|t[Really Sticky Glue] |cRXP_WARN_（对敌方的造成10秒的瞬间束缚）。这在危险情况下非常有价值，可以救你的生命！|r
+    >>|cRXP_WARN_如果你不想获得它，请跳过此步骤|r
     .accept 818 >>接受任务 沃纳尔大师
     .target 沃纳尔大师
 step << BloodElf/Undead
@@ -57,7 +57,7 @@ step << BloodElf/Undead
 step << BloodElf/Undead
     .goto Durotar,55.94,74.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_沃纳尔|r 对话
-    >>|cRXP_WARN_Skip this step if you do not wish to get it|r
+    >>|cRXP_WARN_如果你不想获得它，请跳过此步骤|r
     .turnin 818 >>交任务 沃纳尔大师
     .target 沃纳尔大师
     .isQuestComplete 818
@@ -560,7 +560,7 @@ step << skip --Orc Rogue/Troll Rogue
 	>>杀死 |cRXP_ENEMY_塔赞|r。从他身上拾取战利品 |cRXP_LOOT_背包|r
     >>|cRXP_WARN_他会在山上来回巡逻|r
 	.complete 1963,1 --Tazan's Satchel (1)
-    .unitscan Tazan
+    .unitscan 督工格林加尔
 step
     #label BaronLongshore
     #loop
@@ -593,7 +593,7 @@ step << skip --Orc Rogue/Troll Rogue
 	>>杀死 |cRXP_ENEMY_塔赞|r。从他身上拾取战利品 |cRXP_LOOT_背包|r
     >>|cRXP_WARN_他会在山上来回巡逻|r
 	.complete 1963,1 --Tazan's Satchel (1)
-    .unitscan Tazan
+    .unitscan +莫尔葛空间主宰
 step
     .goto The Barrens,62.68,36.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_加兹鲁维|r 对话
@@ -781,7 +781,7 @@ step
     .goto The Barrens,51.50,30.87
     .turnin 845 >>交任务  斑马的威胁
     .turnin 842 >>交任务 十字路口征兵 << Tauren
-    .accept 903 >>接受任务 猎杀雌狮
+    .accept 903 >>接受任务 草原上的徘徊者
     .target 瑟格拉·黑棘
     .goto The Barrens,52.23,31.00
 step << Hunter
@@ -854,7 +854,7 @@ step
 step
     .goto The Barrens,45.35,28.41
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷戈萨|r 对话
-    .turnin 850 >>交任务科卡尔首领
+    .turnin 850 >>交任务  科卡尔首领
     .accept 851 >>接受任务 狂热的维罗戈
     .target 雷戈萨·死门
 step
@@ -863,19 +863,19 @@ step
 step
     .goto The Barrens,51.44,30.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫布瑞姆|r 对话
-    .turnin 848 >> 交任务 菌类孢子
+    .turnin 848 >> 交任务  菌类孢子
     .target 药剂师赫布瑞姆
 step
     .goto The Barrens,52.24,31.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_瑟格拉|r 对话
-    .turnin 903 >>交任务  猎杀雌狮
+    .turnin 903 >>交任务 草原上的徘徊者
     .accept 881 >>接受任务 埃其亚基
     .target 瑟格拉·黑棘
 step
     #label CrossRoads3
     .goto The Barrens,52.26,31.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_图加|r 对话
-    .turnin 870 >> 交任务 遗忘之池
+    .turnin 870 >> 交任务  遗忘之池
     .accept 877 >> 接受任务 死水绿洲
     .target 图加·符文图腾
 step
@@ -1035,7 +1035,7 @@ step << !Undead !BloodElf
     .goto The Barrens,62.37,37.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_麦伯克|r 对话
     .accept 865 >>接受任务 一定是因为角
-    .accept 1069 >>接受任务 深苔蜘蛛的卵
+    .accept 1069 >>接受任务深苔蜘蛛的卵
     .target 麦伯克·米希瑞克斯
 step << !Undead !BloodElf
     #completewith EcheyakeeTurnin
@@ -1091,7 +1091,7 @@ step << Undead/BloodElf
     .goto The Barrens,62.37,37.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_麦伯克|r 对话
     .accept 865 >>接受任务 一定是因为角
-    .accept 1069 >>接受任务 深苔蜘蛛的卵
+    .accept 1069 >>接受任务深苔蜘蛛的卵
     .target 麦伯克·米希瑞克斯
 step << !BloodElf/Undead
     #completewith BarrensEnd

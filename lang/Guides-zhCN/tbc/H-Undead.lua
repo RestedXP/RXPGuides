@@ -139,7 +139,7 @@ step << Warlock
     #completewith next
     +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r。拾取它们的掉落物，直到你获得价值 25 铜币的可出售物品(包括你的护甲)|r
     .mob 无脑的僵尸
-    .mob Wretched Zombie
+    .mob 丑陋的僵尸
     .money >0.0025
 step << Warlock
     .goto Tirisfal Glades,32.23,65.59,8,0
@@ -180,12 +180,12 @@ step
     .complete 364,1 --Kill Mindless Zombie (x8)
     .mob 无脑的僵尸
     .complete 364,2 --Kill Wretched Zombie (x8)
-    .mob +Wretched Zombie
+    .mob 丑陋的僵尸
 step << Mage/Warlock/Priest
     #completewith Vendor2
     +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r。拾取它们的掉落物，直到你获得价值 33铜币的可出售物品(包括你的护甲)|r
     .mob 无脑的僵尸
-    .mob Wretched Zombie
+    .mob 丑陋的僵尸
     .money >0.0033
 step << Mage/Warlock/Priest
     .goto Tirisfal Glades,32.23,65.59,8,0
@@ -801,7 +801,7 @@ step << Priest
     .accept 5650 >> 接受任务 黑暗之衣
     .train 2052 >> 学习 |T135929:0|t[次级治疗术 等级 2 ]
     .train 1243 >> 学习 |T135987:0|t[真言术：韧]
-    .target Dark Cleric Beryl
+    .target 黑暗牧师贝里尔
     .train 2052,1
     .train 1243,1
 step << Priest
@@ -812,7 +812,7 @@ step << Priest
     .turnin 5651 >> 交任务 黑暗的恩赐
     .accept 5650 >> 接受任务 黑暗之衣
     .train 1243 >> 学习 |T135987:0|t[真言术：韧]
-    .target Dark Cleric Beryl
+    .target 黑暗牧师贝里尔
     .train 1243,1
 step << Priest
     .goto Tirisfal Glades,61.99,52.19,6,0
@@ -822,7 +822,7 @@ step << Priest
     .turnin 5651 >> 交任务 黑暗的恩赐
     .accept 5650 >> 接受任务 黑暗之衣
     .train 2052 >> 学习 |T135929:0|t[次级治疗术 等级 2 ]
-    .target Dark Cleric Beryl
+    .target 黑暗牧师贝里尔
     .train 2052,1
 step << Priest
     .goto Tirisfal Glades,61.99,52.19,6,0
@@ -831,7 +831,7 @@ step << Priest
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_黑暗牧师贝里尔|r 对话
     .turnin 5651 >> 交任务 黑暗的恩赐
     .accept 5650 >> 接受任务 黑暗之衣
-    .target Dark Cleric Beryl
+    .target 黑暗牧师贝里尔
 step << Priest
     #completewith next
     .goto Tirisfal Glades,61.75,52.72,8,0
@@ -855,7 +855,7 @@ step << Priest
     .goto Tirisfal Glades,59.18,46.49
     >>先为 |cRXP_FRIENDLY_科尔|r 治疗，然后对其施放 真言术:韧
     .complete 5650,1 --Heal and fortify Deathguard Kel
-    .target Deathguard Kel
+    .target 亡灵卫兵科尔
 step << Priest
     #completewith next
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
@@ -867,7 +867,7 @@ step << Priest
     .goto Tirisfal Glades,61.57,52.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_黑暗牧师贝里尔|r 对话
     .turnin 5650 >> 交任务 黑暗之衣
-    .target Dark Cleric Beryl
+    .target 黑暗牧师贝里尔
 step << Warlock
     #completewith UCHome << Warlock
     #completewith PorttoSilvermoon << !Warlock

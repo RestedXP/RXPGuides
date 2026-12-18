@@ -30,7 +30,7 @@ step << Warlock
     .goto Durotar,42.59,69.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_鲁赞|r 对话
     .accept 1485 >>接受任务 邪灵劣魔
-    .target Ruzan
+    .target 虚空猎手纳乌希思
 step << Warrior/Shaman
     .goto Durotar,42.59,67.35
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_多克纳|r 对话
@@ -221,7 +221,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_鲁赞|r 对话
     .turnin 1485 >>交任务 邪灵劣魔
     .accept 1499 >>接受任务 邪灵劣魔
-    .target Ruzan
+    .target 节点亲王哈拉迈德的影像
 step << Warlock
     #completewith Gornek2
     .cast 688 >>|cRXP_WARN_施放|r |T136218:0|t[召唤小鬼]
@@ -1158,7 +1158,7 @@ step
     .goto Durotar,55.72,79.62,40,0
     .goto Durotar,54.23,82.26,40,0
     .goto Durotar,52.20,83.00,40,0
-    >>沿着海滩往下跑。击杀|cRXP_ENEMY_海浪蟹|r和|cRXP_ENEMY_龙虾人|r。拾取它们的|cRXP_LOOT_蟹胶|r 和 |cRXP_LOOT_眼球|r。你不需要在这里完成这一步。
+    >>沿着海滩前进。击杀 |cRXP_ENEMY_海蟹|r 和 |cRXP_ENEMY_龙虾人|r，拾取它们掉落的 |cRXP_LOOT_粘液|r 和 |cRXP_LOOT_眼睛|r。你不需要在这里完成这一步。
     .complete 818,2 --Crawler Mucus (8)
     .mob 海浪蟹
     .mob 成熟海浪蟹
@@ -2597,7 +2597,7 @@ step << skip --Orc Rogue/Troll Rogue
     .goto Orgrimmar,42.75,53.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_瑟祖克|r 对话
 	.accept 1963 >> 接受任务 碎手氏族
-    .target Therzok
+    .target 装备你的普通 |T133127:0|t[经典怀旧服 道具]
     --can't do this if ghostlands rogue q is done instead
 step << Orc Warlock
     #completewith SkullRockWarlock
@@ -2685,7 +2685,7 @@ step << Orc Warlock
 step << Orc Warlock
     .goto Orgrimmar,48.246,45.281
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|r |cRXP_FRIENDLY_甘鲁尔·血眼|r 对话
-    .turnin 1504 >>交任务誓缚
+    .turnin 1504 >>交任务 誓缚
     .target 甘鲁尔·血眼
 step << Orc Warlock
     .goto Orgrimmar,31.74,37.82
@@ -2800,7 +2800,7 @@ step
     .dungeon RFC
 step
     #completewith PorttoSilvermoon
-    .goto Undercity,62.0,11.3,18 >>Take the elevator back to the upper level and the go up the stairs toward the |cRXP_PICK_Orb of Translocation|r
+    .goto Undercity,62.0,11.3,18 >>乘电梯回到上一层，然后向着 |cRXP_PICK_传送宝珠|r 方向上楼梯
     .dungeon RFC
 step
     #completewith PorttoSilvermoon

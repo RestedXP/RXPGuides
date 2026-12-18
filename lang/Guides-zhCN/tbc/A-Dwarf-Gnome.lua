@@ -151,8 +151,8 @@ step << Warlock
     .mob 石腭穴居人
     .complete 170,2 --Kill Burly Rockjaw Trogg (x6)
     .mob 壮实的石腭穴居人
-    .mob *Ragged Young Wolf
-    .mob *Ragged Timber Wolf
+    .mob +主工程师特雷普
+    .mob +拉文德维尔
 step << Warlock
     #optional
     #label FrostmaneC
@@ -179,7 +179,7 @@ step << Warlock
     .goto 1426,30.216,80.254,40,0
     >>击杀洞穴里面的 |cRXP_ENEMY_霜鬃巨魔新兵|r 并拾取 |cRXP_LOOT_羽毛咒符|r
     .complete 1599,1 --Collect Feather Charm (x3)
-    .mob Frostmane Novice
+    .mob +大主教欧雷里斯
 step << Warlock
     #label BeginningsHS
     #completewith BeginningsEnd

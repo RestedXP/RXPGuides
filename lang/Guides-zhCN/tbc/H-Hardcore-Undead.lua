@@ -20,7 +20,7 @@ step
     #completewith next
     .goto Tirisfal Glades,30.04,72.78,8,0
     .goto Tirisfal Glades,30.27,72.78,8,0
-    .goto Tirisfal Glades,30.22,71.65,10 >> 从地穴跑出来，朝 |cRXP_FRIENDLY_摩尔多|r 方向前进
+    .goto Tirisfal Glades,30.22,71.65,10 >> 跑出地穴，朝 |cRXP_FRIENDLY_摩尔多|r 的方向前进
 step
     .goto Tirisfal Glades,30.22,71.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_莫多|r 对话
@@ -137,7 +137,7 @@ step << Warlock
     #completewith next
     +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r。拾取它们的掉落物，直到你获得价值 25 铜币的可出售物品(包括你的护甲)|r
     .mob 无脑的僵尸
-    .mob Wretched Zombie
+    .mob 管理者戴沃斯
     .money >0.0025
 step << Warlock
     .goto Tirisfal Glades,32.23,65.59,8,0
@@ -178,12 +178,12 @@ step
     .complete 364,1 --Kill Mindless Zombie (x8)
     .mob 无脑的僵尸
     .complete 364,2 --Kill Wretched Zombie (x8)
-    .mob +Wretched Zombie
+    .mob +法力搜寻者
 step << Mage/Warlock/Priest
     #completewith Vendor2
     +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r。拾取它们的掉落物，直到你获得价值 33铜币的可出售物品(包括你的护甲)|r
     .mob 无脑的僵尸
-    .mob Wretched Zombie
+    .mob 管理者戴沃斯
     .money >0.0033
 step << Mage/Warlock/Priest
     .goto Tirisfal Glades,32.23,65.59,8,0
@@ -296,7 +296,7 @@ step
     .xp 3+940 >>刷怪达到940+/1400经验 << Warrior/Rogue
     .xp 3+980 >>刷怪达到980+/1400经验 << !Warrior !Rogue
     .mob 无脑的僵尸
-    .mob Wretched Zombie
+    .mob 管理者戴沃斯
 step << Mage/Warlock/Priest
     .goto Tirisfal Glades,32.25,65.59,8,0
     .goto Tirisfal Glades,32.29,65.44
@@ -718,66 +718,66 @@ step << Priest
     .goto Tirisfal Glades,61.99,52.19,6,0
     .goto Tirisfal Glades,61.76,52.31,6,0
     .goto Tirisfal Glades,61.57,52.19
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Beryl|r upstairs
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Beryl|r 交谈
     .turnin 5651 >> 交任务 黑暗的恩赐
     .accept 5650 >> 接受任务 黑暗之衣
     .train 2052 >> 学习 |T135929:0|t[次级治疗术 等级 2 ]
     .train 1243 >> 学习 |T135987:0|t[真言术：韧]
-    .target Dark Cleric Beryl
+    .target 接受任务电磁冲击！
     .train 2052,1
     .train 1243,1
 step << Priest
     .goto Tirisfal Glades,61.99,52.19,6,0
     .goto Tirisfal Glades,61.76,52.31,6,0
     .goto Tirisfal Glades,61.57,52.19
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Beryl|r upstairs
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Beryl|r 交谈
     .turnin 5651 >> 交任务 黑暗的恩赐
     .accept 5650 >> 接受任务 黑暗之衣
     .train 1243 >> 学习 |T135987:0|t[真言术：韧]
-    .target Dark Cleric Beryl
+    .target +星界商人玛里德
     .train 1243,1
 step << Priest
     .goto Tirisfal Glades,61.99,52.19,6,0
     .goto Tirisfal Glades,61.76,52.31,6,0
     .goto Tirisfal Glades,61.57,52.19
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Beryl|r upstairs
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Beryl|r 交谈
     .turnin 5651 >> 交任务 黑暗的恩赐
     .accept 5650 >> 接受任务 黑暗之衣
     .train 2052 >> 学习 |T135929:0|t[次级治疗术 等级 2 ]
-    .target Dark Cleric Beryl
+    .target 接受任务 毁灭的材料
     .train 2052,1
 step << Priest
     .goto Tirisfal Glades,61.99,52.19,6,0
     .goto Tirisfal Glades,61.76,52.31,6,0
     .goto Tirisfal Glades,61.57,52.19
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Beryl|r upstairs
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Beryl|r 交谈
     .turnin 5651 >> 交任务 黑暗的恩赐
     .accept 5650 >> 接受任务 黑暗之衣
-    .target Dark Cleric Beryl
+    .target +达比雷教授
 step << Priest
     #completewith next
     .goto Tirisfal Glades,61.75,52.72,8,0
     .goto Tirisfal Glades,61.58,52.99,8 >>离开旅店
 step << Priest
-    .goto Tirisfal Glades,59.18,46.49,50 >>Travel toward |cRXP_FRIENDLY_Kel|r
+    .goto Tirisfal Glades,59.18,46.49,50 >>前去找 |cRXP_FRIENDLY_Kel|r
     .isOnQuest 5650
 step << Priest
     #sticky
     #label Kel1
     .goto Tirisfal Glades,59.18,46.49
-    .cast 2052 >> |cRXP_WARN_Cast|r |T135929:0|t[Lesser Heal Rank 2] |cRXP_WARN_on|r |cRXP_FRIENDLY_Kel|r
+    .cast 2052 >> |cRXP_WARN_施放|r |T135929:0|t[Lesser Heal Rank 2]|cRXP_WARN_on|r|cRXP_FRIENDLY_Kel|r
     .isOnQuest 5650
 step << Priest
     #sticky
     #requires Kel1
     #completewith next
     .goto Tirisfal Glades,59.18,46.49
-    .cast 1243 >> |cRXP_WARN_Cast|r |T135987:0|t[Power Word: Fortitude] |cRXP_WARN_on|r |cRXP_FRIENDLY_Kel|r
+    .cast 1243 >> |cRXP_WARN_施放|r |T135987:0|t[Power Word: Fortitude]|cRXP_WARN_on|r|cRXP_FRIENDLY_Kel|r
 step << Priest
     .goto Tirisfal Glades,59.18,46.49
-    >>Heal and then Fortify |cRXP_FRIENDLY_Kel|r
+    >>Heal 和 then Fortify |cRXP_FRIENDLY_Kel|r
     .complete 5650,1 --Heal and fortify Deathguard Kel
-    .target Deathguard Kel
+    .target 指挥官阿米尔
 step << Priest
     #completewith next
     .hs >> 炉石返回布瑞尔，提瑞斯法林地
@@ -787,9 +787,9 @@ step << Priest
     .goto Tirisfal Glades,61.99,52.19,6,0
     .goto Tirisfal Glades,61.76,52.31,6,0
     .goto Tirisfal Glades,61.57,52.19
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Beryl|r upstairs
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Beryl|r 交谈
     .turnin 5650 >> 交任务 黑暗之衣
-    .target Dark Cleric Beryl
+    .target +空灵尖啸者
 step
     #completewith next
     .goto Tirisfal Glades,61.75,52.72,8,0
