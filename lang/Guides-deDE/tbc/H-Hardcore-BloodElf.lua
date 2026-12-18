@@ -2,7 +2,7 @@ if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 1-6 Eversong Woods
 #version 7
@@ -600,7 +600,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 6-10 Eversong Woods
 #defaultfor BloodElf/Undead
@@ -610,7 +610,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto Eversong Woods,47.26,46.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Jaronis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r (NOT TRANSLATED IN :deDE YET)
     .accept 8472 >> Schwere Fehlfunktion annehmen
     .target Magister Jaronis
 step
@@ -784,7 +784,7 @@ step
     .complete 8472,1 --Collect Arcane Core (x6)
     .mob +Arcane Patroller
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, und |cRXP_FRIENDLY_Aeldon|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r (NOT TRANSLATED IN :deDE YET)
     .turnin 8472 >> Turn in Major Malfunction (NOT TRANSLATED IN :deDE YET)
     .accept 8895 >> Lieferung an das Sanktum des Nordens annehmen
     .target +Magister Jaronis
@@ -2073,7 +2073,7 @@ step << Mage
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 10-12 Eversong Woods
 #defaultfor !Tauren
@@ -3414,7 +3414,7 @@ step << !Undead Rogue
     #completewith Louis
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
 step << Rogue
     #optional
@@ -3545,7 +3545,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 12-14 Ghostlands
 #version 7
@@ -4593,7 +4593,7 @@ step << Druid
     .train 5178 >> Trainiere deine Klassenfähigkeiten
     .target Loganaar
 step << Orc/Troll/Tauren
-    .hs >>Ruhestein nach Das Wegekreuz
+    .hs >>Ruhestein nach Crossroads
     .bindlocation 380,1
     .zoneskip The Barrens
     .use 6948
@@ -4605,7 +4605,7 @@ step << Orc/Troll/Tauren
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 16-18 Ghostlands
 #version 7
@@ -5296,7 +5296,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 18-21 Ghostlands
 #version 7
@@ -7596,7 +7596,7 @@ step
 step << !Undead
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
 step << Mage
     #completewith next

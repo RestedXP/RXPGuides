@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name 1-6 Laubschattental
 #subgroup RestedXP Allianz 1-20
@@ -45,7 +45,7 @@ step << Hunter
 step << Hunter
     #xprate >1.49
     .goto Teldrassil,59.8,34.1
-    .xp 4-755 >> Farmt, bis ihr 755 EP von Stufe 4 entfernt seid (645/1400)
+    .xp 4-755 >> Farmt, bis ihr etwa 755xp von Stufe 4 entfernt seid (645/1400)
 step << Hunter
     .goto Teldrassil,54.593,32.992
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Iverron|r
@@ -128,7 +128,7 @@ step
 step
     .goto Teldrassil,59.306,41.091
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Keina|r
-	.vendor >> |cRXP_BUY_Kauft 3 Stapel von|r |T132382:0|t[Rough Pfeile] << Hunter
+	.vendor >> |cRXP_BUY_Kauft 3 Stapel|r |T132382:0|t[Rauer Pfeile] << Hunter
 	.vendor >> |cRXP_WARN_verkauft Schrott|r << !Hunter
     .target Keina
 step
@@ -311,7 +311,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name 6-11 Teldrassil
 #subgroup RestedXP Allianz 1-20

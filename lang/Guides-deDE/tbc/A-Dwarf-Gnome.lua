@@ -2,7 +2,7 @@ if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name 1-6 Dun Morogh
 #subgroup RestedXP Allianz 1-20
@@ -87,7 +87,7 @@ step
     .goto 1426,27.562,74.331,60,0
     .goto 1426,27.793,73.123,60,0
     .goto 1426,28.557,72.487,60,0
-    >>Tötet |cRXP_ENEMY_Ragged Young Wolves|r und |cRXP_ENEMY_Ragged Timber Wolves|r. Plündert sie für |cRXP_LOOT_Tough Wolf Fleisch|r
+    >>Tötet |cRXP_ENEMY_Struppige junge Wölfe|r und |cRXP_ENEMY_Struppige Waldwölfe|r. Plündert sie für ihr |cRXP_LOOT_Zähes Wolfsfleisch|r
     .complete 179,1 --Collect Tough Wolf Meat (x8)
     .mob Ragged Young Wolf
     .mob Ragged Timber Wolf
@@ -569,7 +569,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance !Hunter
 #name 6-11 Dun Morogh << !Hunter
 #displayname 6-12 Dun Morogh << Mage
@@ -2911,7 +2911,7 @@ step << Rogue/Warrior
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance Warlock
 #name 11-14 Elwynn Forest/Loch Modan
 #next 14-20 Bloodmyst
@@ -4187,7 +4187,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance Hunter
 #name 6-10 Dun Morogh (Hunter)
 #next 12-14 Darkshore

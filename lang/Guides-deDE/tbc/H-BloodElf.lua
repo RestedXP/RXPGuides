@@ -2,7 +2,7 @@ if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 1-6 Eversong Woods
 #version 7
@@ -635,7 +635,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 6-10 Eversong Woods
 #displayname 8-11 Eversong Woods << Orc Warrior/Troll Warrior
@@ -647,7 +647,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto Eversong Woods,47.26,46.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Jaronis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r (NOT TRANSLATED IN :deDE YET)
     .accept 8472 >> Schwere Fehlfunktion annehmen
     .target Magister Jaronis
 step
@@ -823,7 +823,7 @@ step
     .complete 8472,1 --Collect Arcane Core (x6)
     .mob +Arcane Patroller
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, und |cRXP_FRIENDLY_Aeldon|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r (NOT TRANSLATED IN :deDE YET)
     .turnin 8472 >> Turn in Major Malfunction (NOT TRANSLATED IN :deDE YET)
     .accept 8895 >> Lieferung an das Sanktum des Nordens annehmen
     .target +Magister Jaronis
@@ -2180,7 +2180,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #defaultfor !Shaman
 #name 10-12 Eversong Woods
@@ -3099,7 +3099,7 @@ step << !Undead Rogue
     #completewith Louis
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
 step << Rogue
     #optional
@@ -3489,7 +3489,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 12-16 Ghostlands
 #displayname 13-16 Ghostlands << Orc !Hunter !Warlock/Troll !Hunter
@@ -4558,7 +4558,7 @@ step << !Undead Rogue
     #optional
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
     .itemcount 2027,<2
     .money <0.7632 << Troll/Orc
@@ -4569,7 +4569,7 @@ step << !Undead Rogue
     #xprate <1.5
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
     .itemcount 2027,<1
     .money <0.3816 << Troll/Orc
@@ -5507,7 +5507,7 @@ step << !Undead Rogue
     #optional
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
     .itemcount 2027,<2
     .money <0.7632 << Troll/Orc
@@ -5517,7 +5517,7 @@ step << !Undead Rogue
 step << !Undead Rogue
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
     .itemcount 2027,<1
     .money <0.3816 << Troll/Orc
@@ -6244,7 +6244,7 @@ step << !Undead Rogue
     #optional
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
     .itemcount 2027,<2
     .money <0.7632 << Troll/Orc
@@ -6254,7 +6254,7 @@ step << !Undead Rogue
 step << !Undead Rogue
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
     .itemcount 2027,<1
     .money <0.3816 << Troll/Orc
@@ -6794,7 +6794,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 16-20 Ghostlands
 #defaultfor !Shaman
@@ -9179,7 +9179,7 @@ step
 step << !Undead
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
 step << Mage
     #completewith next

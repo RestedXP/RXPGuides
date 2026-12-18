@@ -2,7 +2,7 @@ if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 1-6 Durotar
 #displayname 1-7 Durotar << Orc !Warrior !Hunter !Shaman !Warlock/Troll !Warrior !Hunter !Shaman
@@ -1778,7 +1778,7 @@ step << !Shaman !Hunter !Warlock
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 6-10 Durotar
 #version 7
@@ -2027,7 +2027,7 @@ step
 step
     #xprate <1.5
     .goto Durotar,49.81,81.29
-    >>Verbrennt den |cRXP_PICK_Angriffsplan|r im Zelt auf dem Boden auf
+    >>Verbrennt den |cRXP_PICK_Angriffsplan|r im Zelt auf dem Boden
     .complete 786,1 --Attack Plan: Valley of Trials destroyed (1)
 step
     #xprate <1.5
@@ -3643,7 +3643,7 @@ step << Paladin
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 10-13 Durotar
 #version 7
@@ -4348,7 +4348,7 @@ step
     >>Tötet |cRXP_ENEMY_Gazz'uz|r. Plündert ihn für |T134085:0|t[|cRXP_LOOT_Auge des brennenden Schatten|r]
     >>|cRXP_WARN_Benutzt |T134085:0|t[|cRXP_LOOT_Auge des brennenden Schatten|r] um die Quest zu starten|r
     >>|cRXP_WARN_Ihr könnt zu Gewässern innerhalb der Höhle fliehen um dem|r Leerwandler|cRXP_ENEMY_ nach dem Töten von|r |cRXP_WARN_Gazz'uz|r |cRXP_ENEMY_zu entkommen|r
-    >>|cRXP_WARN_Be careful as he is difficult. You can skip this quest if you need|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Seid vorsichtig, da er schwierig ist. Ihr könnt diese Quest überspringen, falls nötig|r
     .collect 4903,1,832,1 --Collect Eye of Burning Shadow
     .accept 832 >>Akzeptiert die Quest Brennende Schatten
     .use 4903

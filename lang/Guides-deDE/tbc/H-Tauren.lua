@@ -2,7 +2,7 @@ if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 1-6 Mulgore
 #version 7
@@ -468,7 +468,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 6-10 Mulgore
 #version 7
@@ -2345,7 +2345,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name 10-13 Mulgore
 #version 7

@@ -2,7 +2,7 @@ if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 1-6 Mulgore
 #version 7
@@ -443,7 +443,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 6-12 Mulgore
 #version 7
@@ -1815,7 +1815,7 @@ step << !Druid
     #completewith ReturntoJahan
     .goto Thunder Bluff,47.00,49.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliegt nach Kreuzweg
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .zoneskip The Barrens
     .dungeon RFC !Hunter !Druid
@@ -1852,7 +1852,7 @@ step << Druid
     #completewith next
     .goto Thunder Bluff,47.00,49.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Tal|r
-    .fly Crossroads >>Fliegt nach Kreuzweg
+    .fly Crossroads >>Fliegt nach Crossroads
     .target Tal
     .zoneskip The Barrens
 step

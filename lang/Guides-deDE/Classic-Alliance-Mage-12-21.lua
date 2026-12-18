@@ -1172,5 +1172,5 @@ step
     >>Falls ihr nicht genug Fleisch habt, farmt auf dem Weg nach Dunkelhain einige Eber
 step
     .goto Redridge Mountains,6.50,91.18,90,0
-    .zone Duskwood >> Reist zum Dämmerwald
+    .zone Duskwood >> Lauf zum Teufelswald
 ]])

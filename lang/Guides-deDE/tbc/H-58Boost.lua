@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (H)
+#group RestedXP TBC Route (H)
 << Horde
 #name Boosted Character 58-60
 #subgroup RestedXP Horde Boosted 58-60
@@ -39,7 +39,7 @@ step << Mage
 step << Warlock
     .goto Orgrimmar,47.52,46.73
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Kurgul|r
-	.vendor >>Kauft irgendwelche Haustier-Verbesserungen, die ihr euch leisten könnt
+	.vendor >>Kauft irgendwelche Begleiter-Verbesserungen, die ihr euch leisten könnt
 	.target Kurgul
 step
     .goto Orgrimmar,54.65,67.65
@@ -77,7 +77,7 @@ step
     .isQuestAvailable 5211
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
 step
 	#completewith next

@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #xprate <1.5
 #name 23-24 Sumpfland
@@ -764,7 +764,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name 24-27 Redridge/Duskwood
 #subgroup RestedXP Allianz 20-30
@@ -2165,7 +2165,7 @@ step
     .goto Duskwood,18.37,56.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Jitters|r
     .turnin 453 >> Gebt die Quest Auf der Suche nach der Schattengestalt ab
-    .accept 268 >> Rückkehr zu Sven annehmen
+    .accept 268 >> Akzeptiert die Quest Rückkehr zu Sven
     .turnin 240 >> Gebt die Quest Rückkehr zu Jitters ab
     .target Jitters
 step
@@ -3082,7 +3082,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #xprate <1.5
 #name 30-30 Sumpfland/Hillsbrad
@@ -3862,12 +3862,12 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #xprate <1.5
 #name 30-32 Dämmerwald
 #subgroup RestedXP Allianz 20-30
-#next 32-33 Flimmern Flats
+#next 32-33 Die Schimmernde Ebene
 
 step
     .goto Ironforge,67.844,42.499
@@ -4296,12 +4296,12 @@ step << Shaman
     .target Felicia Maline
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
-    .use 6866 >> |cRXP_WARN_Use the|r |T133439:0|t[Symbol of Life] |cRXP_WARN_on|r |cRXP_FRIENDLY_Henze Faulk|r (NOT TRANSLATED IN :deDE YET)
+    .use 6866 >> |cRXP_WARN_Benutzt das|r |T133439:0|t[Symbol des Lebens] |cRXP_WARN_auf|r |cRXP_FRIENDLY_Henze Faulk|r
     .complete 1786,1 -- resurrect Henze Faulk in Elwynn.
     .target Henze Faulk
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Henze Faulk|r (NOT TRANSLATED IN :deDE YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Henze Faulk|r
     .turnin 1786 >>Gebt die Quest Der Foliant der Offenbarung ab
     .accept 1787 >>Akzeptiert die Quest Der Foliant der Offenbarung
     .target Henze Faulk
@@ -4310,7 +4310,7 @@ step << Human Paladin
     .goto Elwynn Forest,74.2,46.8,60,0
     .goto Elwynn Forest,76.6,53.6,60,0
     .goto Elwynn Forest,73.0,54.2,60,0
-    >>Kill |cRXP_ENEMY_Defias Rogue Wizards|r. Loot them for the |cRXP_LOOT_Defias Script|r (NOT TRANSLATED IN :deDE YET)
+    >>Tötet |cRXP_ENEMY_Abtrünniger Hexer der Defias|r. Plündert sie für die |cRXP_LOOT_Schrift der Defias|r
     .complete 1787,1 --Defias Script (1)
     .mob Defias Rogue Wizard
 step << !Shaman
@@ -5286,7 +5286,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 #name 28-30 Duskwood
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 #subgroup RestedXP Alliance 20-32
 #next 30-32 Hillsbrad
 #xprate >1.49
@@ -5512,12 +5512,12 @@ step << Shaman
     .target Felicia Maline
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
-    .use 6866 >> |cRXP_WARN_Use the|r |T133439:0|t[Symbol of Life] |cRXP_WARN_on|r |cRXP_FRIENDLY_Henze Faulk|r (NOT TRANSLATED IN :deDE YET)
+    .use 6866 >> |cRXP_WARN_Benutzt das|r |T133439:0|t[Symbol des Lebens] |cRXP_WARN_auf|r |cRXP_FRIENDLY_Henze Faulk|r
     .complete 1786,1 -- resurrect Henze Faulk in Elwynn.
     .target Henze Faulk
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Henze Faulk|r (NOT TRANSLATED IN :deDE YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Henze Faulk|r
     .turnin 1786 >>Gebt die Quest Der Foliant der Offenbarung ab
     .accept 1787 >>Akzeptiert die Quest Der Foliant der Offenbarung
     .target Henze Faulk
@@ -5526,7 +5526,7 @@ step << Human Paladin
     .goto Elwynn Forest,74.2,46.8,60,0
     .goto Elwynn Forest,76.6,53.6,60,0
     .goto Elwynn Forest,73.0,54.2,60,0
-    >>Kill |cRXP_ENEMY_Defias Rogue Wizards|r. Loot them for the |cRXP_LOOT_Defias Script|r (NOT TRANSLATED IN :deDE YET)
+    >>Tötet |cRXP_ENEMY_Abtrünniger Hexer der Defias|r. Plündert sie für die |cRXP_LOOT_Schrift der Defias|r
     .complete 1787,1 --Defias Script (1)
     .mob Defias Rogue Wizard
 step << !Shaman
@@ -6126,10 +6126,10 @@ RXPGuides.RegisterGuide([[
 #wotlk
 << Alliance
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 #subgroup RestedXP Alliance 20-32
 #name 30-32 Hillsbrad
-#next 32-33 Flimmern Flats
+#next 32-33 Die Schimmernde Ebene
 #xprate >1.49
 
 step

@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name Boosted Character 58-60
 #subgroup RestedXP Alliance Boosted 58-60
@@ -293,7 +293,7 @@ step
     .complete 5097,1 --Tower One marked
 step
     .goto Western Plaguelands,37.015,57.145
-    >>Kill |cRXP_ENEMY_Kessellord Gallenschlund|r. Loote ihn für den |cRXP_LOOT_Felstone Field Cauldron Key|r
+    >>Tötet |cRXP_ENEMY_Kessellord Gallenschlund|r. Plündert ihn für den |cRXP_LOOT_Kesselschlüssel: Teufelssteinfeld|r
     >>|cRXP_ENEMY_Kessellord Gallenschlund|r |cRXP_WARN_may spawn as you approach the|r |cRXP_PICK_Scourge Cauldron|r
     .complete 5216,1 -- Felstone Field Cauldron Key (1)
     .unitscan Cauldron Lord Bilemaw
@@ -364,22 +364,22 @@ step
     .goto Western Plaguelands,43.4,57.8,70,0
     .goto Western Plaguelands,46.6,40.4,70,0
     >>Tötet |cRXP_ENEMY_Kranke Wölfe|r
-    >>|cRXP_ENEMY_Diseased Wolves|r |cRXP_WARN_share spawns with |cRXP_ENEMY_Carrion Lurkers|r. You may need to kill them to force |cRXP_ENEMY_Diseased Wolves|r to spawn|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_ENEMY_Kranke Wölfe|r |cRXP_WARN_teilen ihre Spawnpunkte mit |cRXP_ENEMY_Aaslauerern|r. Ihr müsst sie möglicherweise töten, um die |cRXP_ENEMY_kranken Wölfe|r zum Spawnen zu zwingen|r
     .complete 4984,1 --Kill Diseased Wolf (x8)
     .unitscan Diseased Wolf
 step
     .goto Western Plaguelands,47.796,50.671
     >>|cRXP_WARN_Betretet Dalsons Tränenfeld|r
     >>Klickt |cRXP_PICK_Mrs. Dalsons Tagebuch|r auf dem Boden
-    .accept 5058 >> Mrs. Dalsons Tagebuch annehmen
-    .turnin 5058 >> Gebt die Quest Mrs. Dalsons Tagebuch ab
+    .accept 5058 >> Accept Mrs. Dalson's Diary (NOT TRANSLATED IN :deDE YET)
+    .turnin 5058 >> Turn in Mrs. Dalson's Diary (NOT TRANSLATED IN :deDE YET)
 step
     .goto Western Plaguelands,47.86,49.88,25,0
     .goto Western Plaguelands,48.48,51.56,25,0
     .goto Western Plaguelands,47.39,51.77,25,0
     .goto Western Plaguelands,46.64,49.21,25,0
     .goto Western Plaguelands,47.86,49.88
-    >>Kill the |cRXP_LOOT_Wandering Skeleton|r. Loot it for the |cRXP_LOOT_Dalson Outhouse Key|r (NOT TRANSLATED IN :deDE YET)
+    >>Tötet die |cRXP_LOOT_Wandernden Skelette|r. Plündert sie für |cRXP_LOOT_Dalsons Plumpskloschlüssel|r
     >>|cRXP_WARN_Die |cRXP_LOOT_Wandernden Skelette|r patroullieren um Dalsons Tränenfeld und Haus herum.|r
     .collect 12738,1,5060,1 --Collect Dalson Outhouse Key (x1)
     .unitscan Wandering Skeleton
@@ -399,8 +399,8 @@ step
     .turnin 5060 >> Gebt die Quest Weggeschlossen ab
 step
     .goto Western Plaguelands,46.156,52.427
-    >>Kill |cRXP_ENEMY_Kessellord Malvinius|r. Loote ihn für den |cRXP_LOOT_Dalson's Tears Cauldron Key|r
-    >>|cRXP_ENEMY_Kessellord Malvinius|r |cRXP_WARN_may spawn as you approach the|r |cRXP_PICK_Kessel|r
+    >>Tötet |cRXP_ENEMY_Kessellord Malvinius|r. Plündert ihn für den |cRXP_LOOT_Kesselschlüssel: Dalsons Tränenfeld|r
+    >>|cRXP_ENEMY_Kessellord Malvinius|r |cRXP_WARN_kann erscheinen wenn ihr euch dem|r |cRXP_PICK_Kessel|r nähert
     .complete 5219,1 -- Felstone Field Cauldron Key (1)
     .unitscan Cauldron Lord Malvinious
 step
@@ -527,7 +527,7 @@ step
     .goto Western Plaguelands,48.10,63.92,20,0
     .goto Western Plaguelands,48.06,66.18
     >>Töte |cRXP_ENEMY_Temporaler Parasit|r
-    .use 12627 >>|cRXP_WARN_Use the|r |T134229:0|t[Temporal Displacer] |cRXP_WARN_at the silos to make them spawn. If the silo isn't pulsing blue then it cannot spawn any|r |cRXP_ENEMY_Temporaler Parasit|r
+    .use 12627 >>|cRXP_WARN_Benutzt den|r |T134229:0|t[Temporalversetzer] |cRXP_WARN_an den Silos, um sie erscheinen zu lassen. Falls das Silo nicht blau pulsiert, erscheinen keine|r |cRXP_ENEMY_Temporalen Parasiten|r
     >>|cRXP_WARN_Multiple |cRXP_ENEMY_Temporaler Parasit|r can spawn at the same time, and once one dies, another one can instantly spawn. They will also keep casting|r |T136091:0|t[Slow] |cRXP_WARN_on you severely reducing your movement and attack speed|r
     >>|cRXP_WARN_Die |cRXP_ENEMY_Parasiten|r können nicht schwimmen! Wenn ihr überwältigt werdet, versucht in|r |T135861:0|t[|cRXP_LOOT_Wasser|r] |cRXP_WARN_zu laufen, um ihnen zu entkommen|r
     .complete 4971,1 -- Temporal Parasite slain (15)
@@ -585,7 +585,7 @@ step
     .goto Western Plaguelands,66.0,55.6,70,0
     .goto Western Plaguelands,60.8,50.8,70,0
     >>Tötet |cRXP_ENEMY_kranke Grizzlies|r
-    >>|cRXP_ENEMY_Verseucht Grizzlies|r |cRXP_WARN_teilen sich Spawnpunkte mit |cRXP_ENEMY_Seuche Lurkers|r. Ihr müsst sie möglicherweise töten, damit |cRXP_ENEMY_Verseucht Grizzlies|r erscheinen|r
+    >>|cRXP_ENEMY_Kranke Grizzlies|r |cRXP_WARN_teilen sich Spawns mit |cRXP_ENEMY_Seuchenlauerern|r. Möglicherweise müsst ihr sie töten, um |cRXP_ENEMY_Kranke Grizzlies|r zum Spawnen zu zwingen.|r
     .complete 4985,1 -- Diseased Grizzly slain (8)
     .unitscan Diseased Grizzly
 step

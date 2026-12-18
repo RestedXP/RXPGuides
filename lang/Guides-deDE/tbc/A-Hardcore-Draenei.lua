@@ -4,7 +4,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor Draenei
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 1-12 Azuremyst Isle
 #next 12-14 Darkshore
@@ -574,7 +574,7 @@ step << Hunter
 step << Shaman
     .goto Azuremyst Isle,49.579,53.107
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Nabek|r
-    >>|cRXP_BUY_Buy and equip a|r |T135145:0|t[Walking Stick] (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_BUY_Kauft und legt einen|r |T135145:0|t[Wanderstecken] an
     .collect 2495,1 --Walking Stick (1)
     .target Nabek
     .money <0.0480
@@ -752,7 +752,7 @@ step
 step << Hunter
     .goto Azuremyst Isle,49.780,51.938
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Acteon|r
-    .train 5116 >> Train |T135860:0|t[Concussive Shot] (NOT TRANSLATED IN :deDE YET)
+    .train 5116 >> Erlernt |T135860:0|t[Erschütternder Schuss]
     .train 14260 >> Train |T132223:0|t[Raptor Strike] (NOT TRANSLATED IN :deDE YET)
     .target Acteon
 step
@@ -1108,7 +1108,7 @@ step
     .goto Azuremyst Isle,47.110,50.603
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Exarch Menelaous|r
     .turnin 9602 >> Turn in Deliver Them From Evil... (NOT TRANSLATED IN :deDE YET)
-    .accept 9623 >> Reifer werden annehmen
+    .accept 9623 >> Akzeptiert die Quest Erwachsen werden
     .target Exarch Menelaous
 step
     .isOnQuest 9612
@@ -1204,7 +1204,7 @@ step << Hunter
 step
     .goto The Exodar,81.488,51.449
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Torallius the Pack Handler|r
-    .turnin 9623 >> Turn in Coming of Age (NOT TRANSLATED IN :deDE YET)
+    .turnin 9623 >> Gebt die Quest Erwachsen werden ab
     .accept 9625 >> Elekks sind starker Tobak annehmen
     .target Torallius the Pack Handler
 step << Hunter

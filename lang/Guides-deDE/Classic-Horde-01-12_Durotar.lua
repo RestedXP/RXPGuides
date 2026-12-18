@@ -649,7 +649,7 @@ step
     #requires Galgar << Warlock
     .goto Durotar,44.63,68.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thazz'ril|r
-    .accept 5441 >>Akzeptiert die Quest Faule Peons
+    .accept 5441 >>Annehmen Faule Peons
     .target Foreman Thazz'ril
 step << Priest
     #season 2
@@ -667,7 +667,7 @@ step << Priest
     .target Ken'jai
 step
     #completewith Sting
-    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
+    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
 step
     #completewith Tails
@@ -1109,7 +1109,7 @@ step
 	.goto Durotar,47.28,62.80,25,0
 	.goto Durotar,46.08,62.98,25,0
 	.goto Durotar,44.67,64.92,25,0
-    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
+    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
 step << !Warrior !Rogue !Shaman
     #optional
@@ -1359,8 +1359,8 @@ step
 step << Priest
     .goto Durotar,42.36,68.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ken'jai|r
-	.accept 5649 >> Akzeptiert die Quest Der Spiritualität geneigt
-	.train 591 >>Erlernt |T135924:0|t[Göttliche Pein]
+	.accept 5649 >> Annehmen Der Spiritualität geneigt
+	.train 591 >>Erlernt |T135924:0|t[Heilige Pein]
     .train 17 >>Erlernt |T135940:0|t[Machtwort: Schild]
     .target Ken'jai
 step << Mage
@@ -2191,7 +2191,7 @@ step
     .goto Durotar,59.94,57.61,5,0
     .goto Durotar,59.27,57.65
     >>|cRXP_WARN_Geht die Treppen in der Burg hinauf|r
-    >>Öffnet |cRXP_PICK_Benedicts Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
+    >>Öffnet |cRXP_PICK_Benedict's Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
     >>Benutzt den |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r] um die Quest zu starten
     .collect 4881,1,830 --Collect Aged Envelope (1)
     .accept 830 >>Akzeptiert die Quest Die Befehle des Admirals
@@ -3233,7 +3233,7 @@ step
     .mob +Razormane Battleguard
 step << Warrior/Shaman
     #xprate >1.49
-    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
+    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
     .zoneskip The Barrens
 step << Warrior/Shaman
     #xprate >1.49
@@ -3771,7 +3771,7 @@ RXPGuides.RegisterGuide([[
 #groupid RXP-SRGCE-H1
 #defaultfor Troll/Orc
 #next 10-12 Tirisfal << Troll Rogue/Orc Rogue/Orc Warlock/Troll Mage/Troll Priest
-#next 12-17 Das Brachland << Troll !Rogue !Mage !Priest/Orc !Rogue !Warlock
+#next 12-17 das Brachland << Troll !Rogue !Mage !Priest/Orc !Rogue !Warlock
 
 
 step << Warrior/Shaman
@@ -3781,7 +3781,7 @@ step << Warrior/Shaman
     .target Takrin Pathseeker
 step << Warrior/Shaman
     #label FarWatchPost
-    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
+    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
     .zoneskip The Barrens
 step << Warrior/Shaman
     .goto The Barrens,62.27,19.38
@@ -3814,7 +3814,7 @@ step << Warrior/Shaman
     #hardcore
     #completewith PoolsPickup
     .goto The Barrens,52.34,29.27,150,0
-    .subzone 380 >> Reist nach Crossroads
+    .subzone 380 >> Reist zum Wegekreuz
 step << Warrior/Shaman
     #softcore
     #completewith next
@@ -3828,7 +3828,7 @@ step << Warrior/Shaman
 step << Warrior/Shaman
     .goto The Barrens,52.23,31.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r
-    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target Sergra Darkthorn
 step << Warrior/Shaman
@@ -3845,7 +3845,7 @@ step << Warrior/Shaman
     #xprate >1.49
     .goto The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein in Crossroads
+    .home >>Setzt euren Ruhestein im Wegekreuz
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .subzoneskip 380,1
@@ -3859,7 +3859,7 @@ step << Warrior/Shaman
     .goto The Barrens,51.50,30.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Devrak|r
     >>|cRXP_WARN_Fliegt NICHT nach Orgrimmar!|r
-    .fp The Crossroads >> Erlernt die Flugroute nach Crossroads
+    .fp The Crossroads >> Erlernt die Flugroute beim Wegekreuz
     .turnin 6365 >>Gebt die Quest Fleisch für Orgrimmar ab
     .accept 6384 >>Akzeptiert die Quest Flug nach Orgrimmar
     .target Devrak
@@ -3895,7 +3895,7 @@ step << Warrior/Shaman
     #hardcore
     #completewith FungalSporesComplete
     .goto The Barrens,52.34,29.27,150,0
-    .subzone 380 >> Reist nach Crossroads
+    .subzone 380 >> Reist zum Wegekreuz
 step << Warrior/Shaman
     #softcore
     #completewith next
@@ -4032,7 +4032,7 @@ step << Warrior/Shaman
     #label EnterTB
     #completewith ZamahTurnin2
     .goto Thunder Bluff,32.0,66.9,60,0
-    .zone Thunder Bluff >> Reist nach Thunder Bluff
+    .zone Thunder Bluff >> Reist nach Donnerfels
 step << Warrior
     .goto Thunder Bluff,40.93,62.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ansekhwa|r
@@ -4428,7 +4428,7 @@ step << Warrior
 step << Shaman
     #season 2
     #completewith next
-    .zone Thunder Bluff >> Reist nach Thunder Bluff
+    .zone Thunder Bluff >> Reist nach Donnerfels
     .train 410104,1
     .xp <4,1
 step << Shaman
@@ -4611,7 +4611,7 @@ step << Warrior/Shaman
     .abandon 766 >> Brecht die Quest Mazzranache ab
 step << Warrior/Shaman
     #xprate >1.49
-    .hs >> Ruhestein nach Crossroads
+    .hs >> Ruhestein nach Das Wegekreuz
     .subzoneskip 380
     .bindlocation 380,1
     .use 6948
@@ -4673,7 +4673,7 @@ step << Hunter
 step << Shaman
     #xprate <1.5
     #completewith next
-    .subzone 371 >>Reist zur Staubwindhöhle
+    .subzone 371 >>Reist zu Staubwindhöhle
 step << Shaman
     #xprate <1.5
     #loop
@@ -5042,7 +5042,7 @@ step << !Warrior !Shaman !Hunter
     #softcore
     #completewith ZeptoUC1
     .goto Orgrimmar,53.03,48.78
-    .subzone 2437 >> Betretet Ragefireabgrund
+    .subzone 2437 >> Betretet Der Flammenschlund
 step << !Warrior !Shaman !Hunter
     #softcore
     #completewith ZeptoUC1
@@ -5058,7 +5058,7 @@ step << Warrior/Shaman/Hunter
     #softcore
     #completewith FoundtheCure
     .goto Orgrimmar,53.03,48.78
-    .subzone 2437 >> Betretet Ragefireabgrund
+    .subzone 2437 >> Betretet Der Flammenschlund
 step << Warrior/Shaman/Hunter
     #xprate <1.5 << !Hunter
     #softcore
@@ -5108,7 +5108,7 @@ step << Warrior/Shaman/Hunter
 step << Warrior/Shaman/Hunter
     #xprate <1.5 << !Hunter
     #label FarWatchPost
-    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
+    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
     .zoneskip The Barrens
 step << Hunter
     .goto The Barrens,62.27,19.38
@@ -5186,7 +5186,7 @@ RXPGuides.RegisterGuide([[
 step << Orc Rogue/Troll Rogue
     #completewith Swordtraining1
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
     .money <0.3023
 step << Orc Rogue/Troll Rogue
@@ -5196,11 +5196,11 @@ step << Orc Rogue/Troll Rogue
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
     .money <0.3023
 step << Orc Rogue/Troll Rogue
     .goto Undercity,63.25,48.56
-    .fp Undercity >> Erlernt die Flugroute Undercity
+    .fp Undercity >> Erlernt die Flugroute Unterstadt
     .target Michael Garrett
     .money <0.3023
 step << Orc Rogue/Troll Rogue
@@ -5258,19 +5258,19 @@ step << Orc Rogue/Troll Rogue
 step << skip --Orc Rogue/Troll Rogue
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip im Magieviertel durch, indem ihr euren Charakter auf dem höchsten Teil der untersten Treppe positioniert, bis es aussieht, als würde er schweben, dann aus- und wieder einloggen|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
 step
     #completewith next
-    .zone Tirisfal Glades >>Verlasst Undercity
+    .zone Tirisfal Glades >>Verlasst Unterstadt
     .zoneskip Undercity,1
 step
     #completewith DeliverytoSPF
     .goto Tirisfal Glades,61.52,53.20,80 >> Lauf nach Brill
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Coleman|r und |cRXP_FRIENDLY_Gretchen|r im Gasthaus
-    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist in der zweiten Etage|r
+    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist im zweiten Stock|r
     .accept 354 >>Akzeptiert die Quest Todesfälle in der Familie
     .accept 362 >>Akzeptiert die Quest Die Spuk-Mühle
     .target +Coleman Farthing
@@ -5452,7 +5452,7 @@ step
 step
     #optional
     #completewith Pumpkins
-    >>Tötet jeden |cRXP_ENEMY_Nachtsauger|r, den ihr seht. Sammelt ihre |cRXP_LOOT_Nachtsaugerpelze|r als Beute
+    >>Tötet jeden |cRXP_ENEMY_Nachtsauger|r, den ihr seht. Sammelt ihre |cRXP_LOOT_Nachtsaugerpelz|r als Beute
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
@@ -5521,7 +5521,7 @@ step
 step
     #optional
     #completewith next
-    >>Tötet jeden |cRXP_ENEMY_Nachtsauger|r, den ihr seht. Sammelt ihre |cRXP_LOOT_Nachtsaugerpelze|r als Beute
+    >>Tötet jeden |cRXP_ENEMY_Nachtsauger|r, den ihr seht. Sammelt ihre |cRXP_LOOT_Nachtsaugerpelz|r als Beute
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
@@ -5535,7 +5535,7 @@ step
     .goto Tirisfal Glades,45.11,48.06,50,0
     .goto Tirisfal Glades,47.07,45.37,50,0
     .goto Tirisfal Glades,50.36,49.51,50,0
-    >>Tötet alle |cRXP_ENEMY_Schattenhunde|r, die ihr seht. Plündert sie für ihre |cRXP_LOOT_Schattenhundblut|r
+    >>Tötet alle |cRXP_ENEMY_Schattenhunde|r, die ihr seht. Plündert sie für ihre |cRXP_LOOT_Schattenhundblut|r.
     .complete 367,1 --Darkhound Blood (5)
     .mob Decrepit Darkhound
     .mob Cursed Darkhound`
@@ -5623,7 +5623,7 @@ step
 step << Warlock/Mage
     #completewith UCflightpath1
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
 step << Warlock/Mage
     #completewith UCflightpath1
@@ -5632,12 +5632,12 @@ step << Warlock/Mage
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << Warlock/Mage
     #label UCflightpath1
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Erlernt die Flugroute Undercity
+    .fp Undercity >> Erlernt die Flugroute Unterstadt
     .target Michael Garrett
 step << Warlock/Mage
     #optional
@@ -5668,7 +5668,7 @@ step << Mage
 step << Undead Priest
     #completewith TouchofWeakness
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
 step << Undead Priest
     #completewith TouchofWeakness
@@ -5677,7 +5677,7 @@ step << Undead Priest
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << Undead Priest
     #optional
     #ah
@@ -5705,7 +5705,7 @@ step << Undead Priest
 step << Rogue
     #completewith Swordtraining2
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
     .money <0.3023
     .itemStat 16,QUALITY,<7
@@ -5717,13 +5717,13 @@ step << Rogue
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
     .money <0.3023
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.8
 step << Rogue
     .goto Undercity,63.25,48.56
-    .fp Undercity >> Erlernt die Flugroute Undercity
+    .fp Undercity >> Erlernt die Flugroute Unterstadt
     .target Michael Garrett
     .money <0.3023
     .itemStat 16,QUALITY,<7
@@ -5802,7 +5802,7 @@ step << Warlock/Mage/Rogue
     .goto Undercity,27.39,30.23,35,0
     .goto Undercity,21.89,43.35,35,0
     .goto Tirisfal Glades,51.10,71.53,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
+    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
     .zoneskip Tirisfal Glades
 step << Undead Priest
     #optional
@@ -5815,7 +5815,7 @@ step << Undead Priest
     .goto Undercity,27.39,30.23,35,0
     .goto Undercity,21.89,43.35,35,0
     .goto Tirisfal Glades,51.10,71.53,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
+    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
     .zoneskip Tirisfal Glades
 step
     #optional
@@ -5828,7 +5828,7 @@ step << Warlock
     #optional
     #completewith next
     .goto Tirisfal Glades,51.06,67.57
-    >>Beute |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
+    >>Plündert |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
     .complete 1473,1 --Egalin's Grimoire (1)
     .isQuestAvailable 1504
 step
@@ -5896,13 +5896,13 @@ step << Warlock
 step << skip --Warlock
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
 step << Warlock
     #completewith next
     .goto Tirisfal Glades,61.92,64.85,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity
+    .zone Tirisfal Glades >> Verlasst Unterstadt
     .zoneskip Tirisfal Glades
 step
     #optional
@@ -6032,7 +6032,7 @@ step
 step
     #optional
     #completewith RotHideGnolls
-    >>Tötet jeden |cRXP_ENEMY_Nachtsauger|r, den ihr seht. Sammelt ihre |cRXP_LOOT_Nachtsaugerpelze|r als Beute
+    >>Tötet jeden |cRXP_ENEMY_Nachtsauger|r, den ihr seht. Sammelt ihre |cRXP_LOOT_Nachtsaugerpelz|r als Beute
     .complete 375,1 --Duskbat Pelt (5)
     .mob Greater Duskbat
     .mob Vampiric Duskbat
@@ -6236,7 +6236,7 @@ step << Warrior
 step << Rogue
     .goto Tirisfal Glades,61.75,52.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Marion|r auf der zweiten Etage
-    .train 1766 >> Erlernen |T132219:0|t[Tritt]
+    .train 1766 >> Erlernt |T132219:0|t[Tritt]
     .target Marion Call
     .xp <12,1
 step << Warlock
@@ -6482,7 +6482,7 @@ step
     #optional
     .goto Tirisfal Glades,60.93,52.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target Deathguard Burgess
     .isQuestComplete 374
 step
@@ -6509,7 +6509,7 @@ step
 step << Warrior
     .goto Tirisfal Glades,61.26,50.84
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Sevren|r
-    .turnin 355 >>Gebt die Quest Gespräch mit Sevren ab
+    .turnin 355 >>Gebt die Quest Sprecht mit Sevren ab
     .accept 408 >>Akzeptiert die Quest Die Familiengruft
     .target Magistrate Sevren
     .isQuestTurnedIn 354
@@ -6745,7 +6745,7 @@ step << Warlock
 step << Mage
     #completewith next
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
 step << Mage
     #completewith next
@@ -6754,7 +6754,7 @@ step << Mage
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << Mage
     .goto Undercity,85.12,10.07
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anastasia|r im Magierviertel
@@ -6763,7 +6763,7 @@ step << Mage
 step << Rogue
     #completewith Swordtraining3
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.8
@@ -6774,13 +6774,13 @@ step << Rogue
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.8
 step << !Rogue !Mage
     #completewith UCflightpath3
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
 step << !Rogue !Mage
     #completewith UCflightpath3
@@ -6789,12 +6789,12 @@ step << !Rogue !Mage
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << !Undead
     #label UCflightpath3
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Erlernt die Flugroute Undercity
+    .fp Undercity >> Erlernt die Flugroute Unterstadt
     >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr bereits die Flugroute erlernt habt!|r
     .target Michael Garrett
 step << Orc Rogue/Troll Rogue
@@ -6850,7 +6850,7 @@ step << Rogue
 step << Undead Warrior
     #completewith Entersilverpine
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
     .money <0.3022
     .itemStat 16,QUALITY,<7
@@ -6862,7 +6862,7 @@ step << Undead Warrior
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
     .money <0.3022
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<9.0
@@ -6972,7 +6972,7 @@ step
     .abandon 408 >> Brecht die Quest Die Familiengruft ab.
 step << Warrior
     #optional
-    .abandon 1821 >> Brecht die Quest Agamand-Erbstücke ab.
+    .abandon 1821 >> Brecht die Quest Agamand-Erbstücke ab
 step
     #optional
     #xprate >1.49
@@ -6988,7 +6988,7 @@ step
     .goto Undercity,27.39,30.23,35,0
     .goto Undercity,21.89,43.35,35,0
     .goto Tirisfal Glades,51.10,71.53,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
+    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
     .zoneskip Tirisfal Glades
 step
     #label Entersilverpine
@@ -7297,7 +7297,7 @@ step << Warlock
     .goto Durotar,41.52,68.36,12,0
     .goto Durotar,41.24,68.16,12,0
     .goto Durotar,40.82,68.03,12,0
-    .goto Durotar,40.56,68.44,12 >>Reist zu |cRXP_FRIENDLY_Nartok|r
+    .goto Durotar,40.56,68.44,12 >>Reisen zu |cRXP_FRIENDLY_Nartok|r
 step << Warlock
     #softcore
     #season 0
@@ -7331,7 +7331,7 @@ step << Warlock
 step << Warlock
     #season 2
     .equip 10,711 >> |cRXP_WARN_Legt die|r |T132961:0|t[Zerlumpte Stoffhandschuhe] an
-    .equip 9,3596 >> |cRXP_ENEMY_Legt|r die |T132606:0|t[Zerlumpte Stoffarmschienen] an
+    .equip 9,3596 >> |cRXP_ENEMY_Legt die|r |T132606:0|t[Zerlumpte Stoffarmschienen] an
     .use 711
     .use 3596
     .engrave 10 >>|cRXP_WARN_Graviert eure|r Handschuhe mit|r |T133816:0|t[Heimsuchung] << Warlock
@@ -7837,11 +7837,11 @@ step
     #requires Galgar << Warlock
     .goto Durotar,44.63,68.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thazz'ril|r
-    .accept 5441 >>Akzeptiert die Quest Faule Peons
+    .accept 5441 >>Annehmen Faule Peons
     .target Foreman Thazz'ril
 step
     #completewith Sting
-    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
+    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
     .isOnQuest 4402
 step
@@ -8134,7 +8134,7 @@ step
     .goto Durotar,46.87,60.36,25,0
     .goto Durotar,47.28,62.80,25,0
     .goto Durotar,46.08,62.98,25,0
-    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
+    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
     .isOnQuest 4402
 step
@@ -8303,15 +8303,15 @@ step << Priest
     #season 0
     .goto Durotar,42.36,68.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ken'jai|r
-	.accept 5649 >> Akzeptiert die Quest Der Spiritualität geneigt
-	.train 591 >>Erlernt |T135924:0|t[Göttliche Pein]
+	.accept 5649 >> Annehmen Der Spiritualität geneigt
+	.train 591 >>Erlernt |T135924:0|t[Heilige Pein]
     .train 17 >>Erlernt |T135940:0|t[Machtwort: Schild]
     .target Ken'jai
 step << Priest
     #season 2
     .goto Durotar,42.36,68.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ken'jai|r
-	.accept 5649 >> Akzeptiert die Quest Der Spiritualität geneigt
+	.accept 5649 >> Annehmen Der Spiritualität geneigt
     .train 17 >>Erlernt |T135940:0|t[Machtwort: Schild]
     .target Ken'jai
 step << Mage
@@ -9059,7 +9059,7 @@ step
     .goto Durotar,59.94,57.61,5,0
     .goto Durotar,59.27,57.65
     >>|cRXP_WARN_Geht die Treppen in der Burg hinauf|r
-    >>Öffnet |cRXP_PICK_Benedicts Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
+    >>Öffnet |cRXP_PICK_Benedict's Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
     >>Benutzt den |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r] um die Quest zu starten
     .collect 4881,1,830 --Collect Aged Envelope (1)
     .accept 830 >>Akzeptiert die Quest Die Befehle des Admirals
@@ -9606,7 +9606,7 @@ step << Warrior
 step << Warrior/Shaman
     #xprate <2.1
     #completewith next
-    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
+    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
     .zoneskip The Barrens
 step << Warrior/Shaman
     #xprate <2.1
@@ -9618,7 +9618,7 @@ step << Warrior/Shaman
 step
     #xprate >2.09
     #completewith next
-    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
+    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
     .zoneskip The Barrens
 step
     #xprate >2.09
@@ -9800,7 +9800,7 @@ step << Shaman
     .goto Durotar,51.35,16.76,40,0
     .goto Durotar,54.65,19.02,40,0
     .goto Durotar,55.86,28.31,40,0
-    .subzone 371 >>Reist zur Staubwindhöhle
+    .subzone 371 >>Reist zu Staubwindhöhle
     >>|cRXP_WARN_Reist nach Osten um die Hügel herum, um die Höhle zu erreichen. Folgt dem Pfeil|r
 step << Shaman
     #xprate <2.1
@@ -9835,7 +9835,7 @@ step << Mage
 step << Warrior/Shaman
     #xprate >2.09
     #completewith next
-    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
+    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
     .zoneskip The Barrens
 step << Warrior
     #xprate >2.09
@@ -9855,7 +9855,7 @@ step
     #xprate >2.09
     #hardcore
     #completewith
-    .goto The Barrens,52.34,29.27,150 >> Reist nach Crossroads
+    .goto The Barrens,52.34,29.27,150 >> Reist zum Wegekreuz
 step
     #xprate >2.09
     .goto The Barrens,51.50,30.87
@@ -9867,7 +9867,7 @@ step
     #xprate >2.09
     .goto The Barrens,52.24,31.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Sergra|r
-    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target Sergra Darkthorn
 step
@@ -9880,7 +9880,7 @@ step
     #xprate >2.09
     .goto The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >> Setzt euren Ruhestein in Crossroads
+    .home >> Setzt euren Ruhestein im Wegekreuz
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .subzoneskip 380,1
@@ -9888,7 +9888,7 @@ step
     #xprate >2.09
     .goto The Barrens,51.50,30.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Devrak|r
-    .fp The Crossroads >> Erlernt die Flugroute nach Crossroads
+    .fp The Crossroads >> Erlernt die Flugroute beim Wegekreuz
     .turnin 6365 >>Gebt die Quest Fleisch für Orgrimmar ab
     .accept 6384 >>Akzeptiert die Quest Flug nach Orgrimmar
     .target Devrak
@@ -10075,7 +10075,7 @@ step << Hunter
 step << Hunter
     .goto Orgrimmar,66.34,14.83
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Xao'tsu|r
-    .train 24547 >>Erlernt eure  Begleiterfähigkeiten
+    .train 24547 >>Erlernt eure Begleiterfähigkeiten
     .target Xao'tsu
 step << Hunter
     #season 0
@@ -10123,7 +10123,7 @@ step << Warlock
     #softcore
     #completewith next
     .goto Orgrimmar,53.03,48.78
-    .subzone 2437 >> Betretet Ragefireabgrund
+    .subzone 2437 >> Betretet Der Flammenschlund
 step << Warlock
     #softcore
     .goto Durotar,47.05,17.58
@@ -10282,7 +10282,7 @@ step << Mage
     --Living Flame Rune
 step
     #xprate >2.09
-    .hs >> Ruhestein nach Crossroads
+    .hs >> Ruhestein nach Das Wegekreuz
     .use 6948
     .subzoneskip 380
     .bindlocation 380,1
@@ -10291,7 +10291,7 @@ step
     #xprate >2.09
     .goto Orgrimmar,45.12,63.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Doras|r
-    .fly Crossroads >> Fliegt nach Crossroads
+    .fly Crossroads >> Fliege nach Das Wegekreuz
     .target Doras
     .subzoneskip 380
     .cooldown item,6948,<0
@@ -10373,7 +10373,7 @@ step << Hunter
 step
     #xprate <2.1
     #label FarWatchPost
-    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
+    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
     .zoneskip The Barrens
 step
     #xprate <2.1

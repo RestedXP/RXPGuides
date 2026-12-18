@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name 6-13 Wald von Elwynn
 #subgroup RestedXP Allianz 1-20
@@ -2264,8 +2264,8 @@ step << Warrior
     .goto Ironforge,65.905,88.405
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Bilban Tosslespanner|r
     >>|cRXP_WARN_If you don't have enough money it's not a big deal|r (NOT TRANSLATED IN :deDE YET)
-    .train 6546 >> Train |T132155:0|t[Rend (Rank 2)] (NOT TRANSLATED IN :deDE YET)
-    .train 2687 >> Train |T132277:0|t[Bloodrage] (NOT TRANSLATED IN :deDE YET)
+    .train 6546 >> Erlernt |T132155:0|t[Verwunden (Rang 2)]
+    .train 2687 >> Erlernt |T132277:0|t[Blutrausch]
     .target Bilban Tosslespanner
 step
     .goto Ironforge,55.501,47.742
@@ -2679,7 +2679,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #xprate <1.5
 #name 13-14 Loch Modan << !Warlock
@@ -3295,7 +3295,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance Warlock
 #xprate <1.5
 #name 14-14 Darkshore

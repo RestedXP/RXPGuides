@@ -2,7 +2,7 @@ if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 21-24 Stonetalon/The Barrens
 #version 7
@@ -2861,7 +2861,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 24-25 Hillsbrad Foothills
 #version 7
@@ -2907,7 +2907,7 @@ step << Mage
 step << !Undead
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Get the Undercity Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Undercity >> Erlernt die Flugroute Undercity
     .target Michael Garrett
     .isQuestAvailable 9621 << BloodElf
     .isQuestAvailable 9812 << !BloodElf
@@ -3026,7 +3026,7 @@ step
     .isQuestComplete 1014
 step
     #completewith next
-    .zone Hillsbrad Foothills >> Travel to Hillsbrad Foothills (NOT TRANSLATED IN :deDE YET)
+    .zone Hillsbrad Foothills >> Reist zum Vorgebirge von Hillsbrad
     .zoneskip Hillsbrad Foothills
 step
     .goto Hillsbrad Foothills,20.79,47.40
@@ -3035,20 +3035,20 @@ step
     .target Deathstalker Lesh
 step
     #completewith next
-    .goto Hillsbrad Foothills,62.06,20.19,120 >> Lauf nach Tanaris Mill
+    .goto Hillsbrad Foothills,62.06,20.19,120 >> Reist nach Tarrens Mühle
     .subzoneskip 272
 step
     .goto Hillsbrad Foothills,60.14,18.62
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Zarise|r
-    .fp Tarren Mill>> Get the Tarren Mill Flight Path (NOT TRANSLATED IN :deDE YET)
+    .fp Tarren Mill>> Erlernt die Flugroute nach Tarrens Mühle
     .target Zarise
     .isQuestAvailable 498
 step << Rogue
     .goto Hillsbrad Foothills,61.55,19.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Hinott|r
-    .turnin 2479 >>Turn in Hinott's Assistance (NOT TRANSLATED IN :deDE YET)
+    .turnin 2479 >>Gebt die Quest Hinotts Hilfe ab
     .accept 2480 >>Hinotts Hilfe annehmen
-    .timer 30,Hinott's Assistance RP (NOT TRANSLATED IN :deDE YET)
+    .timer 30,Hinotts Hilfe RP
     .target Serge Hinott
 step << Rogue
     .goto Hillsbrad Foothills,61.55,19.19
@@ -3057,7 +3057,7 @@ step << Rogue
 step << Rogue
     .goto Hillsbrad Foothills,61.64,19.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Hinott|r
-    .turnin 2480 >>Turn in Hinott's Assistance (NOT TRANSLATED IN :deDE YET)
+    .turnin 2480 >>Gebt die Quest Hinotts Hilfe ab
     .target Serge Hinott
 step << Rogue
     #completewith TarrenMillPickups
@@ -3077,7 +3077,7 @@ step
     .target Apothecary Lydon
 step << Shaman
     .goto Hillsbrad Foothills,62.18,20.78
-    .use 7768 >>|cRXP_WARN_Use the|r |T132829:0|t[Empty Red Waterskin] |cRXP_WARN_at the well in the middle of Tarren Mill|r (NOT TRANSLATED IN :deDE YET)
+    .use 7768 >>|cRXP_WARN_Benutzt den|r |T132829:0|t[Leerer roter Wasserschlauch] |cRXP_WARN_am Brunnen in der Mitte von Tarrens Mühle|r
     .complete 1536,1 --Filled Red Waterskin (1)
 step
     .goto Hillsbrad Foothills,62.37,20.32
@@ -3191,7 +3191,7 @@ step
     .isOnQuest 496
 step
     #label Durnholde1
-    .goto Hillsbrad Foothills,76.57,46.48,120 >> Lauf zum Teufelswald Keep
+    .goto Hillsbrad Foothills,76.57,46.48,120 >> Reist zur Burg Durnholde
     .isOnQuest 549,1066,498
 step
     #completewith Drull
@@ -3206,7 +3206,7 @@ step
 step
     #completewith Togthar
     .goto Hillsbrad Foothills,79.55,41.85,15,0
-    >>Kill |cRXP_ENEMY_Kerkermeister Eston|r. Loote ihn für seine |cRXP_LOOT_Iron Key|r
+    >>Tötet |cRXP_ENEMY_Kerkermeister Eston|r. Plündert ihn für seinen |cRXP_LOOT_Eisenschlüssel|r
     >>|cRXP_WARN_Er kann vor |cRXP_FRIENDLY_Tog'thar|rs Kaserne gefunden werden, oder vor|r |cRXP_FRIENDLY_Drull|r
 	.collect 3467,1,498,1 --Dull Iron Key (1)
 	.mob Jailor Eston
@@ -3260,7 +3260,7 @@ step << Rogue/Hunter/Shaman/Druid
 step << Rogue/Hunter/Shaman/Druid
     #optional
     #completewith Drull
-    +|cRXP_WARN_Equip the|r |T134590:0|t[|cRXP_FRIENDLY_Stalking Pants|r] |cRXP_WARN_and|r |T132603:0|t[|cRXP_FRIENDLY_Wolf Bracers|r] (NOT TRANSLATED IN :deDE YET)
+    +Legt die |T134590:0|t[|cRXP_WARN_Pirsch-Hose|r] |cRXP_FRIENDLY_und|r |T132603:0|t[|cRXP_WARN_Wolf-Armschienen|r] |cRXP_FRIENDLY_an|r
     .use 4831
     .use 4794
     .itemcount 4831,1
@@ -3301,7 +3301,7 @@ step
     .goto Hillsbrad Foothills,75.31,41.63,0
     .goto Hillsbrad Foothills,79.55,41.85,15,0
     .goto Hillsbrad Foothills,75.31,41.63,15,0
-    >>Kill |cRXP_ENEMY_Kerkermeister Eston|r. Loote ihn für seine |cRXP_LOOT_Iron Key|r
+    >>Tötet |cRXP_ENEMY_Kerkermeister Eston|r. Plündert ihn für seinen |cRXP_LOOT_Eisenschlüssel|r
     >>|cRXP_WARN_Er kann vor |cRXP_FRIENDLY_Tog'thar|rs Kaserne gefunden werden, oder vor|r |cRXP_FRIENDLY_Drull|r
 	.collect 3467,1,498,1 --Dull Iron Key (1)
 	.mob Jailor Eston
@@ -3328,8 +3328,8 @@ step
 	.goto Hillsbrad Foothills,65.37,46.46,40,0
 	.goto Hillsbrad Foothills,66.13,45.63,40,0
 	.goto Hillsbrad Foothills,67.22,45.85,40,0
-    >>Kill |cRXP_ENEMY_Schattenmagier des Syndikats|r. Loote sie für ihre |cRXP_LOOT_Vials|r
-    >>|cRXP_WARN_More of them can be found at the tower just southwest of the keep|r (NOT TRANSLATED IN :deDE YET)
+    >>Tötet |cRXP_ENEMY_Schattenmagier des Syndikats|r. Plündert sie für ihre |cRXP_LOOT_Phiolen|r
+    >>|cRXP_WARN_Mehr von ihnen können im Turm direkt südwestlich der Burg gefunden werden|r
     .complete 1066,1 --Collect Vial of Innocent Blood (x5)
     .mob Syndicate Shadow Mage
 step
@@ -3344,7 +3344,7 @@ step
 	.goto Hillsbrad Foothills,66.13,45.63,40,0
 	.goto Hillsbrad Foothills,67.22,45.85,40,0
     >>Tötet |cRXP_ENEMY_Schurke des Syndikats|r und |cRXP_ENEMY_Wachmann des Syndikats|r
-    >>|cRXP_WARN_More of them can be found at the tower just southwest of the keep|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Mehr von ihnen können im Turm direkt südwestlich der Burg gefunden werden|r
     .complete 549,1 --Kill Syndicate Rogue (x10)
     .mob +Syndicate Rogue
     .complete 549,2 --Kill Syndicate Watchman (x10)
@@ -3397,7 +3397,7 @@ step
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Lydon|r und |cRXP_FRIENDLY_Umpi|r
-    .turnin 1066 >> Turn in Blood of Innocents (NOT TRANSLATED IN :deDE YET)
+    .turnin 1066 >> Gebt die Quest Das Blut Unschuldiger ab
     .turnin 496 >> Gebt die Quest Elixier des Leidens ab
     .accept 499 >> Elixier des Leidens annehmen
     .target +Apothecary Lydon
@@ -3409,7 +3409,7 @@ step
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Lydon|r und |cRXP_FRIENDLY_Umpi|r
-    .turnin 1066 >> Turn in Blood of Innocents (NOT TRANSLATED IN :deDE YET)
+    .turnin 1066 >> Gebt die Quest Das Blut Unschuldiger ab
     .accept 499 >> Elixier des Leidens annehmen
     .target +Apothecary Lydon
     .goto Hillsbrad Foothills,61.44,19.05
@@ -3419,7 +3419,7 @@ step
     .isQuestTurnedIn 496
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Lydon|r
-    .turnin 1066 >> Turn in Blood of Innocents (NOT TRANSLATED IN :deDE YET)
+    .turnin 1066 >> Gebt die Quest Das Blut Unschuldiger ab
     .goto Hillsbrad Foothills,61.44,19.05
     .target Apothecary Lydon
 step
@@ -3467,7 +3467,7 @@ step
     .goto Hillsbrad Foothills,35.2,37.6,30,0
     .goto Hillsbrad Foothills,35.1,41.0,30,0
     >>Tötet |cRXP_ENEMY_Bauer Getz|r
-    >>|cRXP_WARN_He has three different spawn locations. In the house, barn, or field|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Er hat drei verschiedene Spawnpunkte. Im Haus, in der Scheune oder auf dem Feld|r
     .complete 527,4 --Farmer Getz (1)
     .unitscan Farmer Getz
 step
@@ -3532,7 +3532,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Lydon|r, |cRXP_FRIENDLY_Darthalia|r und |cRXP_FRIENDLY_Samsa|r
     .turnin 496 >> Gebt die Quest Elixier des Leidens ab
     .accept 499 >> Elixier des Leidens annehmen
-    .turnin 501 >> Turn in Elixir of Pain (NOT TRANSLATED IN :deDE YET)
+    .turnin 501 >> Gebt das Elixier der Schmerzen ab
     .accept 502 >> Elixier der Schmerzen annehmen
     .target +Apothecary Lydon
     .goto Hillsbrad Foothills,61.50,19.20
@@ -3560,7 +3560,7 @@ step
 step
     #label TarrenMillTurnins2
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Lydon|r, |cRXP_FRIENDLY_Darthalia|r und |cRXP_FRIENDLY_Samsa|r
-    .turnin 501 >> Turn in Elixir of Pain (NOT TRANSLATED IN :deDE YET)
+    .turnin 501 >> Gebt das Elixier der Schmerzen ab
     .accept 502 >> Elixier der Schmerzen annehmen
     .target +Apothecary Lydon
     .goto Hillsbrad Foothills,61.50,19.20
@@ -3600,7 +3600,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Stanley|r
     >>|cRXP_WARN_Wartet bis zum Ende des Rollenspiels, dann tötet|r |cRXP_ENEMY_Wütender Stanley|r
     >>|cRXP_ENEMY_Wütender Stanley|r |cRXP_WARN_gibt die volle Questerfahrung|r
-    .turnin 502 >> Turn in Elixir of Pain (NOT TRANSLATED IN :deDE YET)
+    .turnin 502 >> Gebt das Elixier der Schmerzen ab
     .timer 9,Stanley-Rollenspiel (SEID WACHSAM)
     .mob Stanley
 step
@@ -3626,8 +3626,8 @@ step
     .goto Hillsbrad Foothills,32.29,45.13,40,0
     .goto Hillsbrad Foothills,32.45,42.58,40,0
     .goto Hillsbrad Foothills,32.56,40.03,40,0
-    >>Kill |cRXP_ENEMY_Citizen Wilkes|r
-    >>|cRXP_WARN_He patrols around the roads of the town|r (NOT TRANSLATED IN :deDE YET)
+    >>Tötet |cRXP_ENEMY_Bürger Wilkes|r
+    >>|cRXP_WARN_Er patrouilliert rund um die Straßen des Ortes|r
 	.complete 567,2 --Kill Citizen Wilkes (x1)
     .unitscan Citizen Wilkes
     .unitscan Enraged Stanley
@@ -3636,7 +3636,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Stanley|r
     >>|cRXP_WARN_Wartet bis zum Ende des Rollenspiels, dann tötet|r |cRXP_ENEMY_Wütender Stanley|r
     >>|cRXP_ENEMY_Wütender Stanley|r |cRXP_WARN_gibt die volle Questerfahrung|r
-    .turnin 502 >> Turn in Elixir of Pain (NOT TRANSLATED IN :deDE YET)
+    .turnin 502 >> Gebt das Elixier der Schmerzen ab
     .timer 9,Stanley-Rollenspiel (SEID WACHSAM)
     .mob Stanley
 step
@@ -3823,7 +3823,7 @@ step << Druid
     .xp <26,1
 step << Druid
     .goto Moonglade,36.026,41.374
-    >>|cRXP_WARN_Combine the two pendants at the Shrine of Remulos for the |r|cRXP_LOOT_Pendant of the Sea Lion|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Kombiniert die zwei Anhänger am Schrein von Remulos für den |r|cRXP_LOOT_Anhänger des Seelöwen|r
     .collect 15882,1,30,1,1
     .collect 15883,1,30,1,1
     .complete 30,1 --Pendant of the Sea Lion
@@ -3831,7 +3831,7 @@ step << Druid
 step << Druid
     .goto Moonglade,56.21,30.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Dendrite|r
-    .turnin 30 >> Gebt die Quest Prozess of the Meer lion ab
+    .turnin 30 >> Gebt die Quest Prüfung des Seelöwen ab
     .accept 31 >> Accept Wassergestalt
     .target Dendrite Starblaze
     .isQuestComplete 30
@@ -3865,12 +3865,12 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 25-27 South Barrens
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
-#next 27-30 Eschental
+#next 27-29 Ashenvale
 
 step << Shaman/Warrior
     .goto Thunder Bluff,54.06,57.25
@@ -3998,13 +3998,13 @@ step
 step
     .goto The Barrens,44.55,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Quetschzahn|r
-    .accept 879 >> Verräter in den eigenen Reihen annehmen
+    .accept 879 >> Akzeptiert die Quest Verräter in den eigenen Reihen
     .target Mangletooth
     .isQuestTurnedIn 5052
 step
     #completewith CampTHS2
-    +|cRXP_WARN_Use your remaining|r |T134128:0|t[Blood Shards] |cRXP_WARN_to get|r |T136104:0|t[Razorhide] |cRXP_WARN_and other buffs|r (NOT TRANSLATED IN :deDE YET) << !Mage !Druid
-    +|cRXP_WARN_Use your remaining|r |T134128:0|t[Blood Shards] |cRXP_WARN_to get buffs|r (NOT TRANSLATED IN :deDE YET) << Mage/Druid
+    +|cRXP_WARN_Benutzt eure restlichen|r |T134128:0|t[Blutsplitter] |cRXP_WARN_um|r |T136104:0|t[Klingenhaut] |cRXP_WARN_und andere Buffs zu bekommen|r << !Mage !Druid
+    +|cRXP_WARN_Benutzt eure restlichen|r |T134128:0|t[Blutsplitter] |cRXP_WARN_um Buffs zu bekommen|r << Mage/Druid
     >>|cRXP_WARN_Falls möglich, behaltet 10|r |T134128:0|t[Blutsplitter] |cRXP_WARN_um später im Guide den Geschwindigkeit-Buff nutzen zu können|r
     >>|cRXP_WARN_Achtet darauf, dass ihr alle Autovervollständigungsfunktionen von Add-ons wie Questie oder Leatrix Plus ausschaltet!|r
     .addquestitem 4075,5052
@@ -4016,7 +4016,7 @@ step
 step << Warrior
     .goto The Barrens,44.67,59.42
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich drinnen mit |cRXP_FRIENDLY_Ruga Rachtotem|r
-	.turnin 1823 >>Turn in Speak with Ruga (NOT TRANSLATED IN :deDE YET)
+	.turnin 1823 >>Gebt die Quest Gespräch mit Ruga ab
     .accept 1824 >>Akzeptiert die Quest Prüfung auf dem Feld der Riesen
     .target Ruga Ragetotem
 step
@@ -4039,7 +4039,7 @@ step
     .goto The Barrens,45.78,63.09,80,0
     .goto The Barrens,49.21,61.42,80,0
     .goto The Barrens,49.57,59.36,80,0
-    >>Find & kill |cRXP_ENEMY_Owatanka|r (Blue Thunder Lizard) around this area. Loot him for |T133723:0|t[|cRXP_LOOT_Owatankas Schwanzstachel|r]. Use it to start the quest
+    >>Findet und tötet |cRXP_ENEMY_Owatanka|r (Blauer Donner-Echse) in dieser Gegend. Plündert ihn für |T133723:0|t[|cRXP_LOOT_Owatankas Schwanzstachel|r]. Benutzt es, um die Quest zu starten
     >>|cRXP_WARN_Überspringt diese Quest, falls ihr ihn nicht finden könnt|r
     .collect 5102,1,884 --Collect Owatanka's Tailspike
     .accept 884 >>Akzeptiert die Quest Owatanka
@@ -4055,7 +4055,7 @@ step << Warrior
 	.goto The Barrens,42.77,72.28,50,0
 	.goto The Barrens,43.86,72.06,50,0
 	.goto The Barrens,45.38,72.25,50,0
-    >>Töte |cRXP_ENEMY_Silithidbeschützer|r, |cRXP_ENEMY_Silithid Swarmers|r, |cRXP_ENEMY_Silithid Creepers|r and |cRXP_ENEMY_Silithidenlarve|r. Loot them for their |T133027:0|t[Twitching Antenna]
+    >>Tötet |cRXP_ENEMY_Silithidbeschützer|r, |cRXP_ENEMY_Silithidschwärmer|r, |cRXP_ENEMY_Silithidkrabbler|r und |cRXP_ENEMY_Silithidlarven|r. Plündert sie für ihre |T133027:0|t[Zuckenden Fühler]
     >>|cRXP_WARN_HINWEIS: Die |T133027:0|t[Zuckenden Fühler] haben nur eine Dauer von 15 Minuten, geht nicht AFK und loggt euch nicht aus, während ihr diese Quest macht|r
     .complete 1824,1 --Twitching Antenna (5)
     .mob Silithid Protector
@@ -4065,15 +4065,15 @@ step << Warrior
 step << Warrior
     .goto The Barrens,44.67,59.42
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich drinnen mit |cRXP_FRIENDLY_Ruga Rachtotem|r
-    >>|cRXP_WARN_Skip the follow-up|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Überspringt die Folgequest|r
     .turnin 1824 >>Gebt die Quest Prüfung auf dem Feld der Riesen ab
     .target Ruga Ragetotem
 step
     #completewith next
     >>Tötet |cRXP_ENEMY_Silithidernter|r. Plündert ihn für den |T134321:0|t[|cRXP_LOOT_Ernterkopf|r]. Benutzt ihn, um die Quest zu starten
-    >>|cRXP_WARN_Skip this quest if you can't find him. This mob is very rare!|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Überspringt diese Quest, falls ihr ihn nicht finden könnt. Diesen Mob gibt es sehr selten!|r
     .collect 5138,1,897 --Collect Harvester's Head
-    .accept 897 >>Der Ernter annehmen
+    .accept 897 >>Akzeptiert die Quest Der Ernter
     .use 5138
     .unitscan Silithid Harvester
 step
@@ -4087,7 +4087,7 @@ step
     .goto The Barrens,47.40,70.11,60,0
     .goto The Barrens,48.40,70.08,60,0
     .goto The Barrens,42.91,69.86,60,0
-	>>Loote die |cRXP_PICK_Silithid Mounds|r for |cRXP_LOOT_Silithid Eggs|r
+	>>Sammelt die |cRXP_PICK_Silithid-Buckel|r für |cRXP_LOOT_Silithidenei|r
 	.complete 868,1 --Silithid Egg (12)
     .isOnQuest 868
 step << Shaman
@@ -4095,7 +4095,7 @@ step << Shaman
     .goto The Barrens,44.76,74.79,45,0
     >>Tötet |cRXP_ENEMY_Washte Pawne|r. Plündert ihn für |T135992:0|t[|cRXP_LOOT_Washte Pawnes Feder|r]. Benutzt es, um die Quest zu starten
     .collect 5103,1,885 --Collect Washte Pawne's Feather
-    .accept 885 >>Accept Washte Pawne (NOT TRANSLATED IN :deDE YET)
+    .accept 885 >>Akzeptiert die Quest Washte Pawne
     .use 5103
     .unitscan Washte Pawne
 step << Shaman
@@ -4113,7 +4113,7 @@ step
     #completewith Backstabber
     >>Tötet |cRXP_ENEMY_Washte Pawne|r. Plündert ihn für |T135992:0|t[|cRXP_LOOT_Washte Pawnes Feder|r]. Benutzt es, um die Quest zu starten
     .collect 5103,1,885 --Collect Washte Pawne's Feather
-    .accept 885 >>Accept Washte Pawne (NOT TRANSLATED IN :deDE YET)
+    .accept 885 >>Akzeptiert die Quest Washte Pawne
     .use 5103
     .unitscan Washte Pawne
 step
@@ -4135,14 +4135,14 @@ step
     .goto The Barrens,46.14,75.40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gann|r
     >>|cRXP_FRIENDLY_Gann|r |cRXP_WARN_patrols north and south on the road|r (NOT TRANSLATED IN :deDE YET)
-    .accept 843 >> Ganns Rekultivierung annehmen
+    .accept 843 >> Akzeptiert die Quest Ganns Rekultivierung
     .target Gann Stonespire
     .maxlevel 27
 step
     #completewith Lok
-    >>Töte |cRXP_ENEMY_Schleicher der Klingenmähnen|r and |cRXP_ENEMY_Pfadfinder der Klingenmähnen|r. Loot them for the |T135640:0|t[|cRXP_LOOT_Razormane Backstabber|r]
+    >>Tötet |cRXP_ENEMY_Schleicher der Grimmhauer|r und |cRXP_ENEMY_Pfadfinder der Grimmhauer|r. Plündert sie für den |T135640:0|t[|cRXP_LOOT_Grimmhauerrückenstecher|r]
     >>Tötet |cRXP_ENEMY_Seher der Grimmhauer|r. Plündert sie für ein |T135139:0|t[|cRXP_LOOT_Verkohlter Grimmhauerzauberstab|r]
-    >>Kill |cRXP_ENEMY_Razormane Warfrenzies|r. Loot them for a |T134955:0|t[|cRXP_LOOT_Razormane War Shield|r] (NOT TRANSLATED IN :deDE YET)
+    >>Tötet |cRXP_ENEMY_Kriegsberserker der Grimmhauer|r. Plündert sie für ein |T134955:0|t[|cRXP_LOOT_Grimmhauerkriegsschild|r]
     >>|cRXP_WARN_Die |cRXP_ENEMY_Schleicher der Grimmhauer|r sind in verstohlenheit|r
     .collect 5093,1,893,1 --Collect Razormane Backstabber
     .mob +Razormane Stalker
@@ -4190,7 +4190,7 @@ step
     #label Lok
     .goto The Barrens,40.31,80.70,20,0
     .goto The Barrens,40.14,80.56
-    >>Kill |cRXP_ENEMY_Lok Orcbane|r. Loot him for |cRXP_LOOT_Lok's Skull|r (NOT TRANSLATED IN :deDE YET)
+    >>Tötet |cRXP_ENEMY_Lok Orcbane|r. Plündert ihn für |cRXP_LOOT_Loks Schädel|r
     .complete 879,3 --Lok's Skull (1)
     .mob Lok Orcbane
     .isOnQuest 879
@@ -4215,7 +4215,7 @@ step
 	.goto The Barrens,42.48,82.28,50,0
 	.goto The Barrens,42.57,78.81,50,0
     >>Tötet |cRXP_ENEMY_Seher der Grimmhauer|r. Plündert sie für ein |T135139:0|t[|cRXP_LOOT_Verkohlter Grimmhauerzauberstab|r]
-    >>Kill |cRXP_ENEMY_Razormane Warfrenzies|r. Loot them for a |T134955:0|t[|cRXP_LOOT_Razormane War Shield|r] (NOT TRANSLATED IN :deDE YET)
+    >>Tötet |cRXP_ENEMY_Kriegsberserker der Grimmhauer|r. Plündert sie für ein |T134955:0|t[|cRXP_LOOT_Grimmhauerkriegsschild|r]
     .collect 5092,1,893,1 --Charred Razormane Wand
     .mob +Razormane Seer
     .collect 5094,1,893,1 --Collect Razormane War Shield
@@ -4261,7 +4261,7 @@ step
     .mob Razormane Pathfinder
 step
     #completewith next
-    >>Kill |cRXP_ENEMY_Ausgräber von Bael'dun|r und |cRXP_ENEMY_Großknecht von Bael'dun|r
+    >>Tötet |cRXP_ENEMY_Ausgräber von Bael'dun|r und |cRXP_ENEMY_Großknecht von Bael'dun|r
     .complete 843,1 --Kill Bael'dun Excavator (x15)
     .mob +Bael'dun Excavator
     .complete 843,2 --Kill Bael'dun Foreman (x5)
@@ -4290,7 +4290,7 @@ step
     .goto The Barrens,47.37,84.01,40,0
     .goto The Barrens,46.92,84.22,40,0
     .goto The Barrens,46.99,85.82,40,0
-    >>Kill |cRXP_ENEMY_Ausgräber von Bael'dun|r und |cRXP_ENEMY_Großknecht von Bael'dun|r
+    >>Tötet |cRXP_ENEMY_Ausgräber von Bael'dun|r und |cRXP_ENEMY_Großknecht von Bael'dun|r
     .complete 843,1 --Kill Bael'dun Excavator (x15)
     .mob +Bael'dun Excavator
     .complete 843,2 --Kill Bael'dun Foreman (x5)
@@ -4302,7 +4302,7 @@ step
     .goto The Barrens,47.22,79.72,45,0
     >>Tötet |cRXP_ENEMY_Washte Pawne|r. Plündert ihn für |T135992:0|t[|cRXP_LOOT_Washte Pawnes Feder|r]. Benutzt es, um die Quest zu starten
     .collect 5103,1,885 --Collect Washte Pawne's Feather
-    .accept 885 >>Accept Washte Pawne (NOT TRANSLATED IN :deDE YET)
+    .accept 885 >>Akzeptiert die Quest Washte Pawne
     .use 5103
     .unitscan Washte Pawne
 step
@@ -4323,8 +4323,8 @@ step
     .goto The Barrens,46.14,75.40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gann|r
     >>|cRXP_FRIENDLY_Gann|r |cRXP_WARN_patrouilliert nach Norden und Süden auf der Straße|r
-    .turnin 843 >> Turn in Gann's Reclamation (NOT TRANSLATED IN :deDE YET)
-    .accept 846 >> Ganns Rache annehmen
+    .turnin 843 >> Gebt die Quest Ganns Rekultivierung ab
+    .accept 846 >> Akzeptiert die Quest Gann's Rache
     .target Gann Stonespire
     .isQuestComplete 843
 step
@@ -4346,7 +4346,7 @@ step
     .goto The Barrens,46.14,75.40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gann|r
     >>|cRXP_FRIENDLY_Gann|r |cRXP_WARN_patrouilliert nach Norden und Süden auf der Straße|r
-    .accept 846 >> Ganns Rache annehmen
+    .accept 846 >> Akzeptiert die Quest Gann's Rache
     .target Gann Stonespire
     .isQuestTurnedIn 843
 step
@@ -4362,8 +4362,8 @@ step
     .goto The Barrens,49.22,84.21,30,0
     .goto The Barrens,49.47,84.41,30,0
     .goto The Barrens,49.09,84.67,30,0
-    >>Kill |cRXP_ENEMY_Bael'dun Dwarves|r. Loote sie für ihre |cRXP_LOOT_Nitroglycerin|r, |cRXP_LOOT_Wood Pulp|r, und |cRXP_LOOT_Sodium Nitrate|r
-    >>|cRXP_WARN_Be Careful!|r |cRXP_ENEMY_Offizier von Bael'dun|r |cRXP_WARN_have a 50% increased parry chance for 8 seconds after they do their defense stance animation|r << Rogue/Warrior/Druid/Shaman
+    >>Tötet |cRXP_ENEMY_Zwerge von Bael'dun|r. Plündert sie für ihr |cRXP_LOOT_Nitroglyzerin|r, |cRXP_LOOT_Holzbrei|r, und |cRXP_LOOT_Natriumnitrat|r
+    >>|cRXP_WARN_Passt auf!|r |cRXP_ENEMY_Offizier von Bael'dun|r |cRXP_WARN_haben eine um 50% erhöhte Parierchance für 8 Sek. nach ihrer Defensivhaltungsanimation|r << Rogue/Warrior/Druid/Shaman
     .complete 846,1 --Collect Nitroglycerin (x6)
     .complete 846,2 --Collect Wood Pulp (x6)
     .complete 846,3 --Collect Sodium Nitrate (x6)
@@ -4389,8 +4389,8 @@ step
     .goto The Barrens,46.14,75.40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gann|r
     >>|cRXP_FRIENDLY_Gann|r |cRXP_WARN_patrouilliert nach Norden und Süden auf der Straße|r
-    .turnin 846 >> Turn in Revenge of Gann (NOT TRANSLATED IN :deDE YET)
-    .accept 849 >> Ganns Rache annehmen
+    .turnin 846 >> Gebt die Quest Ganns Rache ab
+    .accept 849 >> Akzeptiert die Quest Gann's Rache
     .target Gann Stonespire
     .isQuestTurnedIn 843
 step
@@ -4417,7 +4417,7 @@ step
     .goto The Barrens,46.14,75.40,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gann|r
     >>|cRXP_FRIENDLY_Gann|r |cRXP_WARN_patrouilliert nach Norden und Süden auf der Straße|r
-    .turnin 849 >> Turn in Revenge of Gann (NOT TRANSLATED IN :deDE YET)
+    .turnin 849 >> Gebt die Quest Ganns Rache ab
     .target Gann Stonespire
     .isQuestTurnedIn 843
 step
@@ -4434,7 +4434,7 @@ step
     >>Tötet |cRXP_ENEMY_Washte Pawne|r. Plündert ihn für |T135992:0|t[|cRXP_LOOT_Washte Pawnes Feder|r]. Benutzt es, um die Quest zu starten
     >>|cRXP_WARN_Er hat 4 verschiedene Spawn-Punkte, überspringt diesen Schritt, wenn ihr ihn nicht finden könnt|r
     .collect 5103,1,885 --Collect Washte Pawne's Feather
-    .accept 885 >>Accept Washte Pawne (NOT TRANSLATED IN :deDE YET)
+    .accept 885 >>Akzeptiert die Quest Washte Pawne
     .use 5103
     .unitscan Washte Pawne
 step
@@ -4466,15 +4466,15 @@ step
 step
     .goto The Barrens,44.86,59.13
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Jorn|r
-    .accept 885 >>Accept Washte Pawne (NOT TRANSLATED IN :deDE YET)
-    .turnin 885 >>Turn in Washte Pawne (NOT TRANSLATED IN :deDE YET)
+    .accept 885 >>Akzeptiert die Quest Washte Pawne
+    .turnin 885 >>Gebt die Quest Washte Pawne ab
     .target Jorn Skyseer
     .itemcount 5103,1
 step
     .goto The Barrens,44.86,59.13
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Jorn|r
-    .accept 897 >>Der Ernter annehmen
-    .turnin 897 >>Turn in The Harvester (NOT TRANSLATED IN :deDE YET)
+    .accept 897 >>Akzeptiert die Quest Der Ernter
+    .turnin 897 >>Gebt die Quest Der Ernter ab
     .itemcount 5138,1
     .target Jorn Skyseer
 step
@@ -4488,14 +4488,14 @@ step
     .goto The Barrens,44.54,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Quetschzahn|r
     .turnin 879 >> Gebt die Quest Verräter in den eigenen Reihen ab
-    .accept 906 >> Verräter in den eigenen Reihen annehmen
+    .accept 906 >> Akzeptiert die Quest Verräter in den eigenen Reihen
     .target Mangletooth
     .isOnQuest 879
 step
     #optional
     .goto The Barrens,44.54,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Quetschzahn|r
-    .accept 906 >> Verräter in den eigenen Reihen annehmen
+    .accept 906 >> Akzeptiert die Quest Verräter in den eigenen Reihen
     .target Mangletooth
     .isQuestTurnedIn 879
 step
@@ -4689,17 +4689,18 @@ step << Warlock
 step << Warlock
     .goto Orgrimmar,47.52,46.73
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Kurgul|r
-	.vendor >>Kauft irgendwelche Haustier-Verbesserungen, die ihr euch leisten könnt
+	.vendor >>Kauft irgendwelche Begleiter-Verbesserungen, die ihr euch leisten könnt
 	.target Kurgul
     --VV Warlock Grimoire steps
 step << Priest/Warlock
     .goto Orgrimmar,44.16,48.45
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Talk to|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Buy a|r |T135466:0|t[Pestilent Wand] |cRXP_BUY_from her|r (NOT TRANSLATED IN :deDE YET)
-    .collect 5347,1,6544,1 --Collect Pestilent Wand (1)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Kauft einen|r |T135466:0|t[Zauberstab der Pestilenz] |cRXP_BUY_von ihr|r
+    .collect 5347,1 --Collect Pestilent Wand (1)
     .money <1.5713
     .itemStat 18,QUALITY,<7
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<26.9
     .target Katis
+    .zoneskip Orgrimmar,1
 step << Hunter
     .goto Orgrimmar,66.05,18.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Ormak|r
@@ -4754,9 +4755,9 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
-#name 27-30 Eschental
+#name 27-29 Ashenvale
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
 #next 33-34 Tausend Nadeln
@@ -4766,20 +4767,25 @@ step
     #ah
     .goto Orgrimmar,55.59,62.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Thathung|r
-    >>|cRXP_BUY_Buy the|r |T134332:0|t[Shredder Operating Manual Pages] |cRXP_BUY_from the Auction House if they're available|r (NOT TRANSLATED IN :deDE YET) --Shredder Operating Manual Page 1-12
+    >>|cRXP_BUY_Kauft die übrigen|r |T134332:0|t[Schredderanleitungsseiten] |cRXP_BUY_vom Auktionshaus, falls sie verfügbar sind|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_WARN_Combine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r] (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Überspringt diesen Schritt, falls ihr sie nicht alle erhalten könnt|r
 	.target Auctioneer Thathung
-	.collect 16645,1,6504,1 -- Page 1
-    .collect 16646,1,6504,1 -- Page 2
-    .collect 16647,1,6504,1 -- Page 3
-    .collect 16648,1,6504,1 -- Page 4
-    .collect 16649,1,6504,1 -- Page 5
-    .collect 16650,1,6504,1 -- Page 6
-    .collect 16651,1,6504,1 -- Page 7
-    .collect 16652,1,6504,1 -- Page 8
-    .collect 16653,1,6504,1 -- Page 9
-    .collect 16654,1,6504,1 -- Page 10
-    .collect 16655,1,6504,1 -- Page 11
-    .collect 16656,1,6504,1 -- Page 12
+    .collect 16642,1,6504,1 --Shredder Operating Manual - Chapter 1
+    .collect 16643,1,6504,1 --Shredder Operating Manual - Chapter 2
+    .collect 16644,1,6504,1 --Shredder Operating Manual - Chapter 3
+	--.collect 16645,1,6504,1 -- Page 1
+    --.collect 16646,1,6504,1 -- Page 2
+    --.collect 16647,1,6504,1 -- Page 3
+    --.collect 16648,1,6504,1 -- Page 4
+    --.collect 16649,1,6504,1 -- Page 5
+    --.collect 16650,1,6504,1 -- Page 6
+    --.collect 16651,1,6504,1 -- Page 7
+    --.collect 16652,1,6504,1 -- Page 8
+    --.collect 16653,1,6504,1 -- Page 9
+    --.collect 16654,1,6504,1 -- Page 10
+    --.collect 16655,1,6504,1 -- Page 11
+    --.collect 16656,1,6504,1 -- Page 12
 step
     #completewith next
     .goto Orgrimmar,26.22,61.58,80,0
@@ -4798,7 +4804,7 @@ step
     .goto Ashenvale,89.87,68.07,40,0
     .goto Ashenvale,86.89,68.65,40,0
     .goto Ashenvale,79.89,68.38,40,0
-    .goto Ashenvale,73.52,63.50,30 >>Lauf nach Splitterholzposten
+    .goto Ashenvale,73.52,63.50,30 >>Reist zum Splintertreeposten
     >>|cRXP_WARN_Ihr könnt auf ein paar Level-29-30-Gegner stoßen, vermeidet sie wenn möglich|r
     .subzoneskip 431
     .isQuestAvailable 6503
@@ -4831,7 +4837,7 @@ step
 step
     .goto Ashenvale,74.00,60.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirtin Kaylisk|r
-    .home >>Set your Hearthstone to Splintertree Post (NOT TRANSLATED IN :deDE YET)
+    .home >>Setzt den Ruhestein von Euch beim Splitterholzposten
     .target Innkeeper Kaylisk
     .bindlocation 431
     .subzoneskip 431,1
@@ -4856,7 +4862,7 @@ step
     #label Splintertree1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Kuray'bin|r und |cRXP_FRIENDLY_Sunsworn|r << BloodElf
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Kuray'bin|r << !BloodElf
-    .accept 6503 >> Die Kundschafter des Eschentals annehmen
+    .accept 6503 >> Akzeptiert die Quest Die Kundschafter von Ashenvale
     .target +Kuray'bin
     .goto Ashenvale,71.10,68.12
     .turnin 9428 >> Turn in Report to Splintertree Post (NOT TRANSLATED IN :deDE YET) << BloodElf
@@ -4898,7 +4904,7 @@ step << Hunter
 step << Hunter
     .goto Ashenvale,73.38,61.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Qeeju|r
-    .stable >> Abandon the |cRXP_ENEMY_Alter Eschentalbär|ror |cRXP_ENEMY_Geisterpfotenalpha|rund retrieve your regular pet
+    .stable >> Lasst euren |cRXP_ENEMY_Alten Ashenvalebär|r oder |cRXP_ENEMY_Geisterpfotenalpha|r wieder frei und holt den regulären Begleiter von Euch zurück
     .target Qeeju
     .zoneskip Ashenvale,1
     .train 16830,3
@@ -4906,7 +4912,7 @@ step << BloodElf
     #optional
     .goto Ashenvale,71.10,68.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Kuray'bin|r
-    .accept 6503 >> Die Kundschafter des Eschentals annehmen
+    .accept 6503 >> Akzeptiert die Quest Die Kundschafter von Ashenvale
     .target Kuray'bin
 step
     #ah
@@ -4959,7 +4965,7 @@ step
     .goto Ashenvale,68.34,75.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Torek|r um die Escort zu starten
     >>|cRXP_FRIENDLY_Torek|r |cRXP_WARN_hat eine 5-Minuten-respawntimer|r
-    .accept 6544 >> Akzeptiert die Quest Toreks Angriff
+    .accept 6544,1 >> Akzeptiert die Quest Toreks Angriff
     .target Torek
 step
     .goto Ashenvale,66.08,74.50,60,0
@@ -4973,17 +4979,18 @@ step
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step
     .goto Ashenvale,59.73,62.81,80,0
-    .goto Ashenvale,62.99,44.16,50 >> Travel toward the western entrance point into Night Run (NOT TRANSLATED IN :deDE YET)
-    >>|cRXP_WARN_Be careful! A level 35|r |cRXP_ENEMY_Wandering Protector|r |cRXP_WARN_(PVP elite) might patrol the area!|r (NOT TRANSLATED IN :deDE YET)
+    .goto Ashenvale,62.99,44.16,50 >> Reist zum westlichen Eingang nach Night Run
+    >>|cRXP_WARN_Seid vorsichtig! Ein Stufe 35|r |cRXP_ENEMY_Wandernder Beschützer|r |cRXP_WARN_(PvP-Elite) könnte in der Gegend patrouillieren!|r
     .unitscan Wandering Protector
     .subzoneskip 428
     .isOnQuest 6441
 step
     #completewith next
     .goto Ashenvale,64.88,43.81,50,0
-    .goto Ashenvale,67.04,50.73,80 >> Travel to Night Run (NOT TRANSLATED IN :deDE YET)
+    .goto Ashenvale,67.04,50.73,80 >> Reist nach Night Run
     .subzoneskip 428
 step
     #loop
@@ -5000,7 +5007,7 @@ step
 	.goto Ashenvale,68.92,53.44,50,0
 	.goto Ashenvale,68.63,52.69,50,0
 	.goto Ashenvale,67.85,51.34,50,0
-    >>Kill |cRXP_ENEMY_Schattenpirscher der Teufelshufe|r, |cRXP_ENEMY_Satyr der Teufelshufe|r, und |cRXP_ENEMY_Teufelsanbeter der Teufelshufe|r. Loote sie für ihre |cRXP_LOOT_Satyrhörner|r
+    >>Tötet |cRXP_ENEMY_Schattenpirscher der Teufelshufe|r, |cRXP_ENEMY_Satyr der Teufelshufe|r, und |cRXP_ENEMY_Teufelsanbeter der Teufelshufe|r. Plündert sie für |cRXP_LOOT_Satyrhörner|r
     >>|cRXP_WARN_Passt auf! Alle Teufelshufe mobs wirken|r |T136119:0|t[Unglaublicher Gestank]|cRXP_WARN_, ein Direktzauber der euch 6-Sekunden zum Schweigen bringt|r << Mage/Warlock/Priest/Druid/Shaman
     .complete 6441,1 --Collect Satyr Horns (x16)
     .mob Felmusk Shadowstalker
@@ -5034,7 +5041,7 @@ step
     .goto Ashenvale,52.68,54.42,40,0
     .goto Ashenvale,52.24,54.38,40,0
     >>Tötet |cRXP_ENEMY_Schattumbra|r. Plündert sie für |T132225:0|t[|cRXP_LOOT_Schattumbras Kopf|r] und benutzt ihn um die Quest zu starten
-    >>|cRXP_ENEMY_Shadumbra|r |cRXP_WARN_patrols around slightly|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_ENEMY_Schattumbra|r |cRXP_WARN_patroulliert leicht in der Gegend|r
     .collect 16304,1,24 --Collect Shadumbra's Head
 	.accept 24 >> Akzeptiert die Quest Schattumbras Kopf
 	.unitscan Shadu
@@ -5079,7 +5086,7 @@ step
     .goto Ashenvale,52.24,54.38,40,0
     .goto Ashenvale,62.39,49.80,40,0
     >>Tötet |cRXP_ENEMY_Schattumbra|r. Plündert sie für |T132225:0|t[|cRXP_LOOT_Schattumbras Kopf|r] und benutzt ihn um die Quest zu starten
-    >>|cRXP_ENEMY_Shadumbra|r |cRXP_WARN_patrols around slightly|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_ENEMY_Schattumbra|r |cRXP_WARN_patroulliert leicht in der Gegend|r
     .collect 16304,1,24 --Collect Shadumbra's Head
 	.accept 24 >> Akzeptiert die Quest Schattumbras Kopf
 	.unitscan Shadumbra
@@ -5129,7 +5136,7 @@ step
     .goto Ashenvale,37.30,34.49,30,0
     .goto Ashenvale,38.73,36.86
     >>Begleitet |cRXP_FRIENDLY_Ruul|r aus dem Lager der Distelfelle
-    >>|cRXP_WARN_Be careful! 3|r |cRXP_ENEMY_Thistlefurs|r |cRXP_WARN_will spawn once you are halfway through the cave and another 3 outside the gate of Thistlefur Village|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Passt auf! 3|r |cRXP_ENEMY_Distelfelle|r |cRXP_WARN_erscheinen, sobald ihr die Höhle zur Hälfte durchquert habt, und weitere 3 außerhalb des Tores vom Lager der Distelfelle|r
     .complete 6482,1 --Escort Ruul from the Thistlefurs
     .target Ruul Snowhoof
 step
@@ -5199,7 +5206,7 @@ step
     .goto Ashenvale,48.43,70.14,40,0
     .goto Ashenvale,48.36,69.74,40,0
     >>Tötet |cRXP_ENEMY_Tideress|r. Plündert sie für die |T136222:0|t[|cRXP_LOOT_Beschmutzte Wasserkugel|r] und benutzt es, um die Quest zu starten
-    >>|cRXP_ENEMY_Tideress|r |cRXP_WARN_patrols around the island and underwater|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_ENEMY_Tideress|r |cRXP_WARN_patroulliert um die Insel und unter Wasser|r
     .collect 16408,1,1918 --Collect Befouled Water Globe (x1)
     .accept 1918 >>Akzeptiert die Quest Das beschmutzte Element
     .use 16408
@@ -5223,7 +5230,7 @@ step
     .goto Ashenvale,46.07,70.83,40,0
     .goto Ashenvale,45.84,70.67,40,0
     >>Tötet |cRXP_ENEMY_Tideress|r. Plündert sie für die |T136222:0|t[|cRXP_LOOT_Beschmutzte Wasserkugel|r] und benutzt es, um die Quest zu starten
-    >>|cRXP_ENEMY_Tideress|r |cRXP_WARN_patrols around the island and underwater|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_ENEMY_Tideress|r |cRXP_WARN_patroulliert um die Insel und unter Wasser|r
     .collect 16408,1,1918,1 --Collect Befouled Water Globe (x1)
     .accept 1918 >>Akzeptiert die Quest Das beschmutzte Element
     .use 16408
@@ -5255,7 +5262,7 @@ step
     .isOnQuest 1195
 step
     #completewith next
-    .goto Ashenvale,71.10,68.12,80 >>Lauf nach Splitterholzposten
+    .goto Ashenvale,71.10,68.12,80 >>Reist zum Splintertreeposten
     .subzoneskip 431
 step
     .goto Ashenvale,71.10,68.12
@@ -5282,7 +5289,7 @@ step
     .goto Ashenvale,71.46,70.10,45,0
     .line Ashenvale,71.46,70.10,72.08,70.47,72.50,70.60,72.94,70.67,73.33,70.61,74.36,70.10,74.86,70.06,75.26,69.96,75.94,69.80,76.11,68.95,76.93,68.04,77.35,66.96,77.60,66.33,77.93,65.93,78.24,65.72
     >>Tötet |cRXP_ENEMY_Scharfkralle|r. Plündert ihn für |T136063:0|t[|cRXP_LOOT_Klaue von Scharfkralle|r] und benutzt sie, um die Quest zu starten
-    >>|cRXP_WARN_Be careful!|r |cRXP_ENEMY_Sharptalon|r |cRXP_WARN_is level 31 and patrols around. You can kite him back to Splintertree Post or the Forsaken Camp if you're struggling to kill him. If you do this, make sure you do 50%+ damage to get credit|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Seid vorsichtig!|r |cRXP_ENEMY_Scharfkralle|r |cRXP_WARN_ist Stufe 31 und patrouilliert herum. Ihr könnt ihn zum Splintertreeposten oder zum Lager der Verlassenen kiten, wenn ihr Schwierigkeiten habt, ihn zu töten. Falls ihr das tut, stellt sicher, dass ihr mindestens 50% Schaden verursacht, um den Kill angerechnet zu bekommen|r
     >>|cRXP_WARN_Skip this if you are unable to kill him|r (NOT TRANSLATED IN :deDE YET)
     .collect 16305,1,2 --Sharptalon's Claw (1)
     .accept 2 >> Akzeptiert die Quest Klaue von Scharfkralle
@@ -5293,28 +5300,29 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Ertog|r
     .turnin 6544 >> Gebt die Quest Toreks Angriff ab
     .target Ertog Ragetusk
+    .isQuestComplete 6544
 step
     .goto Ashenvale,73.78,61.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Senani|r
     .turnin 2 >> Gebt die Quest Klaue von Scharfkralle ab
-    .turnin 24 >> Turn in Shadumbra's Head (NOT TRANSLATED IN :deDE YET)
+    .turnin 24 >> Gebt die Quest Schattumbras Kopf ab
     .turnin 23 >> Gebt die Quest Ursangus' Tatze ab
-    .turnin 247 >> Turn in The Hunt Completed (NOT TRANSLATED IN :deDE YET)
+    .turnin 247 >> Gebt die Quest Die Jagd ist abgeschlossen ab
     .target Senani Thunderheart
     .isOnQuest 2
 step
     #optional
     .goto Ashenvale,73.78,61.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Senani|r
-    .turnin 24 >> Turn in Shadumbra's Head (NOT TRANSLATED IN :deDE YET)
+    .turnin 24 >> Gebt die Quest Schattumbras Kopf ab
     .turnin 23 >> Gebt die Quest Ursangus' Tatze ab
-    .turnin 247 >> Turn in The Hunt Completed (NOT TRANSLATED IN :deDE YET)
+    .turnin 247 >> Gebt die Quest Die Jagd ist abgeschlossen ab
     .target Senani Thunderheart
     .isQuestTurnedIn 2
 step
     .goto Ashenvale,73.78,61.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Senani|r
-    .turnin 24 >> Turn in Shadumbra's Head (NOT TRANSLATED IN :deDE YET)
+    .turnin 24 >> Gebt die Quest Schattumbras Kopf ab
     .turnin 23 >> Gebt die Quest Ursangus' Tatze ab
     .target Senani Thunderheart
 step
@@ -5508,7 +5516,7 @@ step
 step
     #optional
     #completewith FlyZoramS2
-    .subzone 431 >>|cRXP_WARN_Führt einen 'Ghetto Hearth' in Die Tiefschwarze Grotte aus|r
+    .subzone 431 >>|cRXP_WARN_Führt einen 'Ghetto Hearth' in der Blackfathom-Tiefe aus|r
 	.link /run InviteUnit("aa");C_Timer.After(1,function() LeaveParty() end) >> |cRXP_WARN_Copy paste this macro inside Blackfathom Deeps to ghetto Hearth back to Splintertree Post|r (NOT TRANSLATED IN :deDE YET)
     .cooldown item,6948,<0
     .bindlocation 431,1
@@ -5618,8 +5626,8 @@ step << Rogue
     .xp <28,1
 step << Rogue
     .goto Orgrimmar,42.10,49.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprechen mit|r |cRXP_FRIENDLY_Rekkul|r
-	.vendor >>|cRXP_BUY_Versorgt euch mit|r |T134387:0|t[Blitzstrahlpulver] |cRXP_BUY_und|r |T132273:0|t[Gifte]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Rekkul|r
+	.vendor >>|cRXP_BUY_Kauft|r |T134387:0|t[Blitzstrahlpulver] |cRXP_BUY_und|r |T132273:0|t[Gifte]
     .target Rekkul
     .zoneskip Orgrimmar,1
 step << Warlock
@@ -5639,13 +5647,13 @@ step << Warlock
 step << Warlock
     .goto Orgrimmar,47.52,46.73
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Kurgul|r
-	.vendor >>Kauft irgendwelche Haustier-Verbesserungen, die ihr euch leisten könnt
+	.vendor >>Kauft irgendwelche Begleiter-Verbesserungen, die ihr euch leisten könnt
 	.target Kurgul
     .zoneskip Orgrimmar,1
 step << Warlock
     #ah
     .goto Orgrimmar,44.16,48.45
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Talk to|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Buy a|r |T135466:0|t[Pestilent Wand] |cRXP_BUY_from her|r (NOT TRANSLATED IN :deDE YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Kauft einen|r |T135466:0|t[Zauberstab der Pestilenz] |cRXP_BUY_von ihr|r
     >>|cRXP_WARN_Alternativ könnt ihr das Auktionshaus überprüfen, falls etwas Besseres verfügbar ist|r
     .collect 5347,1 --Collect Pestilent Wand (1)
     .money <1.5713
@@ -5656,7 +5664,7 @@ step << Warlock
 step << Warlock
     #ssf
     .goto Orgrimmar,44.16,48.45
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Talk to|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Buy a|r |T135466:0|t[Pestilent Wand] |cRXP_BUY_from her|r (NOT TRANSLATED IN :deDE YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Kauft einen|r |T135466:0|t[Zauberstab der Pestilenz] |cRXP_BUY_von ihr|r
     .collect 5347,1 --Collect Pestilent Wand (1)
     .money <1.5713
     .itemStat 18,QUALITY,<7
@@ -5694,12 +5702,12 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 33-34 Tausend Nadeln
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
-#next RXP TBC Überlebenskunst Dungeonführer (H)\31-33 Hügellandhof/Arathi part 1
+#next RXP TBC Überrleben Route (H)\31-33 Hügellandhof/Arathi part 1
 
 step << Shaman/Warrior
     #ah
@@ -6014,7 +6022,7 @@ step
 step
     .goto The Barrens,44.55,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Quetschzahn|r
-    .aura 16618 >>|cRXP_WARN_Falls ihr 10|r |T134128:0|t[|cRXP_LOOT_Blutsplitter|r] |cRXP_WARN_übrig habt, verwendet sie, um bei|r |cRXP_WARN_Quetschzahn|r |cRXP_FRIENDLY_|T136022:0|t[Geist des Windes] zu erhalten|r
+    .aura 16618 >>|cRXP_WARN_Falls ihr 10|r |T134128:0|t[|cRXP_LOOT_Blutsplitter|r] |cRXP_WARN_übrig habt, benutzt sie, um|r |T136022:0|t[Geist des Windes] |cRXP_WARN_von|r |cRXP_FRIENDLY_Quetschzahn|r zu erhalten
     .itemcount 5075,10
     .target Mangletooth
     .train 783,1 << Druid --Travel form
@@ -6024,7 +6032,7 @@ step << Druid/Shaman/Hunter
     #optional
     .goto The Barrens,44.55,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Quetschzahn|r
-    +|cRXP_WARN_If you have|r |T134128:0|t[|cRXP_LOOT_Blood Shards|r] |cRXP_WARN_left, use them to obtain buffs of your choice from|r |cRXP_FRIENDLY_Mangletooth|r (NOT TRANSLATED IN :deDE YET)
+    +|cRXP_WARN_Falls ihr|r |T134128:0|t[|cRXP_LOOT_Blutsplitter|r] |cRXP_WARN_übrig habt, benutzt sie, um Buffs eurer Wahl von|r Quetschzahn|cRXP_FRIENDLY_ zu erhalten|r
     .itemcount 5075,4
     .target Mangletooth
     .train 783,3 << Druid --Travel form
@@ -6060,7 +6068,7 @@ step
     .goto The Barrens,49.06,84.59,8,0
     .goto The Barrens,49.38,84.48,8,0
     .goto The Barrens,49.53,84.42,8,0
-    .goto The Barrens,49.43,84.28,6 >>Go down to the bottom floor of Bael'dun (NOT TRANSLATED IN :deDE YET)
+    .goto The Barrens,49.43,84.28,6 >>Geht hinunter auf die unterste Ebene von Bael'dun
     .group
     .isOnQuest 857
 step
@@ -6102,8 +6110,8 @@ step
     .accept 4542 >> Akzeptiert die Quest Nachricht zum Freiwindposten
     .target Brave Moonhorn
 step
-    .goto Thousand Needles,31.97,23.76,30 >> Take the lift down to Thousand Needles (NOT TRANSLATED IN :deDE YET)
-    >>|cRXP_WARN_Don't fall off! You'll DIE!|r (NOT TRANSLATED IN :deDE YET)
+    .goto Thousand Needles,31.97,23.76,30 >> Nehmt den Aufzug runter nach Tausend Nadeln
+    >>|cRXP_WARN_Fallt nicht herunter! Ihr werdet STERBEN!|r
     .isOnQuest 4542
 step
     #completewith next
@@ -6113,7 +6121,7 @@ step
     >>Tötet den |cRXP_ENEMY_Bote der Galak|r. Plündert die |T133473:0|t[|cRXP_LOOT_Assassination Hinweis|r] von ihm. Benutzt sie, um die Quest zu starten
     >>|cRXP_WARN_Er spawnt bei der Spalthufklippe (des östlichen Zentaurenlagers)|r
     .collect 12564,1,4881 --Collect Assassination Note
-    .accept 4881 >>Auftragsmordplan annehmen
+    .accept 4881 >>Akzeptiert die Quest Auftragsmordplan
     .use 12564
     .unitscan Galak Messenger
 step
@@ -6206,13 +6214,13 @@ step
 step
     .goto Thousand Needles,45.14,49.11
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Nyse|r
-    .fp Freewind Post >> Get the Freewind Post flight path (NOT TRANSLATED IN :deDE YET)
+    .fp Freewind Post >> Erlernt die Flugroute zum Freiwindposten
     .target Nyse
     .isQuestAvailable 4821,4841,1149
     .subzoneskip 484,1
 step
     #completewith Clovenhoof
-    >>Kill |cRXP_ENEMY_Späher der Galak|r, |cRXP_ENEMY_Zänker der Galak|r, und |cRXP_ENEMY_Windhetzerin der Galak|r
+    >>Tötet |cRXP_ENEMY_Späher der Galak|r, |cRXP_ENEMY_Zänker der Galak|r, und |cRXP_ENEMY_Windhetzerin der Galak|r
     >>|cRXP_WARN_Tötet alle|r |cRXP_ENEMY_Späher der Galak|r |cRXP_WARN_die ihr seht, da sie seltener sind|r
     .complete 4841,1 --Kill Galak Scout (x12)
     .mob +Galak Scout
@@ -6255,7 +6263,7 @@ step
     >>Tötet den |cRXP_ENEMY_Bote der Galak|r. Plündert die |T133473:0|t[|cRXP_LOOT_Assassination Hinweis|r] von ihm. Benutzt sie, um die Quest zu starten
     >>|cRXP_WARN_Er spawnt bei der Spalthufklippe (des östlichen Zentaurenlagers)|r
     .collect 12564,1,4881 --Collect Assassination Note
-    .accept 4881 >>Auftragsmordplan annehmen
+    .accept 4881 >>Akzeptiert die Quest Auftragsmordplan
     .use 12564
     .unitscan Galak Messenger
 step
@@ -6283,7 +6291,7 @@ step
 	.goto Thousand Needles,47.11,40.29,50,0
 	.goto Thousand Needles,45.89,40.32,50,0
 	.goto Thousand Needles,44.43,38.36,50,0
-    >>Kill |cRXP_ENEMY_Späher der Galak|r, |cRXP_ENEMY_Zänker der Galak|r, und |cRXP_ENEMY_Windhetzerin der Galak|r
+    >>Tötet |cRXP_ENEMY_Späher der Galak|r, |cRXP_ENEMY_Zänker der Galak|r, und |cRXP_ENEMY_Windhetzerin der Galak|r
     .complete 4841,1 --Kill Galak Scout (x12)
     .mob +Galak Scout
     .complete 4841,2 --Kill Galak Wrangler (x10)
@@ -6305,7 +6313,7 @@ step
 step
     .goto Thousand Needles,26.63,34.23
     >>Warte auf das RP
-    >>|cRXP_WARN_Jump off the end of the wooden platform. You'll get teleported instead of dying from fall damage|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Springt vom Ende der hölzernen Plattform. Ihr werdet teleportiert, statt vom Fallschaden zu sterben|r
     .complete 1149,1 --Explore Zone (1)
 step
     .goto Thousand Needles,53.95,41.49
@@ -6326,7 +6334,7 @@ step
     .line Thousand Needles,65.83,51.44,65.87,51.01,65.44,50.11,64.91,50.30,65.44,50.11,66.11,49.91,66.32,49.13
     .line Thousand Needles,59.79,58.16,59.53,58.57,58.87,58.69,57.66,57.70,58.87,58.69,58.93,57.68,58.94,56.55,58.97,54.98,59.32,53.69,59.79,58.16
     .goto Thousand Needles,59.79,58.16,0
-    >>Töte |cRXP_ENEMY_Feldmesser der Bruchschnauzen|r, |cRXP_ENEMY_Gravelsnout Diggers|r, and |cRXP_ENEMY_Gibblesnik|r (if he's up). Loot them for an |cRXP_LOOT_Ore Sample|r
+    >>Tötet |cRXP_ENEMY_Feldmesser der Bruchschnauzen|r, |cRXP_ENEMY_Buddler der Bruchschnauzen|r, und |cRXP_ENEMY_Gibblesnik|r (wenn er up ist). Plündert sie für an |cRXP_LOOT_Unbearbeitete Erzprobe|r
     .complete 1153,1 --Unrefined Ore Sample (1)
     .unitscan Gravelsnout Digger;Gravelsnout Surveyor;Gibblesnik
     .isOnQuest 1153
@@ -6419,12 +6427,12 @@ step
     #label GrenkaCave
     .goto Thousand Needles,27.59,49.86,12,0
     .goto Thousand Needles,28.65,51.30,12,0
-    .goto Thousand Needles,27.29,51.30,12 >>Enter Roguefeather Den (NOT TRANSLATED IN :deDE YET)
+    .goto Thousand Needles,27.29,51.30,12 >>Betretet den Bau der Wildfedern
     .isOnQuest 1150
 step
     #completewith Grenka
-    +|cRXP_WARN_Be careful as |cRXP_ENEMY_Screeching Windcallers|r cast|r |T136022:0|t[Gust of Wind]|cRXP_WARN_, a 4-second AoE stun within 10 yards of the |cRXP_ENEMY_Screeching Windcaller|r (NOT TRANSLATED IN :deDE YET)
-    +|cRXP_ENEMY_Screeching Harpies|r cast|r |T136122:0|t[Deafening Screech]|cRXP_WARN_, an 8 second silence|r (NOT TRANSLATED IN :deDE YET) << Mage/Warlock/Priest/Druid/Shaman/Paladin
+    +|cRXP_WARN_Seid vorsichtig, wenn |cRXP_ENEMY_Kreischende Windruferinnen|r wirken|r |T136022:0|t[Windstoß]|cRXP_WARN_, ein 4-Sekunden-AoE-Stun innerhalb von 10 Metern der |cRXP_ENEMY_Kreischenden Windruferin|r
+    +|cRXP_ENEMY_Kreischende Harpyie|r wirkt|r |T136122:0|t[Ohrenbetäubendes Kreischen]|cRXP_WARN_, ein 8 sekunden schweigen|r << Mage/Warlock/Priest/Druid/Shaman/Paladin
     .isOnQuest 1150
 step
     #completewith next
@@ -6542,17 +6550,17 @@ step
 step
     .goto Thousand Needles,21.54,32.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Motega|r
-    .turnin 4865 >> Turn in Serpent Wild (NOT TRANSLATED IN :deDE YET)
-    .accept 5062 >> Hochheiliges Feuer annehmen
-    .turnin 4770 >> Turn in Homeward Bound (NOT TRANSLATED IN :deDE YET)
+    .turnin 4865 >> Gebt die Quest Wilde Schlange ab
+    .accept 5062 >> Akzeptiert die Quest Hochheiliges Feuer
+    .turnin 4770 >> Gebt die Quest Auf der Heimreise ab
     .target Motega Firemane
     .isQuestComplete 4770
 step
     #optional
     .goto Thousand Needles,21.54,32.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Motega|r
-    .turnin 4865 >> Turn in Serpent Wild (NOT TRANSLATED IN :deDE YET)
-    .accept 5062 >> Accept Sacred Fire (NOT TRANSLATED IN :deDE YET)
+    .turnin 4865 >> Gebt die Quest Wilde Schlange ab
+    .accept 5062 >> Akzeptiert die Quest Hochheiliges Feuer
     .target Motega Firemane
 step
     .goto Thousand Needles,21.43,32.55
@@ -6578,11 +6586,11 @@ step
     #completewith MoonWellWater
     .line Thousand Needles,39.51,33.43,39.34,32.31,38.81,31.73,37.34,29.29,36.57,29.47,35.84,28.59,35.19,28.11,34.25,29.49,33.89,29.77,33.81,30.12,33.27,30.86,32.73,30.68,32.29,30.52,31.55,30.61,30.69,32.43,29.51,33.89,29.24,33.96,28.64,33.43,28.24,33.37,27.34,34.02,25.29,34.23,24.56,32.76,22.05,30.61,20.83,28.26,20.45,27.87,19.96,27.67,19.46,27.04,18.98,26.71,18.63,26.19,18.70,24.42,18.47,23.06,18.72,22.53,18.32,22.10,19.14,22.81,19.06,23.80,18.60,25.14
     >>Tötet den |cRXP_ENEMY_Bote der Galak|r. Plündert die |T133473:0|t[|cRXP_LOOT_Assassination Hinweis|r] von ihm. Benutzt sie, um die Quest zu starten
-    >>|cRXP_WARN_He patrols. He spawns at Splithoof Crag (the eastern Centaur camp)|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Er patroulliert. Er spawnt bei der Spalthufklippe (das östliche Zentauren-Lager)|r
     >>|cRXP_WARN_Erspäht ihn mit|r |T132172:0|t[Adlerauge] |cRXP_WARN_wenn ihr es trainiert habt|r << Hunter
     >>|cRXP_WARN_Erspäht ihn mit|r |T136034:0|t[Fernsicht] |cRXP_WARN_wenn ihr es trainiert habt|r << Shaman
     .collect 12564,1,4881 --Collect Assassination Note
-    .accept 4881 >>Auftragsmordplan annehmen
+    .accept 4881 >>Akzeptiert die Quest Auftragsmordplan
     .use 12564
     .unitscan Galak Messenger
 step
@@ -6635,11 +6643,11 @@ step
     .goto Thousand Needles,38.81,31.73,40,0
     .goto Thousand Needles,39.51,33.43,40,0
     >>Tötet den |cRXP_ENEMY_Bote der Galak|r. Plündert die |T133473:0|t[|cRXP_LOOT_Assassination Hinweis|r] von ihm. Benutzt sie, um die Quest zu starten
-    >>|cRXP_WARN_He patrols. He spawns at Splithoof Crag (the eastern Centaur camp)|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Er patroulliert. Er spawnt bei der Spalthufklippe (das östliche Zentauren-Lager)|r
     >>|cRXP_WARN_Erspäht ihn mit|r |T132172:0|t[Adlerauge] |cRXP_WARN_wenn ihr es trainiert habt|r << Hunter
     >>|cRXP_WARN_Erspäht ihn mit|r |T136034:0|t[Fernsicht] |cRXP_WARN_wenn ihr es trainiert habt|r << Shaman
     .collect 12564,1,4881 --Collect Assassination Note
-    .accept 4881 >>Auftragsmordplan annehmen
+    .accept 4881 >>Akzeptiert die Quest Auftragsmordplan
     .use 12564
     .unitscan Galak Messenger
 step
@@ -6719,14 +6727,14 @@ step
     .goto Thousand Needles,35.62,36.20,35,0
     .goto Thousand Needles,36.05,37.41,35,0
     >>Plündert die |cRXP_PICK_Brandpulveragave|r vom Boden und unter Wasser
-    >>|cRXP_ENEMY_Scalding Elementals|r and |cRXP_ENEMY_Boiling Elementals|r are immune to frost damage, and highly resistant to fire. Try to avoid them or use Arcane spells (NOT TRANSLATED IN :deDE YET) << Mage
+    >>|cRXP_ENEMY_Brühender Elementar|r und |cRXP_ENEMY_Siedender Elementar|r sind immun gegen Frost-Schaden und sehr widerstandsfähig gegen Feuer. Versucht, sie zu vermeiden, oder nutzt Arkan-Zauber << Mage
     >>|cRXP_WARN_Passt auf, da|r |cRXP_ENEMY_Siedender Elementar|r |cRXP_WARN_wirken|r |T132156:0|t[Dampfstrahl]|cRXP_WARN_, reduzieren eure Chance zu treffen um 30% für 10 Sek.|r << Warrior/Rogue/Shaman/Druid
     >>|cRXP_WARN_Passt auf, da|r |cRXP_ENEMY_Brühender Elementar|r |cRXP_WARN_wirken|r |T135807:0|t[Verbrühen]|cRXP_WARN_, fügen sofort 150 Feuerschaden zu und betäuben euch für 4 Sek.|r
     .complete 5062,1 --Collect Incendia Agave (x10)
     .maxlevel 31
 step
     #completewith next
-    >>|cRXP_WARN_If possible, have party members share the following quest. Skip this step otherwise|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Falls möglich, lasst Gruppenmitglieder die folgenden Quest teilen. Überspringt diesen Schritt andernfalls|r
     .accept 1109 >> Akzeptiert die Quest Go, Go, Guano!
     .dungeon RFK
 step
@@ -6779,7 +6787,7 @@ step
     .train 3566,1 << Mage
 step << Mage
     #completewith HSTB
-    .cast 3566 >>|cRXP_WARN_Cast|r |T135765:0|t[Teleportierenieren: Donnerfels]
+    .cast 3566 >>|cRXP_WARN_Wirkt|r |T135765:0|t[Teleportieren: Thunder Bluff]
     .zoneskip Thunder Bluff
     .train 3566,3
 step << Mage
@@ -7165,7 +7173,7 @@ step
     .goto Dustwallow Marsh,33.30,31.23,40,0
     .goto Dustwallow Marsh,36.64,31.72,120,0
     .subzone 496 >> Reist nach Brackenwall
-    >>|cRXP_WARN_Be careful! There are level 36-38 mobs in the area. Follow the waypoint arrow for safety|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Seid vorsichtig! Es gibt Stufe 36-38 Mobs in der Gegend. Folgt dem Pfeil um sicher zu sein|r
 step
     #optional
     .goto Dustwallow Marsh,36.41,31.88
@@ -7204,7 +7212,7 @@ step
     .isQuestTurnedIn 1251
 step << Warrior/Shaman
     .goto Dustwallow Marsh,36.17,31.79
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Talk to|r |cRXP_FRIENDLY_Zulrg|r (NOT TRANSLATED IN :deDE YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Zulrg|r
     .vendor >>|cRXP_BUY_Kauft einen|r |T135158:0|t[Großen Stecken] |cRXP_BUY_von ihm wenn es verfügbar ist|r
     --.collect 12251,1,873,1 --Collect Big Stick (1)
     .money <4.3117
@@ -7304,7 +7312,7 @@ step
     .goto Thousand Needles,9.98,21.71,60,0
     .goto Thousand Needles,24.34,44.72,60,0
     >>Findet und tötet |cRXP_ENEMY_Rok'Alim der Trommler|r. Plündert ihn, um seine |cRXP_LOOT_Fragmente|r zu erhalten
-    >>|cRXP_WARN_He patrols a large portion of the northern/western part of the zone|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Er patrouilliert einen großen Teil des nördlichen/westlichen Teils der Zone|r
     >>|cRXP_WARN_Überspringt diesen Schritt vorerst, falls ihr ihn nicht findet|r
     .complete 1151,1 -- Fragments of Rok'Alim (1)
     .unitscan Rok'Alim the Pounder
@@ -7334,13 +7342,13 @@ step
     .maxlevel 31
 step
     .goto Thousand Needles,33.80,39.90
-    >>Open the |cRXP_PICK_Document Chest|r inside the big tent. Loot it for |cRXP_LOOT_Secret Note #2|r (NOT TRANSLATED IN :deDE YET)
+    >>Öffnet die |cRXP_PICK_Dokumententruhe|r im großen Zelt. Sammelt es für |cRXP_LOOT_Geheimnotiz Nr.1|r
     .complete 5064,2 --Secret Note #2 (1)
     .isQuestTurnedIn 4841
     .maxlevel 31
 step
     .goto Thousand Needles,39.20,41.60
-    >>Open the |cRXP_PICK_Document Chest|r inside the tent on the eastern plateau. Loot it for |cRXP_LOOT_Secret Note #3|r (NOT TRANSLATED IN :deDE YET)
+    >>Öffnet die |cRXP_PICK_Dokumententruhe|r im Zelt auf dem östlichen Plateau. Sammelt es für |cRXP_LOOT_Geheimnotiz Nr.1|r
     .complete 5064,3 --Secret Note #3 (1)
     .isQuestTurnedIn 4841
     .maxlevel 31
@@ -7393,7 +7401,7 @@ step
     .goto Thousand Needles,31.06,36.89
 	>>Begleitet |cRXP_FRIENDLY_Lakota|r in Sicherheit
     >>|cRXP_WARN_Zwei|r |cRXP_ENEMY_Grimtotems|r |cRXP_WARN_werden jedes Mal spawnen, wenn sie eine neue Plattform erreichen Versucht, vor ihr zu bleiben, um die Plattformen frei zu machen, wenn ihr Respawns hinter euch habt|r
-	>>|cRXP_WARN_Be careful as this quest is HARD. Don't be afraid to escape by running behind you and failing the escort|r (NOT TRANSLATED IN :deDE YET)
+	>>|cRXP_WARN_Passt auf, da diese Quest SCHWER ist. Habt keine Angst, die Eskorte fehlschlagen zu lassen und wegzulaufen|r
     .complete 4904,1 --Escort Lakota Windsong from the Darkcloud Pinnacle. (1)
     .target Lakota Windsong
     .isQuestTurnedIn 4841
@@ -7442,7 +7450,7 @@ step
     .goto Thousand Needles,9.98,21.71,60,0
     .goto Thousand Needles,24.34,44.72,60,0
     >>Findet und tötet |cRXP_ENEMY_Rok'Alim der Trommler|r. Plündert ihn, um seine |cRXP_LOOT_Fragmente|r zu erhalten
-    >>|cRXP_WARN_He patrols a large portion of the northern/western part of the zone|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Er patrouilliert einen großen Teil des nördlichen/westlichen Teils der Zone|r
     .complete 1151,1 -- Fragments of Rok'Alim (1)
     .unitscan Rok'Alim the Pounder
 	.isOnQuest 1151
@@ -7489,14 +7497,14 @@ step
     .goto Thousand Needles,59.32,53.69,40,0
     .goto Thousand Needles,59.79,58.16,40,0
     .goto Thousand Needles,59.79,58.16,0
-    >>Kill |cRXP_ENEMY_Gravelsnout Surveyors|r, |cRXP_ENEMY_Gravelsnout Diggers|r, and |cRXP_ENEMY_Gibblesnik|r (if he's up). Loot them for an |cRXP_LOOT_Ore Sample|r (NOT TRANSLATED IN :deDE YET)
+    >>Tötet |cRXP_ENEMY_Feldmesser der Bruchschnauzen|r, |cRXP_ENEMY_Buddler der Bruchschnauzen|r, und |cRXP_ENEMY_Gibblesnik|r (wenn er up ist). Plündert sie für an |cRXP_LOOT_Unbearbeitete Erzprobe|r
     .complete 1153,1 --Unrefined Ore Sample (1)
     .unitscan Gravelsnout Digger;Gravelsnout Surveyor;Gibblesnik
     .isOnQuest 1153
 step
     #optional
     .goto Thousand Needles,43.12,36.86
-    .xp 30 >> Grinde to level 30
+    .xp 30 >> Farmt bis Stufe 30
 step
     #label ShimmeringF
     #completewith next
@@ -7592,10 +7600,10 @@ step
     .abandon 1151 >>Brecht die Quest Test der Kraft ab
 step
     #optional
-    .abandon 5147 >>Abandon Wanted - Arnak Grimtotem (NOT TRANSLATED IN :deDE YET)
+    .abandon 5147 >>Brecht die Quest GESUCHT: Arnak Grimmtotem ab
 step
     #optional
-    .abandon 5064 >>Abandon Grimtotem Spying (NOT TRANSLATED IN :deDE YET)
+    .abandon 5064 >>Brecht die Quest Grimmtotemspionage ab
 step
     #optional
     .abandon 5088 >>Brecht die Quest Arikara ab
@@ -7743,7 +7751,7 @@ step << Warrior
     .target Klannoc Macleod
 step << Warrior
 	>>Betretet das Gitterwerk hinter euch. Tötet schnell die |cRXP_ENEMY_Ringkampfherausforderer|r, die einzeln kommen
-    >>Kill |cRXP_ENEMY_Big Will|r once he appears (NOT TRANSLATED IN :deDE YET)
+    >>Tötet |cRXP_ENEMY_Big Will|r sobald er erscheint
     .goto The Barrens,68.59,48.76
     .complete 1719,1 --Step on the grate to begin the Affray (1)
     .complete 1719,2 --Big Will (1)
@@ -7857,8 +7865,8 @@ step << Rogue
     .xp <32,1
 step << Rogue
     .goto Orgrimmar,42.10,49.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprechen mit|r |cRXP_FRIENDLY_Rekkul|r
-	.vendor >>|cRXP_BUY_Versorgt euch mit|r |T134387:0|t[Blitzstrahlpulver] |cRXP_BUY_und|r |T132273:0|t[Gifte]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Rekkul|r
+	.vendor >>|cRXP_BUY_Kauft|r |T134387:0|t[Blitzstrahlpulver] |cRXP_BUY_und|r |T132273:0|t[Gifte]
     .target Rekkul
     .zoneskip Orgrimmar,1
 step << Shaman
@@ -7897,13 +7905,13 @@ step << Warlock
 step << Warlock
     .goto Orgrimmar,47.52,46.73
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Kurgul|r
-	.vendor >>Kauft irgendwelche Haustier-Verbesserungen, die ihr euch leisten könnt
+	.vendor >>Kauft irgendwelche Begleiter-Verbesserungen, die ihr euch leisten könnt
 	.target Kurgul
     .zoneskip Orgrimmar,1
 step << Priest/Warlock
     #ah
     .goto Orgrimmar,44.16,48.45
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Talk to|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Buy a|r |T135466:0|t[Pestilent Wand] |cRXP_BUY_from her|r (NOT TRANSLATED IN :deDE YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Kauft einen|r |T135466:0|t[Zauberstab der Pestilenz] |cRXP_BUY_von ihr|r
     .collect 5347,1 --Collect Pestilent Wand (1)
     .money <1.5713
     .itemStat 18,QUALITY,<7
@@ -7913,7 +7921,7 @@ step << Priest/Warlock
 step << Priest/Warlock
     #ssf
     .goto Orgrimmar,44.16,48.45
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Talk to|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Buy a|r |T135466:0|t[Pestilent Wand] |cRXP_BUY_from her|r (NOT TRANSLATED IN :deDE YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Kauft einen|r |T135466:0|t[Zauberstab der Pestilenz] |cRXP_BUY_von ihr|r
     >>|cRXP_WARN_Alternativ könnt ihr das Auktionshaus überprüfen, falls etwas Besseres verfügbar ist|r
     .collect 5347,1 --Collect Pestilent Wand (1)
     .money <1.5713
@@ -7924,7 +7932,7 @@ step << Priest/Warlock
 step
     .goto Orgrimmar,44.70,52.00
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |r |cRXP_FRIENDLY_Craven|r
-    >>|cRXP_WARN_He patrols in the Cleft of Shadows|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Er patrouilliert in der Kluft der Schatten|r
     .accept 1431 >> Akzeptiert die Quest Allianz-Beziehungen
     .target Craven Drok
 step
@@ -8026,7 +8034,7 @@ step << Paladin
     .xp <32,1
 step
     .goto Orgrimmar,22.50,52.60
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Keldran|r near the Western exit of Orgrimmar (NOT TRANSLATED IN :deDE YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Keldran|r in der Nähe des westlichen Ausgangs von Orgrimmar
     .turnin 1431 >> Gebt Allianz-Beziehungen ab
     .accept 1432 >> Akzeptiert die Quest Allianz-Beziehungen
     .target Keldran
@@ -8041,7 +8049,7 @@ step << Troll
     #optional
     .goto Durotar,55.28,75.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Xar'Ti|r und |cRXP_FRIENDLY_Zjolnir|r
-    .train 10861 >>Erlernen |T136103:0|t[Raptorreiten]
+    .train 10861 >>Erlernt |T136103:0|t[Raptorreiten]
     .vendor >>|cRXP_BUY_Kauft einen|r |T132253:0|t[|cFF0070FFRaptor|r]
     .xp <30,1
     .money <38

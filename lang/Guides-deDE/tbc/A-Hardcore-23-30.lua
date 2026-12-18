@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 23-24 Sumpfland
 #next 24-27 Redridge/Duskwood
@@ -553,7 +553,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 24-27 Redridge/Duskwood
 #next 27-27 Sumpfland
@@ -1007,7 +1007,7 @@ step
     .isQuestTurnedIn 174
 step
 	#completewith HistoryBook1
-    >>|cRXP_WARN_Keep an eye out for |T133741:0|t[|cRXP_LOOT_An Old History Book|r]. This is a zone-wide drop in Duskwood|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Haltet Ausschau nach |T133741:0|t[|cRXP_LOOT_Ein altes Geschichtsbuch|r]. Dies ist ein Zonen Drop im Dämmerwald|r
     >>|cRXP_WARN_Don't start the quest it begins yet|r (NOT TRANSLATED IN :deDE YET)
 	.collect 2794,1,337,1 --An Old History Book (1)
 	--.accept 337 >> Accept An Old History Book
@@ -1535,7 +1535,7 @@ step
     .target Blind Mary
 step
 	#completewith next
-    >>|cRXP_WARN_Keep an eye out for |T133741:0|t[|cRXP_LOOT_An Old History Book|r]. This is a zone-wide drop in Duskwood|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Haltet Ausschau nach |T133741:0|t[|cRXP_LOOT_Ein altes Geschichtsbuch|r]. Dies ist ein Zonen Drop im Dämmerwald|r
     >>|cRXP_WARN_Don't start the quest it begins yet|r (NOT TRANSLATED IN :deDE YET)
 	.collect 2794,1,337,1 --An Old History Book (1)
 	--.accept 337 >> Accept An Old History Book
@@ -1872,7 +1872,7 @@ step
     .target Felicia Maline
 step
 	#completewith HistoryB3
-    >>|cRXP_WARN_Keep an eye out for |T133741:0|t[|cRXP_LOOT_An Old History Book|r]. This is a zone-wide drop in Duskwood|r (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_WARN_Haltet Ausschau nach |T133741:0|t[|cRXP_LOOT_Ein altes Geschichtsbuch|r]. Dies ist ein Zonen Drop im Dämmerwald|r
     >>|cRXP_WARN_Don't start the quest it begins yet|r (NOT TRANSLATED IN :deDE YET)
 	.collect 2794,1,337,1 --An Old History Book (1)
 	--.accept 337 >> Accept An Old History Book
@@ -1881,7 +1881,7 @@ step
     .goto Duskwood,18.37,56.36
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Jitters|r
     .turnin 453 >> Gebt die Quest Auf der Suche nach der Schattengestalt ab
-    .accept 268 >> Rückkehr zu Sven annehmen
+    .accept 268 >> Akzeptiert die Quest Rückkehr zu Sven
     .turnin 240 >> Gebt die Quest Rückkehr zu Jitters ab
     .target Jitters
 step
@@ -2887,10 +2887,10 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 27-27 Sumpfland
-#next 29-30 Eschental
+#next 29-30 Ashenvale
 
 step
     .goto Wetlands,8.359,58.526
@@ -3423,7 +3423,7 @@ step
     .isQuestComplete 303
 step
     #completewith MenethilTurnins2
-    .subzone 150 >> Laufe zum Hafen von Menethil
+    .subzone 150 >> Kehrt zum Hafen von Menethil zurück
     .subzoneskip 2104
 step
     .isQuestComplete 474
@@ -3444,9 +3444,9 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
-#name 29-30 Eschental
+#name 29-30 Ashenvale
 #next 30-31 Wetlands
 
 step
@@ -3666,7 +3666,7 @@ step
     .goto The Barrens,51.60,24.87,25,0
     .goto The Barrens,58.76,25.28,60,0
     .goto The Barrens,63.08,37.16
-    .subzone 392>> Reist nach Ratschet. Folgt dem Pfeil, um die |cRXP_ENEMY_Brachland-Wachen|r zu vermeiden
+    .subzone 392>> Reist nach Ratchet. Folgt dem Pfeil, um die |cRXP_ENEMY_Wachen des Brachlandes|r zu vermeiden
     .isOnQuest 1017
 step
     #completewith next
@@ -3804,7 +3804,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 30-31 Wetlands
 #next 30-32 Dämmerwald
@@ -4075,10 +4075,10 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 30-32 Dämmerwald
-#next 32-33 Flimmern Flats
+#next 32-33 Die Schimmernde Ebene
 
 step << !Mage
 .dungeon Gnomer

@@ -3,7 +3,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name 1-12 Azuremyst Isle
 #subgroup RestedXP Allianz 1-20
@@ -568,7 +568,7 @@ step << Hunter
 step << Shaman
     .goto Azuremyst Isle,49.579,53.107
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Nabek|r
-    >>|cRXP_BUY_Buy and equip a|r |T135145:0|t[Walking Stick] (NOT TRANSLATED IN :deDE YET)
+    >>|cRXP_BUY_Kauft und legt einen|r |T135145:0|t[Wanderstecken] an
     .collect 2495,1 --Walking Stick (1)
     .target Nabek
     .money <0.0480
@@ -747,7 +747,7 @@ step
 step << Hunter
     .goto Azuremyst Isle,49.780,51.938
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Acteon|r
-    .train 5116 >> Train |T135860:0|t[Concussive Shot] (NOT TRANSLATED IN :deDE YET)
+    .train 5116 >> Erlernt |T135860:0|t[Erschütternder Schuss]
     .train 14260 >> Train |T132223:0|t[Raptor Strike] (NOT TRANSLATED IN :deDE YET)
     .target Acteon
 step
@@ -1077,7 +1077,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Exarch Menelaous|r
     .turnin 9456 >> Turn in Nightstalker Clean Up, Isle 2... (NOT TRANSLATED IN :deDE YET)
     .turnin 9602 >> Turn in Deliver Them From Evil... (NOT TRANSLATED IN :deDE YET)
-    .accept 9623 >> Reifer werden annehmen
+    .accept 9623 >> Akzeptiert die Quest Erwachsen werden
     .target Exarch Menelaous
 step
     .isOnQuest 9612
@@ -1158,7 +1158,7 @@ step << Hunter
 step
     .goto The Exodar,81.488,51.449
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Torallius the Pack Handler|r
-    .turnin 9623 >> Turn in Coming of Age (NOT TRANSLATED IN :deDE YET)
+    .turnin 9623 >> Gebt die Quest Erwachsen werden ab
     .accept 9625 >> Elekks sind starker Tobak annehmen
     .target Torallius the Pack Handler
 step << Hunter
@@ -1493,7 +1493,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name 12-20 Bloodmyst (Draenei)
 #subgroup RestedXP Allianz 1-20
@@ -3243,7 +3243,7 @@ step
     .subzone 3591 >> Travel to the Ruins of Loreth'Aran (NOT TRANSLATED IN :deDE YET)
 step
     .goto Bloodmyst Isle,61.173,49.639
-    >>Klick auf das |cRXP_PICK_Mound of Dirt|r auf dem Boden
+    >>Klickt auf den |cRXP_PICK_Erdhaufen|r auf dem Boden
     .turnin 9561 >> Turn in Nolkai's Words (NOT TRANSLATED IN :deDE YET)
 step
     #completewith next
@@ -4019,7 +4019,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #xprate <1.5
 #name 20-21 Darkshore (Draenei)
@@ -4420,7 +4420,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name 21-23 Ashenvale (Draenei)
 #subgroup RestedXP Allianz 20-30

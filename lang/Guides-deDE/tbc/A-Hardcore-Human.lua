@@ -4,7 +4,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor Human
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 6-13 Wald von Elwynn
 #next 11-12 Dun Morogh/Loch Modan
@@ -1606,7 +1606,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor Human
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 11-12 Dun Morogh/Loch Modan
 #next 12-14 Darkshore
@@ -1799,7 +1799,7 @@ step
 step
     #som
     .goto Dun Morogh,83.892,39.188
-    >>Wählt den Dolch und benutzt ihn als Off-Hand von Euch, bis ihr ein Schwert beim Händler bekommt << Rogue
+    >>Wählt den Dolch, benutzt ihn als eure Nebenhand, bis ihr ein Schwert vom Händler bekommt << Rogue
     .target Pilot Hammerfoot
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Pilot Hammerfuß|r
     .turnin 417 >> Gebt die Quest Pilotenrache ab

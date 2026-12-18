@@ -3,12 +3,12 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #xprate >1.49 << Human Warlock
 #name 12-14 Darkshore
 #displayname 10-14 Darkshore << Dwarf Hunter
-#displayname 11-14 Darkshore << !Human !Mage
+#displayname 11-14 Dunkelküste << !Human !Mage
 #displayname 12-14 Darkshore << Gnome Mage
 #subgroup RestedXP Allianz 1-20
 #defaultfor Human/NightElf/Dwarf/Gnome !Warlock
@@ -767,7 +767,7 @@ step
 step << Draenei
 #xprate <1.5
     .goto 1439/1,579.500,5240.300
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4728 >>Akzeptiert die Quest Gestrandete Meereskreatur
 step
 #xprate <1.5
@@ -892,7 +892,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance
 #name 14-20 Bloodmyst
 #subgroup RestedXP Allianz 1-20
@@ -935,8 +935,8 @@ step << Hunter
 step << Hunter
     .goto The Exodar,44.240,86.612
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Ganaar|r
-	.train 4188 >> Train |T136112:0|t[Great Stamina] (NOT TRANSLATED IN :deDE YET)
-    .train 24549 >> Train |T136094:0|t[Natural Armor] (NOT TRANSLATED IN :deDE YET)
+	.train 4188 >> Erlernt |T136112:0|t[Große Ausdauer]
+    .train 24549 >> Erlernt |T136094:0|t[Natürliche Rüstung]
     .target Ganaar
 step << Shaman
     .goto The Exodar,32.450,23.996
@@ -2167,7 +2167,7 @@ step
     .subzone 3591 >> Travel to the Ruins of Loreth'Aran (NOT TRANSLATED IN :deDE YET)
 step
     .goto Bloodmyst Isle,61.173,49.639
-    >>Klick auf das |cRXP_PICK_Mound of Dirt|r auf dem Boden
+    >>Klickt auf den |cRXP_PICK_Erdhaufen|r auf dem Boden
     .turnin 9561 >> Turn in Nolkai's Words (NOT TRANSLATED IN :deDE YET)
 step
     #completewith next
@@ -2361,7 +2361,7 @@ step << Hunter
     #ssf
     .goto The Exodar,47.911,89.801
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Avelii|r
-    >>|cRXP_BUY_Buy a|r |T135489:0|t[Schwerer Doppelbogen]
+    >>|cRXP_BUY_Kauft einen|r |T135489:0|t[Schweren Doppelbogen]
     >>|cRXP_WARN_Equip it later once you've trained Bows|r (NOT TRANSLATED IN :deDE YET) << !NightElf
     .collect 3027,1 -- Heavy Recurve Bow
     .money <0.5397
@@ -2476,7 +2476,7 @@ step << !NightElf Hunter
     #ssf
     .goto Darnassus,63.27,66.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Landria|r
-    >>|cRXP_BUY_Buy a|r |T135489:0|t[Schwerer Doppelbogen]
+    >>|cRXP_BUY_Kauft einen|r |T135489:0|t[Schweren Doppelbogen]
     .collect 3027,1 -- Heavy Recurve Bow
     .target Landria
     .money <0.5397
@@ -3460,7 +3460,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance !Warlock
 #xprate <1.5
 #name 20-21 Darkshore
@@ -4056,7 +4056,7 @@ step
     .goto 1439,42.004,81.688
     >>Eskortiert |cRXP_FRIENDLY_Volcor|r
     >>After crossing the 3rd torch once exiting the cave, a |cRXP_ENEMY_Furlbog|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r (NOT TRANSLATED IN :deDE YET)
-    >>Auf halbem Weg zur Straße spawnen |cRXP_ENEMY_Furbolgs|r von beiden Seiten und greifen |cRXP_FRIENDLY_Volcor|r an
+    >>Halfway to the road, a |cRXP_ENEMY_Furbolgs|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
     .complete 994,1 --Help Volcor to the road (1)
     .target Volcor
 step
@@ -4069,7 +4069,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance !Warlock
 #name 27-30 Eschental
 #subgroup RestedXP Allianz 20-30
@@ -5001,7 +5001,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #wotlk
 #version 7
-#group RestedXP TBC Dungeonführer (A)
+#group RestedXP TBC Route (A)
 << Alliance Warlock
 #name 20-23 Darkshore/Ashenvale
 #subgroup RestedXP Allianz 20-30

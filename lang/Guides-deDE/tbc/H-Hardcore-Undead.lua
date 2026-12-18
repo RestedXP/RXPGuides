@@ -1,7 +1,7 @@
 if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #tbc
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 1-6 Tirisfal
 #version 7

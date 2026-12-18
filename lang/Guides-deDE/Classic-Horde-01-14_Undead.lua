@@ -354,7 +354,7 @@ step
     .goto Tirisfal Glades,34.21,63.05,30,0
     .goto Tirisfal Glades,33.01,63.01,30,0
     .xp 3+940 >>Farmt bis 940+/1400XP << Warrior/Rogue
-    .xp 3+980 >>Farmt bis 980+/1400XP << !Warrior !Rogue
+    .xp 3+980 >>Farmt bis 980+/1400xp << !Warrior !Rogue
     .mob Mindless Zombie
     .mob Wretched Zombie
 step << Mage/Warlock/Priest
@@ -791,7 +791,7 @@ RXPGuides.RegisterGuide([[
 #group RestedXP Horde 1-22
 #groupid RXP-SRGCE-H1
 #defaultfor Undead
-#next 12-14 Silberwald; 12-17 Das Brachland
+#next 12-14 Silberwald; 12-17 das Brachland
 
 step
     .goto Tirisfal Glades,40.91,54.17
@@ -2138,7 +2138,7 @@ step
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,45.08,31.15,60,0
-    >>Tötet |cRXP_ENEMY_Thurman|r und |cRXP_ENEMY_Gregor|r. Plündert sie für ihre |cRXP_LOOT_Überreste|r. Sie können umher patroullieren
+    >>Tötet |cRXP_ENEMY_Thurman|r und |cRXP_ENEMY_Gregor|r. Plündert sie für ihre |cRXP_LOOT_überreste|r. Sie können umher patroullieren
     .complete 354,3 --Thurman's Remains (1)
     .unitscan +Thurman Agamand
     .complete 354,1 --Gregor's Remains (1)
@@ -2496,7 +2496,7 @@ step << Warrior
     .target Deathguard Dillinger
 step << Warlock
     #completewith next
-    .goto Tirisfal Glades,61.80,65.06,20 >> Betrete Undercity
+    .goto Tirisfal Glades,61.80,65.06,20 >> Betrete Unterstadt
     .zoneskip Undercity
 step << Warlock
     #completewith next
@@ -2505,7 +2505,7 @@ step << Warlock
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << Warlock
     .goto Undercity,85.07,25.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Carendin|r im Magierviertel
@@ -2521,7 +2521,7 @@ step << Warlock
     .goto Undercity,27.39,30.23,35,0
     .goto Undercity,21.89,43.35,35,0
     .goto Tirisfal Glades,51.10,71.53,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
+    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
     .zoneskip Tirisfal Glades
 step << Rogue
     #season 2
@@ -2704,7 +2704,7 @@ step << Rogue
 step << Rogue
     #ah
     .goto Undercity,77.08,49.40
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurkenviertel
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Charles Seaton|r im Schurken-Viertel
     >>|cRXP_BUY_Kauft einen|r |T135346:0|t[Entersäbel] |cRXP_BUY_von ihm|r
     >>|cRXP_WARN_Alternativ könnt ihr bald das Auktionshaus nach etwas Besserem oder Billigerem durchsuchen|r
     .collect 851,1,371,1 --Collect Cutlass (1)
@@ -2779,7 +2779,7 @@ step
     #label UCHome
     .goto Undercity,67.74,37.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Norman|r
-    .home >> Setzt euren Ruhestein in Undercity
+    .home >> Setzt euren Ruhestein in Unterstadt
     .target Innkeeper Norman
     .bindlocation 1497
 step
@@ -2789,8 +2789,8 @@ step << skip
     #xprate <1.5 << !Mage !Warlock
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
 step << skip -- !Mage !Warlock
     #xprate >1.49
     #ah << Priest
@@ -2799,13 +2799,13 @@ step << skip -- !Mage !Warlock
     .goto Undercity,82.75,65.23 << Rogue
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Springt auf den Stapel Fässer, dann meldet euch dann ab und wieder an|r << Priest/Warrior
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führe einen „Logout Skip“ aus, indem du auf das Mahlwerk des Fleischwagens springst und dich anschließend aus- und wieder einloggst.|r << Rogue
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
 step
     #xprate <1.5 << Priest
     #completewith AtWarS
     .goto Tirisfal Glades,61.92,64.85
-    .zone Tirisfal Glades >> Verlasst Undercity
+    .zone Tirisfal Glades >> Verlasst Unterstadt
     .zoneskip Tirisfal Glades
 step << Undead Rogue
     #sticky
@@ -2823,7 +2823,7 @@ step
     #optional
     .goto Tirisfal Glades,60.93,52.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target Deathguard Burgess
     .isQuestComplete 374
 step
@@ -3238,14 +3238,14 @@ step
     #optional
     .goto Tirisfal Glades,60.93,52.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target Deathguard Burgess
     .isQuestComplete 374
 step
     #xprate >1.49
     .goto Tirisfal Glades,60.93,52.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target Deathguard Burgess
 step
     #xprate <1.5
@@ -3335,7 +3335,7 @@ step << Warrior
 step
     #xprate <1.5
     #completewith UndercityLS2
-    .hs >> Benutzt euren Ruhestein nach Undercity
+    .hs >> Benutzt euren Ruhestein nach Unterstadt
     .cooldown item,6948,>0,1
     .bindlocation 1497,1
     .zoneskip Undercity
@@ -3482,7 +3482,7 @@ step << skip --Rogue
     .goto Undercity,55.22,90.88
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Überspringt, indem ihr euren Charakter auf dem Rand des Kreises positioniert, bis es aussieht, als würde er schweben, und dann ausloggt und wieder einloggt|r
 	.link https://www.youtube.com/watch?v=jj85AXyF1XE >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .isQuestTurnedIn 1886
 step << Rogue
     #xprate <1.5
@@ -3497,15 +3497,15 @@ step << skip
     #label UndercityLS2
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
     .isOnQuest 1886 << Rogue
 step
     #xprate <1.5
     #completewith next
     .goto Tirisfal Glades,61.92,64.85
-    .zone Tirisfal Glades >> Verlasst Undercity
+    .zone Tirisfal Glades >> Verlasst Unterstadt
     .zoneskip Tirisfal Glades
 step
     #xprate <1.5
@@ -3679,7 +3679,7 @@ step
     #xprate <1.5
     .goto Tirisfal Glades,60.93,52.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target Deathguard Burgess
 step
     #xprate <1.5
@@ -3751,7 +3751,7 @@ step << Priest/Rogue/Warrior
     #completewith LesserMagicWand << Priest
     #completewith RogueCutlass << Rogue
     #completewith WarriorClaymore << Warrior
-    .goto Tirisfal Glades,61.80,65.06,20 >> Betrete Undercity
+    .goto Tirisfal Glades,61.80,65.06,20 >> Betrete Unterstadt
     .zoneskip Undercity
 step << Priest/Rogue/Warrior
     #optional
@@ -3763,7 +3763,7 @@ step << Priest/Rogue/Warrior
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << Priest
     #ah
     .goto Undercity,64.20,49.60
@@ -3849,7 +3849,7 @@ step << skip --Warrior/Rogue
     #label LogoutSkip3
     .goto Undercity,61.10,54.11
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Springt auf den Stapel Fässer, dann meldet euch dann ab und wieder an|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
     .itemcount 7231,<1 << Rogue --Astor's Letter of Introduction (0)
 step << Warrior
@@ -3893,7 +3893,7 @@ step << skip --Warrior
     #season 2
     .goto 1458,48.906,70.156
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch, indem ihr auf den Bauch der Monstrosität springt, dann meldet euch ab und wieder an|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
 step << Priest
     #optional
@@ -3918,8 +3918,8 @@ step << skip --Rogue/Warrior
     #label UndercityLS3
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
     .itemcount 7231,<1 << Rogue --Astor's Letter of Introduction (0)
 --XX Priests only go Undercity if they need to make/buy a Lesser Magic Wand (still midway through the steps of doing so)
@@ -4010,7 +4010,7 @@ step << skip --Priest
     #label UndercityLS3
     .goto 1458,61.990,62.272
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Springt auf den Stapel Fässer, dann meldet euch dann ab und wieder an|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
 step << Rogue
     #optional
@@ -4062,14 +4062,14 @@ step << skip --Rogue
     .goto Undercity,55.22,90.88
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Positioniert euren Charakter auf dem Rand des Kreises, bis es aussieht, als würden sie schweben. Führt einen Logout-Skip durch, indem ihr euch abmeldet und wieder anmeldet|r
 	.link https://www.youtube.com/watch?v=jj85AXyF1XE >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .isQuestTurnedIn 1886
     .zoneskip Undercity,1
 step << Rogue
     #optional
     #completewith Entersilverpine
     .goto Tirisfal Glades,61.92,64.85
-    .zone Tirisfal Glades >> Verlasst Undercity
+    .zone Tirisfal Glades >> Verlasst Unterstadt
     .zoneskip Tirisfal Glades
     .isQuestTurnedIn 1886
 step << Rogue/Warrior/Priest
@@ -4083,7 +4083,7 @@ step << Rogue/Warrior/Priest
     .goto Undercity,27.39,30.23,35,0
     .goto Undercity,21.89,43.35,35,0
     .goto Tirisfal Glades,51.10,71.53,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
+    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
     .zoneskip Tirisfal Glades
     .isQuestAvailable 1978
 
@@ -4107,7 +4107,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #era/som--h
 #name 12-14 Silberwald
-#next 12-17 Das Brachland
+#next 12-17 das Brachland
 
 
 step << Undead Warrior
@@ -4593,9 +4593,9 @@ step
     .goto Silverpine Forest,45.62,42.58
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Karos|r
     .turnin 6321 >>Gebt die Quest Nachschub für das Grabmal ab << Undead
-    .accept 6323 >>Akzeptiert die Quest Flug nach Undercity << Undead
+    .accept 6323 >>Akzeptiert die Quest Flug nach Unterstadt << Undead
     .fp Sepulcher >> Erlernt die Flugroute am Grabmal << !Undead
-    .fly Undercity >> Fliegt nach Undercity << !Undead
+    .fly Undercity >> Fliegt nach Unterstadt << !Undead
     .target Karos Razok
     .zoneskip Undercity
 step << Undead
@@ -4603,8 +4603,8 @@ step << Undead
     .goto Silverpine Forest,45.62,42.58
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Karos|r
     .turnin 6321 >>Gebt die Quest Nachschub für das Grabmal ab
-    .accept 6323 >>Akzeptiert die Quest Flug nach Undercity
-    .fly Undercity >> Fliegt nach Undercity
+    .accept 6323 >>Akzeptiert die Quest Flug nach Unterstadt
+    .fly Undercity >> Fliegt nach Unterstadt
     .target Karos Razok
     .zoneskip Undercity
 step << Undead
@@ -4627,7 +4627,7 @@ step << Undead
 step << Undead
     .goto Undercity,61.48,41.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Gordon|r
-    .turnin 6323 >> Gebt die Quest Flug nach Undercity ab
+    .turnin 6323 >> Gebt die Quest Flug nach Unterstadt ab
     .accept 6322 >> Akzeptiert die Quest Michael Garrett
     .target Gordon Wendham
 step << Rogue
@@ -4817,7 +4817,7 @@ step << skip --Undead Rogue/Undead Warrior
     #optional
     .goto 1458,48.906,70.156
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch, indem ihr auf den Bauch der Monstrosität springt, dann meldet euch ab und wieder an|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
     .isQuestTurnedIn 1886 << Rogue
 step << Undead Rogue
@@ -4860,7 +4860,7 @@ step << skip --Undead Rogue
     .goto Undercity,55.22,90.88
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Positioniert euren Charakter auf dem Rand des Kreises, bis es aussieht, als würden sie schweben. Führt einen Logout-Skip durch, indem ihr euch abmeldet und wieder anmeldet|r
 	.link https://www.youtube.com/watch?v=jj85AXyF1XE >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
     .isQuestTurnedIn 1886
 step << !Rogue !Warrior
@@ -5043,15 +5043,15 @@ step << skip --Undead !Rogue !Warrior
     .goto Undercity,69.46,25.85 << Mage/Warlock
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führe einen „Logout Skip“ aus, indem du auf das Mahlwerk des Fleischwagens springst und dich anschließend aus- und wieder einloggst.|r << Priest
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Springt auf den Stapel Fässer, dann meldet euch dann ab und wieder an|r << Mage/Warlock
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
     .dungeon RFC
 step << skip --Undead !Rogue !Warrior
     #xprate <1.5
     .goto Undercity,69.46,25.85 << Priest/Mage/Warlock
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Springt auf den Stapel Fässer, dann meldet euch dann ab und wieder an|r << Priest/Mage/Warlock
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
     .dungeon !RFC
 
@@ -5156,12 +5156,12 @@ step << Undead Warlock
 step << Undead
     #sticky
     #completewith EnterRFC
-    .subzone 2437 >> Jetzt solltet ihr nach einer Gruppe für Ragefireabgrund suchen
+    .subzone 2437 >> Jetzt solltet ihr eine Gruppe für Flammenschlund suchen
     .dungeon RFC
 step << Undead
     #completewith next
     .goto Tirisfal Glades,61.92,64.85,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity
+    .zone Tirisfal Glades >> Verlasst Unterstadt
     .zoneskip Tirisfal Glades
 step << Undead
     #label ZeptoDurotar
@@ -5235,7 +5235,7 @@ step << Undead
 step << Undead
     #label EnterRFC
     .goto Orgrimmar,52.77,48.97
-    .subzone 2437 >> Betretet das Ragefireabgrund-Instanzportal
+    .subzone 2437 >> BETRETET Das Flammenschlund Instanzportal. Betretet die Zone
     .dungeon RFC
 step << Undead
     >>|cRXP_WARN_Falls möglich, lasst Gruppenmitglieder die folgenden Quests teilen|r
@@ -5422,7 +5422,7 @@ step
     .target Takrin Pathseeker
 step
     #completewith next
-    .subzone 379 >> Reist zum Farwatch-Posten
+    .subzone 379 >> Reist zur Fernwacht
 step
     .goto The Barrens,62.27,19.38
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kargal|r
@@ -7122,7 +7122,7 @@ step << Rogue
 step << Warrior
     .goto Tirisfal Glades,60.12,53.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Oliver|r
-    .vendor >> Verkauft trash. Verkauft eure Waffe, wenn sie genug für ein |T135321:0|t[Gladius] (5s 36c) wert ist. Kommt später zurück, wenn ihr noch nicht genug Geld habt
+    .vendor >> Verkauft trash. Verkauft eure Waffe, wenn sie genug für ein |T135321:0|t[Gladius] (5s 36c) wert ist. Kommt später zurück, wenn ihr noch nicht genug Geld habt.
     .target Oliver Dwor
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.7
@@ -8425,7 +8425,7 @@ step << Warrior
     .target Deathguard Dillinger
 step << Warlock
     #completewith next
-    .goto Tirisfal Glades,61.80,65.06,20 >> Betrete Undercity
+    .goto Tirisfal Glades,61.80,65.06,20 >> Betrete Unterstadt
     .zoneskip Undercity
     .zoneskip Undercity
 step << Warlock
@@ -8435,7 +8435,7 @@ step << Warlock
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << Warlock
     .goto Undercity,85.07,25.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Carendin|r im Magierviertel
@@ -8451,7 +8451,7 @@ step << Warlock
     .goto Undercity,27.39,30.23,35,0
     .goto Undercity,21.89,43.35,35,0
     .goto Tirisfal Glades,51.10,71.53,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
+    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
     .zoneskip Tirisfal Glades
 step << Warrior
     #season 2
@@ -8477,7 +8477,7 @@ step << Rogue
 step << Warlock
     #completewith next
     .goto Tirisfal Glades,51.06,67.57
-    >>Beute |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
+    >>Plündert |cRXP_PICK_Perrines Truhe|r für |T133733:0|t[Egalins Zauberfoliant]
     .complete 1473,1 --Egalin's Grimoire (1)
 step
     #label ScarletCrusade1
@@ -8615,7 +8615,7 @@ step << !Warlock
     #xprate <1.5
     .goto Undercity,67.74,37.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Norman|r
-    .home >> Setzt euren Ruhestein in Undercity
+    .home >> Setzt euren Ruhestein in Unterstadt
     .target Innkeeper Norman
     .bindlocation 1497
 step
@@ -8798,8 +8798,8 @@ step << skip --Warlock
     #xprate <2.1
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
 step << skip --!Mage !Warlock
     #xprate <2.1
     .goto Undercity,61.10,54.11 << Priest
@@ -8807,7 +8807,7 @@ step << skip --!Mage !Warlock
     .goto Undercity,82.75,65.23 << Rogue
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Springt auf den Stapel Fässer, dann meldet euch dann ab und wieder an|r << Priest/Warrior
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führe einen „Logout Skip“ aus, indem du auf das Mahlwerk des Fleischwagens springst und dich anschließend aus- und wieder einloggst.|r << Rogue
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Undercity,1
 step
     #optional
@@ -8816,7 +8816,7 @@ step
     #xprate <2.1
     #completewith AtWarS
     .goto Tirisfal Glades,61.92,64.85
-    .zone Tirisfal Glades >> Verlasst Undercity
+    .zone Tirisfal Glades >> Verlasst Unterstadt
     .zoneskip Tirisfal Glades
 step << skip
     #sticky
@@ -8947,7 +8947,7 @@ step
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,42.82,31.93,60,0
     .goto Tirisfal Glades,45.08,31.15,60,0
-    >>Tötet |cRXP_ENEMY_Thurman|r und |cRXP_ENEMY_Gregor|r. Plündert sie für ihre |cRXP_LOOT_Überreste|r. Sie können umher patroullieren
+    >>Tötet |cRXP_ENEMY_Thurman|r und |cRXP_ENEMY_Gregor|r. Plündert sie für ihre |cRXP_LOOT_überreste|r. Sie können umher patroullieren
     .complete 354,3 --Thurman's Remains (1)
     .unitscan +Thurman Agamand
     .complete 354,1 --Gregor's Remains (1)
@@ -9458,7 +9458,7 @@ step
     #optional
     .goto Tirisfal Glades,60.93,52.01
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Burgess|r
-    .turnin 374 >>Gebt die Quest Todesbeweise ab
+    .turnin 374 >>Gebt die Quest Beweise des Ablebens ab
     .target Deathguard Burgess
     .isQuestComplete 374
 step
@@ -9619,7 +9619,7 @@ step
 step << Undead
     #sticky
     #completewith EnterRFC
-    .subzone 2437 >> Jetzt solltet ihr nach einer Gruppe für Ragefireabgrund suchen
+    .subzone 2437 >> Jetzt solltet ihr eine Gruppe für Flammenschlund suchen
     .dungeon RFC
 step
     #optional
@@ -9701,7 +9701,7 @@ step << Undead
 step << Undead
     #label EnterRFC
     .goto Orgrimmar,52.77,48.97
-    .subzone 2437 >> Betretet das Ragefireabgrund-Instanzportal
+    .subzone 2437 >> BETRETET Das Flammenschlund Instanzportal. Betretet die Zone
     .dungeon RFC
 step << Undead
     >>|cRXP_WARN_Falls möglich, lasst Gruppenmitglieder die folgenden Quests teilen|r
@@ -9879,7 +9879,7 @@ step
     .target Takrin Pathseeker
 step
     #completewith next
-    .subzone 379 >> Reist zum Farwatch-Posten
+    .subzone 379 >> Reist zur Fernwacht
 step
     .goto The Barrens,62.27,19.38
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Kargal|r

@@ -3,10 +3,10 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 12-14 Darkshore
-#displayname 11-14 Darkshore << NightElf
+#displayname 11-14 Dunkelküste << NightElf
 #next 14-20 Bloodmyst Isle
 
 step
@@ -517,7 +517,7 @@ step
 step
 #map Darkshore
     .goto Felwood,25.15,4.61
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4723 >> Akzeptiert die Quest Gestrandete Meereskreatur
 step
 #map Darkshore
@@ -906,7 +906,7 @@ step
     .accept 4722 >> Akzeptiert die Quest Gestrandete Meeresschildkröte
 step
     .goto 1439/1,579.500,5240.300
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4728 >>Akzeptiert die Quest Gestrandete Meereskreatur
 step
     #requires bears1A
@@ -1175,7 +1175,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 14-20 Bloodmyst Isle
 #next 20-21 Darkshore
@@ -1215,8 +1215,8 @@ step << Hunter
 step << Hunter
     .goto The Exodar,44.240,86.612
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Ganaar|r
-	.train 4188 >> Train |T136112:0|t[Great Stamina] (NOT TRANSLATED IN :deDE YET)
-    .train 24549 >> Train |T136094:0|t[Natural Armor] (NOT TRANSLATED IN :deDE YET)
+	.train 4188 >> Erlernt |T136112:0|t[Große Ausdauer]
+    .train 24549 >> Erlernt |T136094:0|t[Natürliche Rüstung]
     .target Ganaar
 step << Shaman
     .goto The Exodar,32.450,23.996
@@ -1826,8 +1826,8 @@ step << Hunter
 step << Hunter
     .goto The Exodar,44.240,86.612
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Ganaar|r
-	.train 4188 >> Train |T136112:0|t[Great Stamina] (NOT TRANSLATED IN :deDE YET)
-    .train 24549 >> Train |T136094:0|t[Natural Armor] (NOT TRANSLATED IN :deDE YET)
+	.train 4188 >> Erlernt |T136112:0|t[Große Ausdauer]
+    .train 24549 >> Erlernt |T136094:0|t[Natürliche Rüstung]
     .target Ganaar
 step << Rogue
 #ah
@@ -2657,7 +2657,7 @@ step
     .subzone 3591 >> Travel to the Ruins of Loreth'Aran (NOT TRANSLATED IN :deDE YET)
 step
     .goto Bloodmyst Isle,61.173,49.639
-    >>Klick auf das |cRXP_PICK_Mound of Dirt|r auf dem Boden
+    >>Klickt auf den |cRXP_PICK_Erdhaufen|r auf dem Boden
     .turnin 9561 >> Turn in Nolkai's Words (NOT TRANSLATED IN :deDE YET)
 
  -- skipping this section if they are already level 20
@@ -2999,7 +2999,7 @@ step << NightElf Hunter
     #ssf
     .goto The Exodar,47.911,89.801
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Avelii|r
-    >>|cRXP_BUY_Buy a|r |T135489:0|t[Schwerer Doppelbogen]
+    >>|cRXP_BUY_Kauft einen|r |T135489:0|t[Schweren Doppelbogen]
     >>|cRXP_WARN_Equip it later once you've trained Bows|r (NOT TRANSLATED IN :deDE YET) << !NightElf
     .collect 3027,1 -- Heavy Recurve Bow
     .money <0.5397
@@ -3215,7 +3215,7 @@ step << !NightElf Hunter
     #ssf
     .goto Darnassus,63.27,66.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Landria|r
-    >>|cRXP_BUY_Buy a|r |T135489:0|t[Schwerer Doppelbogen]
+    >>|cRXP_BUY_Kauft einen|r |T135489:0|t[Schweren Doppelbogen]
     .collect 3027,1 -- Heavy Recurve Bow
     .target Landria
     .money <0.5397
@@ -3294,7 +3294,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 20-21 Darkshore
 #next 27-30 Eschental
@@ -4743,7 +4743,7 @@ step
     .complete 945,1 --Escort Therylune away from the Master's Glaive (1)
 step
     .goto Ashenvale,13.97,4.10
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4733 >> Akzeptiert die Quest Gestrandete Meereskreatur
     >>|cRXP_WARN_Diese Quest kann SEHR schwierig sein. Bekämpft die |cRXP_ENEMY_Murlocs|r einzeln, Andernfalls könntest du die Aggro von mehreren gleichzeitig auf dich ziehen.|r
     .link https://youtu.be/lfQM3Q-Ag5A >> |cRXP_WARN_Klickt hier für einen Videoleitfaden|r
@@ -4759,7 +4759,7 @@ step
 step
 #map Darkshore
     .goto Felwood,14.62,60.72
-    >>Klickt auf die |cRXP_PICK_Gestrandete Meereskreatur|r
+    >>Klickt die |cRXP_PICK_Gestrandete Meereskreatur|r
     .accept 4730 >> Akzeptiert die Quest Gestrandete Meereskreatur
 step
     .goto 1439,35.724,83.696
@@ -4813,7 +4813,7 @@ step
     .goto Ashenvale,29.7,13.6
 step
     .goto Ashenvale,27.26,35.58
-    >>|cRXP_WARN_Begleitet |cRXP_FRIENDLY_Kerlonian|r zu Maestras Posten im Eschental|r
+    >>|cRXP_WARN_Begleitet |cRXP_FRIENDLY_Kerlonian|r zu Maestras Posten in Ashenvale|r
     .use 13536 >> |cRXP_WARN_Benutzt das|r |T134229:0|t[|cRXP_LOOT_Horn der Erweckung|r] |cRXP_WARN_wenn |cRXP_FRIENDLY_Kerlonian|r neben euch einschläft|r
     >>|cRXP_WARN_Vermeidet es so weit wie möglich, auf der Hauptstraße zu laufen. Feinde spawnen nur, wenn ihr auf der Straße seid|r
     .complete 5321,2
@@ -4842,7 +4842,7 @@ RXPGuides.RegisterGuide([[
 #tbc
 #version 7
 << Alliance
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 27-30 Eschental
 #next 23-24 Sumpfland
@@ -5716,7 +5716,7 @@ step << Warlock
     .zoneskip Stonetalon Mountains,1
 step << Warlock
     #completewith next
-    .goto The Barrens,40.358,24.780,150 >> |cRXP_WARN_FOLGT DEM PFEIL UND VERMEIDET DIE |cRXP_ENEMY_BRACHLAND WACHEN|r!|r
+    .goto The Barrens,40.358,24.780,150 >> |cRXP_WARN_FOLGT DEM PFEIL, UM DIE |cRXP_ENEMY_WACHEN DES BRACHLANDES|r ZU VERMEIDEN!|r
     .zoneskip The Barrens,1
 step << Warlock
     .goto The Barrens,49.307,57.095

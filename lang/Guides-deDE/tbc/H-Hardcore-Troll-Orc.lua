@@ -2,7 +2,7 @@ if GetLocale() ~= "deDE" then return end
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 1-6 Durotar
 #version 7
@@ -958,7 +958,7 @@ step
 RXPGuides.RegisterGuide([[
 #tbc
 #version 7
-#group RXP TBC Überlebenskunst Dungeonführer (H)
+#group RXP TBC Überrleben Route (H)
 << Horde
 #name 6-10 Durotar
 #version 7
@@ -1178,7 +1178,7 @@ step
     .unitscan Warlord Kolkanis
 step
     .goto Durotar,49.81,81.29
-    >>Verbrennt den |cRXP_PICK_Angriffsplan|r im Zelt auf dem Boden auf
+    >>Verbrennt den |cRXP_PICK_Angriffsplan|r im Zelt auf dem Boden
     .complete 786,1 --Attack Plan: Valley of Trials destroyed (1)
 step
     >>Verbrennt den |cRXP_PICK_Angriffsplan|r auf dem Boden

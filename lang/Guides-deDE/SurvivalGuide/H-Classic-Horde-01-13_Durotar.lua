@@ -9,7 +9,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 1-6 Orc/Troll
 #version 1
-#group RestedXP Überlebens-Guide (H)
+#group RestedXP Überleben Route (H)
 #subgroup RXP Überlebens-Guide 1-20
 #defaultfor Troll/Orc
 #next 6-13 Orc/Troll
@@ -201,7 +201,7 @@ step << !Warlock !Rogue !Mage
     .goto Durotar,42.02,62.15,40,0
     .goto Durotar,42.00,62.92,40,0
     .goto Durotar,41.99,64.03,40,0
-    .xp 3+1120 >> Schleift bis 1120+/1400 XP
+    .xp 3+1120 >> Farmt bis 1120+/1400 EP
     .mob Mottled Boar
 step << Warlock
     #loop
@@ -228,7 +228,7 @@ step << Warlock
     .goto Durotar,42.02,62.15,40,0
     .goto Durotar,42.00,62.92,40,0
     .goto Durotar,41.99,64.03,40,0
-    .xp 3+760 >> Schleift bis 760+/1400 XP
+    .xp 3+760 >> Farmt bis 760+/1400 EP
     .mob Mottled Boar
 step << Warlock
     #completewith Ruzan2
@@ -428,18 +428,18 @@ step
     #requires Galgar << Warlock
     .goto Durotar,44.63,68.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Thazz'ril|r
-    .accept 5441 >>Akzeptiert die Quest Faule Peons
+    .accept 5441 >>Annehmen Faule Peons
     .target Foreman Thazz'ril
 step
     #completewith Sting
-    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
+    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
 step
     #completewith Tails
     .goto Durotar,44.98,69.13,45,0
     .goto Durotar,45.64,65.70,45,0
     .goto Durotar,47.37,65.67,45,0
-    >>Benutzt |T133486:0|t[Foreman's Totschläger] auf schlafenden |cRXP_FRIENDLY_Faule Peons|r
+    >>Benutzt den |T133486:0|t[Foreman's Totschläger] auf schlafende |cRXP_FRIENDLY_Faule Peons|r
     .complete 5441,1 --Peons Awoken (5)
     .target Lazy Peon
     .use 16114
@@ -684,7 +684,7 @@ step
 	.goto Durotar,47.28,62.80,25,0
 	.goto Durotar,46.08,62.98,25,0
 	.goto Durotar,44.67,64.92,25,0
-    >>Sammelt die |cRXP_LOOT_Kaktusäpfel|r in der Nähe der Kakteen
+    >>Beute |cRXP_LOOT_Kaktusapfel|r in der Nähe der Kakteen
     .complete 4402,1 --Cactus Apple (10)
 step << !Warrior !Rogue !Shaman
     #loop
@@ -741,7 +741,7 @@ step << Shaman
 step
     #label Thazz
     .goto Durotar,43.72,53.79
-    >>Beute |cRXP_PICK_Thazz'ril's Hacken|r gegen die Wand
+    >>Plündert |cRXP_PICK_Thazz'ril's Hacke|r an der Wand
     .complete 6394,1 --Thazz'ril's Pick (1)
 step
 	#completewith next
@@ -807,7 +807,7 @@ step
 	.goto Durotar,42.53,53.48,25,0
 	.goto Durotar,43.27,53.82,25,0
     .xp 6 >> Farmt bis Stufe 6 << !Shaman
-    .xp 5+1810 >> Schleifen bis 1810+/2800xp << Shaman
+    .xp 5+1810 >> Farmt bis 1810+/2800 XP << Shaman
     .isQuestTurnedIn 4402
 step
     #optional
@@ -833,13 +833,13 @@ step
 	.goto Durotar,42.53,53.48,25,0
 	.goto Durotar,43.27,53.82,25,0
     .xp 6 >> Farmt bis Stufe 6 << !Shaman
-    .xp 5+1430 >> Schleifen bis 1430+/2800xp << Shaman
+    .xp 5+1430 >> Farmt bis 1430+/2800 XP << Shaman
     .isQuestComplete 4402
 step << skip
 	#completewith next
     .goto Durotar,44.70,52.47
     .goto Durotar,53.55,44.68,30 >>|cRXP_WARN_Führt einen Logout-Skip durch, indem ihr den Charakter von Euch an der Kante des Steins positioniert, bis es aussieht, als würde er schweben, dann loggt euch aus und wieder ein|r
-	.link https://www.youtube.com/watch?v=7vmnvdjbUnM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+	.link https://www.youtube.com/watch?v=7vmnvdjbUnM >> |cRXP_WARN_CLICK HERE for an example|r
 step << skip
     #label Betrayers
     .goto Durotar,51.95,43.50
@@ -916,7 +916,7 @@ step
 step << Priest
     .goto Durotar,42.36,68.81
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ken'jai|r
-	.accept 5649 >> Akzeptiert die Quest Der Spiritualität geneigt << Troll Priest
+	.accept 5649 >> Annehmen Der Spiritualität geneigt << Troll Priest
 	.train 591 >>Erlernt |T135924:0|t[Heilige Pein]
     .train 17 >>Erlernt |T135940:0|t[Machtwort: Schild]
     .target Ken'jai
@@ -1071,7 +1071,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 6-13 Orc/Troll
 #version 1
-#group RestedXP Überlebens-Guide (H)
+#group RestedXP Überleben Route (H)
 #subgroup RXP Überlebens-Guide 1-20
 #defaultfor Troll/Orc
 #next 13-15 Silberwald
@@ -1106,7 +1106,7 @@ step
     .goto Durotar,56.31,73.8,8 >> Betretet die große Hütte
 step << Rogue
     .goto Durotar,56.29,73.41
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_K'waii|r|cRXP_BUY_. Kauft |r |T135421:0|t[Beschwerte Wurfaxt] |cRXP_BUY_bei ihr|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprechen mit|r |cRXP_FRIENDLY_K'waii|r|cRXP_BUY_. Kauft|r |T135421:0|t[Beschwerte Wurfaxt] |cRXP_BUY_bei ihr|r
     .collect 3131,200,786,1 --Weighted Throwing Axe (200)
     .target K'waii
     .itemStat 18,QUALITY,<7
@@ -1282,7 +1282,7 @@ step
     +|cRXP_WARN_Seid vorsichtig, wenn|r |cRXP_ENEMY_Kolkanis|r |cRXP_WARN_aktiv ist, er ist ein seltener mob der Stufe 9. Ihr müsst möglicherweise einen|r |T134829:0|t[Schwachen Heiltrank] |cRXP_WARN_verwenden, wenn ihr ihn habt|r
     .unitscan Warlord Kolkanis
 step
-    >>Markiert |cRXP_PICK_Angriffsplan|r im Zelt auf dem Boden
+    >>Brandmarkt den |cRXP_PICK_Angriffsplan|r im Zelt auf dem Boden
     .goto Durotar,49.8,81.2
     .complete 786,1 --Attack Plan: Valley of Trials destroyed (1)
 step
@@ -1559,7 +1559,7 @@ step
     .goto Durotar,59.94,57.61,5,0
     .goto Durotar,59.27,57.65
     >>|cRXP_WARN_Geht die Treppen in der Burg hinauf|r
-    >>Öffnet |cRXP_PICK_Benedicts Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
+    >>Öffnet |cRXP_PICK_Benedict's Truhe|r. Plündert sie für |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r]
     >>Benutzt den |T133471:0|t[|cRXP_LOOT_Vergilbter Umschlag|r] um die Quest zu starten
     .collect 4881,1,830 --Collect Aged Envelope (1)
     .accept 830 >>Akzeptiert die Quest Die Befehle des Admirals
@@ -1826,7 +1826,7 @@ step << Hunter
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.3
 step << Hunter
     .goto Durotar,52.97,41.04
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Ghrawt. Kauft|r |T132382:0|t[Rough Pfeile] |cRXP_BUY_von ihm|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Ghrawt. Kauft|r |T132382:0|t[Rough Pfeile] |cRXP_BUY_bei ihm|r
     .collect 2512,1000,818,1 << Hunter --Rough Arrow (1000)
     .target Ghrawt
     .itemcount 2512,<600 << Hunter
@@ -1923,7 +1923,7 @@ step
     .money <0.05
 step
     #completewith next
-    >>Tötet |cRXP_ENEMY_Crawlers|r und |cRXP_ENEMY_Makruras|r. Sammelt ihre Beute: |cRXP_LOOT_Mucus|r und |cRXP_LOOT_Augen|r. Das braucht jetzt nicht beendet zu werden.
+    >>Tötet |cRXP_ENEMY_Krabbler|r und |cRXP_ENEMY_Makruras|r. Plündert sie nach ihrem |cRXP_LOOT_Schleim|r und ihren |cRXP_LOOT_Augen|r. Dies muss jetzt noch nicht abgeschlossen werden
     .complete 818,2 --Crawler Mucus (8)
     .mob +Pygmy Surf Crawler
     .mob +Surf Crawler
@@ -1948,7 +1948,7 @@ step
     .goto Durotar,67.10,69.29,100 >> Schwimmt zur Insel
 step
     #completewith MinshinasSkull
-    >>Tötet die |cRXP_ENEMY_Tiger|r. Beute sie für ihren |cRXP_LOOT_Pelz|r
+    >>Tötet die |cRXP_ENEMY_Tiger|r. Plündert sie für ihre |cRXP_LOOT_Fell|r. Das muss nicht jetzt abgeschlossen werden
     .complete 817,1 --Durotar Tiger Fur (4)
     .mob Durotar Tiger
 step
@@ -2101,7 +2101,7 @@ step
 step
     .goto Durotar,56.48,73.11
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Trayexir|r
-    .vendor >> Verkauft Müll und repariert. Ihr könnt mit ihm von außerhalb der Hütte sprechen
+    .vendor >> Verkauft Müll und repariert. Ihr könnt mit ihm von draußen sprechen
     .target Trayexir
     .isQuestAvailable 837
 step << Mage
@@ -2200,7 +2200,7 @@ step << Hunter
     .target Thotar
 step << Hunter
     .goto Durotar,52.97,41.04
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Spricht mit|r |cRXP_FRIENDLY_Ghrawt|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Ghrawt|r
     .collect 2515,1200,837,1 << Hunter --Sharp Arrow (1200)
     .target Ghrawt
     .itemcount 2515,<600 << Hunter
@@ -2354,7 +2354,7 @@ step << Shaman
     .target Kranal Fiss
 step << Shaman
     #completewith CallofFire2
-    .zone Durotar >> Reist nach Durotar
+    .zone Durotar >> Reist zurück nach Durotar
     .zoneskip Durotar
 step << Shaman
     #completewith next
@@ -2385,11 +2385,11 @@ step << Shaman
     .goto Durotar,38.61,57.67,8,0
     .goto Durotar,38.06,57.78,8,0
     .goto Durotar,37.76,58.19,8,0
-    .goto Durotar,36.96,58.07,15 >> Geht den Weg den Berg hinunter
+    .goto Durotar,36.96,58.07,15 >> Reist den Pfad den Berg wieder hinunter
     >>|cRXP_WARN_Seid vorsichtig und fallt nicht vom Berg. Der Weg ist sehr schmal. Ihr könntet sterben, wenn ihr fallt|r
 step << Shaman
     #completewith next
-    .zone The Barrens >> Reist nach dem Brachland
+    .zone The Barrens >> Reist zurück nach The Barrens
     .zoneskip The Barrens
 step << Shaman
     #loop
@@ -2403,13 +2403,13 @@ step << Shaman
     .mob Razormane Thornweaver
 step << Shaman
     #completewith next
-    .goto The Barrens,52.34,29.27,150 >> Reist nach Crossroads
+    .goto The Barrens,52.34,29.27,150 >> Reist zum Wegekreuz
 step << Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zargh|r, |cRXP_FRIENDLY_Sergra|r, |cRXP_FRIENDLY_Thork|r und |cRXP_FRIENDLY_Gazrog|r
     .accept 6365 >>Akzeptiert die Quest Fleisch für Orgrimmar
     .target +Zargh
     .goto The Barrens,52.62,29.84
-    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target +Sergra Darkthorn
     .goto The Barrens,52.23,31.00
@@ -2444,7 +2444,7 @@ step << Shaman
 step << Shaman
     #optional
     #completewith NeedforaCureAccept
-    +|cRXP_WARN_Legt an|r |T135154:0|t[Hirtenstab] |cRXP_WARN_wenn ihr Stufe 11 seid|r
+    +|cRXP_WARN_Anlegen|r |T135154:0|t[Hirtenstab] |cRXP_WARN_wenn ihr Stufe 11 seid|r
     .use 854
     .itemcount 854,1
     .itemStat 16,QUALITY,<7
@@ -2601,7 +2601,7 @@ step << Hunter
     .goto Durotar,41.08,20.42,40,0
     .goto Durotar,42.76,21.08,40,0
     .goto Durotar,40.44,17.51,40,0
-    +Zähmt ein Haustier. Ein |cRXP_ENEMY_Skorpid|r oder ein |cRXP_ENEMY_Raptor|r hat den höchsten DPS
+    +Zähmt ein Tier. Mit |cRXP_ENEMY_Skorpid|r oder |cRXP_ENEMY_Raptor|r erzielt ihr den höchsten DPS
     .mob Venomtail Scorpid
     .mob Bloodtalon Scythemaw
 step << Hunter
@@ -2650,7 +2650,7 @@ step
     .goto Durotar,51.26,19.19,40,0
     .goto Durotar,53.98,23.70,40,0
     >>Tötet |cRXP_ENEMY_Wilde der Staubschwingen|r und |cRXP_ENEMY_Sturmhexe der Staubschwingen|r
-    >>|cRXP_WARN_Diese Mobs fliehen. Seid vorsichtig und zieht nicht mehrere auf einmal|r
+    >>|cRXP_WARN_Diese Gegner fliehen. Passt auf, nicht versehentlich zwei Gruppen zu ziehen|r
     .complete 835,1 --Dustwind Savage (12)
     .mob +Dustwind Savage
     .complete 835,2 --Dustwind Storm Witch (8)
@@ -2658,7 +2658,7 @@ step
     .solo
 step << Troll Warrior/Undead Warrior
     #completewith next
-    +|cRXP_WARN_Wählt|r |T135158:0|t[Verunstalteter Holzstab] |cRXP_WARN_als Questbelohnung und behaltet ihn. Ihr erhaltet Stabausbildung in Orgrimmar|r
+    +|cRXP_WARN_Hacken den|r |T135158:0|t[Verunstalteter Holzstab] |cRXP_WARN_als Questreward von Euch und spart ihn auf. Ihr werdet Stabtraining in Orgrimmar erhalten|r
     .solo
 step
     .goto Durotar,46.37,22.94
@@ -2682,12 +2682,12 @@ step
 step
     .goto Durotar,42.13,26.67
     >>Tötet |cRXP_ENEMY_Fizzle Dunkelsturm|r und plündert ihn für seine |cRXP_LOOT_Klaue|r
-    >>|cRXP_WARN_Seid sehr vorsichtig. Tötet die patrollierenden|r |cRXP_ENEMY_Brennen Fanatiker der Brennenden Klinge|r |cRXP_WARN_und die|r |cRXP_ENEMY_Blitzschlag Hides|r |cRXP_WARN_im Hintergrund, bevor ihr ihn zieht|r
-    >>|cRXP_WARN_Zieht|r ihn rückwärts zu den |cRXP_ENEMY_Blitzschlag Hides|r |cRXP_WARN_die ihr gerade besiegt habt. Ansonsten könntet ihr zusätzliche Brennende-Klinge-Mobs aggrieren|r
+    >>|cRXP_WARN_Seid sehr vorsichtig. Tötet den patrouillierenden|r |cRXP_ENEMY_Fanatiker der Brennenden Klinge|r |cRXP_WARN_und die|r |cRXP_ENEMY_Lightning Hides|r |cRXP_WARN_im hinteren Bereich, bevor ihr ihn angreift|r
+    >>|cRXP_WARN_Zieht ihn rückwärts zu den|r |cRXP_ENEMY_Lightning Hides|r |cRXP_WARN_die ihr gerade besiegt habt. Andernfalls könnt ihr zusätzliche Burning Blade Mobs per Körperaggro anziehen|r
     >>Tötet|cRXP_WARN_ den Wichtel zunächst. Benutzt|r |T132155:0|t[Solarplexus] |cRXP_WARN_wenn er|r |T136169:0|t[Seelenentzug] wirkt << Rogue
     >>Tötet|cRXP_WARN_ den Wichtel zunächst. Benutzt|r |T136026:0|t[Erdschock] |cRXP_WARN_wenn er|r |T136169:0|t[Seelenentzug] wirkt << Shaman
     >>|cRXP_WARN_Ihr könnt|r |T136071:0|t[Verwandlung] |cRXP_WARN_auf|r |cRXP_ENEMY_Fizzle|r wirken |cRXP_WARN_und tötet|r |cRXP_ENEMY_Wichtel|r |cRXP_WARN_zuerst|r << Mage
-    >>|cRXP_WARN_Tötet den Wichtel zunächst.|r << Warrior/Warlock/Priest
+    >>|cRXP_WARN_Töten den Wichtel zuerst.|r << Warrior/Warlock/Priest
     >>|cRXP_WARN_Benutzt einen|r |T134829:0|t[Schwacher Heiltrank] |cRXP_WARN_falls ihr ihn habt und euren|r |T133728:0|t[Schwach leuchtender Schädel] |cRXP_WARN_falls erforderlich|r << !Warlock
     >>|cRXP_WARN_Benutzt einen|r |T134829:0|t[Schwacher Heiltrank], |T133728:0|t[Schwacher Gesundheitsstein] |cRXP_WARN_falls ihr ihn habt und euren|r |T133728:0|t[Schwach leuchtender Schädel] |cRXP_WARN_falls erforderlich|r << Warlock
     .complete 806,1 --Fizzle's Claw (1)
@@ -2796,14 +2796,14 @@ step << Priest
 step << Hunter
     .goto Durotar,52.97,41.04
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Ghrawt|r
-    .vendor >> Verkäufermüll. Verkauft die Waffe von Euch, wenn sie euch genug Geld für einen |T135489:0|t[Laminierter Doppelbogen] bringt (17s 51c). Ihr kommt später zurück, wenn ihr noch nicht genug habt.
+    .vendor >> Verkauft grauen Plunder. Verkauft eure Waffe, falls sie euch genug Geld für einen |T135489:0|t[Laminierter Doppelbogen] (17s 51c) einbringt. Ihr werdet später zurückkommen, falls ihr noch nicht genug habt
     .target Ghrawt
     .itemStat 18,QUALITY,<7
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<5.7
     .group
 step << Hunter
     .goto Durotar,52.97,41.04
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Spricht mit|r |cRXP_FRIENDLY_Ghrawt|r|cRXP_BUY_. Kauft einen|r |T135499:0|t[Laminierter Doppelbogen] |cRXP_BUY_von ihm|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Ghrawt|r|cRXP_BUY_. Kauft einen|r |T135499:0|t[Laminierter Doppelbogen] |cRXP_BUY_bei ihm|r
     .collect 2507,1,828,1 --Collect Laminated Recurve Bow (1)
     .money <0.1751
     .itemStat 18,QUALITY,<7
@@ -2907,8 +2907,8 @@ step
     #label Collars1
 step << skip --Shaman
     .goto Durotar,53.03,26.82
-    .goto Durotar,47.31,17.89,30 >>|cRXP_WARN_Springen auf den Stein. Führt einen Ausloggen-Überspringen durch, indem ihr den Charakter von Euch so positioniert, dass es aussieht, als würde er schweben, dann meldet euch ab und wieder an|r
-    .link https://www.youtube.com/watch?v=9A6LHcLZeTU&ab >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    .goto Durotar,47.31,17.89,30 >>|cRXP_WARN_Springen auf den Felsen. Führt einen Ausloggen-Überspringen durch, indem ihr den Charakter von Euch so positioniert, bis es aussieht, als würde er schweben, dann ausloggt und wieder einloggt|r
+    .link https://www.youtube.com/watch?v=9A6LHcLZeTU&ab >> |cRXP_WARN_Klickt HIER für ein Beispiel|r
     .solo
 step
     #completewith next
@@ -2939,7 +2939,7 @@ step
     .goto Durotar,51.26,19.19,40,0
     .goto Durotar,53.98,23.70,40,0
     >>Tötet |cRXP_ENEMY_Wilde der Staubschwingen|r und |cRXP_ENEMY_Sturmhexe der Staubschwingen|r
-    >>|cRXP_WARN_Diese Mobs fliehen. Seid vorsichtig und zieht nicht mehrere auf einmal|r
+    >>|cRXP_WARN_Diese Gegner fliehen. Passt auf, nicht versehentlich zwei Gruppen zu ziehen|r
     .complete 835,1 --Dustwind Savage (12)
     .mob +Dustwind Savage
     .complete 835,2 --Dustwind Storm Witch (8)
@@ -2947,7 +2947,7 @@ step
     .group
 step << Troll Warrior/Undead Warrior
     #completewith next
-    +|cRXP_WARN_Wählt|r |T135158:0|t[Verunstalteter Holzstab] |cRXP_WARN_als Questbelohnung und behaltet ihn. Ihr erhaltet Stabausbildung in Orgrimmar|r
+    +|cRXP_WARN_Hacken den|r |T135158:0|t[Verunstalteter Holzstab] |cRXP_WARN_als Questreward von Euch und spart ihn auf. Ihr werdet Stabtraining in Orgrimmar erhalten|r
     .group
 step
     .goto Durotar,46.37,22.94
@@ -2973,7 +2973,7 @@ step << !Hunter
     .zoneskip Orgrimmar
 step << !Rogue
     .goto Orgrimmar,48.12,80.52
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|rSpricht mit|cRXP_FRIENDLY_ Trak'gen|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|rSprecht mit|cRXP_FRIENDLY_ Trak'gen|r
     .vendor >> Verkaufe deinen trash
     .target Trak'gen
 step << Rogue
@@ -3080,7 +3080,7 @@ step << Troll Warrior/Undead Warrior
 step << Troll Warrior/Undead Warrior
     #optional
     #completewith ZeptoUC1
-    +|cRXP_WARN_Legt an|r |T135154:0|t[Hirtenstab] |cRXP_WARN_wenn ihr Stufe 11 seid|r
+    +|cRXP_WARN_Anlegen|r |T135154:0|t[Hirtenstab] |cRXP_WARN_wenn ihr Stufe 11 seid|r
     .use 854
     .itemcount 854,1
     .itemStat 16,QUALITY,<7
@@ -3088,13 +3088,13 @@ step << Troll Warrior/Undead Warrior
 step << Orc Warrior
     .goto Orgrimmar,47.54,68.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Urtharo|r
-    .vendor >> Verkauft Müll. Verkauft von Euch Waffe, falls es euch genug Geld für eine |T132395:0|t[Tabar] (22s 14c) bringt. Ihr kommt später zurück, falls ihr noch nicht genug habt
+    .vendor >> Verkauft Händlerplunder. Verkauft die Waffe von Euch, wenn sie euch genug Geld für einen |T132395:0|t[Tabar] (22s 14c) bringt. Ihr werdet später zurückkommen, falls ihr noch nicht genug habt
     .target Urtharo
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.2
 step << Orc Warrior
     .goto Orgrimmar,47.54,68.39
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Urtharo|r|cRXP_BUY_. Kauft eine|r |T132395:0|t[Tabar] |cRXP_BUY_von ihm|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprechen mit|r |cRXP_FRIENDLY_Urtharo|r|cRXP_BUY_. Kauft einen|r |T132395:0|t[Tabar] |cRXP_BUY_bei ihm|r
     .collect 1196,1,398,1 --Collect Tabar (1)
     .money <0.2214
     .itemStat 16,QUALITY,<7
@@ -3118,7 +3118,7 @@ step << Shaman
 step << Shaman
     #optional
     #completewith ZeptoUC1
-    +|cRXP_WARN_Legt an|r |T135154:0|t[Hirtenstab] |cRXP_WARN_wenn ihr Stufe 11 seid|r
+    +|cRXP_WARN_Anlegen|r |T135154:0|t[Hirtenstab] |cRXP_WARN_wenn ihr Stufe 11 seid|r
     .use 854
     .itemcount 854,1
     .itemStat 16,QUALITY,<7
@@ -3169,7 +3169,7 @@ step << Shaman
     .goto Durotar,34.27,47.02,50,0
     .goto Durotar,34.51,51.48,50,0
     .goto Durotar,35.16,56.43,50,0
-    >>Reist südlich entlang des Flusses. Tötet |cRXP_ENEMY_Ätzmaul Crocolisks|r auf dem Weg. Sammelt sie für |cRXP_LOOT_Kron's Amulet|r
+    >>Reist südlich am Fluss entlang. Tötet unterwegs |cRXP_ENEMY_Ätzmaulkrokilisken|r. Beute sie für |cRXP_LOOT_Kron's Amulet|r
     .complete 816,1 --Kron's Amulet (1)
     .mob Dreadmaw Crocolisk
 step << Shaman
@@ -3216,7 +3216,7 @@ step << Shaman
     .goto Durotar,38.61,57.67,8,0
     .goto Durotar,38.06,57.78,8,0
     .goto Durotar,37.76,58.19,8,0
-    .goto Durotar,36.96,58.07,15 >> Geht den Weg den Berg hinunter
+    .goto Durotar,36.96,58.07,15 >> Reist den Pfad den Berg wieder hinunter
     >>|cRXP_WARN_Seid vorsichtig und fallt nicht vom Berg. Der Weg ist sehr schmal. Ihr könntet sterben, wenn ihr fallt|r
 step << Shaman
     .goto Durotar,34.92,54.87,50,0
@@ -3235,7 +3235,7 @@ step << Shaman/Hunter
     .isQuestComplete 816
 step << Shaman/Hunter
     #label FarWatchPost
-    .goto The Barrens,62.26,19.38,40 >> Reist zum Farwatch-Posten
+    .goto The Barrens,62.26,19.38,40 >> Reist zur Fernwacht
     .zoneskip The Barrens
 step << Shaman/Hunter
     .goto The Barrens,62.27,19.38
@@ -3265,14 +3265,14 @@ step << Shaman
     .target Kranal Fiss
 step << Hunter
     #completewith next
-    .goto The Barrens,52.34,29.27,150 >> Reist nach Crossroads
+    .goto The Barrens,52.34,29.27,150 >> Reist zum Wegekreuz
 step << Hunter
     #label HunterCrossRoadsVisit1
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zargh|r, |cRXP_FRIENDLY_Sergra|r, |cRXP_FRIENDLY_Thork|r und |cRXP_FRIENDLY_Gazrog|r
     .accept 6365 >>Akzeptiert die Quest Fleisch für Orgrimmar
     .target +Zargh
     .goto The Barrens,52.62,29.84
-    .turnin 842 >>Gebt die Quest Crossroads-Wehrpflicht ab
+    .turnin 842 >>Gebt die Quest Wegekreuz-Wehrpflicht ab
     .accept 844 >>Akzeptiert die Quest Ebenenschreiter-Bedrohung
     .target +Sergra Darkthorn
     .goto The Barrens,52.23,31.00
@@ -3318,7 +3318,7 @@ step << Shaman/Hunter
     .isOnQuest 924
 step << Shaman/Hunter
     #completewith next
-    +|cRXP_WARN_Passt auf, falls|r |cRXP_ENEMY_Rathorian|r |cRXP_WARN_aktiv ist, es ist ein Level-15-Rare. Seid bereit, eure|r |T133728:0|t[Faintly Glowing Schädel] |cRXP_WARN_und|r |T134712:0|t[Echt klebriger Leim] |cRXP_WARN_zu benutzen, falls nötig|r
+    +|cRXP_WARN_Seid vorsichtig, falls|r |cRXP_ENEMY_Rathorian|r |cRXP_WARN_präsent ist, er ist ein Level-15-Rare. Seid bereit,|r |T133728:0|t[Faintly Glowing Schädel] |cRXP_WARN_und|r |T134712:0|t[Echt klebriger Leim] |cRXP_WARN_zu benutzen, falls nötig|r
     .unitscan Rathorian
 step << Shaman/Hunter
     #label DemonSeed
@@ -3406,10 +3406,10 @@ step << Hunter
 	.goto The Barrens,53.74,23.66,60,0
 	.goto The Barrens,53.35,25.16,60,0
 	.goto The Barrens,52.99,26.88,60,0
-    .xp 11+6980 >> Farmt bis 6980/8800 XP
+    .xp 11+6980 >> Farmt bis 6980/8800 EP
 step << Shaman/Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Zargh|r, |cRXP_FRIENDLY_Sergra|r und |cRXP_FRIENDLY_Thork|r
-    .turnin 6386 >> Gebt die Quest Kehrt nach Crossroads zurück ab
+    .turnin 6386 >> Kehrt zum Wegekreuz zurück
     .target +Zargh
     .goto The Barrens,52.62,29.84
     .turnin 844 >>Gebt die Quest Ebenenschreiter-Bedrohung ab
@@ -3434,7 +3434,7 @@ step << Shaman/Hunter
 step << Shaman/Hunter
     .goto The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Gastwirt Boorand|r
-    .home >>Setzt euren Ruhestein in Crossroads
+    .home >>Setzt euren Ruhestein im Wegekreuz
     .target Innkeeper Boorand Plainswind
     .bindlocation 380
     .subzoneskip 380,1
@@ -3495,7 +3495,7 @@ step << Shaman
 step << Shaman
     .goto Orgrimmar,47.54,68.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Urtharo|r
-    .vendor >> Verkäufermüll. Verkauft die Waffe von Euch, wenn sie euch genug Geld für einen |T135154:0|t[Hirtenstab] bringt (30s 22c). Ihr bekommt ihn später, wenn ihr noch nicht genug habt.
+    .vendor >> Verkauft grauen Plunder. Verkauft eure Waffe, falls sie euch genug Geld für einen |T135154:0|t[Hirtenstab] (30s 22c) einbringt. Ihr werdet ihn später bekommen, falls ihr noch nicht genug habt
     .target Urtharo
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<9.4
@@ -3566,7 +3566,7 @@ step << Orc Rogue/Troll Rogue
     #optional
     #completewith Swordtraining1
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
     .money <0.3023
 step << Orc Rogue/Troll Rogue
@@ -3577,13 +3577,13 @@ step << Orc Rogue/Troll Rogue
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
     .money <0.3023
 step << Orc Rogue/Troll Rogue
     #optional
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Erlernt die Flugroute Undercity
+    .fp Undercity >> Erlernt die Flugroute Unterstadt
     .target Michael Garrett
     .money <0.3023
 step << Orc Rogue/Troll Rogue
@@ -3641,12 +3641,12 @@ step << skip --Orc Rogue/Troll Rogue
     #optional
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip im Magieviertel durch, indem ihr euren Charakter auf dem höchsten Teil der untersten Treppe positioniert, bis es aussieht, als würde er schweben, dann aus- und wieder einloggen|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
     .zoneskip Tirisfal Glades
 step << Orc Rogue/Troll Rogue
     #completewith next
-    .zone Tirisfal Glades >>Verlasst Undercity
+    .zone Tirisfal Glades >>Verlasst Unterstadt
     .zoneskip Undercity,1
 step
     #completewith next
@@ -3655,7 +3655,7 @@ step
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Coleman|r und |cRXP_FRIENDLY_Gretchen|r im Gasthaus
-    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist in der zweiten Etage|r
+    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist im zweiten Stock|r
     .accept 354 >>Akzeptiert die Quest Todesfälle in der Familie
     .accept 362 >>Akzeptiert die Quest Die Spuk-Mühle
     .target +Coleman Farthing
@@ -3980,7 +3980,7 @@ step << Mage
 step << Warlock/Mage
     #completewith UCflightpath1
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
 step << Warlock/Mage
     #completewith UCflightpath1
@@ -3989,12 +3989,12 @@ step << Warlock/Mage
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << Warlock/Mage
     #label UCflightpath1
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Erlernt die Flugroute Undercity
+    .fp Undercity >> Erlernt die Flugroute Unterstadt
     .target Michael Garrett
 step << Warlock/Mage
     #optional
@@ -4025,7 +4025,7 @@ step << Mage
 step << Undead Priest
     #completewith TouchofWeakness
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
 step << Undead Priest
     #completewith TouchofWeakness
@@ -4034,7 +4034,7 @@ step << Undead Priest
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << Undead Priest
     #optional
     #ah
@@ -4062,7 +4062,7 @@ step << Undead Priest
 step << Rogue
     #completewith Swordtraining2
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
     .money <0.3023
     .itemStat 16,QUALITY,<7
@@ -4075,14 +4075,14 @@ step << Rogue
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
     .money <0.3023
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.8
 step << Rogue
     #optional
     .goto Undercity,63.25,48.56
-    .fp Undercity >> Erlernt die Flugroute Undercity
+    .fp Undercity >> Erlernt die Flugroute Unterstadt
     .target Michael Garrett
     .money <0.3023
     .itemStat 16,QUALITY,<7
@@ -4162,7 +4162,7 @@ step << Warlock/Mage/Rogue
     .goto Undercity,27.39,30.23,35,0
     .goto Undercity,21.89,43.35,35,0
     .goto Tirisfal Glades,51.10,71.53,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
+    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
     .zoneskip Tirisfal Glades
 step << Undead Priest
     #optional
@@ -4175,12 +4175,12 @@ step << Undead Priest
     .goto Undercity,27.39,30.23,35,0
     .goto Undercity,21.89,43.35,35,0
     .goto Tirisfal Glades,51.10,71.53,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
+    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
     .zoneskip Tirisfal Glades
 step
     #optional
     #completewith ScarletCrusade1
-    >>Sammelt |cRXP_LOOT_Scarlet Insignia Rings|r. Ihr müsst diesen Schritt jetzt nicht abschließen.
+    >>Sammelt |cRXP_LOOT_Scarlet Insignia Rings|r. Ihr braucht diesen Schritt jetzt nicht abzuschließen
     .complete 374,1 --Scarlet Insignia Ring (10)
     .isOnQuest 374
 step << Warlock
@@ -4255,12 +4255,12 @@ step << Warlock
 step << skip --Warlock
     .goto Undercity,84.86,20.34
     .goto Undercity,67.90,15.28,30 >>|cRXP_WARN_Führt einen Logout-Skip durch: Positioniert den Character von Euch auf der höchsten Stelle der niedrigsten Treppenstufe, bis er zu schweben scheint. Meldet euch dann ab und wieder an|r
-    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_HIER KLICKEN für ein Beispiel|r
-    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus Undercity hinaus|r
+    .link https://www.youtube.com/watch?v=-Bi95bCN8dM >> |cRXP_WARN_KLICKT HIER für ein Beispiel|r
+    >>|cRXP_WARN_Falls ihr das nicht könnt, lauft einfach normal aus der Unterstadt|r
 step << Warlock
     #completewith next
     .goto Tirisfal Glades,61.92,64.85,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity
+    .zone Tirisfal Glades >> Verlasst Unterstadt
     .zoneskip Tirisfal Glades
 step
     #optional
@@ -4477,7 +4477,7 @@ step
     .isQuestTurnedIn 358
 step
     #completewith HorrorsandSpirits
-    +|cRXP_WARN_Bindet euren|r |T133849:0|t[Schlummer Sand]|cRXP_WARN_. Bewahrt ihn für Notfallsituationen auf|r
+    +|cRXP_WARN_Bind von Euch|r |T133849:0|t[Schlummer Sand]|cRXP_WARN_. Speichern it for emergency situations|r
 step
     #optional
     .goto Tirisfal Glades,61.03,52.35
@@ -4489,8 +4489,8 @@ step
     .isOnQuest 375
 step
     #optional
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yvette|r, |cRXP_FRIENDLY_Coleman|r und |cRXP_FRIENDLY_Gretchen|r im Wirtshaus
-    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist in der zweiten Etage|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yvette|r, |cRXP_FRIENDLY_Coleman|r und |cRXP_FRIENDLY_Gretchen|r in der Taverne
+    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist im zweiten Stock|r
     .turnin 361 >>Gebt die Quest Ein nie zugestellter Brief ab
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
@@ -4508,7 +4508,7 @@ step
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Coleman|r und |cRXP_FRIENDLY_Gretchen|r im Gasthaus
-    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist in der zweiten Etage|r
+    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist im zweiten Stock|r
     .turnin 354 >>Gebt die Quest Todesfälle in der Familie ab
     .turnin 362 >>Gebt die Quest Die Spuk-Mühle ab
     .accept 355 >>Akzeptiert die Quest Gespräch mit Sevren
@@ -4521,8 +4521,8 @@ step
     .group
 step
     #optional
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yvette|r und |cRXP_FRIENDLY_Coleman|r im Wirtshaus
-    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist in der zweiten Etage|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yvette|r und |cRXP_FRIENDLY_Coleman|r in der Taverne
+    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist im zweiten Stock|r
     .turnin 361 >>Gebt die Quest Ein nie zugestellter Brief ab
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
@@ -4545,8 +4545,8 @@ step
     .isQuestComplete 354
 step
     #optional
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yvette|r, |cRXP_FRIENDLY_Coleman|r und |cRXP_FRIENDLY_Gretchen|r im Wirtshaus
-    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist in der zweiten Etage|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yvette|r, |cRXP_FRIENDLY_Coleman|r und |cRXP_FRIENDLY_Gretchen|r in der Taverne
+    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist im zweiten Stock|r
     .turnin 361 >>Gebt die Quest Ein nie zugestellter Brief ab
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
@@ -4563,7 +4563,7 @@ step
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Coleman|r und |cRXP_FRIENDLY_Gretchen|r im Gasthaus
-    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist in der zweiten Etage|r
+    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist im zweiten Stock|r
     .turnin 354 >>Gebt die Quest Todesfälle in der Familie ab
     .turnin 362 >>Gebt die Quest Die Spuk-Mühle ab
     .accept 355 >>Akzeptiert die Quest Gespräch mit Sevren
@@ -4575,8 +4575,8 @@ step
     .isQuestComplete 375
 step
     #optional
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yvette|r und |cRXP_FRIENDLY_Coleman|r im Wirtshaus
-    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist in der zweiten Etage|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Yvette|r und |cRXP_FRIENDLY_Coleman|r in der Taverne
+    >>|cRXP_FRIENDLY_Gretchen|r |cRXP_WARN_ist im zweiten Stock|r
     .turnin 361 >>Gebt die Quest Ein nie zugestellter Brief ab
     .target +Yvette Farthing
     .goto Tirisfal Glades,61.58,52.60
@@ -5149,7 +5149,7 @@ step << Warlock
 step << Mage
     #completewith next
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
 step << Mage
     #completewith next
@@ -5158,7 +5158,7 @@ step << Mage
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << Mage
     .goto Undercity,85.12,10.07
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Anastasia|r im Magierviertel
@@ -5167,7 +5167,7 @@ step << Mage
 step << Rogue
     #completewith Swordtraining3
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.8
@@ -5178,13 +5178,13 @@ step << Rogue
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.8
 step << !Undead
     #completewith UCflightpath3
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
 step << !Undead
     #completewith UCflightpath3
@@ -5193,12 +5193,12 @@ step << !Undead
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
 step << !Undead
     #label UCflightpath3
     .goto Undercity,63.25,48.56
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprich mit |cRXP_FRIENDLY_Michael|r
-    .fp Undercity >> Erlernt die Flugroute Undercity
+    .fp Undercity >> Erlernt die Flugroute Unterstadt
     >>|cRXP_WARN_Überspringt diesen Schritt, wenn ihr bereits die Flugroute erlernt habt!|r
     .target Michael Garrett
 step << Orc Rogue/Troll Rogue
@@ -5238,7 +5238,7 @@ step << Rogue
     .zoneskip Undercity,1
 step << Rogue
     .goto Undercity,77.08,49.40
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprecht mit|r |cRXP_FRIENDLY_Charles|r |cRXP_BUY_ im Schurken-Viertel. Kauft ein|r |T135346:0|t[Entersäbel] |cRXP_BUY_von ihm|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Sprechen mit|r |cRXP_FRIENDLY_Charles|r |cRXP_BUY_im Schurke's Quarter. Kauft einen|r |T135346:0|t[Entersäbel] |cRXP_BUY_bei ihm|r
     .collect 851,1,435,1 --Collect Cutlass (1)
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<6.8
@@ -5254,7 +5254,7 @@ step << Rogue
 step << Undead Warrior
     #completewith Entersilverpine
     .goto Tirisfal Glades,61.80,65.06,20,0
-    .zone Undercity >> Betrete Undercity
+    .zone Undercity >> Betrete Unterstadt
     .zoneskip Undercity
     .money <0.3022
     .itemStat 16,QUALITY,<7
@@ -5266,7 +5266,7 @@ step << Undead Warrior
     .goto Undercity,65.93,26.71,10,0
     .goto Undercity,65.89,34.03,10,0
     .goto Undercity,64.22,39.77,10,0
-    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Undercity
+    .goto Undercity,65.53,43.62,15 >> Nehmt den Aufzug hinab nach Unterstadt
     .money <0.3022
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<9.0
@@ -5393,7 +5393,7 @@ step
     .goto Undercity,27.39,30.23,35,0
     .goto Undercity,21.89,43.35,35,0
     .goto Tirisfal Glades,51.10,71.53,50,0
-    .zone Tirisfal Glades >> Verlasst Undercity durch die Abwasserkanäle
+    .zone Tirisfal Glades >> Verlasst die Unterstadt durch die Kanalisation
     .zoneskip Tirisfal Glades
     .zoneskip Silverpine Forest
 step

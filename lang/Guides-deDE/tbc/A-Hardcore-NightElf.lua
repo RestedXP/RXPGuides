@@ -4,7 +4,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #defaultfor NightElf
-#group RXP TBC Überlebenskunst Dungeonführer (A)
+#group RXP TBC Überleben Route (A)
 #subgroup RXP Überlebens-Guide 1-20
 #name 1-11 Teldrassil
 #next 12-14 Darkshore
@@ -122,7 +122,7 @@ step
 step
     .goto Teldrassil,59.306,41.091
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tSprecht mit |cRXP_FRIENDLY_Keina|r
-	.vendor >> |cRXP_BUY_Kauft 3 Stapel von|r |T132382:0|t[Rough Pfeile] << Hunter
+	.vendor >> |cRXP_BUY_Kauft 3 Stapel|r |T132382:0|t[Rauer Pfeile] << Hunter
 	.vendor >> |cRXP_WARN_verkauft Schrott|r << !Hunter
     .target Keina
 step
