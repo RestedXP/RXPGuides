@@ -17,7 +17,7 @@ step
 step << Shaman/Warrior
 	#completewith next
 	.goto Azuremyst Isle,79.987,47.117
-	.vendor >> |cRXP_WARN_Kill 2-3 |cRXP_ENEMY_Vale Moths|r or |cRXP_ENEMY_Mutación volátil|r for vendor trash (worth 10c+)|r
+	.vendor >> |cRXP_WARN_Mata 2-3 |cRXP_ENEMY_Polillas del valle|r o |cRXP_ENEMY_Mutaciones volátiles|r para conseguir objetos para vender/basura (por valor de más de 10 cobres)|r
     >>|cRXP_WARN_Vendor trash en |cRXP_FRIENDLY_Aurok|r dentro|r
     .mob Vale Moth
     .mob Volatile Mutation
@@ -63,7 +63,7 @@ step
     .goto Azuremyst Isle,80.14,41.70,50,0
     .goto Azuremyst Isle,75.27,43.70,50,0
     .goto Azuremyst Isle,73.4,51.4,50,0
-    >>Kill |cRXP_ENEMY_Mutación volátil|r
+    >>Mata |cRXP_ENEMY_Mutaciones volátiles|r
     >>Mata |cRXP_ENEMY_Polillas del valle|r. Despójalas para obtener su |cRXP_LOOT_Sangre|r
     >>|cRXP_WARN_Prioritize |cRXP_ENEMY_Mutación volátil|r as you will turn in the quest and complete |cRXP_ENEMY_Vale Moths|r after|r
     .complete 10302,1 --Kill Volatile Mutation (x8)
@@ -101,7 +101,7 @@ step
     .goto Azuremyst Isle,74.5,48.5,50,0
     .goto Azuremyst Isle,72.94,52.21,50,0
     .goto Azuremyst Isle,72.26,49.29,50,0
-    >>Mata a los |cRXP_ENEMY_Mutated Enraizar Lashers|r. Despójalos para obtener las |cRXP_LOOT_Muestra de azotador|r
+    >>Mata a los |cRXP_ENEMY_Azotadores de raíces mutados|r. Despójalos para obtener sus |cRXP_LOOT_Muestras de azotador|r
     >>Despoja las |cRXP_LOOT_Flores corruptas|r del suelo
     .complete 9293,1 --Collect Lasher Sample (x10)
     .complete 9799,1 --Collect Corrupted Flower (x3)
@@ -197,7 +197,7 @@ step << Paladin
     .goto Azuremyst Isle,79.695,48.236,7,0
     .goto Azuremyst Isle,80.12,49.13,7,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Aurelon|r
-    >>|cRXP_FRIENDLY_Aurelon|r |cRXP_WARN_may patrol slightly|r
+    >>|cRXP_FRIENDLY_Aurelon|r |cRXP_WARN_puede patrullar un poco|r
 	.accept 9287 >> Acepta la misión Instrucción de paladín
 	.turnin 9287 >> Entrega la misión Instrucción de paladín
     .train 465 >>Aprende |T135893:0|t[Aura de devoción]
@@ -209,7 +209,7 @@ step
     .goto Azuremyst Isle,80.25,48.46,10,0
     .goto Azuremyst Isle,80.01,49.42,10,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Zalduun|r
-    >>|cRXP_FRIENDLY_Zalduun|r |cRXP_WARN_patrols slightly|r
+    >>|cRXP_FRIENDLY_Zalduun|r |cRXP_WARN_patrulla un poco|r
     .turnin 9409 >> Entrega la misión Entrega urgente
     .accept 9283 >> Acepta la misión ¡Rescata a los supervivientes!
     .accept 9291 >> Acepta la misión Instrucción de sacerdote << Priest
@@ -268,7 +268,7 @@ step << Shaman
     .goto Azuremyst Isle,80.25,48.46,10,0
     .goto Azuremyst Isle,80.01,49.42,10,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Zalduun|r
-    >>|cRXP_FRIENDLY_Zalduun|r |cRXP_WARN_patrulla ligeramente|r
+    >>|cRXP_FRIENDLY_Zalduun|r |cRXP_WARN_patrulla un poco|r
     .turnin 9283 >> Entrega la misión ¡Rescata a los supervivientes!
     .target Zalduun
 step << Warrior
@@ -321,17 +321,17 @@ step
     .target Vindicator Aldar
 step
     #completewith Owlkininoculated
-    .usespell 28880 >>|cRXP_WARN_Lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_en un|r |cRXP_FRIENDLY_Superviviente draenei|r|cRXP_WARN_. Están dispersos por toda la zona de inicio|r
+    .usespell 28880 >>|cRXP_WARN_Lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_sobre un|r |cRXP_FRIENDLY_Superviviente draenei|r|cRXP_WARN_. Están dispersos por toda la zona inicial|r
     .complete 9283,1 --Draenei Survivors Saved
     .unitscan Draenei Survivor
     .subzoneskip 3559 -- Nestlewood Hills
 step
     .goto Azuremyst Isle,77.390,58.779
-	>>Haz clic en el |cRXP_PICK_Irradiated Poder Cristal|r en el lago
+	>>Haz clic en el |cRXP_PICK_Cristal de Poder Irradiado|r del lago
     .complete 9294,1 --Collect Disperse the Neutralizing Agent (x1)
 step
     #completewith next
-	.use 22962 >>|cRXP_WARN_Channel the|r |T132775:0|t[Cristal inoculador] |cRXP_WARN_on |cRXP_ENEMY_Nestlewood Owlkins|r durante 4 segundos|r
+	.use 22962 >>|cRXP_WARN_Canaliza el|r |T132775:0|t[Cristal inoculador] |cRXP_WARN_en los |cRXP_ENEMY_Buhícos Cubrebosque|r durante 4 segundos|r
     .complete 9303,1 --Nestlewood Owlkin inoculated (x6)
     .mob Nestlewood Owlkin
 step
@@ -340,7 +340,7 @@ step
     .goto Azuremyst Isle,82.93,61.46,30,0
     .goto Azuremyst Isle,85.49,68.25,50,0
     .goto Azuremyst Isle,88.33,62.21
-	>>Despoja las |cRXP_LOOT_Emitter Piezas de repuesto|r en el suelo
+	>>Despoja las |cRXP_LOOT_Pieza de repuesto de emisor|r del suelo
     .complete 9305,1 --Collect Emitter Spare Part (x4)
 step
     #label Owlkininoculated
@@ -349,7 +349,7 @@ step
     .goto Azuremyst Isle,82.93,61.46,30,0
     .goto Azuremyst Isle,85.49,68.25,50,0
     .goto Azuremyst Isle,88.33,62.21
-	.use 22962 >>|cRXP_WARN_Canaliza la|r |T132775:0|t[Cristal inoculador] |cRXP_WARN_en |cRXP_ENEMY_Nestlewood Owlkins|r durante 4 segundos|r
+	.use 22962 >>|cRXP_WARN_Canaliza el|r |T132775:0|t[Cristal inoculador] |cRXP_WARN_en los |cRXP_ENEMY_Buhícos Cubrebosque|r durante 4 segundos|r
     .complete 9303,1 --Nestlewood Owlkin inoculated (x6)
     .mob Nestlewood Owlkin
 step
@@ -383,7 +383,7 @@ step
     .goto Azuremyst Isle,80.25,48.46,10,0
     .goto Azuremyst Isle,80.01,49.42,10,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Zalduun|r
-    >>|cRXP_FRIENDLY_Zalduun|r |cRXP_WARN_patrulla ligeramente|r
+    >>|cRXP_FRIENDLY_Zalduun|r |cRXP_WARN_patrulla un poco|r
     .turnin 9283 >> Entrega la misión ¡Rescata a los supervivientes!
     .target Zalduun
 step
@@ -399,7 +399,7 @@ step
     .target Botanist Taerix
 step
     #completewith SurveyorCandress
-    .usespell 28880 >>|cRXP_WARN_Lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_en un|r |cRXP_FRIENDLY_Draenei Superviviente|r|cRXP_WARN_. Están esparcidos por toda la zona de inicio|r
+    .usespell 28880 >>|cRXP_WARN_Lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_sobre un|r |cRXP_FRIENDLY_Superviviente draenei|r|cRXP_WARN_. Están dispersos por toda la zona inicial|r
     .complete 9283,1 --Draenei Survivors Saved
     .unitscan Draenei Survivor
 step
@@ -422,8 +422,8 @@ step
 step
     #label SurveyorCandress
     .goto Azuremyst Isle,69.271,65.772
-    >>Mata a la |cRXP_ENEMY_Perita Candress|r. Despójala para obtener la |T132319:0|t[|cRXP_LOOT_Planes de los elfos de sangre|r]
-    .use 24414 >>|cRXP_WARN_Usa los|r |T132319:0|t[|cRXP_LOOT_Planes de los elfos de sangre|r] |cRXP_WARN_para comenzar la misión|r
+    >>Mata a la |cRXP_ENEMY_Perita Candress|r. Despójala para obtener los |T132319:0|t[|cRXP_LOOT_Planes de los elfos de sangre|r]
+    .use 24414 >>|cRXP_WARN_Usa los|r |T132319:0|t[|cRXP_LOOT_Planes de los elfos de sangre|r] |cRXP_WARN_para iniciar la misión|r
     .complete 9311,1 --Kill Surveyor Candress (x1)
     .collect 24414,1,9798,1 -- Blood Elf Plans
     .accept 9798 >> Acepta la misión Planes de los elfos de sangre
@@ -438,7 +438,7 @@ step
     .goto Azuremyst Isle,77.6,56.0,80,0
     .goto Azuremyst Isle,74.8,43.4,80,0
     .goto Azuremyst Isle,80.2,42.6,80,0
-    >>|cRXP_WARN_Lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_en un|r |cRXP_FRIENDLY_Superviviente draenei|r|cRXP_WARN_. Están dispersos por toda la zona de inicio|r
+    >>|cRXP_WARN_Lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_sobre un|r |cRXP_FRIENDLY_Superviviente draenei|r|cRXP_WARN_. Están dispersos por toda la zona inicial|r
     .complete 9283,1 --Draenei Survivors Saved
     .unitscan Draenei Survivor
 step
@@ -476,7 +476,7 @@ step
     .goto Azuremyst Isle,80.25,48.46,10,0
     .goto Azuremyst Isle,80.01,49.42,10,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Zalduun|r
-    >>|cRXP_FRIENDLY_Zalduun|r |cRXP_WARN_patrulla ligeramente|r
+    >>|cRXP_FRIENDLY_Zalduun|r |cRXP_WARN_patrulla un poco|r
     .turnin 9283 >> Entrega la misión ¡Rescata a los supervivientes!
     .target Zalduun
 step
@@ -492,20 +492,20 @@ step
 step
     .isOnQuest 9452
     .goto Azuremyst Isle,62.38,51.93,40,0
-    .goto Azuremyst Isle,61.87,41.62,60 >> |cRXP_WARN_Nada al norte río arriba|r
-    .use 23654 >>|cRXP_WARN_Usa la|r |T134325:0|t[Draenei Pesca Rojo] |cRXP_WARN_en|r |cRXP_PICK_Bancos de Pargo rojo|r |cRXP_WARN_que ves en el camino. Omite este paso una vez que llegues a la cima del río, lo completarás más tarde|r
+    .goto Azuremyst Isle,61.87,41.62,60 >> |cRXP_WARN_Nada hacia el norte río arriba|r
+    .use 23654 >>|cRXP_WARN_Usa la|r |T134325:0|t[Red de pesca draenei] |cRXP_WARN_en los|r |cRXP_PICK_Bancos de peces|r |cRXP_WARN_que veas por el camino. Omite este paso una vez que llegues a la parte alta del río, lo completarás más adelante|r
 	.collect 23614,10 -- Red Snapper (10)
     .disablecheckbox
 step
 	#completewith next
-    >>|cRXP_WARN_Vigila un|r |cRXP_FRIENDLY_Joven draenei|r
+    >>|cRXP_WARN_Mantente atento por si ves a una|r |cRXP_FRIENDLY_Joven draenei|r
     >>|cRXP_WARN_Mientras estén en combate, lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_sobre ellos, luego acepta la misión|r
 	.accept 9612 >> Acepta la misión ¡Gracias de corazón!
 	.unitscan Draenei Youngling
 step
     .goto Azuremyst Isle,53.9,34.4
-    >>Mata |cRXP_ENEMY_Infected Acechador nocturno Cachorro|r. Despójalo para obtener un |T134072:0|t[|cRXP_LOOT_Cristal con resplandor tenue|r]
-    .use 23678 >>|cRXP_WARN_Usa el|r |T134072:0|t[|cRXP_LOOT_Cristal con resplandor tenue|r] |cRXP_WARN_para comenzar la misión|r
+    >>Mata a los |cRXP_ENEMY_Cachorros de acechador nocturno infectados|r. Despójalos para obtener un |T134072:0|t[|cRXP_LOOT_Cristal con resplandor tenue|r]
+    .use 23678 >>|cRXP_WARN_Usa el|r |T134072:0|t[|cRXP_LOOT_Cristal con resplandor tenue|r] |cRXP_WARN_para iniciar la misión|r
 	.collect 23678,1,9455,1 -- Faintly Glowing Crystal (1)
     .accept 9455 >> Acepta la misión Extraños hallazgos
     .mob Infected Nightstalker Runt
@@ -548,7 +548,7 @@ step
 step
 	.goto Azuremyst Isle,48.336,49.144
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Cuidadora Chellan|r
-    .home >> Establece tu hogar en Azure Observar
+    .home >> Establece tu Piedra de hogar en Avanzada Azur
     .target Caregiver Chellan
     .bindlocation 3576
     .subzoneskip 3576,1
@@ -630,13 +630,13 @@ step << Warrior/Paladin
     .train 2575,3 --Mining
 step
 	#completewith level8
-    >>|cRXP_WARN_Vigila un|r |cRXP_FRIENDLY_Joven draenei|r
+    >>|cRXP_WARN_Mantente atento por si ves a una|r |cRXP_FRIENDLY_Joven draenei|r
     >>|cRXP_WARN_Mientras estén en combate, lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_sobre ellos, luego acepta la misión|r
 	.accept 9612 >> Acepta la misión ¡Gracias de corazón!
 	.unitscan Draenei Youngling
 step
     #completewith LeavesTree
-    >>Mata a los |cRXP_ENEMY_Root Trappers|r. Despójalos para obtener |cRXP_LOOT_Vines|r
+    >>Mata a los |cRXP_ENEMY_Atraparraíces|r. Despójalos para obtener sus |cRXP_LOOT_Vides|r
     >>Mata a los |cRXP_ENEMY_Moongraze Stags|r. Despoja a los para obtener sus |cRXP_LOOT_Venado lunar Solomillo de venado lunar|r
     >>|cRXP_WARN_NOTA: Pronto entrenarás y subirás nivel|r |T133971:0|t[Cocina] |cRXP_WARN_para una misión en Costa Oscura después. Necesitarás 6 |cRXP_LOOT_Venado lunar Solomillo de venado lunar|r para la misión ahora y 9 después. NO los vendas|r
     .complete 9463,1 -- Root Trapper (6)
@@ -667,11 +667,11 @@ step << Warrior/Paladin
     .train 2575,3 --Mining
 step
     .goto Azuremyst Isle,58.607,66.372
-	>>Despoja el |cRXP_LOOT_Nautical Mapa|r en la pequeña jaula
+	>>Despoja el |cRXP_LOOT_Mapa náutico|r de la jaula pequeña
     .complete 9506,2 --Collect Nautical Map (x1)
 step
     .goto Azuremyst Isle,59.578,67.648
-	>>Despoja el |cRXP_LOOT_Nautical Compass|r en la pequeña caja
+	>>Despoja la |cRXP_LOOT_Brújula marina|r de la caja pequeña
     .complete 9506,1 --Collect Nautical Compass (x1)
 step
     #loop
@@ -681,7 +681,7 @@ step
     .goto Azuremyst Isle,57.0,69.2,70,0
     .goto Azuremyst Isle,50.8,69.4,70,0
     .goto Azuremyst Isle,46.0,75.6,70,0
-	>>Mata a los |cRXP_ENEMY_Skittering Crawlers|r. Despójalos para obtener su |cRXP_LOOT_Crawler Carne|r
+	>>Mata a los |cRXP_ENEMY_Reptadores sigilosos|r. Despójalos para obtener su |cRXP_LOOT_Carne de reptador|r
     .complete 9512,1 --Collect Skittering Crawler Meat (x6)
     .mob Skittering Crawler
 step
@@ -711,8 +711,8 @@ step
     .goto Azuremyst Isle,51.5,66.0,50,0
     .goto Azuremyst Isle,49.2,61.9,50,0
     .goto Azuremyst Isle,40.0,69.2,50,0
-	>>Despoja un |cRXP_LOOT_Hollowed Fuera Árbol|r en el suelo
-    >>Despoja los |cRXP_LOOT_Piles of Leaves|r en el suelo
+	>>Despoja un |cRXP_LOOT_Árbol hueco|r del suelo
+    >>Despoja los |cRXP_LOOT_Montones de hojas|r del suelo
     .complete 9530,1 --Collect Hollowed Out Tree (x1)
     .complete 9530,2 --Collect Pile of Leaves (x5)
 step
@@ -722,7 +722,7 @@ step
     .goto Azuremyst Isle,51.5,66.0,50,0
     .goto Azuremyst Isle,49.2,61.9,50,0
     .goto Azuremyst Isle,40.0,69.2,50,0
-    >>Mata a los |cRXP_ENEMY_Root Trappers|r. Despójalos para obtener sus |cRXP_LOOT_Vines|r
+    >>Mata a los |cRXP_ENEMY_Atraparraíces|r. Despójalos para obtener sus |cRXP_LOOT_Vides|r
     >>Mata a los |cRXP_ENEMY_Moongraze Stags|r. Despójalos para obtener |cRXP_LOOT_Solomillo de venado lunar|r
     >>|cRXP_WARN_NOTA: Pronto entrenarás y subirás nivel|r |T133971:0|t[Cocina] |cRXP_WARN_para una misión en Costa Oscura después. Necesitarás 6 |cRXP_LOOT_Venado lunar Solomillo de venado lunar|r para la misión ahora y 9 después. NO los vendas|r .complete 9463,1 -- Root Trapper (6)
     .mob +Root Trapper
@@ -736,8 +736,8 @@ step
     .target Admiral Odesyus
 step
     #label level8
-	.xp 8-950 >> Sube de nivel hasta que estés a 950 puntos de experiencia del nivel 8 (3550/4500)
-    >>|cRXP_WARN_Intenta terminar cerca de Azure Observar|r
+	.xp 8-950 >> Mata enemigos hasta que te falten 950 de EXP para el nivel 8 (3550/4500)
+    >>|cRXP_WARN_Intenta terminar cerca de la Avanzada Azur|r
 step
 	.goto Azuremyst Isle,49.780,51.938
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Acteon|r
@@ -756,7 +756,7 @@ step << Hunter
     .train 14260 >> Aprende |T132223:0|t[Golpe de raptor]
     .target Acteon
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Anacoreta Fateema|r y |cRXP_FRIENDLY_Daedal|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Anacoreta Fateema|r y |cRXP_FRIENDLY_Daedal|r
     .turnin 9463 >> Entrega la misión Propiedades curativas
     .target +Anchorite Fateema
     .goto Azuremyst Isle,48.390,51.770
@@ -784,11 +784,11 @@ step
 step
     #label TenderloinRecipe
     .goto Azuremyst Isle,49.365,51.086
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Criptógrafo Aurren|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Criptógrafo Aurren|r
     .accept 9538 >> Acepta la misión Aprendizaje de idiomas
     .target Cryptographer Aurren
 step
-	.use 23818 >>|cRXP_WARN_Usa|r |T133741:0|t[Manual de idioma fúrbolg de Semprepino]
+	.use 23818 >>|cRXP_WARN_Usa el|r |T133741:0|t[Manual de idioma fúrbolg de Semprepino]
     .complete 9538,1 --Stillpine Furbolg Language Primer Read
 step
     .goto Azuremyst Isle,49.439,50.977
@@ -822,14 +822,14 @@ step << Warrior
     .subzoneskip 3576,1
 step
 	#completewith AncientRelics
-    >>|cRXP_WARN_Vigila un|r |cRXP_FRIENDLY_Joven draenei|r
+    >>|cRXP_WARN_Mantente atento por si ves a una|r |cRXP_FRIENDLY_Joven draenei|r
     >>|cRXP_WARN_Mientras estén en combate, lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_sobre ellos, luego acepta la misión|r
 	.accept 9612 >> Acepta la misión ¡Gracias de corazón!
 	.unitscan Draenei Youngling
 step
 	#completewith TotemofTikti
-    >>Mata a los |cRXP_ENEMY_Infected Acechador nocturno Cachorro|r
-	>>Kill |cRXP_ENEMY_Moongraze Bucks|r. Loot them for their |cRXP_LOOT_Ocultar|r
+    >>Mata |cRXP_ENEMY_Cachorros de acechador nocturno infectados|r
+	>>Mata a los |cRXP_ENEMY_Ciervos lunares|r. Despójalos para obtener sus |cRXP_LOOT_Pellejos|r
     .complete 9456,1 --Kill Infected Nightstalker Runt (x8)
     .mob +Infected Nightstalker Runt
 	.complete 10324,1 -- Moongraze Buck Hide (6)
@@ -848,7 +848,7 @@ step
     .goto 1943/1,5114.300,6462.700,60,0
     .goto Azuremyst Isle,51.9,32.4,60,0
     .goto Azuremyst Isle,44.2,37.5,60,0
-	>>Despoja los |cRXP_LOOT_Azure Snapdragons|r en el suelo
+	>>Despoja las |cRXP_LOOT_Bocas de dragón azur|r del suelo
     .complete 9473,1 --Collect Azure Snapdragon Bulb (x5)
 step
     #label TotemofTikti
@@ -861,11 +861,11 @@ step
 step
     .isOnQuest 9541
     .goto Azuremyst Isle,63.64,40.09
-    .aura 30430 >> |cRXP_WARN_Seguir|r |cRXP_FRIENDLY_Stillpine Ancestor Tikti|r|cRXP_WARN_. He will buff you with|r |T132107:0|t[Embrace of the Serpent] |cRXP_WARN_which grants 150% increased swim speed and water breathing|r
+    .aura 30430 >> |cRXP_WARN_Sigue al|r |cRXP_FRIENDLY_Antepasado Semprepino Tikti|r|cRXP_WARN_. Te dará el "buff"|r |T132107:0|t[Abrazo de la serpiente] |cRXP_WARN_, que otorga un aumento del 150% en la velocidad de nado y te permite respirar bajo el agua|r
 step
     .goto Azuremyst Isle,63.2,68.0
-    .use 23654 >>|cRXP_WARN_Usa el|r |T134325:0|t[Draenei Pesca Rojo] |cRXP_WARN_en|r |cRXP_PICK_Escuelas de Pargo rojo|r
-    >>|cRXP_WARN_If a |cRXP_ENEMY_Múrloc|r spawns out of the pool, swim away fast! Casting any hostils spells will cause you to lose the|r |T132107:0|t[Embrace of the Serpent] |cRXP_WARN_Beneficio|r
+    .use 23654 >>|cRXP_WARN_Usa la|r |T134325:0|t[Red de pesca draenei] |cRXP_WARN_en los|r |cRXP_PICK_Bancos de Pargo rojo|r
+    >>|cRXP_WARN_Si aparece un |cRXP_ENEMY_Múrloc|r del estanque, ¡nada lejos rápido! Lanzar hechizos hostiles hará que pierdas el "buff"|r |T132107:0|t[Abrazo de la serpiente] |cRXP_WARN_|r
     .complete 9452,1 --Collect Red Snapper (x10)
 step
     .goto Azuremyst Isle,61.052,54.248
@@ -883,10 +883,10 @@ step
 step
     .isOnQuest 9542
     .goto Azuremyst Isle,60.971,69.354
-    .aura 30448 >> |cRXP_WARN_Seguir|r |cRXP_FRIENDLY_Stillpine Ancestor Yor|r|cRXP_WARN_. He will buff you with|r |T132142:0|t[Shadow of the Forest] |cRXP_WARN_which grants increased movement speed and invisibility|r
+    .aura 30448 >> |cRXP_WARN_Sigue al|r |cRXP_FRIENDLY_Antepasado Semprepino Yor|r|cRXP_WARN_. Te dará el "buff"|r |T132142:0|t[Sombra del bosque] |cRXP_WARN_, que otorga velocidad de movimiento aumentada e invisibilidad|r
 step
     #completewith next
-    .goto Azuremyst Isle,28.115,62.391,30 >> |cRXP_WARN_Viaja al oeste de Azuremyst Isle|r
+    .goto Azuremyst Isle,28.115,62.391,30 >> |cRXP_WARN_Viaja al oeste de Isla Bruma Azur|r
 step
     .goto Azuremyst Isle,28.115,62.391
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Tótem de Vark|r
@@ -895,7 +895,7 @@ step
     .target Totem of Vark
 step
     .aura -30448
-    +|cRXP_WARN_Click off the|r |T132142:0|t[Shadow of the Forest] |cRXP_WARN_Beneficio|r
+    +|cRXP_WARN_Quítate el "buff" de|r |T132142:0|t[Sombra del bosque]|cRXP_WARN_ haciendo clic derecho|r
 step
     #loop
     .goto Azuremyst Isle,27.43,63.24,0
@@ -904,8 +904,8 @@ step
     .goto Azuremyst Isle,27.43,63.24,70,0
     .goto Azuremyst Isle,27.87,66.78,70,0
     .goto Azuremyst Isle,25.04,67.67,70,0
-	>>Mata a los |cRXP_ENEMY_Bristlelimb Furbolgs|r, a los |cRXP_ENEMY_Bristlelimb Windcallers|r y a los |cRXP_ENEMY_Bristlelimb Ursas|r. Despoja las |cRXP_LOOT_Bristlelimb Keys|r
-    >>Abre las |cRXP_PICK_Bristlelimb Cages|r para liberar a los |cRXP_FRIENDLY_Stillpine Captives|r
+	>>Mata |cRXP_ENEMY_Fúrbolgs Brazolanudo|r, |cRXP_ENEMY_Clamavientos Brazolanudo|r y |cRXP_ENEMY_Ursas Brazolanudo|r. Despójalos para obtener sus |cRXP_LOOT_Llaves de Brazolanudo|r
+    >>Abre las |cRXP_PICK_Jaulas de Brazolanudo|r para liberar a los |cRXP_FRIENDLY_Cautivos Semprepino|r
     .collect 23801,8,9544,1,-1 -- Bristlelimb Key
     .complete 9544,1 --Stillpine Captive Freed (x8)
 step
@@ -916,15 +916,15 @@ step
     .goto Azuremyst Isle,25.6,73.8,80,0
     .goto Azuremyst Isle,31.6,70.4,80,0
     .goto Azuremyst Isle,33.6,60.4,80,0
-    >>Mata a los |cRXP_ENEMY_Infected Acechador nocturno Cachorro|r
-	>>Kill |cRXP_ENEMY_Moongraze Bucks|r. Loot them for their |cRXP_LOOT_Ocultar|r
+    >>Mata |cRXP_ENEMY_Cachorros de acechador nocturno infectados|r
+	>>Mata a los |cRXP_ENEMY_Ciervos lunares|r. Despójalos para obtener sus |cRXP_LOOT_Pellejos|r
     .complete 9456,1 --Kill Infected Nightstalker Runt (x8)
     .mob +Infected Nightstalker Runt
 	.complete 10324,1 -- Moongraze Buck Hide (6)
     .mob +Moongraze Buck
 step
     #completewith next
-    >>Despoja las |cRXP_LOOT_Reliquias antiguas|r en el suelo
+    >>Despoja las |cRXP_LOOT_Reliquias antiguas|r del suelo
     .complete 9523,1 --Collect Ancient Relic (x8)
 step
     #loop
@@ -934,7 +934,7 @@ step
     .goto Azuremyst Isle,28.9,79.5,55,0
     .goto Azuremyst Isle,31.9,76.5,55,0
     .goto Azuremyst Isle,35.8,79.0,55,0
-    >>Mata a los |cRXP_ENEMY_Wrathscale Nagas|r, a los |cRXP_ENEMY_Wrathscale Myrmidons|r y a los |cRXP_ENEMY_Wrathscale Sirens|r. Despoja las |T134462:0|t[|cRXP_LOOT_Tablilla cubierta de runas|r]
+    >>Mata |cRXP_ENEMY_Nagas Escama de Cólera|r, |cRXP_ENEMY_Mirmidones Escama de Cólera|r y |cRXP_ENEMY_Sirenas Escama de Cólera|r. Despójalos para obtener la |T134462:0|t[|cRXP_LOOT_Tablilla cubierta de runas|r]
     .use 23759 >>|cRXP_WARN_Usa la|r |T134462:0|t[|cRXP_LOOT_Tablilla cubierta de runas|r] |cRXP_WARN_para iniciar la misión|r
     .collect 23759,1,9514 --Collect Rune Covered Tablet (x1)
     .accept 9514>> Tablilla cubierta de runas
@@ -953,11 +953,11 @@ step
     .goto Azuremyst Isle,28.9,79.5,55,0
     .goto Azuremyst Isle,31.9,76.5,55,0
     .goto Azuremyst Isle,35.8,79.0,55,0
-    >>Despoja las |cRXP_LOOT_Reliquias antiguas|r en el suelo
+    >>Despoja las |cRXP_LOOT_Reliquias antiguas|r del suelo
     .complete 9523,1 --Collect Ancient Relic (x8)
 step
     #completewith next
-    .subzone 3579 >> Nada a Traitor's Cove
+    .subzone 3579 >> Cruza nadando hacia la Cala del Traidor
 step
     .isOnQuest 9531
     .goto Azuremyst Isle,18.473,84.349
@@ -968,7 +968,7 @@ step
     >>|cRXP_WARN_Espera al Roleplay|r
     .complete 9531,1 -- The Traitor Uncovered
 step
-    +|cRXP_WARN_Click off the|r |T132288:0|t[Tree Disguise] |cRXP_WARN_Beneficio|r
+    +|cRXP_WARN_Quítate el "buff" de|r |T132288:0|t[Disfraz de árbol]
     .aura -30298
 step
     .goto Azuremyst Isle,16.587,94.450
@@ -978,7 +978,7 @@ step
     .target Cowlen
 step
     .goto Azuremyst Isle,13.209,89.742
-	>>Mata a los |cRXP_ENEMY_Owlbeasts|r. Despoja los |cRXP_LOOT_Restos de la familia Cowlen|r
+	>>Mata a las |cRXP_ENEMY_Lechubestias|r. Despójalas para obtener los |cRXP_LOOT_Restos de la familia Cowlen|r
     .complete 9527,1 --Collect Remains of Cowlen's Family (x1)
     .mob Aberrant Owlbeast
     .mob Raving Owlbeast
@@ -990,7 +990,7 @@ step
     .target Cowlen
 step
     #completewith next
-	.hs >> Usa tu Piedra de Hogar para ir a Azure Observar
+	.hs >> Usa tu Piedra de hogar para ir a la Avanzada Azur
     .bindlocation 3576,1
 step
     .goto 1943/1,5182.200,6172.300
@@ -1052,11 +1052,11 @@ step
     .goto Azuremyst Isle,50.2,70.6,40,0
     .goto Azuremyst Isle,45.7,73.2,40,0
     .goto Azuremyst Isle,50.2,70.6
-    >>Habla con |cRXP_FRIENDLY_Ingeniero "Chispik" Pasarrosca|r patrullando la playa
-    >>Mata al |cRXP_ENEMY_Ingeniero "Chispik" Pasarrosca|r después del breve RP. Despójalo para obtener la |cRXP_LOOT_Traitor's Communication|r
+    >>Habla con el |cRXP_FRIENDLY_Ingeniero "Chispik" Pasarrosca|r, que patrulla la playa
+    >>Mata al |cRXP_ENEMY_Ingeniero "Chispik" Pasarrosca|r después del corto "roleplay". Despójalo para obtener la |cRXP_LOOT_Comunicación traicionera|r
     .complete 9537,1 --Collect Traitor's Communication (x1)
     .skipgossip 17243
-    .timer 18,Traitor's Communication RP
+    .timer 18,Comunicación traicionera RP
     .unitscan Engineer "Spark" Overgrind
 step
     .goto Azuremyst Isle,47.038,70.206
@@ -1085,7 +1085,7 @@ step << !Hunter
     .subzoneskip 3569,1
 step << !Hunter
 	#completewith next
-    >>|cRXP_WARN_Vigila un|r |cRXP_FRIENDLY_Joven draenei|r
+    >>|cRXP_WARN_Mantente atento por si ves a una|r |cRXP_FRIENDLY_Joven draenei|r
     >>|cRXP_WARN_Mientras estén en combate, lanza|r |T135923:0|t[Ofrenda de los naaru] |cRXP_WARN_sobre ellos, luego acepta la misión|r
 	.accept 9612 >> Acepta la misión ¡Gracias de corazón!
 	.unitscan Draenei Youngling
@@ -1884,7 +1884,7 @@ step
     .goto The Exodar,63.353,58.989,-1
     .goto The Exodar,63.007,59.264,-1
     .goto The Exodar,63.695,58.664,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Exodar Auctioneer|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Subastador de El Exodar|r
     >>|cRXP_BUY_Compra los siguientes objetos para entregas más rápidas en Costa Oscura pronto:|r
     >>|cRXP_WARN_Si no quieres o no puedes hacer esto, omite este paso|r
     >>|T133912:0|t[Mero de Costa Oscura]
@@ -1900,7 +1900,7 @@ step
     .goto The Exodar,63.353,58.989,-1
     .goto The Exodar,63.007,59.264,-1
     .goto The Exodar,63.695,58.664,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Exodar Auctioneer|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Subastador de El Exodar|r
     >>|cRXP_BUY_Compra los siguientes objetos para entregas más rápidas en Costa Oscura pronto:|r
     >>|cRXP_WARN_Si no quieres o no puedes hacer esto, omite este paso|r
     >>|T133972:0|t[Carne de zancudo]

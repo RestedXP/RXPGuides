@@ -837,7 +837,7 @@ step
     .mob +Young Forest Bear
 step
     #completewith Bundles
-    >>Despoja el |cRXP_LOOT_Fardo de madera|r en el suelo. |cRXP_WARN_Se encuentran debajo de los árboles|r
+    >>Despoja el |cRXP_LOOT_Fardo de madera|r del suelo. |cRXP_WARN_Se encuentran debajo de los árboles|r
     .complete 5545,1 -- Bundle of Wood (8)
 step
     #label Prowlers
@@ -874,7 +874,7 @@ step
     .goto Elwynn Forest,83.7,59.4,40,0
     .goto Elwynn Forest,76.8,62.4,40,0
     .goto Elwynn Forest,83.7,59.4
-    >>Despoja el |cRXP_LOOT_Fardo de madera|r en el suelo. |cRXP_WARN_Se encuentran debajo de los árboles|r
+    >>Despoja el |cRXP_LOOT_Fardo de madera|r del suelo. |cRXP_WARN_Se encuentran debajo de los árboles|r
     .complete 5545,1 -- Bundle of Wood (8)
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con la |cRXP_FRIENDLY_Supervisora Raelen|r
@@ -1673,7 +1673,7 @@ step
     .complete 287,1 --Kill Frostmane Headhunter (x5)
     .mob Frostmane Headhunter
 step
-    >>|cRXP_WARN_Baja hasta esta ubicación para explorar el Poblado Peloescarcha. Si hay enemigos abajo, limpia los alrededores con normalidad y NO bajes|r
+    >>|cRXP_WARN_Baja hasta esta ubicación para explorar el Poblado Peloescarcha. Si hay enemigos abajo, limpia los alrededores normalmente y NO bajes|r
     .goto Dun Morogh,22.86,52.16
     .complete 287,2 --Fully explore Frostmane Hold
 step

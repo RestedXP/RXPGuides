@@ -2458,7 +2458,7 @@ step << !Orc !Troll
 step
     #label Admiralorders1
     .goto Orgrimmar,34.37,36.33
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Vol'Jin|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Vol'jin|r
     .turnin 831 >>Entrega la misión Las órdenes del almirante
     .target Vol'Jin
 step << Shaman
@@ -2552,7 +2552,7 @@ step
     .zone Eversong Woods >>Sal de Lunargenta
 step
     .goto Eversong Woods,54.37,50.73
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gloaming|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Anochecer|r
     .fp Silvermoon >> Aprende la ruta de vuelo hacia Ciudad de Lunargenta
     .target Skymistress Gloaming
 step

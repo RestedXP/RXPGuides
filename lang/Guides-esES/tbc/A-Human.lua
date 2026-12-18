@@ -3301,7 +3301,7 @@ RXPGuides.RegisterGuide([[
 #name 14-14 Costa Oscura
 #subgroup RestedXP Alianza 1-20
 #defaultfor Human Warlock
-#next 14-20 Bloodmyst
+#next 14-20 Bruma de Sangre
 
 step
     #optional

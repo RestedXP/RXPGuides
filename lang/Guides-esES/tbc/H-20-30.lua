@@ -2479,7 +2479,7 @@ step
 step
     #xprate >1.49
     .goto Ashenvale,11.56,34.29
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Je'neu|r (NOT TRANSLATED IN :esMX YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Je'neu|r
     .turnin 6562 >>Entrega la misión Problemas en las profundidades
     .accept 6563 >>Acepta la misión La esencia de Aku'Mai
     .accept 6921 >>Acepta la misión Entre ruinas
@@ -2588,12 +2588,12 @@ step
     #xprate <1.5
     #optional
     #completewith ZoramTurnins
-    .subzone 2897 >>Travel to Zoram'gar Outpost (NOT TRANSLATED IN :esMX YET)
+    .subzone 2897 >>Viaja a la Avanzada de Zoram'gar
 step
     #xprate >1.49
     #optional
     #completewith ZoramTurnins
-    .subzone 2897 >>Travel to Zoram'gar Outpost (NOT TRANSLATED IN :esMX YET)
+    .subzone 2897 >>Viaja a la Avanzada de Zoram'gar
     .dungeon BFD
 step
     #xprate <1.5
@@ -4540,20 +4540,25 @@ step
     #ah
     .goto Orgrimmar,55.59,62.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Thathung|r
-    >>|cRXP_BUY_Compra|r |T134332:0|t[Manual de instrucciones de trituradora: Páginas] |cRXP_BUY_en la Casa de Subastas si están disponibles|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_BUY_Compra las restantes|r |T134332:0|t[Manual de instrucciones de trituradora: Páginas] |cRXP_BUY_en la Casa de Subastas si están disponibles|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_WARN_Combine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r] (NOT TRANSLATED IN :esMX YET)
+    >>|cRXP_WARN_Skip this step if you cannot obtain them all|r (NOT TRANSLATED IN :esMX YET)
 	.target Auctioneer Thathung
-	.collect 16645,1,6504,1 -- Page 1
-    .collect 16646,1,6504,1 -- Page 2
-    .collect 16647,1,6504,1 -- Page 3
-    .collect 16648,1,6504,1 -- Page 4
-    .collect 16649,1,6504,1 -- Page 5
-    .collect 16650,1,6504,1 -- Page 6
-    .collect 16651,1,6504,1 -- Page 7
-    .collect 16652,1,6504,1 -- Page 8
-    .collect 16653,1,6504,1 -- Page 9
-    .collect 16654,1,6504,1 -- Page 10
-    .collect 16655,1,6504,1 -- Page 11
-    .collect 16656,1,6504,1 -- Page 12
+    .collect 16642,1,6504,1 --Shredder Operating Manual - Chapter 1
+    .collect 16643,1,6504,1 --Shredder Operating Manual - Chapter 2
+    .collect 16644,1,6504,1 --Shredder Operating Manual - Chapter 3
+	--.collect 16645,1,6504,1 -- Page 1
+    --.collect 16646,1,6504,1 -- Page 2
+    --.collect 16647,1,6504,1 -- Page 3
+    --.collect 16648,1,6504,1 -- Page 4
+    --.collect 16649,1,6504,1 -- Page 5
+    --.collect 16650,1,6504,1 -- Page 6
+    --.collect 16651,1,6504,1 -- Page 7
+    --.collect 16652,1,6504,1 -- Page 8
+    --.collect 16653,1,6504,1 -- Page 9
+    --.collect 16654,1,6504,1 -- Page 10
+    --.collect 16655,1,6504,1 -- Page 11
+    --.collect 16656,1,6504,1 -- Page 12
 step << Paladin
     #optional
     .goto Orgrimmar,32.29,35.74
@@ -4927,7 +4932,7 @@ step
     .goto Ashenvale,68.34,75.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Torek|r para comenzar la escolta
     >>|cRXP_FRIENDLY_Torek|r |cRXP_WARN_tiene un tiempo de reaparición de 5 minutos|r
-    .accept 6544 >> Acepta la misión El asalto de Torek
+    .accept 6544,1 >> Acepta la misión El asalto de Torek
     .target Torek
 step
     .goto Ashenvale,66.08,74.50,60,0
@@ -4941,6 +4946,7 @@ step
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step
     .goto Ashenvale,59.73,62.81,80,0
     .goto Ashenvale,62.99,44.16,50 >> Viaja hacia la entrada occidental de la Senda de la Noche
@@ -5267,6 +5273,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ertog|r
     .turnin 6544 >> Entrega la misión El asalto de Torek
     .target Ertog Ragetusk
+    .isQuestComplete 6544
 step
     .goto Ashenvale,73.78,61.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Senani|r
@@ -6741,7 +6748,7 @@ step
 step
     .goto Thousand Needles,21.43,32.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Wizlo|r
-    .turnin 9431 >> Entrega la misión Un Enfoque Diferente
+    .turnin 9431 >> Entrega la misión Un enfoque diferente
     .accept 9433 >> En la Poza de la Luna
     .accept 5151 >> Acepta la misión Hipercondensador
     .target Wizlo Bearingshiner
@@ -7497,12 +7504,12 @@ step
     .maxlevel 31
 step
     .goto Thousand Needles,33.80,39.90
-    >>Open the |cRXP_PICK_Document Chest|r inside the big tent. Loot it for |cRXP_LOOT_Secret Note #2|r
+    >>Abre el |cRXP_PICK_Cofre de documentos|r dentro de la gran tienda. Despójalo para obtener la |cRXP_LOOT_Nota secreta n.º 1|r
     .complete 5064,2 --Secret Note #2 (1)
     .maxlevel 31
 step
     .goto Thousand Needles,39.20,41.60
-    >>Open the |cRXP_PICK_Document Chest|r inside the tent on the eastern plateau. Loot it for |cRXP_LOOT_Secret Note #3|r
+    >>Abre el |cRXP_PICK_Cofre de documentos|r dentro de la tienda en la meseta oriental. Despójalo para obtener la |cRXP_LOOT_Nota secreta n.º 1|r
     .complete 5064,3 --Secret Note #3 (1)
     .maxlevel 31
 step
@@ -7597,7 +7604,7 @@ step
     .goto Thousand Needles,17.33,36.72,60,0
     >>Encuentra y mata a |cRXP_ENEMY_Rok'Alim el Aporreador|r. Despójalo para obtener sus |cRXP_LOOT_Trozos|r
     >>|cRXP_WARN_Patrulla una gran parte de la zona norte/oeste|r
-    >>|cRXP_WARN_Skip this quest if you cannot find him|r (NOT TRANSLATED IN :esMX YET)
+    >>|cRXP_WARN_Omite esta misión si no puedes encontrarlo|r
     .complete 1151,1 -- Fragments of Rok'Alim (1)
     .unitscan Rok'Alim the Pounder
 	.isOnQuest 1151

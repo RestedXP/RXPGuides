@@ -1007,7 +1007,7 @@ step
     .isQuestTurnedIn 174
 step
 	#completewith HistoryBook1
-    >>|cRXP_WARN_Keep an eye out for |T133741:0|t[|cRXP_LOOT_An Old History Book|r]. This is a zone-wide drop in Duskwood|r (NOT TRANSLATED IN :esMX YET)
+    >>|cRXP_WARN_Mantente atento a |T133741:0|t[|cRXP_LOOT_Un viejo libro de Historia|r]. Este objeto puede aparecer en cualquier parte de Bosque del Ocaso|r
     >>|cRXP_WARN_Don't start the quest it begins yet|r (NOT TRANSLATED IN :esMX YET)
 	.collect 2794,1,337,1 --An Old History Book (1)
 	--.accept 337 >> Accept An Old History Book
@@ -1535,7 +1535,7 @@ step
     .target Blind Mary
 step
 	#completewith next
-    >>|cRXP_WARN_Keep an eye out for |T133741:0|t[|cRXP_LOOT_An Old History Book|r]. This is a zone-wide drop in Duskwood|r (NOT TRANSLATED IN :esMX YET)
+    >>|cRXP_WARN_Mantente atento a |T133741:0|t[|cRXP_LOOT_Un viejo libro de Historia|r]. Este objeto puede aparecer en cualquier parte de Bosque del Ocaso|r
     >>|cRXP_WARN_Don't start the quest it begins yet|r (NOT TRANSLATED IN :esMX YET)
 	.collect 2794,1,337,1 --An Old History Book (1)
 	--.accept 337 >> Accept An Old History Book
@@ -1872,7 +1872,7 @@ step
     .target Felicia Maline
 step
 	#completewith HistoryB3
-    >>|cRXP_WARN_Keep an eye out for |T133741:0|t[|cRXP_LOOT_An Old History Book|r]. This is a zone-wide drop in Duskwood|r (NOT TRANSLATED IN :esMX YET)
+    >>|cRXP_WARN_Mantente atento a |T133741:0|t[|cRXP_LOOT_Un viejo libro de Historia|r]. Este objeto puede aparecer en cualquier parte de Bosque del Ocaso|r
     >>|cRXP_WARN_Don't start the quest it begins yet|r (NOT TRANSLATED IN :esMX YET)
 	.collect 2794,1,337,1 --An Old History Book (1)
 	--.accept 337 >> Accept An Old History Book
@@ -3694,7 +3694,7 @@ step
     .goto 1440/1,-3285.700,2995.100
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Vindicador Vedaar|r
     .target Vindicator Vedaar
-    .turnin 9516 >>Entrega la misión Destruir a la Legión
+    .turnin 9516 >>Entrega la misión Destruye a la Legión
 step
     .goto 1440/1,-3285.700,2995.100
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Vindicador Vedaar|r

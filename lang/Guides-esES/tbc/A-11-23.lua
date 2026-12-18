@@ -12,11 +12,11 @@ RXPGuides.RegisterGuide([[
 #displayname 12-14 Costa Oscura << Gnome Mage
 #subgroup RestedXP Alianza 1-20
 #defaultfor Human/NightElf/Dwarf/Gnome !Warlock
-#next 14-20 Bloodmyst
+#next 14-20 Bruma de Sangre
 
 step << !NightElf
     #optional
-    .abandon 6392 >> Abandona la misión Regresa junto a Brock. No lo entregarás
+    .abandon 6392 >> Abandona la misión Regresa junto a Brock. No la entregarás
 step << !NightElf
     .goto Wetlands,10.4,56.0,15,0
     .goto Wetlands,10.1,56.9,15,0
@@ -894,7 +894,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 #group RestedXP Guía TBC (A)
 << Alliance
-#name 14-20 Bloodmyst
+#name 14-20 Bruma de Sangre
 #subgroup RestedXP Alianza 1-20
 #defaultfor !Draenei
 #next 20-21 Costa Oscura;21-23 Vallefresno << !Warlock
@@ -959,7 +959,7 @@ step
     .goto The Exodar,63.353,58.989,-1
     .goto The Exodar,63.007,59.264,-1
     .goto The Exodar,63.695,58.664,-1
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Exodar Auctioneer|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Subastador de El Exodar|r
     >>|cRXP_BUY_Compra los siguientes artículos para entregas de misiones más rápidas en Isla Bruma de Sangre:|r
     >>|cRXP_WARN_Si no quieres o no puedes hacer esto, omite este paso|r
     >>|T134082:0|t[Fragmentos de cristal irradiado]
@@ -4056,7 +4056,7 @@ step
     .goto 1439,42.004,81.688
     >>Escolta a |cRXP_FRIENDLY_Volcor|r
     >>Después de cruzar la 3ª antorcha al salir de la cueva, un |cRXP_ENEMY_Furlbog|r aparecerá de ambos lados y atacará a |cRXP_FRIENDLY_Volcor|r
-    >>A mitad de camino a la carretera, unos |cRXP_ENEMY_Fúrbolgs|r aparecerán desde ambos lados y atacarán a |cRXP_FRIENDLY_Volcor|r
+    >>Halfway to the road, a |cRXP_ENEMY_Furbolgs|r will spawn from both sides and attack |cRXP_FRIENDLY_Volcor|r
     .complete 994,1 --Help Volcor to the road (1)
     .target Volcor
 step

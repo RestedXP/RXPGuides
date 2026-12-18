@@ -918,7 +918,7 @@ step
     .accept 8475 >> Acepta la misión La Cicatriz Muerta
     .target Ranger Jaela
 step
-    .goto Eversong Woods,46.68,49.10,40 >>Viaja a Falconwing Square
+    .goto Eversong Woods,46.68,49.10,40 >>Viaja a la Plaza Alalcón
     .isQuestAvailable 8463
 
 ]])

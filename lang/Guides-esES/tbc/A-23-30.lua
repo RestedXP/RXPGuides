@@ -782,7 +782,7 @@ step << Draenei
     .goto Stormwind City,71.68,25.60,40 >> Viaja al Castillo de Ventormenta
 step << Draenei
     .goto Stormwind City,78.508,18.312
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Emisario Taluun|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Emisario Taluun|r
     .accept 9429 >> Acepta la misión Viaje a Villa Oscura
     .target Emissary Taluun
 step << Rogue
@@ -4296,12 +4296,12 @@ step << Shaman
     .target Felicia Maline
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
-    .use 6866 >> |cRXP_WARN_Use the|r |T133439:0|t[Symbol of Life] |cRXP_WARN_on|r |cRXP_FRIENDLY_Henze Faulk|r (NOT TRANSLATED IN :esMX YET)
+    .use 6866 >> |cRXP_WARN_Usa el|r |T133439:0|t[Símbolo de la vida] |cRXP_WARN_en|r |cRXP_FRIENDLY_Henze Faulk|r
     .complete 1786,1 -- resurrect Henze Faulk in Elwynn.
     .target Henze Faulk
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Henze Faulk|r (NOT TRANSLATED IN :esMX YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Henze Faulk|r
     .turnin 1786 >>Entrega la misión Escrito sobre divinidad
     .accept 1787 >>Acepta la misión Escrito sobre divinidad
     .target Henze Faulk
@@ -4310,7 +4310,7 @@ step << Human Paladin
     .goto Elwynn Forest,74.2,46.8,60,0
     .goto Elwynn Forest,76.6,53.6,60,0
     .goto Elwynn Forest,73.0,54.2,60,0
-    >>Kill |cRXP_ENEMY_Defias Rogue Wizards|r. Loot them for the |cRXP_LOOT_Defias Script|r (NOT TRANSLATED IN :esMX YET)
+    >>Mata a los |cRXP_ENEMY_Zahoríes bribones de Defias|r. Despójalos para obtener la |cRXP_LOOT_Misiva Defias|r
     .complete 1787,1 --Defias Script (1)
     .mob Defias Rogue Wizard
 step << !Shaman
@@ -5512,12 +5512,12 @@ step << Shaman
     .target Felicia Maline
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
-    .use 6866 >> |cRXP_WARN_Use the|r |T133439:0|t[Symbol of Life] |cRXP_WARN_on|r |cRXP_FRIENDLY_Henze Faulk|r (NOT TRANSLATED IN :esMX YET)
+    .use 6866 >> |cRXP_WARN_Usa el|r |T133439:0|t[Símbolo de la vida] |cRXP_WARN_en|r |cRXP_FRIENDLY_Henze Faulk|r
     .complete 1786,1 -- resurrect Henze Faulk in Elwynn.
     .target Henze Faulk
 step << Human Paladin
     .goto 1429/0,-983.900,-9129.800
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Henze Faulk|r (NOT TRANSLATED IN :esMX YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Henze Faulk|r
     .turnin 1786 >>Entrega la misión Escrito sobre divinidad
     .accept 1787 >>Acepta la misión Escrito sobre divinidad
     .target Henze Faulk
@@ -5526,7 +5526,7 @@ step << Human Paladin
     .goto Elwynn Forest,74.2,46.8,60,0
     .goto Elwynn Forest,76.6,53.6,60,0
     .goto Elwynn Forest,73.0,54.2,60,0
-    >>Kill |cRXP_ENEMY_Defias Rogue Wizards|r. Loot them for the |cRXP_LOOT_Defias Script|r (NOT TRANSLATED IN :esMX YET)
+    >>Mata a los |cRXP_ENEMY_Zahoríes bribones de Defias|r. Despójalos para obtener la |cRXP_LOOT_Misiva Defias|r
     .complete 1787,1 --Defias Script (1)
     .mob Defias Rogue Wizard
 step << !Shaman

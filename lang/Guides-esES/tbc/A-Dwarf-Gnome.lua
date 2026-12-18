@@ -2914,7 +2914,7 @@ RXPGuides.RegisterGuide([[
 #group RestedXP Guía TBC (A)
 << Alliance Warlock
 #name 11-14 Elwynn Forest/Loch Modan
-#next 14-20 Bloodmyst
+#next 14-20 Bruma de Sangre
 #subgroup RestedXP Alianza 1-20
 #defaultfor Gnome Warlock
 

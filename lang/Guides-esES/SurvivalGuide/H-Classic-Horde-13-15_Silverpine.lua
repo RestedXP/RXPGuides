@@ -427,7 +427,7 @@ step
     .mob Dalaran Apprentice
 step
     #completewith next
-    .goto Silverpine Forest,45.51,41.26,100 >> Viaja de regreso a El Sepulcro
+    .goto Silverpine Forest,45.51,41.26,100 >> Viaja de vuelta a El Sepulcro
     .subzoneskip 228
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Allister|r y |cRXP_FRIENDLY_Dalar|r

@@ -371,7 +371,7 @@ step
     .goto Western Plaguelands,47.796,50.671
     >>|cRXP_WARN_Entra en el Granero del Llanto de Dalson|r
     >>Haz clic en el |cRXP_PICK_Diario de la señora Dalson|r en el suelo
-    .accept 5058 >> Acepta la misión El diario de la señorita Dalson
+    .accept 5058 >> Accept Mrs. Dalson's Diary (NOT TRANSLATED IN :esMX YET)
     .turnin 5058 >> Entrega la misión El diario de la señorita Dalson
 step
     .goto Western Plaguelands,47.86,49.88,25,0

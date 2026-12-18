@@ -1498,7 +1498,7 @@ step << !BloodElf !Undead
     .zoneskip Silvermoon City,1
 step << !BloodElf !Undead
     .goto Eversong Woods,54.37,50.73
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gloaming|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Anochecer|r
     .fly Tranquillien >> Vuela a Tranquillien
     .target Skymistress Gloaming
     .zoneskip Ghostlands
@@ -1509,7 +1509,7 @@ step << BloodElf Rogue/Undead Rogue
     .zoneskip Silvermoon City,1
 step << BloodElf Rogue/Undead Rogue
     .goto Eversong Woods,54.37,50.73
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gloaming|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Anochecer|r
     .fly Tranquillien >> Vuela a Tranquillien
     .target Skymistress Gloaming
     .zoneskip Ghostlands

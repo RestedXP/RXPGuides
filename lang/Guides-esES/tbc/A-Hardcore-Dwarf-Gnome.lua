@@ -1140,7 +1140,7 @@ step
     .mob Frostmane Headhunter
 step
     --#hardcore
-    >>|cRXP_WARN_Baja hasta esta ubicación para explorar el Poblado Peloescarcha. Si hay enemigos abajo, limpia los alrededores con normalidad y NO bajes|r
+    >>|cRXP_WARN_Baja hasta esta ubicación para explorar el Poblado Peloescarcha. Si hay enemigos abajo, limpia los alrededores normalmente y NO bajes|r
     .goto Dun Morogh,22.86,52.16
     .complete 287,2 --Fully explore Frostmane Hold
 step << Hunter
@@ -1789,7 +1789,7 @@ step
 step
     #era
     #completewith Bundles
-    >>Despoja el |cRXP_LOOT_Fardo de madera|r en el suelo. |cRXP_WARN_Se encuentran debajo de los árboles|r
+    >>Despoja el |cRXP_LOOT_Fardo de madera|r del suelo. |cRXP_WARN_Se encuentran debajo de los árboles|r
     .complete 5545,1 -- Bundle of Wood (8)
 step
     #era
@@ -1823,7 +1823,7 @@ step
     .goto Elwynn Forest,83.7,59.4,40,0
     .goto Elwynn Forest,76.8,62.4,40,0
     .goto Elwynn Forest,83.7,59.4
-    >>Despoja el |cRXP_LOOT_Fardo de madera|r en el suelo. |cRXP_WARN_Se encuentran debajo de los árboles|r
+    >>Despoja el |cRXP_LOOT_Fardo de madera|r del suelo. |cRXP_WARN_Se encuentran debajo de los árboles|r
     .complete 5545,1 -- Bundle of Wood (8)
 step
     #era

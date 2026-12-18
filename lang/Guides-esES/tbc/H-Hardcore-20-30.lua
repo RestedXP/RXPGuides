@@ -2232,7 +2232,7 @@ step
 step
     #optional
     #completewith ZoramTurnins
-    .subzone 2897 >>Travel to Zoram'gar Outpost (NOT TRANSLATED IN :esMX YET)
+    .subzone 2897 >>Viaja a la Avanzada de Zoram'gar
 step
     .goto Ashenvale,12.22,34.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Corredor Grito de Guerra|r
@@ -2279,7 +2279,7 @@ step
     #label ZoramTurnins
 step
     #completewith Zoram2
-    .subzone 2897 >>Travel to Zoram'gar Outpost (NOT TRANSLATED IN :esMX YET)
+    .subzone 2897 >>Viaja a la Avanzada de Zoram'gar
 step
     .goto Ashenvale,12.22,34.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Corredor Grito de Guerra|r
@@ -4695,11 +4695,12 @@ step << Warlock
 step << Priest/Warlock
     .goto Orgrimmar,44.16,48.45
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_Habla con|r |cRXP_FRIENDLY_Katis|r|cRXP_BUY_. Compra una|r |T135466:0|t[Varita pestilente] |cRXP_BUY_a esta vendedora|r
-    .collect 5347,1,6544,1 --Collect Pestilent Wand (1)
+    .collect 5347,1 --Collect Pestilent Wand (1)
     .money <1.5713
     .itemStat 18,QUALITY,<7
     .itemStat 18,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<26.9
     .target Katis
+    .zoneskip Orgrimmar,1
 step << Hunter
     .goto Orgrimmar,66.05,18.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ormak|r
@@ -4766,20 +4767,25 @@ step
     #ah
     .goto Orgrimmar,55.59,62.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Thathung|r
-    >>|cRXP_BUY_Compra|r |T134332:0|t[Manual de instrucciones de trituradora: Páginas] |cRXP_BUY_en la Casa de Subastas si están disponibles|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_BUY_Compra las restantes|r |T134332:0|t[Manual de instrucciones de trituradora: Páginas] |cRXP_BUY_en la Casa de Subastas si están disponibles|r --Shredder Operating Manual Page 1-12
+    >>|cRXP_WARN_Combine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r] (NOT TRANSLATED IN :esMX YET)
+    >>|cRXP_WARN_Skip this step if you cannot obtain them all|r (NOT TRANSLATED IN :esMX YET)
 	.target Auctioneer Thathung
-	.collect 16645,1,6504,1 -- Page 1
-    .collect 16646,1,6504,1 -- Page 2
-    .collect 16647,1,6504,1 -- Page 3
-    .collect 16648,1,6504,1 -- Page 4
-    .collect 16649,1,6504,1 -- Page 5
-    .collect 16650,1,6504,1 -- Page 6
-    .collect 16651,1,6504,1 -- Page 7
-    .collect 16652,1,6504,1 -- Page 8
-    .collect 16653,1,6504,1 -- Page 9
-    .collect 16654,1,6504,1 -- Page 10
-    .collect 16655,1,6504,1 -- Page 11
-    .collect 16656,1,6504,1 -- Page 12
+    .collect 16642,1,6504,1 --Shredder Operating Manual - Chapter 1
+    .collect 16643,1,6504,1 --Shredder Operating Manual - Chapter 2
+    .collect 16644,1,6504,1 --Shredder Operating Manual - Chapter 3
+	--.collect 16645,1,6504,1 -- Page 1
+    --.collect 16646,1,6504,1 -- Page 2
+    --.collect 16647,1,6504,1 -- Page 3
+    --.collect 16648,1,6504,1 -- Page 4
+    --.collect 16649,1,6504,1 -- Page 5
+    --.collect 16650,1,6504,1 -- Page 6
+    --.collect 16651,1,6504,1 -- Page 7
+    --.collect 16652,1,6504,1 -- Page 8
+    --.collect 16653,1,6504,1 -- Page 9
+    --.collect 16654,1,6504,1 -- Page 10
+    --.collect 16655,1,6504,1 -- Page 11
+    --.collect 16656,1,6504,1 -- Page 12
 step
     #completewith next
     .goto Orgrimmar,26.22,61.58,80,0
@@ -4959,7 +4965,7 @@ step
     .goto Ashenvale,68.34,75.30
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Torek|r para comenzar la escolta
     >>|cRXP_FRIENDLY_Torek|r |cRXP_WARN_tiene un tiempo de reaparición de 5 minutos|r
-    .accept 6544 >> Acepta la misión El asalto de Torek
+    .accept 6544,1 >> Acepta la misión El asalto de Torek
     .target Torek
 step
     .goto Ashenvale,66.08,74.50,60,0
@@ -4973,6 +4979,7 @@ step
     .mob Silverwing Warrior
     .mob Silverwing Sentinel
     .unitscan Duriel Moonfire
+    .isOnQuest 6544
 step
     .goto Ashenvale,59.73,62.81,80,0
     .goto Ashenvale,62.99,44.16,50 >> Viaja hacia la entrada occidental de la Senda de la Noche
@@ -5293,6 +5300,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ertog|r
     .turnin 6544 >> Entrega la misión El asalto de Torek
     .target Ertog Ragetusk
+    .isQuestComplete 6544
 step
     .goto Ashenvale,73.78,61.46
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Senani|r
@@ -6014,7 +6022,7 @@ step
 step
     .goto The Barrens,44.55,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Quebrantadientes|r
-    .aura 16618 >>|cRXP_WARN_Si te quedan 10|r |T134128:0|t[|cRXP_LOOT_Esquirlas de sangre|r] |cRXP_WARN_, úsalas para obtener|r |T136022:0|t[Espíritu del viento] |cRXP_WARN_de|r |cRXP_FRIENDLY_Quebrantadientes|r
+    .aura 16618 >>|cRXP_WARN_Si tienes 10|r |T134128:0|t[|cRXP_LOOT_Esquirlas sangrientas|r] |cRXP_WARN_restantes, úsalos para obtener|r |T136022:0|t[El espíritu del viento] |cRXP_WARN_de|r |cRXP_FRIENDLY_Quebrantadientes|r
     .itemcount 5075,10
     .target Mangletooth
     .train 783,1 << Druid --Travel form
@@ -6024,7 +6032,7 @@ step << Druid/Shaman/Hunter
     #optional
     .goto The Barrens,44.55,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Quebrantadientes|r
-    +|cRXP_WARN_If you have|r |T134128:0|t[|cRXP_LOOT_Blood Shards|r] |cRXP_WARN_left, use them to obtain buffs of your choice from|r |cRXP_FRIENDLY_Mangletooth|r (NOT TRANSLATED IN :esMX YET)
+    +|cRXP_WARN_Si tienes|r |T134128:0|t[|cRXP_LOOT_Esquirlas de sangre|r] |cRXP_WARN_sobrantes, úsalas para obtener "buffs" a tu elección de|r |cRXP_FRIENDLY_Quebrantadientes|r
     .itemcount 5075,4
     .target Mangletooth
     .train 783,3 << Druid --Travel form
@@ -6557,7 +6565,7 @@ step
 step
     .goto Thousand Needles,21.43,32.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Wizlo|r
-    .turnin 9431 >> Entrega la misión Un Enfoque Diferente
+    .turnin 9431 >> Entrega la misión Un enfoque diferente
     .accept 9433 >> En la Poza de la Luna
     .accept 5151 >> Acepta la misión Hipercondensador
     .target Wizlo Bearingshiner
@@ -6565,7 +6573,7 @@ step
 step
     .goto Thousand Needles,21.43,32.55
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Wizlo|r
-    .turnin 9431 >> Entrega la misión Un Enfoque Diferente
+    .turnin 9431 >> Entrega la misión Un enfoque diferente
     .accept 9433 >> En la Poza de la Luna
     .target Wizlo Bearingshiner
 step
@@ -7334,13 +7342,13 @@ step
     .maxlevel 31
 step
     .goto Thousand Needles,33.80,39.90
-    >>Open the |cRXP_PICK_Document Chest|r inside the big tent. Loot it for |cRXP_LOOT_Secret Note #2|r (NOT TRANSLATED IN :esMX YET)
+    >>Abre el |cRXP_PICK_Cofre de documentos|r dentro de la gran tienda. Despójalo para obtener la |cRXP_LOOT_Nota secreta n.º 1|r
     .complete 5064,2 --Secret Note #2 (1)
     .isQuestTurnedIn 4841
     .maxlevel 31
 step
     .goto Thousand Needles,39.20,41.60
-    >>Open the |cRXP_PICK_Document Chest|r inside the tent on the eastern plateau. Loot it for |cRXP_LOOT_Secret Note #3|r (NOT TRANSLATED IN :esMX YET)
+    >>Abre el |cRXP_PICK_Cofre de documentos|r dentro de la tienda en la meseta oriental. Despójalo para obtener la |cRXP_LOOT_Nota secreta n.º 1|r
     .complete 5064,3 --Secret Note #3 (1)
     .isQuestTurnedIn 4841
     .maxlevel 31

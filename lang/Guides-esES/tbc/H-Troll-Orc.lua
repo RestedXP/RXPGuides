@@ -1061,7 +1061,7 @@ step << !Shaman !Hunter !Warlock
     .subzone 367 >>Viaja al Poblado Sen'jin
 step << !Shaman !Hunter !Warlock
     .goto Durotar,55.94,74.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gadrin|r (NOT TRANSLATED IN :esMX YET)
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gadrin|r
     .turnin 805 >>Entrega la misión Preséntate en el Poblado Sen'jin
     .accept 823 >>Acepta la misión Informa a Orgnil
     .target Master Gadrin
@@ -1770,7 +1770,7 @@ step << !Shaman !Hunter !Warlock
     .accept 8475 >> Acepta la misión La Cicatriz Muerta
     .target Ranger Jaela
 step << !Shaman !Hunter !Warlock
-    .goto Eversong Woods,46.68,49.10,40 >>Viaja a Falconwing Square
+    .goto Eversong Woods,46.68,49.10,40 >>Viaja a la Plaza Alalcón
     .isQuestAvailable 8463
 
     ]])
@@ -3401,7 +3401,7 @@ step << Hunter
     >>|cRXP_WARN_Recuerda entrenar a tu mascota siempre que obtenga Puntos de entrenamiento mediante|r |T132162:0|t[Adiestramiento de bestias]
 step << Warlock/Hunter
     .goto Orgrimmar,34.37,36.33
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Vol'Jin|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Vol'jin|r
     .turnin 831 >>Entrega la misión Las órdenes del almirante
     .target Vol'Jin
 step << Warlock

@@ -811,7 +811,7 @@ step
 step
     #label SilvermoonFP
     .goto Eversong Woods,54.37,50.73
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gloaming|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Anochecer|r
     .fp Silvermoon >> Aprende la ruta de vuelo hacia Ciudad de Lunargenta
     .target Skymistress Gloaming
     .isQuestAvailable 8463
@@ -821,6 +821,6 @@ step
     .accept 8475 >> Acepta la misión La Cicatriz Muerta
     .target Ranger Jaela
 step
-    .goto Eversong Woods,46.68,49.10,40 >>Viaja a Falconwing Square
+    .goto Eversong Woods,46.68,49.10,40 >>Viaja a la Plaza Alalcón
     .isQuestAvailable 8463
 ]])

@@ -2509,7 +2509,7 @@ step << Shaman
     >>|cRXP_WARN_Ten cuidado de no caer de la montaña, el camino es muy estrecho. Podrías morir si caes|r
 step << Shaman
     #completewith next
-    .zone The Barrens >> Regresa a Los Baldíos
+    .zone The Barrens >> Viaja de regreso a Los Baldíos
     .zoneskip The Barrens
 step << Shaman
     #loop
@@ -2556,7 +2556,7 @@ step
     .zoneskip Orgrimmar
 step
     .goto Orgrimmar,34.37,36.33
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Vol'Jin|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Vol'jin|r
     .turnin 831 >>Entrega la misión Las órdenes del almirante
     .target Vol'Jin
 step << Orc Warlock

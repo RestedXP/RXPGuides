@@ -265,7 +265,7 @@ step << !NightElf !Draenei
 step << Gnome/Dwarf
     #optional
     #sticky
-    .abandon 6392 >> Abandona la misión Regresa junto a Brock. No lo entregarás
+    .abandon 6392 >> Abandona la misión Regresa junto a Brock. No la entregarás
 step
     #optional
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Gubber Blump|r
@@ -1274,12 +1274,12 @@ step << !Draenei
     .target Admiral Odesyus
 step << !Draenei
     .goto Azuremyst Isle,58.607,66.372
-	>>Despoja el |cRXP_LOOT_Nautical Mapa|r en la pequeña jaula
+	>>Despoja el |cRXP_LOOT_Mapa náutico|r de la jaula pequeña
     >>|cRXP_WARN_Evita gastar tiempo matando a los |cRXP_ENEMY_Goblins|r si puedes|r
     .complete 9506,2 --Collect Nautical Map (x1)
 step << !Draenei
     .goto Azuremyst Isle,59.578,67.648
-	>>Despoja el |cRXP_LOOT_Nautical Compass|r en la pequeña caja
+	>>Despoja la |cRXP_LOOT_Brújula marina|r de la caja pequeña
     >>|cRXP_WARN_Evita gastar tiempo matando a los |cRXP_ENEMY_Goblins|r si puedes|r
     .complete 9506,1 --Collect Nautical Compass (x1)
 step << !Draenei
@@ -1840,7 +1840,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ellomin|r y |cRXP_FRIENDLY_Ven|r
     >>|cRXP_WARN_Según cuánto dinero tengas, compra cualquiera de los siguientes objetos:|r
     >>|cRXP_WARN_2 x|r |T133052:0|t[Martillo] |cRXP_WARN_de|r |cRXP_FRIENDLY_Ellomin|r
-    >>|cRXP_WARN_OR|r
+    >>|cRXP_WARN_O|r
     >>|cRXP_WARN_2 x|r |T135343:0|t[Cimitarra] |cRXP_WARN_de|r |cRXP_FRIENDLY_Ven|r
     >>|cRXP_WARN_Idealmente usa 2 x|r |T133052:0|t[Martillo]
     >>|cRXP_WARN_Alternativamente, busca en la Casa de Subastas armas mejores o más baratas|r
@@ -1860,7 +1860,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Ellomin|r y |cRXP_FRIENDLY_Ven|r
     >>|cRXP_WARN_Según cuánto dinero tengas, compra cualquiera de los siguientes objetos:|r
     >>|cRXP_WARN_2 x|r |T133052:0|t[Martillo] |cRXP_WARN_de|r |cRXP_FRIENDLY_Ellomin|r
-    >>|cRXP_WARN_OR|r
+    >>|cRXP_WARN_O|r
     >>|cRXP_WARN_2 x|r |T135343:0|t[Cimitarra] |cRXP_WARN_de|r |cRXP_FRIENDLY_Ven|r
     >>|cRXP_WARN_Idealmente usa 2 x|r |T133052:0|t[Martillo]
     .collect 2028,1 --Hammer (1)

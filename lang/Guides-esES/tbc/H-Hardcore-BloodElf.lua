@@ -153,7 +153,7 @@ step << Warlock
     .goto Eversong Woods,30.55,26.98,30,0
     .goto Eversong Woods,31.10,26.83,30,0
     >>Kill a |cRXP_ENEMY_Tainted Arcane Wraith|r. Loot it for its |cRXP_LOOT_Esencia|r and |T132884:0|t[|cRXP_LOOT_Tainted Arcane Sliver|r].
-    >>|cRXP_WARN_Usa la |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r] para comenzar la misión|r
+    >>|cRXP_WARN_Usa la |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r] para iniciar la misión|r
     .complete 8344,2 --Tainted Wraith Essence (1)
     .collect 20483,1,8338,1 --Tainted Arcane Sliver (1)
     .accept 8338 >> Acepta la misión Esquirla arcana mácula
@@ -324,7 +324,7 @@ step << Warlock
 step
     #label RedOrb
     .goto Eversong Woods,35.14,28.89
-    >>Loot the |cRXP_PICK_Orbe de visión|r on the platform
+    >>Despoja el |cRXP_PICK_Orbe de visión|r en la plataforma
     .complete 8330,1 --Collect Solanian's Scrying Orb (x1)
 step << !Warlock
     #loop
@@ -463,7 +463,7 @@ step
     .complete 8345,1 --Collect Shrine of Dath'Remar Read (x1)
 step
     .goto Eversong Woods,31.33,22.74
-    >>Loot the |cRXP_PICK_Pergamino|r on the ground
+    >>Despoja el |cRXP_PICK_Pergamino|r del suelo
     .complete 8330,2 --Collect Scroll of Scourge Magic (x1)
 step
     #label RunRamp
@@ -478,8 +478,8 @@ step
     .mob Arcane Wraith
 step << !Warlock
     #completewith Academy
-    >>Mata a |cRXP_ENEMY_Ánima arcana mácula|r. Despoja la |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r].
-    >>|cRXP_WARN_Usa la |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r] para comenzar la misión|r
+    >>Mata a un |cRXP_ENEMY_Ánima arcana mácula|r. Despójala para obtener su |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r].
+    >>|cRXP_WARN_Usa la |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r] para iniciar la misión|r
     .collect 20483,1,8338,1 --Tainted Arcane Sliver (1)
     .accept 8338 >> Acepta la misión Esquirla arcana mácula
     .mob Tainted Arcane Wraith
@@ -495,7 +495,7 @@ step
     .goto Eversong Woods,30.48,27.90,10,0
     .goto Eversong Woods,30.84,27.13
     >>Mata a los |cRXP_ENEMY_Arcane Wraiths|r y a los |cRXP_ENEMY_Tainted Arcano Wraiths|r mientras subes a la Academia
-    >>Kill |cRXP_ENEMY_Felendren the Banished|r at the top. Loot him for his |cRXP_LOOT_Cabeza|r
+    >>Mata a |cRXP_ENEMY_Felendren el Desterrado|r en lo alto. Despójalo para obtener su |cRXP_LOOT_Cabeza|r
     .complete 8335,1 --Kill Arcane Wraith (x8)
     .mob +Arcane Wraith
     .complete 8335,2 --Kill Tainted Arcane Wraith (x2)
@@ -504,8 +504,8 @@ step
     .mob +Felendren the Banished
 step << !Warlock
     .goto Eversong Woods,30.84,27.13
-    >>Mata a |cRXP_ENEMY_Ánima arcana mácula|r. Despoja la |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r].
-    >>|cRXP_WARN_Usa la |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r] para comenzar la misión|r
+    >>Mata a un |cRXP_ENEMY_Ánima arcana mácula|r. Despójala para obtener su |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r].
+    >>|cRXP_WARN_Usa la |T132884:0|t[|cRXP_LOOT_Esquirla arcana mácula|r] para iniciar la misión|r
     .collect 20483,1,8338,1 --Tainted Arcane Sliver (1)
     .accept 8338 >> Acepta la misión Esquirla arcana mácula
     .mob Tainted Arcane Wraith
@@ -569,7 +569,7 @@ step
 step
     #completewith next
     .goto Eversong Woods,38.91,30.27,30,0
-    .goto Eversong Woods,40.41,32.21,30 >>Cruza el puente
+    .goto Eversong Woods,40.41,32.21,30 >>Cruza el Puente
 step
     .goto Eversong Woods,40.41,32.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Alarion|r
@@ -578,7 +578,7 @@ step
     .target Outrunner Alarion
 step
     .goto Eversong Woods,42.02,35.65
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el cadáver del Outrunner en el suelo
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el cadáver de la |cRXP_FRIENDLY_Avanzada|r en el suelo
     .turnin 9704 >> Entrega la misión Ejecutados por los desdichados
     .accept 9705 >> Acepta la misión Recuperación de paquete
     .target Slain Outrunner
@@ -610,7 +610,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto Eversong Woods,47.26,46.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jaronis|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r (NOT TRANSLATED IN :esMX YET)
     .accept 8472 >> Acepta la misión Avería grave
     .target Magister Jaronis
 step
@@ -622,14 +622,14 @@ step << BloodElf
     .goto Eversong Woods,48.16,47.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Delaniel|r
     .turnin 8350 >> Entrega la misión El encargo
-    .home >> Establece tu Piedra de hogar en la Plaza del Alacorza
+    .home >> Establece tu Piedra de hogar en Plaza Alalcón
     .target Innkeeper Delaniel
     .bindlocation 3665
 step << !BloodElf
     #label FalconHS
     .goto Eversong Woods,48.16,47.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Delaniel|r
-    .home >> Establece tu Piedra de hogar en la Plaza del Alacorza
+    .home >> Establece tu Piedra de hogar en Plaza Alalcón
     .target Innkeeper Delaniel
     .bindlocation 3665
 step << Priest/Mage/Warlock/Warrior/Rogue
@@ -667,7 +667,7 @@ step << Mage/Warlock/Priest
 step
     #completewith next
     .goto Eversong Woods,47.86,47.76,8,0
-    .goto Eversong Woods,47.79,47.35,8 >> Ve afuera
+    .goto Eversong Woods,47.79,47.35,8 >> Sal al exterior
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Cartel de Se busca|r y con |cRXP_FRIENDLY_Aeldon|r
     .accept 8468 >> Acepta la misión Wanted: Thaelis el Hambriento
@@ -700,7 +700,7 @@ step << Rogue
 step << Warrior/Paladin/Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Geron|r
-    .vendor >> Vendedor basura. Vende tu arma si te da suficiente dinero para un |T135321:0|t[Gladius] (5s 9c). Volverás más tarde si aún no tienes suficiente.
+    .vendor >> Vende la basura. Vende tu arma si te da suficiente dinero para un |T135321:0|t[Gladius] (5 platas 9 cobres). Volverás más tarde si no tienes suficiente dinero
     .target Geron
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
@@ -708,7 +708,7 @@ step << Warrior/Paladin/Rogue
 step << Warrior/Paladin/Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Geron|r
-    >>|cRXP_BUY_Compra un|r |T135321:0|t[Gladius] |cRXP_BUY_de él|r
+    >>|cRXP_BUY_Compra un|r |T135321:0|t[Gladius] |cRXP_BUY_a este vendedor|r
     .collect 2488,1,8476,1 --Gladius (1)
     .target Geron
     .money <0.0509
@@ -753,15 +753,15 @@ step
     #completewith next
     .goto Eversong Woods,46.96,43.56,40,0
     .goto Eversong Woods,47.09,39.00,40,0
-    >>Despoja las |cRXP_PICK_Cajas de Cristal de Maná Inestable|r en el suelo
-    >>Kill |cRXP_ENEMY_Arcane Patrollers|r. Loot them for their |cRXP_LOOT_Núcleo|r
+    >>Despoja los |cRXP_PICK_Cajones de cristales de maná inestables|r del suelo
+    >>Mata |cRXP_ENEMY_Patrulleros Arcanos|r. Despójalos para obtener sus |cRXP_LOOT_Núcleos|r
     .complete 8463,1 --Collect Unstable Mana Crystal (x6)
     .complete 8472,1 --Collect Arcane Core (x6)
     .mob +Arcane Patroller
 step
     #label Thaelis
     .goto Eversong Woods,45.02,37.68
-    >>Mata al |cRXP_ENEMY_Thaelis el Hambriento|r. Despoja la |cRXP_LOOT_Thaelis's Cabeza|r
+    >>Mata a |cRXP_ENEMY_Thaelis el Hambriento|r. Despójalo para obtener |cRXP_LOOT_Cabeza de Thaelis|r
     .complete 8468,1 --Collect Thaelis's Head (x1)
     .mob Thaelis the Hungerer
 step
@@ -778,18 +778,18 @@ step
     .goto Eversong Woods,44.23,45.21,40,0
     .goto Eversong Woods,46.96,43.56,40,0
     .goto Eversong Woods,47.09,39.00,40,0
-    >>Despoja las |cRXP_PICK_Cajas de Cristal de Maná Inestable|r en el suelo
-    >>Kill |cRXP_ENEMY_Arcane Patrollers|r. Loot them for their |cRXP_LOOT_Núcleo|r
+    >>Despoja los |cRXP_PICK_Cajones de cristales de maná inestables|r del suelo
+    >>Mata |cRXP_ENEMY_Patrulleros Arcanos|r. Despójalos para obtener sus |cRXP_LOOT_Núcleos|r
     .complete 8463,1 --Collect Unstable Mana Crystal (x6)
     .complete 8472,1 --Collect Arcane Core (x6)
     .mob +Arcane Patroller
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r y |cRXP_FRIENDLY_Aeldon|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jaronis|r, |cRXP_FRIENDLY_Kan'ren|r, and |cRXP_FRIENDLY_Aeldon|r (NOT TRANSLATED IN :esMX YET)
     .turnin 8472 >> Entrega la misión Avería grave
     .accept 8895 >> Acepta la misión Entrega para el Sagrario del Norte
     .target +Magister Jaronis
     .goto Eversong Woods,47.26,46.31
-    .turnin 8468 >> Entrega la misión Wanted: Thaelis el Hambriento
+    .turnin 8468 >> Entrega la misión SE BUSCA: Thaelis el Hambriento
     .target +Sergeant Kan'ren
     .goto Eversong Woods,47.77,46.58
     .turnin 8463 >> Entrega la misión Cristales de maná inestables
@@ -854,7 +854,7 @@ step << Rogue
 step << Warrior/Paladin/Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Geron|r
-    .vendor >> Vendedor basura. Vende tu arma si te da suficiente dinero para un |T135321:0|t[Gladius] (5s 9c). Volverás más tarde si aún no tienes suficiente.
+    .vendor >> Vende la basura. Vende tu arma si te da suficiente dinero para un |T135321:0|t[Gladius] (5 platas 9 cobres). Volverás más tarde si no tienes suficiente dinero
     .target Geron
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
@@ -862,7 +862,7 @@ step << Warrior/Paladin/Rogue
 step << Warrior/Paladin/Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Geron|r
-    >>|cRXP_BUY_Compra un|r |T135321:0|t[Gladius] |cRXP_BUY_de él|r
+    >>|cRXP_BUY_Compra un|r |T135321:0|t[Gladius] |cRXP_BUY_a este vendedor|r
     .collect 2488,1,8491,1 --Gladius (1)
     .target Geron
     .money <0.0509
@@ -988,7 +988,7 @@ step << BloodElf Priest
     .isOnQuest 9489
 step
     #completewith next
-    >>Mata a los |cRXP_ENEMY_Plaguebone Pillagers|r
+    >>Mata |cRXP_ENEMY_Saqueadores huesopeste|r
     .complete 8475,1 --Kill Plaguebone Pillager (x8)
     .mob Plaguebone Pillager
 step
@@ -1004,7 +1004,7 @@ step
     .goto Eversong Woods,49.72,56.96,40,0
     .goto Eversong Woods,49.48,53.13,40,0
     .goto Eversong Woods,50.95,52.96,40,0
-    >>Mata a los |cRXP_ENEMY_Plaguebone Pillagers|r
+    >>Mata |cRXP_ENEMY_Saqueadores huesopeste|r
     .complete 8475,1 --Kill Plaguebone Pillager (x8)
     .mob Plaguebone Pillager
 step
@@ -1032,7 +1032,7 @@ step
     .target Ley-Keeper Velania
 step
     #completewith next
-    >>Mata a los |cRXP_ENEMY_Manawraiths|r y a los |cRXP_ENEMY_Maná Stalkers|r
+    >>Mata a los |cRXP_ENEMY_Espectros de maná|r y a los |cRXP_ENEMY_Acechadores de maná|r
     .complete 8486,1 --Kill Manawraith (x5)
     .mob +Manawraith
     .complete 8486,2 --Kill Mana Stalker (x5)
@@ -1044,8 +1044,8 @@ step
     .goto Eversong Woods,34.65,62.03,30,0
     .goto Eversong Woods,34.04,60.81,30,0
     .goto Eversong Woods,34.19,58.49,30,0
-    >>Kill a |cRXP_ENEMY_Explorador darnassiano|r. Loot him for his |T133464:0|t[|cRXP_LOOT_Incriminating Documents|r]
-    >>Usa la|cRXP_WARN_ |T133464:0|t[|cRXP_LOOT_Documentos incriminadores|r] para iniciar la misión|r
+    >>Mata a un |cRXP_ENEMY_Explorador darnassiano|r. Despójalo para obtener sus |T133464:0|t[|cRXP_LOOT_Documentos incriminadores|r]
+    >>Usa los |cRXP_WARN_ |T133464:0|t[|cRXP_LOOT_Documentos incriminadores|r] para iniciar la misión|r
     .complete 9352,1 --Intruder Defeated
     .collect 20765,1,8482,1 --Incriminating Documents (1)
     .accept 8482 >> Acepta la misión Documentos incriminadores
@@ -1059,7 +1059,7 @@ step
 	.goto Eversong Woods,35.02,56.58,40,0
 	.goto Eversong Woods,35.82,58.36,40,0
 	.goto Eversong Woods,36.20,60.28,40,0
-    >>Mata a los |cRXP_ENEMY_Manawraiths|r y a los |cRXP_ENEMY_Maná Stalkers|r
+    >>Mata a los |cRXP_ENEMY_Espectros de maná|r y a los |cRXP_ENEMY_Acechadores de maná|r
     .complete 8486,1 --Kill Manawraith (x5)
     .mob +Manawraith
     .complete 8486,2 --Kill Mana Stalker (x5)
@@ -1089,7 +1089,7 @@ step
     .goto Eversong Woods,25.36,62.88,40,0
     .goto Eversong Woods,25.61,64.29,40,0
     >>Kill |cRXP_ENEMY_Grimscale Foragers|r and |cRXP_ENEMY_Grimscale Seers|r. Loot them for their |cRXP_LOOT_Cara|r and |T134939:0|t[|cRXP_LOOT_Captain Kelisendra's Lost Rutters|r]
-    >>Usa|cRXP_WARN_ |T134939:0|t[|cRXP_LOOT_Rutas perdidas de la capitana Kelisendra|r] para iniciar la misión|r
+    >>|cRXP_WARN_Usa|cRXP_LOOT_ |T134939:0|t[|rRutas perdidas de la capitana Kelisendra|r] para iniciar la misión
     .complete 8884,1 --Collect Grimscale Murloc Head (x8)
     .collect 21776,1,8887 --Captain Kelisendra's Lost Rutters
     .accept 8887 >> Acepta la misión Rutas perdidas de la capitana Kelisendra
@@ -1165,14 +1165,14 @@ step << Warlock
 step << Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Geron|r
-    .vendor >> Vendedor basura. Vende tu arma si te da suficiente dinero para un |T135321:0|t[Gladius] (5s 9c). Volverás más tarde si aún no tienes suficiente.
+    .vendor >> Vende la basura. Vende tu arma si te da suficiente dinero para un |T135321:0|t[Gladius] (5 platas 9 cobres). Volverás más tarde si no tienes suficiente dinero
     .target Geron
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
 step << Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Geron|r
-    >>|cRXP_BUY_Compra un|r |T135321:0|t[Gladius] |cRXP_BUY_de él|r
+    >>|cRXP_BUY_Compra un|r |T135321:0|t[Gladius] |cRXP_BUY_a este vendedor|r
     .collect 2488,1,8491,1 --Gladius (1)
     .target Geron
     .money <0.0509
@@ -1280,7 +1280,7 @@ step
     .goto Eversong Woods,42.28,72.62,40,0
     .goto Eversong Woods,40.90,72.87,40,0
     .goto Eversong Woods,39.59,73.65,40,0
-    >>Mata a los |cRXP_ENEMY_Springpaw Stalkers|r. Despoja los |cRXP_LOOT_Pelts|r
+    >>Mata a los |cRXP_ENEMY_Acechadores garragil|r. Despójalos para obtener sus |cRXP_LOOT_Pelambres|r
     .complete 8491,1 --Collect Springpaw Pelt (x6)
     .mob Springpaw Stalker
 step
@@ -1301,7 +1301,7 @@ step
     .goto Eversong Woods,36.36,66.78
 step
     #completewith Aldaron
-    >>Mata a los |cRXP_ENEMY_Wretched Thugs|r y a los |cRXP_ENEMY_Wretched Hooligans|r
+    >>Mata a los |cRXP_ENEMY_Matones desdichados|r y a los |cRXP_ENEMY_Gamberros desdichados|r
     .complete 8892,1 --Kill Wretched Thug (x5)
     .mob +Wretched Thug
     .complete 8892,2 --Kill Wretched Hooligan (x5)
@@ -1321,7 +1321,7 @@ step
     .goto Eversong Woods,31.71,68.95,25,0
     .goto Eversong Woods,30.54,69.24,25,0
     .goto Eversong Woods,31.40,70.90,25,0
-    >>Despoja los |cRXP_PICK_Armamento Boxes|r en el suelo cerca de los |cRXP_ENEMY_Wretched|r y dentro del edificio
+    >>Despoja las |cRXP_PICK_Cajas de armamento|r del suelo cerca de los |cRXP_ENEMY_Desdichados|r y dentro del edificio
     .complete 8480,1 --Collect Sin'dorei Armaments (x8)
 step
     .goto Eversong Woods,36.36,66.78
@@ -1337,7 +1337,7 @@ step
     .goto Eversong Woods,32.30,70.03,10,0
     .goto Eversong Woods,32.78,70.17,10,0
     .goto Eversong Woods,32.82,68.80,10,0
-    .goto Eversong Woods,33.19,69.21,10 >>Sube a la cima del edificio
+    .goto Eversong Woods,33.19,69.21,10 >>Sube a lo alto del edificio
 step
     #label Aldaron
     .goto Eversong Woods,32.80,69.40
@@ -1358,7 +1358,7 @@ step
     .goto Eversong Woods,31.71,68.95,30,0
     .goto Eversong Woods,30.54,69.24,30,0
     .goto Eversong Woods,31.40,70.90,30,0
-    >>Mata a los |cRXP_ENEMY_Wretched Thugs|r y a los |cRXP_ENEMY_Wretched Hooligans|r
+    >>Mata a los |cRXP_ENEMY_Matones desdichados|r y a los |cRXP_ENEMY_Gamberros desdichados|r
     .complete 8892,1 --Kill Wretched Thug (x5)
     .mob +Wretched Thug
     .complete 8892,2 --Kill Wretched Hooligan (x5)
@@ -1368,15 +1368,15 @@ step
     .goto Eversong Woods,29.53,72.32,40,0
     .goto Eversong Woods,27.73,71.83,40,0
     .goto Eversong Woods,26.53,74.16,40,0
-    >>Mata a los |cRXP_ENEMY_Springpaw Stalkers|r. Despoja los |cRXP_LOOT_Pelts|r
+    >>Mata a los |cRXP_ENEMY_Acechadores garragil|r. Despójalos para obtener sus |cRXP_LOOT_Pelambres|r
     .complete 8491,1 --Collect Springpaw Pelt (x6)
     .mob Springpaw Stalker
 step
     #completewith next
     .goto Eversong Woods,24.32,74.07,40,0
-    >>Mata a los |cRXP_ENEMY_Grimscale Murlocs|r y a los |cRXP_ENEMY_Grimscale Oracles|r. Despoja el |cRXP_LOOT_Cargo|r
-    >>Despoja los |cRXP_PICK_Cargo Barrels|r en el suelo
-    >>|cRXP_WARN_Usar|r |T136222:0|t[Arcane Torrent] |cRXP_WARN_to interrupt the|r |cRXP_ENEMY_Grimscale Oracles|r' |T135907:0|t[Flash Heal] << BloodElf
+    >>Mata a los |cRXP_ENEMY_Múrlocs Malaescama|r y a los |cRXP_ENEMY_Oráculos Malaescama|r. Despójalos para obtener su |cRXP_LOOT_Cargamento|r
+    >>Despoja los |cRXP_PICK_Barriles de carga|r del suelo
+    >>Usa|cRXP_WARN_ |T136222:0|t[Torrente Arcano] |rpara interrumpir la|cRXP_WARN_ |T135907:0|t[Sanación relámpago] |rde los|cRXP_ENEMY_ Oráculos Malaescama|r << BloodElf
     .complete 8886,1 --Collect Captain Kelisendra's Cargo (x6)
     .mob Grimscale Murloc
     .mob Grimscale Oracle
@@ -1398,9 +1398,9 @@ step
     .goto Eversong Woods,24.32,69.66,40,0
     .goto Eversong Woods,25.09,71.12,40,0
     .goto Eversong Woods,24.36,72.66,40,0
-    >>Mata a |cRXP_ENEMY_Mmmrrrggglll|r. Despoja el |cRXP_LOOT_Ring of Mmmrrrggglll|r
+    >>Mata a |cRXP_ENEMY_Mmmrrrggglll|r. Despójalo para obtener el |cRXP_LOOT_Anillo de Mmmrrrggglll|r
     >>|cRXP_WARN_Él patrulla un poco por los alrededores|r
-    >>|cRXP_WARN_Usar|r |T136222:0|t[Arcane Torrent] |cRXP_WARN_to interrupt|r |cRXP_ENEMY_Mmmrrrggglll|r's |T136052:0|t[Healing Wave] << BloodElf
+    >>Usa|cRXP_WARN_ |T136222:0|t[Torrente Arcano] |rpara interrumpir|cRXP_WARN_ |T136052:0|t[Ola de sanación] |rde|cRXP_ENEMY_ Mmmrrrggglll|r << BloodElf
     .complete 8885,1 --Collect Ring of Mmmrrrggglll (x1)
     .unitscan Mmmrrrggglll
 step
@@ -1414,9 +1414,9 @@ step
     .goto Eversong Woods,24.32,69.66,50,0
     .goto Eversong Woods,25.09,71.12,50,0
     .goto Eversong Woods,24.36,72.66,50,0
-    >>Mata a los |cRXP_ENEMY_Grimscale Murlocs|r y a los |cRXP_ENEMY_Grimscale Oracles|r. Despoja el |cRXP_LOOT_Cargo|r
-    >>Despoja los |cRXP_PICK_Cargo Barrels|r en el suelo
-    >>|cRXP_WARN_Usar|r |T136222:0|t[Arcane Torrent] |cRXP_WARN_to interrupt the|r |cRXP_ENEMY_Grimscale Oracles|r' |T135907:0|t[Flash Heal] << BloodElf
+    >>Mata a los |cRXP_ENEMY_Múrlocs Malaescama|r y a los |cRXP_ENEMY_Oráculos Malaescama|r. Despójalos para obtener su |cRXP_LOOT_Cargamento|r
+    >>Despoja los |cRXP_PICK_Barriles de carga|r del suelo
+    >>Usa|cRXP_WARN_ |T136222:0|t[Torrente Arcano] |rpara interrumpir la|cRXP_WARN_ |T135907:0|t[Sanación relámpago] |rde los|cRXP_ENEMY_ Oráculos Malaescama|r << BloodElf
     .complete 8886,1 --Collect Captain Kelisendra's Cargo (x6)
     .mob Grimscale Murloc
     .mob Grimscale Oracle
@@ -1429,7 +1429,7 @@ step
     .target Hathvelion Sungaze
 step
     #completewith next
-    >>Mata a los |cRXP_ENEMY_Springpaw Stalkers|r. Despoja los |cRXP_LOOT_Pelts|r
+    >>Mata a los |cRXP_ENEMY_Acechadores garragil|r. Despójalos para obtener sus |cRXP_LOOT_Pelambres|r
     .complete 8491,1 --Collect Springpaw Pelt (x6)
     .mob Springpaw Stalker
 step
@@ -1490,7 +1490,7 @@ step
     .target Ranger Sareyn
 step
     #completewith Notes
-    >>Kill |cRXP_ENEMY_Merodeador carnepútrea|r
+    >>Mata a los |cRXP_ENEMY_Merodeadores Carnepútrea|r
     >>|cRXP_WARN_Be careful as|r |cRXP_ENEMY_Merodeador carnepútrea|r |cRXP_WARN_cast|r |T136128:0|t[Disease Touch] (|cRXP_WARN_15 Damage Instant Cast Spell|r)
     .complete 9252,1 --Kill Rotlimb Marauder (x4)
     .mob Rotlimb Marauder
@@ -1501,8 +1501,8 @@ step
     .goto Eversong Woods,50.83,78.68,40,0
     .goto Eversong Woods,50.42,77.39,40,0
     .goto Eversong Woods,51.07,76.32,40,0
-    >>Mata a los |cRXP_ENEMY_Darkwraiths|r
-    >>|cRXP_WARN_Ten cuidado pues|r |cRXP_ENEMY_Darkwraiths|r |cRXP_WARN_lanzan|r |T136224:0|t[Enfurecer] |cRXP_WARN_(daño y velocidad de ataque aumentados) con poca salud|r
+    >>Mata a las |cRXP_ENEMY_Ánimas oscuras|r
+    >>|cRXP_WARN_Ten cuidado ya que las|r |cRXP_ENEMY_Ánimas oscuras|r |cRXP_WARN_lanzan|r |T136224:0|t[Enfurecer] |cRXP_WARN_(daño y velocidad de ataque aumentados) cuando tienen poca salud|r
     .complete 9252,2 --Kill Darkwraith (x4)
     .mob Darkwraith
 step
@@ -1522,20 +1522,20 @@ step
     .goto Eversong Woods,52.60,68.47,40,0
     .goto Eversong Woods,53.24,69.28,40,0
     .goto Eversong Woods,53.88,70.03,40,0
-    >>Despoja las |cRXP_PICK_Pilas de tierra contaminada|r en el suelo
+    >>Despoja los |cRXP_PICK_Montones de tierra mácula|r que están en el suelo
     .complete 8487,1 --Collect Tainted Soil Sample (x8)
 step
     .goto Eversong Woods,54.28,70.97
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Mirveda|r
     >>|cRXP_WARN_Espera al Roleplay|r
     .turnin 8487 >> Entrega la misión Tierra corrupta
-    .timer 9,Tierra corrupta Roleplay
+    .timer 9,Tierra corrupta RP
     .accept 8488 >> Acepta la misión Resultados inesperados
     .target Apprentice Mirveda
 step
     .goto Eversong Woods,53.66,69.74,20,0
     .goto Eversong Woods,54.28,70.97
-    >>Mata a |cRXP_ENEMY_Gharsul el Despiadado|r y a los |cRXP_ENEMY_Angershades|r para proteger a |cRXP_FRIENDLY_Mirveda|r
+    >>Mata a |cRXP_ENEMY_Gharsul el Despiadado|r y a las |cRXP_ENEMY_Sombras de inquina|r para proteger a |cRXP_FRIENDLY_Mirveda|r
     .complete 8488,1 --Protect Apprentice Mirveda
     .mob Gharsul the Remorseless
     .mob Angershade
@@ -1557,7 +1557,7 @@ step
     .goto Eversong Woods,52.60,68.47,40,0
     .goto Eversong Woods,53.24,69.28,40,0
     .goto Eversong Woods,53.88,70.03,40,0
-    >>Kill |cRXP_ENEMY_Merodeador carnepútrea|r
+    >>Mata a los |cRXP_ENEMY_Merodeadores Carnepútrea|r
     >>|cRXP_WARN_Be careful as|r |cRXP_ENEMY_Merodeador carnepútrea|r |cRXP_WARN_cast|r |T136128:0|t[Disease Touch] (|cRXP_WARN_15 Damage Instant Cast Spell|r)
     .complete 9252,1 --Kill Rotlimb Marauder (x4)
     .mob Rotlimb Marauder
@@ -1587,7 +1587,7 @@ step << Undead Warlock/Undead Warrior
     .xp 9+5950 >> Farmea hasta 5950+/6500 xp
 step << !Warlock !Warrior/!Undead
     #completewith ExitFalcon
-    .hs >> Usa tu Hoguera para ir a Falconwing Square
+    .hs >> Usa tu Piedra de Hogar para ir a la Plaza Alalcón
     .bindlocation 3665,1
     .subzoneskip 3665
 step << Undead Warlock/Undead Warrior
@@ -1772,7 +1772,7 @@ step << Undead Warrior
     .isQuestTurnedIn 1819
 step << Undead Warlock/Undead Warrior
     #completewith ExitFalcon
-    .hs >>Usa tu Hoguera para ir a Falconwing Square
+    .hs >>Usa tu Piedra de Hogar para ir a la Plaza Alalcón
     .bindlocation 3665,1
     .subzoneskip 3665
 step
@@ -1855,14 +1855,14 @@ step << Rogue
 step << Warrior/Paladin/Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Geron|r
-    .vendor >> Vendedor basura. Vende tu arma si te da suficiente dinero para un |T135321:0|t[Gladius] (5s 9c). Volverás más tarde si aún no tienes suficiente.
+    .vendor >> Vende la basura. Vende tu arma si te da suficiente dinero para un |T135321:0|t[Gladius] (5 platas 9 cobres). Volverás más tarde si no tienes suficiente dinero
     .target Geron
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<3.8
 step << Warrior/Paladin/Rogue
     .goto Eversong Woods,48.49,45.91
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Geron|r
-    >>|cRXP_BUY_Compra un|r |T135321:0|t[Gladius] |cRXP_BUY_de él|r
+    >>|cRXP_BUY_Compra un|r |T135321:0|t[Gladius] |cRXP_BUY_a este vendedor|r
     .collect 2488,1,8476,1 --Gladius (1)
     .target Geron
     .money <0.0509
@@ -2118,7 +2118,7 @@ step << Troll Mage
     .target Instructor Antheol
 step << Undead/BloodElf
     #completewith next
-    >>Mata a los |cRXP_ENEMY_Springpaw Stalkers|r. Despoja los |cRXP_LOOT_Pelts|r
+    >>Mata a los |cRXP_ENEMY_Acechadores garragil|r. Despójalos para obtener sus |cRXP_LOOT_Pelambres|r
     .complete 8491,1 --Collect Springpaw Pelt (x6)
     .mob Springpaw Stalker
     .mob Elder Springpaw
@@ -2222,7 +2222,7 @@ step << BloodElf Hunter
     .target Lieutenant Dawnrunner
 step << Undead/BloodElf
     #completewith Otembe
-    >>Mata a los |cRXP_ENEMY_Springpaw Stalkers|r. Despoja los |cRXP_LOOT_Pelts|r
+    >>Mata a los |cRXP_ENEMY_Acechadores garragil|r. Despójalos para obtener sus |cRXP_LOOT_Pelambres|r
     .complete 8491,1 --Collect Springpaw Pelt (x6)
     .mob Springpaw Stalker
     .mob Elder Springpaw
@@ -2293,7 +2293,7 @@ step << !Troll
     .mob +Amani Axe Thrower
 step << Undead/BloodElf
     #completewith next
-    >>Mata a los |cRXP_ENEMY_Springpaw Stalkers|r. Despoja los |cRXP_LOOT_Pelts|r
+    >>Mata a los |cRXP_ENEMY_Acechadores garragil|r. Despójalos para obtener sus |cRXP_LOOT_Pelambres|r
     .complete 8491,1 --Collect Springpaw Pelt (x6)
     .mob Springpaw Stalker
     .mob Elder Springpaw
@@ -2372,7 +2372,7 @@ step
     .subzone 3464 >>Viaja al Retiro del Errante
 step << Undead/BloodElf
     #completewith AmaniTurnins
-    >>Mata a los |cRXP_ENEMY_Springpaw Stalkers|r. Despoja los |cRXP_LOOT_Pelts|r
+    >>Mata a los |cRXP_ENEMY_Acechadores garragil|r. Despójalos para obtener sus |cRXP_LOOT_Pelambres|r
     .complete 8491,1 --Collect Springpaw Pelt (x6)
     .mob Springpaw Stalker
     .mob Elder Springpaw
@@ -2426,7 +2426,7 @@ step
     .target Magister Duskwither
 step << Undead/BloodElf
     #completewith Wylliethen1
-    >>Mata a los |cRXP_ENEMY_Springpaw Stalkers|r. Despoja los |cRXP_LOOT_Pelts|r
+    >>Mata a los |cRXP_ENEMY_Acechadores garragil|r. Despójalos para obtener sus |cRXP_LOOT_Pelambres|r
     .complete 8491,1 --Collect Springpaw Pelt (x6)
     .mob Springpaw Stalker
     .mob Elder Springpaw
@@ -2723,7 +2723,7 @@ step
     #label SMtraining01
 step << BloodElf !Hunter !Warlock/Undead
     #completewith Defending
-    .hs >> Usa tu Hoguera para ir a Falconwing Square
+    .hs >> Usa tu Piedra de Hogar para ir a la Plaza Alalcón
     .cooldown item,6948,>0
     .bindlocation 3665,1
     .subzoneskip 3665
@@ -2803,7 +2803,7 @@ step << BloodElf/Undead
     .goto Eversong Woods,47.05,68.83,40,0
     .goto Eversong Woods,42.89,65.47,40,0
     .goto Eversong Woods,38.45,65.63,40,0
-    >>Mata a los |cRXP_ENEMY_Springpaw Stalkers|r. Despoja los |cRXP_LOOT_Pelts|r
+    >>Mata a los |cRXP_ENEMY_Acechadores garragil|r. Despójalos para obtener sus |cRXP_LOOT_Pelambres|r
     .complete 8491,1 --Collect Springpaw Pelt (x6)
     .target Springpaw Stalker
 step
@@ -2976,7 +2976,7 @@ step << BloodElf Warlock
     .mob Mistbat
 step << BloodElf Warlock
     .goto Ghostlands,43.66,15.97
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Purple Shard|r en el suelo
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con el |cRXP_FRIENDLY_Fragmento morado|r del suelo
     .turnin 9529 >>Entrega la misión La piedra
     .accept 9619 >>Acepta la misión La runa de invocación
 step << BloodElf Warlock
@@ -3266,7 +3266,7 @@ step << Paladin
 step << Paladin
     #optional
     .goto Silvermoon City,89.26,35.20
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Bloodvalor|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Sangrevalor|r
     .turnin 9677 >>Entrega la misión El llamamiento del Lord caballero Sangrevalor
     .accept 9678 >>Acepta la misión La primera prueba
     .target Knight-Lord Bloodvalor
@@ -3274,7 +3274,7 @@ step << Paladin
 step << Paladin
     #label FirstTrialB
     .goto Silvermoon City,89.26,35.20
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Bloodvalor|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Sangrevalor|r
     .accept 9678 >>Acepta la misión La primera prueba
     .target Knight-Lord Bloodvalor
 step << Paladin
@@ -4283,7 +4283,7 @@ step
     .mob Spindleweb Spider
 step
     #completewith next
-    .goto Ghostlands,18.88,13.73,80 >>Viaja a la Costa
+    .goto Ghostlands,18.88,13.73,80 >>Viaja hasta la costa
 step
     #loop
     .goto Ghostlands,18.88,13.73,0
@@ -4451,7 +4451,7 @@ step << Warlock
     .target Talionia
 step << Paladin
     .goto Silvermoon City,89.26,35.20
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Bloodvalor|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Sangrevalor|r
     .turnin 9678 >>Entrega la misión La primera prueba
     .accept 9681 >>Acepta la misión Un estudio sobre el poder
     .target Knight-Lord Bloodvalor
@@ -4494,7 +4494,7 @@ step << Paladin
     .goto Silvermoon City,89.26,35.20,8 >>Corre hacia arriba de vuelta a |cRXP_FRIENDLY_Bloodvalor|r
 step << Paladin
     .goto Silvermoon City,89.26,35.20
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Bloodvalor|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Sangrevalor|r
     .turnin 9684 >>Entrega la misión Reclamando la Luz << wotlk
     .turnin 63866 >>Entrega la misión Reclamando la Luz << tbc
     .accept 9685 >>Acepta la misión Redimir a los muertos
@@ -4524,7 +4524,7 @@ step << Paladin
     .goto Silvermoon City,89.26,35.20,15 >>Viaja hacia |cRXP_FRIENDLY_Bloodvalor|r
 step << Paladin
     .goto Silvermoon City,89.26,35.20
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Bloodvalor|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tHabla con |cRXP_FRIENDLY_Sangrevalor|r
     .turnin 9685 >>Entrega la misión Redimir a los muertos
     .target Knight-Lord Bloodvalor
 step
@@ -6394,7 +6394,7 @@ step << Druid/Paladin wotlk
     .subzoneskip 3488
 step << Paladin wotlk
     #completewith ReportMK
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastra la|r |T136103:0|t[Caballo de guerra thalassiano] |cRXP_WARN_a tus barras de acción|r
     .cast 34769 >> Monta tu |T136103:0|t[Caballo de guerra thalassiano]
     .train 34769,3
@@ -7309,25 +7309,25 @@ step << BloodElf !Warlock !Paladin wotlk
     .itemcount 29222,1
 step << BloodElf !Warlock !Paladin wotlk
     #completewith LorThemar
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastra el|r |T132227:0|t[Halcón zancudo rojo] |cRXP_WARN_a tus barras de acción|r
     .cast 34795 >> Monta tu |T132227:0|t[Halcón zancudo rojo]
     .train 34795,3
 step << BloodElf !Warlock !Paladin wotlk
     #completewith LorThemar
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastra el|r |T132229:0|t[Halcón zancudo azul] |cRXP_WARN_a tus barras de acción|r
     .cast 35020 >> Monta tu |T132229:0|t[Halcón zancudo azul]
     .train 35020,3
 step << BloodElf !Warlock !Paladin wotlk
     #completewith LorThemar
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastra el|r |T132228:0|t[Halcón zancudo negro] |cRXP_WARN_a tus barras de acción|r
     .cast 29221 >> Monta tu |T132228:0|t[Halcón zancudo negro]
     .train 29221,3
 step << BloodElf !Warlock !Paladin wotlk
     #completewith LorThemar
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastra el|r |T132231:0|t[Halcón zancudo morado] |cRXP_WARN_a tus barras de acción|r
     .cast 29222 >> Monta tu |T132231:0|t[Halcón zancudo morado]
     .train 29222,3
@@ -7421,7 +7421,7 @@ step << Warlock
     .target Talionia
 step << Warlock wotlk
     #completewith LorThemar
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastra el|r |T136103:0|t[Corcel vil] |cRXP_WARN_en tu barra de acciones|r
     .cast 5784 >> Monta tu |T136103:0|t[Corcel vil]
     .train 5784,3
@@ -7457,7 +7457,7 @@ step << Paladin wotlk
     .train 34769,1
 step << Paladin wotlk
     #completewith LorThemar
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastra la|r |T136103:0|t[Caballo de guerra thalassiano] |cRXP_WARN_a tus barras de acción|r
     .cast 34769 >> Monta tu |T136103:0|t[Caballo de guerra thalassiano]
     .train 34769,3
@@ -7816,25 +7816,25 @@ step << !Warlock Undead wotlk
     .itemcount 46308,1
 step << !Warlock Undead wotlk
     #optional
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastrar el|r |T132264:0|t[Caballo esquelético rojo] |cRXP_WARN_a tu barra de acción|r
     .cast 17462 >> Monta tu |T132264:0|t[Caballo esquelético rojo]
     .train 17462,3
 step << !Warlock Undead wotlk
     #optional
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastrar el|r |T132264:0|t[Caballo esquelético azul] |cRXP_WARN_a tu barra de acción|r
     .cast 17463 >> Monta tu |T132264:0|t[Caballo esquelético azul]
     .train 17463,3
 step << !Warlock Undead wotlk
     #optional
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastrar el|r |T132264:0|t[Caballo esquelético marrón] |cRXP_WARN_a tu barra de acción|r
     .cast 17464 >> Monta tu |T132264:0|t[Caballo esquelético marrón]
     .train 17464,3
 step << !Warlock Undead wotlk
     #optional
-    >>|cRXP_WARN_Presiona "Desfasaje+P" para abrir tu pestaña de Montura|r
+    >>|cRXP_WARN_Pulsa "Shift+P" para abrir la pestaña de Monturas|r
     >>|cRXP_WARN_Arrastrar el|r |T132264:0|t[Caballo esquelético negro] |cRXP_WARN_a tu barra de acción|r
     .cast 64977 >> Monta tu |T132264:0|t[Caballo esquelético negro]
     .train 64977,3
