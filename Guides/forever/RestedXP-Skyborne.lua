@@ -7258,6 +7258,7 @@ step << Horde
     .goto 1412/1,323.300,-731.200
     .subzone 1638 >>Jump off the cliff.
 step << Horde
+    #ignorecorpse
     .isOnQuest 95350
     .subzoneskip 1638,1
     .goto 1456/1,-74.900,-981.700
