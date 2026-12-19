@@ -586,7 +586,7 @@ step
     .goto Elwynn Forest,41.706,65.544
 .target 铁匠阿古斯
 .target Verner Osgood
->>与|cRXP_FRIENDLY_弗纳·奥斯古|r 对话
+>>与|cRXP_FRIENDLY_弗纳·奥斯古|r交谈
 -->>Talk to |cRXP_FRIENDLY_Smith Argus|r
     .accept 1097 >> 接受任务 艾尔默的任务
 step
@@ -1071,7 +1071,7 @@ step
 step
     .goto Dun Morogh,49.622,48.612
 .target 驾驶员迪恩·石轮
->>与|cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
+>>与 |cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
     .accept 313 >> 接受任务 灰色洞穴
 step
     .goto Dun Morogh,50.4,49.1
@@ -1252,7 +1252,7 @@ step
 step
     .goto Dun Morogh,49.622,48.612
 .target 驾驶员迪恩·石轮
->>与|cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
+>>与 |cRXP_FRIENDLY_驾驶员迪恩·石轮|r 对话
     .turnin 313 >> 交任务 灰色洞穴
 step
     .goto Dun Morogh,49.426,48.410
@@ -1633,7 +1633,7 @@ step
     .goto Loch Modan,23.3,17.9,60 >>跑回地堡，路上刷小怪
 step
     .goto Loch Modan,24.1,18.2
-    .vendor >>出售物品并修理装备
+    .vendor >>垃圾卖店，修理装备
 step
     .goto Loch Modan,24.7,18.3
 >>与|cRXP_FRIENDLY_巡山人雷矛|r 对话

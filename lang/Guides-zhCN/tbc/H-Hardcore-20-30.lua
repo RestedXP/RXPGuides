@@ -7,7 +7,7 @@ RXPGuides.RegisterGuide([[
 #name 21-24 Stonetalon/The Barrens
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
-#next 24-25 希尔斯布莱德丘陵
+#next 24-25 Hillsbrad Foothills
 
 step
     #completewith MeetingTW
@@ -318,7 +318,7 @@ step
 step
     #optional
     #completewith LostmyWife
-    >>杀死 |cRXP_ENEMY_Ornery 平原陆行鸟|r。拾取它们的 |cRXP_LOOT_Kidneys|r作为战利品
+    >>Kill |cRXP_ENEMY_Ornery Plainstrider|r. Loot them for their |cRXP_LOOT_Kidneys|r
     .complete 821,2 --Plainstrider Kidney (5)
     .mob 暴躁的平原陆行鸟
 step
@@ -335,7 +335,7 @@ step
     >>击杀 |cRXP_ENEMY_维罗戈|r，拾取他的 |cRXP_LOOT_头颅|r
     >>|cRXP_WARN_每次击杀一个 |cRXP_ENEMY_科卡尔|r 都有几率刷新他|r
     >>|cRXP_WARN_在高人口服务器或新服开启时，最好的做法是在他的刷新点蹲守|r
-    >>|cRXP_WARN_如果无法击杀他，请跳过此步|r
+    >>|cRXP_WARN_Skip this step if you cannot get him|r
     .complete 851,1 --Verog's Head (1)
     .unitscan 狂热的维罗戈
     .isOnQuest 851
@@ -887,7 +887,7 @@ step
 step
     #optional
     #completewith next
-    >>击杀 |cRXP_ENEMY_暴躁的平原陆行鸟|r，拾取它们的 |cRXP_LOOT_Kidneys|r
+    >>Kill |cRXP_ENEMY_Ornery Plainstrider|r. Loot them for their |cRXP_LOOT_Kidneys|r
     .complete 821,2 --Plainstrider Kidney (5)
     .mob 暴躁的平原陆行鸟
 step
@@ -911,7 +911,7 @@ step
     .goto The Barrens,54.32,49.38,50,0
     .goto The Barrens,54.82,49.00,50,0
     .goto The Barrens,55.23,47.96,50,0
-    >>击杀 |cRXP_ENEMY_暴躁的平原陆行鸟|r，拾取它们的 |cRXP_LOOT_Kidneys|r
+    >>Kill |cRXP_ENEMY_Ornery Plainstrider|r. Loot them for their |cRXP_LOOT_Kidneys|r
     .complete 821,2 --Plainstrider Kidney (5)
     .mob 暴躁的平原陆行鸟
 step
@@ -933,7 +933,7 @@ step
 step << !Tauren
     .goto The Barrens,44.55,59.27
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_碎牙|r 对话
-    .aura 16618 >>|cRXP_WARN_使用你的|r |T134128:0|t[|cRXP_LOOT_鲜血 碎片|r |cRXP_WARN_来获取|r |T136022:0|t[经典怀旧服 道具] |cRXP_WARN_从|r |cRXP_FRIENDLY_碎牙|r
+    .aura 16618 >>|cRXP_WARN_Use your|r |T134128:0|t[|cRXP_LOOT_Blood Shards|r |cRXP_WARN_to obtain|r |T136022:0|t[Spirit of the Wind] |cRXP_WARN_from|r |cRXP_FRIENDLY_Mangletooth|r
     >>|cRXP_WARN_如果你已经拥有雷霆崖的飞行点，请跳过此步骤|r
     .itemcount 5075,10
     .train 5118,1 << Hunter --skip step if aspect of the cheetah trained
@@ -965,7 +965,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_雷霆崖信使斯塔德尔|r对话
 	>>|cRXP_WARN_他在台地附近巡逻，所以你可能需要四处寻找他|r
     .accept 742 >>接受任务灰谷狩猎
-	.unitscan 雷霆崖信使斯塔德尔
+	.unitscan Bluff Runner Windstrider
     .isNotOnQuest 6382
     .isNotOnQuest 235
 step << !Tauren
@@ -1174,7 +1174,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_雷霆崖信使斯塔德尔|r对话
 	>>|cRXP_WARN_他在台地附近巡逻，所以你可能需要四处寻找他|r
     .accept 742 >>接受任务灰谷狩猎
-	.unitscan 雷霆崖信使斯塔德尔
+	.unitscan Bluff Runner Windstrider
     .isNotOnQuest 6382
     .isNotOnQuest 235
 step
@@ -2073,7 +2073,7 @@ step
 step
     .goto Ashenvale,12.06,34.63
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_穆格拉什|r 对话
-    >>|cRXP_WARN_这将启动一个护送任务。要非常小心！|cRXP_ENEMY_ Vorsha|r 打得很猛|r
+    >>|cRXP_WARN_This will start an escort quest. Be VERY careful! |cRXP_ENEMY_Vorsha|r hits very hard|r
     .accept 6641,1 >> 接受任务鞭笞者沃尔沙
     .target 穆格拉什
     .group 2
@@ -2237,14 +2237,14 @@ step
     .goto Ashenvale,12.22,34.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_战歌信使|r 对话
     .turnin 6641 >>交任务鞭笞者沃尔沙
-    .target 召火者阿库鲁
+    .target Warsong Runner
     .isQuestComplete 6641
     .group
 step
     .goto Ashenvale,11.69,34.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_玛鲁凯|r 对话
     .turnin 6442 >>交任务佐拉姆海岸的纳迦
-    .target 纳拉杜
+    .target Marukai
     .isQuestComplete 6641
 step
     .goto Ashenvale,11.56,34.29
@@ -2863,7 +2863,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 #group RXP 燃烧的远征 生存指南 (部落)
 << Horde
-#name 24-25 希尔斯布莱德丘陵
+#name 24-25 Hillsbrad Foothills
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
 #next 25-27 South Barrens
@@ -4075,7 +4075,7 @@ step
     .collect 5138,1,897 --Collect Harvester's Head
     .accept 897 >>接受任务 收割者
     .use 5138
-    .unitscan 卡德加
+    .unitscan Silithid Harvester
 step
     #label SilithidEggs
     #loop
@@ -4145,8 +4145,8 @@ step
     >>击杀 |cRXP_ENEMY_钢鬃战士|r，并拾取他们的 |T134955:0|t[|cRXP_LOOT_钢鬃大盾|r]
     >>|cRXP_WARN_这些 |cRXP_ENEMY_钢鬓捕猎者|r 是潜行状态|r
     .collect 5093,1,893,1 --Collect Razormane Backstabber
-    .mob 卡德加的仆从
-    .mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 卡德加 对话
+    .mob +Razormane Stalker
+    .mob +Razormane Pathfinder
     .collect 5092,1,893,1 --Charred Razormane Wand
     .mob 钢鬃先知
     .collect 5094,1,893,1 --Collect Razormane War Shield
@@ -4532,7 +4532,7 @@ step << Rogue
     .goto The Barrens,51.39,30.20
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_哈拉玛|r 对话
     .vendor >>备足 |T134387:0|t[闪光粉] |cRXP_BUY_和用来制作|r |T132273:0|t[速效毒药] |cRXP_BUY_的材料|r
-    .target +穆玛基酋长
+    .target Hula'mahi
     .subzoneskip 380,1
 step
     #label XroadsEnd --hidden step for #completewith
@@ -4548,7 +4548,7 @@ step << Hunter
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_特拉克根|r 对话
     >>|cRXP_BUY_从他那里|r购买|cRXP_BUY_ |T132382:0|t[锐锋箭]|r
     .collect 3030,1800,874,1 << Hunter --Razor Arrow (1800)
-    .target *泥沼游荡者
+    .target Trak'gend
     --VV Add hunter training
 step << Hunter
     #completewith IshaAwak
@@ -4768,7 +4768,7 @@ step
     .goto Orgrimmar,55.59,62.92
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨苏恩|r 对话
     >>|cRXP_BUY_如果拍卖行有货|r |cRXP_BUY_，直接购买剩下的|r |T134332:0|t[伐木机操作手册的书页] --Shredder Operating Manual Page 1-12
-    >>|cRXP_WARN_Combine them into|r |T133677:0|t[|cRXP_LOOT_Shredder Operating Manuals|r] (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_把它们组合成|r |T133677:0|t[|cRXP_LOOT_伐木机操作手册|r]
     >>|cRXP_WARN_如果你无法获得全部，请跳过次步骤|r
 	.target 拍卖师萨苏恩
     .collect 16642,1,6504,1 --Shredder Operating Manual - Chapter 1
@@ -4984,7 +4984,7 @@ step
     .goto Ashenvale,59.73,62.81,80,0
     .goto Ashenvale,62.99,44.16,50 >> 前往夜行蜘蛛洞的西侧入口
     >>|cRXP_WARN_小心！一名 35 级的|r |cRXP_ENEMY_游荡的守护古树|r |cRXP_WARN_（PVP 精英）可能会在该区域巡逻！|r
-    .unitscan These are very small statues. They can be hard to spot
+    .unitscan Wandering Protector
     .subzoneskip 428
     .isOnQuest 6441
 step
@@ -5526,7 +5526,7 @@ step
     .goto Ashenvale,73.18,61.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_乌尔格拉|r 对话
     .fly Zoram'gar >> 飞往佐拉姆加前哨站
-    .target +缚地者雷葛
+    .target Vhulgr
     .subzoneskip 2897
     .dungeon BFD
 step
@@ -6336,7 +6336,7 @@ step
     .goto Thousand Needles,59.79,58.16,0
     >>击杀 |cRXP_ENEMY_砂齿勘探员|r、|cRXP_ENEMY_砂鼻掘地者|r 和 |cRXP_ENEMY_吉布尔斯尼克|r(如果他出现)。拾取他们的 |cRXP_LOOT_矿石样本|r
     .complete 1153,1 --Unrefined Ore Sample (1)
-    .unitscan 波尔泰姆
+    .unitscan Gravelsnout Digger;Gravelsnout Surveyor;Gibblesnik
     .isOnQuest 1153
 step
     #completewith next
@@ -7499,7 +7499,7 @@ step
     .goto Thousand Needles,59.79,58.16,0
     >>击杀 |cRXP_ENEMY_砂齿勘探员|r、|cRXP_ENEMY_砂鼻掘地者|r 和 |cRXP_ENEMY_吉布尔斯尼克|r(如果他出现)。拾取他们的 |cRXP_LOOT_矿石样本|r
     .complete 1153,1 --Unrefined Ore Sample (1)
-    .unitscan 迁跃跟踪者
+    .unitscan Gravelsnout Digger;Gravelsnout Surveyor;Gibblesnik
     .isOnQuest 1153
 step
     #optional
@@ -8037,7 +8037,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与奥格瑞玛西门附近的|cRXP_FRIENDLY_科尔丹|r 对话
     .turnin 1431 >> 交任务 联盟关系
     .accept 1432 >> 接受任务 联盟关系
-    .target 科尔丹
+    .target Keldran
 step << Troll
     #optional
     #completewith next

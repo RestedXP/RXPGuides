@@ -759,10 +759,10 @@ step
 step
     #xprate < 1.5
     .goto Teldrassil,60.7,54.4
-	.xp 7+3520 >> 刷怪到7级 +3520经验
+	.xp 7+3520 >> 刷怪到7级 +3520xp
 step
     #xprate >1.49
-    .xp 7+2350 >> 刷怪到7级 +2350xp
+    .xp 7+2350 >> 刷怪到7级 +2350经验
 step
     #label SeekRedemption
 	.goto Teldrassil,56.078,57.723

@@ -662,7 +662,7 @@ step << Mage
     .waypoint Elwynn Forest,55.09,49.00,30,0
     .waypoint Elwynn Forest,55.43,45.87,30,0
     .waypoint Elwynn Forest,53.86,47.05,30,0
-    >>击杀|cRXP_ENEMY_迪菲亚暴徒|r，并从他们身上拾取|T134939:0|t|T134939:0|t|cRXP_LOOT_[法术笔记：NNGABIIHGQSU]|r
+    >>击杀|cRXP_ENEMY_迪菲亚暴徒|r。拾取他们的|T134939:0|t|cRXP_LOOT_[法术笔记：NNGABIIHGQSU]|r
     >>|cRXP_WARN_注意：你无法在此处训练|r |T135844:0|t|T133736:0|t[冰枪术] |cRXP_WARN_，因为你只能在种族出生区域获得|r |T133736:0|t|T133736:0|t[理解入门] |cRXP_WARN_|r << !Human
     .collect 203751,1,77620,1 -- Spell Notes: CALE ENCI (1)
     .mob 迪菲亚暴徒
@@ -697,7 +697,7 @@ step << Paladin
     #sticky
     #label Libram2
     #requires Libram1
-    .equip 18,205420 >> |cRXP_WARN_装备|r|T134916:0|t|cRXP_LOOT_[审判圣契]|r
+    .equip 18,205420 >> |cRXP_WARN_装备|r|T134916:0|t|T134916:0|t|cRXP_LOOT_[审判圣契]|r
     .use 205420
     .itemcount 205420,1 --Libram of Judgement (1)
     .train 410002,1
@@ -1916,7 +1916,7 @@ step << Paladin
     .goto Elwynn Forest,41.096,66.041
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_威尔海姆修士|r 对话
     >>|cRXP_WARN_训练|r |T135949:0|t|T133815:0|t[纯净术] |cRXP_WARN_以尽快获得|r |T133815:0|t|T133815:0|t[铭刻胸甲 - 神盾] |cRXP_WARN_尽快|r
-    .train 1152 >>训练 |T135949:0|t|T135949:0|t[纯净术]
+    .train 1152 >>训练 |T135949:0|t[纯净术]
     .trainer >> 训练你的职业技能
     .target 威尔海姆修士
 step << Paladin
@@ -1958,7 +1958,7 @@ step << Paladin
     .goto Elwynn Forest,41.096,66.041
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_威尔海姆修士|r 对话
     >>|cRXP_WARN_训练|r |T135949:0|t|T133815:0|t[纯净术] |cRXP_WARN_以尽快获得|r |T133815:0|t|T133815:0|t[铭刻胸甲 - 神盾] |cRXP_WARN_尽快|r
-    .train 1152 >>训练 |T135949:0|t|T135949:0|t[纯净术]
+    .train 1152 >>训练 |T135949:0|t[纯净术]
     .trainer >> 训练你的职业技能
     .target 威尔海姆修士
 step << Paladin
@@ -2273,7 +2273,7 @@ step << Paladin
 step << Paladin
     #season 2
     #completewith Find
-    .cast 402265 >>|cRXP_WARN_使用|r |T134419:0|t神盾符文 |cRXP_WARN_学习|r |T133815:0|t[铭刻胸甲 - 神盾]
+    .cast 402265 >>|cRXP_WARN_使用|r |T134419:0|t|T133815:0|t神盾符文 |cRXP_WARN_学习|r |T133815:0|t|T133815:0|t[铭刻胸甲 - 神盾]
     .use 205685
     .itemcount 205685,1 --Rune of Aegis (1)
     .train 425619,1
@@ -2950,7 +2950,7 @@ step << Paladin
     .goto StormwindClassic,32.57,27.49,8,0
     .goto StormwindClassic,33.41,25.61,8,0
     >>下楼进入大教堂地下墓穴的西侧
-    .goto StormwindClassic,32.86,24.77,8 >>朝墓穴中的|cRXP_LOOT_烧焦的笔记|r走去
+    .goto StormwindClassic,32.86,24.77,8 >>去找墓穴中的|cRXP_LOOT_烧焦的笔记|r
     .train 410015,1
 step << Paladin
     #season 2
@@ -4281,8 +4281,8 @@ step << Paladin/Warrior
     .gossipoption 109084 >>与|cRXP_FRIENDLY_布鲁亚特|r对话以开始战斗
     >>击败|cRXP_ENEMY_布鲁阿特|r
     >>|cRXP_WARN_小心他施放|r |T132939:0|t|T132939:0|t[反手一击] |cRXP_WARN_（击晕你2秒）|r
-    >>|cRXP_WARN_记得 |r对他|cRXP_WARN_ 预读|r |T135924:0|t[十字军圣印] << Paladin
-    >>|cRXP_WARN_不要意外对他施放|r |T135906:0|t|T135906:0|t[力量祝福] |cRXP_WARN_ |r << Paladin
+    >>|cRXP_WARN_记得预读|r |T135924:0|t|T135924:0|t[十字军圣印] |cRXP_WARN_对他|r << Paladin
+    >>|cRXP_WARN_千万不要失误对他施放|r |T135906:0|t[力量祝福] |cRXP_WARN_|r << Paladin
     >>|cRXP_WARN_将他风筝到楼上的阳台，然后从旅店外跳下，必要时施放|r |T135920:0|t|T135920:0|t[圣光术] |cRXP_WARN_如果必要的话|r << Paladin
     >>|cRXP_WARN_将他风筝到楼上的阳台，然后从旅店外跳下，如果有/需要的话使用|r |T133688:0|t|T133688:0|t[绷带]|cRXP_WARN_ |r << Warrior
     .mob Bruart
@@ -4298,13 +4298,13 @@ step << Paladin/Warrior
     .goto Ironforge,72.53,76.94,-1
     >>击败|cRXP_ENEMY_布鲁阿特|r
     >>|cRXP_WARN_小心他施放|r |T132939:0|t|T132939:0|t[反手一击] |cRXP_WARN_（击晕你2秒）|r
-    >>|cRXP_WARN_记得 |r对他|cRXP_WARN_ 预读|r |T135924:0|t[十字军圣印] << Paladin
-    >>|cRXP_WARN_不要意外对他施放|r |T135906:0|t|T135906:0|t[力量祝福] |cRXP_WARN_ |r << Paladin
+    >>|cRXP_WARN_记得预读|r |T135924:0|t|T135924:0|t[十字军圣印] |cRXP_WARN_对他|r << Paladin
+    >>|cRXP_WARN_千万不要失误对他施放|r |T135906:0|t[力量祝福] |cRXP_WARN_|r << Paladin
     >>|cRXP_WARN_将他风筝到楼上的阳台，然后从旅店外跳下，必要时施放|r |T135920:0|t|T135920:0|t[圣光术] |cRXP_WARN_如果必要的话|r << Paladin
     >>|cRXP_WARN_将他风筝到楼上的阳台，然后从旅店外跳下，如果有/需要的话使用|r |T133688:0|t|T133688:0|t[绷带]|cRXP_WARN_ |r << Warrior
     >>|cRXP_WARN_击败|cRXP_ENEMY_布鲁阿尔特|r后：|r
     >>再次与|cRXP_FRIENDLY_布鲁克·麦须|r对话，领取|T134419:0|t|T134419:0|t[责难符文] << Paladin
-    >>|cRXP_WARN_如果他不给你|r |T134419:0|t|T134419:0|t[责难符文]|cRXP_WARN_，你可能需要再次与|cRXP_ENEMY_布鲁亚特|r战斗|r << Paladin
+    >>|cRXP_WARN_如果他不给你|r |T134419:0|t[责难符文]|cRXP_WARN_，你可能需要再次与|cRXP_ENEMY_布鲁阿特|r 战斗|r << Paladin
     >>再次与|cRXP_FRIENDLY_布鲁克·麦须|r对话，领取|T134419:0|t|T134419:0|t[狂乱攻击符文] << Warrior
     >>|cRXP_WARN_如果他没有给你|r |T134419:0|t|T134419:0|t狂乱攻击符文|cRXP_WARN_，你可能需要再次与|cRXP_ENEMY_布鲁阿尔特|r战斗|r << Warrior
     >>|cRXP_WARN_注意：此任务可能难以独自完成。请寻求帮助，否则后续指南中会要求你重新完成|r << Warrior
@@ -4318,7 +4318,7 @@ step << Paladin/Warrior
 --XX 109539 "I've taken care of Stuart. He shouldn't be a problem anymore."
 step << Paladin
     #season 2
-    .cast 402265 >>|cRXP_WARN_使用|r |T134419:0|t[责难符文] |cRXP_WARN_学习|r |T134596:0|t[铭刻裤子 - 责难]
+    .cast 402265 >>|cRXP_WARN_使用|r |T134419:0|t|T134596:0|t责难符文 |cRXP_WARN_学习|r |T134596:0|t|T134596:0|t[铭刻护腿 - 责难]
     .use 205683
     .itemcount 205683,1 --Rune of Rebuke (1)
     .train 425621,1
@@ -4745,7 +4745,7 @@ step
 step << !Human
     .goto Dun Morogh,68.614,54.643
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_卡杉·莫格什|r 对话
-    .vendor >> |cRXP_BUY_购买|r |T133968:0|t[刚出炉的面包]|cRXP_BUY_如果需要的话|r << Warrior/Rogue
+    .vendor >> |cRXP_BUY_如有需要，|r|cRXP_BUY_购买|r |T133968:0|t[刚出炉的面包] << Warrior/Rogue
     .vendor >> |cRXP_BUY_购买|r |T133968:0|t [刚出炉的面包]|cRXP_BUY_和|r |T132815:0|t[冰镇牛奶]|cRXP_BUY_如果需要的话|r << !Warrior !Rogue
     .target 卡杉·莫格什
     .xp >15,1
@@ -5705,7 +5705,7 @@ step << Paladin
     .goto StormwindClassic,32.57,27.49,8,0
     .goto StormwindClassic,33.41,25.61,8,0
     >>下楼进入大教堂地下墓穴的西侧
-    .goto StormwindClassic,32.86,24.77,8 >>朝墓穴中的|cRXP_LOOT_烧焦的笔记|r走去
+    .goto StormwindClassic,32.86,24.77,8 >>去找墓穴中的|cRXP_LOOT_烧焦的笔记|r
     .train 410015,1
 step << Paladin
     #xprate <1.5

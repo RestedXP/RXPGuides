@@ -1040,9 +1040,9 @@ step << !Shaman
     .goto Mulgore,48.67,44.84,60,0
     >>|cRXP_WARN_完成收集马兹拉纳其所需的物品|r
     .complete 766,1 --Prairie Wolf Heart (1)
-    .mob 草原狼前锋
+    .mob +Prairie Wolf Alpha
     .mob +草原捕食者
-    .mob 草原狼前锋
+    .mob +Prairie Wolf Alpha
     .complete 766,2 --Flatland Cougar Femur (1)
     .mob 平原狮
     .complete 766,3 --Plainstrider Scale (1)

@@ -804,10 +804,10 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_"剃刀"雷吉克|r 和 |cRXP_FRIENDLY_马迪亚斯·肖尔|r 对话
     .accept 2281 >> 接受任务赤脊山的联络员
     .goto StormwindClassic,75.76,60.35
-    .target “剃刀”雷吉克
+    .target +Renzik "The Shiv"
     .accept 2360 >> 接受任务马迪亚斯和迪菲亚盗贼
     .goto StormwindClassic,75.78,59.84
-    .target 马迪亚斯·肖尔大师
+    .target +Master Mathias Shaw
 step << Rogue
     .isQuestAvailable 2359 -- only setting HS if need to complete poison quest still
     .goto StormwindClassic,52.623,65.701
@@ -1087,7 +1087,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
     .turnin 2281 >> 交任务 赤脊山的联络员
     .accept 2282 >> 接受任务奥瑟尔伐木场
-    .target 卢修斯
+    .target Lucius
 step
     #completewith next
     .goto Redridge Mountains,56.4,51.8,0
@@ -1141,7 +1141,7 @@ step << Rogue
     .goto Redridge Mountains,28.07,52.02
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
     .turnin 2282 >> 交任务奥瑟尔伐木场
-    .target 卢修斯
+    .target Lucius
     .isQuestComplete 2282
 step
     .goto Redridge Mountains,26.75,46.43
@@ -1435,7 +1435,7 @@ step << Rogue
     >>这个任务是必须完成的，关系到你的|cRXP_WARN_ |T132290:0|t[毒药]|r
     .turnin 2360 >> 交任务马迪亚斯和迪菲亚盗贼
     .accept 2359 >> 接受任务克拉文之塔
-    .target 密探吉尔妮
+    .target Agent Kearnen
 step << Rogue
     #label TowerKey
     #loop
@@ -1451,7 +1451,7 @@ step << Rogue
     >>|cRXP_WARN_小心，他伤害很高。如果你的|r |T132320:0|t[潜行] |cRXP_WARN_被打破，立刻使用|r |T132307:0|t[疾跑] |cRXP_WARN_并逃离|r
     .complete 2359,2 --Collect Defias Tower Key (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> 点这里看视频教学
-    .mob 丑陋的迪菲亚懒汉
+    .mob Malformed Defias Drone
 step << Rogue
     #optional
     #completewith Mortwake
@@ -1469,8 +1469,8 @@ step << Rogue
     >>|cRXP_WARN_注意，如果你需要跑出塔楼，|cRXP_ENEMY_丑陋的迪菲亚懒汉|r 和 |cRXP_ENEMY_迪菲亚苦工|r 可能会在塔楼入口处|r
     .complete 2359,1 --Collect Klaven Mortwake's Journal (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> 点击此处查看视频指南
-    .mob 迪菲亚巡塔员
-    .mob 迪菲亚哨兵
+    .mob Defias Tower Patroller
+    .mob Defias Tower Sentry
 step
     #completewith MoonbrookSt
     .subzone 20 >> 前往月溪镇

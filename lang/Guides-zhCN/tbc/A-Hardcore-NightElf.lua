@@ -6,7 +6,7 @@ RXPGuides.RegisterGuide([[
 #defaultfor NightElf
 #group RXP 燃烧的远征 生存指南 (联盟)
 #subgroup RXP 生存指南 1-20级
-#name 1-11 泰达希尔
+#name 1-11 Teldrassil
 #next 12-14级 黑海岸
 
 step << !NightElf
@@ -1067,7 +1067,7 @@ step << Hunter
     .mob 夜刃捕食者
 step << !Rogue
     #completewith next
-    .zone Darnassus >> 返回达纳苏斯
+    .zone Darnassus >> Return to Darnassus
 step << Hunter
     .goto Teldrassil,56.676,59.489
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_达扎拉|r 对话
@@ -1153,7 +1153,7 @@ step << Rogue
     .target 哨兵阿玛拉·夜行者
 step << Rogue
     #completewith TotM
-    .zone Darnassus >> 返回达纳苏斯
+    .zone Darnassus >> Return to Darnassus
 step << Rogue
     .goto Darnassus,38.18,21.64
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷利亚·绿树|r 对话
@@ -1244,7 +1244,7 @@ step
     .turnin 938 >> 交任务  密斯特
 step
     #completewith next
-    .goto 1438/1,1949.100,10033.300,100 >> 返回达纳苏斯
+    .goto 1438/1,1949.100,10033.300,100 >> Return to Darnassus
     .zoneskip Darnassus
 step
     .goto Darnassus,70.679,45.379
@@ -1272,10 +1272,10 @@ step << Warrior
     .mob 沃鲁斯·邪蹄
 step << Warrior
     #completewith next
-    .zone Darnassus >> 返回达纳苏斯
+    .zone Darnassus >> Return to Darnassus
 step << Warrior
     #completewith next
-    .zone Darnassus >> 返回达纳苏斯
+    .zone Darnassus >> Return to Darnassus
 step << Warrior
     .goto Darnassus,57.305,34.606
     .target 艾兰娜瑞

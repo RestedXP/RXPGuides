@@ -21,7 +21,7 @@ step << !Orc !Troll
 step << !Troll Mage
     #season 2
     #completewith next
-    +在探索赛季中，法师不应在种族初始区域之外开始游戏，因为你将无法在此处获得第一个符文（|T133816:0|t|T133816:0|t[铭刻手套 - 冰枪术]）
+    +在探索赛季中，作为法师你不应该在自己种族以外的新手区域开始游戏，因为你将无法在这里获得你的第一个符文（|T133816:0|t[刻印手套 - 冰枪术]）
 step
     .goto Durotar,43.29,68.53
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_卡尔图克|r 对话
@@ -291,7 +291,7 @@ step << Warlock/Warrior/Shaman/Hunter
     #xprate >1.49
     #completewith Ruzan2
 	>>|cRXP_WARN_刷怪 |cRXP_ENEMY_杂斑野猪|r，拾取它们的掉落物，直到获得价值2银币的可出售物品|r << Warrior
-	>>|cRXP_WARN_刷 |cRXP_ENEMY_杂斑野猪|r。拾取它们，直到获得价值1银币75铜币的垃圾物品|r << Warlock
+	>>|cRXP_WARN_刷怪 |cRXP_ENEMY_杂斑野猪|r，拾取它们的掉落物，直到获得价值1银币75铜币的可出售物品|r << Warlock
 	>>|cRXP_WARN_刷怪 |cRXP_ENEMY_杂斑野猪|r，拾取它们的掉落物，直到获得价值1银币10铜币的可出售物品|r << Hunter
 	>>|cRXP_WARN_刷怪 |cRXP_ENEMY_杂斑野猪|r，拾取它们的掉落物，直到获得价值 1 银币的可出售物品|r << Shaman
     .mob 杂斑野猪
@@ -427,7 +427,7 @@ step << !Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cFF00FF25多克纳|r 对话
     >>|cFF0E8312从她那里购买|r |T132794:0|t[清凉的泉水] |cFF0E8312|r << !Rogue !Warrior !Hunter !Shaman
     >>|cFF0E8312从她那里购买|r |T132382:0|t|T132382:0|t[劣质箭] |cFF0E8312|r << Hunter
-    >>|cRXP_WARN_保留10铜币用于学习技能|r |T135932:0|t[奥术智慧] << Mage
+    >>|cRXP_WARN_保留10铜币用于学习技能|r |T135932:0|t|T135932:0|t[奥术智慧] << Mage
     .collect 159,15,6394,1 << !Rogue !Warrior !Hunter !Shaman --Refreshing Spring Water (15)
     .collect 2512,1000,6394,1 << Hunter --Rough Arrow (1000)
     .vendor >> 把垃圾物品卖给商人
@@ -1760,7 +1760,7 @@ step
     .goto Durotar,55.72,79.62,40,0
     .goto Durotar,54.23,82.26,40,0
     .goto Durotar,52.20,83.00,40,0
-    >>沿着海滩前进。击杀 |cRXP_ENEMY_海蟹|r 和 |cRXP_ENEMY_龙虾人|r，拾取它们掉落的 |cRXP_LOOT_粘液|r 和 |cRXP_LOOT_眼睛|r。你不需要在这里完成这一步。
+    >>沿着海滩往下跑。击杀|cRXP_ENEMY_海浪蟹|r和|cRXP_ENEMY_龙虾人|r。拾取它们的|cRXP_LOOT_蟹胶|r 和 |cRXP_LOOT_眼球|r。你不需要在这里完成这一步。
     .complete 818,2 --Crawler Mucus (8)
     .mob 海浪蟹
     .mob 成熟海浪蟹
@@ -2268,7 +2268,7 @@ step << Priest
     #completewith next
     .goto Durotar,55.32,72.66
     .emote KNEEL,208309
-    .aura 417316 >>在 |cRXP_PICK_洛阿神灵祭坛|r 前跪下并与 |cRXP_FRIENDLY_毒蛇洛阿神灵|r 对话，以获得 |T136077:0|t[洛阿神灵之思] buff
+    .aura 417316 >>在 |cRXP_PICK_洛阿神灵祭坛|r 前跪下并与 |cRXP_FRIENDLY_毒蛇洛阿神灵|r 对话以获得 |T136077:0|t[洛阿神灵之思] buff
     .skipgossip 208307,1
     .target Serpent Loa
     .train 425216,1
@@ -2276,7 +2276,7 @@ step << Priest
     #season 2
     .use 205940
     .itemcount 205940,1
-    .train 425216 >>|cRXP_WARN_使用|r |T136222:0|t[|cRXP_FRIENDLY_黑暗意图的回忆|r] |cRXP_WARN_训练|r |T237514:0|t[虚空疫病]
+    .train 425216 >>|cRXP_WARN_使用|r |T136222:0|t|T237514:0|t[|cRXP_FRIENDLY_黑暗意图的回忆|r] |cRXP_WARN_训练|r |T237514:0|t|T237514:0|t[虚空疫病]
 step << !Priest !Mage
     #xprate <1.5
     #optional
@@ -2930,14 +2930,14 @@ step << Priest
     .emote KNEEL,208309
     .goto Durotar,55.32,72.66
     .skipgossip 208307,1
-    .aura 417316 >>在 |cRXP_PICK_洛阿神灵祭坛|r 前跪下并与 |cRXP_FRIENDLY_毒蛇洛阿神灵|r 对话，以获得 |T136077:0|t[洛阿神灵之思] buff
+    .aura 417316 >>在 |cRXP_PICK_洛阿神灵祭坛|r 前跪下并与 |cRXP_FRIENDLY_毒蛇洛阿神灵|r 对话以获得 |T136077:0|t[洛阿神灵之思] buff
     .train 402852,1
 step << Priest
     #season 2
     #completewith QuilboarsScouts
     .aura 418459 >>|cRXP_WARN_现在你需要找到一名带有洛阿神灵增益效果的亡灵牧师。你必须在他面前跪下，而他需要对你使用/pray。|r
     .use 205947
-    .train 402852 >>|cRXP_WARN_使用|r |T135975:0|t|T237570:0|t|cRXP_FRIENDLY_遭渎城堡的预言|r |cRXP_WARN_来训练|r |T237570:0|t|T237570:0|t裂魂魔
+    .train 402852 >>|cRXP_WARN_使用|r |T135975:0|t|cRXP_FRIENDLY_遭渎城堡的预言|r |cRXP_WARN_来训练|r |T237570:0|t[裂魂魔]
     .itemcount 205947,1
 step
     #completewith QuilboarsScouts
@@ -3568,7 +3568,7 @@ step << Hunter
     >>记得每当你的宠物获得训练点时，为其进行|cRXP_WARN_ |T132162:0|t[野兽训练]|r
 step << Hunter
     .goto Orgrimmar,81.17,18.69
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_森度吉安|r 对话。|cRXP_BUY_从他那里|r |cRXP_BUY_购买一把 |T135499:0|t[多层弯弓]|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_森度吉安|r 对话。|cRXP_BUY_从他那里购买|r |cRXP_BUY_一把 |T135499:0|t[多层弯弓]|r
     .collect 2507,1,835,1 --Collect Laminated Recurve Bow (1)
     .money <0.1751
     .itemStat 18,QUALITY,<7
@@ -3622,7 +3622,7 @@ step << Warrior
     #season 2
     .goto Orgrimmar,58.52,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_扎姆沙|r 对话
-    >>从她那里获得|T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_狂乱攻击符文|r]
+    >>从她那里获得|T134419:0|t[|cRXP_FRIENDLY_狂乱攻击符文|r]
     .collect 204716,1 --Rune of Frenzied Assault (1)
     .target Zamja
     .train 425447,1
@@ -4520,9 +4520,9 @@ step << Shaman
     .goto Thunder Bluff,45.23,59.40,0
     .goto Thunder Bluff,40.41,51.78
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_拍卖师斯塔比|r 对话
-    >>|cRXP_BUY_从拍卖行购买1条|r |T133894:0|t|T133894:0|t[新鲜的美味小鱼] |cRXP_BUY_|r
+    >>|cRXP_BUY_从拍卖行购买1条|r |T133894:0|t[新鲜的美味小鱼] |cRXP_BUY_|r
     .collect 6291,1,76240,1 --Raw Brilliant Smallfish (1)
-    .target 拍卖师斯塔比
+    .target Auctioneer Stampi
     .train 410104,1
     .xp <4,1
 step << Shaman
@@ -4585,7 +4585,7 @@ step << Shaman
     #label Fish
     #requires Kah
     .goto Thunder Bluff,40.42,58.55
-    >>在池塘里钓鱼，直到获得一条|T133894:0|t[|cRXP_LOOT_新鲜的美味小鱼|r]
+    >>在池塘里钓鱼，直到获得一条|T133894:0|t|T133894:0|t[|cRXP_LOOT_新鲜的美味小鱼|r]
     .collect 6291,1,76240,1 --Raw Brilliant Smallfish (1)
     .train 410104,1
     .xp <4,1
@@ -5029,7 +5029,7 @@ step
 step << Rogue
     #season 2
     .goto Orgrimmar,55.87,44.89
-    >>打开|cRXP_PICK_布满灰尘的箱子|r 获取 |T134419:0|t[|cRXP_FRIENDLY_精准符文|r]
+    >>打开|cRXP_PICK_布满灰尘的箱子|r获取|T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_精准符文|r]
     >>|cRXP_WARN_它位于暗影裂口的二楼|r
     .collect 204174,1 --Rune of Precision (1)
     .train 400081,1
@@ -5206,7 +5206,7 @@ step << Orc Rogue/Troll Rogue
 step << Orc Rogue/Troll Rogue
     #label Swordtraining1
     .goto Undercity,57.29,32.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与战争军需区的|r|cRXP_FRIENDLY_阿基巴德|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与战争军需区的|r|cRXP_FRIENDLY_阿基巴德|r交谈
     .train 201 >>学习单手剑
     .target 阿基巴德
     .money <0.3023
@@ -5251,7 +5251,7 @@ step << Orc Rogue/Troll Rogue
     .goto Undercity,64.20,49.60
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拍卖师雷克尔|r 对话
     >>|cRXP_BUY_从拍卖行购买六个|r |T134339:0|t[变色的狼心] |cRXP_BUY_|r
-    >>|cRXP_WARN_如果你愿意，可以跳过这一步，这只能节省一点点时间|r
+    >>|cRXP_WARN_如果你愿意的话可以跳过，这只是个小捷径|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target 拍卖师雷克尔
     .zoneskip Undercity,1
@@ -5645,7 +5645,7 @@ step << Warlock/Mage
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拍卖师雷克尔|r 对话
     >>|cRXP_BUY_从拍卖行购买六个|r |T134339:0|t[变色的狼心] |cRXP_BUY_|r
-    >>|cRXP_WARN_如果你愿意，可以跳过这一步，这只能节省一点点时间|r
+    >>|cRXP_WARN_如果你愿意的话可以跳过，这只是个小捷径|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target 拍卖师雷克尔
     .zoneskip Undercity,1
@@ -5684,7 +5684,7 @@ step << Undead Priest
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拍卖师雷克尔|r 对话
     >>|cRXP_BUY_从拍卖行购买六个|r |T134339:0|t[变色的狼心] |cRXP_BUY_|r
-    >>|cRXP_WARN_如果你愿意，可以跳过这一步，这只能节省一点点时间|r
+    >>|cRXP_WARN_如果你愿意的话可以跳过，这只是个小捷径|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target 拍卖师雷克尔
     .zoneskip Undercity,1
@@ -5768,7 +5768,7 @@ step << Undead Rogue
 step << Rogue
     #label Swordtraining2
     .goto Undercity,57.29,32.72
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与战争军需区的|r|cRXP_FRIENDLY_阿基巴德|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与战争军需区的|r|cRXP_FRIENDLY_阿基巴德|r交谈
     .train 201 >>学习单手剑
     .target 阿基巴德
     .money <0.1
@@ -5787,7 +5787,7 @@ step << Rogue
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拍卖师雷克尔|r 对话
     >>|cRXP_BUY_从拍卖行购买六个|r |T134339:0|t[变色的狼心] |cRXP_BUY_|r
-    >>|cRXP_WARN_如果你愿意，可以跳过这一步，这只能节省一点点时间|r
+    >>|cRXP_WARN_如果你愿意的话可以跳过，这只是个小捷径|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target 拍卖师雷克尔
     .zoneskip Undercity,1
@@ -6888,7 +6888,7 @@ step
     .goto Undercity,64.20,49.60
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拍卖师雷克尔|r 对话
     >>|cRXP_BUY_从拍卖行购买六个|r |T134339:0|t[变色的狼心] |cRXP_BUY_|r
-    >>|cRXP_WARN_如果你愿意，可以跳过这一步，这只能节省一点点时间|r
+    >>|cRXP_WARN_如果你愿意的话可以跳过，这只是个小捷径|r
     .collect 3164,6,429,1 --Collect Discolored Worg Heart (x6)
     .target 拍卖师雷克尔
     .zoneskip Undercity,1
@@ -7480,7 +7480,7 @@ step << Warlock/Warrior/Shaman/Hunter
     #xprate >1.49
     #completewith Ruzan2
 	>>|cRXP_WARN_刷怪 |cRXP_ENEMY_杂斑野猪|r，拾取它们的掉落物，直到获得价值2银币的可出售物品|r << Warrior
-	>>|cRXP_WARN_刷 |cRXP_ENEMY_杂斑野猪|r。拾取它们，直到获得价值1银币75铜币的垃圾物品|r << Warlock
+	>>|cRXP_WARN_刷怪 |cRXP_ENEMY_杂斑野猪|r，拾取它们的掉落物，直到获得价值1银币75铜币的可出售物品|r << Warlock
 	>>|cRXP_WARN_刷怪 |cRXP_ENEMY_杂斑野猪|r，拾取它们的掉落物，直到获得价值1银币10铜币的可出售物品|r << Hunter
 	>>|cRXP_WARN_刷怪 |cRXP_ENEMY_杂斑野猪|r，拾取它们的掉落物，直到获得价值 1 银币的可出售物品|r << Shaman
     .mob 杂斑野猪
@@ -7617,7 +7617,7 @@ step << !Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cFF00FF25多克纳|r 对话
     >>|cFF0E8312从她那里购买|r |T132794:0|t[清凉的泉水] |cFF0E8312|r << !Rogue !Warrior !Hunter !Shaman
     >>|cFF0E8312从她那里购买|r |T132382:0|t|T132382:0|t[劣质箭] |cFF0E8312|r << Hunter
-    >>|cRXP_WARN_保留10铜币用于学习技能|r |T135932:0|t[奥术智慧] << Mage
+    >>|cRXP_WARN_保留10铜币用于学习技能|r |T135932:0|t|T135932:0|t[奥术智慧] << Mage
     .collect 159,15,6394,1 << !Rogue !Warrior !Hunter !Shaman --Refreshing Spring Water (15)
     .collect 2512,1000,6394,1 << Hunter --Rough Arrow (1000)
     .vendor >> 把垃圾物品卖给商人
@@ -8216,7 +8216,7 @@ step
     .goto Durotar,51.09,42.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|r |cRXP_FRIENDLY_厨师托尔卡|r 对话
     .accept 815 >>接受任务 恐龙蛋大餐
-    .target 厨师托尔卡
+    .target Cook Torka
 step
     #softcore
     #completewith next
@@ -8916,14 +8916,14 @@ step << Priest
     .emote KNEEL,208309
     .goto Durotar,55.32,72.66
     .skipgossip 208307,1
-    .aura 417316 >>在 |cRXP_PICK_洛阿神灵祭坛|r 前跪下并与 |cRXP_FRIENDLY_毒蛇洛阿神灵|r 对话，以获得 |T136077:0|t[洛阿神灵之思] buff
+    .aura 417316 >>在 |cRXP_PICK_洛阿神灵祭坛|r 前跪下并与 |cRXP_FRIENDLY_毒蛇洛阿神灵|r 对话以获得 |T136077:0|t[洛阿神灵之思] buff
     .train 402852,1
 step << Priest
     #season 2
     #completewith TravelToTiragarde
     .aura 418459 >>|cRXP_WARN_现在你需要找到一名带有洛阿神灵增益效果的亡灵牧师。你必须在他面前跪下，而他需要对你使用/pray。|r
     .use 205947
-    .train 402852 >>|cRXP_WARN_使用|r |T135975:0|t|T237570:0|t|cRXP_FRIENDLY_遭渎城堡的预言|r |cRXP_WARN_来训练|r |T237570:0|t|T237570:0|t裂魂魔
+    .train 402852 >>|cRXP_WARN_使用|r |T135975:0|t|cRXP_FRIENDLY_遭渎城堡的预言|r |cRXP_WARN_来训练|r |T237570:0|t[裂魂魔]
     .itemcount 205947,1
 step
     #completewith TravelToTiragarde
@@ -9140,7 +9140,7 @@ step << Priest
     #completewith next
     .goto Durotar,55.32,72.66
     .emote KNEEL,208309
-    .aura 417316 >>在 |cRXP_PICK_洛阿神灵祭坛|r 前跪下并与 |cRXP_FRIENDLY_毒蛇洛阿神灵|r 对话，以获得 |T136077:0|t[洛阿神灵之思] buff
+    .aura 417316 >>在 |cRXP_PICK_洛阿神灵祭坛|r 前跪下并与 |cRXP_FRIENDLY_毒蛇洛阿神灵|r 对话以获得 |T136077:0|t[洛阿神灵之思] buff
     .skipgossip 208307,1
     .target Serpent Loa
     .train 425216,1
@@ -9148,7 +9148,7 @@ step << Priest
     #season 2
     .use 205940
     .itemcount 205940,1
-    .train 425216 >>|cRXP_WARN_使用|r |T136222:0|t[|cRXP_FRIENDLY_黑暗意图的回忆|r] |cRXP_WARN_训练|r |T237514:0|t[虚空疫病]
+    .train 425216 >>|cRXP_WARN_使用|r |T136222:0|t|T237514:0|t[|cRXP_FRIENDLY_黑暗意图的回忆|r] |cRXP_WARN_训练|r |T237514:0|t|T237514:0|t[虚空疫病]
 step
     #softcore
     #completewith RazorTurnins1
@@ -9975,7 +9975,7 @@ step << Rogue
 step << Rogue
     #season 2
     .goto Orgrimmar,55.87,44.89
-    >>打开|cRXP_PICK_布满灰尘的箱子|r 获取 |T134419:0|t[|cRXP_FRIENDLY_精准符文|r]
+    >>打开|cRXP_PICK_布满灰尘的箱子|r获取|T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_精准符文|r]
     >>|cRXP_WARN_它位于暗影裂口的二楼|r
     .collect 204174,1 --Rune of Precision (1)
     .train 400081,1
@@ -10030,7 +10030,7 @@ step << Warrior
     #season 2
     .goto Orgrimmar,58.52,52.73
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_扎姆沙|r 对话
-    >>从她那里获得|T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_狂乱攻击符文|r]
+    >>从她那里获得|T134419:0|t[|cRXP_FRIENDLY_狂乱攻击符文|r]
     .collect 204716,1 --Rune of Frenzied Assault (1)
     .target Zamja
     .train 425447,1
@@ -10089,7 +10089,7 @@ step << Hunter
     >>记得每当你的宠物获得训练点时，为其进行|cRXP_WARN_ |T132162:0|t[野兽训练]|r
 step << Hunter
     .goto Orgrimmar,81.17,18.69
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_森度吉安|r 对话。|cRXP_BUY_从他那里|r |cRXP_BUY_购买一把 |T135499:0|t[多层弯弓]|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_森度吉安|r 对话。|cRXP_BUY_从他那里购买|r |cRXP_BUY_一把 |T135499:0|t[多层弯弓]|r
     .collect 2507,1,835,1 --Collect Laminated Recurve Bow (1)
     .money <0.1751
     .itemStat 18,QUALITY,<7

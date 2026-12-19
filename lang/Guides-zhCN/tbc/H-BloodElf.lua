@@ -243,7 +243,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亚斯米|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:血契]|cRXP_BUY_从她那里|r
     .collect 16321,1,8327,1 --Grimoire of Blood Pact (1)
-    .target +赫米特·奈辛瓦里
+    .target Yasmine Teli'Larien
     .train 6307,1 --Blood Pact (Rank 1)
 step
     #label Collars
@@ -881,7 +881,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_戴丝特拉|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:火焰箭 (等级2)]|cRXP_BUY_从她那里|r
     .collect 16302,1,8491,1 --Grimoire of Firebolt Rank 2
-    .target 元素师鲁艾普
+    .target Daestra
 	.xp <8,1
     .train 7799,1
 step << Rogue/Warrior
@@ -1254,7 +1254,7 @@ step << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_戴丝特拉|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[魔典:火焰箭 (等级2)]|cRXP_BUY_从她那里|r
     .collect 16302,1,8491,1 --Grimoire of Firebolt Rank 2
-    .target 小萨鲁法尔
+    .target Daestra
     .train 7799,1
 step << Undead Warrior/Rogue
     .goto Eversong Woods,48.49,45.91
@@ -6402,7 +6402,7 @@ step << Warlock TBC
     >>|cRXP_BUY_从他那里购买|r |T133738:0|t[牺牲魔典]|cRXP_BUY_和|r |T133738:0|t[吞噬暗影魔典]|cRXP_BUY_|r
     .collect 16351,1,9220,1 --Collect Grimoire of Sacrifice (x1)
     .collect 16357,1,9220,1 --Collect Grimoire of Consume Shadows (x1)
-    .target 欧玛利·萨普纳波
+    .target Torian
     .train 20381,1
 step << Warlock TBC
     #optional
@@ -6410,7 +6410,7 @@ step << Warlock TBC
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_托利安|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[牺牲魔典]|cRXP_BUY_从他那里|r
     .collect 16351,1,9220,1 --Collect Grimoire of Sacrifice (x1)
-    .target 灼烧小鬼
+    .target Torian
     .train 20381,1
 step << Warlock TBC
     #optional
@@ -6537,7 +6537,7 @@ step << !Troll !Orc
 step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨尔|r 对话
-    >>|cRXP_WARN_This is a prerequisite quest for Ragefire Chasm. Skip this step if you do not wish to do it|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_这是怒焰裂谷的前置任务。如果你不想做，可以跳过此步|r
     .accept 5726 >>接受任务 隐藏的敌人
     .target 萨尔
     .dungeon RFC
@@ -6548,7 +6548,7 @@ step
 step
     .goto Durotar,53.08,9.19
     >>在骷髅石击杀|cRXP_ENEMY_火刃氏族|r 小怪，直到掉落|cRXP_LOOT_军官的徽章|r
-    >>|cRXP_WARN_This is a prerequisite quest for Ragefire Chasm. Skip this step if you do not wish to do it|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_这是怒焰裂谷的前置任务。如果你不想做，可以跳过此步|r
     .complete 5726,1 --Lieutenant's Insignia (1)
     .isOnQuest 5726
     .dungeon RFC
@@ -8994,7 +8994,7 @@ step << Warlock TBC
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_托利安|r 对话
     >>|cRXP_BUY_购买|r |T133738:0|t[折磨魔典 (等级2)]|cRXP_BUY_从他那里|r
     .collect 16346,1,496,1 --Grimoire of Torment Rank 2
-    .target 杀死 灵岩巨人
+    .target Torian
     .train 20317,1
 step << Warlock TBC
     #optional

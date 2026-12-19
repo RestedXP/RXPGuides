@@ -7,7 +7,7 @@ RXPGuides.RegisterGuide([[
 #name 14-16级 贫瘠之地
 #version 7
 #subgroup RXP TBC Survival Guide 1-30
-#next 16-18 幽魂之地
+#next 16-18 Ghostlands
 
 step << BloodElf/Undead
     #completewith next
@@ -33,8 +33,8 @@ step << BloodElf/Undead
 step << BloodElf/Undead
     .goto Durotar,55.94,74.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_沃纳尔|r 对话
-    >>|cRXP_WARN_这是一个低等级任务，奖励10个|r |T134712:0|t[Really Sticky Glue] |cRXP_WARN_（对敌方的造成10秒的瞬间束缚）。这在危险情况下非常有价值，可以救你的生命！|r
-    >>|cRXP_WARN_如果你不想获得它，请跳过此步骤|r
+    >>|cRXP_WARN_This is a low level quest that rewards 10x|r |T134712:0|t[Really Sticky Glue] |cRXP_WARN_(10 second instant root on enemy). This is extremely valuable when in dangerous situations, it could save your life!|r
+    >>|cRXP_WARN_Skip this step if you do not wish to get it|r
     .accept 818 >>接受任务 沃纳尔大师
     .target 沃纳尔大师
 step << BloodElf/Undead
@@ -57,7 +57,7 @@ step << BloodElf/Undead
 step << BloodElf/Undead
     .goto Durotar,55.94,74.40
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_沃纳尔|r 对话
-    >>|cRXP_WARN_如果你不想获得它，请跳过此步骤|r
+    >>|cRXP_WARN_Skip this step if you do not wish to get it|r
     .turnin 818 >>交任务 沃纳尔大师
     .target 沃纳尔大师
     .isQuestComplete 818
@@ -560,7 +560,7 @@ step << skip --Orc Rogue/Troll Rogue
 	>>杀死 |cRXP_ENEMY_塔赞|r。从他身上拾取战利品 |cRXP_LOOT_背包|r
     >>|cRXP_WARN_他会在山上来回巡逻|r
 	.complete 1963,1 --Tazan's Satchel (1)
-    .unitscan 督工格林加尔
+    .unitscan Tazan
 step
     #label BaronLongshore
     #loop
@@ -593,7 +593,7 @@ step << skip --Orc Rogue/Troll Rogue
 	>>杀死 |cRXP_ENEMY_塔赞|r。从他身上拾取战利品 |cRXP_LOOT_背包|r
     >>|cRXP_WARN_他会在山上来回巡逻|r
 	.complete 1963,1 --Tazan's Satchel (1)
-    .unitscan +莫尔葛空间主宰
+    .unitscan Tazan
 step
     .goto The Barrens,62.68,36.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_加兹鲁维|r 对话
@@ -1272,7 +1272,7 @@ step << Hunter
 step
     .goto Orgrimmar,31.74,37.82
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_萨尔|r 对话
-    >>|cRXP_WARN_This is a prerequisite quest for Ragefire Chasm. Skip this step if you do not wish to do it|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_这是怒焰裂谷的前置任务。如果你不想做，可以跳过此步|r
     .accept 5726 >>接受任务 隐藏的敌人
     .target 萨尔
     .dungeon RFC
@@ -1283,7 +1283,7 @@ step
 step
     .goto Durotar,53.08,9.19
     >>在骷髅石击杀|cRXP_ENEMY_火刃氏族|r 小怪，直到掉落|cRXP_LOOT_军官的徽章|r
-    >>|cRXP_WARN_This is a prerequisite quest for Ragefire Chasm. Skip this step if you do not wish to do it|r (NOT TRANSLATED IN :zhCN YET)
+    >>|cRXP_WARN_这是怒焰裂谷的前置任务。如果你不想做，可以跳过此步|r
     .complete 5726,1 --Lieutenant's Insignia (1)
     .isOnQuest 5726
     .dungeon RFC

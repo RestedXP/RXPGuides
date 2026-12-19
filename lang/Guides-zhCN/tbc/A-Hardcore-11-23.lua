@@ -7,7 +7,7 @@ RXPGuides.RegisterGuide([[
 #subgroup RXP 生存指南 1-20级
 #name 12-14 黑海岸
 #displayname 11-14 黑海岸 << NightElf
-#next 14-20 秘血岛
+#next 14-20 Bloodmyst Isle
 
 step
 #optional
@@ -441,7 +441,7 @@ step
     .goto Darkshore,33.03,48.13,0
     >>击杀|cRXP_ENEMY_黑海岸蛇颈龙|r并从它们身上拾取|cRXP_LOOT_眼睛|r
     .complete 1001,1
-    .mob 在奥特兰克山脉刷杀 辛迪加间谍，同时为血色修道院寻找队伍
+    .mob Darkshore Thresher
 step
 #map Darkshore
     .goto Felwood,13.63,21.44
@@ -503,7 +503,7 @@ step
     .goto Darkshore,40.17,28.76,0
     >>击杀|cRXP_ENEMY_黑海岸蛇颈龙|r并从它们身上拾取|cRXP_LOOT_眼睛|r
     .complete 1001,1
-    .mob 杀死 驯犬者洛克希、赫洛德、大检察官怀特迈恩 和 血色十字军指挥官莫格莱尼
+    .mob Darkshore Thresher
 step
     #optional
     #completewith HSAuber
@@ -530,12 +530,12 @@ step << NightElf
     >>击杀 |cRXP_ENEMY_月夜猛虎|r 和 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取他们的 |cRXP_LOOT_牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
-    .mob 拾取战利品 泰坦神话
+    .mob Moonstalker
 step
     #completewith bears1
     >>击杀 |cRXP_ENEMY_狂暴蓟熊|r
     >>|cRXP_WARN_小心，它们会施放|r |T135914:0|t[狂犬病] |cRXP_WARN_如果你没有足够快击杀它们（瞬发近战：在 10 分钟内减少所有生命恢复 50%）|r
-    >>|cRXP_WARN_现在不必特意完成此任务。你稍后会完成它|r
+    >>|cRXP_WARN_Don't go out of your way to complete this quest now. You will finish it later|r
     .complete 2138,1 -- Rabid Thistle Bear slain (20)
     .mob 狂暴蓟熊
 step
@@ -589,7 +589,7 @@ step << NightElf
     >>击杀 |cRXP_ENEMY_月夜猛虎|r 和 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取他们的 |cRXP_LOOT_牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
-    .mob 月夜猛虎
+    .mob Moonstalker
 step
     .goto 1439,47.314,48.676
     >>前往 |cRXP_PICK_神秘的红色水晶|r 处
@@ -633,7 +633,7 @@ step << !Draenei !Warlock
     #completewith CliffspringRiverSample
     >>击杀 |cRXP_ENEMY_狂暴蓟熊|r
     >>|cRXP_WARN_小心，它们会施放|r |T135914:0|t[狂犬病] |cRXP_WARN_如果你没有足够快击杀它们（瞬发近战：在 10 分钟内减少所有生命恢复 50%）|r
-    >>|cRXP_WARN_不要为了现在就完成你的这个任务而费力。你之后会完成它|r
+    >>|cRXP_WARN_Don't go out of your way to complete this quest now. You will finish it later|r
     .complete 2138,1 -- Rabid Thistle Bear slain (20)
     .mob 狂暴蓟熊
 step << !Draenei !Warlock
@@ -784,7 +784,7 @@ step << NightElf
     >>击杀 |cRXP_ENEMY_月夜猛虎|r 和 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取他们的 |cRXP_LOOT_牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
-    .mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 治安官雷德帕斯 对话
+    .mob Moonstalker
 step
     #optional
     #completewith FurbolgsComplete
@@ -885,7 +885,7 @@ step << NightElf
     >>击杀 |cRXP_ENEMY_月夜猛虎|r 和 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取他们的 |cRXP_LOOT_牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
-    .mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 尼艾丝队长 对话
+    .mob Moonstalker
 step
     #sticky
     #label bears1A
@@ -943,7 +943,7 @@ step
 step << !Draenei !Warlock
 #map Darkshore
     #completewith next
-    .goto Felwood,27.70,10.03,80 >> 返回巴莎兰
+    .goto Felwood,27.70,10.03,80 >> Return to Bashal'Aran
     .subzoneskip 446 -- bashal'aran
 step << !Draenei !Warlock
     #label NEFangs
@@ -965,7 +965,7 @@ step << NightElf
     >>击杀 |cRXP_ENEMY_月夜猛虎|r 和 |cRXP_ENEMY_月夜猛虎幼崽|r。拾取他们的 |cRXP_LOOT_牙齿|r
     .complete 1002,1 -- Moonstalker Fang (6)
     .mob 月夜猛虎幼崽
-    .mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 尼艾丝队长 对话
+    .mob Moonstalker
 step << NightElf
 #map Darkshore
     .isQuestComplete 1002
@@ -1105,7 +1105,7 @@ step << Rogue
 step << Draenei/Warlock
 #map Darkshore
     #completewith next
-    .goto Felwood,27.70,10.03,80 >> 返回巴莎兰
+    .goto Felwood,27.70,10.03,80 >> Return to Bashal'Aran
     .subzoneskip 446 -- bashal'aran
 step << Draenei/Warlock
     .isQuestComplete 957
@@ -1118,7 +1118,7 @@ step << Draenei/Warlock
     .use 12350 >>|cRXP_WARN_使用|r |T134865:0|t[空的水样试管] |cRXP_WARN_在峭壁之泉河的河底使用|r
     .complete 4762,1 --Cliffspring River Sample (1)
 step << Draenei/Warlock
-    .hs >> 使用炉石回到Exodar << Draenei
+    .hs >> Hearth to Exodar << Draenei
     .hs >> 将炉石使用回铁炉堡 << Warlock
     .zoneskip The Exodar << Draenei
     .zoneskip Ironforge << Warlock
@@ -1177,8 +1177,8 @@ RXPGuides.RegisterGuide([[
 << Alliance
 #group RXP 燃烧的远征 生存指南 (联盟)
 #subgroup RXP 生存指南 1-20级
-#name 14-20 秘血岛
-#next 20-21级 黑海岸
+#name 14-20 Bloodmyst Isle
+#next 20-21 黑海岸
 
 step << Druid
     .goto Azuremyst Isle,24.450,54.556
@@ -1243,7 +1243,7 @@ step
     >>|cRXP_BUY_购买以下物品，以便稍后在秘血岛更快地交任务：|r
     >>|cRXP_WARN_如果你不想这样做，或者无法完成，可以跳过此步骤|r
     >>|T134082:0|t[辐射水晶碎片]
-    >>|T135144:0|t[强效魔法杖] << Warlock/Priest/Mage
+    >>|T135144:0|t[Greater Magic Wand] << Warlock/Priest/Mage
     .collect 23984,10,9641,1 -- Irradiated Crystal Shard (10)
     .collect 11288,1 << Warlock/Priest/Mage --Greater Magic Wand (1)
     .target 拍卖师伊蕾萨
@@ -1265,26 +1265,26 @@ step
     .target 斯泰法努斯
 step << !Draenei
     #completewith next
-    .subzone 3573 >> 前往奥德修斯营地
+    .subzone 3573 >> Travel to Odesyus' Landing
 step << !Draenei
     .goto Azuremyst Isle,47.038,70.206
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_海军上将奥德修斯|r 对话
-    >>|cRXP_WARN_这个任务将显示为灰色。这是解锁秘血岛中的任务链所必需的|r
+    >>|cRXP_WARN_This quest will be gray. It is required to unlock a quest chain in Bloodmyst Isle|r
     .accept 9506 >> 接受任务 第三类接触
     .target 海军上将奥德修斯
 step << !Draenei
     .goto Azuremyst Isle,58.607,66.372
 	>>拾取小笼子上的 |cRXP_LOOT_航海地图|r
-    >>|cRXP_WARN_避免浪费时间击杀 |cRXP_ENEMY_地精|r 如果可以的话|r
+    >>|cRXP_WARN_Avoid wasting time killing the |cRXP_ENEMY_Goblins|r if you can|r
     .complete 9506,2 --Collect Nautical Map (x1)
 step << !Draenei
     .goto Azuremyst Isle,59.578,67.648
 	>>拾取小箱子上的 |cRXP_LOOT_航海罗盘|r
-    >>|cRXP_WARN_尽量避免浪费时间击杀 |cRXP_ENEMY_地精|r 如果可以的话|r
+    >>|cRXP_WARN_Avoid wasting time killing the |cRXP_ENEMY_Goblins|r if you can|r
     .complete 9506,1 --Collect Nautical Compass (x1)
 step << !Draenei
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_海军上将奥德修斯|r 对话
-    >>|cRXP_WARN_此任务将显示为灰色。它是解锁秘血岛中的任务链所必需的|r
+    >>|cRXP_WARN_This quest will be gray. It is required to unlock a quest chain in Bloodmyst Isle|r
     .turnin 9506 >> 交任务 第三类接触
     .target 海军上将奥德修斯
     .goto Azuremyst Isle,47.038,70.206
@@ -1694,7 +1694,7 @@ step
     .goto Bloodmyst Isle,61.24,48.37,40,0
     .goto Bloodmyst Isle,61.40,43.51,40,0
     .goto Bloodmyst Isle,63.36,47.93,40,0
-    .xp 16-4380 >>升级直到离16级还差4380点经验(9220/13600+)
+    .xp 16-4380 >>Grind until you are 4380xp away from level 16 (9220/13600+)
     .mob 怒鳞掠夺者
     .mob 怒鳞巫师
     --3230 from quests at blood watch
@@ -1747,7 +1747,7 @@ step
     .goto Bloodmyst Isle,61.24,48.37,40,0
     .goto Bloodmyst Isle,61.40,43.51,40,0
     .goto Bloodmyst Isle,63.36,47.93,40,0
-    .xp 16-1150 >>升级直到离16级还差1150点经验(12450/13600+)
+    .xp 16-1150 >>Grind until you are 1150xp away from level 16 (12450/13600+)
     .mob 怒鳞掠夺者
     .mob 怒鳞巫师
 step
@@ -1837,16 +1837,16 @@ step << Rogue
     .goto The Exodar,73.625,84.814,10,0
     .goto The Exodar,69.945,90.749,10,0
     .goto The Exodar,63.363,58.999,0
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_埃尔洛米|r 和 |cRXP_FRIENDLY_温恩|r 对话
-    >>|cRXP_WARN_根据你拥有的金钱购买以下任何物品：|r
-    >>|cRXP_WARN_2 x|r |T133052:0|t[锤子] |cRXP_WARN_来自|r |cRXP_FRIENDLY_埃尔洛米|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Ellomin|r and |cRXP_FRIENDLY_Ven|r
+    >>|cRXP_WARN_Depending how much money you have, buy any of the following items:|r
+    >>|cRXP_WARN_2 x|r |T133052:0|t[Hammer] |cRXP_WARN_from|r |cRXP_FRIENDLY_Ellomin|r
     >>|cRXP_WARN_或者|r
-    >>|cRXP_WARN_2 x|r |T135343:0|t[战士阔剑] |cRXP_WARN_来自|r |cRXP_FRIENDLY_温恩|r
-    >>|cRXP_WARN_最好使用 2 x|r |T133052:0|t[锤子]
-    >>|cRXP_WARN_或者检查拍卖行中是否有更好或更便宜的武器|r
+    >>|cRXP_WARN_2 x|r |T135343:0|t[Scimitar] |cRXP_WARN_from|r |cRXP_FRIENDLY_Ven|r
+    >>|cRXP_WARN_Ideally run 2 x|r |T133052:0|t[Hammer]
+    >>|cRXP_WARN_Alternatively, check the Auction House for better/cheaper weapons|r
     .collect 2028,1 --Hammer (1)
     .target 埃尔洛米 <钝器商人>
-    .target 交任务 溺亡的哀伤
+    .target Ven
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<9.58
     --not adding .money tag to this step. user could have less silver than vendor wep but cheaper ones may exist on the AH
 step << Rogue
@@ -1857,15 +1857,15 @@ step << Rogue
     .goto The Exodar,73.625,84.814,10,0
     .goto The Exodar,69.945,90.749,10,0
     .goto The Exodar,63.363,58.999,0
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_埃尔洛米|r 和 |cRXP_FRIENDLY_温恩|r 对话
-    >>|cRXP_WARN_根据你有多少金币购买以下物品：|r
-    >>|cRXP_WARN_2 x|r |T133052:0|t[锤子] |cRXP_WARN_来自|r |cRXP_FRIENDLY_埃尔洛米|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Ellomin|r and |cRXP_FRIENDLY_Ven|r
+    >>|cRXP_WARN_Depending how much money you have, buy any of the following items:|r
+    >>|cRXP_WARN_2 x|r |T133052:0|t[Hammer] |cRXP_WARN_from|r |cRXP_FRIENDLY_Ellomin|r
     >>|cRXP_WARN_或者|r
-    >>|cRXP_WARN_2 x|r |T135343:0|t[战士阔剑] |cRXP_WARN_来自|r |cRXP_FRIENDLY_温恩|r
-    >>|cRXP_WARN_Ideally run 2 x|r |T133052:0|t[锤子]
+    >>|cRXP_WARN_2 x|r |T135343:0|t[Scimitar] |cRXP_WARN_from|r |cRXP_FRIENDLY_Ven|r
+    >>|cRXP_WARN_Ideally run 2 x|r |T133052:0|t[Hammer]
     .collect 2028,1 --Hammer (1)
     .target 埃尔洛米 <钝器商人>
-    .target 交任务 水下宝藏
+    .target Ven
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<9.58
 step << Warrior/Paladin/Shaman
 #ah
@@ -2688,7 +2688,7 @@ step
     .complete 9687,1 --Collect Dragon Bone (x8)
 step
     #completewith next
-    .subzone 3598 >> 返回 龙痕岛
+    .subzone 3598 >> Return to Wyrmscar Island
 step
     .isOnQuest 9687
     .goto Bloodmyst Isle,74.7,33.7
@@ -2843,8 +2843,8 @@ step
     .goto Bloodmyst Isle,73.129,20.587
     >>击杀 |cRXP_ENEMY_刺喉|r
     >>|cRXP_ENEMY_刺喉|r |cRXP_WARN_是一名20级精英怪，大约需要35秒才会降落|r
-    >>|cRXP_WARN_他施放|r |T135805:0|t[Flame 呼吸] |cRXP_WARN_（前方扇形） 和|r |T132111:0|t[Terrifying Roar] |cRXP_WARN_（5秒恐惧）|r
-    >>|cRXP_WARN_除非你的队伍中还有治疗者，否则请勿尝试此任务|r
+    >>|cRXP_WARN_He casts|r |T135805:0|t[Flame Breath] |cRXP_WARN_(Frontal cone) and|r |T132111:0|t[Terrifying Roar] |cRXP_WARN_(5 second duration fear)|r
+    >>|cRXP_WARN_Do NOT attempt this quest unless you also have a healer in your group|r
     >>|cRXP_WARN_记得在需要时对自己或队友施放|r |T135923:0|t[纳鲁的赐福] |cRXP_WARN_|r << Draenei
     .complete 9689,1 --Kill Razormaw (x1)
     .mob 刺喉
@@ -2872,7 +2872,7 @@ step
     .goto Bloodmyst Isle,23.8,56.0,70,0
     .goto Bloodmyst Isle,23.8,60.8,70,0
     >>击杀 |cRXP_ENEMY_炎鹰火法师|r 和 |cRXP_ENEMY_炎鹰防御者|r
-    >>|cRXP_WARN_如果你已经是20级，跳过此步骤|r
+    >>|cRXP_WARN_Skip this step if you are already level 20|r
     .complete 9746,1 --Kill Sunhawk Pyromancer (x10)
     .mob 炎鹰火法师
     .complete 9746,2 --Kill Sunhawk Defender (x10)
@@ -2882,7 +2882,7 @@ step
     #requires level20
 step
     #completewith next
-    .subzone 3584 >> 返回秘血岗哨
+    .subzone 3584 >> Return to Blood Watch
 step
     .isQuestComplete 9649
     .goto Bloodmyst Isle,56.428,56.817
@@ -2929,7 +2929,7 @@ step
 step
     #optional
     #sticky
-    .abandon 9746 >> 放弃任务 精疲力尽
+    .abandon 9746 >> Abandon Limits of Physical Exhaustion
 step << NightElf Hunter/Shaman/Mage/Warrior/Priest
     #completewith next
     .goto The Exodar,73.682,53.701,15 >> 进入埃索达
@@ -3051,7 +3051,7 @@ step << Dwarf Warrior
     .money <0.8806
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.26
-    .target 暗炉隧道工
+    .target Ven
 step << Dwarf Warrior
     #optional
     .equip 16,926 >> |cRXP_WARN_装备|r |T135423:0|t[大型战斧]
@@ -3132,7 +3132,7 @@ step << Shaman
     .bindlocation 3584,1
 step << Shaman
     #completewith next
-    .subzone 3584 >> 返回秘血岗哨
+    .subzone 3584 >> Return to Blood Watch
 step << Shaman
     .goto Bloodmyst Isle,57.680,53.875
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_兰度|r 对话
@@ -3295,8 +3295,8 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #group RXP 燃烧的远征 生存指南 (联盟)
-#subgroup RXP 生存 指南 20-32
-#name 20-21级 黑海岸
+#subgroup RXP Survival Guide 20-32
+#name 20-21 黑海岸
 #next 21-23级 灰谷
 
 step
@@ -3350,14 +3350,14 @@ step << Warlock
 #optional
 .dungeon !DM
     .goto StormwindClassic,39.834,54.360
-    +进入 The Stockades。你现在将"幽灵炉石"传送到黑海岸
+    +Zone into The Stockades. You will now "Ghetto Hearth" to Darkshore
     .zoneskip Stormwind City,1
 step << Warlock
 #optional
 .dungeon !DM
     .goto StormwindClassic,39.834,54.360
-    .zone Darkshore>> "幽灵炉石"至黑海岸。为此，进入 The Stockades，然后将下面的链接复制粘贴到聊天。等待1分钟倒计时
-    .link /run InviteUnit("aa");C_Timer.After(1,function() LeaveParty() end) >> 点击这里
+    .zone Darkshore>> Ghetto Hearth to Darkshore. To do this, enter The Stockades, then copy paste the link below into chat. Wait out the 1 minute countdown
+    .link /run InviteUnit("aa");C_Timer.After(1,function() LeaveParty() end) >> CLICK HERE
 
 --Continued below is .dungeon DM only
 step
@@ -3386,7 +3386,7 @@ step << Paladin/Warrior
     .vendor 1441 >>|cRXP_BUY_向他购买|r |T135329:0|t[刽子手之剑] |cRXP_BUY_（如果有货且你买得起）|r
     >>|cRXP_WARN_或者你也可以稍后去拍卖行看看是否有更好或更便宜的替代品|r
     .collect 4818,1 --Collect Executioner's Sword (1)
-    .target |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 流放者马特克 对话
+    .target Brak Durnad
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
 step << Paladin/Warrior
 .dungeon DM
@@ -3396,7 +3396,7 @@ step << Paladin/Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与里面的 |cRXP_FRIENDLY_布拉克·唐纳德|r 对话
     .vendor 1441 >>|cRXP_BUY_如果有而且你也买得起的话，|r|cRXP_BUY_向他购买一把 |r |T135329:0|t[刽子手之剑]
     .collect 4818,1 --Collect Executioner's Sword (1)
-    .target 索格伦
+    .target Brak Durnad
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<15.8
 step << Paladin/Warrior
 .dungeon DM
@@ -3473,9 +3473,9 @@ step << NightElf/Draenei
     .goto Wetlands,2.433,78.689,-1
     .goto Ironforge,17.089,83.373,-1
     .zone Ironforge >>使用角色脱困自助功能直接跳转到铁炉堡。你需要先在指定位置下线，然后用另一个角色进入帮助菜单 (或者把下面的脱困链接粘贴到浏览器中)，向下滚动找到自助服务。选择你的角色并点击移动。如果无法成功脱困，请跳过此步骤，沿着山脉游泳前往西部荒野
-    .link https://www.youtube.com/watch?v=oVoxsr4zcg4 >> |cRXP_WARN_点击此处查看视频演示|r
-    .link https://us.battle.net/support/en/help/product/wow/197/834/solution >> |cRXP_WARN_点击此处获取美服解卡链接|r
-    .link https://eu.battle.net/support/en/article/32275 >> |cRXP_WARN_点击此处获取欧服解卡链接|r
+    .link https://www.youtube.com/watch?v=oVoxsr4zcg4 >> |cRXP_WARN_Click here for video reference|r
+    .link https://us.battle.net/support/en/help/product/wow/197/834/solution >> |cRXP_WARN_Click here for the unstuck link for US servers|r
+    .link https://eu.battle.net/support/en/article/32275 >> |cRXP_WARN_Click here for the unstuck link for EU servers|r
     .subzoneskip 809 --IF Gates
     .subzoneskip 2257 --Deeprun Tram
     .zoneskip Elwynn Forest
@@ -3856,10 +3856,10 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_"剃刀"雷吉克|r 和 |cRXP_FRIENDLY_马迪亚斯·肖尔|r 对话
     .accept 2281 >> 接受任务 赤脊山的联络员
     .goto StormwindClassic,75.76,60.35
-    .target |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 迷失者塞尔杜林 对话
+    .target +Renzik "The Shiv"
     .accept 2360 >> 接受任务马迪亚斯和迪菲亚盗贼
     .goto StormwindClassic,75.78,59.84
-    .target 接受任务化解灾难
+    .target +Master Mathias Shaw
 step << Human Rogue
 .dungeon DM
     .isOnQuest 2281,2360
@@ -3897,7 +3897,7 @@ step << Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
     .turnin 2281 >> 交任务 赤脊山的联络员
     .accept 2282 >> 接受任务 奥瑟尔伐木场
-    .target +被激怒的石元素
+    .target Lucius
 step << Rogue
 .dungeon DM
     .isOnQuest 65
@@ -3905,7 +3905,7 @@ step << Rogue
     .goto Redridge Mountains,26.48,45.34
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与楼上里面的 |cRXP_FRIENDLY_黑衣威利|r 对话
     .turnin 65 >> 交任务 迪菲亚兄弟会
-	.target 完成 这个步骤，在行走于 Rock Elementals 和 Troggs 之间时
+	.target Wiley the Black
 step << Rogue
 .dungeon DM
     #completewith next
@@ -3925,7 +3925,7 @@ step << Rogue
 step << Rogue
 .dungeon DM
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_卢修斯|r 对话
-	.target 击杀 Stonevault Bonesnappers 和 Stonevault Shamans。拾取它们的 精铁碎片
+	.target Lucius
     .goto Redridge Mountains,28.07,52.02
     .turnin 2282 >> 交任务 奥瑟尔伐木场
 step << Rogue
@@ -3941,7 +3941,7 @@ step << Rogue
     >>这个任务是必须完成的，关系到你的|cRXP_WARN_ |T132290:0|t[毒药]|r
     .turnin 2360 >> 交任务 马迪亚斯和迪菲亚盗贼
     .accept 2359 >> 接受任务 克拉文之塔
-    .target +被激怒的石元素
+    .target Agent Kearnen
 step << Rogue
 .dungeon DM
     #label TowerKey
@@ -3958,7 +3958,7 @@ step << Rogue
     >>|cRXP_WARN_小心，他伤害很高。如果你的|r |T132320:0|t[潜行] |cRXP_WARN_被打破，立刻使用|r |T132307:0|t[疾跑] |cRXP_WARN_并逃离|r
     .complete 2359,2 --Collect Defias Tower Key (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> 点击此处查看视频指南
-    .mob 石窟断骨者
+    .mob Malformed Defias Drone
 step << Rogue
 .dungeon DM
     #optional
@@ -3978,8 +3978,8 @@ step << Rogue
     >>|cRXP_WARN_注意，如果你需要跑出塔楼，|cRXP_ENEMY_丑陋的迪菲亚懒汉|r 和 |cRXP_ENEMY_迪菲亚苦工|r 可能会在塔楼入口处|r
     .complete 2359,1 --Collect Klaven Mortwake's Journal (x1)
     .link https://www.youtube.com/watch?v=5sIew15IcG0 >> 点击此处查看视频指南
-    .mob 石窟萨满祭司
-    .mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 迷失者塞尔杜林 对话
+    .mob Defias Tower Patroller
+    .mob Defias Tower Sentry
 step << !Dwarf Rogue
 .dungeon DM
     #sticky
@@ -4074,12 +4074,12 @@ step << Rogue
 step << Rogue
 .dungeon DM
     .goto Stormwind City,78.2,58.8
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与建筑物底层的 |cRXP_FRIENDLY_贾斯伯·菲尔|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与建筑一层的 |cRXP_FRIENDLY_贾斯伯·菲尔|r 对话
     >>从他那里购买制作 |T132273:0|t[|cRXP_FRIENDLY_速效毒药|r] 和 |T132331:0|t[|cRXP_FRIENDLY_消失|r] 所需的材料
     .collect 3371,20 --Empty Vial (20)
     .collect 2928,20 -Dust of Decay (20)
     .collect 5140,20 --Flash Powder (20)
-    .target 杀死 Stonevault Bonesnappers 和 Stonevault Shamans，拾取他们的战利品 精铁碎片
+    .target Jasper Fel
 step << Rogue
 .dungeon DM
     >>打开你的法术书，在通用选项卡中找到 |T136242:0|t[|cRXP_FRIENDLY_毒药|r] 技能。打开它并制作20份速效毒药。|cRXP_WARN_记得在战斗中始终将毒药涂在你的两把武器上|r
@@ -4671,12 +4671,12 @@ step << Druid
 step << Druid
     .isOnQuest 6124
     .goto Darkshore,41.0,79.6
-    .use 15826 >>|cRXP_WARN_向南移动，同时使用|r |T132801:0|t[Curative Animal Salve] |cRXP_WARN_对|r |cRXP_FRIENDLY_生病的鹿|r
+    .use 15826 >>|cRXP_WARN_Head south while using the|r |T132801:0|t[Curative Animal Salve] |cRXP_WARN_on|r |cRXP_FRIENDLY_Sickly Deer|r
     .complete 6124,1 -- Sickly Deer cured (10)
-    .target 卢希恩·枪穗
+    .target Sickly Deer
 step
     #completewith next
-    .goto 1439,35.429,76.566,120 >> 前往南方的黑海岸
+    .goto 1439,35.429,76.566,120 >> Travel to southern Darkshore
 step
     .goto 1439,35.429,76.566,0
     .goto 1439,35.429,76.566,60,0
@@ -4800,7 +4800,7 @@ step
     .goto Felwood,27.96,55.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_克罗尼亚·恒影|r 对话来开启护送任务
     >>|cRXP_WARN_如果他不在那里就跳过这一步。他最多需要25分钟才会重新刷新|r
-	.target 接受任务这下麻烦了
+	.target Kerlonian Evershade
     .accept 5321 >> 接受任务 苏醒者已醒
 step
     .isOnQuest 5321
@@ -4820,7 +4820,7 @@ step
     .isOnQuest 5321
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_利拉迪斯·月河|r 对话
-	.target 击杀 法姆雷托守护者，拾取其 镣铐
+	.target Liladris Moonriver
     .goto Ashenvale,27.26,35.58
     .turnin 5321 >> 交任务 苏醒者已醒
     .isQuestComplete 5321
@@ -4843,7 +4843,7 @@ RXPGuides.RegisterGuide([[
 #version 7
 << Alliance
 #group RXP 燃烧的远征 生存指南 (联盟)
-#subgroup RXP 生存 指南 20-32
+#subgroup RXP Survival Guide 20-32
 #name 21-23级 灰谷
 #next 23-24级 湿地
 
@@ -4926,12 +4926,12 @@ step
     .target 辛德瑞尔·速火
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_哨兵塞恩希尔|r对话
-	.target 哨兵塞恩希尔
+	.target Sentinel Thenysil
     .goto Ashenvale,34.89,49.79
     .accept 1070 >> 接受任务 守卫石爪山
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_法德瑞斯·戈森沙尔|r 对话
-	.target 开始为奥达曼寻找队伍。即使无法找到队伍完成整个副本，你仍然可以完成副本外的一些任务，因为该区域现在在TBC中都是非精英怪
+	.target Faldreas Goeth'Shael
     .goto Ashenvale,35.76,49.10
     .accept 1056 >> 接受任务 石爪峰之旅
 step << Warrior/Paladin
@@ -4981,7 +4981,7 @@ step
 step
 .dungeon WC
     #completewith TravelRatchet
-    +|cRXP_WARN_开始寻找哀嚎洞穴团队的同时完成下一步。很快你就会前往 The Barrens 进入哀嚎洞穴|r
+    +|cRXP_WARN_Begin looking for a Wailing Caverns group while you complete the next step. Very soon you'll be heading to The Barrens to run Wailing Caverns|r
     .zoneskip The Barrens
 step
 .dungeon WC
@@ -5218,7 +5218,7 @@ step
 	.target 瑟瑞希尔
 step
     #completewith next
-    .goto 1440/1,238.100,3163.500,80 >>前往 |cRXP_FRIENDLY_泰洛尼斯的尸体|r
+    .goto 1440/1,238.100,3163.500,80 >>Travel toward |cRXP_FRIENDLY_Teronis' Corpse|r
 step
     .goto Ashenvale,20.31,42.33
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_泰洛尼斯的尸体|r 对话
@@ -5315,7 +5315,7 @@ step
 .dungeon !BFD
     #completewith next
     .goto Ashenvale,14.230,14.618,0
-    .goto 1414/1,885.7229,4139.6807,50 >> 前往黑暗深渊。你将在副本外交还任务
+    .goto 1414/1,885.7229,4139.6807,50 >> Travel to Blackfathom Deeps. You will complete the quest outside the instance
     .subzoneskip 2797--BFD
 step
 .dungeon !BFD
@@ -5442,8 +5442,8 @@ step
 step << !Druid
 #optional
     .goto 1414/1,749.5636,4252.5334
-    .zone Darkshore>> Ghetto Hearth到黑海岸。要做这个，进入黑暗深渊，然后复制粘贴下面的链接到聊天。等待1分钟倒计时
-    .link /run InviteUnit("aa");C_Timer.After(1,function() LeaveParty() end) >> 点击这里
+    .zone Darkshore>> Ghetto Hearth to Darkshore. To do this, enter Blackfathom Deeps, then copy paste the link below into chat. Wait out the 1 minute countdown
+    .link /run InviteUnit("aa");C_Timer.After(1,function() LeaveParty() end) >> CLICK HERE
     .subzoneskip 2797,1 -- BFD (inside and outside instance)
 
 step
@@ -5601,24 +5601,24 @@ step
 step
     .goto Ashenvale,42.50,71.70
     .zone Stonetalon Mountains >> 前往石爪山脉
-    >>|cRXP_WARN_如果你已经达到24级，请跳过 石爪山脉 部分|r
+    >>|cRXP_WARN_Skip the Stonetalon Mountains section if you are already level 24|r
     .xp >24,1
 step
     #completewith wyv1
     >>击杀|cRXP_ENEMY_幼年巨翼双足飞龙|r，拾取|cRXP_LOOT_巨翼双足飞龙的毒囊|r
-	.unitscan 交任务信仰远景
+	.unitscan Young Pridewing
     .complete 1134,1
     .zoneskip Stonetalon Mountains,1
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_凯拉·影矛|r 对话
-	.target 接受任务 信仰前景
+	.target Kaela Shadowspear
     .goto Stonetalon Mountains,59.899,66.844
     .turnin 1070 >> 交任务 守卫石爪山
     .accept 1085 >> 接受任务 守卫石爪山
     .zoneskip Stonetalon Mountains,1
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_加克希姆·尘链|r 对话
-	.target 勘察员雷杜尔
+	.target Gaxim Rustfizzle
     .goto Stonetalon Mountains,59.516,67.146
     .turnin 1085 >> 交任务 守卫石爪山
     .accept 1071 >> 接受任务 侏儒学者
@@ -5651,9 +5651,9 @@ step
     .goto Stonetalon Mountains,66.73,51.91,0
 	>>击杀 |cRXP_ENEMY_风险投资公司砍树工|r 和 |cRXP_ENEMY_风险投资公司樵夫|r
     .complete 1071,1
-    .mob 西格鲁·铁斧
+    .mob +Venture Co. Logger
     .complete 1071,2
-    .mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 加瑞克 对话
+    .mob +Venture Co. Deforester
     .zoneskip Stonetalon Mountains,1
 step
     #requires sr6000
@@ -5670,17 +5670,17 @@ step
     .turnin 1071 >> 交任务 侏儒学者
     .accept 1072 >> 接受任务 老同事
     .accept 1075 >> 接受任务 玛伦的卷轴
-    .target 加瑞克
+    .target Gaxim Rustfizzle
     .zoneskip Stonetalon Mountains,1
 step
     .goto Stonetalon Mountains,54.04,40.09,60,0
     .goto Stonetalon Mountains,53.26,36.83,40,0
     .goto Stonetalon Mountains,54.56,38.12
     >>击杀 |cRXP_ENEMY_巨翼双足飞龙|r 和 |cRXP_ENEMY_雄性巨翼双足飞龙|r。拾取|cRXP_LOOT_巨翼双足飞龙的毒囊|r
-    >>|cRXP_WARN_如果你已经达到24级，请跳过此步骤|r
+    >>|cRXP_WARN_Skip this step if you are already level 24|r
     .xp >24,1
-	.mob |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 迷失者塞尔杜林 对话
-	.mob 交任务化解灾难
+	.mob Pridewing Wyvern
+	.mob Pridewing Consort
     .complete 1134,1
     .zoneskip Stonetalon Mountains,1
 step
@@ -5690,12 +5690,12 @@ step
 step
     .goto Stonetalon Mountains,37.103,8.100
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_守护者奥巴格姆|r对话
-	.target 接受任务为了雅金的摘要前往铁炉堡
+	.target Keeper Albagorm
     .turnin 1056 >> 交任务 石爪峰之旅
     .zoneskip Stonetalon Mountains,1
 step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_泰罗伦|r 对话
-	.target |Tinterface/worldmap/chatbubble_64grey.blp:20|t与 迷失者塞尔杜林 对话
+	.target Teloren
     .goto Stonetalon Mountains,36.438,7.181
     .fp Stonetalon >> 获取石爪山的飞行点
 	.fly Astranaar >> 飞往阿斯特兰纳 << !Warlock
@@ -5703,8 +5703,8 @@ step
 step << Warlock
 .dungeon WC
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_泰罗伦|r 对话
-    >>|cRXP_WARN_如果你之前没有完成 WC，请跳过此步骤|r
-	.target 迷失者塞尔杜林
+    >>|cRXP_WARN_Skip this step if you didn't do WC earlier|r
+	.target Teloren
     .goto Stonetalon Mountains,36.438,7.181
 	.fly Ratchet >> 飞往棘齿城
     .zoneskip Stonetalon Mountains,1
@@ -5750,24 +5750,24 @@ step
 step
     #sticky
     #optional
-    .abandon 1134 >> 放弃任务 石爪山的双足飞龙
+    .abandon 1134 >> Abandon Pridewings of Stonetalon
 step
     #sticky
     #optional
-    .abandon 1070 >> 放弃任务 守卫石爪山
+    .abandon 1070 >> Abandon On Guard in Stonetalon
 step
     #sticky
     #optional
-    .abandon 1056 >> 放弃任务 石爪峰之旅
+    .abandon 1056 >> Abandon Journey to Stonetalon Peak
 step << Warlock
     .isOnQuest 65602
     .goto Ashenvale,34.849,50.868
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_哈尔詹·橡木之心|r 对话
-    >>|cRXP_BUY_购买|r |T135237:0|t[Flint and Tinder] |cRXP_BUY_和|r |T135435:0|t[Simple 木材]
-    >>|cRXP_WARN_你很快会需要这个为了你的夜魔任务|r
+    >>|cRXP_BUY_Buy a|r |T135237:0|t[Flint and Tinder] |cRXP_BUY_and|r |T135435:0|t[Simple Wood]
+    >>|cRXP_WARN_You'll need this for your Incubus quest shortly|r
     .collect 4471,1 --Flint and Tinder (1)
     .collect 4470,1 --Simple Wood (1)
-    .target 里格弗兹
+    .target Haljan Oakheart
 step
     #optional
     #completewith next
@@ -5803,32 +5803,32 @@ step << Warlock
 step << Warlock
     .isOnQuest 65602
     .goto Ashenvale,26.78,22.42
-	>>在桌上拾取 |T135434:0|t[|cRXP_LOOT_未点燃的火把|r]
+	>>Loot the |T135434:0|t[|cRXP_LOOT_Unlit Torch|r] on the table
 	.collect 190307,1 --Collect Unlit Torch (x1)
 step << Warlock
     .isOnQuest 65602
     .goto 1440/1,848.800,3470.900
     >>|cRXP_WARN_在你的法术书常规标签下创建一个|r |T135805:0|t[基础篝火] |cRXP_WARN_|r
-    .use 190307 >> |cRXP_WARN_使用|r |T135434:0|t[|cRXP_LOOT_未点燃的火把|r] |cRXP_WARN_来创建一个|r |T135432:0|t[|cRXP_LOOT_燃烧的火炬|r]
-    >>|cRXP_WARN_如果你在这里无法做到，向西前往 |cRXP_FRIENDLY_塔尔伦|r 并在他身边的营火处点燃它|r
+    .use 190307 >> |cRXP_WARN_Use the|r |T135434:0|t[|cRXP_LOOT_Unlit Torch|r] |cRXP_WARN_to create a|r |T135432:0|t[|cRXP_LOOT_Burning Torch|r]
+    >>|cRXP_WARN_If you are unable to do this here, head west to |cRXP_FRIENDLY_Talen|r and light it at the Campfire beside him|r
     .collect 190308,1 --Collect Burning Torch
     .usespell 818
     .skill cooking,<1,1 -- shows if cooking is >1
 step << Warlock
     .isOnQuest 65602
     .goto 1440/1,848.800,3470.900
-    .use 190307 >>|cRXP_WARN_向西前往 |cRXP_FRIENDLY_塔尔伦|r 并在他身边的营火处使用 |T135434:0|t[|cRXP_LOOT_未点燃的火把|r] 来创建一个|r |T135432:0|t[|cRXP_LOOT_燃烧的火炬|r]
+    .use 190307 >>|cRXP_WARN_Head west to |cRXP_FRIENDLY_Talen|r and use the |T135434:0|t[|cRXP_LOOT_Unlit Torch|r] at the Campfire beside him to create a|r |T135432:0|t[|cRXP_LOOT_Burning Torch|r]
     .collect 190308,1 --Collect Burning Torch
 step << Warlock
     .isOnQuest 65602
     .goto 1440/1,160.600,3806.100
-    .cast 367062 >> |cRXP_WARN_在|r |cRXP_LOOT_Archaeologist's 货车|r |cRXP_WARN_上使用|r |T135432:0|t[|cRXP_PICK_燃烧的火炬|r]
+    .cast 367062 >> |cRXP_WARN_Use the|r |T135432:0|t[|cRXP_LOOT_Burning Torch|r] |cRXP_WARN_on the|r |cRXP_PICK_Archaeologist's Cart|r
     .use 190308
 step << Warlock
     .isOnQuest 65602
     .goto 1440/1,183.700,3819.500,8,0
     .goto 1440/1,164.900,3826.200
-    >>上楼进入房子拾取桌上的 |cRXP_PICK_Wooden Figurine|r
+    >>Head upstairs in the house and loot the |cRXP_PICK_Wooden Figurine|r on the table
     .complete 65602,1 --Wooden Figurine
 
 step
@@ -5852,8 +5852,8 @@ step
     .disablecheckbox
     .complete 1025,1 -- Foulweald Den Watcher slain
     .disablecheckbox
-    .mob 放弃任务能量石。如果你打算再跑一遍奥达曼副本，可以跳过这步。
-    .mob 放弃任务奥达曼的蘑菇。如果你打算再跑一遍奥达曼副本，可以跳过这步。
+    .mob Foulweald Ursa
+    .mob Foulweald Den Watcher
 step
     .goto Ashenvale,49.79,67.21
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哨兵维尔莉妮·星坠|r 对话
@@ -5902,13 +5902,13 @@ step
     .goto 1440/1,-1922.800,2018.800,80,0
     .goto 1440/1,-2566.600,2647.400,80,0
     .goto 1440/1,-2857.300,2542.600,80,0
-    .goto 1440/1,-3294.800,2797.000,80 >> |cRXP_WARN_跟随箭头前往林歌神殿。你将绕过 |cRXP_ENEMY_碎木岗哨|r 确保不会遇到任何|r |cRXP_ENEMY_Splintertree Guards|r
+    .goto 1440/1,-3294.800,2797.000,80 >> |cRXP_WARN_Follow the arrow to get to Forest Song. You will run around |cRXP_ENEMY_Splintertree Post|r to ensure you don't run into any|r |cRXP_ENEMY_Splintertree Guards|r
     .subzoneskip 2358 -- forest song
 step
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_索拉莱斯·远风|r 对话
-    .target 索拉莱斯·远风
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Suralais Farwind|r
+    .target Suralais Farwind
     .goto 1440/1,-3206.800,3003.000
-    .fp Forest Song >>获得林歌神殿的飞行路线
+    .fp Forest Song >>Get the Forest Song Flight Path
     .fly Astranaar >> 飞往阿斯特兰纳
     .zoneskip Ashenvale,1
 step
@@ -5939,7 +5939,7 @@ step
 #optional
     .goto Darkshore,32.44,43.71
     .zone Wetlands >> 乘船前往米奈希尔港
-    >>|cRXP_WARN_在等待米奈希尔港的船期间，提升你的|r |T133971:0|t[烹饪] |cRXP_WARN_技能等级|r
+    >>|cRXP_WARN_Level your|r |T133971:0|t[Cooking] |cRXP_WARN_while waiting for the Menethil Harbor boat|r
     .skill cooking,<1,1
 step
 #optional

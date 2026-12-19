@@ -844,7 +844,7 @@ step
 step
     .goto Redridge Mountains,30.94,47.24
 .target Verner Osgood
->>与|cRXP_FRIENDLY_弗纳·奥斯古|r 对话
+>>与|cRXP_FRIENDLY_弗纳·奥斯古|r交谈
     .accept 118 >>接受任务 马掌
 step
     >>在议政厅内
@@ -948,12 +948,12 @@ step
     #completewith hsLakeshire
     #label WFFP
     .goto Westfall,56.55,52.65
-    .fp Westfall >> 解锁西部荒野飞行路线 << Gnome
+    .fp Westfall >> 开启西部荒野的飞行路径 << Gnome
     .fly Redridge >> 飞往 Redridge
 step
     #requires WFFP
     .goto Redridge Mountains,30.97,47.27
->>与|cRXP_FRIENDLY_弗纳·奥斯古|r 对话
+>>与|cRXP_FRIENDLY_弗纳·奥斯古|r交谈
     .turnin 119 >>交任务 回复弗纳
 .target Verner Osgood
     .accept 122 >>接受任务 雏龙的鳞片
@@ -1061,7 +1061,7 @@ step
 step
     .goto Redridge Mountains,30.98,47.27
 .target Verner Osgood
->>与|cRXP_FRIENDLY_弗纳·奥斯古|r 对话
+>>与|cRXP_FRIENDLY_弗纳·奥斯古|r交谈
     .turnin 122 >>交任务 雏龙的鳞片
 step
     #level 20
@@ -1144,7 +1144,7 @@ step
     .turnin 89 >>交任务 止水湖上的桥
 step
     .goto Redridge Mountains,30.98,47.28
->>与|cRXP_FRIENDLY_弗纳·奥斯古|r 对话
+>>与|cRXP_FRIENDLY_弗纳·奥斯古|r交谈
     .turnin 124 >>交任务 豺狼人的乱吠
 .target Verner Osgood
     .accept 126 >>接受任务 群山中的嚎叫

@@ -21,7 +21,7 @@ step << Warlock
     .goto Elwynn Forest,50.051,42.689
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_丹恩·温斯洛|r 对话
     .vendor >> |cRXP_WARN_出售你的胸甲、衬衣、裤子和靴子，还有你背包里的食物与水。你一共需要10枚铜币|r
-    .target 丹恩·温斯洛
+    .target Dane Winslow
 step << Warlock
     .goto Elwynn Forest,49.873,42.649
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_杜希拉·拉萨雷|r 对话
@@ -127,7 +127,7 @@ step
     >>击杀 |cRXP_ENEMY_幼狼|r 和 |cRXP_ENEMY_森林狼|r。拾取他们的 |cRXP_LOOT_硬狼肉|r
     .complete 33,1 --Collect Tough Wolf Meat (x8)
 	.mob 幼狼
-	.mob 森林狼
+	.mob Timber Wolf
 step
     #label DeleteHS
     #loop

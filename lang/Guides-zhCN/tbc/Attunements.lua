@@ -25,7 +25,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大法师奥图鲁斯|r 对话
     .accept 9824 >> 接受任务 奥术扰动
     .accept 9825 >> 接受任务 幽灵的活动
-    .target 大法师奥图鲁斯
+    .target Archmage Alturus
 step
     #completewith PondReading
     .goto Deadwind Pass,47.710,78.267
@@ -35,10 +35,10 @@ step
     #completewith Reading2
     >>击杀卡拉赞周围的 |cRXP_ENEMY_幽灵|r，拾取它们掉落的 |cRXP_LOOT_幽灵精华|r
     .complete 9825,1 -- Ghostly Essence (10)
-    .mob 不死的看守者
-    .mob 被诅咒的灵魂
-    .mob 不安宁的阴影
-    .mob 哀嚎的鬼怪
+    .mob Unliving Caretaker
+    .mob Damned Soul
+    .mob Restless Shade
+    .mob Wailing Spectre
 step
     #label PondReading
     .goto Deadwind Pass,42.910,78.275
@@ -75,10 +75,10 @@ step
     .goto Deadwind Pass,42.91,78.27,70,0
     >>击杀卡拉赞周围的 |cRXP_ENEMY_幽灵|r，拾取它们掉落的 |cRXP_LOOT_幽灵精华|r
     .complete 9825,1 -- Ghostly Essence (10)
-    .mob 不死的看守者
-    .mob 被诅咒的灵魂
-    .mob 不安宁的阴影
-    .mob 哀嚎的鬼怪
+    .mob Unliving Caretaker
+    .mob Damned Soul
+    .mob Restless Shade
+    .mob Wailing Spectre
 step
     #label Kara1
     .goto Deadwind Pass,47.0,75.6
@@ -86,7 +86,7 @@ step
     .turnin 9824 >> 交任务 奥术扰动
     .turnin 9825 >> 交任务 幽灵的活动
     .accept 9826 >> 接受任务 联络达拉然
-    .target 大法师奥图鲁斯
+    .target Archmage Alturus
 step
     #completewith next
     .zone Alterac Mountains >> 前往奥特兰克山脉
@@ -95,7 +95,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大法师塞德瑞克|r 对话
     .turnin 9826 >> 交任务 联络达拉然
     .accept 9829 >> 接受任务 卡德加
-    .target 大法师 Cedric
+    .target Archmage Cedric
 step
     #completewith next
     .zone Shattrath City >> 前往沙塔斯城
@@ -114,7 +114,7 @@ step
     >>|cRXP_WARN_在你击杀 |cRXP_ENEMY_摩摩尔|r 之后，打开地上的 |cRXP_PICK_奥术容器|r 并召唤出|r |cRXP_ENEMY_第一块碎片的守护者|r
     >>击杀 |cRXP_ENEMY_第一块碎片的守护者|r。拾取 |cRXP_LOOT_第一块钥匙碎片|r
     .complete 9831,1 -- First Key Fragment (1)
-    .mob 第一块碎片的守护者
+    .mob First Fragment Guardian
 step
     #completewith next
     .zone Shattrath City >> 前往沙塔斯城
@@ -130,18 +130,18 @@ step << !Druid
     .skill riding,225,1
     .goto Shadowmoon Valley,37.6,56.0,0 << Alliance
     .goto Shadowmoon Valley,29.2,29.4,0 << Horde
-    .target 拉瑟尔·火须 << Alliance
-    .target 伊尔萨·枪酒 << Alliance
-    .target 达玛·蛮鬃 << Horde
-    .target 欧尔洛克 << Horde
+    .target Brunn Flamebeard << Alliance
+    .target Ilsa Blusterbrew << Alliance
+    .target Dama Wildmane << Horde
+    .target Olrokk << Horde
 step
     >>你现在必须完成蒸汽地窟和禁魔监狱。这两个副本先打哪一个都可以
     >>进入任意一个副本后，打开 |cRXP_PICK_奥术容器|r，以召唤 |cRXP_ENEMY_碎片守护者|r
     >>击杀|cRXP_ENEMY_碎片的守护者|r，拾取 |cRXP_LOOT_第二块钥匙碎片|r 和 |cRXP_LOOT_第三块钥匙碎片|r
     .complete 9832,1 -- Second Key Fragment (1) The Steamvault
     .complete 9832,2 -- Third Key Fragment (1) The Arcatraz
-    .mob 第二块碎片的守护者
-    .mob 第三块碎片的守护者
+    .mob Second Fragment Guardian
+    .mob Third Fragment Guardian
 step
     #completewith next
     .zone Shattrath City >> 前往沙塔斯城
@@ -167,7 +167,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_麦迪文|r 对话
     .turnin 9836 >> 交任务 麦迪文的触摸
     .accept 9837 >> 接受任务 返回卡德加身边
-    .target 麦迪文
+    .target Medivh
 step
     #completewith next
     .zone Shattrath City >> 前往沙塔斯城
@@ -198,7 +198,7 @@ step
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_异教徒斯卡希斯|r 对话
     .accept 10901 >> 接受任务 卡达什圣杖
-    .target 异教徒斯卡希斯
+    .target Skar'this the Heretic
 step
     >>|cRXP_WARN_为格鲁尔和卡拉赞寻找团队副本|r
     >>击杀 |cRXP_ENEMY_格鲁尔|r 拾取 |cRXP_LOOT_土灵徽记|r
@@ -210,7 +210,7 @@ step
     .goto Zangarmarsh,49.018,35.631 -- slave pens
     >>|cRXP_WARN_返回 |cRXP_FRIENDLY_异教徒斯卡希斯|r，他在英雄：奴隶围栏里面|r
     .turnin 10901 >> 交任务 卡达什圣杖
-    .target 异教徒斯卡希斯
+    .target Skar'this the Heretic
 step
     .isQuestTurnedIn 10901
     +|cRXP_WARN_恭喜！你现在已经完成毒蛇神殿的进入资格任务|r
@@ -254,7 +254,7 @@ step
     .goto Shadowmoon Valley,45.8,47.6,70,0
     .goto Shadowmoon Valley,51.6,53.8,70,0
     .goto Shadowmoon Valley,47.0,41.6
-    .mob +愤怒的地灵
+    .mob +Enraged Earth Spirit
     .complete 10458,2 --Fiery Soul Captured (x8)
     .goto Shadowmoon Valley,45.8,47.6,70,0
     .goto Shadowmoon Valley,51.6,53.8,70,0
@@ -264,7 +264,7 @@ step
     .goto Shadowmoon Valley,51.6,53.8,70,0
     .goto Shadowmoon Valley,47.0,41.6
     .goto Shadowmoon Valley,49.2,36.6
-	.mob +愤怒的火灵
+	.mob +Enraged Fire Spirit
 step
     .goto Shadowmoon Valley,42.190,45.060
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大地治愈者托洛克|r 对话
@@ -490,7 +490,7 @@ step
     .goto Shadowmoon Valley,48.959,57.495
     .use 30616 >>当 |cRXP_ENEMY_伊喀琉斯大使|r 变为可攻击时将其击杀，拾取 |cRXP_LOOT_怒风的信件|r
     .complete 10570,1 --Collect Stormrage Missive (x1)
-    .mob 伊喀琉斯大使
+    .mob Envoy Icarius
 step
     .goto Shadowmoon Valley,47.557,57.178
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_伯拉克，欧鲁诺克之子|r 对话
@@ -567,7 +567,7 @@ step
     .use 30657 >>击杀 |cRXP_ENEMY_火焰之王森卢肯|r
     >>|cRXP_ENEMY_火焰之王森卢肯|r |cRXP_WARN_拥有 36.9 万生命值。建议组队完成任务，最好是包含坦克和治疗的完整队伍。会有NPC 协助你|r
     .complete 10588,1 -- Cyrukh the Firelord slain
-    .mob 火焰之王森卢肯
+    .mob Cyrukh the Firelord
 step
     .goto Shadowmoon Valley,42.190,45.060
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_大地治愈者托洛克|r 对话
@@ -861,7 +861,7 @@ step
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_乌达鲁|r 对话
     .turnin 10705 >> 交任务 先知乌达鲁
     .accept 10706 >> 接受任务 神秘的征兆
-	.target 乌达鲁
+	.target Udalo
 step
     #completewith next
     .zone Shadowmoon Valley >> 返回影月谷
@@ -880,7 +880,7 @@ step
     >>击杀 |cRXP_ENEMY_暗影领主达斯维尔|r。拾取他的 |cRXP_LOOT_愤怒之心|r
     >>|cRXP_WARN_建议你在包含坦克和治疗的完整队伍中完成此内容|r
     .complete 10707,1 -- Heart of Fury (1)
-    .mob 暗影领主达斯维尔
+    .mob Shadowlord Deathwail
 step
     .goto Shadowmoon Valley,57.328,49.577,10,0
     .goto Shadowmoon Valley,57.37,47.80,20,0
@@ -964,20 +964,20 @@ step
     >>|cRXP_WARN_如果你在队伍中，确保其他队员已经交付任务后再接受下一个任务。本步骤已关闭自动接受|r
     .turnin 10949 >> 交任务 进入黑暗神殿
     .accept 10985,1 >> 接受任务 帮助阿卡玛
-    .target 克希利
+    .target Xi'ri
 step
     .goto Shadowmoon Valley,65.233,43.956
     >>|cRXP_WARN_与 |cRXP_FRIENDLY_克希利|r 对话以开始剧情。你可能需要在他身边等待 1–2 分钟，直到 |cRXP_FRIENDLY_阿卡玛|r 到来。当 |cRXP_FRIENDLY_阿卡玛|r 出现后，跟随他继续剧情|r
     .complete 10985,1 -- Help Akama and Maiev enter the Black Temple.
     .skipgossip
-    .target 克希利
+    .target Xi'ri
     .target 阿卡玛
 step
     .goto Shadowmoon Valley,65.233,43.956
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_克希利|r 对话
     .turnin 10985 >> 交任务 帮助阿卡玛
     .accept 10958 >> 接受任务 寻找灰舌
-    .target 克希利
+    .target Xi'ri
 step
     .isQuestTurnedIn 10985
     +|cRXP_WARN_恭喜！你现在已经完成黑暗神殿的进入资格任务|r
