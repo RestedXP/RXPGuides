@@ -11,6 +11,7 @@ local IsPlayerSpell = C_Spell and C_Spell.IsPlayerSpell or _G.IsPlayerSpell
 local GetTime, GetMirrorTimerProgress = _G.GetTime, _G.GetMirrorTimerProgress
 local UnitHealth, UnitHealthMax, UnitIsDead = _G.UnitHealth, _G.UnitHealthMax, _G.UnitIsDead
 local HasAction, GetActionInfo, GetMacroSpell = HasAction, GetActionInfo, GetMacroSpell
+local GetPagedID, CalculateAction = _G.ActionButton_GetPagedID, _G.ActionButton_CalculateAction
 local IsOnBarOrSpecialBar = C_ActionBar.IsOnBarOrSpecialBar
 local tinsert, fmt = tinsert, string.format
 local GetRealZoneText = GetRealZoneText
@@ -41,14 +42,6 @@ function addon.tips:Setup()
     self:RegisterEvent("MIRROR_TIMER_START")
     self:RegisterEvent("MIRROR_TIMER_STOP")
 
-    if self:CanEmergencyActions() then
-        self:CatalogInventory()
-        self:RegisterEvent("PLAYER_STARTED_MOVING")
-        self:UpdateEmergencySpells()
-        self:CatalogActionBars()
-        self:RegisterEvent("ACTIONBAR_SLOT_CHANGED")
-    end
-
     WorldFrame:HookScript("OnUpdate", self.CheckEvents)
 
     if addon.dangerousMobs then
@@ -57,16 +50,8 @@ function addon.tips:Setup()
     end
 end
 
--- EmergencyActions requires UnitHealth and UnitMaxHealth to not be secret
 function addon.tips:CanEmergencyActions()
     return addon.settings.profile.enableTips and addon.emergencyItems ~= nil and addon.emergencySpells ~= nil
-end
-
-function addon.tips:PLAYER_STARTED_MOVING()
-    -- Spams at login, so delay until after player moves
-    self:RegisterEvent("UNIT_INVENTORY_CHANGED")
-
-    self:UnregisterEvent("PLAYER_STARTED_MOVING")
 end
 
 function addon.tips:CreateTipsFrame()
@@ -127,7 +112,11 @@ end
 function addon.tips:CheckEmergencyActions()
     if not addon.settings.profile.enableEmergencyActions then return end
     if UnitIsDead('player') then
-        for _, border in pairs(session.highlights) do if border:IsShown() then border:Hide() end end
+        for _, border in pairs(session.highlights) do
+            if border:IsShown() then
+                border:Hide()
+            end
+        end
 
         return
     end
@@ -143,15 +132,18 @@ function addon.tips:CheckEmergencyActions()
         return
     end
 
-    for _, border in pairs(session.highlights) do if border:IsShown() then border:Hide() end end
+    for _, border in pairs(session.highlights) do
+        if border:IsShown() then
+            border:Hide()
+        end
+    end
 
 end
 
-function addon.tips:CatalogInventory()
+function addon.tips:UpdateEmergencyItems(inventory)
     if not addon.emergencyItems or not addon.settings.profile.enableEmergencyActions then return end
 
     local itemList = {}
-    local inventory = addon.inventoryManager:CatalogInventory()
 
     for _, item in ipairs(inventory) do
         if addon.emergencyItems[item.id] then
@@ -207,31 +199,23 @@ function addon.tips:GetHighlight(name)
     if not parent then return end
 
     local key = type(name) == "string" and name or parent:GetName() or parent
-    if session.highlights[key] then return session.highlights[key] end
+    local border = session.highlights[key]
+    if not border then
+        local frameName = type(key) == "string" and key .. "Emergency" or nil
+        border = CreateFrame("Frame", frameName, parent, "AutoCastOverlayTemplate")
+        border:SetAllPoints(parent)
+        border.Corners:Hide()
+        for _, sparkle in ipairs(border.sparkles) do sparkle:SetDesaturated(true) end
+        border:SetScript("OnHide", function(this) this:ShowAutoCastEnabled(false) end)
+        border:Hide()
+        session.highlights[key] = border
+    end
 
-    local textureName = type(key) == "string" and key .. "Emergency" or nil
-    local border = parent:CreateTexture(textureName, "ARTWORK")
-
-    border.animation = border:CreateAnimationGroup()
-    local animOut = border.animation:CreateAnimation("Alpha")
-    animOut:SetOrder(1)
-    animOut:SetDuration(0.2)
-    animOut:SetFromAlpha(1)
-    animOut:SetToAlpha(1)
-    animOut:SetStartDelay(0.2)
-
-    border:SetTexture(addon.ui.v2:GetTexture("configurator-option-hover"))
-    border:SetBlendMode("ADD")
     local theme = addon.v2:GetTheme()
-    local borderColor = theme.borderColors and theme.borderColors.activeStepCheckboxChecked or
-                        addon.v2.themes["RXP Blue V2"].borderColors.activeStepCheckboxChecked
-    border:SetVertexColor(unpack(borderColor))
-    border:SetAlpha(0.5)
-    border:SetSize(68, 68)
-    border:SetPoint("CENTER", parent, "CENTER", 0, 1)
-    border:Hide()
-
-    session.highlights[key] = border
+    addon.ui.v2:ApplyFrameBackdrop(border, theme.edge, {0, 0, 0, 0}, theme.borderColors.commonEdge)
+    for _, sparkle in ipairs(border.sparkles) do
+        sparkle:SetVertexColor(unpack(theme.borderColors.commonEdge))
+    end
 
     return border
 end
@@ -245,11 +229,9 @@ function addon.tips:HighlightEmergencyItem()
         bagBorder = bagFrame and addon.tips:GetHighlight(bagFrame)
 
         if bagBorder then
-            if bagFrame:IsShown() then
+            if bagFrame:IsVisible() then
                 bagBorder:Show()
-                if addon.settings.profile.enableEmergencyIconAnimations and not bagBorder.animation:IsPlaying() then
-                    bagBorder.animation:Play()
-                end
+                bagBorder:ShowAutoCastEnabled(addon.settings.profile.enableEmergencyIconAnimations)
             else
                 bagBorder:Hide()
             end
@@ -261,9 +243,8 @@ function addon.tips:HighlightEmergencyItem()
 
             if actionBarBorder then
                 actionBarBorder:Show()
-                if addon.settings.profile.enableEmergencyIconAnimations and not actionBarBorder.animation:IsPlaying() then
-                    actionBarBorder.animation:Play()
-                end
+                actionBarBorder:ShowAutoCastEnabled(addon.settings.profile.enableEmergencyIconAnimations and
+                                                    actionBarBorder:IsVisible())
             end
 
         end
@@ -282,9 +263,8 @@ function addon.tips:HighlightEmergencySpell()
 
             if actionBarBorder then
                 actionBarBorder:Show()
-                if addon.settings.profile.enableEmergencyIconAnimations and not actionBarBorder.animation:IsPlaying() then
-                    actionBarBorder.animation:Play()
-                end
+                actionBarBorder:ShowAutoCastEnabled(addon.settings.profile.enableEmergencyIconAnimations and
+                                                    actionBarBorder:IsVisible())
             end
 
         end
@@ -292,35 +272,25 @@ function addon.tips:HighlightEmergencySpell()
 
 end
 
-function addon.tips:UNIT_INVENTORY_CHANGED(_, target)
-    if target ~= "player" then return end
-
-    self:CatalogInventory()
-end
-
-function addon.tips:BAG_NEW_ITEMS_UPDATED() self:CatalogInventory() end
-
 -- Can be overriden by ElvUI, Bartender, Domino, etc
 local ActionBars = {'Action', 'MultiBarBottomLeft', 'MultiBarBottomRight', 'MultiBarRight', 'MultiBarLeft'}
 
 function addon.tips:CatalogActionBars()
     session.actionBarMap = {}
 
-    if not _G.ActionButton_GetPagedID or _G.ActionButton_CalculateAction then return end
-
     local button, slot, actionType, id, key
 
     for _, barName in pairs(ActionBars) do
         for i = 1, 12 do
             button = _G[barName .. 'Button' .. i]
-            slot = _G.ActionButton_GetPagedID(button) or _G.ActionButton_CalculateAction(button) or
-                       button:GetAttribute('action')
+            slot = button and (button.action or (GetPagedID and GetPagedID(button)) or
+                   (CalculateAction and CalculateAction(button)) or button:GetAttribute('action'))
 
             if button and slot and HasAction(slot) then
                 actionType, id = GetActionInfo(slot)
 
                 if actionType == 'macro' then
-                    _, _, id = GetMacroSpell(id)
+                    id = GetMacroSpell(id)
                     if id then key = 'spell:' .. id end
                 elseif actionType == 'item' and id then
                     key = 'item:' .. id
@@ -338,8 +308,6 @@ function addon.tips:CatalogActionBars()
         end
     end
 end
-
-function addon.tips:ACTIONBAR_SLOT_CHANGED() self:CatalogActionBars() end
 
 function addon.tips:CreateDangerWarning()
     if self.dangerWarning then return end
