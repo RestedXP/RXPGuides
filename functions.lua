@@ -1639,7 +1639,9 @@ function addon.UpdateQuestCompletionData(self)
 
         obj.numFulfilled = obj.numFulfilled or 0
         obj.numRequired = obj.numRequired or 0xff
-        if element.objMax then
+        if element.objMax == 0 then
+            element.objMax = nil
+        elseif element.objMax then
             obj.numRequired = math.min(element.objMax, obj.numRequired)
             --[[if obj.numFulfilled > obj.numRequired then
                 obj.numFulfilled = obj.numRequired
@@ -1776,6 +1778,11 @@ function addon.UpdateQuestCompletionData(self)
     end
 
     addon.UpdateStepText(self)
+
+    if bit.band(element.flags, 0x2) == 0x2 and not addon.IsOnQuest(element.questId) then
+        addon.SetElementComplete(self, true)
+        return
+    end
 
     if not completed then
         addon.SetElementIncomplete(self)
