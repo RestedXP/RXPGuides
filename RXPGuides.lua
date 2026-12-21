@@ -1554,6 +1554,7 @@ function addon:TRAINER_CLOSED(...)
 end
 
 function addon:PLAYER_LEVEL_UP(_, level)
+    addon.player.level = level
     if not addon.currentGuide then return end
 
     ProcessSpells()
@@ -1567,8 +1568,6 @@ function addon:PLAYER_LEVEL_UP(_, level)
         addon.SetStep(1)
         addon.SetStep(stepn)]]
     end
-
-    addon.player.level = level
 end
 
 function addon:UNIT_PET(_, unit)
