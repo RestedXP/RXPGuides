@@ -1575,7 +1575,7 @@ step << Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Lyria Du Lac|r
     >>N'apprenez PAS [Rage sanguinaire] pour l'instant, vous devez garder de l'argent pour apprendre d'autres sorts bientôt
     .trainer >> Apprenez vos sorts de classe
-    .accept 1638 >> L'entraînement du guerrier
+    .accept 1638 >> A Warrior's Training
     .target Lyria Du Lac
     .train 1715,1
     .train 284,1
@@ -1586,7 +1586,7 @@ step << Warrior
     .goto Elwynn Forest,41.087,65.768
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Lyria Du Lac|r
     .trainer >> Apprenez vos sorts de classe
-    .accept 1638 >> L'entraînement du guerrier
+    .accept 1638 >> A Warrior's Training
     .target Lyria Du Lac
     .xp <10,1
 step
@@ -2302,7 +2302,7 @@ step
     .train 2550 >> Apprenez [Cuisine]
 step << Warrior/Paladin/Rogue
 #xprate >1.49
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Geofram Rochorteil|r en bas du bâtiment
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Geofram Bouldertoe|r downstairs in the building
     .goto Ironforge,51.8,29.5,15,0
     .goto Ironforge,49.6,28.2,12,0
     .goto Ironforge,49.9,26.3
@@ -3247,8 +3247,8 @@ step
     #optional
     +Vous aurez besoin d'un niveau de compétence de 50 en [Cuisine] pour une quête au Bois de la Pénombre plus tard
     >>|T133971:0|t[Cuisiner] les objets suivants:
-    >>|T133971:0|t[Cuisiner] les |cRXP_LOOT_[Morceau de viande de sanglier]|r en [Viande de sanglier rôtie]
-    >>|T133971:0|t[Cuisinez] les |cRXP_LOOT_[Stringy Wolf Meat]|r en [Viande de loup grillée]
+    >>|T133971:0|t[Cuisinez] les |cRXP_LOOT_[Chunks of Boar Meat]|r en [Viande de sanglier rôtie]
+    >>|T133971:0|t[Cuisiner] les |cRXP_LOOT_[Viande de loup maigre]|r en [Viande de loup grillée]
     .usespell 2550
     .zoneskip Darkshore
     .itemcount 769,1 --Chunk of Boar Meat (1+)
@@ -3259,7 +3259,7 @@ step
 step
     #optional
     +Vous aurez besoin d'un niveau de compétence de 50 en [Cuisine] pour une quête au Bois de la Pénombre plus tard
-    >>|T133971:0|t[Cuisinez] les |cRXP_LOOT_[Stringy Wolf Meat]|r en [Viande de loup grillée]
+    >>|T133971:0|t[Cuisiner] les |cRXP_LOOT_[Viande de loup maigre]|r en [Viande de loup grillée]
     .usespell 2550
     .zoneskip Darkshore
     .itemcount 769,<1 --Chunk of Boar Meat (<1)
@@ -3270,7 +3270,7 @@ step
 step
     #optional
     +Vous aurez besoin d'un niveau de compétence de 50 en [Cuisine] pour une quête au Bois de la Pénombre plus tard
-    >>|T133971:0|t[Cuisiner] les |cRXP_LOOT_[Morceau de viande de sanglier]|r en [Viande de sanglier rôtie]
+    >>|T133971:0|t[Cuisinez] les |cRXP_LOOT_[Chunks of Boar Meat]|r en [Viande de sanglier rôtie]
     .usespell 2550
     .zoneskip Darkshore
     .itemcount 769,1 --Chunk of Boar Meat (1)
@@ -3281,7 +3281,7 @@ step
 step
     #optional
     .goto 1437,4.370,56.762
-    >>Montez en niveau vos [Premiers soins] en attendant le bateau pour Sombrivage
+    >>Montez votre niveau de compétence en [Premiers soins] pendant que vous attendez le bateau pour Sombrivage
     .zone Darkshore >> Prenez le bateau pour Sombrivage
     .skill firstaid,75,1 -- shows if firstaid is <75
     .skill firstaid,<1,1 -- shows if firstaid is >1
@@ -3335,7 +3335,7 @@ step
 step
     .goto 1439,39.373,43.483
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Terenthis|r
-    .accept 984 >> Acceptez How Big a Threat?
+    .accept 984 >> Acceptez Quelle est l'ampleur de la menace ?
     .target Terenthis
 step
     #optional
