@@ -1348,15 +1348,14 @@ function addon.itemUpgrades:CompareItemWeight(itemLink, tooltip)
             return statComparisons
         end
 
-        if comparedData.itemEquipLoc == "INVTYPE_SHIELD" or comparedData.itemEquipLoc == "INVTYPE_HOLDABLE" then
-            -- Prevent shields from showing up as "Empty: " upgrades when using 2H
-            ratio, weightIncrease, debug = self:GetEquippedComparisonRatio(equippedItemLink, comparedData, slotId)
-        elseif comparedData.itemLink == equippedItemLink then
+        if comparedData.itemLink == equippedItemLink then
             -- Same item, so not an upgrade
             ratio = nil
             debug = 'same'
             weightIncrease = nil
-        elseif not equippedItemLink or equippedItemLink == "" then
+        elseif (not equippedItemLink or equippedItemLink == "") and
+            (slotId ~= _G.INVSLOT_OFFHAND or
+             addon.GetItemEquipInfo(addon.GetEquippedItemLink(_G.INVSLOT_MAINHAND)) ~= "INVTYPE_2HWEAPON") then
             ratio = nil
             debug = _G.EMPTY
             equippedItemLink = _G.EMPTY
