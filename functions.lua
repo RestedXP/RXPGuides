@@ -1308,8 +1308,9 @@ function addon.functions.accept(self, ...)
                     addon.StartTimer(element.timer,element.timerText)
                 end
 
-                -- TODO prevent when replaying a guide step
-                addon.comms.grouping:ShareQuest(id)
+                if event == "QUEST_ACCEPTED" and questId == id then
+                    addon.comms.grouping:ShareQuest(id)
+                end
             end
         end
 
