@@ -137,7 +137,7 @@ step << Warlock
     .mob 断骨骷髅
 step << Warlock
     #completewith next
-    +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r，拾取它们的掉落物，直到你获得价值 25 铜币的可出售物品(包括你的护甲)|r
+    +|cRXP_WARN_击杀 |cRXP_ENEMY_无脑的僵尸|r 和 |cRXP_ENEMY_悲惨的僵尸|r。拾取它们的掉落物，直到你获得价值 25 铜币的可出售物品(包括你的护甲)|r
     .mob 无脑的僵尸
     .mob Wretched Zombie
     .money >0.0025
@@ -152,7 +152,7 @@ step << Warlock
 step << Warlock
     .goto 1420/0,1616.71,1842.92,10,0
     .goto 1420/0,1633.42,1836.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_温雅|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t 与 |cRXP_FRIENDLY_温雅|r 对话
     .turnin 1470 >>交任务 控制小鬼
     .target 温雅·玛山德
 step << Warlock
@@ -815,7 +815,7 @@ step
     --too many .mobs, will cause clutter
 step << Rogue
     .goto 1420/0,270.12,2253.23
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_温特斯夫人|r |cRXP_BUY_对话，并|r|cRXP_BUY_从她那里购买一把|r |T135421:0|t[增重飞斧]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|cRXP_BUY_与|r |cRXP_FRIENDLY_温特斯夫人|r |cRXP_BUY_对话并|r|cRXP_BUY_从她那里购买一把|r |T135421:0|t[增重飞斧]
     .collect 3131,200,786,1 --Weighted Throwing Axe (200)
     .target 温特斯夫人
     .itemStat 18,QUALITY,<7
@@ -2369,7 +2369,7 @@ step
     .goto 1420/0,-130.500,1907.800
     >>击杀 |cRXP_ENEMY_黑暗执行者|r 和 |cRXP_ENEMY_黑暗新教徒|r。拾取它们的 |cRXP_LOOT_死灵水晶碎片|r
     >>|cRXP_LOOT_死灵水晶碎片|r |cRXP_WARN_也可以从地上拾取|r
-    >>|cRXP_WARN_小心！这些小怪伤害很高。|cRXP_ENEMY_Dark Enforcers|r 也有一个即时施放35-40伤害的能力|r
+    >>|cRXP_WARN_小心！这些小怪伤害很高。|cRXP_ENEMY_黑暗执行者|r 还拥有即时施放的 35-40 伤害能力|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain
@@ -2420,7 +2420,7 @@ step
 step
     .goto 1420/0,73.800,2022.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亡灵卫兵林奈::1495|r对话
-    >>|cRXP_WARN_这是地下城任务的前置条件|r
+    >>|cRXP_WARN_这是地下城任务的前置任务|r
     .turnin 356 >>交任务 巡查后方
     .target Deathguard Linnea::1495
     .accept 99156 >>接受任务 巡查后方
@@ -2496,7 +2496,7 @@ step
 step
     .goto 1420/0,-765.200,2518.700
     >>击杀|cRXP_ENEMY_撕裂者|r |cRXP_WARN_（13级精英）|r。拾取|T134339:0|t[|cRXP_LOOT_撕裂者的心脏|r]
-    >>|cRXP_WARN_这是地下城任务的前置条件|r
+    >>|cRXP_WARN_这是地下城任务的前置任务|r
     .complete 99156,1 --|1/1 Riptear's Heart
     .mob Riptear
     .dungeon ROL
@@ -2522,10 +2522,10 @@ step
     .mob Vicious Night Web Spider
 step
     .goto 1420/0,54.500,1996.400
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_Hadric Harlson|r 对话
-    .turnin 96897 >>交任务 The Cult of the Damned
-    .turnin 96898 >>交任务 Remnants of War
-    .accept 96899 >>接受任务 Bandarion Keep
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈德里克·哈尔森|r 对话
+    .turnin 96897 >>交任务 诅咒神教
+    .turnin 96898 >>交任务 战争的残迹
+    .accept 96899 >>接受任务 班达里安堡
     .target Hadric Harlson
     .dungeon !ROL
 step
@@ -2537,7 +2537,7 @@ step
 step
     .goto 1420/0,74.200,2022.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_亡灵卫兵林奈::1495|r对话
-    >>|cRXP_WARN_这是地下城任务的前置条件|r
+    >>|cRXP_WARN_这是地下城任务的前置任务|r
     .turnin 99156 >>交任务 巡查后方
     .target Deathguard Linnea::1495
     .dungeon ROL
@@ -3013,7 +3013,7 @@ step
     .goto 1458/0,224.300,1648.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_拍卖师凯恩|r 对话
     >>|cRXP_BUY_从拍卖行|r |cRXP_BUY_购买三个|r |T133884:0|t[鱼人的眼球]
-    >>|cRXP_WARN_如果你愿意，可以跳过这一步，这只能节省一点点时间|r
+    >>|cRXP_WARN_如果你愿意的话可以跳过，这只是个小捷径|r
     .collect 730,3,91920,1 --Collect Murloc Eyes (x3)
     .target Auctioneer Cain
 step << Mage
@@ -3666,7 +3666,7 @@ step
     .goto 1421/0,1625.94,522.31,2 >> 进入地穴
 step
     .goto 1421/0,1625.94,522.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r交谈
     .turnin 437 >> 交任务 亡者农场
     .accept 438 >> 接受任务 破旧渡口
     .target 高级执行官哈德瑞克
@@ -3803,7 +3803,7 @@ step
     .goto 1421/0,1625.94,522.31,2 >> 进入地穴
 step
     .goto 1421/0,1625.94,522.31
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|Tinterface/worldmap/chatbubble_64grey.blp:20|t与地穴中的|cRXP_FRIENDLY_高级执行官哈德瑞克|r交谈
     .turnin 439 >>交任务 烂皮线索
     .accept 440 >>接受任务 黛丽娅的戒指
     .target 高级执行官哈德瑞克

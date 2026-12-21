@@ -709,7 +709,7 @@ step
     >>获得 |T132536:0|t[|cRXP_LOOT_博学者长靴|r]。由 |cRXP_ENEMY_弗雷斯特恩|r (稀有精英) 在 |cFFfa9602斯坦索姆|r 掉落 << Mage
     >>|cRXP_WARN_注释 在 AQ 补丁之前，这个物品应该由|r |cRXP_ENEMY_邮差马龙|r 掉落<<Mage
     >>获得 |T132584:0|t[|cRXP_LOOT_光铸战靴|r]。由 |cRXP_ENEMY_大十字军战士达索汉|r 和 |cRXP_ENEMY_巴纳扎尔|r 在 |cFFfa9602斯坦索姆|r 掉落 << Paladin
-    >>获得 |T132539:0|t[|cRXP_LOOT_虔诚软鞋|r]。由 |cRXP_ENEMY_苍白的玛勒基|r 在 |cFFfa9602斯坦索姆|r掉落 << Priest
+    >>获得 |T132539:0|t[|cRXP_LOOT_虔诚软鞋|r]。由 |cRXP_ENEMY_苍白的玛勒基|r 在 |cFFfa9602斯坦索姆|r 掉落 << Priest
     >>获得 |T132542:0|t[|cRXP_LOOT_迅影长靴|r]。由 |cRXP_ENEMY_血骨傀儡|r 在 |cFFfa9602通灵学院|r 掉落 << Rogue
     >>获得 |T132592:0|t[|cRXP_LOOT_元素长靴|r]。由 |cRXP_ENEMY_欧莫克大王|r 在 |cFFfa9602下层黑石塔|r 掉落 << Shaman
     >>获得 |T132539:0|t[|cRXP_LOOT_鬼雾便鞋|r]。由 |cRXP_ENEMY_安娜丝塔丽男爵夫人|r 在 |cFFfa9602斯坦索姆|r 掉落 << Warlock

@@ -16,7 +16,7 @@ step
     .zone Burning Steppes>>|cRXP_WARN_前往|r |cFFfa9602燃烧平原|r
 step
     .goto 1428/0,-2780.48,-8377.17--c:Burning Steppes,85.820,68.948
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_赫林迪斯·河角|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫林迪斯·河角|r 对话
     .accept 4182 >> 接任务 黑龙的威胁
     .target 赫林迪斯·河角
 step
@@ -43,14 +43,14 @@ step
 step
     .isQuestComplete 4182
     .goto 1428/0,-2780.48,-8377.17--c:Burning Steppes,85.820,68.948
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_赫林迪斯·河角|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫林迪斯·河角|r 对话
     .turnin 4182 >> 交任务 黑龙的威胁
     .accept 4183 >> 接任务 真正的主人
     .target 赫林迪斯·河角
 step
     .isQuestTurnedIn 4182
     .goto 1428/0,-2780.48,-8377.17--c:Burning Steppes,85.820,68.948
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_赫林迪斯·河角|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫林迪斯·河角|r 对话
     .accept 4183 >> 接任务 真正的主人
     .target 赫林迪斯·河角
 step
@@ -166,7 +166,7 @@ step
     .isQuestTurnedIn 4182
     .goto 1428/0,-2748.96,-8378.48--c:Burning Steppes,84.744,69.015
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_麦克斯韦尔元帅|r 对话
-    >>|cRXP_WARN_直到你在黑石深渊里找到|r |T134331:0|t|T134331:0|t[弄皱的便笺] |cRXP_WARN_该任务链将在此中断|r
+    >>|cRXP_WARN_任务链将在此处中断，直到你在黑石深渊中找到|r|T134331:0|t[弄皱的便笺] |cRXP_WARN_|r
     .turnin 4242 >> 交任务 被遗弃的希望
     .target 麦克斯韦尔元帅
 step
@@ -491,7 +491,7 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷克萨|r 对话
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_在|cFFfa9602凄凉之地|r巡逻。他的巡逻路径标记在地图上。跟随路点箭头以确保覆盖他的整个巡逻路径|r
+    >>|cRXP_FRIENDLY_雷克萨|r会巡逻穿过|cRXP_WARN_凄凉之地|cFFfa9602|r。他的巡逻路线已在地图上标出。跟随路径点箭头，以确保你覆盖了他的整条巡逻路线|r
     .turnin 6567 >>交任务 部落的勇士
     .accept 6568 >>接受任务 雷克萨的遗言
     .unitscan 雷克萨
@@ -531,7 +531,7 @@ step
 step
     #completewith Emberstrife1
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫
+    .subzone 2158 >>进入埃博斯塔夫的洞穴
 step
     #hardcore
     #completewith next
@@ -622,7 +622,7 @@ step
     #requires SkullofDragons
     #completewith Emberstrife2
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫
+    .subzone 2158 >>进入埃博斯塔夫的洞穴
 step
     #requires SkullofDragons
     #hardcore
@@ -664,7 +664,7 @@ step
 step
     #completewith Emberstrife3
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫
+    .subzone 2158 >>进入埃博斯塔夫的洞穴
 step
     #hardcore
     #completewith next
@@ -721,7 +721,7 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷克萨|r 对话
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_在|cFFfa9602凄凉之地|r巡逻。他的巡逻路径标记在地图上。跟随路点箭头以确保覆盖他的整个巡逻路径|r
+    >>|cRXP_FRIENDLY_雷克萨|r会巡逻穿过|cRXP_WARN_凄凉之地|cFFfa9602|r。他的巡逻路线已在地图上标出。跟随路径点箭头，以确保你覆盖了他的整条巡逻路线|r
     .turnin 6601 >>交任务 晋升……
     .accept 6602 >>接受任务 黑龙勇士之血
     .unitscan 雷克萨
@@ -782,7 +782,7 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_雷克萨|r 对话
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_在|cFFfa9602凄凉之地|r巡逻。他的巡逻路径标记在地图上。跟随路点箭头以确保覆盖他的整个巡逻路径|r
+    >>|cRXP_FRIENDLY_雷克萨|r会巡逻穿过|cRXP_WARN_凄凉之地|cFFfa9602|r。他的巡逻路线已在地图上标出。跟随路径点箭头，以确保你覆盖了他的整条巡逻路线|r
     .turnin 6602 >>交任务 黑龙勇士之血
     .unitscan 雷克萨
 
@@ -936,12 +936,12 @@ step
 step
     #softcore
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫
+    .subzone 2158 >>进入埃博斯塔夫的洞穴
     >>|cRXP_WARN_你需要一个至少有3名玩家的队伍才能完成接下来的部分|r
 step
     #hardcore
     .goto 1445/1,-3829.42,-4981.03--c:Dustwallow Marsh,54.37,84.22
-    .subzone 2158 >>进入埃博斯塔夫
+    .subzone 2158 >>进入埃博斯塔夫的洞穴
     >>|cRXP_WARN_你需要至少3个玩家的队伍来完成下一阶段，包括一个坦克和一个治疗者以确保安全！|r
 step
     #completewith next

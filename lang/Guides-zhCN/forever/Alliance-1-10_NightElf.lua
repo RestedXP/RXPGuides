@@ -119,9 +119,9 @@ step << !Priest !Rogue
 --	.accept 3118 >> Accept Encrypted Sigil << Rogue
 	.accept 3119 >> 接受任务 神圣符记 << Priest
 	.accept 3120 >> 接受任务 绿色符记 << Druid
-step << !Hunter !Druid !Warrior
+step << !Hunter !Druid !Warrior !Priest !Rogue
     #completewith next
-    >>在前往埃沃隆的路上击杀 |cRXP_ENEMY_草刺野猪|r。你不必现在完成此任务
+    >>在前往|cRXP_ENEMY_埃沃隆|r的路上击杀 |cRXP_FRIENDLY_草刺野猪|r。你不必现在完成此任务
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob 草刺野猪
 step << !Hunter !Druid !Warrior
@@ -163,7 +163,7 @@ step << Druid
     .mob 劣魔
 step << Druid
     #completewith next
-    >>在前往埃沃隆的路上击杀 |cRXP_ENEMY_草刺野猪|r。你不必现在完成此任务
+    >>在前往|cRXP_ENEMY_埃沃隆|r的路上击杀 |cRXP_FRIENDLY_草刺野猪|r。你不必现在完成此任务
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob 草刺野猪
 step << Druid
@@ -285,7 +285,7 @@ step
     .turnin 97977 >>交任务 自然的呼唤
 step
     #completewith next
-    >>在前往埃沃隆的路上击杀 |cRXP_ENEMY_草刺野猪|r。你不必现在完成此任务
+    >>在前往|cRXP_ENEMY_埃沃隆|r的路上击杀 |cRXP_FRIENDLY_草刺野猪|r。你不必现在完成此任务
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob 草刺野猪
 step
@@ -321,7 +321,7 @@ step << Hunter/Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.05
 step
     #completewith next
-    >>在前往埃沃隆的路上击杀 |cRXP_ENEMY_草刺野猪|r。你不必现在完成此任务
+    >>在前往|cRXP_ENEMY_埃沃隆|r的路上击杀 |cRXP_FRIENDLY_草刺野猪|r。你不必现在完成此任务
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob 草刺野猪
 step
@@ -375,7 +375,7 @@ step
     .goto 1438/1,764.68,10711.31
 	.use 5185 >> |cRXP_WARN_在月亮井使用|r |T134776:0|t[水晶瓶] |cRXP_WARN_|r
     .complete 921,1 --Collect Filled Crystal Phial (x1)
-step << Hunter/Druid/Warrior/Priest
+step
     .goto 1438/1,769.77,10673.98
     >>击杀 |cRXP_ENEMY_癞皮夜刃豹|r 和 |cRXP_ENEMY_草刺野猪|r
     .complete 457,1 --Kill Mangy Nightsaber (x7)
@@ -2417,7 +2417,7 @@ step
     #optional
     .goto 1438/1,950.52,8694.07
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_尼莎·影歌|r 对话
-    .turnin 6343 >> 交任务 飞回泰达希尔
+    .turnin 6343 >> 交任务  返回奈欧玛身边
     .isOnQuest 6343
     .target 尼莎·影歌
 step

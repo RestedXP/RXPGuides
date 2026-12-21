@@ -68,7 +68,7 @@ step
     .goto 1413/1,-2595.75,-421.13
 .target 药剂师赫布瑞姆
 >>与 |cRXP_FRIENDLY_药剂师赫布瑞姆|r 对话
-    .accept 848 >>接受任务菌类孢子
+    .accept 848 >>接受任务 菌类孢子
     .accept 1492 >>接受任务 码头主管迪兹维格
 step
     #sticky
@@ -469,7 +469,7 @@ step
 step
     .goto 1413/1,-2666.68,-481.94
 >>与 |cRXP_FRIENDLY_图加·符文图腾|r 对话
-    .turnin 870 >> 交任务  遗忘之池
+    .turnin 870 >> 交任务遗忘之池
 .target 图加·符文图腾
     .accept 877 >> 接受任务 死水绿洲
 step
@@ -489,7 +489,7 @@ step
     .goto 1413/1,-2595.75,-427.890
 .target 药剂师赫布瑞姆
 >>与 |cRXP_FRIENDLY_药剂师赫布瑞姆|r 对话
-    .turnin 848 >> 交任务  菌类孢子
+    .turnin 848 >> 交任务菌类孢子
 step
     .goto 1413/1,-2595.75,-434.64
     .fly Ratchet >>飞往棘齿城
@@ -509,7 +509,7 @@ step
     .goto 1413/1,-3700.28,-934.610
 .target 麦伯克·米希瑞克斯
 >>与 |cRXP_FRIENDLY_麦伯克·米希瑞克斯|r 对话
-    .accept 1069 >> 接受任务深苔蜘蛛的卵
+    .accept 1069 >> 接受任务 深苔蜘蛛的卵
 step
     >>拾取箱子
     .goto 1413/1,-3821.88,-1711.58
@@ -698,7 +698,7 @@ step
 step
     .goto 1413/1,-954.15,-272.49
 >>与 |cRXP_FRIENDLY_希雷斯·碎石|r 对话
-    .turnin 1061 >> 交任务  石爪之灵
+    .turnin 1061 >> 交任务石爪之灵
 .target 希雷斯·碎石
     .accept 1062 >> 接受任务地精侵略者
 .target 玛卡巴·扁蹄
@@ -746,7 +746,7 @@ step
     .goto 1442/1,-343.42,122.80
 .target 卡雅·扁蹄
 >>与 |cRXP_FRIENDLY_卡雅·扁蹄|r 对话
-    .accept 6523 >> 接受任务保护卡雅
+    .accept 6523 >> 接受任务 保护卡雅
 step
      >>护送卡雅并紧跟在她身边。篝火处会刷出3个恐怖图腾。在她到达营地之前，先吃喝恢复好状态
     .goto 1442/1,-455.73,-59.55
@@ -780,7 +780,7 @@ step
 >>与 |cRXP_FRIENDLY_菲兹克斯|r 对话
     .turnin 1483 >> 交任务菲兹克斯
 .target 菲兹克斯
-    .accept 1093 >> 接受任务超级收割机6000
+    .accept 1093 >> 接受任务 超级收割机6000
 step
     #sticky
     #requires deepmossegg
@@ -837,7 +837,7 @@ step
     .goto 1413/1,-1937.08,-1887.24,0
 	>>找到并击杀拉克塔曼尼（灰色科多兽）。拾取它们的蹄子。如果找不到就跳过这个任务。
 	.collect 5099,1,883 --Collect Hoof of Lakota'Mani
-	.accept 883 >>接受任务 拉克塔曼尼
+	.accept 883 >>接受任务拉克塔曼尼
 step
     >>击杀大量野猪人。拾取它们的獠牙。留着你拿到的血岩碎片
 	.goto 1413/1,-1866.15,-1921.02,50,0
@@ -928,9 +928,9 @@ step
     >>这会开启一个限时任务
     .goto 1413/1,-2585.62,-427.89
 >>与 |cRXP_FRIENDLY_药剂师赫布瑞姆|r 对话
-    .turnin 848 >>交任务  菌类孢子
+    .turnin 848 >>交任务菌类孢子
 .target 药剂师赫布瑞姆
-    .accept 853 >>接受任务 药剂师扎玛
+    .accept 853 >>接受任务药剂师扎玛
 step
     .goto 1413/1,-2595.75,-434.64
     .fly Camp Taurajo >>飞往陶拉祖营地
@@ -943,7 +943,7 @@ step
 >>与 |cRXP_FRIENDLY_碎牙|r 对话
     .turnin 878 >>交任务  野猪人的内战
 .target 碎牙
-    .accept 5052 >>接受任务 阿迦玛甘的血岩碎片
+    .accept 5052 >>接受任务阿迦玛甘的血岩碎片
     .turnin 5052 >>交任务  阿迦玛甘的血岩碎片
 --N Different classes needing different buffs, e.g. need speed buff later for Mulgore run for classes that didnt get FP earlier
 step
@@ -958,7 +958,7 @@ step
     .isOnQuest 883
 .target 乔恩·星眼
 >>与 |cRXP_FRIENDLY_乔恩·星眼|r 对话
-    .turnin 883 >>交任务  拉克塔曼尼
+    .turnin 883 >>交任务拉克塔曼尼
 step
     .goto 1413/1,-1916.82,-2380.44
 >>与 |cRXP_FRIENDLY_乔恩·星眼|r 对话
@@ -1032,7 +1032,7 @@ step
 >>与 |cRXP_FRIENDLY_梅洛·石蹄|r 对话
     .turnin 1130 >>交任务 梅洛的关注
 .target 梅洛·石蹄
-    .accept 1131 >>接受任务钢齿土狼
+    .accept 1131 >>接受任务 钢齿土狼
 step
  	>>进入幻象之池
 	.goto 1456/1,202.5,-1058.75,30,0
@@ -1099,7 +1099,7 @@ step
 step
     .goto 1456/1,-303.93,-1048.73
 >>与 |cRXP_FRIENDLY_大德鲁伊哈缪尔·符文图腾|r 对话
-    .turnin 1489 >> 交任务  哈缪尔·符文图腾
+    .turnin 1489 >> 交任务哈缪尔·符文图腾
 .target 大德鲁伊哈缪尔·符文图腾
     .accept 1490 >> 接受任务 纳拉·蛮鬃
 step

@@ -547,7 +547,7 @@ step
     .goto Darkshore,35.72,83.69
 .target 勘察员雷塔维
 >>与|cRXP_FRIENDLY_勘察员雷塔维|r 对话
-    .turnin 729 >> 交任务 健忘的勘察员
+    .turnin 729 >> 交任务健忘的勘察员
 step
     .goto Darkshore,35.72,83.69
      >>这个任务非常难。如果可能的话，和另一个玩家一起做。
@@ -711,7 +711,7 @@ step
     .goto Darkshore,37.44,41.84
 .target 考古学家霍莉
 >>与|cRXP_FRIENDLY_考古学家 霍莉|r 对话
-    .turnin 731 >> 交任务 健忘的勘察员
+    .turnin 731 >> 交任务健忘的勘察员
     .isQuestComplete 731
 step
     .goto Darkshore,37.44,41.84
@@ -735,7 +735,7 @@ step
     .isOnQuest 741
     .goto Darnassus,31.24,84.49
 >>与|cRXP_FRIENDLY_首席考古学家杜瑟·灰胡|r 对话
-    .turnin 741 >>交任务 健忘的勘察员
+    .turnin 741 >>交任务健忘的勘察员
 .target 首席考古学家杜瑟·灰胡
     .accept 942 >>接受任务 健忘的勘察员
 step
@@ -850,7 +850,7 @@ step
     >>在议政厅内
     .goto Redridge Mountains,29.72,44.26
 .target 拜里弗·科纳彻尔
->>与|cRXP_FRIENDLY_拜里弗·科纳彻尔|r 对话
+>>与|cRXP_FRIENDLY_拜里弗·科纳彻尔|r交谈
     .accept 91 >>接受任务所罗门的律法
 step
     .goto Redridge Mountains,29.99,44.45
@@ -938,7 +938,7 @@ step
     >>跑向哨兵岭
     .goto Westfall,56.33,47.52
 .target 格里安·斯托曼
->>与|cRXP_FRIENDLY_格里安·斯托曼|r交谈
+>>与|cRXP_FRIENDLY_格里安·斯托曼|r 对话
     .accept 65 >>接受任务 迪菲亚兄弟会
 step
     #completewith next
@@ -953,7 +953,7 @@ step
 step
     #requires WFFP
     .goto Redridge Mountains,30.97,47.27
->>与|cRXP_FRIENDLY_弗纳·奥斯古|r交谈
+>>与|cRXP_FRIENDLY_弗纳·奥斯古|r 对话
     .turnin 119 >>交任务 回复弗纳
 .target Verner Osgood
     .accept 122 >>接受任务 雏龙的鳞片

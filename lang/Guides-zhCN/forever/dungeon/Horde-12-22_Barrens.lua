@@ -146,7 +146,7 @@ step << !Tauren
     .goto 1413/1,-2589.67,-424.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫布瑞姆|r 对话
     .accept 1492 >>接受任务 码头主管迪兹维格
-    .accept 848 >>接受任务菌类孢子
+    .accept 848 >>接受任务 菌类孢子
     .turnin 1358 >>交任务 给赫布瑞姆的样本
     .target 药剂师赫布瑞姆
     .isOnQuest 1358
@@ -154,7 +154,7 @@ step << !Tauren
     .goto 1413/1,-2589.67,-424.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫布瑞姆|r 对话
     .accept 1492 >>接受任务 码头主管迪兹维格
-    .accept 848 >>接受任务菌类孢子
+    .accept 848 >>接受任务 菌类孢子
     .target 药剂师赫布瑞姆
 step << Orc Hunter/Troll Hunter/Skyborne Hunter
     .goto 1413/1,-2556.23,-351.54
@@ -1457,7 +1457,7 @@ step
 step
     .goto 1413/1,-2589.67,-424.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫布瑞姆|r 对话
-    .turnin 848 >> 交任务  菌类孢子
+    .turnin 848 >> 交任务菌类孢子
     .target 药剂师赫布瑞姆
     .isQuestComplete 848
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
@@ -1475,7 +1475,7 @@ step
 step
     .goto 1413/1,-2672.76,-544.77
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_图加|r 对话
-    .turnin 870 >>交任务  遗忘之池
+    .turnin 870 >>交任务遗忘之池
     .accept 877 >>接受任务 死水绿洲
     .target 图加·符文图腾
 step
@@ -2047,7 +2047,7 @@ step << Warlock
     .xp <18,1
 step << Warlock
     .goto 1454/1,-4347.4,1836.57
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_库古尔|r 对话并购买 |T133738:0|t[牺牲魔典]
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_库古尔|r 对话，购买 |T133738:0|t[牺牲魔典]
     .collect 16351,1,896,1 --Grimoire of Sacrifice (Rank 1) (1)
     .target 库古尔
     .xp <16,1
@@ -2407,7 +2407,7 @@ step
     .target Apothecary Renferrel::1937
     .isQuestTurnedIn 447
 step
-    #completewith LakeSkulkerMoss
+    #completewith LakeCreeperMoss
     >>击杀|cRXP_ENEMY_邪恶鳍鱼人|r。从它们身上拾取|T134339:0|t[|cRXP_LOOT_硬瘤|r]
     .complete 451,3 --|1/1 Hardened Tumor
     .mob Vile Fin Shorecreeper
@@ -2419,6 +2419,17 @@ step
     .isQuestTurnedIn 447
 step
     #loop
+    .goto 1421/0,499.300,645.000,0
+    .goto 1421/0,499.300,645.000,35,0
+    .goto 1421/0,300.300,724.800,35,0
+    >>击杀|cRXP_ENEMY_潜伏者湖怪|r。拾取它们掉落的|T134186:0|t[|cRXP_LOOT_潜伏者湖苔|r]
+    .complete 451,1 --|6/6 Lake Skulker Moss
+    .mob Lake Skulker
+    .mob Elder Lake Skulker
+    .isQuestTurnedIn 447
+step
+    #label LakeCreeperMoss
+    #loop
     .goto 1421/0,214.000,871.700,0
     .goto 1421/0,214.000,871.700,35,0
     .goto 1421/0,134.800,932.100,35,0
@@ -2427,17 +2438,6 @@ step
     .complete 451,2 --|6/6 Lake Creeper Moss
     .mob Lake Creeper
     .mob Elder Lake Creeper
-    .isQuestTurnedIn 447
-step
-    #label LakeSkulkerMoss
-    #loop
-    .goto 1421/0,499.300,645.000,0
-    .goto 1421/0,499.300,645.000,35,0
-    .goto 1421/0,300.300,724.800,35,0
-    >>击杀 |cRXP_ENEMY_Lake Skulker|r 并拾取它们的 |T134186:0|t[|cRXP_LOOT_Lake Skulker Moss|r]
-    .complete 451,1 --|6/6 Lake Skulker Moss
-    .mob Lake Skulker
-    .mob Elder Lake Skulker
     .isQuestTurnedIn 447
 step
     #label AFrightenedRequest
@@ -2708,7 +2708,7 @@ step
     .target Morbin Lightbane::266484
 step
     #optional
-    .destroy 268580 >>销毁任何剩余的 |T458717:0|t[|cRXP_LOOT_Intact Limbs|r]
+    .destroy 268580 >>销毁任何剩余的|T458717:0|t[|cRXP_LOOT_完好的肢体|r]
 step << Rogue
     #completewith RuinsRogueTurnin
     #optional
@@ -2907,7 +2907,7 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .goto 1413/1,-2666.500,719.600,90,0
     .goto 1413/1,-2965.400,1009.100,90,0
     >>击杀 |cRXP_ENEMY_迅猛龙|r，拾取它们掉落的 |cRXP_LOOT_头颅|r
-    >>|cRXP_WARN_如果你还没有做得差不多就跳过这一步|r
+    >>|cRXP_WARN_如果你此时尚未接近完成，请跳过此步骤|r
     .complete 869,1 --Raptor Head (12)
     .mob 赤鳞鞭尾龙
     .mob 赤鳞尖啸龙
@@ -2969,7 +2969,7 @@ step << Rogue
     .target 卑鄙的维尼克斯
 step << Rogue
     .goto 1413/1,-3773.24,-841.37
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_维尼克斯的机械设备|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t|Tinterface/worldmap/chatbubble_64grey.blp:20|t与|cRXP_FRIENDLY_雷尼克斯的基莫特隆装置|r交谈
     >>|cRXP_WARN_获取一个|r |T134059:0|t|T134065:0|t[E.C.A.C.] |cRXP_WARN_和一个|r |T134065:0|t|T134065:0|t[潜行者工具]
     .collect 7970,1,888,1 --E.C.A.C. (1)
     .collect 5060,1,888,1 --Thieves' Tools (1)
@@ -3178,12 +3178,12 @@ step
     .goto 1413/1,-2031.32,-1703.47,0
     .goto 1413/1,-2183.32,-1858.19,0
     .goto 1413/1,-2453.88,-1991.28,0
-	>>击杀 |cRXP_ENEMY_拉克塔曼尼|r，并拾取 |T132318:0|t[|cRXP_LOOT_拉克塔曼尼的蹄子|r]
+	>>击杀|cRXP_ENEMY_Lakota'mani|r. Loot him for the |T132318:0|t[|cRXP_LOOT_拉克塔曼尼的蹄子|r]
     >>|cRXP_WARN_使用 |T132318:0|t [|cRXP_LOOT_拉克塔曼尼之蹄|r]以开启该任务|r
     >>|cRXP_WARN_他有 4 个刷新点（已在地图上标记）|r
     >>|cRXP_WARN_如果找不到他或无法击杀他，可以跳过此步骤。你稍后可以回来|r
 	.collect 5099,1,883 --Collect Hoof of Lakota'Mani
-	.accept 883 >>接受任务 拉克塔曼尼
+	.accept 883 >>接受任务拉克塔曼尼
     .use 5099
     .unitscan 拉克塔曼尼
     .xp <18,1
@@ -3204,7 +3204,7 @@ step
 step
     .goto 1413/1,-1921.88,-2383.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_乔恩·星眼|r 对话
-    .turnin 883 >>交任务  拉克塔曼尼
+    .turnin 883 >>交任务拉克塔曼尼
     .target 乔恩·星眼
     .isOnQuest 883
 step
@@ -3224,7 +3224,7 @@ step
 step
     .goto 1413/1,-2589.67,-424.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫布瑞姆|r 对话
-    .turnin 848 >> 交任务  菌类孢子
+    .turnin 848 >> 交任务菌类孢子
     .target 药剂师赫布瑞姆
     .isQuestComplete 848
 step
@@ -3248,9 +3248,9 @@ step
 step
     #optional
     #label Xroadsturnins2
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_曼科里克|r、|cRXP_FRIENDLY_Tonga|r 和 |cRXP_FRIENDLY_Sergra|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_曼科里克|r、|cRXP_FRIENDLY_图加·符文图腾|r 和 |cRXP_FRIENDLY_瑟格拉·黑棘|r 对话
     .turnin 4921 >>交任务在战斗中失踪
-    .accept 95774 >>接受任务 Her 名称 Is Olgra
+    .accept 95774 >>接受任务 她的名字叫奥格拉
     .target 曼科里克
     .goto 1413/1,-2641.35,-521.12
     .turnin 877 >>交任务  死水绿洲
@@ -3356,12 +3356,12 @@ step
     .goto 1413/1,-2031.32,-1703.47,80,0
     .goto 1413/1,-2183.32,-1858.19,80,0
     .goto 1413/1,-2453.88,-1991.28,80,0
-	>>击杀 |cRXP_ENEMY_拉克塔曼尼|r，并拾取 |T132318:0|t[|cRXP_LOOT_拉克塔曼尼的蹄子|r]
+	>>击杀|cRXP_ENEMY_Lakota'mani|r. Loot him for the |T132318:0|t[|cRXP_LOOT_拉克塔曼尼的蹄子|r]
     >>|cRXP_WARN_使用 |T132318:0|t [|cRXP_LOOT_拉克塔曼尼之蹄|r]以开启该任务|r
     >>|cRXP_WARN_他有 4 个刷新点（已在地图上标记）|r
     >>|cRXP_WARN_如果找不到他，请跳过此步骤|r
 	.collect 5099,1,883 --Collect Hoof of Lakota'Mani
-	.accept 883 >>接受任务 拉克塔曼尼
+	.accept 883 >>接受任务拉克塔曼尼
     .use 5099
     .unitscan 拉克塔曼尼
 step
@@ -3576,7 +3576,7 @@ step << Warrior
 step << Rogue/Hunter/Warrior/Shaman/Druid
     #optional
     #completewith FlytoXroads
-    +|cRXP_WARN_装备 |T132603:0|t[|r野狼护腕|cRXP_FRIENDLY_]|r
+    +|cRXP_WARN_装备|r |T132603:0|t[|cRXP_FRIENDLY_野狼护腕|r]
     .use 4794
     .itemcount 4794,1
     .itemStat 9,ITEM_MOD_ARMOR_SHORT,<37
@@ -3686,7 +3686,7 @@ step << Warlock
 step << Warlock
     .goto 1454/1,-4199.99,1717.49
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赞卡沙|r 对话
-    .turnin 1508 >>交任务盲眼卡祖尔
+    .turnin 1508 >>交任务  盲眼卡祖尔
     .accept 1509 >>接受任务多格兰的消息
     .target 赞卡沙
 step
@@ -3929,7 +3929,7 @@ step
     .goto 1413/1,-2589.67,-424.51
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_赫布瑞姆|r 对话
     >>|cRXP_FRIENDLY_赫布瑞姆|r |cRXP_WARN_会开启一个 45 分钟的限时任务|r
-    .accept 853 >> 接受任务 药剂师扎玛
+    .accept 853 >> 接受任务药剂师扎玛
     .target 药剂师赫布瑞姆
     .isQuestTurnedIn 848
     .isQuestAvailable 853
@@ -3956,7 +3956,7 @@ step
     .goto 1413/1,-1891.48,-2391.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_碎牙|r 对话
     .turnin 878 >>交任务  野猪人的内战
-    .accept 5052 >>接受任务 阿迦玛甘的血岩碎片
+    .accept 5052 >>接受任务阿迦玛甘的血岩碎片
     .turnin 5052 >>交任务  阿迦玛甘的血岩碎片
     .target 碎牙
 step
@@ -3972,7 +3972,7 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_乔恩·星眼|r 对话
     .turnin 882 >>交任务  伊沙姆哈尔
     .accept 907 >>接受任务 被激怒的雷霆蜥蜴
-    .turnin 883 >>交任务  拉克塔曼尼
+    .turnin 883 >>交任务拉克塔曼尼
     .target 乔恩·星眼
     .isOnQuest 883
 step
@@ -4337,7 +4337,7 @@ step
 step
     .goto 1456/1,-303.83,-1048.66
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_哈缪尔|r 对话
-    .turnin 1489 >> 交任务  哈缪尔·符文图腾
+    .turnin 1489 >> 交任务哈缪尔·符文图腾
     .accept 1490 >> 接受任务 纳拉·蛮鬃
     .target 大德鲁伊哈缪尔·符文图腾
 step
@@ -4385,7 +4385,7 @@ step << Druid
 step << Druid
     .goto 1450/1,-2224.25,7874.290
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_塔加里|r 对话
-    .turnin 28 >> 交任务湖中试炼
+    .turnin 28 >> 交任务 湖中试炼
     .accept 30 >> 接受任务 海狮试炼
     .target 塔加里
 step << Druid !Skyborne
@@ -4919,7 +4919,7 @@ step
     .target 麦伯克·米希瑞克斯
 step
     #label RatchetPickups
-    >>在 |cRXP_LOOT_麦伯克|r 旁边拾取 |cRXP_LOOT_地鼠指挥棒|r、|cRXP_LOOT_地鼠训练手册|r 和 |cRXP_FRIENDLY_带孔的箱子|r
+    >>在 |cRXP_LOOT_麦伯克|r 旁边拾取 |cRXP_LOOT_地鼠指挥棒|r，|cRXP_LOOT_地鼠训练手册|r 和 |cRXP_FRIENDLY_带孔的箱子|r
     .collect 6684,1,1221,1 -- Snufflenose Command Stick
     .goto 1413/1,-3694.20,-928.32--c:The Barrens,62.340,37.607
     .collect 5897,1,1221,1 -- Snufflenose Owner's Manual
@@ -5313,7 +5313,7 @@ step << Rogue
     .train 1856 >>学习 |T132331:0|t[消失]
     .train 1725 >>学习 |T132289:0|t[扰乱]
     .train 1785 >>学习 |T132320:0|t[潜行 等级2]
-    .accept 2460 >>接受任务 碎手军礼
+    .accept 2460 >>接受任务碎手军礼
     .target 申苏尔
 step << Rogue
     .goto 1454/1,-4284.42,1771.28
@@ -5323,7 +5323,7 @@ step << Rogue
 step << Rogue
     .goto 1454/1,-4284.42,1771.28
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |cRXP_FRIENDLY_申苏尔|r 对话
-    .turnin 2460 >>交任务  碎手军礼
+    .turnin 2460 >>交任务碎手军礼
     .accept 2458 >>接受任务卧底密探
     .target 申苏尔
 step << Rogue
@@ -5357,7 +5357,7 @@ step << Mage
     .xp <24,1
 step << Mage
     .goto 1454/1,-4222.85,1474.94
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与位于小屋顶部的|r |cRXP_FRIENDLY_索乌|r 对话
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与位于小屋顶部的|r  |cRXP_FRIENDLY_索乌|r 对话
     .train 3567 >> 训练 |T135759:0|t[传送：奥格瑞玛]
     .target 索乌
 step << Troll Priest
@@ -5404,7 +5404,7 @@ step << Rogue
     .goto 1413/1,-2995.0,1236.85
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t与 |r|cRXP_FRIENDLY_工头费苏勒|r 对话
     .turnin 2458 >>交任务  卧底密探
-    .accept 2478 >>接受任务 基本不可能的任务
+    .accept 2478 >>接受任务基本不可能的任务
     .target 工头费苏勒
 step << Rogue/Druid
     #optional
