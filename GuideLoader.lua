@@ -1258,7 +1258,7 @@ function addon.ParseGuide(groupOrContent, text, defaultFor, isEmbedded, group, k
             if currentStep == 0 then
                 if guide.df then guide.retail = true end
 
-                hasGameTag = guide.classic or guide.tbc or guide.wotlk or guide.df or guide.retail or guide.cata or guide.forever
+                hasGameTag = guide.classic or guide.tbc or guide.wotlk or guide.df or guide.retail or guide.cata or guide.mop or guide.forever
                 isGameCompatible = guide[game] or (addon.game == "FOREVER" and guide.classic or addon.game == "CLASSIC" and guide.forever)
                 hasGuideMetadata = guide.name and guide.group
 
