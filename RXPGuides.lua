@@ -317,7 +317,7 @@ function addon.GetStepQuestReward(titleOrId)
     if not element then return 0 end
     if not addon.settings.profile.enableQuestChoiceRecommendation then return 0,element end
 
-    return (element.reward >= 0 and element.reward or 0), element
+    return math.max(element.reward or 0, 0), element
 end
 
 function addon.IsPlayerSpell(id)
