@@ -29,7 +29,7 @@ step
     >>Obtenez les |T132601:0|t[|cRXP_LOOT_Manchettes des éléments|r]. Ils peuvent se trouver à |cFFfa9602Stratholme|r et sont liés quand équipés << Shaman
     >>Obtenez les |T132612:0|t[|cRXP_LOOT_Brassards de Brume-funeste|r]. Ils peuvent tomber au |cFFfa9602Pic Rochenoire|r et sont liés quand équipés << Warlock
     >>Obtenez les |T132617:0|t[|cRXP_LOOT_Brassards de vaillance|r]. Ils peuvent tomber au |cFFfa9602Pic Rochenoire|r et sont liés quand équipés << Warrior
-    >>|cRXP_WARN_Sinon, achetez-les auprès de l'Hôtel des ventes|r << !sod
+    >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes|r << !sod
     >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes ou à |cRXP_FRIENDLY_Pix Xizzix|r à Baie-du-Butin en échange de|r |T133799:0|t[|cRXP_FRIENDLY_Réal de Terremine terni|r] << sod
     .collect 16714,1,8905,1 << Alliance Druid --Wildheart Bracers (x1)
     .collect 16681,1,8906,1 << Alliance Hunter --Beaststalker's Bindings (x1)
@@ -267,7 +267,7 @@ step
     >>Obtenez la |T132505:0|t[|cRXP_LOOT_Corde des éléments|r]. Elle peut tomber au |cFFfa9602Pic Rochenoire|r et est liée quand équipée << Shaman
     >>Obtenez la |T132501:0|t[|cRXP_LOOT_Ceinture de Brume-funeste|r]. Elle peut tomber à |cFFfa9602Stratholme|r et est liée quand équipée << Warlock
     >>Obtenez la |T132523:0|t[|cRXP_LOOT_Ceinture de Vaillance|r]. Elle peut tomber au |cFFfa9602Pic Rochenoire|r et à |cFFfa9602Stratholme|r et est liée quand équipée << Warrior
-    >>|cRXP_WARN_Sinon, achetez-les auprès de l'Hôtel des ventes|r << !sod
+    >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes|r << !sod
     >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes ou à |cRXP_FRIENDLY_Pix Xizzix|r à Baie-du-Butin en échange de|r |T133799:0|t[|cRXP_FRIENDLY_Réal de Terremine terni|r] << sod
     .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16680,1,8931,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -304,7 +304,7 @@ step
     >>Obtenez les |T132945:0|t[|cRXP_LOOT_Gantelets des éléments|r]. Ils peuvent tomber au |cFFfa9602Sommet du pic Rochenoire|r et sont liés quand équipés << Shaman
     >>Obtenez les |T132966:0|t[|cRXP_LOOT_Protège-mains de Brume-funeste|r]. Ils peuvent tomber à |cFFfa9602Scholomance|r et sont liés quand équipés << Warlock
     >>Obtenez les |T132960:0|t[|cRXP_LOOT_Gauntlets of Vaillance|r]. Ils peuvent tomber à |cFFfa9602Stratholme|r et sont liés quand équipés << Warrior
-    >>|cRXP_WARN_Sinon, achetez-les auprès de l'Hôtel des ventes|r << !sod
+    >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes|r << !sod
     >>|cRXP_WARN_Sinon, vous pouvez les acheter à l'Hôtel des ventes ou à |cRXP_FRIENDLY_Pix Xizzix|r à Baie-du-Butin en échange de|r |T133799:0|t[|cRXP_FRIENDLY_Réal de Terremine terni|r] << sod
     .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16676,1,8931,1 << Alliance Hunter --Beaststalker's Gloves (x1)
@@ -581,7 +581,7 @@ step << Alliance
     >>Vous aurez besoin de la |T132499:0|t[|cRXP_LOOT_Ceinture de dévot|r] et des |T132948:0|t[|cRXP_LOOT_Gants de dévot|r] pour rendre cette quête << Priest
     >>Vous aurez besoin de la |T132492:0|t[|cRXP_LOOT_Ceinture Sombreruse|r] et des |T132958:0|t[|cRXP_LOOT_Gants Sombreruse|r] pour rendre cette quête << Rogue
     >>Vous aurez besoin de la |T132501:0|t[|cRXP_LOOT_Ceinture de Brume-funeste|r] et des |T132966:0|t[|cRXP_LOOT_Protège-mains de Brume-funeste|r] pour rendre cette quête << Warlock
-    >>Vous aurez besoin de |T132523:0|t[|cRXP_LOOT_Ceinture de vaillance|r] et de |T132960:0|t[|cRXP_LOOT_Gantelets de vaillance|r] pour rendre cette quête << Warrior
+    >>Vous aurez besoin de la |T132523:0|t[|cRXP_LOOT_Ceinture de vaillance|r] et des |T132960:0|t[|cRXP_LOOT_Gantelets de vaillance|r] pour rendre cette quête << Warrior
     .collect 16716,1,8926,1 << Alliance Druid --Wildheart Belt (x1)
     .collect 16717,1,8926,1 << Alliance Druid --Wildheart Gloves (x1)
     .collect 16680,1,8931,1 << Alliance Hunter --Beaststalker's Belt (x1)
@@ -634,7 +634,7 @@ step << Horde
     >>Vous aurez besoin de la |T132492:0|t[|cRXP_LOOT_Ceinture Sombreruse|r] et des |T132958:0|t[|cRXP_LOOT_Gants Sombreruse|r] pour rendre cette quête << Rogue
     >>Vous aurez besoin de la |T132505:0|t[|cRXP_LOOT_Corde des éléments|r] et des |T132945:0|t[|cRXP_LOOT_Gantelets des éléments|r] pour rendre cette quête << Shaman
     >>Vous aurez besoin de la |T132501:0|t[|cRXP_LOOT_Ceinture de Brume-funeste|r] et des |T132966:0|t[|cRXP_LOOT_Protège-mains de Brume-funeste|r] pour rendre cette quête << Warlock
-    >>Vous aurez besoin de |T132523:0|t[|cRXP_LOOT_Ceinture de vaillance|r] et de |T132960:0|t[|cRXP_LOOT_Gantelets de vaillance|r] pour rendre cette quête << Warrior
+    >>Vous aurez besoin de la |T132523:0|t[|cRXP_LOOT_Ceinture de vaillance|r] et des |T132960:0|t[|cRXP_LOOT_Gantelets de vaillance|r] pour rendre cette quête << Warrior
     .collect 16716,1,8927,1 << Horde Druid --Wildheart Belt (x1)
     .collect 16717,1,8927,1 << Horde Druid --Wildheart Gloves (x1)
     .collect 16680,1,8938,1 << Horde Hunter --Beaststalker's Belt (x1)
@@ -709,7 +709,7 @@ step
     >>Obtenez les |T132536:0|t[|cRXP_LOOT_Bottes de magistère|r]. Elles tombent sur le |cRXP_ENEMY_Chanteloge Forrestin|r (rare) dans |cFFfa9602Stratholme|r << Mage
     >>|cRXP_WARN_Notez qu'avant le patch AQ, cet objet est censé tomber sur le|r |cRXP_ENEMY_Postier Malown|r<<Mage
     >>Obtenez les |T132584:0|t[|cRXP_LOOT_Bottes de Sancteforge|r]. Elles tombent sur le |cRXP_ENEMY_Grand croisé Dathrohan|r et |cRXP_ENEMY_Balnazzar|r dans |cFFfa9602Stratholme|r << Paladin
-    >>Obtenez les |T132539:0|t[|cRXP_LOOT_Sandales de dévot|r]. Elles sont lâchées par |cRXP_ENEMY_Maleki le Blafard|r dans |cFFfa9602Stratholme|r << Priest
+    >>Obtenez les |T132539:0|t[|cRXP_LOOT_Sandales de dévot|r]. Elles tombent sur |cRXP_ENEMY_Maleki le Blafard|r dans |cFFfa9602Stratholme|r << Priest
     >>Obtenez les |T132542:0|t[|cRXP_LOOT_Bottes Sombreruse|r]. Elles tombent sur |cRXP_ENEMY_Cliquettripes|r dans |cFFfa9602Scholomance|r << Rogue
     >>Obtenez les |T132592:0|t[|cRXP_LOOT_Bottes des éléments|r]. Elles tombent sur le |cRXP_ENEMY_Généralissime Omokk|r dans |cFFfa9602le Bas du Pic Rochenoire|r << Shaman
     >>Obtenez les |T132539:0|t[|cRXP_LOOT_Sandales de Brume-funeste|r]. Elles tombent sur la |cRXP_ENEMY_Baronne Anastari|r dans |cFFfa9602Stratholme|r << Warlock
@@ -914,7 +914,7 @@ step
     .subzoneskip 2557
 step
     #completewith AnthionsFriend
-    .goto 1464/1,408.87,-3720.97,20 >>Entrez à Hache-Tripes par l'entrée nord--c:Kalimdor,43.39,66.52
+    .goto 1464/1,408.87,-3720.97,20 >>Entrez dans Hache-Tripes par l'entrée nord--c:Kalimdor,43.39,66.52
     >>|cRXP_WARN_Vous devez avoir la|r |T134244:0|t[Clé en croissant] |cRXP_WARN_pour pouvoir ouvrir la porte vers Hache-Tripes Nord et vers la bibliothèque|r << !Rogue
     >>|cRXP_WARN_Vous devez avoir la|r |T134244:0|t[Clé en croissant]|cRXP_WARN_ ou avoir une compétence de 300 en crochetage pour pouvoir ouvrir la porte pour accéder à Hache-Tripes Nord et à la bibliothèque|r << Rogue
     >>|cRXP_WARN_Sinon, vous pouvez demander à un autre joueur d'ouvrir les portes pour vous|r

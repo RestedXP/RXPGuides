@@ -1530,7 +1530,7 @@ step
     .goto 1426/0,727.79,-6260.26,0--c:1426,21.813,72.584
     .goto 1426/0,837.87,-6243.91,0--c:1426,19.578,72.086
     .goto 1426/0,786.20,-6189.04,0--c:1426,20.627,70.415
-    >>Tuez les|cRXP_ENEMY_Rockjaw Troggs|r et les |cRXP_ENEMY_Burly Rockjaw Troggs|r
+    >>Tuez les |cRXP_ENEMY_Rockjaw Troggs|r et les |cRXP_ENEMY_Burly Rockjaw Troggs|r
     .complete 170,1 --Kill Rockjaw Trogg (x6)
     .mob +Rockjaw Trogg
     .complete 170,2 --Kill Burly Rockjaw Trogg (x6)
@@ -1595,7 +1595,7 @@ step
     .goto 1426/0,727.79,-6260.26,0--c:1426,21.813,72.584
     .goto 1426/0,837.87,-6243.91,0--c:1426,19.578,72.086
     .goto 1426/0,786.20,-6189.04,0--c:1426,20.627,70.415
-    >>Tuez les|cRXP_ENEMY_Rockjaw Troggs|r et les |cRXP_ENEMY_Burly Rockjaw Troggs|r
+    >>Tuez les |cRXP_ENEMY_Rockjaw Troggs|r et les |cRXP_ENEMY_Burly Rockjaw Troggs|r
     .complete 170,1 --Kill Rockjaw Trogg (x6)
     .mob +Rockjaw Trogg
     .complete 170,2 --Kill Burly Rockjaw Trogg (x6)
@@ -1960,7 +1960,7 @@ step
 	.goto 1426/0,-615.60,-5674.38,40,0
 	.goto 1426/0,-641.21,-5660.59,40,0
 	.goto 1426/0,-730.84,-5624.15,40,0
-    .xp 5+2690 >> Monter votre expérience jusqu'à 2690+/2800xp
+    .xp 5+2690 >> Montez votre expérience jusqu'à 2690+/2800xp
     .mob Young Black Bear
     .mob Crag Boar
 step
@@ -3186,7 +3186,7 @@ step
 step
     #requires DalmondBags
     >>Parlez à |cRXP_FRIENDLY_Terenthis|r et à |cRXP_FRIENDLY_Tharnariun|r
-    .accept 984 >>Acceptez How Big a Threat?
+    .accept 984 >>Acceptez Quelle est l'ampleur de la menace ?
     .target +Terenthis
     .goto 1439/1,362.93,6434.27
     .accept 2118 >>Acceptez Plagued Lands
@@ -3389,7 +3389,7 @@ step
 step
     >>Parlez à |cRXP_FRIENDLY_Terenthis|r et à |cRXP_FRIENDLY_Tharnariun|r
     .turnin 984 >> Rendez la quête Quelle est l’ampleur de la menace ?
-    .accept 985 >> Acceptez How Big a Threat?
+    .accept 985 >> Acceptez Quelle est l'ampleur de la menace ?
     .accept 4761 >> Acceptez la quête Thundris Tissevent
     .target +Terenthis
     .goto 1439/1,362.93,6434.27
@@ -3718,7 +3718,7 @@ step << skip
     .goto 1439/1,362.93,6434.27,12 >>Voyagez vers |cRXP_FRIENDLY_Terenthis|r
 step
     >>Parlez à |cRXP_FRIENDLY_Terenthis|r et à |cRXP_FRIENDLY_Tharnariun|r
-    .accept 984 >>Acceptez How Big a Threat?
+    .accept 984 >>Acceptez Quelle est l'ampleur de la menace ?
     .target +Terenthis
     .goto 1439/1,362.93,6434.27,-1
     .accept 2118 >>Acceptez Plagued Lands
@@ -4007,7 +4007,7 @@ step
     .goto 1439/1,362.93,6434.27
     >>Parlez à |cRXP_FRIENDLY_Terenthis|r
     .turnin 984 >> Rendez la quête Quelle est l’ampleur de la menace ?
-    .accept 985 >> Acceptez How Big a Threat?
+    .accept 985 >> Acceptez Quelle est l'ampleur de la menace ?
     .accept 4761 >> Acceptez la quête Thundris Tissevent
     .target Terenthis
 step

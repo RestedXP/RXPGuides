@@ -2369,7 +2369,7 @@ step
     .goto 1420/0,-130.500,1907.800
     >>Tuez les |cRXP_ENEMY_Massacreurs sombres|r et les |cRXP_ENEMY_Néophytes sombres|r. Dépouillez-les pour leur |cRXP_LOOT_Fragment de cristal nécrotique|r
     >>Les |cRXP_LOOT_Fragments de cristal nécrotiques|r |cRXP_WARN_peuvent aussi se ramasser au sol|r
-    >>|cRXP_WARN_Attention ! Ces créatures frappent fort. Les |cRXP_ENEMY_Dark Enforcers|r possèdent également une capacité à lancement instantané infligeant 35-40 dégâts|r
+    >>|cRXP_WARN_Soyez prudent ! Ces mobs frappent fort. Les |cRXP_ENEMY_Massacreurs sombres|r ont aussi une capacité instantanée infligeant 35-40 dégâts|r
     .complete 96897,2 --|8/8 Dark Enforcer slain
     .mob +Dark Enforcer
     .complete 96897,1 --|8/8 Dark Neophyte slain
@@ -2420,7 +2420,7 @@ step
 step
     .goto 1420/0,73.800,2022.300
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Garde noir Linnea::1495|r
-    >>|cRXP_WARN_Ceci est un prérequis pour une quête de donjon|r
+    >>|cRXP_WARN_Il s'agit d'un prérequis pour une quête de donjon|r
     .turnin 356 >>Rendez la quête Patrouille d'arrière-garde
     .target Deathguard Linnea::1495
     .accept 99156 >>Acceptez la quête Patrouille d'arrière-garde
@@ -2496,7 +2496,7 @@ step
 step
     .goto 1420/0,-765.200,2518.700
     >>Tuez |cRXP_ENEMY_Fendécorche|r |cRXP_WARN_(élite de niveau 13)|r. Dépouillez-le pour le |T134339:0|t[|cRXP_LOOT_Cœur de Fendécorche|r]
-    >>|cRXP_WARN_Ceci est un prérequis pour une quête de donjon|r
+    >>|cRXP_WARN_Il s'agit d'un prérequis pour une quête de donjon|r
     .complete 99156,1 --|1/1 Riptear's Heart
     .mob Riptear
     .dungeon ROL
@@ -2523,9 +2523,9 @@ step
 step
     .goto 1420/0,54.500,1996.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Hadric Harlson|r
-    .turnin 96897 >>Rendez la quête The Cult of the Damné
-    .turnin 96898 >>Rendre la quête Remnants of Guerre
-    .accept 96899 >>Acceptez la quête Bandarion Keep
+    .turnin 96897 >>Rendez la quête Le Culte des damnés
+    .turnin 96898 >>Rendez la quête Les vestiges de la guerre
+    .accept 96899 >>Acceptez la quête La forteresse de Bandarion
     .target Hadric Harlson
     .dungeon !ROL
 step
@@ -2537,7 +2537,7 @@ step
 step
     .goto 1420/0,74.200,2022.400
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à la |cRXP_FRIENDLY_Garde noir Linnea::1495|r
-    >>|cRXP_WARN_Ceci est un prérequis pour une quête de donjon|r
+    >>|cRXP_WARN_Il s'agit d'un prérequis pour une quête de donjon|r
     .turnin 99156 >>Rendez la quête Patrouille d'arrière-garde
     .target Deathguard Linnea::1495
     .dungeon ROL

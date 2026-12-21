@@ -491,7 +491,7 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rexxar|r
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrouille à travers |cFFfa9602Désolace|r. Son itinéraire de patrouille est marqué sur la carte. Suivez la flèche du point de passage pour vous assurer de couvrir son itinéraire de patrouille entier|r
+    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrouille à travers |cFFfa9602Désolace|r. Le chemin de sa patrouille est marqué sur la carte. Suivez la flèche du point de repère pour vous assurer de couvrir tout le trajet de sa patrouille|r
     .turnin 6567 >>Rendez la quête Le Champion de la Horde
     .accept 6568 >>Acceptez la quête Le testament de Rexxar
     .unitscan Rexxar
@@ -721,7 +721,7 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rexxar|r
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrouille à travers |cFFfa9602Désolace|r. Son itinéraire de patrouille est marqué sur la carte. Suivez la flèche du point de passage pour vous assurer de couvrir son itinéraire de patrouille entier|r
+    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrouille à travers |cFFfa9602Désolace|r. Le chemin de sa patrouille est marqué sur la carte. Suivez la flèche du point de repère pour vous assurer de couvrir tout le trajet de sa patrouille|r
     .turnin 6601 >>Rendez la quête Ascension...
     .accept 6602 >>Acceptez la quête Le sang du champion des dragons noirs
     .unitscan Rexxar
@@ -782,7 +782,7 @@ step
     .goto 1444/1,2221.04,-3336.89,60,0--c:Feralas,46.34,20.94
     .goto 1444/1,2092.46,-3442.99,60,0--c:Feralas,48.19,23.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Rexxar|r
-    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrouille à travers |cFFfa9602Désolace|r. Son itinéraire de patrouille est marqué sur la carte. Suivez la flèche du point de passage pour vous assurer de couvrir son itinéraire de patrouille entier|r
+    >>|cRXP_FRIENDLY_Rexxar|r |cRXP_WARN_patrouille à travers |cFFfa9602Désolace|r. Le chemin de sa patrouille est marqué sur la carte. Suivez la flèche du point de repère pour vous assurer de couvrir tout le trajet de sa patrouille|r
     .turnin 6602 >>Rendez la quête Le sang du champion des dragons noirs
     .unitscan Rexxar
 

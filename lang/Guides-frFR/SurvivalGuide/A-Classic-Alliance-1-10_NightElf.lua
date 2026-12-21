@@ -359,14 +359,14 @@ step
     #era
     .goto Teldrassil,55.574,56.948
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
     .accept 932 >> Acceptez la quête Haine folle
     .accept 2438 >> Acceptez la quête Le Capturêve d'émeraude
 step
     #som
     .goto Teldrassil,55.574,56.948
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
     .accept 932 >> Acceptez la quête Haine folle << !Hunter
     .accept 2438 >> Acceptez la quête Le Capturêve d'émeraude
 step << Hunter
@@ -540,7 +540,7 @@ step << Priest
 	.trainer >> Apprenez vos sorts de classe
 step
     .goto Teldrassil,55.574,56.948
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
     .turnin 2438 >> Rendez la quête Le Capturêve d'émeraude
     .target Tallonkai Swiftroot
     .accept 2459 >> Acceptez la quête Ferocitas le Mangeur de rêves
@@ -722,14 +722,14 @@ step
     #som
     .goto Teldrassil,55.574,56.948
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
     .turnin 932 >> Rendez la quête Haine folle << !Hunter
     .turnin 2459 >> Rendez la quête Ferocitas le Mangeur de rêves
 step
     #era
     .goto Teldrassil,55.574,56.948
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
     .turnin 932 >> Rendez la quête Haine folle
     .turnin 2459 >> Rendez la quête Ferocitas le Mangeur de rêves
 step
@@ -1140,7 +1140,7 @@ step << Hunter
 	.goto Teldrassil,37.6,28.8,0
     >>Lancez [Apprivoiser une bête] |cRXP_WARN_sur un |cRXP_ENEMY_Strigid Hunter|r pour le dompter|r -- .tame 1997
     .train 2981 >> Attaquez des créatures avec pour qu'il apprenne [Griffe (Rang 2)]
-    .link https://www.wow-petopia.com/classic/training.php >> Cliquez ici pour plus d'information sur le dressage des familiers
+    .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_Cliquez ici pour plus d'information sur le dressage des familiers|r
 	.unitscan Strigid Hunter
 step
     .goto Teldrassil,43.2,42.8,55,0
@@ -1328,7 +1328,7 @@ step << Druid
     .target Firodren Mooncaller
 step << Hunter/Warrior/Priest
     .goto Darnassus,57.56,46.73
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ilyenia Moonfire|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t Parlez à |cRXP_FRIENDLY_Ilyenia Moonfire|r
     .skipgossip 11866,1
     .train 227 >>Apprenez la compétence Bâtons
     >>Si vous avez un Bâton dans votre sac, équipez-le. << Hunter

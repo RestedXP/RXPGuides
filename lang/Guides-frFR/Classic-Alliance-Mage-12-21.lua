@@ -45,7 +45,7 @@ step
     .goto Darkshore,39.37,43.49
 .target Terenthis
 >>Parlez à |cRXP_FRIENDLY_Terenthis|r
-    .accept 984 >>Acceptez How Big a Threat?
+    .accept 984 >>Acceptez Quelle est l'ampleur de la menace ?
 step
     .goto Darkshore,36.62,45.59
 .target Gwennyth Bly'Leggonde
@@ -132,7 +132,7 @@ step
 >>Parlez à |cRXP_FRIENDLY_Terenthis|r
     .turnin 984 >> Rendez la quête Quelle est l’ampleur de la menace ?
 .target Terenthis
-    .accept 985 >> Acceptez How Big a Threat?
+    .accept 985 >> Acceptez Quelle est l'ampleur de la menace ?
     .accept 4761 >> Acceptez la quête Thundris Tissevent
 step
     >> Tuez les furbolgs

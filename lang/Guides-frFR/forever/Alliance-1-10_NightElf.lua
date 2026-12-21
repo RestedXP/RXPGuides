@@ -119,9 +119,9 @@ step << !Priest !Rogue
 --	.accept 3118 >> Accept Encrypted Sigil << Rogue
 	.accept 3119 >> Acceptez la quête Sceau béni << Priest
 	.accept 3120 >> Acceptez la quête Sceau verdoyant << Druid
-step << !Hunter !Druid !Warrior
+step << !Hunter !Druid !Warrior !Priest !Rogue
     #completewith next
-    >>Tuez les |cRXP_ENEMY_Sangliers des chardons|r sur la route vers Iverron. Vous n'avez pas à terminer cet objectif maintenant
+    >>Tuez les |cRXP_ENEMY_Sangliers des chardons|r sur la route vers |cRXP_FRIENDLY_Iverron|r. Vous n'avez pas à terminer cet objectif maintenant
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob +Thistle Boar
 step << !Hunter !Druid !Warrior
@@ -163,7 +163,7 @@ step << Druid
     .mob Grellkin
 step << Druid
     #completewith next
-    >>Tuez les |cRXP_ENEMY_Sangliers des chardons|r sur la route vers Iverron. Vous n'avez pas à terminer cet objectif maintenant
+    >>Tuez les |cRXP_ENEMY_Sangliers des chardons|r sur la route vers |cRXP_FRIENDLY_Iverron|r. Vous n'avez pas à terminer cet objectif maintenant
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob +Thistle Boar
 step << Druid
@@ -285,7 +285,7 @@ step
     .turnin 97977 >>Rendez la quête L’appel de la nature
 step
     #completewith next
-    >>Tuez les |cRXP_ENEMY_Sangliers des chardons|r sur la route vers Iverron. Vous n'avez pas à terminer cet objectif maintenant
+    >>Tuez les |cRXP_ENEMY_Sangliers des chardons|r sur la route vers |cRXP_FRIENDLY_Iverron|r. Vous n'avez pas à terminer cet objectif maintenant
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob +Thistle Boar
 step
@@ -321,7 +321,7 @@ step << Hunter/Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<2.05
 step
     #completewith next
-    >>Tuez les |cRXP_ENEMY_Sangliers des chardons|r sur la route vers Iverron. Vous n'avez pas à terminer cet objectif maintenant
+    >>Tuez les |cRXP_ENEMY_Sangliers des chardons|r sur la route vers |cRXP_FRIENDLY_Iverron|r. Vous n'avez pas à terminer cet objectif maintenant
     .complete 457,2 --Kill Thistle Boar (x7)
     .mob +Thistle Boar
 step
@@ -375,7 +375,7 @@ step
     .goto 1438/1,764.68,10711.31
 	.use 5185 >> Utilisez la [Fiole de cristal] au puits de lune
     .complete 921,1 --Collect Filled Crystal Phial (x1)
-step << Hunter/Druid/Warrior/Priest
+step
     .goto 1438/1,769.77,10673.98
     >>Tuez les |cRXP_ENEMY_Mangy Nightsabers|r et les |cRXP_ENEMY_Thistle Boars|r
     .complete 457,1 --Kill Mangy Nightsaber (x7)
@@ -534,7 +534,7 @@ step << !Rogue
 step
     .goto 1438/1,984.94,9898.58
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
     .accept 932 >> Acceptez la quête Haine folle
     .accept 2438 >> Acceptez la quête Le Capturêve d'émeraude
 step << Hunter
@@ -788,7 +788,7 @@ step
     >>Tuez les |cRXP_ENEMY_Sabres-de-nuit sauvages|r et dépouillez-les pour leurs |cRXP_LOOT_Crocs|r et |cRXP_LOOT_Fourrures|r
     >>Tuez les |cRXP_ENEMY_Strigid Owls|r. Dépouillez-les pour leur|cRXP_LOOT_Feathers|r
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r. Dépouillez-les pour leur |cRXP_LOOT_Silk|r
-    >>Gardez vos [Petit oeuf] et vos [Petite patte d'araignée] pour monter votre niveau de [Cuisine] plus tard
+    >>Gardez vos [Petit oeuf] et vos [Petite pattes d'araignée] pour monter votre niveau de [Cuisine] plus tard
     >>===========================================
     >>|cRXP_WARN_Passez cette étape si vous ne trouvez pas de mob à proximité pour compléter l'objectif !|r
     .complete 87288,1 --Soft Nightsaber Pelt (x6)
@@ -848,7 +848,7 @@ step
     .isQuestComplete 87288
 step
     .goto 1438/1,984.94,9898.58
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
     .turnin 2438 >> Rendez la quête Le Capturêve d'émeraude
     .target Tallonkai Swiftroot
     .accept 2459 >> Acceptez la quête Ferocitas le Mangeur de rêves
@@ -1179,7 +1179,7 @@ step
     >>Tuez les |cRXP_ENEMY_Sabres-de-nuit sauvages|r et dépouillez-les pour leurs |cRXP_LOOT_Crocs|r et |cRXP_LOOT_Fourrures|r
     >>Tuez les |cRXP_ENEMY_Strigid Owls|r. Dépouillez-les pour leur|cRXP_LOOT_Feathers|r
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r. Dépouillez-les pour leur |cRXP_LOOT_Silk|r
-    >>Gardez vos [Petit oeuf] et vos [Petite patte d'araignée] pour monter votre niveau de [Cuisine] plus tard
+    >>Gardez vos [Petit oeuf] et vos [Petite pattes d'araignée] pour monter votre niveau de [Cuisine] plus tard
     >>====================================================================================
     >>|cRXP_WARN_Passez cette étape si vous ne trouvez pas de mob à proximité pour compléter l'objectif !|r
     .complete 87288,1 --Soft Nightsaber Pelt (x6)
@@ -1280,7 +1280,7 @@ step << Priest/Druid
 step << Priest/Druid
     .goto 1438/1,984.94,9898.58
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
     .turnin 932 >> Rendez la quête Haine folle
     .turnin 2459 >> Rendez la quête Ferocitas le Mangeur de rêves
 step
@@ -1467,7 +1467,7 @@ step << Hunter
     .target Ariyell Skyshadow
 step << Hunter
     .goto 1457/1,2329.19,9908.53
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ilyenia Moonfire|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t Parlez à |cRXP_FRIENDLY_Ilyenia Moonfire|r
     .skipgossipid 96881
     .train 227 >>Apprenez la compétence Bâtons
     >>Si vous avez un Bâton dans votre sac, équipez-le.
@@ -1670,14 +1670,14 @@ step
 step
     .goto 1438/1,984.94,9898.58
     .target Tallonkai Swiftroot
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'arbre
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Tallonkai Swiftroot|r au sommet de l'Arbre
     .turnin 932 >> Rendez la quête Haine folle
     .turnin 2459 >> Rendez la quête Ferocitas le Mangeur de rêves
 step
     >>Tuez les |cRXP_ENEMY_Sabres-de-nuit sauvages|r et dépouillez-les pour leurs |cRXP_LOOT_Crocs|r et |cRXP_LOOT_Fourrures|r
     >>Tuez les |cRXP_ENEMY_Strigid Owls|r. Dépouillez-les pour leur|cRXP_LOOT_Feathers|r
     >>Tuez les |cRXP_ENEMY_Webwood Lurkers|r. Dépouillez-les pour leur |cRXP_LOOT_Silk|r
-    >>Gardez vos [Petit oeuf] et vos [Petite patte d'araignée] pour monter votre niveau de [Cuisine] plus tard
+    >>Gardez vos [Petit oeuf] et vos [Petite pattes d'araignée] pour monter votre niveau de [Cuisine] plus tard
     >>====================================================================================
     >>|cRXP_WARN_Passez cette étape si vous ne trouvez pas de mob à proximité pour compléter l'objectif !|r
     .complete 87288,1 --Soft Nightsaber Pelt (x6)
@@ -2029,7 +2029,7 @@ step << Hunter
 	.goto 1438/1,1900.12,10853.85,0
     >>Lancez [Apprivoiser une bête] |cRXP_WARN_sur un |cRXP_ENEMY_Strigid Hunter|r pour le dompter|r -- .tame 1997
     .train 2981 >> Attaquez des créatures avec pour qu'il apprenne [Griffe (Rang 2)]
-    .link https://www.wow-petopia.com/classic/training.php >> Cliquez ici pour plus d'information sur le dressage des familiers
+    .link https://www.wow-petopia.com/classic/training.php >> |cRXP_WARN_Cliquez ici pour plus d'information sur le dressage des familiers|r
 	.unitscan Strigid Hunter
 step
     .goto 1438/1,1691.36,10412.66
@@ -2318,7 +2318,7 @@ step << Hunter
     .target Jaeana
 step << Hunter/Warrior/Priest
     .goto 1457/1,2329.19,9908.53
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tParlez à |cRXP_FRIENDLY_Ilyenia Moonfire|r
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|t Parlez à |cRXP_FRIENDLY_Ilyenia Moonfire|r
     .skipgossipid 96881
     .train 227 >>Apprenez la compétence Bâtons << Hunter/Warrior/Priest
     >>Si vous avez un Bâton dans votre sac, équipez-le. << Hunter
