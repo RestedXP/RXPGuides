@@ -1057,6 +1057,9 @@ function addon.GetNpcId(unit, isGuid)
     else
         guid = UnitGUID(unit) or ''
     end
+
+    if addon.IsSecretValue(guid) then return end
+
     local _, _, _, _, _, npcId = strsplit('-', guid)
     return tonumber(npcId)
 end
