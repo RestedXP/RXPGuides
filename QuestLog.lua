@@ -124,6 +124,8 @@ function addon.questLog:HandleRewards()
         return
     end
 
+    if not addon.questTurnIn[questID] or addon.player.level == addon.player.maxlevel then return end
+
     -- Keep explicit .turnin rewards ahead of recommendations.
     local hardCodedReward = addon.GetStepQuestReward(questID)
     if hardCodedReward > 0 then
@@ -434,6 +436,8 @@ function addon.questLog.ui:CreateLogRewardChoiceIcons()
 
                 local rewards = addon.questLog.turnInRewards
                 self:DisplayRewards(questID, questInfoFrame.rewardsFrame, rewards.sell, rewards.upgrade)
+
+                if not addon.questTurnIn[questID] or addon.player.level == addon.player.maxlevel then return end
 
                 if not (addon.settings.profile.enableItemUpgrades and
                         addon.settings.profile.enableQuestChoiceRecommendation) then return end
