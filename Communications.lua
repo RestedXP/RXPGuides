@@ -911,7 +911,7 @@ function addon.comms.grouping:GetPartyLeader()
 end
 
 function addon.comms.grouping:ShareQuest(questId)
-    if not addon.settings.profile.shareQuests then return end
+    if not addon.settings.profile.shareQuests or InCombatLockdown() then return end
 
     if GetNumGroupMembers() <= 1 or UnitInBattleground("player") ~= nil then return end
 
