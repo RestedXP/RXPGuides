@@ -3727,7 +3727,6 @@ step
     .home >>Set your Hearthstone to Thunder Bluff
     .target Innkeeper Pala
     .bindlocation 1638
-    .isQuestAvailable 6442
 step << Hunter
     #completewith HunterTraining2
     .goto 1456/1,-123.26,-1394.49,60 >> Travel to the Hunter Rise

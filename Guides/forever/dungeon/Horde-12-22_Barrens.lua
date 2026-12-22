@@ -2345,8 +2345,7 @@ step
     .turnin 5725 >>Turn in The Power to Destroy...
     .target Varimathras::2425
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
-    .isQuestAvailable 92401
-    .isNotOnQuest 92401
+    #completewith AFrightenedRequest
     .zoneskip Undercity,1
     .zoneskip Silverpine Forest
     .goto 1458/0,419.89,1627.54,50,0
@@ -2360,17 +2359,13 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1420/0,724.25,1682.66,50,0
     .zone Tirisfal Glades >>Leave Undercity through the Sewers
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
-    .isQuestAvailable 92401
-    .isNotOnQuest 92401
+    #completewith AFrightenedRequest
     .zoneskip Silverpine Forest
     .goto 1420/0,629.36,1553.42,50,0
     .goto 1421/0,1204.68,1290.07
     .zone Silverpine Forest >>Travel to Silverpine Forest
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     #completewith AFrightenedRequest
-    .isQuestAvailable 92401
-    .isNotOnQuest 92401
-    .subzoneskip 228
     .goto 1421/0,1204.68,1290.07,50,0
     .goto 1421/0,1359.66,864.19,50,0
     .goto 1421/0,1359.66,741.27,50,0
@@ -2379,8 +2374,6 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .subzone 228 >>Travel to The Sepulcher
 step << !Tauren !Hunter !Shaman/Skyborne
     #completewith AFrightenedRequest
-    .isQuestAvailable 92401
-    .isNotOnQuest 92401
     .subzoneskip 228
     .goto 1458/0,266.300,1567.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Michael Garrett::4551|r
@@ -4174,7 +4167,6 @@ step
     .home >>Set your Hearthstone to Thunder Bluff
     .target Innkeeper Pala
     .bindlocation 1638
-    .isQuestAvailable 6442
 step << Hunter
     #completewith HunterTraining2
     .goto 1456/1,-123.26,-1394.49,60 >> Travel to the Hunter Rise
