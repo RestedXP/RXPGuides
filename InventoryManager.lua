@@ -1,6 +1,9 @@
 local addonName, addon = ...
 local L = addon.locale.Get
 
+local GetTime = _G.GetTime
+local tinsert = table.insert
+
 local CanUseBank = C_Bank and C_Bank.CanUseBank
 local ContainerFrame_Update = _G.ContainerFrame_Update
 local ContainerFrame_UpdateAll = _G.ContainerFrame_UpdateAll
@@ -214,30 +217,47 @@ function addon.ForEachContainerItem(bag, func)
     end
 end
 
+local inventoryCache
+
 function addon.ForEachInventoryItem(func, includeKeyring)
-    local id
-    for i = 1, _G.INVSLOT_LAST_EQUIPPED do
-        id = GetInventoryItemID("player", i)
+    local now = GetTime()
 
-        if id then func(id, i) end
+    if not inventoryCache or now >= inventoryCache.expires then
+        local items = {}
+        local id
+
+        for slot = 1, _G.INVSLOT_LAST_EQUIPPED do
+            id = GetInventoryItemID("player", slot)
+
+            if id then tinsert(items, {id = id, invSlot = slot}) end
+        end
+
+        local function addBagItem(itemId, bag, slot)
+            tinsert(items, {id = itemId, bag = bag, slot = slot})
+        end
+
+        local firstBag = _G.KEYRING_CONTAINER or _G.BACKPACK_CONTAINER
+        for bag = firstBag, _G.NUM_BAG_FRAMES do
+            addon.ForEachContainerItem(bag, addBagItem)
+        end
+
+        inventoryCache = {items = items, expires = now + 5}
     end
 
-    local function handleBagItem(itemID, bag, slot)
-        func(itemID, nil, bag, slot)
-    end
-
-    local firstBag = includeKeyring and _G.KEYRING_CONTAINER or _G.BACKPACK_CONTAINER
-
-    for bag = firstBag, _G.NUM_BAG_FRAMES do
-        addon.ForEachContainerItem(bag, handleBagItem)
+    for _, item in ipairs(inventoryCache.items) do
+        if includeKeyring or not item.bag or item.bag >= _G.BACKPACK_CONTAINER then
+            func(item.id, item.invSlot, item.bag, item.slot)
+        end
     end
 end
 
-function addon.CatalogInventory()
+function addon.CatalogInventory(refresh)
+    if refresh then inventoryCache = nil end
+
     local itemList = {}
     addon.ForEachInventoryItem(function(id, invSlot, bag, slot)
         local itemData = addon.GetItemData(id)
-        table.insert(itemList, {name = itemData and itemData.name, texture = itemData and itemData.itemIcon,
+        tinsert(itemList, {name = itemData and itemData.name, texture = itemData and itemData.itemIcon,
                                 invSlot = invSlot, bag = bag, slot = slot, id = id})
     end)
 
@@ -276,7 +296,7 @@ function addon.GetBankContainers()
         local tab = Enum.BagIndex.CharacterBankTab_1
 
         while tab do
-            if tab ~= BANK_CONTAINER then table.insert(bank, tab) end
+            if tab ~= BANK_CONTAINER then tinsert(bank, tab) end
 
             index = index + 1
 
@@ -284,7 +304,7 @@ function addon.GetBankContainers()
         end
     elseif BANK_CONTAINER then
         for bag = _G.NUM_BAG_SLOTS + 1, _G.NUM_BAG_SLOTS + _G.NUM_BANKBAGSLOTS do
-            table.insert(bank, bag)
+            tinsert(bank, bag)
         end
     end
 
@@ -989,7 +1009,7 @@ function addon.inventoryManager:ShowJunkIcon(frame)
     if not frame.RXPJunkIcon then
         local texture = frame:CreateTexture(nil, "OVERLAY")
 
-        table.insert(self.junkIcons, texture)
+        tinsert(self.junkIcons, texture)
         texture:SetSize(16, 16)
         texture:SetPoint(self.bagManager.activeAdapter.alignment, 1, -1)
         frame.RXPJunkIcon = texture
@@ -1104,7 +1124,7 @@ function addon.inventoryManager:ProcessJunk(sellWares, override)
                 if type(price) == "number" and type(stack) == "number" then
                     itemValue = price * stack
                     if isMerchant and itemValue > 0 then
-                        table.insert(itemsToSell, {bag = bag, slot = slot, value = itemValue, quality = quality})
+                        tinsert(itemsToSell, {bag = bag, slot = slot, value = itemValue, quality = quality})
                     end
 
                     totalCost = totalCost + itemValue
