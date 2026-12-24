@@ -272,7 +272,7 @@ function addon.targeting:UpdateMacro(queuedTargets)
 
     if content then
         while #content > maxMacroSize do content = content:gsub("^\n?[^\n]*[\n]*", "") end
-        content = content .. targetMarker .. '\n/targetlasttarget [dead]' .. pingCommand
+        content = content .. targetMarker .. pingCommand .. '\n/targetlasttarget [dead]'
     else
         content = fmt('//%s - %s', addon.title, L("current step has no configured targets")) -- TODO locale
     end
