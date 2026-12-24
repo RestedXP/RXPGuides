@@ -266,13 +266,13 @@ function addon.targeting:UpdateMacro(queuedTargets)
     local pingCommand = ""
     if addon.settings.profile.pingTargetMacro and SendMacroPing and
         _G.GetCVarBool("enablePings") and (not IsInGroup() or UnitIsGroupLeader("player")) then
-        pingCommand = "\n/ping [@target,exists]"
+        pingCommand = "\n/ping [@target,exists,nodead]"
         maxMacroSize = maxMacroSize - #pingCommand
     end
 
     if content then
         while #content > maxMacroSize do content = content:gsub("^\n?[^\n]*[\n]*", "") end
-        content = content .. targetMarker .. pingCommand .. '\n/targetlasttarget [dead]'
+        content = content .. targetMarker .. '\n/targetlasttarget [dead]' .. pingCommand
     else
         content = fmt('//%s - %s', addon.title, L("current step has no configured targets")) -- TODO locale
     end
