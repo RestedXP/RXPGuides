@@ -266,7 +266,7 @@ function addon.targeting:UpdateMacro(queuedTargets)
     local pingCommand = ""
     if addon.settings.profile.pingTargetMacro and SendMacroPing and
         _G.GetCVarBool("enablePings") and (not IsInGroup() or UnitIsGroupLeader("player")) then
-        pingCommand = "\n/ping [@target,exists]"
+        pingCommand = "\n/ping [@target,exists,nodead]"
         maxMacroSize = maxMacroSize - #pingCommand
     end
 
