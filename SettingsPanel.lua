@@ -198,6 +198,7 @@ local settingsDBDefaults = {
 
         enableAddonIncompatibilityCheck = true,
         enableVendorTreasure = true,
+        enableActiveItemUpgrades = true,
         enableInventoryManager = true,
         enableBankAutomation = true,
         showGuideItemTooltips = true,
@@ -995,6 +996,24 @@ function addon.settings:CreateAceOptionsPanel()
                         type = "toggle",
                         width = optionsWidth * 1.5,
                         order = 6.111,
+                    },
+                    enableActiveItemUpgrades = {
+                        name = L("Enable Active Item Upgrades"),
+                        desc = L("Show available upgrades in Active Items"),
+                        type = "toggle",
+                        width = optionsWidth * 1.5,
+                        order = 6.119,
+                        hidden = function()
+                            return not addon.itemUpgrades
+                        end,
+                        disabled = function()
+                            return not self.profile.enableTips or addon.player.level == addon.player.maxlevel
+                        end,
+                        confirm = requiresReload,
+                        set = function(info, value)
+                            SetProfileOption(info, value)
+                            _G.ReloadUI()
+                        end
                     },
                     enableInventoryManager = {
                         name = L("Enable Inventory Manager"),
@@ -2369,11 +2388,10 @@ function addon.settings:CreateAceOptionsPanel()
                         type = "toggle",
                         width = optionsWidth,
                         order = 1.1,
-                        set = function(info, value) -- Address initialization issues during toggle
+                        confirm = requiresReload,
+                        set = function(info, value)
                             SetProfileOption(info, value)
-                            if addon.itemUpgrades then
-                                addon.itemUpgrades:Setup()
-                            end
+                            _G.ReloadUI()
                         end,
                     },
                     enableTipsFrame = {
@@ -2615,9 +2633,10 @@ function addon.settings:CreateAceOptionsPanel()
                         hidden = function()
                             return not addon.itemUpgrades
                         end,
+                        confirm = requiresReload,
                         set = function(info, value)
                             SetProfileOption(info, value)
-                            addon.itemUpgrades:Setup()
+                            _G.ReloadUI()
                         end,
                         disabled = function()
                             return not self.profile.enableTips or
@@ -2645,8 +2664,8 @@ function addon.settings:CreateAceOptionsPanel()
                             return not addon.itemUpgrades
                         end,
                         disabled = function()
-                            return not (self.profile.enableTips and
-                                       self.profile.enableItemUpgrades) or
+                            return not self.profile.enableTips or
+                                       not (self.profile.enableItemUpgrades or self.profile.enableActiveItemUpgrades) or
                                        addon.player.level == addon.player.maxlevel or
                                        addon.itemUpgrades:GetSpecWeights() ==
                                        nil
@@ -3553,6 +3572,7 @@ function addon.settings:CreateAceOptionsPanel()
                                     p.alwaysSendBranded or p.checkVersions or
                                     p.enableLevelingReportInspections or
                                     p.enableVendorTreasure or
+                                    p.enableActiveItemUpgrades or
                                     p.enableItemUpgrades or
                                     p.enableItemUpgradesAH or
                                     p.hideCompletedSteps or
@@ -3577,6 +3597,7 @@ function addon.settings:CreateAceOptionsPanel()
                             p.checkVersions = value
                             p.enableLevelingReportInspections = value
                             p.enableVendorTreasure = value
+                            p.enableActiveItemUpgrades = value
                             p.enableItemUpgrades = value
                             p.enableItemUpgradesAH = value
                             p.hideCompletedSteps = value

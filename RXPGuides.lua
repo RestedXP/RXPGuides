@@ -1298,7 +1298,6 @@ function addon:OnEnable()
     --addon.RXPFrame.GenerateMenuTable()
 
     self:RegisterEvent("GET_ITEM_INFO_RECEIVED")
-    self:RegisterEvent("BAG_UPDATE_DELAYED")
     self:RegisterEvent("PLAYER_REGEN_ENABLED")
     self:RegisterEvent("QUEST_TURNED_IN")
     -- self:RegisterEvent("SKILL_LINES_CHANGED")
@@ -1497,11 +1496,14 @@ function addon:GET_ITEM_INFO_RECEIVED(_, itemNumber, success)
     elseif GetTime() - startTime < 15 then
         addon.updateStepText = true
     end
+
+    if addon.itemUpgrades and addon.itemUpgrades.recommendedItems and addon.GetItemCount(itemNumber) > 0 then
+        local equipLoc = addon.GetItemEquipInfo(itemNumber)
+        if equipLoc and equipLoc ~= "" then addon.v2.events:RefreshInventory() end
+    end
 end
 
 function addon:ZONE_CHANGED() addon.UpdateMap() end
-
-function addon:BAG_UPDATE_DELAYED(...) addon.UpdateItemFrame() end
 
 function addon:PLAYER_REGEN_ENABLED(...)
     addon.UpdateItemFrame()
@@ -2475,20 +2477,22 @@ function addon.v2.events:Setup()
     addon.v2.events:Register("GuideStepsChanged")
     addon.v2.events:Register("GuideWindowRefresh")
 
+    self:Register("InventoryUpdated")
+
     if addon.tips and addon.tips:CanEmergencyActions() then
-        addon.v2.events:Register("InventoryUpdated")
         addon.v2.events:Register("ActionBarsUpdated")
         addon.v2.events:Register("SpellsUpdated")
-        addon.v2.events:RegisterEvent("BAG_UPDATE_DELAYED")
-        addon.v2.events:RegisterEvent("UNIT_INVENTORY_CHANGED")
-        addon.v2.events:BAG_UPDATE_DELAYED()
+        self:RefreshInventory()
+
         addon.v2.events:Trigger("ActionBarsUpdated")
         addon.v2.events:RegisterEvent("ACTIONBAR_SLOT_CHANGED", function()
             addon.v2.events:Trigger("ActionBarsUpdated")
         end)
+
         addon.v2.events:RegisterEvent("PLAYER_ENTERING_WORLD", function()
             C_Timer.After(0, function() addon.v2.events:Trigger("ActionBarsUpdated") end)
         end)
+
         addon.v2.events:RegisterEvent("SPELLS_CHANGED", function()
             addon.v2.events:Trigger("SpellsUpdated")
         end)
@@ -2507,16 +2511,23 @@ function addon.v2.events:Trigger(key, ...)
     self:SendMessage(self.messagePrefix .. key, ...)
 end
 
-function addon.v2.events:BAG_UPDATE_DELAYED()
-    self:Trigger("InventoryUpdated", addon.CatalogInventory())
-end
+function addon.v2.events:RefreshInventory()
+    local recommendedItems = addon.itemUpgrades and addon.itemUpgrades.recommendedItems
 
-function addon.v2.events:UNIT_INVENTORY_CHANGED(_, unit)
-    if unit == "player" then self:BAG_UPDATE_DELAYED() end
+    if recommendedItems or (addon.tips and addon.settings.profile.enableEmergencyActions and
+        addon.tips:CanEmergencyActions()) then
+        self:Trigger("InventoryUpdated", addon.CatalogInventory())
+    end
+
+    addon.UpdateItemFrame()
 end
 
 function addon.v2.events:InventoryUpdated(_, inventory)
-    addon.tips:UpdateEmergencyItems(inventory)
+    if addon.tips and addon.tips:CanEmergencyActions() then
+        addon.tips:UpdateEmergencyItems(inventory)
+    end
+
+    if addon.itemUpgrades then addon.itemUpgrades:UpdateRecommendedItems(inventory) end
 end
 
 function addon.v2.events:ActionBarsUpdated()

@@ -22,6 +22,11 @@ local ItemArmorSubclass, ItemWeaponSubclass = Enum.ItemArmorSubclass, Enum.ItemW
 local IsPlayerSpellKnown = C_SpellBook and C_SpellBook.IsSpellKnown or _G.IsPlayerSpell
 local GetSkillLineInfoByID = C_SkillInfo and C_SkillInfo.GetSkillLineInfoByID
 
+local ARMOR_PROFICIENCIES = {
+    [ItemArmorSubclass.Mail] = {spellID = 8737},
+    [ItemArmorSubclass.Plate] = {spellID = 750}
+}
+
 local WEAPON_PROFICIENCIES = {
     [ItemWeaponSubclass.Axe1H] = {spellID = 196, skillLineID = 44},
     [ItemWeaponSubclass.Axe2H] = {spellID = 197, skillLineID = 172},
@@ -653,18 +658,26 @@ function addon.itemUpgrades:UpdateSlotMap()
 end
 
 function addon.itemUpgrades:Setup()
-    -- Toggle functionality off
-    if not addon.settings.profile.enableItemUpgrades or not addon.settings.profile.enableTips then return end
-
-    if UnitLevel("player") == GetMaxPlayerLevel() then return end
+    if not addon.settings.profile.enableTips or
+        not (addon.settings.profile.enableItemUpgrades or addon.settings.profile.enableActiveItemUpgrades) then return end
+    if addon.player.level == addon.player.maxlevel then return end
 
     self:UpdateSlotMap()
-    if not self:LoadStatWeights() then return end
-    if not self:ActivateSpecWeights() then return end
+    if not self:LoadStatWeights() or not self:ActivateSpecWeights() then return end
     session.itemCache = {}
 
     -- Only register events and hookScript once
-    if session.isInitialized then return end
+    if session.isInitialized then
+        addon.v2.events:RefreshInventory()
+        return
+    end
+
+    if addon.settings.profile.enableActiveItemUpgrades then
+        self:UpdateProficiencies()
+        self.recommendedItems = {}
+        self:RegisterEvent("SKILL_LINES_CHANGED", "ScheduleProficiencyUpdate")
+        self:RegisterEvent("SPELLS_CHANGED", "ScheduleProficiencyUpdate")
+    end
 
     self:RegisterEvent("PLAYER_LEVEL_UP")
 
@@ -695,13 +708,18 @@ function addon.itemUpgrades:Setup()
     session.isInitialized = true
 
     self.AH:Setup()
+    addon.v2.events:RefreshInventory()
 end
 
 -- Reset cache on levelup
-function addon.itemUpgrades:PLAYER_LEVEL_UP()
-    if not addon.settings.profile.enableItemUpgrades then return end
+function addon.itemUpgrades:PLAYER_LEVEL_UP(_, level)
+    if level == addon.player.maxlevel then
+        self.recommendedItems = nil
+        addon.UpdateItemFrame()
+        return
+    end
 
-    addon.itemUpgrades:Setup()
+    self:Setup()
 end
 
 function addon.itemUpgrades:LoadStatWeights()
@@ -919,6 +937,83 @@ local function IsWeaponTrained(itemSubTypeID)
     end
 
     return trained, trained or addon.settings.profile.allowUntrainedWeaponRecommendations
+end
+
+function addon.itemUpgrades:ScheduleProficiencyUpdate()
+    if session.updatePending or not self.recommendedItems then return end
+
+    session.updatePending = true
+    C_Timer.After(10, function()
+        session.updatePending = nil
+
+        self:UpdateProficiencies()
+    end)
+end
+
+function addon.itemUpgrades:UpdateProficiencies()
+    local hasChanges = false
+
+    local function setTrained(proficiency, isTrained)
+        if proficiency.isTrained == isTrained then return end
+
+        proficiency.isTrained = isTrained
+        hasChanges = true
+
+        if isTrained and self.recommendedItems then RXPCData.dismissedUpgrades = nil end
+    end
+
+    for _, proficiency in pairs(ARMOR_PROFICIENCIES) do
+        setTrained(proficiency, IsPlayerSpellKnown(proficiency.spellID))
+    end
+
+    for itemSubTypeID, proficiency in pairs(WEAPON_PROFICIENCIES) do
+        setTrained(proficiency, IsWeaponTrained(itemSubTypeID))
+    end
+
+    local canDualWield = CanDualWield()
+    if session.canDualWield ~= canDualWield then
+        session.canDualWield = canDualWield
+        hasChanges = true
+        if canDualWield and self.recommendedItems then RXPCData.dismissedUpgrades = nil end
+    end
+
+    if hasChanges and self.recommendedItems then addon.v2.events:RefreshInventory() end
+end
+
+function addon.itemUpgrades:AddRecommendedItem(item)
+    if not item.bag or not session.equippableSlots[addon.GetItemEquipInfo(item.id)] then return end
+
+    local itemLink = addon.GetItemLink(item.bag, item.slot)
+    local itemData = itemLink and self:GetItemData(itemLink)
+    if not itemData or itemData.itemMinLevel > addon.player.level then return end
+
+    local isWeapon = IsWeaponSlot(itemData.itemEquipLoc)
+    local proficiencies = isWeapon and WEAPON_PROFICIENCIES or ARMOR_PROFICIENCIES
+    local proficiency = proficiencies[itemData.itemSubTypeID]
+    if proficiency and not proficiency.isTrained then return end
+
+    local canEquipOffhand = not isWeapon or session.canDualWield
+    local bestGain, equipSlot = 0
+    for _, comparison in ipairs(self:CompareItemWeight(itemLink) or {}) do
+        if comparison.WeightIncrease > bestGain and
+            (comparison.SlotCompared ~= _G.INVSLOT_OFFHAND or canEquipOffhand) then
+            bestGain, equipSlot = comparison.WeightIncrease, comparison.SlotCompared
+        end
+    end
+    if not equipSlot then return end
+
+    local guid = addon.GetItemGUID(item.bag, item.slot)
+    if not guid then return end
+
+    item.guid, item.itemLink, item.equipSlot = guid, itemLink, equipSlot
+    tinsert(self.recommendedItems, item)
+end
+
+function addon.itemUpgrades:UpdateRecommendedItems(inventory)
+    if not self.recommendedItems then return end
+    wipe(self.recommendedItems)
+
+    for _, item in ipairs(inventory) do self:AddRecommendedItem(item) end
 end
 
 local function IsUsableByPlayer(itemSubTypeID, itemEquipLoc)

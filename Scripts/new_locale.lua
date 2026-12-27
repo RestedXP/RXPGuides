@@ -3,6 +3,7 @@
 -- ActiveItemFrame.lua file
 
 L["Active Items"] = ""
+L["Left-click to equip. Right-click to dismiss."] = ""
 
 -- Communications.lua file
 
@@ -556,6 +557,8 @@ L["Enable Bank Automation"] = ""
 L["Allow bank deposit and withdrawl automation"] = ""
 L["Enable Guide Item Tooltips"] = ""
 L["Show which guides use an item"] = ""
+L["Enable Active Item Upgrades"] = ""
+L["Show available upgrades in Active Items"] = ""
 L["Enable Inventory Manager"] = ""
 L["Show junk item indicator"] = ""
 L["Any items marked as junk will display a gold coin icon on the top left corner of the item icon within your bags"] = ""
