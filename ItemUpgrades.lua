@@ -658,7 +658,8 @@ function addon.itemUpgrades:UpdateSlotMap()
 end
 
 function addon.itemUpgrades:Setup()
-    if not addon.settings.profile.enableItemUpgrades or not addon.settings.profile.enableTips then return end
+    if not addon.settings.profile.enableTips or
+        not (addon.settings.profile.enableItemUpgrades or addon.settings.profile.enableActiveItemUpgrades) then return end
     if addon.player.level == addon.player.maxlevel then return end
 
     self:UpdateSlotMap()
@@ -671,10 +672,13 @@ function addon.itemUpgrades:Setup()
         return
     end
 
-    self:UpdateProficiencies()
-    self.recommendedItems = {}
-    self:RegisterEvent("SKILL_LINES_CHANGED", "ScheduleProficiencyUpdate")
-    self:RegisterEvent("SPELLS_CHANGED", "ScheduleProficiencyUpdate")
+    if addon.settings.profile.enableActiveItemUpgrades then
+        self:UpdateProficiencies()
+        self.recommendedItems = {}
+        self:RegisterEvent("SKILL_LINES_CHANGED", "ScheduleProficiencyUpdate")
+        self:RegisterEvent("SPELLS_CHANGED", "ScheduleProficiencyUpdate")
+    end
+
     self:RegisterEvent("PLAYER_LEVEL_UP")
 
     local lookup
