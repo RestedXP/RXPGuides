@@ -79,6 +79,20 @@ local UnitAura = addon.UnitAura or _G.UnitAura
 local UnitBuff = addon.UnitBuff or _G.UnitBuff
 local UnitDebuff = addon.UnitDebuff or _G.UnitDebuff
 
+function addon.HasBuff(buffIDs)
+    if not buffIDs then return false end
+
+    local spellID
+    for index = 1, 255 do
+        spellID = select(10, UnitBuff("player", index))
+
+        if not spellID then return false end
+        if buffIDs[spellID] then return true end
+    end
+
+    return false
+end
+
 local function LoremasterEnabled()
     local loremaster
     if addon.gameVersion < 50000 then
@@ -2944,6 +2958,15 @@ function addon.functions.deathskip(self, ...)
         return element
     end
     if not self.element.step.active then return end
+    if self.element.skip and addon.worldBuffs then return end
+
+    if not addon.settings.profile.allowDeathSkips or
+        addon.settings.profile.preserveWorldBuffs and addon.HasBuff(addon.worldBuffs) then
+        addon.SetElementComplete(self, true)
+
+        return
+    end
+
     local event,arg1 = ...
     -- spell=418460 (chill of the grave) is cast every time a player resurrect (forever) through the UNIT_SPELLCAST_FAILED_QUIET event
     if event == "CONFIRM_XP_LOSS" or event == "PLAYER_INTERACTION_MANAGER_FRAME_SHOW" and arg1 == Enum.PlayerInteractionType.SpiritHealer then
