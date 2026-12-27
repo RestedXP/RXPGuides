@@ -3,6 +3,7 @@
 -- ActiveItemFrame.lua file
 
 L["Active Items"] = ""
+L["Left-click to equip. Right-click to dismiss."] = ""
 
 -- Communications.lua file
 
