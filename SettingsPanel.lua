@@ -151,6 +151,8 @@ local settingsDBDefaults = {
         showUnusedGuides = true,
         anchorOrientation = "top",
         chromieTime = "auto",
+        allowDeathSkips = true,
+        preserveWorldBuffs = true,
         enableXpStepSkipping = true,
         enableAutomaticXpRate = true,
         showFlightTimers = true,
@@ -1429,6 +1431,22 @@ function addon.settings:CreateAceOptionsPanel()
                             addon:UpdateTheme()
                         end,
                         hidden = addon.game ~= "CLASSIC"
+                    },
+                    allowDeathSkips = {
+                        name = L("Allow Death Skips"),
+                        desc = L("Include steps that use death to travel"),
+                        type = "toggle",
+                        width = optionsWidth,
+                        order = 2.6,
+                        hidden = not addon.worldBuffs
+                    },
+                    preserveWorldBuffs = {
+                        name = L("Preserve World Buffs"),
+                        desc = L("Skip death skips while you have a world buff"),
+                        type = "toggle",
+                        width = optionsWidth,
+                        order = 2.7,
+                        hidden = not addon.worldBuffs
                     },
                     season = {
                         hidden = addon.game ~= "CLASSIC",
