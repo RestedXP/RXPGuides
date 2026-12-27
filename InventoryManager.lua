@@ -11,6 +11,7 @@ local GetCoinTextureString = C_CurrencyInfo and C_CurrencyInfo.GetCoinTextureStr
 local GetContainerItemCooldown = C_Container and C_Container.GetContainerItemCooldown or _G.GetContainerItemCooldown
 local GetContainerItemID = C_Container and C_Container.GetContainerItemID or _G.GetContainerItemID
 local GetContainerItemInfo = C_Container and C_Container.GetContainerItemInfo or _G.GetContainerItemInfo
+local GetContainerItemLink = C_Container and C_Container.GetContainerItemLink or _G.GetContainerItemLink
 local GetContainerNumFreeSlots = C_Container and C_Container.GetContainerNumFreeSlots or _G.GetContainerNumFreeSlots
 local GetContainerNumSlots = C_Container and C_Container.GetContainerNumSlots or _G.GetContainerNumSlots
 local GetInventoryItemCooldown = _G.GetInventoryItemCooldown
@@ -21,6 +22,7 @@ local GetItemCooldown = C_Container and C_Container.GetItemCooldown or _G.GetIte
 local GetItemCount = C_Item and C_Item.GetItemCount or _G.GetItemCount
 local GetItemInfo = C_Item and C_Item.GetItemInfo or _G.GetItemInfo
 local GetItemInfoInstant = C_Item and C_Item.GetItemInfoInstant or _G.GetItemInfoInstant
+local GetItemGUID = C_Item and C_Item.GetItemGUID
 local GetItemLinkByGUID = C_Item and C_Item.GetItemLinkByGUID
 local GetItemQualityByID = C_Item and C_Item.GetItemQualityByID
 local GetItemQualityColor = C_Item and C_Item.GetItemQualityColor or _G.GetItemQualityColor
@@ -31,6 +33,7 @@ local IsEventValid = C_EventUtils and C_EventUtils.IsEventValid
 local PickupContainerItem = C_Container and C_Container.PickupContainerItem or _G.PickupContainerItem
 local ReturnsContainerItemTable = C_Container and C_Container.GetContainerItemInfo ~= nil
 local UseContainerItem = C_Container and C_Container.UseContainerItem or _G.UseContainerItem
+
 
 local BANK_CONTAINER = _G.BANK_CONTAINER
 if not BANK_CONTAINER and Enum and Enum.BagIndex then
@@ -97,6 +100,13 @@ function addon.GetItemID(item)
     return itemID
 end
 
+function addon.GetItemGUID(bag, slot)
+    if GetItemGUID then return GetItemGUID({bagID = bag, slotIndex = slot}) end
+
+    local itemLink = GetContainerItemLink(bag, slot)
+    return itemLink and string.format("%d:%d:%s", bag, slot, itemLink)
+end
+
 function addon.GetItemEquipInfo(item)
     if not item then return end
 
@@ -125,6 +135,10 @@ end
 
 function addon.IsEquippedItem(item)
     return IsEquippedItem(item)
+end
+
+function addon.GetItemLink(bag, slot)
+    return GetContainerItemLink(bag, slot)
 end
 
 function addon.GetItemLinkByGUID(guid)
@@ -208,6 +222,10 @@ function addon.GetContainerItemID(bag, slot)
     return GetContainerItemID(bag, slot)
 end
 
+function addon.DoesItemExist(bag, slot)
+    return GetContainerItemID(bag, slot) ~= nil
+end
+
 function addon.ForEachContainerItem(bag, func)
     local id
     for slot = 1, GetContainerNumSlots(bag) or 0 do
@@ -251,14 +269,12 @@ function addon.ForEachInventoryItem(func, includeKeyring)
     end
 end
 
-function addon.CatalogInventory(refresh)
-    if refresh then inventoryCache = nil end
-
+function addon.CatalogInventory()
     local itemList = {}
     addon.ForEachInventoryItem(function(id, invSlot, bag, slot)
         local itemData = addon.GetItemData(id)
         tinsert(itemList, {name = itemData and itemData.name, texture = itemData and itemData.itemIcon,
-                                invSlot = invSlot, bag = bag, slot = slot, id = id})
+            invSlot = invSlot, bag = bag, slot = slot, id = id})
     end)
 
     return itemList
@@ -373,6 +389,9 @@ local session = {
 local SOUL_SHARD_ID = 6265
 
 function addon.inventoryManager:Setup()
+    self:RegisterEvent("BAG_UPDATE_DELAYED")
+    self:RegisterEvent("UNIT_INVENTORY_CHANGED")
+
     if InCombatLockdown() then
         self:RegisterEvent("PLAYER_REGEN_ENABLED")
         return
@@ -388,6 +407,8 @@ function addon.inventoryManager:Setup()
     if not self:IsFeatureEnabled() then
         self:UnregisterAllEvents()
         self:RegisterEvent("ADDON_LOADED")
+        self:RegisterEvent("BAG_UPDATE_DELAYED")
+        self:RegisterEvent("UNIT_INVENTORY_CHANGED")
         self.eventsInitialized = false
 
         if self.DeleteJunkFrame then self.DeleteJunkFrame:SetScript("OnUpdate", nil) end
@@ -425,7 +446,6 @@ function addon.inventoryManager:Setup()
         self:RegisterEvent("ITEM_LOCKED")
         self:RegisterEvent("ITEM_UNLOCKED")
         if IsEventValid and IsEventValid("BAG_CONTAINER_UPDATE") then self:RegisterEvent("BAG_CONTAINER_UPDATE") end
-        self:RegisterEvent("BAG_UPDATE_DELAYED")
         self:RegisterEvent("MERCHANT_SHOW")
         self:RegisterEvent("PLAYER_MONEY")
         self:RegisterEvent("LOOT_READY")
@@ -515,7 +535,10 @@ function addon.inventoryManager:BAG_CONTAINER_UPDATE()
 end
 
 function addon.inventoryManager:BAG_UPDATE_DELAYED()
-    if not self:IsFeatureEnabled() then return end
+    inventoryCache = nil
+    addon.v2.events:RefreshInventory()
+
+    if not self.initialized or not self:IsFeatureEnabled() then return end
 
     session.deletion.bag = nil
     session.deletion.slot = nil
@@ -524,6 +547,13 @@ function addon.inventoryManager:BAG_UPDATE_DELAYED()
     if addon.settings.profile.autoDiscardItems then self:FindJunk() end
 
     self:ScheduleBagUpdate()
+end
+
+function addon.inventoryManager:UNIT_INVENTORY_CHANGED(_, unit)
+    if unit ~= "player" then return end
+
+    inventoryCache = nil
+    addon.v2.events:RefreshInventory()
 end
 
 function addon.inventoryManager:MERCHANT_SHOW()

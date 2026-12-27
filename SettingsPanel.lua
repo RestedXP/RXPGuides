@@ -2369,11 +2369,10 @@ function addon.settings:CreateAceOptionsPanel()
                         type = "toggle",
                         width = optionsWidth,
                         order = 1.1,
-                        set = function(info, value) -- Address initialization issues during toggle
+                        confirm = requiresReload,
+                        set = function(info, value)
                             SetProfileOption(info, value)
-                            if addon.itemUpgrades then
-                                addon.itemUpgrades:Setup()
-                            end
+                            _G.ReloadUI()
                         end,
                     },
                     enableTipsFrame = {
@@ -2615,9 +2614,10 @@ function addon.settings:CreateAceOptionsPanel()
                         hidden = function()
                             return not addon.itemUpgrades
                         end,
+                        confirm = requiresReload,
                         set = function(info, value)
                             SetProfileOption(info, value)
-                            addon.itemUpgrades:Setup()
+                            _G.ReloadUI()
                         end,
                         disabled = function()
                             return not self.profile.enableTips or

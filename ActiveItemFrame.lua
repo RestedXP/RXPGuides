@@ -108,6 +108,15 @@ local function GetActiveItemList(ref)
         end
     end
 
+    if addon.itemUpgrades and addon.itemUpgrades.recommendedItems then
+        for _, item in ipairs(addon.itemUpgrades.recommendedItems) do
+            if not ref.activeItems[item.id] and
+                not (RXPCData.dismissedUpgrades and RXPCData.dismissedUpgrades[item.guid]) then
+                table.insert(itemList, item)
+            end
+        end
+    end
+
     return itemList
 end
 
@@ -190,7 +199,13 @@ local fOnEnter = function(self)
     -- print(self.itemId)
     if not GameTooltip:IsForbidden() and (self.itemId or self.macro) then
         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-        if self.bag or self.invSlot then
+        if self.upgrade then
+            GameTooltip:SetHyperlink(self.upgrade.itemLink)
+
+            if not addon.settings.profile.disableUpgradeTooltip and not InCombatLockdown() then
+                GameTooltip:AddLine("  " .. L("Left-click to equip. Right-click to dismiss."))
+            end
+        elseif self.bag or self.invSlot then
             GameTooltip:SetInventoryItemByID(self.itemId)
         elseif self.spell then
             GameTooltip:SetSpellByID(self.itemId)
@@ -207,11 +222,39 @@ end
 
 local fOnLeave = function(self)
     if not GameTooltip:IsForbidden() then GameTooltip:Hide() end
+    if self.upgrade then return end
+
     if IsMouseButtonDown() and not InCombatLockdown() and (not IsMouseButtonDown("Left") or IsModifierKeyDown()) and not SpellIsTargeting() then
         if self.bag and self.slot then
             addon.PickupContainerItem(self.bag, self.slot)
         end
     end
+end
+
+local fPostClick = function(self, button, isDown)
+    local item = self.upgrade
+    if not item or isDown or InCombatLockdown() then return end
+
+    if not addon.DoesItemExist(item.bag, item.slot) then return end
+    if addon.GetItemGUID(item.bag, item.slot) ~= item.guid then return end
+
+    if button == "RightButton" then
+        fOnLeave(self)
+
+        RXPCData.dismissedUpgrades = RXPCData.dismissedUpgrades or {}
+        RXPCData.dismissedUpgrades[item.guid] = true
+
+        addon.UpdateItemFrame()
+
+        return
+    end
+
+    if button ~= "LeftButton" or GetCursorInfo() then return end
+
+    addon.PickupContainerItem(item.bag, item.slot)
+
+    EquipCursorItem(item.equipSlot)
+    ClearCursor()
 end
 
 function addon.UpdateItemFrame()
@@ -284,6 +327,7 @@ function addon.UpdateItemFrame()
 
             btn:SetScript("OnEnter", fOnEnter)
             btn:SetScript("OnLeave", fOnLeave)
+            btn:SetScript("PostClick", fPostClick)
 
             local ht = btn:CreateTexture(nil, "HIGHLIGHT")
             ht:SetAllPoints(true)
@@ -293,7 +337,9 @@ function addon.UpdateItemFrame()
 
         -- print(id,item.texture,item.name)
         local attribute = "item"
-        if item.macro then
+        if item.equipSlot then
+            attribute = nil
+        elseif item.macro then
             attribute = "macro"
         elseif item.spell then
             attribute = "spell"
@@ -304,7 +350,7 @@ function addon.UpdateItemFrame()
             btn:SetAttribute(attribute, format("item:%d",item.id))
         elseif attribute == "macro" then
             btn:SetAttribute("macrotext", item.arg)
-        else
+        elseif attribute == "spell" then
             btn:SetAttribute(attribute, item.name)
         end
 
@@ -312,6 +358,7 @@ function addon.UpdateItemFrame()
             btn.cooldown:Clear()
         end
         btn.itemId = item.id
+        btn.upgrade = item.equipSlot and item
         btn.bag = item.bag
         btn.slot = item.slot
         btn.invSlot = item.invSlot
