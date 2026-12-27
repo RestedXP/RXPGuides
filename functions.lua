@@ -2960,7 +2960,7 @@ function addon.functions.deathskip(self, ...)
     if not self.element.step.active then return end
     if self.element.skip and addon.worldBuffs then return end
 
-    if not addon.settings.profile.allowDeathSkips or
+    if addon.worldBuffs and not addon.settings.profile.allowDeathSkips or
         addon.settings.profile.preserveWorldBuffs and addon.HasBuff(addon.worldBuffs) then
         addon.SetElementComplete(self, true)
 
