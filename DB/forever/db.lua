@@ -2,6 +2,27 @@ local addonName, addon = ...
 
 if addon.game ~= "FOREVER" then return end
 
+addon.worldBuffs = {
+    [22888] = true, -- Rallying Cry of the Dragonslayer
+    [16609] = true, -- Warchief's Blessing
+    [15366] = true, -- Songflower Serenade
+    [24425] = true, -- Spirit of Zandalar
+    [22816] = true, -- Gordok Ogre Suit
+    [22817] = true, -- Fengus' Ferocity
+    [22818] = true, -- Mol'dar's Moxie
+    [22820] = true, -- Slip'kik's Savvy
+    [23735] = true, -- Sayge's Dark Fortune of Strength
+    [23736] = true, -- Sayge's Dark Fortune of Agility
+    [23737] = true, -- Sayge's Dark Fortune of Stamina
+    [23738] = true, -- Sayge's Dark Fortune of Spirit
+    [23766] = true, -- Sayge's Dark Fortune of Intelligence
+    [23767] = true, -- Sayge's Dark Fortune of Armor
+    [23768] = true, -- Sayge's Dark Fortune of Damage
+    [23769] = true, -- Sayge's Dark Fortune of Resistance
+    [430947] = true, -- Boon of Blackfathom
+    [460939] = true, -- Might of Stormwind
+}
+
 local faction = UnitFactionGroup("player")
 
 addon.skipPreReq = {
