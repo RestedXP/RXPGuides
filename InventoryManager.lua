@@ -4,7 +4,6 @@ local L = addon.locale.Get
 local GetTime = _G.GetTime
 local tinsert = table.insert
 
-local CanUseBank = C_Bank and C_Bank.CanUseBank
 local ContainerFrame_Update = _G.ContainerFrame_Update
 local ContainerFrame_UpdateAll = _G.ContainerFrame_UpdateAll
 local GetCoinTextureString = C_CurrencyInfo and C_CurrencyInfo.GetCoinTextureString or _G.GetCoinTextureString
@@ -296,12 +295,7 @@ function addon.IsContainerItemLocked(bag, slot)
 end
 
 function addon.IsBankOpen()
-    if CanUseBank and CanUseBank(0) then return true end
-    if not BANK_CONTAINER then return false end
-
-    local _, bagType = GetContainerNumFreeSlots(BANK_CONTAINER)
-
-    return bagType ~= nil
+    return BankFrame and BankFrame:IsShown() or false
 end
 
 function addon.GetBankContainers()
