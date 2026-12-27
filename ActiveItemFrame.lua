@@ -254,7 +254,10 @@ local fPostClick = function(self, button, isDown)
     addon.PickupContainerItem(item.bag, item.slot)
 
     EquipCursorItem(item.equipSlot)
-    ClearCursor()
+
+    -- Prevent BoE from blocking prompt
+    local cursorLink = select(3, GetCursorInfo())
+    if cursorLink and cursorLink ~= item.itemLink then ClearCursor() end
 end
 
 function addon.UpdateItemFrame()
