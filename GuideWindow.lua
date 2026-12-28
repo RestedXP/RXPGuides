@@ -93,6 +93,7 @@ function addon:UpdateTheme(skipMenu, skipGuideReload)
     self.UpdateItemFrame()
     self.targeting:UpdateTheme()
     if self.tracker then self.tracker:UpdateTheme() end
+    if self.ui.v2.talents then self.ui.v2.talents:UpdateTheme() end
 
     if not skipMenu then
         RXPFrame.GenerateMenuTable()
