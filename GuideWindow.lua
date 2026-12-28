@@ -823,6 +823,17 @@ function addon.SetStep(n, n2, loopback)
 
     local useV2GuideWindow = addon.v2:IsEnabled()
     if useV2GuideWindow then
+        -- Reset step completed and skipped state on "Go to step X"
+        for _, step in ipairs(previousSteps) do
+            if not step.sticky then step.completed = nil end
+
+            for _, element in ipairs(step.elements or {}) do
+                if not step.sticky then element.completed = nil end
+
+                element.skip = nil
+            end
+        end
+
         local playerState = addon.v2.state.player[addon.player.name]
         if playerState and playerState.childContainer then
             playerState.childContainer:ReleaseChildren()
