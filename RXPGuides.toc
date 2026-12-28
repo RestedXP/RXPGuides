@@ -110,9 +110,10 @@ lang/Guides-ptBR/GuideList-forever.xml [AllowLoadGameType camelot]
 
 
 Talents.lua [AllowLoadGameType cata,vanilla,camelot,tbc]
+Guides/Talents/forever.xml [AllowLoadGameType camelot]
 Guides/Talents/cata.xml [AllowLoadGameType cata]
 Guides/Talents/tbc.xml [AllowLoadGameType tbc]
-Guides/Talents/classic.xml [AllowLoadGameType vanilla,camelot]
+Guides/Talents/classic.xml [AllowLoadGameType vanilla]
 
 ItemUpgrades.lua [AllowLoadGameType tbc,vanilla,camelot,cata]
 
