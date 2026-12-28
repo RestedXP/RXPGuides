@@ -236,7 +236,7 @@ end
 
 local inventoryCache
 
-function addon.ForEachInventoryItem(func, includeKeyring)
+function addon.ForEachInventoryItem(func, includeKeyring, includeEquipped)
     local now = GetTime()
 
     if not inventoryCache or now >= inventoryCache.expires then
@@ -262,19 +262,20 @@ function addon.ForEachInventoryItem(func, includeKeyring)
     end
 
     for _, item in ipairs(inventoryCache.items) do
-        if includeKeyring or not item.bag or item.bag >= _G.BACKPACK_CONTAINER then
+        if (includeEquipped or not item.invSlot) and
+            (includeKeyring or not item.bag or item.bag >= _G.BACKPACK_CONTAINER) then
             func(item.id, item.invSlot, item.bag, item.slot)
         end
     end
 end
 
-function addon.CatalogInventory()
+function addon.CatalogInventory(includeEquipped)
     local itemList = {}
     addon.ForEachInventoryItem(function(id, invSlot, bag, slot)
         local itemData = addon.GetItemData(id)
         tinsert(itemList, {name = itemData and itemData.name, texture = itemData and itemData.itemIcon,
             invSlot = invSlot, bag = bag, slot = slot, id = id})
-    end)
+    end, nil, includeEquipped)
 
     return itemList
 end
