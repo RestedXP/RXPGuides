@@ -26,7 +26,7 @@ addon.targeting.macroName = "RXPTargeting"
 addon.targeting.followMacroName = "RXPFollow"
 
 local announcedTargets = {}
-local macroTargets = {}
+local pendingMacroUpdate
 local lowPrioTargets = {}
 
 local proxmityPolling = {
@@ -191,19 +191,23 @@ local function AnnounceTargets()
     addon.comms.PrettyPrint(L("Targeting macro updated with:%s"), currentTargets)
 end
 
-function addon.targeting:UpdateMacro(queuedTargets)
-    if not addon.settings.profile.enableTargetMacro then return end
-    if not shouldTargetCheck() then return end
-
-    if InCombatLockdown() then
-        macroTargets = queuedTargets or macroTargets
+function addon.targeting:UpdateMacro()
+    if not addon.settings.profile.enableTargetMacro then
+        pendingMacroUpdate = nil
         return
     end
 
-    local targets = queuedTargets or {}
+    if InCombatLockdown() or IsInRaid() then
+        pendingMacroUpdate = true
+        return
+    end
+
+    pendingMacroUpdate = nil
+    local targets = {}
 
     if not GetMacroInfo(self.macroName) then
-        if not self:CanCreateMacro() then return end
+        if not (next(unitscanList) or next(mobList) or next(targetList)) or
+            not self:CanCreateMacro() then return end
 
         CreateMacro(self.macroName, "Ability_eyeoftheowl", "")
     end
@@ -214,7 +218,9 @@ function addon.targeting:UpdateMacro(queuedTargets)
 
     for _, t in ipairs(targetList) do if not lowPrioTargets[t] then tinsert(targets, t) end end
 
-    for t in pairs(lowPrioTargets) do tinsert(targets, t) end
+    for _, list in ipairs({unitscanList, mobList, targetList}) do
+        for _, t in ipairs(list) do if lowPrioTargets[t] then tinsert(targets, t) end end
+    end
 
     -- Removes duplicate entries:
     local npcNames = {}
@@ -290,9 +296,10 @@ function addon.targeting:UpdateMacro(queuedTargets)
 
         addon.settings.profile.macroAnnounced = true
     end
-
-    macroTargets = {}
 end
+
+-- Wrap and preserve addon.targeting as "self" for function
+local function UpdateTargetMacro() addon.targeting:UpdateMacro() end
 
 function addon.targeting:UpdateFollowMacro()
     if InCombatLockdown() then
@@ -339,7 +346,9 @@ function addon.targeting:UpdateFollowMacro()
 end
 
 function addon.targeting:PLAYER_REGEN_ENABLED()
-    if macroTargets then C_Timer.After(0.5, function() self:UpdateMacro(macroTargets) end) end
+    if pendingMacroUpdate then
+        C_Timer.After(0.5, function() if pendingMacroUpdate then self:UpdateMacro() end end)
+    end
 
     self:UpdateTargetFrame()
 
@@ -425,7 +434,10 @@ function addon.targeting:PLAYER_ENTERING_WORLD()
     C_Timer.After(mrand(3), function() addon.targeting:UpdateFollowTarget() end)
 end
 
-function addon.targeting:GROUP_ROSTER_UPDATE() self:UpdateFollowTarget() end
+function addon.targeting:GROUP_ROSTER_UPDATE()
+    self:UpdateFollowTarget()
+    if pendingMacroUpdate and not IsInRaid() then self:UpdateMacro() end
+end
 
 function addon.targeting:PARTY_LEADER_CHANGED() self:UpdateFollowTarget() end
 
@@ -564,7 +576,7 @@ function addon.targeting:GOSSIP_SHOW()
 
     tremove(targetList, targetIndex)
     self:UpdateTargetFrame("target")
-    self:UpdateMacro()
+    addon:ScheduleTask(UpdateTargetMacro)
 
     if addon.game == "FOREVER" or addon.gameVersion >= 120000 then return end
     local marker = GetRaidTargetIndex("target")
@@ -666,6 +678,7 @@ function addon.targeting:ADDON_ACTION_FORBIDDEN(_, forbiddenAddon, func)
 end
 
 function addon.targeting:UpdateUnitList()
+    table.wipe(lowPrioTargets)
     local stepUnitscan = {}
     local stepMobs = {}
     local stepTargets = {}
@@ -764,7 +777,7 @@ function addon.targeting:UpdateTargetList(targets, addEntries)
         targetList = targets
     end
 
-    self:UpdateMacro()
+    addon:ScheduleTask(UpdateTargetMacro)
 
     if not addon.settings.profile.enableTargetFrame then return end
 
@@ -827,7 +840,7 @@ function addon.targeting:UpdateEnemyList(unitscan, mobs, addEntries)
         mobList = mobs
     end
 
-    self:UpdateMacro()
+    addon:ScheduleTask(UpdateTargetMacro)
 
     if not addon.settings.profile.enableTargetFrame then return end
 
