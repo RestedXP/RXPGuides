@@ -1048,7 +1048,9 @@ function addon.inventoryManager:HideJunkIcon(frame) if frame.RXPJunkIcon then fr
 
 --Prevents redudant junk icon from showing up
 local disableBagIcon = {
-    ["Baganator"] = true
+    ["Baganator"] = true,
+    ["ElvUI"] = true,
+    ["EllesmereUI"] = true
 }
 
 function addon.inventoryManager:UpdateBagButton(button, bag, slot)
@@ -1220,9 +1222,10 @@ function addon.inventoryManager:OnClickHook(button, mouseButton, ...)
 
         self:ToggleJunk(id, bag, slot)
 
+        local bagMod = self.hookedFrames[button]
         if _G.Baganator and _G.Baganator.API and _G.Baganator.API.RequestItemButtonsRefresh then
             _G.Baganator.API.RequestItemButtonsRefresh()
-        elseif button.JunkIcon and self.hookedFrames[button] ~= "ElvUI" then
+        elseif button.JunkIcon and not disableBagIcon[bagMod] then
             button.JunkIcon:SetShown(addon.settings.profile.showJunkIcon and id and self:IsJunk(id, bag, slot) and
                                          button:IsShown())
         end
@@ -1497,21 +1500,14 @@ function addon.inventoryManager.bagManager:HookButton(button, source)
         addon.inventoryManager.bagFrame[bag][slot] = button
     end
 
+    if not addon.inventoryManager.hookedFrames[button] then button:HookScript("OnClick", self.onClickHook) end
+    addon.inventoryManager.hookedFrames[button] = source or addon.inventoryManager.hookedFrames[button] or true
+
     if addon.settings.profile.showJunkIcon then
         addon.inventoryManager:UpdateBagButton(button, bag, slot)
     else
         addon.inventoryManager:HideJunkIcon(button)
     end
-
-    if addon.inventoryManager.hookedFrames[button] then
-        if source then addon.inventoryManager.hookedFrames[button] = source end
-
-        return
-    end
-
-    button:HookScript("OnClick", self.onClickHook)
-
-    addon.inventoryManager.hookedFrames[button] = source or true
 end
 
 function addon.inventoryManager.bagManager:LoadBaganator()
