@@ -82,7 +82,7 @@ local function GetActiveItemList(ref)
             spell = false,
             arg = arg,
         })
-    end, true)
+    end, true, false)
 
     local itemData
     for id,arg in pairs(ref.activeItems) do

@@ -2513,21 +2513,24 @@ end
 
 function addon.v2.events:RefreshInventory()
     local recommendedItems = addon.itemUpgrades and addon.itemUpgrades.recommendedItems
+    local emergencyActions = addon.tips and addon.settings.profile.enableEmergencyActions and
+        addon.tips:CanEmergencyActions()
 
-    if recommendedItems or (addon.tips and addon.settings.profile.enableEmergencyActions and
-        addon.tips:CanEmergencyActions()) then
-        self:Trigger("InventoryUpdated", addon.CatalogInventory())
+    if recommendedItems or emergencyActions then
+        local inventory = addon.CatalogInventory(emergencyActions and true or false)
+        local upgradeInventory = emergencyActions and recommendedItems and addon.CatalogInventory(false) or inventory
+        self:Trigger("InventoryUpdated", inventory, upgradeInventory)
     end
 
     addon.UpdateItemFrame()
 end
 
-function addon.v2.events:InventoryUpdated(_, inventory)
+function addon.v2.events:InventoryUpdated(_, inventory, upgradeInventory)
     if addon.tips and addon.tips:CanEmergencyActions() then
         addon.tips:UpdateEmergencyItems(inventory)
     end
 
-    if addon.itemUpgrades then addon.itemUpgrades:UpdateRecommendedItems(inventory) end
+    if addon.itemUpgrades then addon.itemUpgrades:UpdateRecommendedItems(upgradeInventory or inventory) end
 end
 
 function addon.v2.events:ActionBarsUpdated()
