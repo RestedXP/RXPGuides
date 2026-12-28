@@ -200,10 +200,11 @@ local function PinOnEnter(self)
         local parent = element.parent
         local text
         local step = element.step
+        local stepText = addon.v2 and addon.v2:IsEnabled() and addon.v2:GetActiveStepText(step)
         local icon = step.icon or ""
         local debug = ""
         if addon.settings.profile.debug then
-            debug = format("%.3f,%.3f:",element.x or 0, element.y or 0)
+            debug = format("%.3f,%.3f:\n",element.x or 0, element.y or 0)
         end
         icon = icon:gsub("(|T.-):%d+:%d+:","%1:0:0:")
         if parent and not parent.hideTooltip then
@@ -211,7 +212,7 @@ local function PinOnEnter(self)
             if hiddentext and hiddentext:len() < 8 then
                 hiddentext = false
             end
-            text = parent.mapTooltip or parent.tooltipText or hiddentext or parent.text or ""
+            text = parent.mapTooltip or stepText or parent.tooltipText or hiddentext or parent.text or ""
             local title = step.mapTooltip or step.title or step.index and (L"Step " .. step.index) or step.tip and L"Tip"
             if title and title ~= lastStep then
                 _G.GameTooltip:AddLine(addon.ReplaceNpcIds(icon..title),unpack(addon.colors.mapPins))
@@ -224,7 +225,7 @@ local function PinOnEnter(self)
             if hiddentext and hiddentext:len() < 8 then
                 hiddentext = false
             end
-            text = element.mapTooltip or element.tooltipText or hiddentext or step.text or ""
+            text = element.mapTooltip or stepText or element.tooltipText or hiddentext or step.text or ""
             local title = step.mapTooltip or step.title or step.index and (L"Step " .. step.index) or step.tip and L"Tip"
             if title and step ~= lastStep then
                 _G.GameTooltip:AddLine(addon.ReplaceNpcIds(icon..title),unpack(addon.colors.mapPins))
