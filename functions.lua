@@ -4476,7 +4476,7 @@ function addon.functions.spellmissing(self, text, id)
     end
     local element = self.element
     local step = element.step
-    if not addon.IsPlayerSpell(element.id) and step.active and not addon.isHidden then
+    if not addon.IsPlayerSpell(element.id) and step.active and not addon.settings.profile.disableAutoSkip and not addon.isHidden then
         addon.SetElementComplete(self)
         step.completed = true
         addon.updateSteps = true
@@ -4605,7 +4605,7 @@ function addon.functions.subzoneskip(self, text, subZone, flags)
     local subzone = GetSubZoneText()
     local currentMap = GetZoneText()
     local zone = element.map
-    if ((zone == currentMap or zone == subzone) and isMapValid) == not element.reverse then
+    if not addon.settings.profile.disableAutoSkip and ((zone == currentMap or zone == subzone) and isMapValid) == not element.reverse then
         step.completed = true
         addon.updateSteps = true
     end
@@ -4715,7 +4715,7 @@ function addon.functions.zoneskip(self, text, zone, flags)
     for i,zone in pairs(element.map) do
         pass = pass or (zone == currentMap)
     end
-    if pass == not element.reverse then
+    if not addon.settings.profile.disableAutoSkip and pass == not element.reverse then
         step.completed = true
         addon.updateSteps = true
     end
@@ -8106,7 +8106,7 @@ function addon.functions.isQuestOffered(self, text, npc, ...)
                     break
                 end
             end
-            if not match then
+            if not match and not addon.settings.profile.disableAutoSkip then
                 element.tooltipText = not element.found and L("Step skipped: Quest is not being offered")
                 step.completed = true
                 addon.updateSteps = true
@@ -8155,7 +8155,7 @@ function addon.functions.skipOnQuest(self, text, id, label)
     --local event = text
     local onQuest = addon.IsOnQuest(element.id)
 
-    if not step.completed and (onQuest or label == element.id) then
+    if not addon.settings.profile.disableAutoSkip and not step.completed and (onQuest or label == element.id) then
         addon.updateSteps = true
         step.completed = true
 
@@ -8174,6 +8174,7 @@ function addon.functions.skipto(self, text, arg, target)
     if type(self) == "string" then -- on parse
         return {text = text, textOnly = true, parent = true, arg = arg, target = target}
     end
+    if addon.settings.profile.disableAutoSkip then return end
     local element = self.element
     local parent = element.parent
     local step = element.step
