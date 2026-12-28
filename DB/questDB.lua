@@ -1498,7 +1498,7 @@ function addon.functions.requires(self,text,mode,...)
             pass = not pass
         end
 --addon.disabledQuests[id]
-        if not pass then
+        if not pass and not addon.settings.profile.disableAutoSkip then
             if not step.completed then
                 step.completed = true
                 --step.hidewindow = true

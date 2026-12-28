@@ -693,7 +693,7 @@ function addon.UpdateStepCompletion()
 
         local c
         local completewith = step.completewith
-        if completewith and (not completed or step.tip) then
+        if completewith and (step.tip or (not completed and not addon.settings.profile.disableAutoSkip)) then
             local guide = addon.currentGuide
             if completewith == "next" then
                 completewith = step.index and (step.index + 1)
@@ -754,6 +754,7 @@ function addon.SetStep(n, n2, loopback)
     if type(n) ~= "number" then return end
     local guide = addon.currentGuide
     if not guide then return end
+    local disableAutoSkip = addon.settings.profile.disableAutoSkip
     local group = guide.group
 
     addon.lastStepUpdate = GetTime()
@@ -853,7 +854,7 @@ function addon.SetStep(n, n2, loopback)
         if step.sticky then
 
             local reqFulfilled = true
-            for requires in string.gmatch(step.requires or "","%s*([^;]+)%s*") do
+            for requires in string.gmatch(not disableAutoSkip and step.requires or "","%s*([^;]+)%s*") do
                 local req = guide.labels[requires]
                 if req then
                     local requiredSteps = {}
@@ -877,8 +878,8 @@ function addon.SetStep(n, n2, loopback)
 
             step.reqFulfilled = reqFulfilled
 
-            if not RXPCData.stepSkip[i] and step.reqFulfilled and level >=
-                step.level then
+            if not RXPCData.stepSkip[i] and step.reqFulfilled and
+                (disableAutoSkip or level >= step.level) then
                 tinsert(activeSteps, step)
                 if n > 1 then scrollHeight = n - 1 end
                 -- ScrollChild.framePool[i]:SetAlpha(0.66)
@@ -891,7 +892,7 @@ function addon.SetStep(n, n2, loopback)
     local step = guide.steps[n]
 
     local reqFulfilled = true
-    if step.requires then
+    if step.requires and not disableAutoSkip then
         for requires in string.gmatch(step.requires,"%s*([^;]+)%s*") do
 
         local req = guide.labels[requires] and
@@ -905,7 +906,7 @@ function addon.SetStep(n, n2, loopback)
         return addon.SetStep(n + 1)
     elseif step and not step.completed and
         reqFulfilled and
-        level >= step.level then
+        (disableAutoSkip or level >= step.level) then
         step.completed = false
         addon.settings.ReplaceColors(step)
         tinsert(activeSteps, step)
