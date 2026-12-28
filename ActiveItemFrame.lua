@@ -191,6 +191,43 @@ function addon:CreateActiveItemFrame()
     window:UpdateTheme()
     window:SetTitle(L("Active Items"))
 
+    window:SetContextMenu(function()
+        local optionsMenu = {}
+
+        if addon.itemUpgrades then
+            table.insert(optionsMenu, {
+                text = L("Enable Active Item Upgrades"),
+                isNotRadio = true,
+                disabled = not addon.settings.profile.enableTips or addon.player.level == addon.player.maxlevel,
+                checked = function() return addon.settings.profile.enableActiveItemUpgrades end,
+                func = function()
+                    local enabled = not addon.settings.profile.enableActiveItemUpgrades
+
+                    addon.comms:ShowConfirmation(L("Enable Active Item Upgrades"),
+                        L("This requires a reload to take effect, continue?"), L("Reload"), function()
+                            addon.settings.profile.enableActiveItemUpgrades = enabled
+
+                            _G.ReloadUI()
+                        end)
+                end
+            })
+        end
+
+        table.insert(optionsMenu, {
+            text = L("Hide Background"),
+            isNotRadio = true,
+            keepShownOnClick = true,
+            checked = function() return addon.settings.profile.activeItemHideBG end,
+            func = function()
+                addon.settings.profile.activeItemHideBG = not addon.settings.profile.activeItemHideBG
+
+                window:UpdateTheme()
+            end
+        })
+
+        return optionsMenu
+    end)
+
     window:SetHeight(43)
     window:Hide()
 end

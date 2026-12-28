@@ -881,6 +881,89 @@ function addon.targeting:CreateTargetFrame()
     window:UpdateTheme()
     window:SetTitle(L("Active Targets"))
 
+    window:SetContextMenu(function()
+        local profile = addon.settings.profile
+        local options = {
+            {
+                text = L("Show Enemy Target"),
+                isNotRadio = true,
+                keepShownOnClick = true,
+                checked = function() return profile.enableEnemyTargeting end,
+                func = function()
+                    profile.enableEnemyTargeting = not profile.enableEnemyTargeting
+                    self:UpdateTargetFrame()
+                end
+            },
+            {
+                text = L("Show Friendly Target"),
+                isNotRadio = true,
+                keepShownOnClick = true,
+                checked = function() return profile.enableFriendlyTargeting end,
+                func = function()
+                    profile.enableFriendlyTargeting = not profile.enableFriendlyTargeting
+                    self:UpdateTargetFrame()
+                end
+            },
+            {
+                text = L("Follow Party Leader Target"),
+                isNotRadio = true,
+                keepShownOnClick = true,
+                checked = function() return profile.createFollowTarget end,
+                func = function()
+                    profile.createFollowTarget = not profile.createFollowTarget
+                    self:UpdateTargetFrame()
+                end
+            },
+            {
+                text = L("Enable Target Markers (Group)"),
+                isNotRadio = true,
+                keepShownOnClick = true,
+                disabled = not profile.enableTargetAutomation,
+                checked = function() return profile.enableNonLeadMarking end,
+                func = function() profile.enableNonLeadMarking = not profile.enableNonLeadMarking end
+            }
+        }
+
+        if SendMacroPing then
+            tinsert(options, {
+                text = L("Ping Enemy Target"),
+                isNotRadio = true,
+                keepShownOnClick = true,
+                disabled = not profile.enableEnemyTargeting,
+                checked = function() return profile.pingActiveEnemyTarget end,
+                func = function()
+                    profile.pingActiveEnemyTarget = not profile.pingActiveEnemyTarget
+                    self:UpdateTargetFrame()
+                end
+            })
+
+            tinsert(options, {
+                text = L("Ping Friendly Target"),
+                isNotRadio = true,
+                keepShownOnClick = true,
+                disabled = not profile.enableFriendlyTargeting,
+                checked = function() return profile.pingActiveFriendlyTarget end,
+                func = function()
+                    profile.pingActiveFriendlyTarget = not profile.pingActiveFriendlyTarget
+                    self:UpdateTargetFrame()
+                end
+            })
+        end
+
+        tinsert(options, {
+            text = L("Hide Targets Background"),
+            isNotRadio = true,
+            keepShownOnClick = true,
+            checked = function() return profile.hideActiveTargetsBackground end,
+            func = function()
+                profile.hideActiveTargetsBackground = not profile.hideActiveTargetsBackground
+                window:UpdateTheme()
+            end
+        })
+
+        return options
+    end)
+
     window:SetScale(addon.settings.profile.activeTargetScale or 1)
     window:SetHeight(40)
 end

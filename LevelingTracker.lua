@@ -10,7 +10,6 @@ local UnitLevel, GetRealZoneText, IsInGroup, tonumber, GetTime, GetServerTime, U
 local AceGUI = LibStub("AceGUI-3.0")
 local LibDeflate = LibStub("LibDeflate")
 local L = addon.locale.Get
-local EasyMenu = function(...) addon:ShowMenu(...) end
 local localizedClassNames = _G.LOCALIZED_CLASS_NAMES_MALE or {}
 addon.tracker = addon:NewModule("LevelingTracker", "AceEvent-3.0", "AceComm-3.0", "AceSerializer-3.0")
 
@@ -819,7 +818,7 @@ function addon.tracker.splits:FormatReportTitle(reportKey, title)
     return fmt("%s (%s) - %s", characterName, className, realm)
 end
 
-function addon.tracker.splits:ShowMenu(menuFrame, button)
+function addon.tracker.splits:GetMenu()
     local function addToggle(menu, text, setting, refreshTheme)
         tinsert(menu, {
             text = text,
@@ -845,13 +844,8 @@ function addon.tracker.splits:ShowMenu(menuFrame, button)
     addToggle(optionsMenu, L("Show History"), "showLevelSplitsHistory")
     addToggle(optionsMenu, L("Hide Splits Background"), "hideSplitsBackground", true)
 
-    local menu = {
+    local actions = {
         {
-            text = _G.GAMEOPTIONS_MENU,
-            hasArrow = true,
-            menuList = optionsMenu,
-            notCheckable = 1
-        }, {
             text = L("Share"),
             notCheckable = 1,
             func = function()
@@ -864,16 +858,6 @@ function addon.tracker.splits:ShowMenu(menuFrame, button)
             hasArrow = true,
             menuList = comparisonsMenu,
             notCheckable = 1
-        }, {
-            text = _G.HIDE,
-            tooltipTitle = L("Temporarily hide, use '/rxp splits' to show again"),
-            tooltipOnButton = true,
-            notCheckable = 1,
-            func = function() self.window:Hide() end
-        }, {
-            text = L("Close"),
-            notCheckable = 1,
-            func = function() addon:CloseMenu() end
         }
     }
 
@@ -925,7 +909,7 @@ function addon.tracker.splits:ShowMenu(menuFrame, button)
         end
     end
 
-    EasyMenu(menu, menuFrame, button, 0, 0, "MENU")
+    return optionsMenu, actions, L("Temporarily hide, use '/rxp splits' to show again")
 end
 
 function addon.tracker.splits:UpdateTheme()
@@ -1044,10 +1028,7 @@ function addon.tracker.splits:Create()
     layout:SetScale(addon.settings.profile.levelSplitsScale)
     layout:SetPoint("CENTER", UIParent, "CENTER", 0, 0)
     layout:SetTitle(L("Level Splits"))
-    local menuFrame = CreateFrame("Frame", "RXPG_SplitsMenuFrame", layout.title, "UIDropDownMenuTemplate")
-    layout.title:HookScript("OnMouseUp", function(this, button)
-        if button == "RightButton" then self:ShowMenu(menuFrame, this) end
-    end)
+    layout:SetContextMenu(function() return self:GetMenu() end)
 
     self.history = AceGUI:Create("RXPV2ScrollFrame")
     self.history:SetFullWidth(true)

@@ -264,6 +264,7 @@ function addon.ui.v2:RegisterRXPV2MiniFrame()
 
         ["OnRelease"] = function(this)
             this.hideBackgroundSetting = nil
+            this.contextMenu = nil
             this.movingOrSizing = nil
             addon.ui.v2:SetFrameBackdropShown(this.frame, false)
             addon.ui.v2:SetFrameBackdropShown(this.title, false)
@@ -305,6 +306,35 @@ function addon.ui.v2:RegisterRXPV2MiniFrame()
         ["SetTitle"] = function(this, label)
             this.title.text:SetText(label or "")
             this.title:SetWidth(this.title.text:GetStringWidth() + 10)
+        end,
+
+        ["SetContextMenu"] = function(this, getMenu)
+            this.contextMenu = function()
+                local options, actions, hideTooltip = getMenu()
+
+                local menu = {
+                    {text = _G.GAMEOPTIONS_MENU, hasArrow = true, notCheckable = 1, menuList = options}
+                }
+                for _, action in ipairs(actions or {}) do menu[#menu + 1] = action end
+
+                menu[#menu + 1] = {
+                    text = _G.HIDE,
+                    notCheckable = 1,
+                    tooltipTitle = hideTooltip,
+                    tooltipOnButton = hideTooltip and true,
+                    func = function()
+                        if InCombatLockdown() and this.frame:IsProtected() then return end
+
+                        this:Hide()
+                    end
+                }
+
+                menu[#menu + 1] = {text = L("Open Settings"), notCheckable = 1, func = function() addon.settings.OpenSettings() end}
+
+                menu[#menu + 1] = {text = L("Close"), notCheckable = 1, func = function() addon:CloseMenu() end}
+
+                return menu
+            end
         end,
 
         ["UpdateTheme"] = updateTheme,
@@ -353,8 +383,13 @@ function addon.ui.v2:RegisterRXPV2MiniFrame()
         local function onMouseDown(_, button)
             if button == "LeftButton" then widget:StartMoving() end
         end
+
         local function onMouseUp(_, button)
             if button == "LeftButton" then widget:StopMovingOrSizing() end
+
+            if button == "RightButton" and widget.contextMenu then
+                addon:ShowMenu(widget.contextMenu())
+            end
         end
         frame:SetScript("OnMouseDown", onMouseDown)
         frame:SetScript("OnMouseUp", onMouseUp)
