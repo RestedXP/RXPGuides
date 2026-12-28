@@ -8426,6 +8426,7 @@ step << Warlock/Priest
     .goto StormwindClassic,42.88,65.11
     .collect 5210,1
     .target Ardwyn Cailen
+    .itemcount 279896,<1 -- Deepblaze from HoT
 step << Warlock
     #completewith next
     .goto StormwindClassic,29.2,74.0,20,0
