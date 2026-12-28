@@ -4457,9 +4457,17 @@ step
     .turnin 4763 >> Turn in The Blackwood Corrupted
     .target Thundris Windweaver
 step
+    .isQuestComplete 947
     .goto 1439/1,497.08,6427.72--c:1439,37.322,43.640
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Barithras Moonshade|r
     .turnin 947 >> Turn in Cave Mushrooms
+    .accept 948 >> Accept Onu
+    .target Barithras Moonshade
+step
+    #optional
+    .isQuestTurnedIn 947
+    .goto 1439/1,497.08,6427.72--c:1439,37.322,43.640
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Barithras Moonshade|r
     .accept 948 >> Accept Onu
     .target Barithras Moonshade
 step
@@ -4485,6 +4493,7 @@ step
     #sticky
     .abandon 4763 >> Abandon The Blackwood Corrupted
 step
+    .isOnQuest 4740
     .goto 1439/1,621.07,4989.95,0--c:1439,35.429,76.566
     .goto 1439/1,621.07,4989.95,60,0--c:1439,35.429,76.566
     .goto 1439/1,541.75,4991.52
