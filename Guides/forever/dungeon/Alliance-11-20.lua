@@ -3988,7 +3988,7 @@ step << Druid
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil
-step << NightElf !Druid
+step << Druid
     #hidewindow
     #optional
     #completewith next

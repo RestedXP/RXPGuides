@@ -5198,6 +5198,12 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Elaine Trias::483|r
     .target Elaine Trias::483
     .turnin 97222 >>Turn in Gatehouse Goods
+step << Druid
+    .goto 1453/0,673.58,-8867.76
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Allison|r
+    .home >> Set your Hearthstone to Stormwind City
+    .target Innkeeper Allison
+    .bindlocation 16509
 step << !Skyborne
     #completewith orcs
     .goto 1453/0,484.200,-8832.500
@@ -5532,11 +5538,6 @@ step
 	.target Dockmaster Baren
     .goto 1433/0,-2172.59,-9261.02
     .turnin 127 >> Turn in Selling Fish
-step << Druid
-    .goto 1433/0,-2152.62,-9223.67--c:Redridge Mountains,26.8,44.8
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Brianna|r
-    .home Lakeshire >> Set your hearthstone to Lakeshire
-    .target Innkeeper Brianna
 step
 #optional
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Chef Breanna|r
@@ -5597,7 +5598,7 @@ step << Druid
     .target Silva Fil'naveth
     .zoneskip Darnassus
     .zoneskip Teldrassil
-step << NightElf !Druid
+step << Druid
     #hidewindow
     #optional
     #completewith next
@@ -5704,8 +5705,9 @@ step << Druid
     .target Mathrengyl Bearwalker::4217
     .turnin 98397 >>Turn in To Darnassus
 step << Druid
-    #completewith next
-    .hs >> Hearth to Lakeshire
+    .hs >> Hearth to Stormwind City
+    .zoneskip Stormwind City
+    .bindlocation 16509,1
 
 -- Druid cat form quest end --
 
