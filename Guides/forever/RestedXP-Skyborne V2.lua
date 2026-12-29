@@ -201,7 +201,6 @@ step << Horde Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Windshaper Boro::251374|r
     .target Windshaper Boro::251374
     .turnin 92484 >>Turn in Embracing the Elements
-    .accept 92466 >>Accept Call of Earth
 step << Horde Shaman
     .money <0.0010
     .xp <1,1
@@ -275,81 +274,6 @@ step << Alliance
     .target Falorne Fallwind::251371
 
 -- ============================================================================
--- Horde Shaman Branch
--- ============================================================================
-
-step << Horde Shaman
-    #optional
-    #completewith next
-    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Crystals|r
-    .complete 93552,1 --15/15 Windstone Cluster
-step << Horde Shaman
-    .goto 2521,47.29,21.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Yala Windwatcher::249363|r.
-    .turnin 92464 >>Turn in Elemental Unrest
-    .accept 92465 >>Accept Agitators
-    .target Yala Windwatcher::249363
-step << Horde Shaman
-    #optional
-    #completewith next
-    >>Kill |cRXP_ENEMY_Al'Aketh Converts::251160|r and |cRXP_ENEMY_Roiling Winds::251143|r.
-    *|cRXP_WARN_Prioritize |cRXP_ENEMY_Roiling Winds::251143|r|r
-    .complete 92465,1 --7/7 Al'Aketh Convert slain
-    .mob +Al'Aketh Convert::251160
-    .complete 92465,2 --6/6 Roiling Winds destroyed
-    .mob +Roiling Winds::251143
-step << Horde Shaman
-    .goto 2521,48.4,20.4
-    >>Use |T1029587:0|t[Skysight] near the |cRXP_PICK_Elemental Convergence|r to gain |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Charged].
-    *While |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Charged] is active, |T1029587:0|t[Skysight] increases movement and mounted movement speed by |cRXP_WARN_30% for 30 seconds|r.
-    .complete 92598,1 --Use your Skysight ability near the Elemental Convergence
-    .macro Skysight,1029587 >>/use spell:1259686
-step << Horde Shaman
-    #optional
-    #completewith next
-    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Crystals|r
-    *|cRXP_WARN_Expect to break about 10 stones, but you may need up to 15|r.
-    *|cRXP_WARN_If the area is abnormally crowded, camp one spawn point or rotate between nearby stones|r.
-    .complete 93552,1 --15/15 Windstone Cluster
-step << Horde Shaman
-    #loop
-    .goto 2521,46.85,17.68,30,0
-    .goto 2521,47.22,19,30,0
-    .goto 2521,48.3,19.06,50,0
-    .goto 2521,47.55,21.06,35,0
-    .goto 2521,46.74,20.49,35,0
-    .goto 2521,48.97,20.86,40,0
-    .goto 2521,47.41,21.14,30,0
-    .goto 2521,45.82,19.09,40,0
-    .goto 2521,47.19,23.55,30,0
-    .goto 2521,46.6,24.62,30,0
-    >>Kill |cRXP_ENEMY_Al'Aketh Converts::251160|r and |cRXP_ENEMY_Roiling Winds::251143|r.
-    *Loot them for the |T1020384:0|t[Signet of Akir]
-    *|cRXP_WARN_Prioritize |cRXP_ENEMY_Roiling Winds::251143|r|r
-    .complete 92465,1 --7/7 Al'Aketh Convert slain
-    .mob +Al'Aketh Convert::251160
-    .complete 92465,2 --6/6 Roiling Winds destroyed
-    .mob +Roiling Winds::251143
-    .complete 92466,1 --|1/1 Signet of Akir
-step << Horde Shaman
-    .goto 2521,47.29,21.90
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Yala Windwatcher::249363|r.
-    .turnin 92465 >>Turn in Agitators
-    .accept 92469 >>Accept Return to Rorian
-    .target Yala Windwatcher::249363
-step << Horde Shaman
-    #completewith next
-    .subzoneskip 16622,1 -- Thendal Grove
-    .hs >>Hearth to Thendal Village
-    .cooldown item,6948,>0 --Hearthstone
-step << Horde Shaman
-    .goto 2521,42.788,23.566
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Windshaper Boro::251374|r
-    .turnin 92466 >>Turn in Call of Earth
-    .accept 92467 >>Accept Call of Earth
-    .target Windshaper Boro::251374
-
--- ============================================================================
 -- Shared Route Resumes
 -- ============================================================================
 
@@ -372,49 +296,10 @@ step
     .mob Cirrusfly Queen::251404
 
 -- ============================================================================
--- Horde Shaman Branch
--- ============================================================================
-
-step << Horde Shaman
-    .goto 2521,47.241,25.244,25,0
-    .goto 2521,48.802,25.869,30,0
-    .goto 2521,49.677,23.806
-    >>Use the |T134743:0|t[Earth Sapta].
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Minor Manifestation of Earth::251166|r
-    .turnin 92467 >>Turn in Call of Earth
-    .accept 92468 >>Accept Call of Earth
-    .target Minor Manifestation of Earth::251166
-    .use 6635 -- Earth Sapta
-step << Horde Shaman
-    .isQuestComplete 93552 -- Harvesting Windstones
-    .goto 2521,49.32,23.18,15,0
-    .goto 2521,48.88,21.52
-    .subzone 16635 >>Jump down the mountain and respawn at the Graveyard.
-step << Horde Shaman
-    #ignorecorpse
-    .isQuestComplete 93552 -- Harvesting Windstones
-    .subzoneskip 16635,1 -- Thendal Village
-    .showwhiledead
-    .goto 2521,41.06,22.32
-    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to the |cRXP_FRIENDLY_Spirit Healer::6491|r.
-    .target Spirit Healer::6491
-step << Horde Shaman
-    #loop
-    .goto 2521,48.290,25.694,20,0
-    .goto 2521,47.173,23.545,20,0
-    .goto 2521,46.945,20.927,20,0
-    .goto 2521,44.186,22.288,20,0
-    .goto 2521,42.832,22.274,20,0
-    .goto 2521,43.473,23.845,20,0
-    .goto 2521,43.809,25.423,20,0
-    >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Crystals|r
-    .complete 93552,1 --15/15 Windstone Cluster
-
--- ============================================================================
 -- Alliance and Non-Horde-Shaman Branch
 -- ============================================================================
 
-step << Alliance/!Shaman
+step
     #optional
     #completewith next
     .goto 2521,47.41,26.43,30,0
@@ -425,20 +310,20 @@ step << Alliance/!Shaman
     *|cRXP_WARN_Expect to break about 10 stones, but you may need up to 15|r.
     *|cRXP_WARN_If the area is abnormally crowded, camp one spawn point or rotate between nearby stones|r.
     .complete 93552,1 --15/15 Windstone Cluster
-step << Alliance/!Shaman
+step
     .goto 2521,47.29,21.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Yala Windwatcher::249363|r.
     .turnin 92464 >>Turn in Elemental Unrest
     .accept 92465 >>Accept Agitators
     .target Yala Windwatcher::249363
-step << Alliance/!Shaman
+step
     #optional
     #completewith UseRacialAbility
     >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Crystals|r
     *|cRXP_WARN_Expect to break about 10 stones, but you may need up to 15|r.
     *|cRXP_WARN_If the area is abnormally crowded, camp one spawn point or rotate between nearby stones|r.
     .complete 93552,1 --15/15 Windstone Cluster
-step << Alliance/!Shaman
+step
     #optional
     #completewith UseRacialAbility
     >>Kill |cRXP_ENEMY_Al'Aketh Converts::251160|r and |cRXP_ENEMY_Roiling Winds::251143|r.
@@ -456,14 +341,14 @@ step << Alliance
     *While |T135737:0|t[Attuned] is active, |T236219:0|t[Read Ley Line] increases passive mana and health regeneration by |cRXP_WARN_100% for 15 seconds|r.
     .complete 92597,1 --Use your Read Ley Line ability near the Thendal Grove Ley Line
     .usespell 1259705
-step << Horde !Shaman
+step << Horde
     #label UseRacialAbility
     .goto 2521,48.4,20.4
     >>Use |T1029587:0|t[Skysight] near the |cRXP_PICK_Elemental Convergence|r to gain |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Charged].
     *While |TInterface/Icons/Ability_Monk_RushingJadeWind:0|t[Charged] is active, |T1029587:0|t[Skysight] increases movement and mounted movement speed by |cRXP_WARN_30% for 30 seconds|r.
     .complete 92598,1 --Use your Skysight ability near the Elemental Convergence
     .macro Skysight,1029587 >>/use spell:1259686
-step << Alliance/!Shaman
+step
     #hidewindow
     #completewith Windstone Cluster
     #loop
@@ -478,14 +363,14 @@ step << Alliance/!Shaman
     .goto 2521,47.19,23.55,30,0
     .goto 2521,46.6,24.62,30,0
     +1
-step << Alliance/!Shaman
+step
     #optional
     #completewith next
     >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Crystals|r
     *|cRXP_WARN_Expect to break about 10 stones, but you may need up to 15|r.
     *|cRXP_WARN_If the area is abnormally crowded, camp one spawn point or rotate between nearby stones|r.
     .complete 93552,1 --15/15 Windstone Cluster
-step << Alliance/!Shaman
+step
     >>Kill |cRXP_ENEMY_Al'Aketh Converts::251160|r and |cRXP_ENEMY_Roiling Winds::251143|r.
     *Loot them for the |T1020384:0|t[Signet of Akir] << Shaman
     *|cRXP_WARN_Prioritize |cRXP_ENEMY_Roiling Winds::251143|r|r
@@ -493,26 +378,25 @@ step << Alliance/!Shaman
     .mob +Al'Aketh Convert::251160
     .complete 92465,2 --6/6 Roiling Winds destroyed
     .mob +Roiling Winds::251143
-    .complete 92466,1 << Shaman --|1/1 Signet of Akir
-step << Alliance/!Shaman
+step
     >>|TInterface/cursor/crosshair/interact.blp:20|tClick on the |cRXP_PICK_Crystals|r
     *|cRXP_WARN_Expect to break about 10 stones, but you may need up to 15|r.
     *|cRXP_WARN_If the area is abnormally crowded, camp one spawn point or rotate between nearby stones|r.
     .complete 93552,1 --15/15 Windstone Cluster
-step << Alliance/!Shaman
+step
     #label Windstone Cluster
     .xp 3+300 >>Grind to 300+/1400xp
-step << Alliance/!Shaman
+step
     .goto 2521,47.29,21.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Yala Windwatcher::249363|r.
     .turnin 92465 >>Turn in Agitators
     .accept 92469 >>Accept Return to Rorian
     .target Yala Windwatcher::249363
-step << Alliance/!Shaman
+step
     #completewith next
     .hs >>Hearth to Thendal Village
     .cooldown item,6948,>0 --Hearthstone
-step << !Shaman
+step
     #completewith next
     #label Harvesting Windstones2
     #optional
@@ -521,7 +405,7 @@ step << !Shaman
     *|cRXP_WARN_Choose between Mining, Herbalism, or Skinning|r.
     .turnin 93552 >>Turn in Harvesting Windstones
     .target Dalia the Collector::251363
-step << !Shaman
+step
     #completewith Harvesting Windstones2
     #hidewindow
     .goto 2521,43.37,23.98,60 >>1
@@ -649,7 +533,73 @@ step << Horde
     .turnin 92471 >>Turn in Aetheen of the Gales
     .accept 92470 >>Accept Foul Matriarch
     .target Aetheen of the Gales::251366
-step << Shaman
+
+-- ============================================================================
+-- Horde Shaman Branch
+-- ============================================================================
+
+step << Horde Shaman
+    .goto 2521,42.790,23.566
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Windshaper Boro::251374|r
+    .accept 92466 >>Accept Call of Earth
+    .target Windshaper Boro::251374
+step << Horde Shaman
+    #loop
+    .goto 2521,46.85,17.68,30,0
+    .goto 2521,47.22,19,30,0
+    .goto 2521,48.3,19.06,50,0
+    .goto 2521,47.55,21.06,35,0
+    .goto 2521,46.74,20.49,35,0
+    .goto 2521,48.97,20.86,40,0
+    .goto 2521,47.41,21.14,30,0
+    .goto 2521,45.82,19.09,40,0
+    .goto 2521,47.19,23.55,30,0
+    .goto 2521,46.6,24.62,30,0
+    >>Kill |cRXP_ENEMY_Al'Aketh Converts::251160|r. Loot them for the |T1020384:0|t[Signet of Akir]
+    .complete 92466,1 --|1/1 Signet of Akir
+    .mob +Al'Aketh Convert::251160
+step << Horde Shaman
+    .isOnQuest 92466 -- Call of Earth
+    .goto 2521,46.729,18.326
+    .subzone 16635 >>Die and ress at the spirit healer.
+step << Horde Shaman
+    #ignorecorpse
+    .isOnQuest 92466 -- Call of Earth
+    .subzoneskip 16635,1 -- Thendal Village
+    .showwhiledead
+    .goto 2521,41.06,22.32
+    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to the |cRXP_FRIENDLY_Spirit Healer::6491|r.
+    .target Spirit Healer::6491
+step << Horde Shaman
+    .goto 2521,42.788,23.566
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Windshaper Boro::251374|r
+    .turnin 92466 >>Turn in Call of Earth
+    .accept 92467 >>Accept Call of Earth
+    .target Windshaper Boro::251374
+step << Horde Shaman
+    .goto 2521,47.241,25.244,25,0
+    .goto 2521,48.802,25.869,30,0
+    .goto 2521,49.677,23.806
+    >>Use the |T134743:0|t[Earth Sapta] at the waypoint location.
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Minor Manifestation of Earth::251166|r
+    .turnin 92467 >>Turn in Call of Earth
+    .accept 92468 >>Accept Call of Earth
+    .target Minor Manifestation of Earth::251166
+    .use 6635 -- Earth Sapta
+step << Horde Shaman
+    .isOnQuest 92468 -- Call of Earth
+    .goto 2521,49.32,23.18,15,0
+    .goto 2521,48.88,21.52
+    .subzone 16635 >>Jump down the mountain and respawn at the Graveyard.
+step << Horde Shaman
+    #ignorecorpse
+    .isOnQuest 92468 -- Call of Earth
+    .subzoneskip 16635,1 -- Thendal Village
+    .showwhiledead
+    .goto 2521,41.06,22.32
+    .deathskip >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to the |cRXP_FRIENDLY_Spirit Healer::6491|r.
+    .target Spirit Healer::6491
+step << Horde Shaman
     .goto 2521,42.787,23.564
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Windshaper Boro::251374|r
     .turnin 92468 >>Turn in Call of Earth
