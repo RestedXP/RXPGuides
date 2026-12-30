@@ -4437,7 +4437,7 @@ step
     .destroy 7442 >> Delete |T134459:0|t[Gyromast's Key] from your bags, as it's no longer needed
 step
     .hs >> Hearth to Auberdine
-    .bindlocation 442
+    .bindlocation 442,1
     .cooldown item,6948,>2,1
 step
     #optional
