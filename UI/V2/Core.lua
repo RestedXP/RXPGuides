@@ -804,7 +804,7 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             this.getValue = nil
             this.setValue = nil
             this.checked = false
-            this.updateMouseInput()
+            this.frame:EnableMouse(false)
 
             this.checkbg:Show()
             this:SetImage()
@@ -864,7 +864,7 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             this.setValue = setValue
 
             this:SetChecked(this:GetValue())
-            this.updateMouseInput()
+            this.frame:EnableMouse(true)
         end,
 
         ["SetToggle"] = function(this, callback, argument)
@@ -878,7 +878,7 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             this.setValue = nil
             this.checkbg:Show()
             this:SetChecked(false)
-            this.updateMouseInput()
+            this.frame:EnableMouse(true)
         end,
 
         ["SetChoice"] = function(this, callback, tooltip)
@@ -886,7 +886,7 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             this.toggleArgument = nil
             this.choiceCallback = callback
             this.checkbg:Hide()
-            this.updateMouseInput()
+            this.frame:EnableMouse(true)
 
             this:SetTooltip(tooltip)
 
@@ -939,7 +939,8 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
 
         ["SetImage"] = function(this, path, ...)
             local image = this.image
-            local inset = select(5, ...) == true
+            local coordinates = ...
+            local inset = type(coordinates) == "table" and coordinates.inset
 
             image:SetTexture(path)
             image:SetShown(path ~= nil)
@@ -985,9 +986,8 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             if not image:GetTexture() then return end
 
             local coordinateCount = select("#", ...)
-            if inset then
-                local left, right, top, bottom = ...
-                image:SetTexCoord(left, right, top, bottom)
+            if type(coordinates) == "table" then
+                image:SetTexCoord(unpack(coordinates))
             elseif coordinateCount == 4 or coordinateCount == 8 then
                 image:SetTexCoord(...)
             else
@@ -1172,11 +1172,6 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             frame = frame,
             type = Type
         }
-        widget.updateMouseInput = function()
-            frame:EnableMouse(widget.values ~= nil or widget.choiceCallback ~= nil or widget.toggleCallback ~= nil or
-                                  next(widget.events) ~= nil)
-        end
-
         for method, func in pairs(methods) do widget[method] = func end
         widget:UpdateTheme()
         image:SetParent(frame.rxpBorder)
@@ -1762,7 +1757,7 @@ function addon.ui.v2:RegisterRXPV2Dropdown()
     local methods = {
         ["OnAcquire"] = function(this)
             this.primary = false
-            this.dropdown = AceGUI:Create("Dropdown")
+            this.dropdown = this.dropdown or AceGUI:Create("Dropdown")
             local dropdown = this.dropdown
             dropdown.frame:SetParent(this.frame)
             dropdown:ClearAllPoints()
@@ -1790,13 +1785,16 @@ function addon.ui.v2:RegisterRXPV2Dropdown()
 
             this:SetWidth(180)
             this:SetHeight(24)
+            dropdown:SetDisabled(false)
             this:UpdateSubTheme()
             dropdown.frame:Show()
         end,
 
         ["OnRelease"] = function(this)
-            AceGUI:Release(this.dropdown)
-            this.dropdown = nil
+            this.dropdown:ClearFocus()
+            this:SetList(nil)
+            this.dropdown:SetValue(nil)
+            this.dropdown.frame:Hide()
         end,
 
         ["OnWidthSet"] = function(this, width) this.dropdown:SetWidth(width) end,
@@ -1806,11 +1804,19 @@ function addon.ui.v2:RegisterRXPV2Dropdown()
             this.dropdown.button:SetSize(height, height)
         end,
 
-        ["SetList"] = function(this, ...) this.dropdown:SetList(...) end,
+        ["SetList"] = function(this, ...)
+            this.dropdown:SetList(...)
+            if this.dropdown.open then this:UpdateSubTheme() end
+        end,
         ["SetValue"] = function(this, value) this.dropdown:SetValue(value) end,
         ["GetValue"] = function(this) return this.dropdown:GetValue() end,
         ["GetText"] = function(this) return this.dropdown.text:GetText() end,
-        ["SetDisabled"] = function(this, disabled) this.dropdown:SetDisabled(disabled) end,
+        ["SetDisabled"] = function(this, disabled)
+            this.dropdown:SetDisabled(disabled)
+            if not disabled then
+                this.dropdown.text:SetTextColor(unpack(addon.v2:GetTheme().textColor.common))
+            end
+        end,
 
         ["SetPrimary"] = function(this, primary)
             this.primary = primary
@@ -1824,7 +1830,7 @@ function addon.ui.v2:RegisterRXPV2Dropdown()
             local dropdown = this.dropdown
 
             dropdown.text:SetFont(theme.font, 9, "")
-            dropdown.text:SetTextColor(unpack(theme.textColor.common))
+            if not dropdown.disabled then dropdown.text:SetTextColor(unpack(theme.textColor.common)) end
             addon.ui.v2:ApplyFrameBackdrop(this.frame, theme.edge,
                 theme.version == 1 and theme.backgroundColors.inactivePartyTab or theme.backgroundColors.scrollbar,
                 theme.borderColors.common)
@@ -1901,23 +1907,16 @@ function addon.ui.v2:RegisterRXPV2Dropdown()
             end
             updateScrollBarVisuals(slider, pullout.rxpV2SliderBackground, theme)
 
+            local width = this.frame:GetWidth()
             for _, item in ipairs(pullout.items) do
-                item.text:SetFont(theme.font, addon.v2:GetGuideFontSize(), "")
-                item.text:SetTextColor(unpack(theme.textColor.common))
-                item.highlight:ClearAllPoints()
-                item.highlight:SetAllPoints(item.frame)
-                item.highlight:SetColorTexture(unpack(theme.borderColors.common))
-                item.highlight:SetBlendMode("BLEND")
+                if not item.disabled then item.text:SetTextColor(unpack(theme.textColor.common)) end
 
-                if item.check then
-                    item.check:SetVertexColor(unpack(theme.backgroundColors.activeStepCheckboxChecked))
-                end
-
-                if item.sub then
-                    item.sub:SetVertexColor(unpack(theme.textColor.common))
-                end
+                width = max(width, (item.text.GetUnboundedStringWidth and item.text:GetUnboundedStringWidth() or
+                                    item.text:GetStringWidth()) + 40)
             end
 
+            dropdown:SetPulloutWidth(ceil(width))
+            pullout:SetWidth(ceil(width))
             pullout:FixScroll()
         end
     }
