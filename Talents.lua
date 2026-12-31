@@ -1662,7 +1662,7 @@ function addon.talents.v2:GetPlan(guide)
     return plan, mismatches
 end
 
-function addon.talents.v2:GetPreview(availableOnly)
+function addon.talents.v2:GetPreview(availableOnly, range)
     local guide = addon.talents.guides[RXPCData.activeTalentGuide]
     if not talentsCache.plan or talentsCache.guide ~= guide then
         talentsCache.plan, talentsCache.mismatches = self:GetPlan(guide)
@@ -1687,7 +1687,7 @@ function addon.talents.v2:GetPreview(availableOnly)
         preview.totals[talent.tab] = preview.totals[talent.tab] + talent.rank
     end
 
-    preview.range = math.min(preview.remaining, addon.settings.profile.upcomingTalentCount)
+    preview.range = math.min(preview.remaining, range and range > 0 and range or math.max(1, preview.unspentPoints))
     local available = math.min(preview.range, preview.unspentPoints)
     local limit = availableOnly and available or preview.range
 
@@ -1754,7 +1754,7 @@ function addon.talents.v2:Apply(approved, approvedConfigID)
         return reason or ERR_TALENT_FAILED_UNKNOWN
     end
 
-    local preview = self:GetPreview(true)
+    local preview = self:GetPreview(true, approved.range)
     if preview.error then return preview.error end
     if next(preview.mismatches) then return L("Your learned talents differ from the selected build") end
 
