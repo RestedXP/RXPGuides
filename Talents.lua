@@ -62,6 +62,24 @@ else
     }
 end
 
+function addon.talents:Setup()
+    if addon.game == "FOREVER" then return addon.talents.v2:Setup() end
+    if not addon.settings.profile.enableTalentGuides then return end
+
+    if not self:IsSupported() then return end
+
+    self:RegisterEvent("ADDON_LOADED")
+    if _G.PlayerTalentFrame then
+        self:ADDON_LOADED(nil, "Blizzard_TalentUI")
+    end
+
+    if tonumber(GetCVar("previewTalents")) == 0 and addon.game == "WOTLK" and addon.settings.profile.previewTalents then
+        -- Talents are enabled in RXP, so match client
+        -- This only lasts per session, does not persist in-game setting
+        SetCVar("previewTalents", 1)
+    end
+end
+
 function GetTableLength(T)
     local count = 0
     for _ in pairs(T) do count = count + 1 end
@@ -192,23 +210,6 @@ end
 
 function addon.talents:IsSupported()
     return compatible and (next(self.guides) ~= nil or self.pendingGuides and #self.pendingGuides > 0)
-end
-
-function addon.talents:Setup()
-    if not addon.settings.profile.enableTalentGuides then return end
-
-    if not self:IsSupported() then return end
-
-    self:RegisterEvent("ADDON_LOADED")
-    if _G.PlayerTalentFrame then
-        self:ADDON_LOADED(nil, "Blizzard_TalentUI")
-    end
-
-    if tonumber(GetCVar("previewTalents")) == 0 and addon.game == "WOTLK" and addon.settings.profile.previewTalents then
-        -- Talents are enabled in RXP, so match client
-        -- This only lasts per session, does not persist in-game setting
-        SetCVar("previewTalents", 1)
-    end
 end
 
 function addon.talents:ADDON_LOADED(_, loadedAddon)
@@ -366,6 +367,9 @@ function addon.talents.RegisterGuide(text)
         tinsert(addon.talents.pendingGuides, text)
     else
         registerGuide(text)
+        if addon.talents.v2 and addon.ui.v2.talents and addon.ui.v2.talents:IsShown() then
+            addon.ui.v2.talents:UpdateGuides()
+        end
     end
 end
 
@@ -787,7 +791,7 @@ function addon.talents:UpdateSelectedGuide(key)
 
     if not self.guides[key] then return end
 
-    if UnitLevel("player") < self.guides[key].minLevel then
+    if addon.game ~= "FOREVER" and UnitLevel("player") < self.guides[key].minLevel then
         addon.comms.PrettyPrint(L("Too low for %s"), self.guides[key].displayname)
 
         return
@@ -1413,3 +1417,406 @@ function addon.talents.cata.CleanupTalentPlan()
 end
 
 _G.RXPGuides.talents = {RegisterGuide = addon.talents.RegisterGuide}
+
+if addon.game ~= "FOREVER" then return end
+
+local C_Traits = _G.C_Traits
+local Enum = _G.Enum
+local GetActiveSpecGroup = _G.C_SpecializationInfo.GetActiveSpecGroup
+local GetCombatConfigIDForSpecGroup = _G.C_SpecializationInfo.GetCombatConfigIDForSpecGroup
+local GetSpellTexture = _G.C_Spell and _G.C_Spell.GetSpellTexture or _G.GetSpellTexture
+local GetSpellName = _G.C_Spell and _G.C_Spell.GetSpellName or _G.GetSpellInfo
+local maxPoints = 51
+local treeOrigins = {1020, 5020, 9080}
+local talentsCache = {}
+local pendingConfig
+
+addon.talents.v2 = {}
+
+function addon.talents.v2:Setup()
+    addon.settings.enabledBetaFeatures[_G.TALENTS] = L("Enable Talents Guides")
+    if not addon.settings.profile.enableBetaFeatures then return end
+    if not addon.settings.profile.enableTalentGuides or not addon.talents:IsSupported() then return end
+
+    addon.talents:LoadGuides()
+    self:HookUI()
+
+    if not addon.talents.guides[RXPCData.activeTalentGuide] then
+        local guideKey
+        for key in pairs(addon.talents.guides) do
+            if not guideKey or self.SortGuide(key, guideKey) then guideKey = key end
+        end
+        if guideKey then addon.talents:UpdateSelectedGuide(guideKey) end
+    end
+
+    addon.talents:RegisterEvent("TRAIT_CONFIG_UPDATED", self.UpdateTalents)
+    addon.talents:RegisterEvent("ACTIVE_TALENT_GROUP_CHANGED", self.UpdateTalents)
+    addon.talents:RegisterEvent("CONFIG_COMMIT_FAILED", self.UpdateTalents)
+    addon.talents:RegisterEvent("PLAYER_LEVEL_UP", self.UpdateTalents)
+    addon.talents:RegisterEvent("PLAYER_REGEN_DISABLED", self.UpdateTalents)
+    addon.talents:RegisterEvent("PLAYER_REGEN_ENABLED", self.UpdateTalents)
+end
+
+function addon.talents.v2.SortGuide(a, b)
+    local first = tonumber(addon.talents.guides[a].order) or 0
+    local second = tonumber(addon.talents.guides[b].order) or 0
+
+    if first ~= second then return first < second end
+    if type(a) == type(b) then return a < b end
+
+    return tostring(a) < tostring(b)
+end
+
+function addon.talents.v2:HookUI()
+    hooksecurefunc(PlayerSpellsUtil, "TogglePlayerSpellsFrame", function()
+        if addon.ui.v2.talents:IsShown() and (not PlayerSpellsFrame or not PlayerSpellsFrame:IsShown()) then
+            addon.ui.v2.talents:Hide()
+
+            return
+        end
+
+        if not PlayerSpellsFrame or not PlayerSpellsFrame:IsShown() or
+           not PlayerSpellsFrame:IsFrameTabActive(PlayerSpellsUtil.FrameTabs.ClassTalents) then return end
+
+        if IsShiftKeyDown() or PlayerSpellsFrame:IsInspecting() then
+            addon.ui.v2.talents:Hide()
+
+            return
+        end
+
+        self.ShowTalents()
+    end)
+end
+
+function addon.talents.v2.ShowTalents()
+    if PlayerSpellsFrame:IsShown() then
+        HideUIPanel(PlayerSpellsFrame)
+    end
+
+    if addon.ui.v2.talents:IsShown() then
+        addon.ui.v2.talents:Hide()
+    else
+        addon.ui.v2.talents:Show()
+    end
+end
+
+function addon.talents.v2.GetTalentKey(tab, row, column)
+    return fmt("%d:%d:%d", tab, row, column)
+end
+
+function addon.talents.v2:GetTalent(configID, nodeID, info, tabs)
+    if not info or not info.isVisible or not info.maxRanks or info.maxRanks <= 0 then return end
+    if not info.posX or not info.posY then return end
+
+    local tab
+    for _, groupID in ipairs(info.groupIDs or {}) do
+        if tabs[groupID] then
+            tab = tabs[groupID]
+            break
+        end
+    end
+    if not tab then return end
+
+    local origin = treeOrigins[tab]
+    if not origin then return end
+
+    local x, y = info.posX - origin, info.posY - 2130
+    local column = math.floor(x / 600 + 0.5) + 1
+    local row = math.floor(y / 600 + 0.5) + 1
+
+    if column < 1 or column > 4 or row < 1 or row > 7 then return end
+    local entryID = info.activeEntry and info.activeEntry.entryID or (info.entryIDs and info.entryIDs[1])
+    local entry = entryID and C_Traits.GetEntryInfo(configID, entryID)
+    local definition = entry and entry.definitionID and C_Traits.GetDefinitionInfo(entry.definitionID)
+    if not definition then return end
+
+    local spellID = definition.spellID
+
+    return {
+        id = nodeID,
+        entryID = entryID,
+        tab = tab,
+        row = row,
+        column = column,
+        maxRank = info.maxRanks,
+        rank = info.ranksPurchased or 0,
+        spellID = spellID,
+        name = definition.overrideName or (spellID and GetSpellName(spellID)),
+        icon = definition.overrideIcon or (spellID and GetSpellTexture(spellID)),
+        links = {},
+        isChoice = info.type == Enum.TraitNodeType.Selection or info.type == Enum.TraitNodeType.SubTreeSelection
+    }, self.GetTalentKey(tab, row, column)
+end
+
+function addon.talents.v2:Refresh()
+    local spec = GetActiveSpecGroup()
+    local configID = spec and GetCombatConfigIDForSpecGroup(spec)
+    local config = configID and C_Traits.GetConfigInfo(configID)
+    local treeID = config and config.treeIDs and config.treeIDs[1]
+
+    local points = treeID and (C_Traits.GetTreeCurrencyInfo(configID, treeID, true) or {})[1]
+
+    talentsCache = {
+        nodes = {},
+        groups = treeID and C_Traits.GetGroupDisplayInfoByTreeID(treeID) or {},
+        unspentPoints = points and points.quantity or 0,
+        allocatedPoints = points and points.spent or 0
+    }
+
+    if not treeID then return end
+
+    tsort(talentsCache.groups, function(a, b) return a.orderIndex < b.orderIndex end)
+
+    local tabs = {}
+    for tab, group in ipairs(talentsCache.groups) do
+        tabs[group.groupID] = tab
+    end
+
+    local talentsByID, edges = {}, {}
+    local info, talent, key
+
+    for _, nodeID in ipairs(C_Traits.GetTreeNodes(treeID) or {}) do
+        info = C_Traits.GetNodeInfo(configID, nodeID)
+        talent, key = self:GetTalent(configID, nodeID, info, tabs)
+
+        if talent and not talentsCache.nodes[key] then
+            talentsCache.nodes[key] = talent
+            talentsByID[nodeID] = talent
+            edges[key] = info.visibleEdges
+        end
+    end
+
+    local target
+    for source, connections in pairs(edges) do
+        for _, edge in ipairs(connections) do
+            target = talentsByID[edge.targetNode]
+
+            if target and target.tab == talentsCache.nodes[source].tab then
+                target.links[source] = edge
+            end
+        end
+    end
+
+    return configID
+end
+
+function addon.talents.v2:GetPlan(guide)
+    local plan, mismatches = {}, {}
+    if not guide then return plan, mismatches end
+
+    local plannedRanks = {}
+    local choice, priority, candidate = nil, -1, 0
+    local talentKey, learned, previousRank
+
+    for _, step in ipairs(guide.steps) do
+        choice, priority = nil, -1
+
+        if step.optional then
+            for _, element in ipairs(step.elements) do
+                if element.talent then
+                    for _, talent in ipairs(element.talent) do
+                        talentKey = self.GetTalentKey(talent.tab, talent.tier, talent.column)
+                        learned = talentsCache.nodes[talentKey]
+
+                        previousRank = plannedRanks[talentKey] or 0
+                        candidate = learned and learned.rank >= talent.rank and talent.rank > previousRank and 2 or
+                            previousRank > 0 and 1 or 0
+                        if candidate > priority then
+                            choice = talent
+                            priority = candidate
+                        end
+                    end
+                end
+            end
+        end
+
+        for _, element in ipairs(step.elements) do
+            if element.talent then
+                for _, talent in ipairs(element.talent) do
+                    if not step.optional or talent == choice then
+                        talentKey = self.GetTalentKey(talent.tab, talent.tier, talent.column)
+                        learned = talentsCache.nodes[talentKey]
+                        previousRank = plannedRanks[talentKey] or 0
+
+                        for rank = previousRank + 1, talent.rank do
+                            if not learned or learned.rank < rank then
+                                tinsert(plan, talentKey)
+                            end
+                        end
+
+                        plannedRanks[talentKey] = math.max(previousRank, talent.rank)
+                    end
+                end
+            end
+        end
+    end
+
+    if next(plannedRanks) then
+        for key, talent in pairs(talentsCache.nodes) do
+            if talent.rank > (plannedRanks[key] or 0) then
+                mismatches[key] = true
+            end
+        end
+    end
+
+    return plan, mismatches
+end
+
+function addon.talents.v2:GetPreview(availableOnly)
+    local guide = addon.talents.guides[RXPCData.activeTalentGuide]
+    if not talentsCache.plan or talentsCache.guide ~= guide then
+        talentsCache.plan, talentsCache.mismatches = self:GetPlan(guide)
+        talentsCache.guide = guide
+    end
+
+    local plan = talentsCache.plan
+    local remaining = math.max(0, maxPoints - talentsCache.allocatedPoints)
+    local preview = {
+        nodes = talentsCache.nodes,
+        groups = talentsCache.groups,
+        mismatches = talentsCache.mismatches,
+        unspentPoints = talentsCache.unspentPoints,
+        remaining = math.min(#plan, remaining),
+        ranks = {},
+        totals = {0, 0, 0},
+        changes = {}
+    }
+
+    for key, talent in pairs(preview.nodes) do
+        preview.ranks[key] = talent.rank
+        preview.totals[talent.tab] = preview.totals[talent.tab] + talent.rank
+    end
+
+    preview.range = math.min(preview.remaining, addon.settings.profile.upcomingTalentCount)
+    local available = math.min(preview.range, preview.unspentPoints)
+    local limit = availableOnly and available or preview.range
+
+    local key, talent, problem
+    for index = 1, limit do
+        key = plan[index]
+        talent = preview.nodes[key]
+
+        if not talent then
+            problem = L("Error parsing talents")
+        elseif talent.isChoice or not self:CanLearnTalent(preview, key) then
+            problem = ERR_TALENT_FAILED_UNKNOWN
+        end
+
+        if problem then
+            if index <= available then preview.error = problem end
+            break
+        end
+
+        preview.changes[index] = key
+        preview.ranks[key] = preview.ranks[key] + 1
+        preview.totals[talent.tab] = preview.totals[talent.tab] + 1
+    end
+
+    preview.canApply = not next(preview.mismatches) and not preview.error and available > 0
+    return preview
+end
+
+function addon.talents.v2:CanLearnTalent(preview, key)
+    local talent = preview.nodes[key]
+    if not talent or preview.ranks[key] >= talent.maxRank then return false end
+    if preview.totals[talent.tab] < (talent.row - 1) * 5 then return false end
+
+    local hasAlternative, learnedAlternative = false, false
+    local learned
+
+    for source, edge in pairs(talent.links) do
+        learned = preview.ranks[source] >= preview.nodes[source].maxRank
+
+        if edge.type == Enum.TraitEdgeType.RequiredForAvailability and not learned then return false end
+        if edge.type == Enum.TraitEdgeType.SufficientForAvailability then
+            hasAlternative = true
+            if learned then learnedAlternative = true end
+        end
+    end
+
+    return not hasAlternative or learnedAlternative
+end
+
+function addon.talents.v2:Apply(approved, approvedConfigID)
+    if InCombatLockdown() then return ERR_NOT_IN_COMBAT end
+
+    local configID = self:Refresh()
+    if not configID or configID ~= approvedConfigID then
+        return ERR_TALENT_FAILED_UNKNOWN
+    end
+
+    if C_Traits.ConfigHasStagedChanges(configID) then
+        return ERR_TALENT_FAILED_UNKNOWN
+    end
+
+    local canEdit, reason = C_Traits.CanEditConfig(configID)
+    if not canEdit then
+        return reason or ERR_TALENT_FAILED_UNKNOWN
+    end
+
+    local preview = self:GetPreview(true)
+    if preview.error then return preview.error end
+    if next(preview.mismatches) then return L("Your learned talents differ from the selected build") end
+
+    if #preview.changes ~= #approved.changes then
+        return ERR_TALENT_FAILED_UNKNOWN
+    end
+
+    if not preview.canApply then return end
+
+    local previous, node
+    for index, key in ipairs(preview.changes) do
+        previous = approved.nodes[key]
+        node = preview.nodes[key]
+
+        if approved.changes[index] ~= key or previous.id ~= node.id or
+           previous.entryID ~= node.entryID or previous.rank ~= node.rank then
+            return ERR_TALENT_FAILED_UNKNOWN
+        end
+    end
+
+    for index, key in ipairs(preview.changes) do
+        if not C_Traits.PurchaseRank(configID, preview.nodes[key].id) then
+            if index > 1 then C_Traits.RollbackConfig(configID) end
+            return ERR_TALENT_FAILED_UNKNOWN
+        end
+    end
+
+    pendingConfig = configID
+    if not C_ClassTalents.CommitConfig() then
+        pendingConfig = nil
+        C_Traits.RollbackConfig(configID)
+        return ERR_TALENT_FAILED_UNKNOWN
+    end
+
+    self:Refresh()
+    return L("Talent changes submitted")
+end
+
+function addon.talents.v2.UpdateTalents(event, configID)
+    local message
+    if event == "CONFIG_COMMIT_FAILED" then
+        if not pendingConfig or configID ~= pendingConfig then return end
+        pendingConfig = nil
+        message = ERR_TALENT_FAILED_UNKNOWN
+
+        if not addon.ui.v2.talents:IsShown() then
+            addon.comms.PrettyPrint(message)
+            return
+        end
+    elseif event == "TRAIT_CONFIG_UPDATED" then
+        if configID == pendingConfig then pendingConfig = nil end
+
+        local spec = GetActiveSpecGroup()
+        if not spec or configID ~= GetCombatConfigIDForSpecGroup(spec) then return end
+    end
+
+    if not addon.ui.v2.talents:IsShown() then return end
+
+    if event == "PLAYER_REGEN_DISABLED" or event == "PLAYER_REGEN_ENABLED" then
+        return addon.ui.v2.talents:UpdatePreview()
+    end
+
+    addon.talents.v2:Refresh()
+    addon.ui.v2.talents:Refresh(message)
+end
