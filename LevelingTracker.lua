@@ -386,16 +386,6 @@ local function createReportText(parent, text, fontSize)
     return widget
 end
 
-local function updateReportDropdown(dropdown, theme)
-    dropdown.text:SetFont(theme.font, 9, "")
-    dropdown.text:SetTextColor(unpack(theme.textColor.common))
-    addon.ui.v2:ApplyFrameBackdrop(dropdown.frame, theme.edge,
-                                   theme.version == 1 and theme.backgroundColors.inactivePartyTab or
-                                       theme.backgroundColors.scrollbar,
-                                   theme.borderColors.common)
-    addon.ui.v2:ApplyDropdownTheme(dropdown, theme)
-end
-
 local function createReportCard(title, iconName)
     local card = AceGUI:Create("SimpleGroup")
     card:SetLayout("Table")
@@ -426,9 +416,6 @@ function addon.tracker:UpdateTheme()
         self.reportFrame:UpdateTheme({hideBackground = false})
     end
     for _, trackerUi in pairs(self.ui) do
-        updateReportDropdown(trackerUi.levelBracketDropdown, theme)
-        updateReportDropdown(trackerUi.levelDropdown, theme)
-
         for _, card in ipairs(trackerUi.reportSections) do
             addon.ui.v2:ApplyFrameBackdrop(card.frame, theme.edge, theme.backgroundColors.common,
                                            theme.borderColors.commonEdge)
@@ -502,7 +489,7 @@ function addon.tracker:CreateGui(target)
     bracketColumn:SetLayout("List")
     bracketColumn:SetFullWidth(true)
     createReportText(bracketColumn, L("Level bracket"), 9)
-    trackerUi.levelBracketDropdown = AceGUI:Create("Dropdown")
+    trackerUi.levelBracketDropdown = AceGUI:Create("RXPV2Dropdown")
     trackerUi.levelBracketDropdown:SetFullWidth(true)
     trackerUi.levelBracketDropdown:SetHeight(24)
     bracketColumn:AddChild(trackerUi.levelBracketDropdown)
@@ -511,26 +498,10 @@ function addon.tracker:CreateGui(target)
     levelColumn:SetLayout("List")
     levelColumn:SetFullWidth(true)
     createReportText(levelColumn, L("Level-up"), 9)
-    trackerUi.levelDropdown = AceGUI:Create("Dropdown")
+    trackerUi.levelDropdown = AceGUI:Create("RXPV2Dropdown")
     trackerUi.levelDropdown:SetFullWidth(true)
     trackerUi.levelDropdown:SetHeight(24)
     levelColumn:AddChild(trackerUi.levelDropdown)
-
-    for _, dropdown in ipairs({trackerUi.levelBracketDropdown, trackerUi.levelDropdown}) do
-        dropdown.label:Hide()
-        dropdown.button_cover:Hide()
-        dropdown.text:SetJustifyH("LEFT")
-        local name = dropdown.dropdown:GetName()
-        _G[name .. "Left"]:Hide()
-        _G[name .. "Middle"]:Hide()
-        _G[name .. "Right"]:Hide()
-        dropdown.button:ClearAllPoints()
-        dropdown.button:SetSize(24, 24)
-        dropdown.button:SetPoint("TOPRIGHT", dropdown.frame, "TOPRIGHT")
-        dropdown:SetCallback("OnOpened", function(widget)
-            addon.ui.v2:ApplyDropdownTheme(widget, addon.v2:GetTheme())
-        end)
-    end
 
     trackerUi.selectedBracket = mmax(floor((trackerUi.reportPlayerLevel - 1) / 10) * 10 + 1, 1)
     addon.tracker:UpdateReportLevels(trackerUi, trackerUi.reportLevels, trackerUi.reportPlayerLevel)
@@ -563,8 +534,8 @@ function addon.tracker:CreateGui(target)
         local reportText = table.concat({
             className and fmt("%s (%s)", characterName, className) or characterName,
             "",
-            fmt("%s: %s", L("Level bracket"), trackerUi.levelBracketDropdown.text:GetText() or ""),
-            fmt("%s: %s", L("Level-up"), trackerUi.levelDropdown.text:GetText() or ""),
+            fmt("%s: %s", L("Level bracket"), trackerUi.levelBracketDropdown:GetText() or ""),
+            fmt("%s: %s", L("Level-up"), trackerUi.levelDropdown:GetText() or ""),
             "",
             fmt("%s %s", L("Ding Time:"), trackerUi.dingContainer.data.text:GetText() or ""),
             fmt("%s %s", L("Speed:"), trackerUi.speedContainer.data.text:GetText() or ""),
