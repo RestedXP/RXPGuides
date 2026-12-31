@@ -845,7 +845,7 @@ function addon.comms:ShowConfirmation(title, prompt, confirmText, onConfirm, opt
     self.confirmation = popup
     popup:SetWidth(options and options.width or 480)
     popup:SetHeight(220)
-    popup:SetTitle(title)
+    popup:SetTitle(title, options and options.titleColor)
     popup:SetMessage(prompt)
 
     if options and options.list then
@@ -855,11 +855,13 @@ function addon.comms:ShowConfirmation(title, prompt, confirmText, onConfirm, opt
         popup:SetHeight(math.max(126, math.ceil(popup.message:GetStringHeight()) + 70))
     end
 
-    popup:SetButton(1, confirmText, function()
+    local confirmButton = options and options.confirmRight and 2 or 1
+    local cancelButton = confirmButton == 1 and 2 or 1
+    popup:SetButton(confirmButton, confirmText, function()
         popup:Hide()
         onConfirm()
     end)
-    popup:SetButton(2, _G.CANCEL, function() popup:Hide() end)
+    popup:SetButton(cancelButton, _G.CANCEL, function() popup:Hide() end)
     popup:SetCallback("OnClose", function(this)
         self.confirmation = nil
         this:Release()
