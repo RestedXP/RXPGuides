@@ -1157,7 +1157,9 @@ function addon.settings:CreateAceOptionsPanel()
                         type = "header",
                         width = "full",
                         order = 7.0,
-                        hidden = addon.gameVersion >= 50000,
+                        hidden = function()
+                            return addon.gameVersion >= 50000 or (addon.game == "FOREVER" and isNotAdvanced())
+                        end,
                     },
                     enableTalentGuides = {
                         name = L("Enable Talents Guides"), -- TODO locale
@@ -1169,7 +1171,9 @@ function addon.settings:CreateAceOptionsPanel()
                             return not (addon.talents and
                                        addon.talents:IsSupported())
                         end,
-                        hidden = addon.gameVersion >= 50000,
+                        hidden = function()
+                            return addon.gameVersion >= 50000 or (addon.game == "FOREVER" and isNotAdvanced())
+                        end,
                         confirm = requiresReload,
                         set = function(info, value)
                             SetProfileOption(info, value)
@@ -1233,7 +1237,8 @@ function addon.settings:CreateAceOptionsPanel()
                         step = 0.05,
                         isPercent = true,
                         hidden = function()
-                            return not (addon.talents and addon.talents.v2)
+                            return not (addon.talents and addon.talents.v2) or
+                                   (addon.game == "FOREVER" and isNotAdvanced())
                         end,
                         set = function(info, value)
                             SetProfileOption(info, value)
