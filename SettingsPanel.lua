@@ -223,7 +223,7 @@ local settingsDBDefaults = {
         previewTalents = true,
         hightlightTalentPlan = true,
         upcomingTalentCount = 5,
-        talentsV2WindowScale = 1,
+        talentsV2WindowScale = 1.2,
 
         enableTips = true,
         enableItemUpgrades = true,
