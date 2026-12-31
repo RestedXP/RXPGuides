@@ -156,6 +156,7 @@ local settingsDBDefaults = {
         enableXpStepSkipping = true,
         enableAutomaticXpRate = true,
         showFlightTimers = true,
+        useMeters = false,
 
         -- Sliders
         arrowScale = 1,
@@ -3254,9 +3255,16 @@ function addon.settings:CreateAceOptionsPanel()
                                                           "OUTLINE")
                         end
                     },
+                    useMeters = {
+                        name = L("Show Distances in Meters"),
+                        desc = L("Display distances on the waypoint arrow in meters instead of yards."),
+                        type = "toggle",
+                        width = optionsWidth,
+                        order = 5.3,
+                    },
                     resetArrowPosition = {
                         name = L("Reset Arrow Position"), -- TODO locale
-                        order = 5.3,
+                        order = 5.4,
                         type = "execute",
                         width = optionsWidth,
                         func = function()

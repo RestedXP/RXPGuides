@@ -40,6 +40,7 @@ end
 
 addon.arrowFrame = CreateFrame("Frame", "RXPG_ARROW", UIParent)
 local af = addon.arrowFrame
+local METERS_PER_YARD = 0.9144
 
 af.UpdateTheme = addon.ui.v2.UpdateTheme
 
@@ -113,6 +114,7 @@ function addon.DrawArrow(self)
         af:SetAlpha(1)
         addon.hideArrow = true
         self.texture:SetRotation(0)
+        self.displayElement = nil
         self.text:SetText("~")
         return
     end
@@ -138,7 +140,9 @@ function addon.DrawArrow(self)
 
     local orientation = angle - facing
     local diff = math.abs(orientation - self.orientation)
-    dist = math.floor(dist)
+    self.distance = math.floor(dist)
+    local useMeters = addon.settings.profile.useMeters
+    local displayDistance = useMeters and math.floor(dist * METERS_PER_YARD) or self.distance
 
     if diff > self.lowerbound and diff < self.upperbound or self.forceUpdate then
         self.orientation = orientation
@@ -146,8 +150,12 @@ function addon.DrawArrow(self)
         self.forceUpdate = false
     end
 
-    if dist ~= self.distance then
-        self.distance = dist
+    if displayDistance ~= self.displayDistance or useMeters ~= self.useMeters or
+        element ~= self.displayElement then
+        self.displayDistance = displayDistance
+        self.useMeters = useMeters
+        self.displayElement = element
+        local unit = useMeters and "m" or "yd"
         local step = element.step
         local title = step and (step.arrowtext or step.title or step.index and (L"Step "..step.index))
         if element.title then
@@ -155,15 +163,14 @@ function addon.DrawArrow(self)
                 element.title = element.title:gsub(RXP_, addon.guideTextColors[RXP_] or
                                                 addon.guideTextColors.default["error"])
             end
-            --self.text:SetText(string.format("%s\n(%dyd)",element.title, dist))
-            self.text:SetText(string.format("%s\n(%dyd)",element.title, dist))
+            self.text:SetText(string.format("%s\n(%d%s)", element.title, displayDistance, unit))
         elseif title then
             for RXP_ in string.gmatch(title, "RXP_[A-Z]+_") do
                 title = title:gsub(RXP_, addon.guideTextColors[RXP_] or addon.guideTextColors.default["error"])
             end
-            self.text:SetText(string.format("%s\n(%dyd)", title, dist))
+            self.text:SetText(string.format("%s\n(%d%s)", title, displayDistance, unit))
         else
-            self.text:SetText(string.format("(%dyd)", dist))
+            self.text:SetText(string.format("(%d%s)", displayDistance, unit))
         end
     end
 
