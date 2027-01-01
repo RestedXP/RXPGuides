@@ -1468,36 +1468,21 @@ function addon.talents.v2.SortGuide(a, b)
 end
 
 function addon.talents.v2:HookUI()
-    hooksecurefunc(PlayerSpellsUtil, "TogglePlayerSpellsFrame", function()
-        if addon.ui.v2.talents:IsShown() and (not PlayerSpellsFrame or not PlayerSpellsFrame:IsShown()) then
-            addon.ui.v2.talents:Hide()
-
-            return
-        end
-
-        if not PlayerSpellsFrame or not PlayerSpellsFrame:IsShown() or
-           not PlayerSpellsFrame:IsFrameTabActive(PlayerSpellsUtil.FrameTabs.ClassTalents) then return end
-
-        if IsShiftKeyDown() or PlayerSpellsFrame:IsInspecting() then
-            addon.ui.v2.talents:Hide()
-
-            return
-        end
-
-        self.ShowTalents()
-    end)
+    hooksecurefunc(PlayerSpellsUtil, "TogglePlayerSpellsFrame", self.ShowTalents)
 end
 
-function addon.talents.v2.ShowTalents()
-    if PlayerSpellsFrame:IsShown() then
-        HideUIPanel(PlayerSpellsFrame)
+function addon.talents.v2.ShowTalents(suggestedTab, inspectUnit)
+    if suggestedTab and suggestedTab ~= PlayerSpellsUtil.FrameTabs.ClassTalents then return end
+    if not PlayerSpellsFrame or not PlayerSpellsFrame:IsShown() or
+       not PlayerSpellsFrame:IsFrameTabActive(PlayerSpellsUtil.FrameTabs.ClassTalents) then return end
+
+    if IsShiftKeyDown() or inspectUnit or PlayerSpellsFrame:IsInspecting() then
+        addon.ui.v2.talents:Hide()
+        return
     end
 
-    if addon.ui.v2.talents:IsShown() then
-        addon.ui.v2.talents:Hide()
-    else
-        addon.ui.v2.talents:Show()
-    end
+    HideUIPanel(PlayerSpellsFrame)
+    addon.ui.v2.talents:SetShown(not addon.ui.v2.talents:IsShown())
 end
 
 function addon.talents.v2.GetTalentKey(tab, row, column)
