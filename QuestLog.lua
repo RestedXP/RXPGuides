@@ -124,6 +124,8 @@ function addon.questLog:HandleRewards()
         return
     end
 
+    if addon.IsGamePadEnabled() then return end
+
     if not addon.questTurnIn[questID] or addon.player.level == addon.player.maxlevel then return end
 
     -- Keep explicit .turnin rewards ahead of recommendations.
@@ -436,6 +438,8 @@ function addon.questLog.ui:CreateLogRewardChoiceIcons()
 
                 local rewards = addon.questLog.turnInRewards
                 self:DisplayRewards(questID, questInfoFrame.rewardsFrame, rewards.sell, rewards.upgrade)
+
+                if addon.IsGamePadEnabled() then return end
 
                 if not addon.questTurnIn[questID] or addon.player.level == addon.player.maxlevel then return end
 
