@@ -223,6 +223,7 @@ local settingsDBDefaults = {
         previewTalents = true,
         hightlightTalentPlan = true,
         upcomingTalentCount = 5,
+        talentsV2WindowScale = 1.2,
 
         enableTips = true,
         enableItemUpgrades = true,
@@ -1156,7 +1157,9 @@ function addon.settings:CreateAceOptionsPanel()
                         type = "header",
                         width = "full",
                         order = 7.0,
-                        hidden = addon.gameVersion >= 50000,
+                        hidden = function()
+                            return addon.gameVersion >= 50000 or (addon.game == "FOREVER" and isNotAdvanced())
+                        end,
                     },
                     enableTalentGuides = {
                         name = L("Enable Talents Guides"), -- TODO locale
@@ -1168,7 +1171,9 @@ function addon.settings:CreateAceOptionsPanel()
                             return not (addon.talents and
                                        addon.talents:IsSupported())
                         end,
-                        hidden = addon.gameVersion >= 50000,
+                        hidden = function()
+                            return addon.gameVersion >= 50000 or (addon.game == "FOREVER" and isNotAdvanced())
+                        end,
                         confirm = requiresReload,
                         set = function(info, value)
                             SetProfileOption(info, value)
@@ -1199,7 +1204,9 @@ function addon.settings:CreateAceOptionsPanel()
                                        addon.settings.profile.enableTalentGuides and
                                        addon.talents:IsSupported())
                         end,
-                        hidden = addon.gameVersion >= 50000
+                        hidden = function()
+                            return (addon.talents and addon.talents.v2) or addon.gameVersion >= 50000
+                        end
                     },
                     upcomingTalentCount = {
                         name = L("Talent Plan Number"), -- TODO locale
@@ -1210,17 +1217,33 @@ function addon.settings:CreateAceOptionsPanel()
                         min = 1,
                         max = addon.talents and addon.talents.maxLevel or 1,
                         step = 1,
-                        set = function(info, value)
-                            SetProfileOption(info, value)
-                        end,
                         disabled = function()
                             return not (addon.talents and
                                        addon.settings.profile.enableTalentGuides and
-                                       addon.settings.profile
-                                           .hightlightTalentPlan and
+                                       addon.settings.profile.hightlightTalentPlan and
                                        addon.talents:IsSupported())
                         end,
-                        hidden = addon.gameVersion >= 50000
+                        hidden = function()
+                            return (addon.talents and addon.talents.v2) or addon.gameVersion >= 50000
+                        end
+                    },
+                    talentsV2WindowScale = {
+                        name = L("Window Scale"),
+                        type = "range",
+                        width = optionsWidth,
+                        order = 7.7,
+                        min = 0.5,
+                        max = 2,
+                        step = 0.05,
+                        isPercent = true,
+                        hidden = function()
+                            return not (addon.talents and addon.talents.v2) or
+                                   (addon.game == "FOREVER" and isNotAdvanced())
+                        end,
+                        set = function(info, value)
+                            SetProfileOption(info, value)
+                            addon.ui.v2.talents:SetScale(value)
+                        end
                     }
                 }
             },
@@ -4567,6 +4590,10 @@ end
 function addon.settings:LoadScales()
     addon.RXPFrame:SetScale(self.profile.windowScale)
     addon.ui.v2.configurator:SetScale(self.profile.windowScale)
+
+    if addon.talents and addon.talents.v2 then
+        addon.ui.v2.talents:SetScale(self.profile.talentsV2WindowScale)
+    end
 
     addon.tracker.splits:SetScale(self.profile.levelSplitsScale)
 

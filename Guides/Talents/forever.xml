@@ -1,0 +1,11 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <Script file="Guides/Talents/forever-druid.lua"/>
+    <Script file="Guides/Talents/forever-hunter.lua"/>
+    <Script file="Guides/Talents/forever-mage.lua"/>
+    <Script file="Guides/Talents/forever-paladin.lua"/>
+    <Script file="Guides/Talents/forever-priest.lua"/>
+    <Script file="Guides/Talents/forever-rogue.lua"/>
+    <Script file="Guides/Talents/forever-shaman.lua"/>
+    <Script file="Guides/Talents/forever-warlock.lua"/>
+    <Script file="Guides/Talents/forever-warrior.lua"/>
+</Ui>

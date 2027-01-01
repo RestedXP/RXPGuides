@@ -40,13 +40,6 @@ function addon.guideImporter:UpdateTheme()
 
     widgets.guidesLabel:SetFont(theme.font, 8, "")
     widgets.guidesLabel:SetTextColor(unpack(textColor))
-    widgets.currentGuides.text:SetFont(theme.font, 9, "")
-    widgets.currentGuides.text:SetTextColor(unpack(textColor))
-    addon.ui.v2:ApplyFrameBackdrop(widgets.currentGuides.frame, theme.edge,
-                                    fieldBackground,
-                                    theme.borderColors.common)
-    addon.ui.v2:ApplyDropdownTheme(widgets.currentGuides, theme)
-
     widgets.progressLabel:SetFont(theme.font, 8, "")
     widgets.progressLabel:SetTextColor(unpack(textColor))
     addon.ui.v2:ApplyFrameBackdrop(widgets.progress, theme.edge,
@@ -502,7 +495,6 @@ function addon.guideImporter:UpdateImportUI()
         widgets.currentGuides:SetList(self:GetImportedGuides())
         widgets.currentGuides:SetValue(gui.selectedDeleteGuide)
         widgets.currentGuides:SetDisabled(not next(addon.db.profile.guides))
-        addon.ui.v2:ApplyDropdownTheme(widgets.currentGuides, addon.v2:GetTheme())
     end
     if widgets.deleteButton then
         widgets.deleteButton:SetDisabled(not gui.selectedDeleteGuide or
@@ -644,36 +636,18 @@ function addon.ui.v2:CreateGuideImporter()
     guidesLabel:SetText(L("Show imported guides"))
     guidesLabel:SetTextColor(unpack(textColor))
 
-    local currentGuides = AceGUI:Create("Dropdown")
+    local currentGuides = AceGUI:Create("RXPV2Dropdown")
     importer:AddChild(currentGuides)
 
     currentGuides.frame:ClearAllPoints()
     currentGuides.frame:SetPoint("TOPLEFT", guidesLabel, "BOTTOMLEFT", 0, -2)
     currentGuides.frame:SetPoint("TOPRIGHT", guidesLabel, "BOTTOMRIGHT", 0, -2)
-    currentGuides.frame:SetHeight(24)
-    currentGuides.label:Hide()
-    currentGuides.text:SetFont(theme.font, 9, "")
-    currentGuides.text:SetTextColor(unpack(textColor))
-    currentGuides.button_cover:Hide()
-    local dropdownName = currentGuides.dropdown:GetName()
-    _G[dropdownName .. "Left"]:Hide()
-    _G[dropdownName .. "Middle"]:Hide()
-    _G[dropdownName .. "Right"]:Hide()
-    currentGuides.button:ClearAllPoints()
-    currentGuides.button:SetSize(24, 24)
-    currentGuides.button:SetPoint("TOPRIGHT", currentGuides.frame, "TOPRIGHT")
-    addon.ui.v2:ApplyFrameBackdrop(currentGuides.frame, theme.edge,
-                                    fieldBackground,
-                                    theme.borderColors.common)
+    currentGuides:SetHeight(24)
 
     currentGuides:SetCallback("OnValueChanged", function(_, _, value)
         guideImporter.gui.selectedDeleteGuide = value
         guideImporter:UpdateImportUI()
     end)
-    currentGuides:SetCallback("OnOpened", function()
-        addon.ui.v2:ApplyDropdownTheme(currentGuides, addon.v2:GetTheme())
-    end)
-
     widgets.currentGuides = currentGuides
 
     local purgeButton = AceGUI:Create("RXPV2Button")

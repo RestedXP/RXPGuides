@@ -1,6 +1,5 @@
 local addonName, addon = ...
 
-local locale = _G.GetLocale()
 local pairs, assert, type = pairs, assert, type
 local min, max, floor, ceil, abs = math.min, math.max, math.floor, math.ceil, math.abs
 local CreateFrame, UIParent = CreateFrame, UIParent
@@ -25,6 +24,7 @@ function addon.ui.v2:Initialize()
     self:RegisterRXPV2LevelSplitsColumn()
     self:RegisterRXPV2LevelSplitsRow()
     self:RegisterRXPV2Button()
+    self:RegisterRXPV2Dropdown()
     self:RegisterRXPV2SectionHeading()
     self:RegisterRXPV2OptionRow()
     self:RegisterRXPV2CommsEditBox()
@@ -100,6 +100,7 @@ function addon.ui.v2:RegisterRXPV2CommsWindow()
 
         ["OnRelease"] = function(this)
             this:Hide()
+            this:SetScale(1)
             this.status = nil
             wipe(this.localstatus)
         end,
@@ -125,6 +126,7 @@ function addon.ui.v2:RegisterRXPV2CommsWindow()
         end,
 
         ["SetTitle"] = function(this, title) this.title:SetText(title or "") end,
+        ["SetScale"] = function(this, scale) this.frame:SetScale(scale) end,
 
         ["SetStatusTable"] = function(this, status)
             assert(type(status) == "table")
@@ -329,9 +331,17 @@ function addon.ui.v2:RegisterRXPV2MiniFrame()
                     end
                 }
 
-                menu[#menu + 1] = {text = L("Open Settings"), notCheckable = 1, func = function() addon.settings.OpenSettings() end}
+                menu[#menu + 1] = {
+                    text = L("Open Settings"),
+                    notCheckable = 1,
+                    func = function() addon.settings.OpenSettings() end
+                }
 
-                menu[#menu + 1] = {text = L("Close"), notCheckable = 1, func = function() addon:CloseMenu() end}
+                menu[#menu + 1] = {
+                    text = L("Close"),
+                    notCheckable = 1,
+                    func = function() addon:CloseMenu() end
+                }
 
                 return menu
             end
@@ -794,7 +804,7 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             this.getValue = nil
             this.setValue = nil
             this.checked = false
-            this.updateMouseInput()
+            this.frame:EnableMouse(false)
 
             this.checkbg:Show()
             this:SetImage()
@@ -854,7 +864,7 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             this.setValue = setValue
 
             this:SetChecked(this:GetValue())
-            this.updateMouseInput()
+            this.frame:EnableMouse(true)
         end,
 
         ["SetToggle"] = function(this, callback, argument)
@@ -868,7 +878,7 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             this.setValue = nil
             this.checkbg:Show()
             this:SetChecked(false)
-            this.updateMouseInput()
+            this.frame:EnableMouse(true)
         end,
 
         ["SetChoice"] = function(this, callback, tooltip)
@@ -876,7 +886,7 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             this.toggleArgument = nil
             this.choiceCallback = callback
             this.checkbg:Hide()
-            this.updateMouseInput()
+            this.frame:EnableMouse(true)
 
             this:SetTooltip(tooltip)
 
@@ -895,7 +905,11 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             end
         end,
 
-        ["SetLabel"] = function(this, label) this.text:SetText(label) end,
+        ["SetLabel"] = function(this, label, wrap)
+            this.text:SetHeight(wrap and 0 or 16)
+            this.text:SetWordWrap(wrap == true)
+            this.text:SetText(label)
+        end,
 
         ["GetLabelWidth"] = function(this)
             if this.text.GetUnboundedStringWidth then return this.text:GetUnboundedStringWidth() end
@@ -925,24 +939,32 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
 
         ["SetImage"] = function(this, path, ...)
             local image = this.image
+            local coordinates = ...
+            local inset = type(coordinates) == "table" and coordinates.inset
 
             image:SetTexture(path)
             image:SetShown(path ~= nil)
+            image:ClearAllPoints()
+            image:SetPoint("LEFT", this.frame, "LEFT", inset and 6 or 2, 0)
 
-            local leftOffset = path and image:GetWidth() / 2 + 2 or 0
+            local leftOffset = path and not inset and image:GetWidth() / 2 + 2 or 0
             local background = this.frame.configuratorBackground
+
             background:ClearAllPoints()
             background:SetPoint("TOPLEFT", this.frame, "TOPLEFT", leftOffset, 0)
             background:SetPoint("BOTTOMRIGHT", this.frame, "BOTTOMRIGHT")
 
             local border = this.frame.rxpBorder
             local top, bottom, left = unpack(border.textures)
+
             top:ClearAllPoints()
             top:SetPoint("TOPLEFT", border, "TOPLEFT", leftOffset, 0)
             top:SetPoint("TOPRIGHT", border, "TOPRIGHT")
+
             bottom:ClearAllPoints()
             bottom:SetPoint("BOTTOMLEFT", border, "BOTTOMLEFT", leftOffset, 0)
             bottom:SetPoint("BOTTOMRIGHT", border, "BOTTOMRIGHT")
+
             left:ClearAllPoints()
             left:SetPoint("TOPLEFT", border, "TOPLEFT", leftOffset, 0)
             left:SetPoint("BOTTOMLEFT", border, "BOTTOMLEFT", leftOffset, 0)
@@ -961,14 +983,15 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
 
             this.text:SetPoint("RIGHT", this.tooltip, "LEFT", -3, 0)
 
-            if image:GetTexture() then
-                local n = select("#", ...)
+            if not image:GetTexture() then return end
 
-                if n == 4 or n == 8 then
-                    image:SetTexCoord(...)
-                else
-                    image:SetTexCoord(0, 1, 0, 1)
-                end
+            local coordinateCount = select("#", ...)
+            if type(coordinates) == "table" then
+                image:SetTexCoord(unpack(coordinates))
+            elseif coordinateCount == 4 or coordinateCount == 8 then
+                image:SetTexCoord(...)
+            else
+                image:SetTexCoord(0, 1, 0, 1)
             end
         end,
 
@@ -1149,10 +1172,6 @@ function addon.ui.v2:RegisterRXPV2OptionRow()
             frame = frame,
             type = Type
         }
-        widget.updateMouseInput = function()
-            frame:EnableMouse(widget.values ~= nil or widget.choiceCallback ~= nil or widget.toggleCallback ~= nil)
-        end
-
         for method, func in pairs(methods) do widget[method] = func end
         widget:UpdateTheme()
         image:SetParent(frame.rxpBorder)
@@ -1527,6 +1546,11 @@ function addon.ui.v2:RegisterRXPV2Popup()
 
         ["OnRelease"] = function(this)
             this:Hide()
+            if this.list then
+                this.list:Release()
+                this.list = nil
+            end
+            this.titleColor = nil
             this.status = nil
             wipe(this.localstatus)
             this.buttonCallbacks = {}
@@ -1560,7 +1584,11 @@ function addon.ui.v2:RegisterRXPV2Popup()
                                            theme.borderColors.commonEdge)
             addon.ui.v2:AddFrameShadow(this.frame)
             this.title:SetFont(theme.font, 10, "")
-            this.title:SetTextColor(unpack(theme.textColor.title))
+            if this.titleColor then
+                this.title:SetTextColor(this.titleColor:GetRGB())
+            else
+                this.title:SetTextColor(unpack(theme.textColor.title))
+            end
             this.message:SetFont(theme.font, 9, "")
             this.message:SetTextColor(unpack(theme.textColor.common))
             for _, button in ipairs(this.buttons) do
@@ -1575,12 +1603,35 @@ function addon.ui.v2:RegisterRXPV2Popup()
             end
         end,
 
-        ["SetTitle"] = function(this, title)
+        ["SetTitle"] = function(this, title, color)
+            this.titleColor = color
             this.title:SetText(title or "")
+            if color then
+                this.title:SetTextColor(color:GetRGB())
+            else
+                this.title:SetTextColor(unpack(addon.v2:GetTheme().textColor.title))
+            end
         end,
 
         ["SetMessage"] = function(this, message)
             this.message:SetText(message or "")
+        end,
+
+        ["SetList"] = function(this, list)
+            this.list = list
+            list.frame:SetParent(this.frame)
+
+            local listOffset = this.message:GetText() ~= "" and 43 + math.ceil(this.message:GetStringHeight()) or 30
+            list:ClearAllPoints()
+            list:SetPoint("TOP", this.frame, "TOP", 0, -listOffset)
+            list:SetWidth(this.frame:GetWidth() - 24)
+
+            list:DoLayout()
+            list:SetHeight(math.min(list:GetHeight(), list:GetContentHeight()))
+
+            list:ScrollToOffset(0)
+            list:Show()
+            this:SetHeight(list:GetHeight() + 46 + listOffset)
         end,
 
         ["SetButton"] = function(this, index, text, callback)
@@ -1699,87 +1750,186 @@ function addon.ui.v2:RegisterRXPV2Popup()
     AceGUI:RegisterWidgetType(Type, Constructor, Version)
 end
 
-function addon.ui.v2:ApplyDropdownTheme(dropdown, theme)
-    local pullout = dropdown and dropdown.pullout
-    if not pullout then return end
+function addon.ui.v2:RegisterRXPV2Dropdown()
+    local Type, Version = "RXPV2Dropdown", 1
+    if not AceGUI or (AceGUI:GetWidgetVersion(Type) or 0) >= Version then return end
 
-    theme = theme or addon.v2:GetTheme()
-    local frame = pullout.frame
-    local button = dropdown.button
+    local methods = {
+        ["OnAcquire"] = function(this)
+            this.primary = false
+            this.dropdown = this.dropdown or AceGUI:Create("Dropdown")
+            local dropdown = this.dropdown
+            dropdown.frame:SetParent(this.frame)
+            dropdown:ClearAllPoints()
+            dropdown:SetPoint("TOPLEFT", this.frame, "TOPLEFT")
+            dropdown:SetPoint("BOTTOMRIGHT", this.frame, "BOTTOMRIGHT")
+            dropdown.label:Hide()
 
-    if button then
-        if not button.rxpDropdownBackground then
-            button.rxpDropdownBackground = button:CreateTexture(nil, "BACKGROUND")
-            button.rxpDropdownBackground:SetAllPoints(button)
+            local dropdownName = dropdown.dropdown:GetName()
+            _G[dropdownName .. "Left"]:Hide()
+            _G[dropdownName .. "Middle"]:Hide()
+            _G[dropdownName .. "Right"]:Hide()
 
-            local chevron = self:GetTexture("dropdown-chevron")
-            button:SetNormalTexture(chevron)
-            button:SetPushedTexture(chevron)
-            button:SetDisabledTexture(chevron)
-            button:SetHighlightTexture("Interface\\Buttons\\WHITE8X8", "BLEND")
+            dropdown.button:ClearAllPoints()
+            dropdown.button:SetPoint("TOPRIGHT", dropdown.frame, "TOPRIGHT")
 
-            for _, texture in ipairs({button:GetNormalTexture(), button:GetPushedTexture(),
-                                     button:GetDisabledTexture(), button:GetHighlightTexture()}) do
-                texture:SetAllPoints(button)
-                texture:SetTexCoord(0, 1, 0, 1)
+            dropdown.text:ClearAllPoints()
+            dropdown.text:SetPoint("LEFT", dropdown.frame, "LEFT", 8, 0)
+            dropdown.text:SetPoint("RIGHT", dropdown.button, "LEFT", -4, 0)
+            dropdown.text:SetJustifyH("LEFT")
+
+            dropdown:SetCallback("OnValueChanged", function(_, event, ...)
+                this:Fire(event, ...)
+            end)
+            dropdown:SetCallback("OnOpened", function() this:UpdateSubTheme() end)
+
+            this:SetWidth(180)
+            this:SetHeight(24)
+            dropdown:SetDisabled(false)
+            this:UpdateSubTheme()
+            dropdown.frame:Show()
+        end,
+
+        ["OnRelease"] = function(this)
+            this.dropdown:ClearFocus()
+            this:SetList(nil)
+            this.dropdown:SetValue(nil)
+            this.dropdown.frame:Hide()
+        end,
+
+        ["OnWidthSet"] = function(this, width) this.dropdown:SetWidth(width) end,
+
+        ["OnHeightSet"] = function(this, height)
+            this.dropdown:SetHeight(height)
+            this.dropdown.button:SetSize(height, height)
+        end,
+
+        ["SetList"] = function(this, ...)
+            this.dropdown:SetList(...)
+            if this.dropdown.open then this:UpdateSubTheme() end
+        end,
+        ["SetValue"] = function(this, value) this.dropdown:SetValue(value) end,
+        ["GetValue"] = function(this) return this.dropdown:GetValue() end,
+        ["GetText"] = function(this) return this.dropdown.text:GetText() end,
+        ["SetDisabled"] = function(this, disabled)
+            this.dropdown:SetDisabled(disabled)
+            if not disabled then
+                this.dropdown.text:SetTextColor(unpack(addon.v2:GetTheme().textColor.common))
             end
+        end,
+
+        ["SetPrimary"] = function(this, primary)
+            this.primary = primary
+            this:UpdateSubTheme()
+        end,
+
+        ["UpdateTheme"] = updateTheme,
+
+        ["UpdateSubTheme"] = function(this)
+            local theme = addon.v2:GetTheme()
+            local dropdown = this.dropdown
+
+            dropdown.text:SetFont(theme.font, 9, "")
+            if not dropdown.disabled then dropdown.text:SetTextColor(unpack(theme.textColor.common)) end
+            addon.ui.v2:ApplyFrameBackdrop(this.frame, theme.edge,
+                theme.version == 1 and theme.backgroundColors.inactivePartyTab or theme.backgroundColors.scrollbar,
+                theme.borderColors.common)
+
+            local pullout = dropdown.pullout
+            if not pullout then return end
+
+            local frame = pullout.frame
+            local button = dropdown.button
+
+            if not button.rxpDropdownBackground then
+                button.rxpDropdownBackground = button:CreateTexture(nil, "BACKGROUND")
+                button.rxpDropdownBackground:SetAllPoints(button)
+
+                local chevron = addon.ui.v2:GetTexture("dropdown-chevron")
+                button:SetNormalTexture(chevron)
+                button:SetPushedTexture(chevron)
+                button:SetDisabledTexture(chevron)
+                button:SetHighlightTexture("Interface\\Buttons\\WHITE8X8", "BLEND")
+
+                for _, texture in ipairs({button:GetNormalTexture(), button:GetPushedTexture(),
+                                         button:GetDisabledTexture(), button:GetHighlightTexture()}) do
+                    texture:SetAllPoints(button)
+                    texture:SetTexCoord(0, 1, 0, 1)
+                end
+            end
+
+            local buttonColor = theme.version == 1 and theme.backgroundColors.inactivePartyTab or
+                theme.backgroundColors.guideSelector
+            if this.primary then buttonColor = theme.backgroundColors.activeStepCheckboxChecked end
+
+            button.rxpDropdownBackground:SetColorTexture(unpack(buttonColor))
+            local highlight = button:GetHighlightTexture()
+            highlight:SetVertexColor(unpack(theme.borderColors.commonEdge))
+            highlight:SetAlpha(0.2)
+
+            frame:SetBackdrop(nil)
+            addon.ui.v2:ApplyFrameBackdrop(frame, theme.edge, theme.backgroundColors.common,
+                                    theme.borderColors.commonEdge)
+            frame.rxpBackground:Hide()
+            if not pullout.rxpV2Background then
+                pullout.rxpV2Background = frame:CreateTexture(nil, "BACKGROUND")
+                pullout.rxpV2Background:SetAllPoints(frame)
+            end
+            pullout.rxpV2Background:SetColorTexture(unpack(theme.backgroundColors.common))
+            addon.ui.v2:AddFrameShadow(frame)
+
+            local slider = pullout.rxpV2Slider
+            if not slider then
+                pullout.slider:Hide()
+                slider = CreateFrame("Slider", nil, pullout.scrollFrame, "RXPV2ScrollBarTemplate")
+                slider:SetOrientation("VERTICAL")
+
+                local buttonHeight = slider.ScrollUpButton:GetHeight()
+                slider:SetPoint("TOPLEFT", pullout.scrollFrame, "TOPRIGHT", -16, -buttonHeight - 1)
+                slider:SetPoint("BOTTOMLEFT", pullout.scrollFrame, "BOTTOMRIGHT", -16, buttonHeight + 1)
+
+                slider:SetHitRectInsets(0, 0, -10, 0)
+                slider:SetFrameStrata("FULLSCREEN_DIALOG")
+                slider:SetWidth(16)
+                slider:SetMinMaxValues(0, 1000)
+                slider:SetValueStep(1)
+                slider:SetValue(pullout.scrollStatus.scrollvalue or 0)
+                slider:SetScript("OnValueChanged", function(this, value) pullout:SetScroll(value) end)
+
+                slider.obj = pullout
+                pullout.rxpV2Slider = slider
+                pullout.slider = slider
+            end
+
+            if not pullout.rxpV2SliderBackground then
+                pullout.rxpV2SliderBackground = slider:CreateTexture(nil, "BACKGROUND")
+                pullout.rxpV2SliderBackground:SetAllPoints(slider)
+            end
+            updateScrollBarVisuals(slider, pullout.rxpV2SliderBackground, theme)
+
+            local width = this.frame:GetWidth()
+            for _, item in ipairs(pullout.items) do
+                if not item.disabled then item.text:SetTextColor(unpack(theme.textColor.common)) end
+
+                width = max(width, (item.text.GetUnboundedStringWidth and item.text:GetUnboundedStringWidth() or
+                                    item.text:GetStringWidth()) + 40)
+            end
+
+            dropdown:SetPulloutWidth(ceil(width))
+            pullout:SetWidth(ceil(width))
+            pullout:FixScroll()
         end
+    }
 
-        button.rxpDropdownBackground:SetColorTexture(unpack(theme.version == 1 and
-            theme.backgroundColors.inactivePartyTab or theme.backgroundColors.guideSelector))
-        local highlight = button:GetHighlightTexture()
-        highlight:SetVertexColor(unpack(theme.borderColors.commonEdge))
-        highlight:SetAlpha(0.2)
+    local function Constructor()
+        local frame = CreateFrame("Frame", nil, UIParent)
+        frame:Hide()
+        local widget = {frame = frame, type = Type}
+        for method, func in pairs(methods) do widget[method] = func end
+        return AceGUI:RegisterAsWidget(widget)
     end
 
-    frame:SetBackdrop(nil)
-    self:ApplyFrameBackdrop(frame, theme.edge, theme.backgroundColors.common,
-                            theme.borderColors.commonEdge)
-    frame.rxpBackground:Hide()
-    if not pullout.rxpV2Background then
-        pullout.rxpV2Background = frame:CreateTexture(nil, "BACKGROUND")
-        pullout.rxpV2Background:SetAllPoints(frame)
-    end
-    pullout.rxpV2Background:SetColorTexture(unpack(theme.backgroundColors.common))
-    self:AddFrameShadow(frame)
-
-    local slider = pullout.rxpV2Slider
-    if not slider then
-        pullout.slider:Hide()
-        slider = CreateFrame("Slider", nil, pullout.scrollFrame, "RXPV2ScrollBarTemplate")
-        slider:SetOrientation("VERTICAL")
-        local buttonHeight = slider.ScrollUpButton:GetHeight()
-        slider:SetPoint("TOPLEFT", pullout.scrollFrame, "TOPRIGHT", -16, -buttonHeight - 1)
-        slider:SetPoint("BOTTOMLEFT", pullout.scrollFrame, "BOTTOMRIGHT", -16, buttonHeight + 1)
-        slider:SetHitRectInsets(0, 0, -10, 0)
-        slider:SetFrameStrata("FULLSCREEN_DIALOG")
-        slider:SetWidth(16)
-        slider:SetMinMaxValues(0, 1000)
-        slider:SetValueStep(1)
-        slider:SetValue(pullout.scrollStatus.scrollvalue or 0)
-        slider:SetScript("OnValueChanged", function(this, value) pullout:SetScroll(value) end)
-        slider.obj = pullout
-        pullout.rxpV2Slider = slider
-        pullout.slider = slider
-    end
-
-    if not pullout.rxpV2SliderBackground then
-        pullout.rxpV2SliderBackground = slider:CreateTexture(nil, "BACKGROUND")
-        pullout.rxpV2SliderBackground:SetAllPoints(slider)
-    end
-    updateScrollBarVisuals(slider, pullout.rxpV2SliderBackground, theme)
-
-    for _, item in ipairs(pullout.items) do
-        item.text:SetFont(theme.font, addon.v2:GetGuideFontSize(), "")
-        item.text:SetTextColor(unpack(theme.textColor.common))
-        item.highlight:ClearAllPoints()
-        item.highlight:SetAllPoints(item.frame)
-        item.highlight:SetColorTexture(unpack(theme.borderColors.common))
-        item.highlight:SetBlendMode("BLEND")
-        if item.check then item.check:SetVertexColor(unpack(theme.backgroundColors.activeStepCheckboxChecked)) end
-        if item.sub then item.sub:SetVertexColor(unpack(theme.textColor.common)) end
-    end
-    pullout:FixScroll()
+    AceGUI:RegisterWidgetType(Type, Constructor, Version)
 end
 
 function addon.ui.v2:SetFrameBackdropShown(frame, shown)
@@ -2621,7 +2771,8 @@ function addon.ui.v2:RegisterRXPV2GuideWindow()
         end,
 
         ["OnHeightSet"] = function(this, height)
-            if not this.guideSteps.resizing or this.snapshotEmpty or not addon.settings:IsStepListShown() then return end
+            if not this.guideSteps.resizing or this.snapshotEmpty or
+                not addon.settings:IsStepListShown() then return end
 
             local showSteps = height >= this:GetMinimumExpandedHeight() and (this.guideSteps.rowsHeight or 0) > 0
             if this.guideSteps.frame:IsShown() ~= showSteps then
